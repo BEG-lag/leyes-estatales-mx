@@ -61,9 +61,9 @@ VIII. La perspectiva de género e intercultural en todos los procesos de planeac
 
 *REFORMA VIGENTE.- Se reforman las fracciones V, VII y VIII, por ARTÍCULO TERCERO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: V. La integración de los Objetivos de Desarrollo en el ámbito estatal y municipal;*
 
-VII. El mejoramiento de las condiciones de vida y el desarrollo integral de los pueblos y comunidades indígenas, y
+*VII. El mejoramiento de las condiciones de vida y el desarrollo integral de los pueblos y comunidades indígenas, y*
 
-VIII. La perspectiva de género en todos los procesos de planeación en Morelos.
+*VIII. La perspectiva de género en todos los procesos de planeación en Morelos.*
 
 ###### Artículo 3.
 
@@ -111,45 +111,45 @@ XIX. Subsistema, al Subsistema Estatal de Evaluación.
 
 *REFORMA VIGENTE.- Se reforma el artículo 3, por ARTÍCULO TERCERO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 3. Para efectos de esta Ley, se entenderá por:*
 
-I. Agenda 2030, al plan de acción a favor de las personas, el planeta y la prosperidad, para fortalecer la paz universal y el acceso a la justicia, que fue adoptado por la asamblea general de la Organización de las Naciones Unidas, y que plantea 17 Objetivos con 169 metas y 232 indicadores, integrados e indivisibles, que abarcan las esferas económica, social y ambiental;
+*I. Agenda 2030, al plan de acción a favor de las personas, el planeta y la prosperidad, para fortalecer la paz universal y el acceso a la justicia, que fue adoptado por la asamblea general de la Organización de las Naciones Unidas, y que plantea 17 Objetivos con 169 metas y 232 indicadores, integrados e indivisibles, que abarcan las esferas económica, social y ambiental;*
 
-II. COPLADEMOR, al Comité de Planeación para el Desarrollo del Estado de Morelos, el cual forma parte del Sistema Estatal de Planeación Democrática para el Desarrollo Sostenible;
+*II. COPLADEMOR, al Comité de Planeación para el Desarrollo del Estado de Morelos, el cual forma parte del Sistema Estatal de Planeación Democrática para el Desarrollo Sostenible;*
 
-III. COPLADEMUN, al Comité de Planeación para el Desarrollo Municipal, el cual forma parte del Sistema Estatal de Planeación Democrática para el Desarrollo Sostenible;
+*III. COPLADEMUN, al Comité de Planeación para el Desarrollo Municipal, el cual forma parte del Sistema Estatal de Planeación Democrática para el Desarrollo Sostenible;*
 
-IV. Desarrollo sostenible, al proceso que busca satisfacer las necesidades económicas, sociales, de diversidad cultural y de un medio ambiente sano de la actual generación, sin poner en riesgo la satisfacción de esas mismas necesidades para las generaciones futuras, contemplando tres dimensiones claves para una adecuada planeación: sociedad, economía y medio ambiente, programadas con un horizonte mínimo de una generación;
+*IV. Desarrollo sostenible, al proceso que busca satisfacer las necesidades económicas, sociales, de diversidad cultural y de un medio ambiente sano de la actual generación, sin poner en riesgo la satisfacción de esas mismas necesidades para las generaciones futuras, contemplando tres dimensiones claves para una adecuada planeación: sociedad, economía y medio ambiente, programadas con un horizonte mínimo de una generación;*
 
-V. Evaluación, al conjunto de mecanismos sistémicos para medir el desempeño de la gestión pública, mediante el análisis del impacto de los resultados de las acciones de gobierno, en apego al cumplimiento de los objetivos y compromisos establecidos en los planes y programas;
+*V. Evaluación, al conjunto de mecanismos sistémicos para medir el desempeño de la gestión pública, mediante el análisis del impacto de los resultados de las acciones de gobierno, en apego al cumplimiento de los objetivos y compromisos establecidos en los planes y programas;*
 
-VI. Gestión por resultados, al sistema de evaluación que asigna responsabilidades por participante y facilita el óptimo funcionamiento de un proceso de planeación;
+*VI. Gestión por resultados, al sistema de evaluación que asigna responsabilidades por participante y facilita el óptimo funcionamiento de un proceso de planeación;*
 
-VII. Indicadores estratégicos, aquellos que permiten conocer el estatus de la misión y visión de la gestión pública y su impacto, expresando numéricamente el desempeño institucional o de un sector, respecto de una actividad específica durante un periodo determinado;
+*VII. Indicadores estratégicos, aquellos que permiten conocer el estatus de la misión y visión de la gestión pública y su impacto, expresando numéricamente el desempeño institucional o de un sector, respecto de una actividad específica durante un periodo determinado;*
 
-VIII. IMOPLAN, al Instituto Morelense de Planeación;
+*VIII. IMOPLAN, al Instituto Morelense de Planeación;*
 
-IX. Juntas Ciudadanas de Planeación, a los órganos integrados por representantes de la sociedad civil organizada, ya sea a nivel estatal o municipal, que coadyuvan en la elaboración, evaluación y reconducción de los planes y programas y forman parte del Sistema Estatal de Planeación Democrática para el Desarrollo Sostenible;
+*IX. Juntas Ciudadanas de Planeación, a los órganos integrados por representantes de la sociedad civil organizada, ya sea a nivel estatal o municipal, que coadyuvan en la elaboración, evaluación y reconducción de los planes y programas y forman parte del Sistema Estatal de Planeación Democrática para el Desarrollo Sostenible;*
 
-X. ODS, a los 17 Objetivos de Desarrollo Sostenible que conforman la Agenda 2030, adoptada por la Organización de las Naciones Unidas;
+*X. ODS, a los 17 Objetivos de Desarrollo Sostenible que conforman la Agenda 2030, adoptada por la Organización de las Naciones Unidas;*
 
-XI. Plan Rector, al documento que contiene las proyecciones a largo plazo, es decir, a 24 años y servirá de guía para la elaboración de los Planes Estatales y Municipales de Desarrollo;
+*XI. Plan Rector, al documento que contiene las proyecciones a largo plazo, es decir, a 24 años y servirá de guía para la elaboración de los Planes Estatales y Municipales de Desarrollo;*
 
-XII. Plan Estatal de Desarrollo, al Plan de Desarrollo del Estado de Morelos;
+*XII. Plan Estatal de Desarrollo, al Plan de Desarrollo del Estado de Morelos;*
 
-XIII. Plan Municipal de Desarrollo, al Plan de Desarrollo de cada municipio del estado de Morelos;
+*XIII. Plan Municipal de Desarrollo, al Plan de Desarrollo de cada municipio del estado de Morelos;*
 
-XIV. Planeación del desarrollo sostenible, al orden de objetivos y acciones en materia de promoción, fomento y regulación de las actividades medioambientales, económicas, sociales, políticas y culturales que desarrolle el Poder Ejecutivo tanto estatal como municipal, a fin de garantizar a las generaciones actuales los medios necesarios para lograr un desarrollo sin comprometer sin comprometer las posibilidades de las generaciones futuras de satisfacer sus necesidades, de acuerdo con las normas, principios y objetivos establecidos por las Constituciones Federal y Estatal y las demás leyes relativas;
+*XIV. Planeación del desarrollo sostenible, al orden de objetivos y acciones en materia de promoción, fomento y regulación de las actividades medioambientales, económicas, sociales, políticas y culturales que desarrolle el Poder Ejecutivo tanto estatal como municipal, a fin de garantizar a las generaciones actuales los medios necesarios para lograr un desarrollo sin comprometer sin comprometer las posibilidades de las generaciones futuras de satisfacer sus necesidades, de acuerdo con las normas, principios y objetivos establecidos por las Constituciones Federal y Estatal y las demás leyes relativas;*
 
-XV. Planeación estratégica, a la que se realiza a través de un proceso de alineación de objetivos, acciones y metas en un tiempo determinado, para efectos de la presente Ley, ese plazo será de al menos cuatro sexenios;
+*XV. Planeación estratégica, a la que se realiza a través de un proceso de alineación de objetivos, acciones y metas en un tiempo determinado, para efectos de la presente Ley, ese plazo será de al menos cuatro sexenios;*
 
-XVI. Planeación proyectada a corto, mediano y largo plazo, a la prevista en un periodo de 1 a 3 años, de 3 a 6 años y a 24 años, respectivamente
+*XVI. Planeación proyectada a corto, mediano y largo plazo, a la prevista en un periodo de 1 a 3 años, de 3 a 6 años y a 24 años, respectivamente*
 
-XVII. Políticas públicas, a las acciones de gobierno con objetivos de interés público, surgidas de un proceso de diagnóstico y análisis de factibilidad, para la atención efectiva de problemas públicos específicos, en donde es fundamental y necesaria la participación organizada de la ciudadanía directamente afectada, en la definición de sus problemas y soluciones.
+*XVII. Políticas públicas, a las acciones de gobierno con objetivos de interés público, surgidas de un proceso de diagnóstico y análisis de factibilidad, para la atención efectiva de problemas públicos específicos, en donde es fundamental y necesaria la participación organizada de la ciudadanía directamente afectada, en la definición de sus problemas y soluciones.*
 
-XVIII. Programa sectorial, al que comprende aspectos relativos a un tema específico del desarrollo, es coordinado por una o varias Secretarías o Dependencias, e incorpora las propuestas de desarrollo del sector público, social y privado;
+*XVIII. Programa sectorial, al que comprende aspectos relativos a un tema específico del desarrollo, es coordinado por una o varias Secretarías o Dependencias, e incorpora las propuestas de desarrollo del sector público, social y privado;*
 
-XIX. Sistema Estatal, al Sistema Estatal de Planeación Democrática para el Desarrollo Sostenible, y
+*XIX. Sistema Estatal, al Sistema Estatal de Planeación Democrática para el Desarrollo Sostenible, y*
 
-XX. Subsistema, al Subsistema Estatal de Evaluación.
+*XX. Subsistema, al Subsistema Estatal de Evaluación.*
 
 ###### Artículo 4.
 
@@ -179,9 +179,9 @@ Adicionalmente, de forma semestral se publicará una evaluación del avance del 
 
 *REFORMA VIGENTE.- Se reforma el artículo 6, por ARTÍCULO TERCERO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 6. La persona Titular del Poder Ejecutivo Estatal remitirá al Congreso del Estado, en el primer cuatrimestre del primer año de ejercicio constitucional, para su examen y opinión el Plan Estatal de Desarrollo y los criterios que sirvieron de base para su formulación en los términos que establece la Ley.*
 
-Asimismo, deberá informar anualmente a dicho Congreso del Estado sobre el estado general que guarda la administración pública, así como las decisiones adoptadas para la ejecución del Plan Estatal de Desarrollo y los demás programas que de él se deriven.
+*Asimismo, deberá informar anualmente a dicho Congreso del Estado sobre el estado general que guarda la administración pública, así como las decisiones adoptadas para la ejecución del Plan Estatal de Desarrollo y los demás programas que de él se deriven.*
 
-Este informe, deberá contener, cuando menos, el seguimiento sobre el avance, las actualizaciones de los Programas Presupuestarios, las modificaciones derivadas del cumplimiento de los ODS, los criterios que le sirvan de base para su formulación, así como la medición y evaluación de sus impactos en la población.
+*Este informe, deberá contener, cuando menos, el seguimiento sobre el avance, las actualizaciones de los Programas Presupuestarios, las modificaciones derivadas del cumplimiento de los ODS, los criterios que le sirvan de base para su formulación, así como la medición y evaluación de sus impactos en la población.*
 
 ###### Artículo 7.
 
@@ -193,7 +193,7 @@ Documentos que deberán ser publicados en el Periódico Oficial “Tierra y Libe
 
 *REFORMA VIGENTE.- Se reforma el párrafo primero, por ARTÍCULO TERCERO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 7. La persona titular del poder Ejecutivo Municipal remitirá el Plan Municipal de Desarrollo y el Programa Presupuestario al Congreso del Estado, para su examen y opinión.*
 
-…
+*…*
 
 ###### Artículo 8.
 
@@ -221,9 +221,9 @@ En su caso, explicarán las desviaciones ocurridas de acuerdo con la evaluación
 
 *REFORMA VIGENTE.- Se reforma el artículo 10, por ARTÍCULO TERCERO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 10. Las personas titulares de las Secretarías y Dependencias de la Administración Pública Estatal, a solicitud del Congreso, darán cuenta del estado que guardan sus respectivos ramos, informarán del avance y grado de cumplimiento de los objetivos y prioridades fijados en el Plan Estatal de Desarrollo o sus similares en el ámbito municipal, así como de los resultados de las acciones previstas. También informarán sobre el desarrollo y los resultados de la aplicación de los instrumentos de Política Económica y Social de acuerdo con dichos objetivos y prioridades, precisando el impacto específico, con perspectiva de género.*
 
-Lo harán de igual forma las personas titulares de las Secretarías y Dependencias de la Administración Pública municipal a solicitud del Cabildo correspondiente.
+*Lo harán de igual forma las personas titulares de las Secretarías y Dependencias de la Administración Pública municipal a solicitud del Cabildo correspondiente.*
 
-En su caso, explicarán las desviaciones ocurridas de acuerdo con la evaluación efectuada por la Junta Ciudadana de Planeación de la esfera gubernamental correspondiente de que se trate, así como las medidas que serán adoptadas para corregirlas, en concordancia con los indicadores, metodologías y procedimientos del Subsistema Estatal de Evaluación, en términos de lo establecido por esta Ley y su Reglamento.
+*En su caso, explicarán las desviaciones ocurridas de acuerdo con la evaluación efectuada por la Junta Ciudadana de Planeación de la esfera gubernamental correspondiente de que se trate, así como las medidas que serán adoptadas para corregirlas, en concordancia con los indicadores, metodologías y procedimientos del Subsistema Estatal de Evaluación, en términos de lo establecido por esta Ley y su Reglamento.*
 
 ###### Artículo 11.
 
@@ -235,7 +235,7 @@ Lo dispuesto en el párrafo anterior será aplicable a las Entidades de la Admin
 
 *REFORMA VIGENTE.- Se reforma el primer párrafo, por ARTÍCULO TERCERO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 11. Las Secretarías y Dependencias de la Administración Pública Estatal y Municipal, deberán elaborar sus programas sectoriales incluyendo los Regionales si los hubiere, con base en los objetivos, estrategias, metas, acciones, prioridades, indicadores y mecanismos de evaluación estipulados en el Plan Rector. Para este efecto, establecerán mecanismos de administración, coordinación y evaluación, con perspectiva intercultural y de género, que garantice el desarrollo equitativo, incluyente, integral, sustentable, sostenible y con visión de largo plazo.*
 
-…
+*…*
 
 ###### Artículo 12.
 
@@ -273,17 +273,17 @@ VI. Las Juntas de Planeación Municipal, en su caso.
 
 *REFORMA VIGENTE.- Se reforman las fracciones I, II, III y V, por ARTÍCULO TERCERO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 14. …*
 
-I. La persona titular del IMOPLAN;
+*I. La persona titular del IMOPLAN;*
 
-II. La persona titular del Subsistema,
+*II. La persona titular del Subsistema,*
 
-III. La persona titular de la presidencia del COPLADERMOR;
+*III. La persona titular de la presidencia del COPLADERMOR;*
 
-IV. …
+*IV. …*
 
-V. La Junta Ciudadana de Planeación, y
+*V. La Junta Ciudadana de Planeación, y*
 
-VI. …
+*VI. …*
 
 ###### Artículo 15.
 
@@ -389,25 +389,25 @@ XXII. Propiciar vínculos de coordinación con otras estructuras de planeación 
 
 *REFORMA VIGENTE.- Se reforma el párrafo primero y las fracciones I, II, VI, XV, XX, XXI y XXII, por ARTÍCULO TERCERO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 17. La Secretaría de Hacienda, dentro del Sistema Estatal y en coordinación con las unidades administrativas competentes, las siguientes atribuciones:*
 
-I. Coordinar las acciones en el proceso de elaboración del Plan Estatal de Desarrollo correspondiente a su período de gobierno y de los Programas Presupuestarios requeridos para su ejecución;
+*I. Coordinar las acciones en el proceso de elaboración del Plan Estatal de Desarrollo correspondiente a su período de gobierno y de los Programas Presupuestarios requeridos para su ejecución;*
 
-II. Coordinar el seguimiento, control, evaluación y reconducción del Plan Estatal de Desarrollo y los Programas Presupuestarios elaborados a efecto del dar cumplimiento a los objetivos y metas del mismo, escuchando la opinión y tomando en cuenta las propuestas de las demás dependencias del Ejecutivo, de las dependencias Federales, de los Ayuntamientos y de los sectores de la sociedad civil organizada, garantizando siempre, el respeto irrestricto a los Derechos Humanos, la inclusión absoluta y la igualdad de género;
+*II. Coordinar el seguimiento, control, evaluación y reconducción del Plan Estatal de Desarrollo y los Programas Presupuestarios elaborados a efecto del dar cumplimiento a los objetivos y metas del mismo, escuchando la opinión y tomando en cuenta las propuestas de las demás dependencias del Ejecutivo, de las dependencias Federales, de los Ayuntamientos y de los sectores de la sociedad civil organizada, garantizando siempre, el respeto irrestricto a los Derechos Humanos, la inclusión absoluta y la igualdad de género;*
 
-III. a la V. …
+*III. a la V. …*
 
-VI. Integrar el programa anual para la ejecución del Plan Estatal, los Programas Sectoriales y los programas presupuestarios que se establezcan, tomando en cuenta las propuestas que para el efecto realicen las Secretarías de la Administración Pública Estatal y los respectivos Gobiernos Municipales;
+*VI. Integrar el programa anual para la ejecución del Plan Estatal, los Programas Sectoriales y los programas presupuestarios que se establezcan, tomando en cuenta las propuestas que para el efecto realicen las Secretarías de la Administración Pública Estatal y los respectivos Gobiernos Municipales;*
 
-VII. a la XIV. …
+*VII. a la XIV. …*
 
-XV. Diseñar, coordinar y operar un Sistema Estatal de Seguimiento y Evaluación, determinando metodologías y procedimientos para el seguimiento y evaluación de los resultados del Plan Estatal de Desarrollo y sus programas respectivos.
+*XV. Diseñar, coordinar y operar un Sistema Estatal de Seguimiento y Evaluación, determinando metodologías y procedimientos para el seguimiento y evaluación de los resultados del Plan Estatal de Desarrollo y sus programas respectivos.*
 
-XVI. a la XIX. …
+*XVI. a la XIX. …*
 
-XX. Evaluar bimestralmente, el destino y los resultados de las asignaciones presupuestales del Plan Estatal de Desarrollo y de los Programas Sectoriales, promoviendo las medidas conducentes a la corrección de las insuficiencias y desviaciones detectadas. Estas acciones, deberán ser realizadas también, en el ámbito municipal;
+*XX. Evaluar bimestralmente, el destino y los resultados de las asignaciones presupuestales del Plan Estatal de Desarrollo y de los Programas Sectoriales, promoviendo las medidas conducentes a la corrección de las insuficiencias y desviaciones detectadas. Estas acciones, deberán ser realizadas también, en el ámbito municipal;*
 
-XXI. Incorporar al Plan Estatal de Desarrollo indicadores que faciliten el diagnóstico del impacto de las políticas y programas públicos con perspectiva de género y haciendo énfasis en la población de niños, niñas y adolescentes, y
+*XXI. Incorporar al Plan Estatal de Desarrollo indicadores que faciliten el diagnóstico del impacto de las políticas y programas públicos con perspectiva de género y haciendo énfasis en la población de niños, niñas y adolescentes, y*
 
-XXII. Propiciar vínculos de coordinación con otras estructuras de planeación para el Desarrollo Sostenible, nacionales e internacionales, a fin de intercambiar experiencias y buenas prácticas para programas y proyectos que propicien la integración y desarrollo de regiones intermunicipales, interestatales, metrópolis o conurbaciones y su eventual financiamiento proveniente de fuentes alternativas derivadas de Alianzas estratégicas nacionales e internacionales integradas en el Pacto Mundial.
+*XXII. Propiciar vínculos de coordinación con otras estructuras de planeación para el Desarrollo Sostenible, nacionales e internacionales, a fin de intercambiar experiencias y buenas prácticas para programas y proyectos que propicien la integración y desarrollo de regiones intermunicipales, interestatales, metrópolis o conurbaciones y su eventual financiamiento proveniente de fuentes alternativas derivadas de Alianzas estratégicas nacionales e internacionales integradas en el Pacto Mundial.*
 
 ###### Artículo 18.
 
@@ -433,11 +433,11 @@ VIII. Verificar periódicamente la relación que guarden los programas y presupu
 
 *REFORMA VIGENTE.- Se reforma el párrafo primero y la fracción VII, por ARTÍCULO TERCERO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 18. A las Dependencias de la Administración Pública Estatal, corresponde:*
 
-I. a la VI. …
+*I. a la VI. …*
 
-VII. Vigilar que las entidades del sector que coordinen conduzcan sus actividades conforme al Plan Estatal de Desarrollo y el Programa Sectorial correspondiente, y cumpla con lo previsto en el Programa Institucional a que se refiere el artículo anterior, y
+*VII. Vigilar que las entidades del sector que coordinen conduzcan sus actividades conforme al Plan Estatal de Desarrollo y el Programa Sectorial correspondiente, y cumpla con lo previsto en el Programa Institucional a que se refiere el artículo anterior, y*
 
-VIII. …
+*VIII. …*
 
 ###### Artículo 19.
 
@@ -461,7 +461,7 @@ En el caso de Empresas de Participación Estatal Mayoritaria y de Fideicomisos P
 
 *REFORMA VIGENTE.- Se reforman las fracciones II y III, por ARTÍCULO TERCERO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: II. Elaborar y expedir su respectivo programa institucional, atendiendo a las previsiones contenidas en el Programa Sectorial correspondiente;*
 
-III. Elaborar los Programas Presupuestarios Anuales para la ejecución de los Programas Sectoriales y, en su caso, institucionales;
+*III. Elaborar los Programas Presupuestarios Anuales para la ejecución de los Programas Sectoriales y, en su caso, institucionales;*
 
 ###### Artículo 20.
 
@@ -501,21 +501,21 @@ VI. Los consejos para el desarrollo Metropolitano que se creen.
 
 *REFORMA VIGENTE.- Se reforma el artículo 21, por ARTÍCULO TERCERO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 21. Son autoridades encargadas de la aplicación de esta Ley, dentro de su ámbito de competencia:*
 
-I. La persona titular del Poder Ejecutivo Estatal;
+*I. La persona titular del Poder Ejecutivo Estatal;*
 
-II. El Congreso del Estado;
+*II. El Congreso del Estado;*
 
-III. El IMOPLAN;
+*III. El IMOPLAN;*
 
-IV. Los Ayuntamientos de la Entidad;
+*IV. Los Ayuntamientos de la Entidad;*
 
-V. Los Cabildos municipales;
+*V. Los Cabildos municipales;*
 
-VI. Las unidades de planeación municipal;
+*VI. Las unidades de planeación municipal;*
 
-VII. Los componentes ciudadanos de los grupos de trabajo municipales y los órganos auxiliares que de ellos se deriven, y
+*VII. Los componentes ciudadanos de los grupos de trabajo municipales y los órganos auxiliares que de ellos se deriven, y*
 
-VIII. Las comisiones de conurbación o metropolitanas que se creen.
+*VIII. Las comisiones de conurbación o metropolitanas que se creen.*
 
 ###### Artículo 22.
 
@@ -561,9 +561,9 @@ Los reportes que genere el Subsistema serán base para las decisiones de recondu
 
 *REFORMA VIGENTE.- Se reforma el párrafo primero, por ARTÍCULO TERCERO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 27. El Subsistema Estatal de Evaluación es parte del Sistema Estatal, su operación es competencia exclusiva de la Junta Ciudadana de Planeación y se integrará por personas con experiencia probada en planeación y evaluación.*
 
-…
+*…*
 
-…
+*…*
 
 ###### Artículo 28.
 
@@ -603,15 +603,15 @@ Los indicadores que utilizará el subsistema se clasificarán en estratégicos y
 
 *REFORMA VIGENTE.- Se reforma el artículo 32, por ARTÍCULO TERCERO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 32. El Subsistema, en lo referente a la medición del desempeño, requiere de un conjunto armónico y sistemático de mediciones e indicadores estratégicos y de gestión tanto cuantitativos como cualitativos, que ponderen adecuadamente cada una de estas dimensiones.*
 
-Los tipos de indicadores que utilizará el Subsistema son los siguientes:
+*Los tipos de indicadores que utilizará el Subsistema son los siguientes:*
 
-I. Impacto, los lineamientos de gobierno se expresan en términos de hipótesis teóricas que vinculan lo deseable con la definición de política pública, expresados en términos de los resultados que se esperan obtener. En este sentido, los indicadores de impacto deberán mostrar de manera indubitable los resultados alcanzados en comparación con los esperados;
+*I. Impacto, los lineamientos de gobierno se expresan en términos de hipótesis teóricas que vinculan lo deseable con la definición de política pública, expresados en términos de los resultados que se esperan obtener. En este sentido, los indicadores de impacto deberán mostrar de manera indubitable los resultados alcanzados en comparación con los esperados;*
 
-II. Eficacia, el concepto de eficacia se refiere al grado de cumplimiento de los objetivos planteados, o en qué medida se está cumpliendo con los objetivos fundamentales;
+*II. Eficacia, el concepto de eficacia se refiere al grado de cumplimiento de los objetivos planteados, o en qué medida se está cumpliendo con los objetivos fundamentales;*
 
-III. Eficiencia, el concepto de eficiencia describe la relación entre dos magnitudes: la producción física de un bien o servicio y los insumos que se utilizaron para alcanzar ese nivel de producto. La eficiencia es producir la mayor cantidad de servicios o bienes posibles, con los de recursos disponibles o, alternativamente, alcanzar un nivel determinado de servicios, utilizando la menor cantidad de recursos posible, y
+*III. Eficiencia, el concepto de eficiencia describe la relación entre dos magnitudes: la producción física de un bien o servicio y los insumos que se utilizaron para alcanzar ese nivel de producto. La eficiencia es producir la mayor cantidad de servicios o bienes posibles, con los de recursos disponibles o, alternativamente, alcanzar un nivel determinado de servicios, utilizando la menor cantidad de recursos posible, y*
 
-IV. Calidad, es una dimensión específica del desempeño, que se refiere a la capacidad de los gobiernos para responder en forma rápida y directa a las necesidades de sus gobernados. Deben tenerse en cuenta al menos dos clasificaciones relevantes de los tiempos de respuesta: los tiempos de espera, asociados por lo general al tiempo que los usuarios ocupan en los lugares de atención para la realización de un primer trámite y los tiempos para entrega del servicio, relacionados con el tiempo global transcurrido entre que el usuario presenta una solicitud y obtiene una solución satisfactoria a su problema.
+*IV. Calidad, es una dimensión específica del desempeño, que se refiere a la capacidad de los gobiernos para responder en forma rápida y directa a las necesidades de sus gobernados. Deben tenerse en cuenta al menos dos clasificaciones relevantes de los tiempos de respuesta: los tiempos de espera, asociados por lo general al tiempo que los usuarios ocupan en los lugares de atención para la realización de un primer trámite y los tiempos para entrega del servicio, relacionados con el tiempo global transcurrido entre que el usuario presenta una solicitud y obtiene una solución satisfactoria a su problema.*
 
 ###### Artículo 33.
 
@@ -623,7 +623,7 @@ La estructura del subsistema y las características de su operación se establec
 
 *REFORMA VIGENTE.- Se reforma el artículo 33, por ARTÍCULO TERCERO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 33. La eficacia del Subsistema dependerá de la capacidad del Sistema Estatal para captar y sistematizar información que permita medir el desempeño de los responsables de la ejecución de las acciones programadas, a partir de indicadores que permitan visualizar transformaciones en los indicadores de desarrollo humano.*
 
-La estructura del y las características de su operación se establecerán en las disposiciones reglamentarias de esta Ley.
+*La estructura del y las características de su operación se establecerán en las disposiciones reglamentarias de esta Ley.*
 
 ##### SECCIÓN CUARTA · DEL INSTITUTO MORELENSE DE PLANEACIÓN DEL DESARROLLO SOSTENIBLE
 
@@ -665,7 +665,7 @@ Las Juntas Ciudadanas podrán emitir opiniones sobre los objetivos, metas e indi
 
 *REFORMA VIGENTE.- Se reforma el artículo 37, por ARTÍCULO TERCERO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 37. Dentro del Sistema Estatal existirá la participación de todos sectores de la sociedad civil organizada: privada, académica y organizaciones no gubernamentales, que se constituirán como Juntas Ciudadanas de Planeación; las cuales participarán en el diseño de los objetivos, metas, acciones e indicadores de gestión y de manera particular en la operación del Subsistema para el cumplimiento de los objetivos y metas establecidos en el Plan Rector.*
 
-Las Juntas Ciudadanas de Participación podrán detectar oportunamente, dentro del Plan Estatal y de los Programas Sectoriales, desviaciones o insuficiencias que pudieran existir, así como determinar las acciones a desarrollar para corregirlas y, en caso necesario, establecer la reconducción del Plan Rector en la parte conducente, con el propósito de construir políticas públicas planeadas y elaboradas a partir de diagnósticos municipales de necesidades y con la participación de dichos sectores, quienes ejercerán el seguimiento, actualización y evaluación de las mismas, en las diversas etapas de la planeación estratégica, a corto, mediano y largo plazo, de acuerdo con los distintos planes y programas.
+*Las Juntas Ciudadanas de Participación podrán detectar oportunamente, dentro del Plan Estatal y de los Programas Sectoriales, desviaciones o insuficiencias que pudieran existir, así como determinar las acciones a desarrollar para corregirlas y, en caso necesario, establecer la reconducción del Plan Rector en la parte conducente, con el propósito de construir políticas públicas planeadas y elaboradas a partir de diagnósticos municipales de necesidades y con la participación de dichos sectores, quienes ejercerán el seguimiento, actualización y evaluación de las mismas, en las diversas etapas de la planeación estratégica, a corto, mediano y largo plazo, de acuerdo con los distintos planes y programas.*
 
 ###### Artículo 38.
 
@@ -677,7 +677,7 @@ Los cargos de los integrantes de la Junta Ciudadana de Planeación y del Subsist
 
 *REFORMA VIGENTE.- Se reforma el artículo 38, por ARTÍCULO TERCERO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 38. La participación ciudadana en la planeación tendrá como característica la planeación por competencias, que es la colaboración directa de expertos en cada materia y en cada uno de los procesos de la elaboración y evaluación del plan de que se trate.*
 
-Los cargos de los integrantes de la Junta Ciudadana de Planeación y del Subsistema, serán honoríficos y de manera voluntaria, y por lo tanto no recibirán remuneración alguna, por lo que no estarán sujetos a relación laboral alguna, tanto del Ejecutivo Estatal como de los Municipales.
+*Los cargos de los integrantes de la Junta Ciudadana de Planeación y del Subsistema, serán honoríficos y de manera voluntaria, y por lo tanto no recibirán remuneración alguna, por lo que no estarán sujetos a relación laboral alguna, tanto del Ejecutivo Estatal como de los Municipales.*
 
 ###### Artículo 39.
 
@@ -703,19 +703,19 @@ Las demás modalidades y formas de participación de las mencionadas organizacio
 
 *REFORMA VIGENTE.- Se reforma el artículo 39, por ARTÍCULO TERCERO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 39. Existirá una Junta Ciudadana de Planeación Estatal y, en su caso, podrá existir una Junta de Planeación por cada municipio; las cuales estarán integradas por hasta cinco expertos en los siguientes temas:*
 
-I. Desarrollo económico;
+*I. Desarrollo económico;*
 
-II. Desarrollo urbano;
+*II. Desarrollo urbano;*
 
-III. Desarrollo del medio ambiente, y
+*III. Desarrollo del medio ambiente, y*
 
-IV. Desarrollo social.
+*IV. Desarrollo social.*
 
-La Junta también emitirá opinión respecto del Plan Estatal y de los Planes Municipales de Desarrollo, en un plazo que no exceda de 15 días hábiles, a partir de que sean recibidos dichos documentos.
+*La Junta también emitirá opinión respecto del Plan Estatal y de los Planes Municipales de Desarrollo, en un plazo que no exceda de 15 días hábiles, a partir de que sean recibidos dichos documentos.*
 
-La conformación de las Juntas Ciudadanas Municipales de Planeación obedecerá a las necesidades particulares de cada una de ellas.
+*La conformación de las Juntas Ciudadanas Municipales de Planeación obedecerá a las necesidades particulares de cada una de ellas.*
 
-Las demás modalidades y formas de participación de las mencionadas organizaciones y sectores de la sociedad civil organizada, estarán determinadas en la legislación reglamentaria de esta ley.
+*Las demás modalidades y formas de participación de las mencionadas organizaciones y sectores de la sociedad civil organizada, estarán determinadas en la legislación reglamentaria de esta ley.*
 
 #### CAPÍTULO III · DE LOS PLANES Y PROGRAMAS
 
@@ -761,7 +761,7 @@ Su evaluación se llevará a cabo de manera anual y sus resultados serán remiti
 
 *REFORMA VIGENTE.- Se reforma el párrafo primero, por ARTÍCULO TERCERO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 44. El Plan Rector será elaborado en el seno del Sistema Estatal por la Junta Ciudadana de Planeación Estatal de manera conjunta con el IMOPLAN y será base para la elaboración del Plan Estatal y los Planes Municipales de Desarrollo, para la planeación a corto, mediano y largo plazo que desarrollan el COPLADE y COPLADEMUN.*
 
-…
+*…*
 
 ###### Artículo 45.
 
@@ -801,13 +801,13 @@ c) Los Programas Especiales derivados de los Planes Municipales, que son elabora
 
 *REFORMA VIGENTE.- Se reforman los incisos b), d), e) y f) y se adiciona el inciso g), todos de la fracción I, por ARTÍCULO TERCERO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía:*
 
-b) Los Programas Sectoriales, que son instrumentos programáticos de política pública elaborados con base en los diagnósticos de necesidades de cada uno de los municipios, así como de los objetivos, políticas, metas e indicadores, establecidos en los planes municipales de desarrollo y que servirán de sustento a la planeación a corto, mediano y largo plazo, orientados al fomento de las actividades de sectores o ramas específicas y su vigencia será de seis años, debiendo ser evaluados y en su caso reconducidos, de manera semestral a partir del inicio de la gestión del Poder Ejecutivo del Estado y publicados en el Periódico Oficial “Terra y Libertad”;
+*b) Los Programas Sectoriales, que son instrumentos programáticos de política pública elaborados con base en los diagnósticos de necesidades de cada uno de los municipios, así como de los objetivos, políticas, metas e indicadores, establecidos en los planes municipales de desarrollo y que servirán de sustento a la planeación a corto, mediano y largo plazo, orientados al fomento de las actividades de sectores o ramas específicas y su vigencia será de seis años, debiendo ser evaluados y en su caso reconducidos, de manera semestral a partir del inicio de la gestión del Poder Ejecutivo del Estado y publicados en el Periódico Oficial “Terra y Libertad”;*
 
-d) Los Programas Presupuestales Anuales, que son categorías programáticas que permiten organizar, en forma representativa y homogénea, la asignación de recursos a los programas sectoriales; son instrumentos de planeación financiera, de corto plazo, formulados por los gobiernos estatal y municipal, con vigencia anual y que se vinculan a los presupuestos anuales de las dependencias y entidades del Poder Ejecutivo Estatal y de los municipios, dentro del proceso de presentación de sus presupuestos anuales en términos de la Ley de la materia; los Programas Presupuestales Anuales deberán ser previamente validados por las instancias de Planeación y Finanzas respectivas, en lo concerniente a la viabilidad presupuestaria;
+*d) Los Programas Presupuestales Anuales, que son categorías programáticas que permiten organizar, en forma representativa y homogénea, la asignación de recursos a los programas sectoriales; son instrumentos de planeación financiera, de corto plazo, formulados por los gobiernos estatal y municipal, con vigencia anual y que se vinculan a los presupuestos anuales de las dependencias y entidades del Poder Ejecutivo Estatal y de los municipios, dentro del proceso de presentación de sus presupuestos anuales en términos de la Ley de la materia; los Programas Presupuestales Anuales deberán ser previamente validados por las instancias de Planeación y Finanzas respectivas, en lo concerniente a la viabilidad presupuestaria;*
 
-e) Los Programas de Desarrollo Regional, que son los instrumentos de planeación para:
+*e) Los Programas de Desarrollo Regional, que son los instrumentos de planeación para:*
 
-f) El Programa de Desarrollo de las Zonas Metropolitanas, que es el instrumento de planeación regional para los municipios que conforman las tres zonas metropolitanas del estado de Morelos, en términos de los convenios de asociación y coordinación y de las determinaciones de los entes que se creen para tal efecto, bajo la coordinación del Instituto Estatal de Planeación, y
+*f) El Programa de Desarrollo de las Zonas Metropolitanas, que es el instrumento de planeación regional para los municipios que conforman las tres zonas metropolitanas del estado de Morelos, en términos de los convenios de asociación y coordinación y de las determinaciones de los entes que se creen para tal efecto, bajo la coordinación del Instituto Estatal de Planeación, y*
 
 ###### Artículo 46.
 
@@ -831,17 +831,17 @@ VII. Los demás elementos que se establezcan en las disposiciones jurídicas apl
 
 *REFORMA VIGENTE.- Se reforma el artículo 46, por ARTÍCULO TERCERO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 46. El Plan Rector deberá contener por lo menos:*
 
-I. Un diagnóstico general sobre la situación actual del Estado, integrado por los diagnósticos de cada uno de los municipios, priorizando los temas señalados mediante la participación de la sociedad civil organizada de cada comunidad;
+*I. Un diagnóstico general sobre la situación actual del Estado, integrado por los diagnósticos de cada uno de los municipios, priorizando los temas señalados mediante la participación de la sociedad civil organizada de cada comunidad;*
 
-II. Los ejes generales que agrupen los temas prioritarios referidos en la fracción anterior para una mejor atención;
+*II. Los ejes generales que agrupen los temas prioritarios referidos en la fracción anterior para una mejor atención;*
 
-III. El objetivo general y los objetivos específicos que hagan referencia al impacto positivo que se pretenda alcanzar para atender cada necesidad social identificada;
+*III. El objetivo general y los objetivos específicos que hagan referencia al impacto positivo que se pretenda alcanzar para atender cada necesidad social identificada;*
 
-IV. La metodología empleada y las estrategias para ejecutar las acciones que permitan lograr los objetivos específicos señalados en el Plan;
+*IV. La metodología empleada y las estrategias para ejecutar las acciones que permitan lograr los objetivos específicos señalados en el Plan;*
 
-V. Los indicadores de desempeño y de impacto en sus metas, que permitan dar seguimiento al logro de los objetivos definidos en el Plan, y
+*V. Los indicadores de desempeño y de impacto en sus metas, que permitan dar seguimiento al logro de los objetivos definidos en el Plan, y*
 
-VI. Los demás elementos que se establezcan en las disposiciones jurídicas aplicables.
+*VI. Los demás elementos que se establezcan en las disposiciones jurídicas aplicables.*
 
 ###### Artículo 47.
 
@@ -853,19 +853,19 @@ Los programas derivados del Plan Estatal de Desarrollo, así como de los Planes 
 
 *REFORMA VIGENTE.- Se reforma el artículo 47, por ARTÍCULO TERCERO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 47. El Plan Rector precisará:*
 
-I. Los objetivos generales y específicos, las estrategias, metas, acciones e indicadores de gestión;
+*I. Los objetivos generales y específicos, las estrategias, metas, acciones e indicadores de gestión;*
 
-II. Las prioridades de la política de fomento económico que sirvan de impulso permanente al Desarrollo Sostenible Integral del Estado, para propiciar un crecimiento económico incluyente y sustentable, mediante el incremento de la productividad y la competitividad, y la implementación de políticas estatales de fomento económico, incluyendo vertientes sectoriales y/o regionales;
+*II. Las prioridades de la política de fomento económico que sirvan de impulso permanente al Desarrollo Sostenible Integral del Estado, para propiciar un crecimiento económico incluyente y sustentable, mediante el incremento de la productividad y la competitividad, y la implementación de políticas estatales de fomento económico, incluyendo vertientes sectoriales y/o regionales;*
 
-III. Los mecanismos, instrumentos y personal más adecuados para su ejecución;
+*III. Los mecanismos, instrumentos y personal más adecuados para su ejecución;*
 
-IV. Los indicadores de impacto o de resultados para los objetivos y metas del Plan Rector, y
+*IV. Los indicadores de impacto o de resultados para los objetivos y metas del Plan Rector, y*
 
-V. Los lineamientos de política de carácter global, sectorial y municipal y sus previsiones, que se referirán al conjunto de la actividad económica y social.
+*V. Los lineamientos de política de carácter global, sectorial y municipal y sus previsiones, que se referirán al conjunto de la actividad económica y social.*
 
-Los objetivos establecidos en el Plan Rector no podrán ser modificados por el Poder Ejecutivo Estatal ni Municipal de que se trate, en tanto que los objetivos que correspondan a los Planes de Desarrollo deberán ser fijados por éstos, así como las políticas y acciones resultantes, debiendo contener previsiones sobre los recursos que serán asignados a tales fines.
+*Los objetivos establecidos en el Plan Rector no podrán ser modificados por el Poder Ejecutivo Estatal ni Municipal de que se trate, en tanto que los objetivos que correspondan a los Planes de Desarrollo deberán ser fijados por éstos, así como las políticas y acciones resultantes, debiendo contener previsiones sobre los recursos que serán asignados a tales fines.*
 
-Los programas derivados del Plan Estatal de Desarrollo, así como de los Planes Municipales de Desarrollo deberán ser congruentes con lo establecido en el Plan Rector.
+*Los programas derivados del Plan Estatal de Desarrollo, así como de los Planes Municipales de Desarrollo deberán ser congruentes con lo establecido en el Plan Rector.*
 
 ###### Artículo 48.
 
@@ -877,7 +877,7 @@ Las evaluaciones de cumplimiento de las metas e indicadores establecidos deberá
 
 *REFORMA VIGENTE.- Se reforma el párrafo primero, por ARTÍCULO TERCERO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 48. La eficacia del Plan Rector se medirá por medio de la gestión por resultados a través del comportamiento periódico mostrado por los Planes de Desarrollo Estatal y Municipales.*
 
-…
+*…*
 
 ##### SECCIÓN TERCERA · DEL PLAN ESTATAL DE DESARROLLO
 
@@ -891,7 +891,7 @@ Asimismo, establecerá un mecanismo de seguimiento basado en indicadores de dese
 
 *REFORMA VIGENTE.- Se reforma el párrafo segundo, por ARTÍCULO TERCERO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 49. …*
 
-Asimismo, establecerá un mecanismo de seguimiento basado en indicadores de impacto o resultado para los objetivos generales; establecerá los lineamientos de política de carácter global, sectorial y municipal, sus previsiones se referirán al conjunto de la actividad económica y social y se regirá el contenido de los programas que generen en el Sistema Estatal.
+*Asimismo, establecerá un mecanismo de seguimiento basado en indicadores de impacto o resultado para los objetivos generales; establecerá los lineamientos de política de carácter global, sectorial y municipal, sus previsiones se referirán al conjunto de la actividad económica y social y se regirá el contenido de los programas que generen en el Sistema Estatal.*
 
 ###### Artículo 50.
 
@@ -917,7 +917,7 @@ La unidad de planeación de cada municipio será la encargada de elaborar el Pla
 
 *REFORMA VIGENTE.- Se reforma el párrafo segundo, por ARTÍCULO TERCERO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 53. …*
 
-La unidad de planeación de cada municipio será la encargada de elaborar el Plan Municipal de Desarrollo en coordinación con el IMPOLAN y con la asesoría del Sistema Estatal.
+*La unidad de planeación de cada municipio será la encargada de elaborar el Plan Municipal de Desarrollo en coordinación con el IMPOLAN y con la asesoría del Sistema Estatal.*
 
 ###### Artículo 54.
 
@@ -945,7 +945,7 @@ Sus previsiones se referirán al conjunto de la actividad económica y social de
 
 *REFORMA VIGENTE.- Se reforma el artículo 56, por ARTÍCULO TERCERO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 56. Los Planes Municipales de Desarrollo indicarán las prioridades del desarrollo sostenible integral del Municipio; contendrán previsiones sobre los recursos que serán asignados a tales fines; determinarán los instrumentos y responsables de su ejecución, preverán un mecanismo de seguimiento basado en indicadores de impacto o resultado para los objetivos generales y establecerán los lineamientos de política global, sectorial y de servicios municipales; la evaluación y reconducción será responsabilidad de la Junta Ciudadana de Planeación.*
 
-Sus previsiones se referirán al conjunto de la actividad económica y social de sus territorios; servirán de base para la elaboración de los programas sectoriales y presupuestarios anuales, debiendo alinearse con el Plan Rector.
+*Sus previsiones se referirán al conjunto de la actividad económica y social de sus territorios; servirán de base para la elaboración de los programas sectoriales y presupuestarios anuales, debiendo alinearse con el Plan Rector.*
 
 ##### SECCIÓN QUINTA · DE LOS PROGRAMAS
 
@@ -967,7 +967,7 @@ Asimismo, especificarán los objetivos, prioridades y políticas que regirán el
 
 *REFORMA VIGENTE.- Se reforma el artículo 58, por ARTÍCULO TERCERO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 58. Los Programas a que se refiere esta Ley deberán elaborarse observando los principios de inclusión universal, con énfasis en los grupos vulnerables de la sociedad, con perspectiva de género y con respeto irrestricto a los derechos humanos, como ejes transversales de las políticas públicas en el Estado.*
 
-Asimismo, especificarán los objetivos, prioridades y políticas que regirán el desempeño de las actividades del sector administrativo de que se trate; contendrán también, estimaciones de recursos y determinaciones sobre instrumentos, los responsables de su ejecución y un mecanismo de seguimiento basado en indicadores de impacto o resultado para los objetivos generales y específicos.
+*Asimismo, especificarán los objetivos, prioridades y políticas que regirán el desempeño de las actividades del sector administrativo de que se trate; contendrán también, estimaciones de recursos y determinaciones sobre instrumentos, los responsables de su ejecución y un mecanismo de seguimiento basado en indicadores de impacto o resultado para los objetivos generales y específicos.*
 
 ###### Artículo 59.
 
@@ -983,7 +983,7 @@ Dichos Programas deberán ser publicados en el Periódico Oficial “Tierra y Li
 
 *REFORMA VIGENTE.- Se reforma el párrafo primero, por ARTÍCULO TERCERO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 60. Los Programas Sectoriales deberán elaborarse al inicio del ejercicio constitucional y presentarse al Congreso del Estado dentro del primer semestre, y en los subsecuentes ejercicios a más tardar el 30 de noviembre del año anterior en que deberán operar. Las modificaciones que a los mismos proponga, con toda oportunidad serán sometidos a la consideración del Congreso.*
 
-…
+*…*
 
 ###### Artículo 61.
 
@@ -1003,7 +1003,7 @@ Los Programas elaborados por las Entidades Paraestatales o Paramunicipales deber
 
 *REFORMA VIGENTE.- Se reforma el párrafo segundo, por ARTÍCULO TERCERO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 62. …*
 
-Los Programas elaborados por las Entidades Paraestatales o Paramunicipales deberán ser sometidos al conocimiento para su aprobación a sus Órganos de Gobierno, así como a la validación del titular de la Secretaría o Dependencia coordinadora del sector, en el primer caso, y al cabildo municipal en el segundo. Si la entidad Paraestatal no estuviera agrupada en un sector específico, su validación corresponderá a la Secretaría de Hacienda, a través del IMOPLAN.
+*Los Programas elaborados por las Entidades Paraestatales o Paramunicipales deberán ser sometidos al conocimiento para su aprobación a sus Órganos de Gobierno, así como a la validación del titular de la Secretaría o Dependencia coordinadora del sector, en el primer caso, y al cabildo municipal en el segundo. Si la entidad Paraestatal no estuviera agrupada en un sector específico, su validación corresponderá a la Secretaría de Hacienda, a través del IMOPLAN.*
 
 ###### Artículo 63.
 
@@ -1017,9 +1017,9 @@ En cualquiera de los casos señalados en los párrafos anteriores, tanto las est
 
 *REFORMA VIGENTE.- Se reforma el artículo 63, por ARTÍCULO TERCERO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 63. Las Secretarías, Dependencias y Entidades, a partir de lo establecido en el Plan Rector, además de desarrollar los Programas a que se refiere esta Ley, podrán expedir estrategias de desarrollo que se convertirán en proyectos multianuales enfocados a definir objetivos y actividades que detonen el Desarrollo Sostenible del Estado; estas labores, se harán con horizontes de ejecución de corto, mediano y largo plazo, mismos que serán flexibles para su formulación, y deberán ser remitidos al Sistema Estatal para su conocimiento.*
 
-Para la formulación de dichas estrategias, en caso de que su aplicación incluya a varias Secretarías, Dependencias y Entidades, será necesaria la opinión y, en su caso, validación de éstas, por lo que su ejecución será de manera interinstitucional y coordinada.
+*Para la formulación de dichas estrategias, en caso de que su aplicación incluya a varias Secretarías, Dependencias y Entidades, será necesaria la opinión y, en su caso, validación de éstas, por lo que su ejecución será de manera interinstitucional y coordinada.*
 
-Estas estrategias no tendrán el carácter de Programa y, por ende, tampoco el nivel de reglamento; sin embargo, preferentemente deberán contar con el visto bueno del IMOPLAN.
+*Estas estrategias no tendrán el carácter de Programa y, por ende, tampoco el nivel de reglamento; sin embargo, preferentemente deberán contar con el visto bueno del IMOPLAN.*
 
 ##### SECCIÓN SEXTA · DE LA EVALUACIÓN DE LOS PLANES Y PROGRAMAS
 
@@ -1049,7 +1049,7 @@ Lo establecido en el párrafo que antecede será aplicable en lo conducente en e
 
 *REFORMA VIGENTE.- Se reforma el párrafo primero, por ARTÍCULO TERCERO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 67. Una vez publicados el Plan Estatal y los programas que de él se deriven, serán obligatorios para las Secretarías, Dependencias y Entidades de la Administración Pública, en el ámbito de sus respectivas competencias.*
 
-…
+*…*
 
 ###### Artículo 68.
 
@@ -1191,27 +1191,27 @@ NOVENA. Por única ocasión, exceptuando el plazo previsto en el artículo 5 de 
 
 *REFORMA VIGENTE.- Se reforma por ARTÍCULO TERCERO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: NOVENA. El Plan Rector deberá ser elaborado en un plazo que no exceda los seis meses, contados a partir de la integración del Sistema Estatal de Planeación Democrática para el Desarrollo Sostenible en los términos dispuestos por esta Ley.*
 
-DÉCIMA. El Sistema Estatal de Planeación Democrática para el Desarrollo Sostenible deberá establecer su Plataforma de información, dentro de los tres primeros meses, contados a partir de la creación del Subsistema de Evaluación.
+*DÉCIMA. El Sistema Estatal de Planeación Democrática para el Desarrollo Sostenible deberá establecer su Plataforma de información, dentro de los tres primeros meses, contados a partir de la creación del Subsistema de Evaluación.*
 
-DÉCIMA PRIMERA. El Gobierno Estatal deberá realizar las previsiones necesarias, conforme a la suficiencia presupuestal disponible, para dotar de recursos humanos y materiales para la operación del Sistema Estatal de Planeación Democrática para el Desarrollo Sostenible, del Subsistema Estatal de Evaluación y del Instituto Morelense de Planeación, a través de una reingeniería operativa de las áreas encargadas de ejecutar actividades relacionadas con la planeación.
+*DÉCIMA PRIMERA. El Gobierno Estatal deberá realizar las previsiones necesarias, conforme a la suficiencia presupuestal disponible, para dotar de recursos humanos y materiales para la operación del Sistema Estatal de Planeación Democrática para el Desarrollo Sostenible, del Subsistema Estatal de Evaluación y del Instituto Morelense de Planeación, a través de una reingeniería operativa de las áreas encargadas de ejecutar actividades relacionadas con la planeación.*
 
-Poder Legislativo del Estado de Morelos, Sesión Ordinaria de Pleno del cuatro de julio de dos mil veinticuatro.
+*Poder Legislativo del Estado de Morelos, Sesión Ordinaria de Pleno del cuatro de julio de dos mil veinticuatro.*
 
-Diputados Integrantes de la Mesa Directiva del Congreso del Estado de Morelos. Dip. Francisco Erik Sánchez Zavala, presidente. Dip. Marguis Zoraida del Rayo Salcedo, secretaria. Dip. Alberto Sánchez Ortega, secretario. Rúbricas.
+*Diputados Integrantes de la Mesa Directiva del Congreso del Estado de Morelos. Dip. Francisco Erik Sánchez Zavala, presidente. Dip. Marguis Zoraida del Rayo Salcedo, secretaria. Dip. Alberto Sánchez Ortega, secretario. Rúbricas.*
 
-Por tanto, mando se imprima, publique, circule y se le dé el debido cumplimiento. Dado en la residencia del Poder Ejecutivo, Palacio de Gobierno, en la ciudad de Cuernavaca, capital del estado de Morelos, a los veintiséis días del mes de julio del dos mil veinticuatro.
+*Por tanto, mando se imprima, publique, circule y se le dé el debido cumplimiento. Dado en la residencia del Poder Ejecutivo, Palacio de Gobierno, en la ciudad de Cuernavaca, capital del estado de Morelos, a los veintiséis días del mes de julio del dos mil veinticuatro.*
 
-“SUFRAGIO EFECTIVO. NO REELECCIÓN”
+*“SUFRAGIO EFECTIVO. NO REELECCIÓN”*
 
-GOBERNADOR CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE MORELOS
+*GOBERNADOR CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE MORELOS*
 
-CUAUHTÉMOC BLANCO BRAVO
+*CUAUHTÉMOC BLANCO BRAVO*
 
-SECRETARIO DE GOBIERNO
+*SECRETARIO DE GOBIERNO*
 
-SAMUEL SOTELO SALGADO
+*SAMUEL SOTELO SALGADO*
 
-RÚBRICAS.
+*RÚBRICAS.*
 
 DECRETO NÚMERO CINCO POR EL QUE SE EXPIDE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA PARA EL ESTADO LIBRE Y SOBERANO DE MORELOS; Y SE REFORMAN DIVERSAS DISPOSICIONES DE DISTINTAS LEYES EN MATERIA DE REINGENIERÍA ADMINISTRATIVA
 
@@ -1233,7 +1233,7 @@ SEXTA. Para el cumplimiento de la presente Ley, la Persona Titular del Poder Eje
 
 SÉPTIMA. Las atribuciones conferidas en otros ordenamientos jurídicos o instrumentos que se refieran a la Secretaría de Obras Públicas, Secretaría de Turismo y Cultura, a la Secretaría de Desarrollo Social y a la Comisión Estatal de Seguridad Pública, se entenderán asignadas y referidas a la Secretaría de Infraestructura, a la Secretaría de Turismo, a la Secretaría de Cultura, a la Secretaría de Bienestar y a la Secretaría de Seguridad y Protección Ciudadana, respectivamente; lo que implica también la asignación correspondiente de todos los recursos humanos, materiales, organizacionales, financieros y presupuestarios, en términos de la normativa aplicable.
 
-OCTAVA. Las funciones, facultades, derechos y obligaciones establecidos a cargo de la Secretaría de Obras Públicas, de la Secretaría de Desarrollo Social, de la Secretaría de Movilidad y Transporte, y a la Comisión Estatal de Seguridad Pública en cualquier ordenamiento legal, así como en contratos, convenios o acuerdos celebrados con Secretarías, Dependencias o Entidades de la Administración Pública Estatal, Federal y de los Municipios, o con cualquier persona física o moral, continuarán a cargo de la Secretaría de Infraestructura, de la Secretaría de Bienestar, de la Secretaría de Gobierno y de la Secretaría de Seguridad y Protección Ciudadana, respectivamente, por virtud de las facultades y atribuciones conferidas a éstas mediante el presente Decreto.
+OCTAVA. Las funciones, facultades, derechos y obligaciones establecidos a cargo de la Secretaría de Obras Públicas, de la Secretaría de Desarrollo Social, de la Secretaría de Movilidad y Transporte, y a la Comisión Estatal de Seguridad Pública en cualquier ordenamiento legal, así como en contratos, convenios o acuerdos celebrados con Secretarías, Dependencias o Entidades de la Administración Pública Estatal, Federal y de los Municipios, o con cualquier persona física o moral, continuarán a cargo de la Secretaría de Infraestructura, de la Secretaría de Bienestar, de la Secretaría de Gobierno y de la Secretaría de Seguridad y Protección Ciudadana, respectivamente, por virtud de las facultades y atribuciones conferidas a éstas mediante el presente Decreto.
 
 NOVENA. Cuando alguna atribución de las Secretarías o Dependencias establecidas en la Ley Orgánica de la Administración Pública del Estado Libre y Soberano de Morelos que se abroga pase a otra dependencia, se transferirán también los recursos humanos, materiales, organizacionales, informáticos, financieros, presupuestales autorizados en el Presupuesto Anual de Egresos del Estado y demás que resulten necesarios por virtud del presente Decreto; lo cual será coordinado y supervisado por las Secretarías de Hacienda, de Administración y de la Contraloría, así como de la Jefatura de la Oficina de la Gubernatura del Estado, en el ámbito de sus atribuciones, contando para ello con un plazo no mayor a 60 días hábiles, contados a partir de la entrada en vigor del presente Decreto.
 

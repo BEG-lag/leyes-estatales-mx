@@ -803,7 +803,7 @@ En todos los casos anteriores, el responsable, a través de su Unidad de Transpa
 
 *REFORMA VIGENTE.- Derogadas las fracciones XI y XII por el artículo Único del Decreto No. 2494, publicado en el Periódico Oficial “Tierra y Libertad” No. 5589 de fecha 2018/03/21. Antes decía: XI. Cuando en función de sus atribuciones legales el uso cotidiano, resguardo y manejo sean necesarios y proporcionales para mantener la integridad, estabilidad y permanencia del Estado mexicano, o*
 
-XII. Cuando los datos personales sean parte de la información que las entidades sujetas a la regulación y supervisión financiera del sujeto obligado hayan proporcionado a éste, en cumplimiento a requerimientos de dicha información sobre sus operaciones, organización y actividades.
+*XII. Cuando los datos personales sean parte de la información que las entidades sujetas a la regulación y supervisión financiera del sujeto obligado hayan proporcionado a éste, en cumplimiento a requerimientos de dicha información sobre sus operaciones, organización y actividades.*
 
 ###### Artículo 75.
 

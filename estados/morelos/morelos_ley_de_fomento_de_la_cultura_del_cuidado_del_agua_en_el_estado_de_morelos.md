@@ -47,23 +47,23 @@ X.- USO RACIONAL DEL AGUA: Son las acciones, estrategias y hábitos encaminados 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforman las fracciones III, VI, VIII y IX, por Artículo Único del Decreto No. 452, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo \*2.- Para los efectos de esta Ley, se entiende por:*
+*REFORMA VIGENTE.- Se reforman las fracciones III, VI, VIII y IX, por Artículo Único del Decreto No. 452, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo 2.- Para los efectos de esta Ley, se entiende por:*
 
-I. y II. …
+*I. y II. …*
 
-III.- ENTIDADES PRIVADAS: Todas aquellas que formen parte del sector productivo, organismos no gubernamentales y ciudadanos organizados.
+*III.- ENTIDADES PRIVADAS: Todas aquellas que formen parte del sector productivo, organismos no gubernamentales y ciudadanos organizados.*
 
-IV. y V. …
+*IV. y V. …*
 
-VI.- TITULAR DEL EJECUTIVO: El Gobernador Constitucional del Estado de Morelos.
+*VI.- TITULAR DEL EJECUTIVO: El Gobernador Constitucional del Estado de Morelos.*
 
-VII. …
+*VII. …*
 
-VIII.- CEA: La Comisión Estatal del Agua del Estado de Morelos.
+*VIII.- CEA: La Comisión Estatal del Agua del Estado de Morelos.*
 
-IX.- RECOMENDACIÓN: Documento emitido por el Titular del Ejecutivo a través de la instancia que para tal efecto se instale, en el cual se establecerán los criterios y acciones a llevar a cabo, a fin de fomentar el uso racional y cuidado del agua en el estado.
+*IX.- RECOMENDACIÓN: Documento emitido por el Titular del Ejecutivo a través de la instancia que para tal efecto se instale, en el cual se establecerán los criterios y acciones a llevar a cabo, a fin de fomentar el uso racional y cuidado del agua en el estado.*
 
-X. …
+*X. …*
 
 *REFORMA VIGENTE.- Reformada la fracción VIII por artículo único del Decreto No. 730 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5110, de fecha 2013/08/14. Vigencia 2013/08/15. Antes decía: VIII.- CEAMA: La Comisión Estatal del Agua y Medio Ambiente del Estado de Morelos.*
 
@@ -101,9 +101,9 @@ XII.- Las demás que establezca la presente ley y demás disposiciones aplicable
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por Artículo Único del Decreto No. 452, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo \*3.- El Titular del Ejecutivo, a través de la CEA, ejercerá las siguientes atribuciones.*
+*REFORMA VIGENTE.- Reformado por Artículo Único del Decreto No. 452, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo 3.- El Titular del Ejecutivo, a través de la CEA, ejercerá las siguientes atribuciones.*
 
-I.- a la XII.- …
+*I.- a la XII.- …*
 
 *REFORMA VIGENTE.- Reformado el párrafo primero por artículo único del Decreto No. 730 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5110, de fecha 2013/08/14. Vigencia 2013/08/15. Antes decía: El Titular del Ejecutivo, a través de la CEAMA, ejercerá las siguientes atribuciones.*
 
@@ -175,27 +175,27 @@ Las personas integrantes del Consejo deberán acreditar que cuentan con los cono
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforman las fracciones I a la VIII y párrafo segundo y tercero, por Artículo Único del Decreto No. 452, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo \*9.- …*
+*REFORMA VIGENTE.- Se reforman las fracciones I a la VIII y párrafo segundo y tercero, por Artículo Único del Decreto No. 452, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo 9.- …*
 
-I.- El Titular del Ejecutivo, como Presidente;
+*I.- El Titular del Ejecutivo, como Presidente;*
 
-II.- El Titular de la CEA, como Vicepresidente;
+*II.- El Titular de la CEA, como Vicepresidente;*
 
-III.- Un Secretario Técnico;
+*III.- Un Secretario Técnico;*
 
-IV.- Un representante de Asociaciones Industriales y Comerciales;
+*IV.- Un representante de Asociaciones Industriales y Comerciales;*
 
-V.- Un representante de Organismos no Gubernamentales;
+*V.- Un representante de Organismos no Gubernamentales;*
 
-VI.- Un representante de Instituciones de educación básica, media y superior;
+*VI.- Un representante de Instituciones de educación básica, media y superior;*
 
-VII.- Un representante de Instituciones y Consejos de Investigación Científica y Tecnológica; y
+*VII.- Un representante de Instituciones y Consejos de Investigación Científica y Tecnológica; y*
 
-VIII.- Un representante de los ciudadanos.
+*VIII.- Un representante de los ciudadanos.*
 
-Los representantes a que se refieren las fracciones IV, V, VI, VII y VIII serán designadas por el Presidente del Consejo, previa emisión de convocatoria pública.
+*Los representantes a que se refieren las fracciones IV, V, VI, VII y VIII serán designadas por el Presidente del Consejo, previa emisión de convocatoria pública.*
 
-Los miembros del Consejo, deberán acreditar que cuentan con los conocimientos y estudios académicos en la materia.
+*Los miembros del Consejo, deberán acreditar que cuentan con los conocimientos y estudios académicos en la materia.*
 
 *OBSERVACIÓN GENERAL.- En el Artículo Único del Decreto No. 452, prevé únicamente la reforma de la fracción I a la VIII; sin embargo, dentro del cuerpo de dicho Decreto, se observa que también se reforma el párrafo segundo y tercero. Sin que a la fecha exista fe de erratas al respecto.*
 
@@ -235,13 +235,13 @@ X.- Las demás que determine esta Ley y otras disposiciones aplicables.
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma la fracción V, por Artículo Único del Decreto No. 452, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo \*11.- …*
+*REFORMA VIGENTE.- Se reforma la fracción V, por Artículo Único del Decreto No. 452, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo 11.- …*
 
-I.- a la IV.- …
+*I.- a la IV.- …*
 
-V.- Proponer al Titular del Ejecutivo la implementación de una semana anual del agua, en coordinación con las instituciones de educación básica, media y superior, así como las acciones y tareas que contendrá dicho programa, mismas que estarán dirigidas a concientizar entre la población la importancia del cuidado y uso racional del agua en tiempo de escasez;
+*V.- Proponer al Titular del Ejecutivo la implementación de una semana anual del agua, en coordinación con las instituciones de educación básica, media y superior, así como las acciones y tareas que contendrá dicho programa, mismas que estarán dirigidas a concientizar entre la población la importancia del cuidado y uso racional del agua en tiempo de escasez;*
 
-Vi.- a la X.- …
+*Vi.- a la X.- …*
 
 *REFORMA VIGENTE.- Reformada la fracción VIII por artículo único del Decreto No. 730 publicado en el Periódico Oficial “Tierra y Libertad”, No. 511,0 de fecha 2013/08/14. Vigencia 2013/08/15. Antes decía: VIII.- Solicitar el apoyo y asesoría técnica de la CEAMA, para diseñar, impulsar y difundir los programas y proyectos que se implementen en materia de cuidado y uso racional del agua.*
 
@@ -267,17 +267,17 @@ VII.- Las demás que establezca esta Ley y demás disposiciones de la materia.
 
 *REFORMA VIGENTE.- Se reforma el párrafo inicial y las fracciones I, IV y VI, por Artículo Único del Decreto No. 452, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo 12.- Son facultades del Secretario Técnico, además de las establecidas en el Reglamento Interno del Consejo, las siguientes:*
 
-I.- Emitir las convocatorias respectivas, para las sesiones del Consejo; previa autorización del Presidente y miembros del Consejo;
+*I.- Emitir las convocatorias respectivas, para las sesiones del Consejo; previa autorización del Presidente y miembros del Consejo;*
 
-II.- y III.- …
+*II.- y III.- …*
 
-IV.- Llevar un registro de los acuerdos que se tomen por sus integrantes y levantar las actas correspondientes;
+*IV.- Llevar un registro de los acuerdos que se tomen por sus integrantes y levantar las actas correspondientes;*
 
-V.- …
+*V.- …*
 
-VI.- Recabar las firmas en las actas correspondientes, de los integrantes del Consejo, al término de las sesiones;
+*VI.- Recabar las firmas en las actas correspondientes, de los integrantes del Consejo, al término de las sesiones;*
 
-VII.- …
+*VII.- …*
 
 *OBSERVACIÓN GENERAL.- En el Artículo Único del Decreto No. 452, prevé únicamente la reforma de las fracciones I, IV, V y VI; sin embargo, dentro del cuerpo de dicho Decreto, se observa que también se reforma el párrafo inicial, y la fracción V no sufre reforma alguna. Sin que a la fecha exista fe de erratas al respecto.*
 
@@ -293,9 +293,9 @@ A las sesiones del Consejo, podrán ser invitadas personas servidoras públicas,
 
 *REFORMA VIGENTE.- Se reforma el párrafo segundo y tercero, por Artículo Único del Decreto No. 452, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo 13.- …*
 
-En la primera sesión que se celebre, se designara por mayoría de votos de los miembros presentes, al Secretario Técnico, quien durará en su encargo tres años, pudiendo ser reelegible hasta por dos ocasiones.
+*En la primera sesión que se celebre, se designara por mayoría de votos de los miembros presentes, al Secretario Técnico, quien durará en su encargo tres años, pudiendo ser reelegible hasta por dos ocasiones.*
 
-A las sesiones del Consejo, podrán ser invitados funcionarios públicos, entre otros, cuya trayectoria profesional o actividades los vincule con los objetos del Consejo.
+*A las sesiones del Consejo, podrán ser invitados funcionarios públicos, entre otros, cuya trayectoria profesional o actividades los vincule con los objetos del Consejo.*
 
 *OBSERVACIÓN GENERAL.- En el Artículo Único del Decreto No. 452, señala la reforma de los párrafos primero y segundo; sin embargo, dentro del cuerpo de dicho Decreto, se observa que se reforman los párrafos segundo y tercero y no así el primer párrafo. Sin que a la fecha exista fe de erratas al respecto.*
 
@@ -309,7 +309,7 @@ Para que los acuerdos que se tomen dentro de las sesiones del Consejo sean váli
 
 *REFORMA VIGENTE.- Reformado por Artículo Único del Decreto No. 452, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo 14.- Todos los miembros del Consejo contarán con los mismos derechos de voz y voto. Los acuerdos del Consejo se tomarán por mayoría de votos de los miembros presentes. En caso de empate, el Presidente tendrá voto de calidad.*
 
-Para que los acuerdos que se tomen dentro de las sesiones del Consejo sean validas, deberán estar presentes la mitad más uno de los integrantes.
+*Para que los acuerdos que se tomen dentro de las sesiones del Consejo sean validas, deberán estar presentes la mitad más uno de los integrantes.*
 
 ###### Artículo 15.
 

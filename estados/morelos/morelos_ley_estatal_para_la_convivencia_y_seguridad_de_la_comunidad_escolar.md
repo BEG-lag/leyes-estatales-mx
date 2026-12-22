@@ -39,15 +39,15 @@ VI. Establecer como obligatorias para las instituciones educativas públicas y p
 
 *REFORMA VIGENTE: Se reforman las fracciones I, IV y V del artículo 1 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto No. 1870, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6343, de fecha 2024/09/04. Vigencia: 2025/01/01. Antes decía: ARTÍCULO 1.- …*
 
-I. Establecer las normas conforme a las cuales se llevarán a cabo las acciones en materia de convivencia y seguridad de la comunidad escolar;
+*I. Establecer las normas conforme a las cuales se llevarán a cabo las acciones en materia de convivencia y seguridad de la comunidad escolar;*
 
-II. a la III. …
+*II. a la III. …*
 
-IV. Fortalecer el ambiente social de la comunidad escolar con la participación de maestros, padres de familia, alumnos, vecinos y autoridades;
+*IV. Fortalecer el ambiente social de la comunidad escolar con la participación de maestros, padres de familia, alumnos, vecinos y autoridades;*
 
-V. Impulsar acciones para generar un clima de convivencia y seguridad de la comunidad escolar y su entorno, así como para fortalecer una cultura de la prevención; y
+*V. Impulsar acciones para generar un clima de convivencia y seguridad de la comunidad escolar y su entorno, así como para fortalecer una cultura de la prevención; y*
 
-VI. …
+*VI. …*
 
 ###### ARTÍCULO 2.
 
@@ -141,15 +141,15 @@ XII. El Instituto de la Mujer para el Estado de Morelos.
 
 *REFORMA VIGENTE: Se reforman las fracciones V, X y XI y se adiciona la fracción XI del artículo 5 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto No. 1870, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6343, de fecha 2024/09/04. Vigencia: 2025/01/01. Antes decía: Artículo 5.- …*
 
-I. a la IV. …
+*I. a la IV. …*
 
-V. La Secretaría de Cultura;
+*V. La Secretaría de Cultura;*
 
-VI. a la IX. …
+*VI. a la IX. …*
 
-X. El Instituto del Deporte y Cultura Física; y
+*X. El Instituto del Deporte y Cultura Física; y*
 
-XI. Los Ayuntamientos.
+*XI. Los Ayuntamientos.*
 
 ###### ARTÍCULO 6.
 
@@ -197,19 +197,19 @@ XIV. Las demás atribuciones que esta ley y otras disposiciones legales le encom
 
 *REFORMA VIGENTE: Se reforman las fracciones II, XI y XII, y se adicionan las fracciones XIII y XIV del artículo 7 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto No. 1870, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6343, de fecha 2024/09/04. Vigencia: 2025/01/01. Antes decía: ARTÍCULO 7.- …*
 
-I. …
+*I. …*
 
-II. Celebrar convenios de colaboración con organizaciones civiles debidamente registradas, para canalizara los receptores, generadores y partícipes de violencia escolar, a tratamientos de atención psicológica, médica y jurídica;
+*II. Celebrar convenios de colaboración con organizaciones civiles debidamente registradas, para canalizara los receptores, generadores y partícipes de violencia escolar, a tratamientos de atención psicológica, médica y jurídica;*
 
-III. a la VIII. …
+*III. a la VIII. …*
 
-IX. Proponer que se incluya en el Programa Estatal para la Convivencia y Seguridad de la Comunidad Escolar, protocolos de seguridad escolar, con la información de cómo se debe actuar en casos de accidente o lesión en la escuela, incendio, fuga o derrame de materiales peligrosos, amenaza de bomba, disturbio o despliegue de fuerzas de seguridad y contingencia meteorológica;
+*IX. Proponer que se incluya en el Programa Estatal para la Convivencia y Seguridad de la Comunidad Escolar, protocolos de seguridad escolar, con la información de cómo se debe actuar en casos de accidente o lesión en la escuela, incendio, fuga o derrame de materiales peligrosos, amenaza de bomba, disturbio o despliegue de fuerzas de seguridad y contingencia meteorológica;*
 
-X. …
+*X. …*
 
-XI. Establecer en su página de internet, en diversos espacios virtuales y oficiales, información dirigida a los integrantes de la comunidad escolar, sobre los efectos adversos de la violencia escolar, la manera de identificarla y prevenirla, así como las dependencias públicas donde se preste atención; y
+*XI. Establecer en su página de internet, en diversos espacios virtuales y oficiales, información dirigida a los integrantes de la comunidad escolar, sobre los efectos adversos de la violencia escolar, la manera de identificarla y prevenirla, así como las dependencias públicas donde se preste atención; y*
 
-XII. Las demás atribuciones que esta ley y otras disposiciones legales le encomienden.
+*XII. Las demás atribuciones que esta ley y otras disposiciones legales le encomienden.*
 
 ###### ARTÍCULO 8.
 
@@ -241,15 +241,15 @@ XI. Las que conforme a este ordenamiento y otras disposiciones aplicables que le
 
 *REFORMA VIGENTE: Se reforman las fracciones VII, IX y X, y se adiciona una fracción XI del artículo 8 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto No. 1870, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6343, de fecha 2024/09/04. Vigencia: 2025/01/01. Antes decía: ARTÍCULO 8.- …*
 
-I. a la VI. …
+*I. a la VI. …*
 
-VII. Aplicar los programas de prevención para el mejor cumplimiento del objeto de esta Ley, así como apoyar y asesorar a las brigadas escolares;
+*VII. Aplicar los programas de prevención para el mejor cumplimiento del objeto de esta Ley, así como apoyar y asesorar a las brigadas escolares;*
 
-VIII. …
+*VIII. …*
 
-IX. Auxiliar en las revisiones a que se refiere el artículo 35 de esta Ley; y
+*IX. Auxiliar en las revisiones a que se refiere el artículo 35 de esta Ley; y*
 
-X. Las que conforme a este ordenamiento y otras disposiciones aplicables que le correspondan.
+*X. Las que conforme a este ordenamiento y otras disposiciones aplicables que le correspondan.*
 
 ###### ARTÍCULO 9.
 
@@ -289,15 +289,15 @@ VII. Las demás que señale la presente Ley, su Reglamento y las disposiciones l
 
 *REFORMA VIGENTE: Se reforman las fracciones II, III y V, y se adiciona una fracción VII del artículo 10, por ARTÍCULO PRIMERO dispositivo del Decreto No. 1870, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6343, de fecha 2024/09/04. Vigencia: 2025/01/01. Antes decía: ARTÍCULO 10.- …*
 
-I. …
+*I. …*
 
-II. Difundir en los planteles educativos la riqueza y diversidad cultural de nuestro Estado, en el que se promueva el reconocimiento y respeto de las tradiciones, usos y costumbres de las comunidades indígenas;
+*II. Difundir en los planteles educativos la riqueza y diversidad cultural de nuestro Estado, en el que se promueva el reconocimiento y respeto de las tradiciones, usos y costumbres de las comunidades indígenas;*
 
-III. Fomentar y apoyar la enseñanza de alguna actividad artística en los planteles educativos, que presentan alta incidencia de marginación, pobreza e inseguridad;
+*III. Fomentar y apoyar la enseñanza de alguna actividad artística en los planteles educativos, que presentan alta incidencia de marginación, pobreza e inseguridad;*
 
-IV. …
+*IV. …*
 
-V. Las demás que señale la presente Ley, su Reglamento y las disposiciones legales aplicables.
+*V. Las demás que señale la presente Ley, su Reglamento y las disposiciones legales aplicables.*
 
 ###### ARTÍCULO 11.
 
@@ -319,15 +319,15 @@ VI. Las demás que señale la presente Ley, su Reglamento y las disposiciones le
 
 *REFORMA VIGENTE: Se reforman las fracciones II y V del artículo 11, por ARTÍCULO PRIMERO dispositivo del Decreto No. 1870, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6343, de fecha 2024/09/04. Vigencia: 2025/01/01. Antes decía: ARTÍCULO 11.- …*
 
-I. …
+*I. …*
 
-II. Instrumentar acciones de prevención social para la atención de la violencia escolar, dando prioridad a las zonas de alta incidencia delincuencial;
+*II. Instrumentar acciones de prevención social para la atención de la violencia escolar, dando prioridad a las zonas de alta incidencia delincuencial;*
 
-III. a la IV. …
+*III. a la IV. …*
 
-V. Cuando se esté ante un hecho que puede presumirse delictivo, se registrará el mismo a efecto de dar seguimiento a los casos de violencia escolar, desde la integración de la carpeta de investigación hasta la ejecución de sentencia, incluyendo el procedimiento respectivo para la reparación del daño, observando la mayor protección de la identidad y datos personales conforme a la legislación de la materia; y
+*V. Cuando se esté ante un hecho que puede presumirse delictivo, se registrará el mismo a efecto de dar seguimiento a los casos de violencia escolar, desde la integración de la carpeta de investigación hasta la ejecución de sentencia, incluyendo el procedimiento respectivo para la reparación del daño, observando la mayor protección de la identidad y datos personales conforme a la legislación de la materia; y*
 
-VI. …
+*VI. …*
 
 ###### ARTÍCULO 12.
 
@@ -355,9 +355,9 @@ VI. Las demás que señale la presente Ley, su Reglamento y las disposiciones le
 
 *REFORMA VIGENTE.- Reformado (SIN VIGENCIA EL PÁRRAFO INICIAL) por artículo quinto del Decreto 3450, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5628 de fecha 2018/08/30. Vigencia 2018/08/31. Antes decía: Corresponde a los Sistemas Estatal y Municipal para el Desarrollo Integral de la Familia, y a la Fiscalía General del Estado de Morelos, a través de la Procuraduría de Protección de Niñas, Niños, Adolescentes y la Familia; en el ámbito de sus respectivas competencias, las siguientes atribuciones:*
 
-I. Intervenir en casos de violencia a estudiantes cuando involucre al padre, la madre o el tutor, cualquier familiar, docente o autoridad escolar;
+*I. Intervenir en casos de violencia a estudiantes cuando involucre al padre, la madre o el tutor, cualquier familiar, docente o autoridad escolar;*
 
-II. Atender los asuntos remitidos por el Director del plantel educativo y prestar servicios de asistencia psicológica, representación jurídica y de orientación social, a los generadores, partícipes y víctimas de violencia escolar;
+*II. Atender los asuntos remitidos por el Director del plantel educativo y prestar servicios de asistencia psicológica, representación jurídica y de orientación social, a los generadores, partícipes y víctimas de violencia escolar;*
 
 *OBSERVACIÓN GENERAL.- Dentro del cuerpo del Decreto No. 3450, se modifican únicamente el párrafo inicial y las fracciones I y II, máxime cuando el artículo quinto del citado Decreto arriba mencionado no precisa de manera específica las disposiciones jurídicas a modificar. No encontrándose fe de erratas a la fecha.*
 
@@ -393,15 +393,15 @@ X. Las demás que esta ley y otras disposiciones legales le encomienden.
 
 *REFORMA VIGENTE: Se reforman las fracciones V, VI, VII y VIII, se adicionan las fracciones IX y X del artículo 14, por ARTÍCULO PRIMERO dispositivo del Decreto No. 1870, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6343, de fecha 2024/09/04. Vigencia: 2025/01/01. Antes decía: ARTÍCULO 14.- …*
 
-I. a la IV. …
+*I. a la IV. …*
 
-V. Formular y desarrollar las acciones que le competen en materia de seguridad de la comunidad escolar, coordinándose, en su caso, con las demás dependencias de la administración estatal, según sus respectivas esferas de competencia, con los municipios de la Entidad y con la sociedad en general;
+*V. Formular y desarrollar las acciones que le competen en materia de seguridad de la comunidad escolar, coordinándose, en su caso, con las demás dependencias de la administración estatal, según sus respectivas esferas de competencia, con los municipios de la Entidad y con la sociedad en general;*
 
-VI. Promover la realización de diferentes cursos de capacitación y actualización, dirigido a los integrantes de la comunidad escolar, a fin de procurar la convivencia y seguridad en cada una de las escuelas de educación básica;
+*VI. Promover la realización de diferentes cursos de capacitación y actualización, dirigido a los integrantes de la comunidad escolar, a fin de procurar la convivencia y seguridad en cada una de las escuelas de educación básica;*
 
-VII. Promover cursos de capacitación en materia de prevención del delito, dirigidos a los integrantes de la comunidad escolar; y
+*VII. Promover cursos de capacitación en materia de prevención del delito, dirigidos a los integrantes de la comunidad escolar; y*
 
-VIII. Las demás que esta ley y otras disposiciones legales le encomienden.
+*VIII. Las demás que esta ley y otras disposiciones legales le encomienden.*
 
 ###### ARTÍCULO 15.
 
@@ -423,13 +423,13 @@ VI. Las demás que esta ley y otras disposiciones legales le encomienden.
 
 *REFORMA VIGENTE: Se reforman las fracciones II y V, se adiciona la fracción VI del artículo 15, por ARTÍCULO PRIMERO dispositivo del Decreto No. 1870, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6343, de fecha 2024/09/04. Vigencia: 2025/01/01. Antes decía: ARTÍCULO 15.- …*
 
-I. …
+*I. …*
 
-II. Presentar a la Secretaría de Educación, propuestas de fomento y práctica del deporte en sus distintas modalidades, para efecto de que sean consideradas en el Programa Estatal;
+*II. Presentar a la Secretaría de Educación, propuestas de fomento y práctica del deporte en sus distintas modalidades, para efecto de que sean consideradas en el Programa Estatal;*
 
-III. a la IV. …
+*III. a la IV. …*
 
-V. Las demás que esta ley y otras disposiciones legales le encomienden.
+*V. Las demás que esta ley y otras disposiciones legales le encomienden.*
 
 ###### ARTÍCULO 16.
 
@@ -477,17 +477,17 @@ IX. Las brigadas escolares.
 
 *REFORMA VIGENTE: Se reforman las fracciones I, II, III, VII y VIII y, se adiciona la fracción IX del artículo 17, por ARTÍCULO PRIMERO dispositivo del Decreto No. 1870, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6343, de fecha 2024/09/04. Vigencia: 2025/01/01. Antes decía: ARTÍCULO 17.- …*
 
-I. En nivel básico: Los directores, supervisores, jefes de sector, y demás personal docente, administrativo y auxiliar de los planteles educativos;
+*I. En nivel básico: Los directores, supervisores, jefes de sector, y demás personal docente, administrativo y auxiliar de los planteles educativos;*
 
-II. En nivel medio superior: Los directores generales de los subsistemas, los directores de cada uno de los planteles educativos y demás personal docente, administrativo y auxiliar;
+*II. En nivel medio superior: Los directores generales de los subsistemas, los directores de cada uno de los planteles educativos y demás personal docente, administrativo y auxiliar;*
 
-III. En nivel superior: Los rectores, directivos, docentes, administrativos y personal auxiliar;
+*III. En nivel superior: Los rectores, directivos, docentes, administrativos y personal auxiliar;*
 
-IV. a la VI. …
+*IV. a la VI. …*
 
-VII. Los padres y madres de familia o tutores, a través de las asociaciones de padres de familia; y
+*VII. Los padres y madres de familia o tutores, a través de las asociaciones de padres de familia; y*
 
-VIII. Las brigadas escolares.
+*VIII. Las brigadas escolares.*
 
 ###### ARTÍCULO 18.
 
@@ -553,31 +553,31 @@ Para el desarrollo de sus facultades, las direcciones de las escuelas podrán so
 
 *REFORMA VIGENTE: Se reforman las fracciones I, II, IV, se reforman los incisos a) y b) y se adicionan los incisos i), j) y k) de la fracción V, se reforman las fracciones XI y XII, se adiciona una fracción XV y se recorre la actual fracción XV para ser XVI, así como la adición de un último párrafo, todos del artículo 18, por ARTÍCULO PRIMERO dispositivo del Decreto No. 1870, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6343, de fecha 2024/09/04. Vigencia: 2025/01/01. Antes decía: ARTÍCULO 18.- …*
 
-I. Propiciar el respeto a la dignidad y el compañerismo entre la comunidad escolar;
+*I. Propiciar el respeto a la dignidad y el compañerismo entre la comunidad escolar;*
 
-II. Promover el respeto a la propiedad pública y privada;
+*II. Promover el respeto a la propiedad pública y privada;*
 
-III. …
+*III. …*
 
-IV. Promover un curso informativo para docentes, personal administrativo y auxiliar, para la detección y atención de casos de violencia escolar; así como la responsabilidad administrativa y/o penal a la que son sujetos en caso de ser ellos las y los generadores y partícipes de violencia;
+*IV. Promover un curso informativo para docentes, personal administrativo y auxiliar, para la detección y atención de casos de violencia escolar; así como la responsabilidad administrativa y/o penal a la que son sujetos en caso de ser ellos las y los generadores y partícipes de violencia;*
 
-V. …
+*V. …*
 
-a) Sobre prevención de adicciones;
+*a) Sobre prevención de adicciones;*
 
-b) Educación sexual;
+*b) Educación sexual;*
 
-c) al h)
+*c) al h*
 
-VI. a la X. …
+*VI. a la X. …*
 
-XI. Notificar por escrito a los Sistemas para el Desarrollo Integral de la Familia o a la Secretaría de Salud, las situaciones en que la víctima del acoso o violencia escolar, requiera de atención en el aspecto psicológico, médico y jurídico;
+*XI. Notificar por escrito a los Sistemas para el Desarrollo Integral de la Familia o a la Secretaría de Salud, las situaciones en que la víctima del acoso o violencia escolar, requiera de atención en el aspecto psicológico, médico y jurídico;*
 
-XII. Aplicar las medidas disciplinarias y correctivas a las que serán sujetos los generadores de violencia escolar;
+*XII. Aplicar las medidas disciplinarias y correctivas a las que serán sujetos los generadores de violencia escolar;*
 
-XIII. a la XIV. …
+*XIII. a la XIV. …*
 
-XV. La demás que prevea esta Ley o su Reglamento.
+*XV. La demás que prevea esta Ley o su Reglamento.*
 
 *REFORMA VIGENTE.- Reformada la fracción XI por artículo noveno del Decreto No. 242, publicado en el Periódico Oficial “Tierra y Libertad” No. 5707, de fecha 2019/05/22. Vigencia: 2019/05/23.Antes decía: XI. Notificar por escrito a la Fiscalía General del Estado, a través de la Procuraduría de Niñas, Niños, Adolescentes y la Familia, a los Sistemas para el Desarrollo Integral de la Familia o a la Secretaría de Salud, las situaciones en que la víctima del acoso o violencia escolar, requiera de atención en el aspecto psicológico, médico y jurídico*
 
@@ -639,27 +639,27 @@ XIV. Las demás disposiciones establecidas en la Ley General de Educación y la 
 
 *REFORMA VIGENTE: Se reforma el primer párrafo, las fracciones III, IV, V, VI, VII, VIII y XIII del artículo 20, por ARTÍCULO PRIMERO dispositivo del Decreto No. 1870, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6343, de fecha 2024/09/04. Vigencia: 2025/01/01. Antes decía: ARTÍCULO 20.- Los padres y madres de familia o tutores, a través de las asociaciones de padres de familia y atendiendo al nivel educativo que corresponda, coadyuvarán con la autoridad educativa y escolar en materia de convivencia y seguridad de la comunidad escolar, con las siguientes acciones:*
 
-I. a la II. …
+*I. a la II. …*
 
-III. Crear en el ámbito familiar, un ambiente de respeto y disciplina, que eduque con valores a las y los niños y jóvenes morelenses, a fin de fomentar la cultura para la paz;
+*III. Crear en el ámbito familiar, un ambiente de respeto y disciplina, que eduque con valores a las y los niños y jóvenes morelenses, a fin de fomentar la cultura para la paz;*
 
-IV. Garantizar un ambiente libre de violencia, sin maltrato físico, emocional o psicológico, a través de una sana convivencia;
+*IV. Garantizar un ambiente libre de violencia, sin maltrato físico, emocional o psicológico, a través de una sana convivencia;*
 
-V. Detectar comportamientos o señales de los que sus hijos o pupilos, son víctimas de violencia escolar, dando parte a la autoridad competente, para que se realicen los trámites respectivos para la atención integral del caso;
+*V. Detectar comportamientos o señales de los que sus hijos o pupilos, son víctimas de violencia escolar, dando parte a la autoridad competente, para que se realicen los trámites respectivos para la atención integral del caso;*
 
-VI. Cuando sus hijos o pupilos sean generadores de violencia, solicitará al director de la escuela la atención respectiva, a efecto de remitirlo a la instancia competente para que reciba la atención psicológica adecuada;
+*VI. Cuando sus hijos o pupilos sean generadores de violencia, solicitará al director de la escuela la atención respectiva, a efecto de remitirlo a la instancia competente para que reciba la atención psicológica adecuada;*
 
-VII. Enseñar a sus hijos o pupilos actitudes de solución de conflictos de manera pacífica, tanto al interior como al exterior del plantel educativo, promoviendo el respeto por todos los integrantes de la comunidad escolar;
+*VII. Enseñar a sus hijos o pupilos actitudes de solución de conflictos de manera pacífica, tanto al interior como al exterior del plantel educativo, promoviendo el respeto por todos los integrantes de la comunidad escolar;*
 
-VIII. Observar que los directivos, docentes, administrativos y de apoyo, adopten medidas de disciplina y organización que no estén basadas en el miedo, las amenazas, las humillaciones, el acoso o la fuerza física;
+*VIII. Observar que los directivos, docentes, administrativos y de apoyo, adopten medidas de disciplina y organización que no estén basadas en el miedo, las amenazas, las humillaciones, el acoso o la fuerza física;*
 
-IX. a la XI. …
+*IX. a la XI. …*
 
-XII. Reportar supletoriamente ante la autoridad inmediata superior y ante la Secretaría, los actos de violencia de cualquier integrantes de la comunidad escolar, cuando a su juicio, los directivos de la institución educativa sean omisos en atender la denuncia;
+*XII. Reportar supletoriamente ante la autoridad inmediata superior y ante la Secretaría, los actos de violencia de cualquier integrantes de la comunidad escolar, cuando a su juicio, los directivos de la institución educativa sean omisos en atender la denuncia;*
 
-XIII. a la XIV. …
+*XIII. a la XIV. …*
 
-…
+*…*
 
 #### CAPÍTULO IV · DE LAS BRIGADAS ESCOLARES
 
@@ -683,11 +683,11 @@ VI. Una persona representante de las y los estudiantes, en el caso de educación
 
 *REFORMA VIGENTE: Se reforman las fracciones IV y V; así como se adiciona la fracción VI al artículo 21, por ARTÍCULO PRIMERO dispositivo del Decreto No. 1870, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6343, de fecha 2024/09/04. Vigencia: 2025/01/01. Antes decía: ARTÍCULO 21.-…*
 
-I. a la III. …
+*I. a la III. …*
 
-IV. Un docente de la escuela que será elegido por las y los docentes del plantel educativo; y
+*IV. Un docente de la escuela que será elegido por las y los docentes del plantel educativo; y*
 
-V. Un representante de la asociación de padres de familia de la escuela.
+*V. Un representante de la asociación de padres de familia de la escuela.*
 
 ###### ARTÍCULO 22.
 
@@ -749,21 +749,21 @@ XVII. Las demás que conforme a esta Ley y sus reglamentos le correspondan.
 
 *REFORMA VIGENTE: Se reforman las fracciones I, VII, XIII y XIV; así como se adiciona una fracción al artículo 26, por ARTÍCULO PRIMERO dispositivo del Decreto No. 1870, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6343, de fecha 2024/09/04. Vigencia: 2025/01/01. Antes decía: ARTÍCULO 26.- …*
 
-I. Diseñar y proponer al Consejo Escolar, las medidas preventivas que propicien un entorno escolar sano y confiable para la educación; dichas propuestas serán remitidas a la Secretaría de Educación, para que sean consideradas en el Programa Estatal;
+*I. Diseñar y proponer al Consejo Escolar, las medidas preventivas que propicien un entorno escolar sano y confiable para la educación; dichas propuestas serán remitidas a la Secretaría de Educación, para que sean consideradas en el Programa Estatal;*
 
-II. a la VI. …
+*II. a la VI. …*
 
-VII. Canalizara las instituciones de los sectores público, privado o social, a través del director del plantel educativo a los estudiantes que requieran algún tratamiento específico;
+*VII. Canalizara las instituciones de los sectores público, privado o social, a través del director del plantel educativo a los estudiantes que requieran algún tratamiento específico;*
 
-VIII. a la XI. …
+*VIII. a la XI. …*
 
-XII. Extender reconocimientos a los miembros de la comunidad escolar que se distingan por su valor cívico y participación social en bien de las labores preventivas de seguridad de la comunidad escolar, así como a sus propios miembros;
+*XII. Extender reconocimientos a los miembros de la comunidad escolar que se distingan por su valor cívico y participación social en bien de las labores preventivas de seguridad de la comunidad escolar, así como a sus propios miembros;*
 
-XIII. Gestionar ante la autoridad municipal respectiva, en coordinación con el director de la escuela y con la asociación de padres de familia de cada plantel, la instalación de alumbrado y vigilancia de elementos de seguridad pública, en el perímetro del plantel;
+*XIII. Gestionar ante la autoridad municipal respectiva, en coordinación con el director de la escuela y con la asociación de padres de familia de cada plantel, la instalación de alumbrado y vigilancia de elementos de seguridad pública, en el perímetro del plantel;*
 
-XIV. a la XV. …
+*XIV. a la XV. …*
 
-XVI. Las demás que conforme a esta Ley y sus reglamentos le correspondan.
+*XVI. Las demás que conforme a esta Ley y sus reglamentos le correspondan.*
 
 ###### ARTÍCULO 27.
 
@@ -783,11 +783,11 @@ V.- La conformación de las brigadas deberá realizarse dentro de los 30 días h
 
 *REFORMA VIGENTE: Se reforma la fracción II del artículo 27, por ARTÍCULO PRIMERO dispositivo del Decreto No. 1870, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6343, de fecha 2024/09/04. Vigencia: 2025/01/01. Antes decía: ARTÍCULO 27.- …*
 
-I. …
+*I. …*
 
-II.- Los miembros de la brigada podrán ser sustituidos, debiéndose comunicar por el director del plantel o la autoridad educativa que corresponda, dentro de los diez días hábiles siguientes a partir de que ocurra;
+*II.- Los miembros de la brigada podrán ser sustituidos, debiéndose comunicar por el director del plantel o la autoridad educativa que corresponda, dentro de los diez días hábiles siguientes a partir de que ocurra;*
 
-III. a la V. …
+*III. a la V. …*
 
 ###### ARTÍCULO 28.
 
@@ -851,27 +851,27 @@ e) La agresión sea cometida por algún integrante de la comunidad educativa con
 
 *REFORMA VIGENTE: Se reforman las fracciones I, III, IV, V, VI y VII, se adiciona una fracción VIII y se reforman los incisos a), b), c), d) y e) del último párrafo, todos del artículo 30, por ARTÍCULO PRIMERO dispositivo del Decreto No. 1870, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6343, de fecha 2024/09/04. Vigencia: 2025/01/01. Antes decía: ARTÍCULO 30.-*
 
-I. Físico: Cuando hay una agresión o daño físico a un estudiante, o a su propiedad;
+*I. Físico: Cuando hay una agresión o daño físico a un estudiante, o a su propiedad;*
 
-II. …
+*II. …*
 
-III. Escrito: Cuando a través de un mensaje, grafiti o imagen se cause alguna afectación;
+*III. Escrito: Cuando a través de un mensaje, grafiti o imagen se cause alguna afectación;*
 
-IV. Psicológico: Cuando existe persecución, sometimiento, tiranía, intimidación, hostigamiento, chantaje, manipulación o amenaza contra un estudiante, incluidas las gesticulaciones y obscenidades mediante señas, miradas o expresiones corporales que lastimen su dignidad y autoestima;
+*IV. Psicológico: Cuando existe persecución, sometimiento, tiranía, intimidación, hostigamiento, chantaje, manipulación o amenaza contra un estudiante, incluidas las gesticulaciones y obscenidades mediante señas, miradas o expresiones corporales que lastimen su dignidad y autoestima;*
 
-V. Cibernético: El que se realiza mediante el uso de cualquier medio electrónico como internet, páginas web, redes sociales, blogs, correos electrónicos, mensajes, imágenes o videos por teléfono celular, computadoras, videograbaciones u otras tecnologías digitales;
+*V. Cibernético: El que se realiza mediante el uso de cualquier medio electrónico como internet, páginas web, redes sociales, blogs, correos electrónicos, mensajes, imágenes o videos por teléfono celular, computadoras, videograbaciones u otras tecnologías digitales;*
 
-VI. Sexual: Toda aquella discriminación y violencia contra otro alumno relacionada con su sexualidad, así como el envío de mensajes, imágenes o videos con contenidos eróticos o pornográficos por medio de tecnologías digitales que denoten obscenidad, tocamientos, hostigamiento, acoso o abuso de orden sexual, y
+*VI. Sexual: Toda aquella discriminación y violencia contra otro alumno relacionada con su sexualidad, así como el envío de mensajes, imágenes o videos con contenidos eróticos o pornográficos por medio de tecnologías digitales que denoten obscenidad, tocamientos, hostigamiento, acoso o abuso de orden sexual, y*
 
-VII. Exclusión social: Cuando el estudiante víctima es notoriamente excluido y aislado, o amenazado con serlo, de la convivencia escolar por razones de discriminación de cualquier tipo.
+*VII. Exclusión social: Cuando el estudiante víctima es notoriamente excluido y aislado, o amenazado con serlo, de la convivencia escolar por razones de discriminación de cualquier tipo.*
 
-Para que exista violencia escolar se requiere que se presente alguna de las siguientes condiciones:
+*Para que exista violencia escolar se requiere que se presente alguna de las siguientes condiciones:*
 
-a) Se trate de una acción agresiva e intencional;
+*a) Se trate de una acción agresiva e intencional;*
 
-b) Se produzca la agresión dada por un mismo victimario aunque se trate de distintas víctimas; para el caso del acoso previsto en las fracciones IV y V del artículo que antecede, así como cuando se trate del maltrato físico manifestado mediante golpes o lesiones, bastará con que se presenten una sola vez para que se tenga como presumible el acoso; y
+*b) Se produzca la agresión dada por un mismo victimario aunque se trate de distintas víctimas; para el caso del acoso previsto en las fracciones IV y V del artículo que antecede, así como cuando se trate del maltrato físico manifestado mediante golpes o lesiones, bastará con que se presenten una sola vez para que se tenga como presumible el acoso; y*
 
-c) Provoque en la víctima daño emocional o físico.
+*c) Provoque en la víctima daño emocional o físico.*
 
 ###### ARTÍCULO 31.
 
@@ -955,15 +955,15 @@ IX. Desarrollar conocimientos, capacidades, aptitudes, mediante acciones y estra
 
 *REFORMA VIGENTE: Se reforma el primer párrafo, así como se reforman las fracciones III, IV y VII y, se adicionan las fracciones VIII y IX del artículo 39, por ARTÍCULO PRIMERO dispositivo del Decreto No. 1870, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6343, de fecha 2024/09/04. Vigencia: 2025/01/01. Antes decía: ARTÍCULO 39.- Los objetivos del Programa Estatal para la Convivencia y Seguridad de la Comunidad Escolar, serán:*
 
-I. a la II. …
+*I. a la II. …*
 
-III. Detectar la incidencia delictiva que se dé en los diferentes planteles y su entorno, e identificar a los responsables de estos hechos o delitos, para implementar el seguimiento, tratamiento y las medidas que se llevarán a cabo, con la finalidad de brindar seguridad a la comunidad escolar en general;
+*III. Detectar la incidencia delictiva que se dé en los diferentes planteles y su entorno, e identificar a los responsables de estos hechos o delitos, para implementar el seguimiento, tratamiento y las medidas que se llevarán a cabo, con la finalidad de brindar seguridad a la comunidad escolar en general;*
 
-IV. Analizar las diferentes situaciones que se pudiesen dar en cada escuela, para que basadas en éstas se planteen mecanismos y estrategias que reduzcan el riesgo de peligro y garanticen la seguridad de la comunidad escolar;
+*IV. Analizar las diferentes situaciones que se pudiesen dar en cada escuela, para que basadas en éstas se planteen mecanismos y estrategias que reduzcan el riesgo de peligro y garanticen la seguridad de la comunidad escolar;*
 
-V. a la VI. …
+*V. a la VI. …*
 
-VII. Involucrar al personal docente y administrativo de las escuelas, padres de familia, alumnos y vecinos de los planteles, para ejercitar y operar las acciones conducentes a fin de lograr un verdadero ambiente de convivencia y seguridad de la comunidad escolar.
+*VII. Involucrar al personal docente y administrativo de las escuelas, padres de familia, alumnos y vecinos de los planteles, para ejercitar y operar las acciones conducentes a fin de lograr un verdadero ambiente de convivencia y seguridad de la comunidad escolar.*
 
 #### CAPÍTULO III · CONSEJO ESTATAL DE PARTICIPACIÓN SOCIAL EN LA EDUCACIÓN
 

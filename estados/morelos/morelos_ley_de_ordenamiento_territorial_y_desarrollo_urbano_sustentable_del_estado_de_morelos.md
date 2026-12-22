@@ -149,9 +149,9 @@ LV. Ecozona: Instrumento de regulación y fomento urbano ambiental, aplicable en
 
 *REFORMA VIGENTE.- Reformadas las fracciones XLIX y LIV, corrigiéndose además la numeración de la fracción L que se encuentra incorrectamente identificada como “XLX”, por artículo segundo del Decreto No. 125, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5350, de fecha 2015/12/08. Vigencia 2015/12/09. Antes decían: XLIX. Zonificación primaria: Determinación de las áreas que integran un centro de población tales como las áreas urbanizadas, urbanizables y de conservación y preservación ecológica, conforme lo establezcan los programas de desarrollo urbano sustentable, y*
 
-XLX. Zonificación Secundaria: Determinación de las áreas que contendrán los diversos usos y destinos del suelo, tanto en las zonas urbanizadas como en las urbanizables.
+*XLX. Zonificación Secundaria: Determinación de las áreas que contendrán los diversos usos y destinos del suelo, tanto en las zonas urbanizadas como en las urbanizables.*
 
-LIV. Secretaría de obras: Secretaría de Obras Públicas del Gobierno del Estado.
+*LIV. Secretaría de obras: Secretaría de Obras Públicas del Gobierno del Estado.*
 
 *REFORMA VIGENTE.- Adicionada la fracción LV, por artículo segundo del Decreto No. 125, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5350, de fecha 2015/12/08. Vigencia 2015/12/09.*
 
@@ -201,7 +201,7 @@ IV. Las Comisiones de Conurbación Intermunicipales, conforme a las atribuciones
 
 *REFORMA VIGENTE.- Reformados los incisos c) y d) y adicionado el inciso i) a la fracción I por Decreto No. 938 publicado en el Periódico Oficial “Tierra y Libertad” No. 5136 de fecha 2013/10/30. Vigencia 2013/10/31. Antes decía: a) Secretaría de Desarrollo Urbano y Obras Públicas;*
 
-b) Subsecretaría de Desarrollo Urbano y Vivienda y Directores Generales adscritos;
+*b) Subsecretaría de Desarrollo Urbano y Vivienda y Directores Generales adscritos;*
 
 ###### Artículo 6.
 
@@ -237,9 +237,9 @@ XIII. Promover, aplicar y hacer cumplir la presente Ley y demás disposiciones a
 
 *REFORMA VIGENTE.- Reformado el párrafo inicial y las fracciones II y XII, por artículo segundo del Decreto No. 125, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5350, de fecha 2015/12/08. Vigencia 2015/12/09. Antes decían: El titular del Poder Ejecutivo, tendrá las facultades siguientes:*
 
-II. Aprobar y administrar el Programa Estatal de Ordenamiento Territorial y Desarrollo Urbano Sustentable y demás de su competencia, así como evaluar y vigilar su cumplimiento;
+*II. Aprobar y administrar el Programa Estatal de Ordenamiento Territorial y Desarrollo Urbano Sustentable y demás de su competencia, así como evaluar y vigilar su cumplimiento;*
 
-XII. Acordar la validación jurídica de los programas de desarrollo urbano sustentable de su competencia y los de competencia municipal, conforme a las disposiciones jurídicas de esta Ley y demás normas aplicables;
+*XII. Acordar la validación jurídica de los programas de desarrollo urbano sustentable de su competencia y los de competencia municipal, conforme a las disposiciones jurídicas de esta Ley y demás normas aplicables;*
 
 *REFORMA VIGENTE.- Reformada la fracción V por Decreto No. 938 publicado en el Periódico Oficial “Tierra y Libertad” No. 5136 de fecha 2013/10/30. Vigencia 2013/10/31. Antes decía: V. Participar en la planeación y regulación de las conurbaciones, en los términos de esta Ley;*
 
@@ -285,7 +285,7 @@ XVII. Las demás atribuciones que le señalen esta Ley y otras normas jurídicas
 
 *REFORMA VIGENTE.- Reformados el párrafo primero y la fracción III por Decreto No. 938 publicado en el Periódico Oficial “Tierra y Libertad” No. 5136 de fecha 2013/10/30. Vigencia 2013/10/31. Antes decían: Son facultades de la Secretaría:*
 
-III. Participar, en forma coordinada con la Federación y las Entidades Federativas involucradas, en la formulación de los programas de ordenación de zonas conurbadas interestatales;
+*III. Participar, en forma coordinada con la Federación y las Entidades Federativas involucradas, en la formulación de los programas de ordenación de zonas conurbadas interestatales;*
 
 *REFORMA VIGENTE.- Reformada la fracción XIII por artículo ÚNICO del Decreto No. 1493, publicado en el Periódico Oficial “Tierra y Libertad” No. 5207 de fecha 2014/07/23. Vigencia 2014/07/24. Antes decía: XIII. Integrar e instalar el Consejo Estatal de Desarrollo Urbano, como órgano asesor auxiliar de los sectores público, social y privado;*
 
@@ -341,25 +341,25 @@ Los municipios ejercerán sus atribuciones en materia de desarrollo urbano a tra
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforman las fracciones XVIII y XIX, se adicionan las fracciones XX y XXI, recorriéndose en su orden las subsecuentes, por ARTÍCULO ÚNICO del Decreto No. 1135, publicado en el Periódico Oficial “Tierra y Libertad”, número 6554, de fecha 2026/04/29. Vigencia: 2026/04/30. Antes decía: Artículo \*8. …*
+*REFORMA VIGENTE.- Se reforman las fracciones XVIII y XIX, se adicionan las fracciones XX y XXI, recorriéndose en su orden las subsecuentes, por ARTÍCULO ÚNICO del Decreto No. 1135, publicado en el Periódico Oficial “Tierra y Libertad”, número 6554, de fecha 2026/04/29. Vigencia: 2026/04/30. Antes decía: Artículo 8. …*
 
-I. a la XVII. …
+*I. a la XVII. …*
 
-XVIII. Contratar las asesorías, consultorías y estudios que se requieran en materia de planeación urbana y metropolitana considerando para tal efecto, las disposiciones legales y reglamentarias para la contratación.
+*XVIII. Contratar las asesorías, consultorías y estudios que se requieran en materia de planeación urbana y metropolitana considerando para tal efecto, las disposiciones legales y reglamentarias para la contratación.*
 
-XIX. Informar y difundir permanentemente sobre la aplicación de los programas de desarrollo urbano sustentable, y
+*XIX. Informar y difundir permanentemente sobre la aplicación de los programas de desarrollo urbano sustentable, y*
 
-XX. Las demás que les señale esta Ley y otras disposiciones jurídicas aplicables.
+*XX. Las demás que les señale esta Ley y otras disposiciones jurídicas aplicables.*
 
 *REFORMA VIGENTE.- Reformadas las fracciones II, VI, X y XVIII; y derogada la fracción XVII por Decreto No. 938 publicado en el Periódico Oficial “Tierra y Libertad” No. 5136 de fecha 2013/10/30. Vigencia 2013/10/31. Antes decían: II. Participar en la formulación del Programa Estatal de Ordenamiento Territorial y Desarrollo Urbano Sustentable, así como en los programas de ordenación de las zonas conurbadas intermunicipales y regionales que impacten su territorio, en los términos de la presente Ley;*
 
-VI. Participar en la planeación y regulación de las conurbaciones, en los términos de esta Ley;
+*VI. Participar en la planeación y regulación de las conurbaciones, en los términos de esta Ley;*
 
-X. Convenir con los sectores social y privado la realización de acciones e inversiones concertadas para el desarrollo regional y urbano;
+*X. Convenir con los sectores social y privado la realización de acciones e inversiones concertadas para el desarrollo regional y urbano;*
 
-XVII. Delegar al Ejecutivo del Estado, las funciones en materia de planeación y administración urbana, otorgándole a la autoridad estatal un porcentaje del 12%, por concepto del pago de derechos causados por las autorizaciones o licencias emitidas; esto cuando el municipio solicite la intervención de la Secretaría y/o no ejerza sus funciones por causa de fuerza mayor o falta de capacidad administrativa.
+*XVII. Delegar al Ejecutivo del Estado, las funciones en materia de planeación y administración urbana, otorgándole a la autoridad estatal un porcentaje del 12%, por concepto del pago de derechos causados por las autorizaciones o licencias emitidas; esto cuando el municipio solicite la intervención de la Secretaría y/o no ejerza sus funciones por causa de fuerza mayor o falta de capacidad administrativa.*
 
-XVIII. Contratar las asesorías, consultorías y estudios que se requieran en materia de planeación urbana, considerando para tal efecto las disposiciones legales y reglamentarias para la contratación.
+*XVIII. Contratar las asesorías, consultorías y estudios que se requieran en materia de planeación urbana, considerando para tal efecto las disposiciones legales y reglamentarias para la contratación.*
 
 ###### Artículo 9.
 
@@ -433,17 +433,17 @@ Los cargos del Consejo Estatal son honoríficos y por cada representante propiet
 
 *REFORMA VIGENTE CON EXCEPCIÓN (derivado de la reforma mediante ejemplar No. 6106).- Reformados el último párrafo y las fracciones II, III, IV y V; y adiciona las fracciones VI, VII, VIII y IX por Decreto No. 938 publicado en el Periódico Oficial “Tierra y Libertad” No. 5136 de fecha 2013/10/30. Vigencia 2013/10/31. Antes decían: II. El Secretario de Desarrollo Urbano y Obras Públicas del Gobierno del Estado;*
 
-III. Un Secretario Técnico. Que será el Subsecretario de Desarrollo Urbano y Vivienda;
+*III. Un Secretario Técnico. Que será el Subsecretario de Desarrollo Urbano y Vivienda;*
 
-IV. Vocales. Un representante de los siguientes sectores públicos y de la sociedad civil organizada: dependencias y organismos, federales, estatales y municipales, relacionadas con el desarrollo urbano sustentable; asociaciones y cámaras de comercio y de la industria; colegios y asociaciones de profesionistas; asociaciones civiles y sociales; instituciones académicas y de investigación; y organismos no gubernamentales; y
+*IV. Vocales. Un representante de los siguientes sectores públicos y de la sociedad civil organizada: dependencias y organismos, federales, estatales y municipales, relacionadas con el desarrollo urbano sustentable; asociaciones y cámaras de comercio y de la industria; colegios y asociaciones de profesionistas; asociaciones civiles y sociales; instituciones académicas y de investigación; y organismos no gubernamentales; y*
 
-V. Los representantes municipales, cuando se traten asuntos de su competencia.
+*V. Los representantes municipales, cuando se traten asuntos de su competencia.*
 
-Los cargos del Consejo Estatal son honoríficos y por cada representante propietario se designará un suplente, que los sustituirá en sus faltas temporales. El Secretario de Desarrollo Urbano y Obras Públicas suplirá en sus funciones al Presidente del Consejo Estatal.
+*Los cargos del Consejo Estatal son honoríficos y por cada representante propietario se designará un suplente, que los sustituirá en sus faltas temporales. El Secretario de Desarrollo Urbano y Obras Públicas suplirá en sus funciones al Presidente del Consejo Estatal.*
 
 *REFORMA VIGENTE.- Reformado el párrafo primero y la la fracción IX por artículo ÚNICO del Decreto No. 1493, publicado en el Periódico Oficial “Tierra y Libertad” No. 5207 de fecha 2014/07/23. Vigencia 2014/07/24. Antes decían: El Consejo Estatal, se integrará de la manera siguiente:*
 
-IX. Los representantes municipales, cuando se traten asuntos de su competencia.
+*IX. Los representantes municipales, cuando se traten asuntos de su competencia.*
 
 *OBSERVACIÓN GENERAL.- El artículo ÚNICO del Decreto No. 1493 arriba señalado, establece que se reforma la fracción IX del presente artículo; sin embargo dentro del cuerpo del mismo también reforman el párrafo primero. No encontrándose fe de erratas a la fecha.*
 
@@ -491,7 +491,7 @@ La organización y funcionamiento del Consejo Estatal de Ordenamiento Territoria
 
 *REFORMA VIGENTE.- Reformado por artículo ÚNICO del Decreto No. 1493, publicado en el Periódico Oficial “Tierra y Libertad” No. 5207 de fecha 2014/07/23. Vigencia 2014/07/24. Antes decía: El Consejo Estatal contará con asesoría y apoyo permanente, para la atención de los asuntos de su competencia, de un grupo de trabajo que constituirá la Subcomisión Técnica. Asimismo el Consejo Estatal contará con una Subcomisión de Vigilancia de la Reserva Territorial Declarativa, misma que intervendrá en la coordinación de acciones que los Gobiernos Federal, Estatal y Municipal, así como los propietarios o poseedores de la tierra, pudieran realizar como parte de sus atribuciones, previniendo y evitando su ocupación irregular; también aportará los elementos técnicos, jurídicos y prácticos para el cumplimiento de sus objetivos.*
 
-La organización y funcionamiento del Consejo Estatal y de las Subcomisiones Técnica y de Vigilancia de la Reserva Territorial Declarativa, se establecerán en el Reglamento Interno del Consejo Estatal.
+*La organización y funcionamiento del Consejo Estatal y de las Subcomisiones Técnica y de Vigilancia de la Reserva Territorial Declarativa, se establecerán en el Reglamento Interno del Consejo Estatal.*
 
 ###### Artículo 17.
 
@@ -775,21 +775,21 @@ II. La modificación procederá en los casos y conforme al procedimiento que par
 
 *REFORMA VIGENTE.- Reformado por artículo tercero del Decreto No. 1805 publicado en el Periódico Oficial “Tierra y Libertad” No. 5482 de fecha 2017/03/16. Vigencia 2017/03/17. Antes decía: La formulación o modificación de programas de desarrollo urbano sustentable se llevarán a cabo bajo las consideraciones siguientes:*
 
-I. La formulación de un programa de desarrollo urbano sustentable procederá en los siguientes casos:
+*I. La formulación de un programa de desarrollo urbano sustentable procederá en los siguientes casos:*
 
-1\. Cuando se trate de la fundación de un centro de población, conforme a lo dispuesto en el artículo 59 de esta Ley;
+*1\. Cuando se trate de la fundación de un centro de población, conforme a lo dispuesto en el artículo 59 de esta Ley;*
 
-2\. Cuando se haya dispuesto la cancelación de un programa vigente, siempre que se justifique con alguno de los supuestos establecidos en el artículo anterior, y
+*2\. Cuando se haya dispuesto la cancelación de un programa vigente, siempre que se justifique con alguno de los supuestos establecidos en el artículo anterior, y*
 
-3\. Cuando se trate de un programa de desarrollo urbano sustentable inexistente, de los niveles de planeación contemplados en las fracciones II, III, IV y V del artículo 32 de esta Ley, y
+*3\. Cuando se trate de un programa de desarrollo urbano sustentable inexistente, de los niveles de planeación contemplados en las fracciones II, III, IV y V del artículo 32 de esta Ley, y*
 
-II. La modificación de programas de desarrollo urbano sustentable procederá cuando no cambie la delimitación entre las áreas urbanizables y las no urbanizables y no se altere el límite del centro de población.
+*II. La modificación de programas de desarrollo urbano sustentable procederá cuando no cambie la delimitación entre las áreas urbanizables y las no urbanizables y no se altere el límite del centro de población.*
 
-Para aquellos casos en los que la modificación de un programa se derive del interés por incrementar áreas aptas para el desarrollo urbano sustentable, éstas serán viables siempre que se haya ocupado el 50% del área apta para el desarrollo urbano sustentable de la misma densidad, considerada en el programa vigente; el cumplimiento de esta disposición se llevará a cabo mediante el procedimiento que para tal efecto se detalle en el reglamento de ordenamiento territorial.
+*Para aquellos casos en los que la modificación de un programa se derive del interés por incrementar áreas aptas para el desarrollo urbano sustentable, éstas serán viables siempre que se haya ocupado el 50% del área apta para el desarrollo urbano sustentable de la misma densidad, considerada en el programa vigente; el cumplimiento de esta disposición se llevará a cabo mediante el procedimiento que para tal efecto se detalle en el reglamento de ordenamiento territorial.*
 
-La modificación de densidades únicamente procederá siempre que éstas se desplacen un máximo de dos rangos de densidad, en los casos que sea aplicable.
+*La modificación de densidades únicamente procederá siempre que éstas se desplacen un máximo de dos rangos de densidad, en los casos que sea aplicable.*
 
-El procedimiento mediante el cual se realizarán las modificaciones y las normas aplicables se detallarán en el reglamento de ordenamiento territorial.
+*El procedimiento mediante el cual se realizarán las modificaciones y las normas aplicables se detallarán en el reglamento de ordenamiento territorial.*
 
 ###### Artículo 41.
 
@@ -1825,7 +1825,7 @@ Tratándose de fraccionamientos por etapas estos deberán cubrir todos y cada un
 
 *REFORMA VIGENTE.- Reformadas las fracciones IV y V y adicionada la fracción VI por artículo tercero del Decreto No.697 publicado en el Periódico Oficial “Tierra y Libertad” No. 5853, de fecha 2020/08/12. Vigencia: 2020/08/12. Antes decía: IV. Ceder al Municipio en que esté ubicado el fraccionamiento, y en forma gratuita, las superficies que, conforme a la autorización respectiva, estén destinadas a los servicios públicos y equipamiento, otorgando la escritura correspondiente, y*
 
-V. Donar, protocolizar y escriturar ante Notario Público, a favor del Estado o el Municipio según corresponda, una superficie del 10% del predio, calculada sobre el área vendible del mismo.
+*V. Donar, protocolizar y escriturar ante Notario Público, a favor del Estado o el Municipio según corresponda, una superficie del 10% del predio, calculada sobre el área vendible del mismo.*
 
 ###### Artículo 166.
 
@@ -1997,21 +1997,21 @@ VII.- Las demás que señale la Ley.
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformada la fracción III, por Decreto No. 1088, publicado en el Periódico Oficial “Tierra y Libertad”, número 6558, de fecha 2026/05/13. Vigencia: 2026/05/14. Antes decía: ARTÍCULO \*184 BIS.- …*
+*REFORMA VIGENTE.- Reformada la fracción III, por Decreto No. 1088, publicado en el Periódico Oficial “Tierra y Libertad”, número 6558, de fecha 2026/05/13. Vigencia: 2026/05/14. Antes decía: ARTÍCULO 184 BIS.- …*
 
-I.- y II.- …
+*I.- y II.- …*
 
-III.- Deberán cumplir los requerimientos de cajones de estacionamiento de acuerdo a los ordenamientos legales aplicables, mismos que deberán ser proporcionados de forma gratuita para los clientes o consumidores que así lo demuestren, por dos horas, sin fijar para ello cuotas mínimas o máximas de compra. El incumplimiento de esta disposición será considerado infracción administrativa sancionada por el Bando de Policía y Buen Gobierno, cuyo monto se fijará en las Leyes de Ingresos de los Municipios. Los propietarios o poseedores de los estacionamientos de los fraccionamientos y condominios comerciales y de servicios que se dediquen a cualquier giro y/o actividad podrán cobrar una contraprestación económica transcurridas las dos horas de gratuidad a quienes estacionen sus vehículos en los espacios respectivos y no demuestren ser clientes o consumidores, así mismo, no se cobrará ninguna cuota por boleto perdido, bastará con acreditar la propiedad del vehículo. Estas obligaciones incluyen al beneficiario de la concesión o derechos de explotación del estacionamiento de los fraccionamientos y condominios comerciales y de servicios.
+*III.- Deberán cumplir los requerimientos de cajones de estacionamiento de acuerdo a los ordenamientos legales aplicables, mismos que deberán ser proporcionados de forma gratuita para los clientes o consumidores que así lo demuestren, por dos horas, sin fijar para ello cuotas mínimas o máximas de compra. El incumplimiento de esta disposición será considerado infracción administrativa sancionada por el Bando de Policía y Buen Gobierno, cuyo monto se fijará en las Leyes de Ingresos de los Municipios. Los propietarios o poseedores de los estacionamientos de los fraccionamientos y condominios comerciales y de servicios que se dediquen a cualquier giro y/o actividad podrán cobrar una contraprestación económica transcurridas las dos horas de gratuidad a quienes estacionen sus vehículos en los espacios respectivos y no demuestren ser clientes o consumidores, así mismo, no se cobrará ninguna cuota por boleto perdido, bastará con acreditar la propiedad del vehículo. Estas obligaciones incluyen al beneficiario de la concesión o derechos de explotación del estacionamiento de los fraccionamientos y condominios comerciales y de servicios.*
 
-Los proyectos de los fraccionamientos y condominios comerciales y de servicios que se presenten ante los municipios para la obtención de licencias de construcción y uso de suelo, deberán contemplar el área destinada a los cajones de estacionamiento, los cuales deberán permanecer de manera gratuita y permanente a favor de los clientes de conformidad a lo establecido en esta fracción y en los ordenamientos municipales aplicables.
+*Los proyectos de los fraccionamientos y condominios comerciales y de servicios que se presenten ante los municipios para la obtención de licencias de construcción y uso de suelo, deberán contemplar el área destinada a los cajones de estacionamiento, los cuales deberán permanecer de manera gratuita y permanente a favor de los clientes de conformidad a lo establecido en esta fracción y en los ordenamientos municipales aplicables.*
 
-IV.- a la VII.- …
+*IV.- a la VII.- …*
 
 *REFORMA VIGENTE.- Reformada la fracción V y adicionada la fracción VI, recorriéndose en su orden la subsecuente para pasar a ser VII por artículo tercero del Decreto No.697 publicado en el Periódico Oficial “Tierra y Libertad” No. 5853, de fecha 2020/08/12. Vigencia: 2020/08/12. Antes decía: V.- Deberán realizar las obras y previsiones necesarias para facilitar el acceso, circulación, uso de espacios públicos e instalaciones para personas con discapacidad; y*
 
 *REFORMA VIGENTE.- Reformada la fracción III por artículo único del Decreto No. 390 publicado en el Periódico Oficial “Tierra y Libertad” No. 5726 Alcance de fecha 2019/07/17. Vigencia: 2019/07/18. Antes decía: III.- Deberán cumplir los requerimientos de cajones de estacionamiento de acuerdo a los ordenamientos legales aplicables, mismos que deberán ser proporcionados de forma gratuita para los clientes o consumidores que así lo demuestren, sin fijar para ello cuotas mínimas o máximas de compra. El incumplimiento de esta disposición será considerado infracción administrativa sancionada por el Bando de Policía y Buen Gobierno, cuyo monto se fijara en las Leyes de Ingresos de los Municipios.*
 
-Los propietarios o poseedores de los estacionamientos en plazas y centros comerciales, podrán cobrar una contraprestación económica a quienes estacionen sus vehículos en los espacios respectivos y no demuestren ser clientes o consumidores.
+*Los propietarios o poseedores de los estacionamientos en plazas y centros comerciales, podrán cobrar una contraprestación económica a quienes estacionen sus vehículos en los espacios respectivos y no demuestren ser clientes o consumidores.*
 
 *REFORMA VIGENTE.- Adicionado por artículo ÚNICO del Decreto No. 2015, publicado en el Periódico Oficial “Tierra y Libertad” No. 5260 de fecha 2015/02/04. Vigencia: 2015/02/05.*
 
@@ -2181,13 +2181,13 @@ VI. Las demás que establezcan los respectivos reglamentos.
 
 *REFORMA VIGENTE.- Reformadas las fracciones I, II, III, IV y V, por artículo único del Decreto No. 1481, publicado en el Periódico Oficial “Tierra y Libertad” No. 5478 de fecha 2017/03/01. Vigencia 2017/03/02. Antes decía: I. Dar un uso distinto al autorizado o construir obras diferentes o con especificaciones distintas a las autorizadas; además del inmediato retiro o demolición de lo construido, se impondrá una multa equivalente de cinco al diez por ciento del valor de la obra ejecutada; en caso de no ser determinable, se les aplicará una multa equivalente de cuarenta, a mil quinientas veces el salario mínimo vigente;*
 
-II. Realizar edificaciones de las que requieran autorización previa, sin haberla obtenido; además del inmediato retiro o demolición de lo construido, se les impondrá una multa equivalente del cinco al diez por ciento del valor de la obra ejecutada; en caso de no ser determinable, se les aplicará una multa equivalente de cien a mil quinientas veces el salario mínimo vigente;
+*II. Realizar edificaciones de las que requieran autorización previa, sin haberla obtenido; además del inmediato retiro o demolición de lo construido, se les impondrá una multa equivalente del cinco al diez por ciento del valor de la obra ejecutada; en caso de no ser determinable, se les aplicará una multa equivalente de cien a mil quinientas veces el salario mínimo vigente;*
 
-III. No cumplir con la orden de suspender la construcción de una edificación o no cumplir con una medida de seguridad; se les aplicará una multa equivalente de ciento cincuenta a diez mil veces el salario mínimo vigente;
+*III. No cumplir con la orden de suspender la construcción de una edificación o no cumplir con una medida de seguridad; se les aplicará una multa equivalente de ciento cincuenta a diez mil veces el salario mínimo vigente;*
 
-IV. Llevar a efecto la apertura, ampliación, prolongación, rectificación o clausura de una vía pública, sin tener la autorización correspondiente; se les aplicará una multa equivalente de cuarenta a mil quinientas veces el salario mínimo vigente;
+*IV. Llevar a efecto la apertura, ampliación, prolongación, rectificación o clausura de una vía pública, sin tener la autorización correspondiente; se les aplicará una multa equivalente de cuarenta a mil quinientas veces el salario mínimo vigente;*
 
-V. No llevar a cabo las obras de urbanización o las especificadas en el proyecto autorizado; además de la ejecución de las fianzas otorgadas, se les impondrá por gastos de cobranza del cinco al diez por ciento de las obras no realizadas; en caso de no ser determinable, se les aplicará una multa equivalente de cien a mil quinientas veces el salario mínimo vigente, y
+*V. No llevar a cabo las obras de urbanización o las especificadas en el proyecto autorizado; además de la ejecución de las fianzas otorgadas, se les impondrá por gastos de cobranza del cinco al diez por ciento de las obras no realizadas; en caso de no ser determinable, se les aplicará una multa equivalente de cien a mil quinientas veces el salario mínimo vigente, y*
 
 ###### Artículo 208.
 

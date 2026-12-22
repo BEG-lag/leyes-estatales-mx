@@ -290,7 +290,7 @@ Si se declara procedente la contraprestación o defensa de conexidad, se mandar�
 
 *REFORMA VIGENTE.- Reformado por artículo cuarto del Decreto No. 357, publicado en el Periódico Oficial “Tierra y Libertad” No. 4549 de 2007/08/15. Vigencia: 2007/08/16. Antes decía:*
 
-EXCEPCIONES DE PREVIO Y ESPECIAL PRONUNCIAMIENTO. La incompetencia, la litispendencia, la conexidad o la cosa juzgada sólo serán de previo y especial pronunciamiento cuando al hacerlas valer se acompañen los documentos justificativos de las mismas.
+*EXCEPCIONES DE PREVIO Y ESPECIAL PRONUNCIAMIENTO. La incompetencia, la litispendencia, la conexidad o la cosa juzgada sólo serán de previo y especial pronunciamiento cuando al hacerlas valer se acompañen los documentos justificativos de las mismas.*
 
 ###### ARTÍCULO 29 BIS.
 
@@ -490,13 +490,13 @@ Las partes podrán revocar en cualquier tiempo la designación de abogados patro
 
 *REFORMA VIGENTE.- Reformados los párrafos primero, segundo y tercero por artículo cuarto del Decreto No. 357, publicado en el Periódico Oficial “Tierra y Libertad” No. 4549 de 2007/08/15. Vigencia: 2007/08/16. Antes decían: ASISTENCIA TÉCNICA DE ABOGADOS. Será optativo para las partes acudir asesoradas por uno o más abogados.*
 
-En caso de que una de las partes se encuentre asesorada y la otra no, se solicitarán de inmediato los servicios de un abogado o asesor legal, debiéndose girar los oficios al órgano público que corresponda, para el efecto de que se designe al profesionista que se encargará de la asistencia técnica, quien deberá acudir, desde luego, a enterarse del asunto, concediéndole un plazo de tres días para iniciar el ejercicio de su encargo.
+*En caso de que una de las partes se encuentre asesorada y la otra no, se solicitarán de inmediato los servicios de un abogado o asesor legal, debiéndose girar los oficios al órgano público que corresponda, para el efecto de que se designe al profesionista que se encargará de la asistencia técnica, quien deberá acudir, desde luego, a enterarse del asunto, concediéndole un plazo de tres días para iniciar el ejercicio de su encargo.*
 
-La incomparecencia del abogado legalmente reconocido en autos, a una diligencia, dará lugar a que se le imponga una sanción equivalente a diez días de salario mínimo general vigente en el Estado y sin perjuicio de la responsabilidad civil que se derive, se citará a una nueva audiencia, misma que se llevará a cabo aún sin la presencia del abogado.
+*La incomparecencia del abogado legalmente reconocido en autos, a una diligencia, dará lugar a que se le imponga una sanción equivalente a diez días de salario mínimo general vigente en el Estado y sin perjuicio de la responsabilidad civil que se derive, se citará a una nueva audiencia, misma que se llevará a cabo aún sin la presencia del abogado.*
 
-I. La intervención de los abogados para la asistencia técnica de las partes deberá llevarse a cabo mediante la designación de patronos de los interesados, y
+*I. La intervención de los abogados para la asistencia técnica de las partes deberá llevarse a cabo mediante la designación de patronos de los interesados, y*
 
-II. Como mandatarios, en los términos del mandato judicial respectivo.
+*II. Como mandatarios, en los términos del mandato judicial respectivo.*
 
 ###### ARTÍCULO 48.
 
@@ -510,13 +510,13 @@ La intervención de pasantes de derecho será admitida cuando obtenga autorizaci
 
 *REFORMA VIGENTE.- Reformado por artículo cuarto del Decreto No. 357, publicado en el Periódico Oficial “Tierra y Libertad” No. 4549 de 2007/08/15. Vigencia: 2007/08/16. Antes decía:*
 
-REQUISITOS QUE DEBEN REUNIR LOS ABOGADOS. Para intervenir como abogados en juicio, asesorando y prestando asistencia técnica a las partes, se requiere ser mexicano por nacimiento o naturalización, poseer título legalmente expedido y debidamente registrado, obtener de la Dirección de Profesiones de la Secretaría de Educación la patente de ejercicio e inscribirla ante el Tribunal Superior de Justicia del Estado.
+*REQUISITOS QUE DEBEN REUNIR LOS ABOGADOS. Para intervenir como abogados en juicio, asesorando y prestando asistencia técnica a las partes, se requiere ser mexicano por nacimiento o naturalización, poseer título legalmente expedido y debidamente registrado, obtener de la Dirección de Profesiones de la Secretaría de Educación la patente de ejercicio e inscribirla ante el Tribunal Superior de Justicia del Estado.*
 
-Las autoridades judiciales rechazarán la intervención en calidad de patronos respecto de personas que no reúnan los requisitos anteriores. Igualmente, rechazarán los mandatos para asuntos judiciales determinados, cuando no sean otorgados a favor de profesionales con título registrado.
+*Las autoridades judiciales rechazarán la intervención en calidad de patronos respecto de personas que no reúnan los requisitos anteriores. Igualmente, rechazarán los mandatos para asuntos judiciales determinados, cuando no sean otorgados a favor de profesionales con título registrado.*
 
-La intervención de pasantes de derecho será admitida cuando tengan autorización para práctica profesional, extendida por la referida Dirección General de Profesiones, y, siempre que el límite de tiempo fijado en la autorización respectiva no hubiese expirado, y, se haya también, registrado ante el Tribunal Superior de Justicia del Estado.
+*La intervención de pasantes de derecho será admitida cuando tengan autorización para práctica profesional, extendida por la referida Dirección General de Profesiones, y, siempre que el límite de tiempo fijado en la autorización respectiva no hubiese expirado, y, se haya también, registrado ante el Tribunal Superior de Justicia del Estado.*
 
-Los abogados entran en funciones una vez que presentan ante el Juzgado el escrito que contenga su designación y su aceptación del cargo, debidamente firmado por quienes lo suscriben. Pudiendo hacerse dicha designación y aceptación, desde la demanda o contestación, incluso verbalmente.
+*Los abogados entran en funciones una vez que presentan ante el Juzgado el escrito que contenga su designación y su aceptación del cargo, debidamente firmado por quienes lo suscriben. Pudiendo hacerse dicha designación y aceptación, desde la demanda o contestación, incluso verbalmente.*
 
 ###### ARTÍCULO 49.
 
@@ -628,7 +628,7 @@ XI. En cualquier momento en que se presentare el Síndrome de Alienación Parent
 
 *REFORMA VIGENTE.- Reformadas las fracciones IX y X y se adiciona una fracción XI, por artículo segundo del Decreto No. 63 publicado en el Periódico Oficial “Tierra y Libertad” No. 5351 de fecha 2015/12/09. Vigencia: 2015/12/10. Antes decía: IX. Actuar de manera que cada Órgano Jurisdiccional sea independiente en el ejercicio propio de sus funciones y pueda juzgar con absoluta imparcialidad en relación a las partes; y,*
 
-X. Obligar a todo sujeto de derecho público o privado a que acate las decisiones judiciales; y, que además, presten la asistencia debida para alcanzar la efectividad de sus mandatos judiciales.
+*X. Obligar a todo sujeto de derecho público o privado a que acate las decisiones judiciales; y, que además, presten la asistencia debida para alcanzar la efectividad de sus mandatos judiciales.*
 
 #### CAPÍTULO II · COMPETENCIA DEL ORGANO JUDICIAL
 
@@ -1118,9 +1118,9 @@ Los secretarios y actuarios podrán solicitar directamente y deberá prestársel
 
 *REFORMA VIGENTE.- Reformado el párrafo segundo y derogadas las fracciones II y III por artículo cuarto del Decreto No. 357, publicado en el Periódico Oficial “Tierra y Libertad” No. 4549 de 2007/08/15. Vigencia: 2007/08/16. Antes decían: II. El auxilio de la fuerza pública, que deberá prestarse en el momento que sea solicitado;*
 
-III. El cateo por orden escrita;
+*III. El cateo por orden escrita;*
 
-En todos los casos en que el Juez impongan multas, girará oficio a la Secretaría de Hacienda para hacer efectivo el pago.
+*En todos los casos en que el Juez impongan multas, girará oficio a la Secretaría de Hacienda para hacer efectivo el pago.*
 
 #### CAPÍTULO III · DE LOS EXHORTOS
 
@@ -1144,7 +1144,7 @@ VI. para la diligenciación de exhortos enviados por tribunales de los Estados, 
 
 *REFORMA VIGENTE.- Reformadas las fracciones IV y V por artículo cuarto del Decreto No. 357, publicado en el Periódico Oficial “Tierra y Libertad” No. 4549 de 2007/08/15. Vigencia: 2007/08/16. Antes decían: IV. En la diligenciación de exhortos no se sucintaran ni promoverán cuestiones de competencia; sin perjuicio de que el juez requerido decida si le corresponde cumplimentarlos;*
 
-V. El juez requerido podrá resolver las cuestiones que se presenten con motivo de la ejecución de los andamientos del requeriente y en la misma forma tendrán facultades para corregir por medio de queja, los actos de los actuarios en los casos precedentes; pero las resoluciones que dicte, nunca afectaran ni modificaran la resolución de que se trata, y
+*V. El juez requerido podrá resolver las cuestiones que se presenten con motivo de la ejecución de los andamientos del requeriente y en la misma forma tendrán facultades para corregir por medio de queja, los actos de los actuarios en los casos precedentes; pero las resoluciones que dicte, nunca afectaran ni modificaran la resolución de que se trata, y*
 
 ###### ARTÍCULO 126.
 
@@ -1298,9 +1298,9 @@ Derogado
 
 *REFORMA VIGENTE.- Derogado por artículo cuarto del Decreto No. 357, publicado en el Periódico Oficial “Tierra y Libertad” No. 4549 de 2007/08/15. Vigencia: 2007/08/16. Antes decía:*
 
-NOTIFICACIÓN A TRAVÉS DEL NOTARIO. A solicitud de las partes el emplazamiento y notificaciones personales podrán hacerse por notario público titulado, quienes los llevaran a cabo cumpliendo en lo conducente lo dispuesto en los dos artículos anteriores y expedirán constancia o certificación pormenorizada que se agregará a los autos como justificante de la diligencia.
+*NOTIFICACIÓN A TRAVÉS DEL NOTARIO. A solicitud de las partes el emplazamiento y notificaciones personales podrán hacerse por notario público titulado, quienes los llevaran a cabo cumpliendo en lo conducente lo dispuesto en los dos artículos anteriores y expedirán constancia o certificación pormenorizada que se agregará a los autos como justificante de la diligencia.*
 
-Asimismo, previo el acuerdo expreso de las partes que conste en el expediente respectivo, las notificaciones a que se refiere el párrafo anterior, podrán hacerse a través del Boletín Judicial surtiendo plenos efectos.
+*Asimismo, previo el acuerdo expreso de las partes que conste en el expediente respectivo, las notificaciones a que se refiere el párrafo anterior, podrán hacerse a través del Boletín Judicial surtiendo plenos efectos.*
 
 ###### ARTÍCULO 137.
 
@@ -1636,11 +1636,11 @@ En tales comparecencias las partes deberán ofrecer las pruebas respectivas y al
 
 *REFORMA VIGENTE.- Reformado el último párrafo por el artículo Único del Decreto No. 1844, publicado en el Periódico Oficial “Tierra y Libertad” No. 5546, de fecha 2017/11/01, vigencia 2017/11/02. Antes decía: DEMANDA POR ESCRITO O VERBAL. La demanda inicial que se presente ante el Juez de lo Familiar podrá ser por escrito o por comparecencia personal, cuando se trate de alimentos, cuestiones que amenacen la integridad física o moral de los menores o incapacitados y en los demás casos urgentes.*
 
-La exposición deberá hacerse de manera breve y concisa señalando los hechos de que se trate, en la inteligencia de que suplirá de inmediato y ante la presencia del demandante la deficiencia de la queja; en la inteligencia de que el auto de admisión de la demanda inicial deberá ser dictado en el mismo acto.
+*La exposición deberá hacerse de manera breve y concisa señalando los hechos de que se trate, en la inteligencia de que suplirá de inmediato y ante la presencia del demandante la deficiencia de la queja; en la inteligencia de que el auto de admisión de la demanda inicial deberá ser dictado en el mismo acto.*
 
-Con las copias respectivas del acta que se levante con motivo de la comparecencia o de la demanda inicial y de los documentos que en su caso se presenten y auto de admisión, si fuere el caso, se correrá traslado a la parte demandada, la que deberá comparecer por escrito o de manera verbal, indistintamente, dentro del plazo de cinco días.
+*Con las copias respectivas del acta que se levante con motivo de la comparecencia o de la demanda inicial y de los documentos que en su caso se presenten y auto de admisión, si fuere el caso, se correrá traslado a la parte demandada, la que deberá comparecer por escrito o de manera verbal, indistintamente, dentro del plazo de cinco días.*
 
-En tales comparecencias las partes deberán ofrecer las pruebas respectivas y al ordenarse el traslado, el Juez deberá señalar día y hora para la celebración de la audiencia de conciliación y depuración.
+*En tales comparecencias las partes deberán ofrecer las pruebas respectivas y al ordenarse el traslado, el Juez deberá señalar día y hora para la celebración de la audiencia de conciliación y depuración.*
 
 ###### ARTÍCULO 180.
 
@@ -1714,7 +1714,7 @@ PRINCIPIO DE NO PRECLUSIÓN.– Dentro del procedimiento, el Tribunal deberá di
 
 *REFORMA VIGENTE.- Reformado por artículo cuarto del Decreto No. 357, publicado en el Periódico Oficial “Tierra y Libertad” No. 4549 de 2007/08/15. Vigencia: 2007/08/16. Antes decía:*
 
-PRINCIPIO DE NO PRECLUSIÓN. Dentro del procedimiento, el tribunal deberá dictar las medidas necesarias para tener a la vista todos los elementos de convicción suficientes para demostrar la procedencia de la acción y de las excepciones, sin que pueda dejar de admitirlas argumentando la preclusión del periodo probatorio.
+*PRINCIPIO DE NO PRECLUSIÓN. Dentro del procedimiento, el tribunal deberá dictar las medidas necesarias para tener a la vista todos los elementos de convicción suficientes para demostrar la procedencia de la acción y de las excepciones, sin que pueda dejar de admitirlas argumentando la preclusión del periodo probatorio.*
 
 ## LIBRO TERCERO · DE LOS ACTOS PREJUDICIALES
 
@@ -3390,9 +3390,9 @@ VI. Si durante el juicio aparecen causas de nulidad que no fueron invocadas en l
 
 *REFORMA VIGENTE.- Reformado el inciso A de la fracción I, por artículo segundo del Decreto No. 757 publicado en el Periódico Oficial “Tierra y Libertad” No. 5408 de fecha 2016/07/04. Vigencia 2016/07/05. Antes decía: A.- Separar a los cónyuges en todo caso. Para este efecto el Juez prevendrá al marido que se separe de la casa conyugal y ordenará se le entregue su ropa y los bienes que sean necesarios para el ejercicio de su profesión, arte u oficio a que está dedicado; deberá el marido informar al Juez el lugar de su residencia. Si sobre esto se suscitare controversia el Juez decidirá urgentemente oyendo a ambos cónyuges.*
 
-Sólo a solicitud de la mujer se le autorizará a separarse del hogar conyugal. Deberá la mujer informar al Juez el lugar de su residencia y el Juez ordenará se le entreguen su ropa y los bienes que sean necesarios para el ejercicio de la profesión, arte u oficio a que se dedica.
+*Sólo a solicitud de la mujer se le autorizará a separarse del hogar conyugal. Deberá la mujer informar al Juez el lugar de su residencia y el Juez ordenará se le entreguen su ropa y los bienes que sean necesarios para el ejercicio de la profesión, arte u oficio a que se dedica.*
 
-El Juez proveerá lo necesario para asegurar el manejo del hogar en tanto se resuelve la situación definitiva.
+*El Juez proveerá lo necesario para asegurar el manejo del hogar en tanto se resuelve la situación definitiva.*
 
 ###### ARTÍCULO 428.
 
@@ -3444,7 +3444,7 @@ Derogado.
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo cuarto del Decreto No. 357, publicado en el Periódico Oficial “Tierra y Libertad” No. 4549 de 2007/08/15. Vigencia: 2007/08/16. Antes decía:*
 
-TRAMITACIÓN PERSONALÍSIMA DEL DIVORCIO NECESARIO. Los cónyuges no pueden hacerse representar por apoderados.
+*TRAMITACIÓN PERSONALÍSIMA DEL DIVORCIO NECESARIO. Los cónyuges no pueden hacerse representar por apoderados.*
 
 ###### ARTÍCULO 433.
 
@@ -3462,7 +3462,7 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por artículo segundo del Decreto No. 325, publicado en el Periódico Oficial “Tierra y Libertad” No. 5378 de fecha 2016/03/09. Vigencia 2016/03/10. Antes decía: MEDIDAS DE ASEGURAMIENTO DE CARÁCTER PERSONAL. Al admitir la demanda de divorcio, el Juez, de oficio, dictará las medidas provisionales urgentes, que serán obligatorias mientras dure el juicio. El señalamiento y aseguramiento de alimentos para el cónyuge acreedor y los hijos, no podrá demorarse por el hecho de no tener el Juez datos para hacer la fijación del monto de la pensión, sino que se decretará de oficio o tan pronto como se pida. La cuantía de la pensión puede ser modificada durante el juicio cuando cambien las circunstancias o el Juez tenga mayores datos sobre las posibilidades económicas y posición de los cónyuges.*
 
-A petición del Ministerio Público; de los abuelos, tíos o hermanos mayores de los consortes, el Juez, en cualquier tiempo durante el juicio, puede dictar las providencias que se consideren benéficas para los hijos menores.
+*A petición del Ministerio Público; de los abuelos, tíos o hermanos mayores de los consortes, el Juez, en cualquier tiempo durante el juicio, puede dictar las providencias que se consideren benéficas para los hijos menores.*
 
 ###### ARTÍCULO 435.
 
@@ -3472,31 +3472,31 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por artículo segundo del Decreto No. 325, publicado en el Periódico Oficial “Tierra y Libertad” No. 5378 de fecha 2016/03/09. Vigencia 2016/03/10. Antes decía: REGLAS GENERALES APLICABLES EN LA TRAMITACIÓN DE LOS JUICIOS DE DIVORCIO NECESARIO. El divorcio necesario se tramitará de acuerdo con las reglas de la controversia familiar, con las siguientes modalidades:*
 
-I. Cuando medie confesión o allanamiento, se requerirá de ratificación y en todo caso se abrirá el juicio a prueba;
+*I. Cuando medie confesión o allanamiento, se requerirá de ratificación y en todo caso se abrirá el juicio a prueba;*
 
-II. El demandado rebelde, se estimará que contesta negativamente la demanda;
+*II. El demandado rebelde, se estimará que contesta negativamente la demanda;*
 
-III. El Juez exigirá la identificación de las partes;
+*III. El Juez exigirá la identificación de las partes;*
 
-IV. Los cónyuges no podrán celebrar transacción sobre la pretensión de divorcio;
+*IV. Los cónyuges no podrán celebrar transacción sobre la pretensión de divorcio;*
 
-V. La muerte de uno de los cónyuges pone fin al juicio de divorcio, sin que puedan continuarlo los herederos;
+*V. La muerte de uno de los cónyuges pone fin al juicio de divorcio, sin que puedan continuarlo los herederos;*
 
-VI. Durante el juicio se admitirán pruebas sobre nuevas causas de divorcio o motivos de culpa, mismas que se estimarán en la sentencia. Terminado el juicio, las causales pasadas no podrán alegarse;
+*VI. Durante el juicio se admitirán pruebas sobre nuevas causas de divorcio o motivos de culpa, mismas que se estimarán en la sentencia. Terminado el juicio, las causales pasadas no podrán alegarse;*
 
-VII. La contrademanda sobre nulidad del matrimonio o divorcio, será admisible;
+*VII. La contrademanda sobre nulidad del matrimonio o divorcio, será admisible;*
 
-VIII. El divorcio únicamente podrá demandarse dentro de los seis meses siguientes al día en que hayan sido de su conocimiento los hechos en que se funde la demanda, con excepción de las causales de tracto sucesivo;
+*VIII. El divorcio únicamente podrá demandarse dentro de los seis meses siguientes al día en que hayan sido de su conocimiento los hechos en que se funde la demanda, con excepción de las causales de tracto sucesivo;*
 
-IX. Ninguna de las causales de divorcio señaladas en el Código Familiar puede alegarse para pedir divorcio cuando haya mediado perdón expreso o tácito;
+*IX. Ninguna de las causales de divorcio señaladas en el Código Familiar puede alegarse para pedir divorcio cuando haya mediado perdón expreso o tácito;*
 
-X. El cónyuge que no haya dado causa al divorcio puede, antes de que se pronuncie la sentencia que ponga fin al litigio, otorgar a su consorte el perdón respectivo; mas, no puede pedir de nuevo el divorcio por los mismos hechos a los que se refirió el perdón, pero sí por otros nuevos, aunque sean de la misma especie, o por hechos distintos que legalmente constituyan causa legal para el divorcio;
+*X. El cónyuge que no haya dado causa al divorcio puede, antes de que se pronuncie la sentencia que ponga fin al litigio, otorgar a su consorte el perdón respectivo; mas, no puede pedir de nuevo el divorcio por los mismos hechos a los que se refirió el perdón, pero sí por otros nuevos, aunque sean de la misma especie, o por hechos distintos que legalmente constituyan causa legal para el divorcio;*
 
-XI. La reconciliación de los cónyuges, produce la caducidad de la instancia.
+*XI. La reconciliación de los cónyuges, produce la caducidad de la instancia.*
 
-XII. El cónyuge que diera causa al divorcio perderá todo lo que se le hubiera dado o prometido por su consorte o por otra persona en consideración a éste; el cónyuge inocente conservará lo recibido y podrá reclamar lo pactado en su provecho; y,
+*XII. El cónyuge que diera causa al divorcio perderá todo lo que se le hubiera dado o prometido por su consorte o por otra persona en consideración a éste; el cónyuge inocente conservará lo recibido y podrá reclamar lo pactado en su provecho; y,*
 
-XIII. Cuando por el divorcio se originen daños o perjuicios a los intereses del consorte inocente, el culpable responderá de ellos como autor de un hecho ilícito.
+*XIII. Cuando por el divorcio se originen daños o perjuicios a los intereses del consorte inocente, el culpable responderá de ellos como autor de un hecho ilícito.*
 
 ###### ARTÍCULO 436.
 
@@ -3514,11 +3514,11 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por artículo segundo del Decreto No. 325, publicado en el Periódico Oficial “Tierra y Libertad” No. 5378 de fecha 2016/03/09. Vigencia 2016/03/10. Antes decía: PLAZO ESPECIAL DE CADUCIDAD Y OTRAS CAUSAS DE TERMINACIÓN DE LA INSTANCIA. En el divorcio necesario la instancia concluirá sin sentencia:*
 
-I. Si hubiere inactividad total de las partes en el proceso por más de tres meses naturales;
+*I. Si hubiere inactividad total de las partes en el proceso por más de tres meses naturales;*
 
-II. Si se demostrare la reconciliación de los cónyuges en cualquier estado del juicio, mientras no hubiere sentencia ejecutoria; y,
+*II. Si se demostrare la reconciliación de los cónyuges en cualquier estado del juicio, mientras no hubiere sentencia ejecutoria; y,*
 
-III. Porque el cónyuge que no haya dado causa al divorcio prescinda de sus derechos y obligue al otro cónyuge a reunirse con él. En estos casos no se admitirá nuevo divorcio por los mismos hechos que motivaron el juicio anterior.
+*III. Porque el cónyuge que no haya dado causa al divorcio prescinda de sus derechos y obligue al otro cónyuge a reunirse con él. En estos casos no se admitirá nuevo divorcio por los mismos hechos que motivaron el juicio anterior.*
 
 ###### ARTÍCULO 438.
 
@@ -3536,21 +3536,21 @@ Derogado
 
 *REFORMA VIGENTE.- Derogado por artículo segundo del Decreto No. 325, publicado en el Periódico Oficial “Tierra y Libertad” No. 5378 de fecha 2016/03/09. Vigencia 2016/03/10. Antes decía: PUNTOS RESOLUTIVOS DE LA SENTENCIA DE DIVORCIO SOBRE LA SITUACIÓN DE LOS HIJOS. La sentencia de divorcio fijará la situación de los hijos, conforme a las reglas siguientes:*
 
-I.- En los casos comprendidos en las fracciones XI, XIII, XIV, XVI, XVII y XX del Artículo 175 del Código Familiar, el juez previo los estudios que estime necesarios decretará al cuidado de cual de los progenitores deberán quedar los hijos menores atendiendo al interés primordial de estos. Ambos cónyuges conservarán el ejercicio de la patria potestad. En el caso de la fracción XIV por la comisión del delito que afecte la integridad física y moral de los hijos, hipótesis en la que perdura la patria potestad al cónyuge que dio causa al divorcio, el Juez resolverá a su criterio de acuerdo con las circunstancias la forma y términos del cuidado y custodia de los hijos menores.
+*I.- En los casos comprendidos en las fracciones XI, XIII, XIV, XVI, XVII y XX del Artículo 175 del Código Familiar, el juez previo los estudios que estime necesarios decretará al cuidado de cual de los progenitores deberán quedar los hijos menores atendiendo al interés primordial de estos. Ambos cónyuges conservarán el ejercicio de la patria potestad. En el caso de la fracción XIV por la comisión del delito que afecte la integridad física y moral de los hijos, hipótesis en la que perdura la patria potestad al cónyuge que dio causa al divorcio, el Juez resolverá a su criterio de acuerdo con las circunstancias la forma y términos del cuidado y custodia de los hijos menores.*
 
-II.- Cuando la causa del divorcio estuviere comprendida en las fracciones I, III, IV, V, VIII, X, XII y XV del artículo 175 del Código Familiar, los hijos permanecerán al cuidado del cónyuge que no dio causa al divorcio, pero a la muerte de este, el otro progenitor podrá recuperarla en los casos de la fracción I del citado artículo; si los dos cónyuges hubieren dado causa al divorcio se les suspenderá en el ejercicio de la patria potestad; pero a la muerte de uno de ellos la recuperará el otro, salvo los casos a que se refiere las fracciones III, IV, V Y XXI del artículo 175 del Código Familiar en que no podrán volver a ejercerla. Entre tanto, los hijos quedarán bajo la patria potestad del ascendiente o descendiente que determine el juez, y si no hay quien la ejerza se les nombrará tutor. En los casos de las fracciones VIII y XII del artículo 175 del Código Familiar el cónyuge privado del ejercicio de la patria potestad podrá recuperarla si a criterio del juez conviniera a los menores, decidiendo respecto del cuidado y custodia de los mismos. Si la causa del divorcio estuviere comprendida dentro de las fracciones VII y XV del artículo 175 del Código Familiar el cónyuge que hubiere sido privado de la patria potestad podrá recuperarla si comprueba ante el juez encontrarse rehabilitado previo el pronunciamiento respectivo.
+*II.- Cuando la causa del divorcio estuviere comprendida en las fracciones I, III, IV, V, VIII, X, XII y XV del artículo 175 del Código Familiar, los hijos permanecerán al cuidado del cónyuge que no dio causa al divorcio, pero a la muerte de este, el otro progenitor podrá recuperarla en los casos de la fracción I del citado artículo; si los dos cónyuges hubieren dado causa al divorcio se les suspenderá en el ejercicio de la patria potestad; pero a la muerte de uno de ellos la recuperará el otro, salvo los casos a que se refiere las fracciones III, IV, V Y XXI del artículo 175 del Código Familiar en que no podrán volver a ejercerla. Entre tanto, los hijos quedarán bajo la patria potestad del ascendiente o descendiente que determine el juez, y si no hay quien la ejerza se les nombrará tutor. En los casos de las fracciones VIII y XII del artículo 175 del Código Familiar el cónyuge privado del ejercicio de la patria potestad podrá recuperarla si a criterio del juez conviniera a los menores, decidiendo respecto del cuidado y custodia de los mismos. Si la causa del divorcio estuviere comprendida dentro de las fracciones VII y XV del artículo 175 del Código Familiar el cónyuge que hubiere sido privado de la patria potestad podrá recuperarla si comprueba ante el juez encontrarse rehabilitado previo el pronunciamiento respectivo.*
 
-III.- En el caso de la fracción II del Artículo 175 del Código Familiar el menor quedara a lado de la madre.
+*III.- En el caso de la fracción II del Artículo 175 del Código Familiar el menor quedara a lado de la madre.*
 
-IV.- Derogada.
+*IV.- Derogada.*
 
 *REFORMA SIN VIGENCIA.- Reformadas las fracciones I, II, III y derogada la fracción IV por artículo cuarto del Decreto No. 357, publicado en el Periódico Oficial “Tierra y Libertad” No. 4549 de 2007/08/15. Vigencia: 2007/08/16. Antes decían: I. Los hijos quedarán bajo la custodia del cónyuge que no dió causa al divorcio, pero a la muerte de éste el otro progenitor podrá recobrar la custodia de los menores;*
 
-II. Cuando el divorcio se funde en la separación de los cónyuges, los hijos quedarán bajo la custodia de la cónyuge mujer si son menores de siete años, y si fueren mayores de esta edad, permanecerán al lado del mismo cónyuge junto a quien han vivido durante la separación.
+*II. Cuando el divorcio se funde en la separación de los cónyuges, los hijos quedarán bajo la custodia de la cónyuge mujer si son menores de siete años, y si fueren mayores de esta edad, permanecerán al lado del mismo cónyuge junto a quien han vivido durante la separación.*
 
-III. Si los dos cónyuges hubieren dado causa al divorcio, el juez podrá asignar el cuidado al cónyuge que considere incapaz de causarle daño a los menores, y si no lo hubiere podrá suspenderles a ambos el ejercicio de la custodia, nombrando un tutor;
+*III. Si los dos cónyuges hubieren dado causa al divorcio, el juez podrá asignar el cuidado al cónyuge que considere incapaz de causarle daño a los menores, y si no lo hubiere podrá suspenderles a ambos el ejercicio de la custodia, nombrando un tutor;*
 
-IV. Cuando la causa del divorcio estuviere comprendida en las facciones IV y XXI del artículo 175 del Código Familiar para el estado de Morelos, el cónyuge culpable perderá la patria potestad sobre el menor.
+*IV. Cuando la causa del divorcio estuviere comprendida en las facciones IV y XXI del artículo 175 del Código Familiar para el estado de Morelos, el cónyuge culpable perderá la patria potestad sobre el menor.*
 
 ###### ARTÍCULO 440.
 
@@ -3560,7 +3560,7 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por artículo segundo del Decreto No. 325, publicado en el Periódico Oficial “Tierra y Libertad” No. 5378 de fecha 2016/03/09. Vigencia 2016/03/10. Antes decía: MEDIDAS DE EJECUCIÓN DE LA SENTENCIA DE DIVORCIO. Ejecutoriada la sentencia de divorcio se procederá a la división de los bienes comunes y se tomarán las precauciones necesarias para asegurar las obligaciones que queden pendientes entre los cónyuges o con relación a los hijos. Los divorciados tendrán obligación de contribuir en proporción a sus bienes e ingresos a la satisfacción de las necesidades de los hijos, a la subsistencia y a la educación de éstos, hasta que lleguen a la mayoría de edad, salvo los casos en que subsista la incapacidad física o mental o por continuación de los estudios del acreedor alimentario, en término de lo dispuesto por el Código Familiar para el Estado de Morelos.*
 
-El Juez ordenará al ascendiente que no ejerza la custodia de los incapaces, que se abstenga de sustraer sin orden judicial, a los menores del lugar donde se encuentren depositados, en caso del incumplimiento, el Juez dará vista al Ministerio Público para que proceda en los términos que marca la ley.
+*El Juez ordenará al ascendiente que no ejerza la custodia de los incapaces, que se abstenga de sustraer sin orden judicial, a los menores del lugar donde se encuentren depositados, en caso del incumplimiento, el Juez dará vista al Ministerio Público para que proceda en los términos que marca la ley.*
 
 ###### ARTÍCULO 441.
 
@@ -3842,7 +3842,7 @@ III.- Por reconocimiento o admisión que voluntariamente haga el padre o la madr
 
 *REFORMA VIGENTE.- Reformado por artículo cuarto del Decreto No. 357, publicado en el Periódico Oficial “Tierra y Libertad” No. 4549 de 2007/08/15. Vigencia: 2007/08/16. Antes decía:*
 
-LA RECTIFICACIÓN DE UN ACTA DEL ESTADO CIVIL SÓLO PUEDE HACERSE POR SENTENCIA JUDICIAL. La rectificación o modificación de las actas del estado civil no puede hacerse sino mediante sentencia que dicte el Juez de lo Familiar, salvo el reconocimiento y admisión que voluntariamente haga el padre o la madre a su hijo, en los casos autorizados por el Código Familiar.
+*LA RECTIFICACIÓN DE UN ACTA DEL ESTADO CIVIL SÓLO PUEDE HACERSE POR SENTENCIA JUDICIAL. La rectificación o modificación de las actas del estado civil no puede hacerse sino mediante sentencia que dicte el Juez de lo Familiar, salvo el reconocimiento y admisión que voluntariamente haga el padre o la madre a su hijo, en los casos autorizados por el Código Familiar.*
 
 ###### ARTÍCULO 456 bis.
 
@@ -3874,11 +3874,11 @@ IV. Todos aquellos que por su naturaleza no pueda conocer la Dirección General 
 
 *REFORMA VIGENTE.- Derogadas las fracciones I y III por artículo SEGUNDO del Decreto No. 1759, publicado en el Periódico Oficial “Tierra y Libertad” No. 5236 de fecha 2014/11/12. Vigencia 2014/11/13. Antes decían: I. Cuando los datos a complementar, aclarar, rectificar o modificar alteren sustancialmente los de las personas de cuyo estado civil se trate;*
 
-III. La modificación parcial o total del nombre de pila o los apellidos de la persona en su acta de nacimiento.
+*III. La modificación parcial o total del nombre de pila o los apellidos de la persona en su acta de nacimiento.*
 
 *REFORMA VIGENTE.- Reformado por artículo cuarto del Decreto No. 357, publicado en el Periódico Oficial “Tierra y Libertad” No. 4549 de 2007/08/15. Vigencia: 2007/08/16. Antes decía:*
 
-CUÁNDO SE PUEDE PEDIR LA RECTIFICACIÓN O LA MODIFICACIÓN DE ACTAS. Habrá lugar a pedir la rectificación de actas del estado civil por falsedad; por modificación, cuando se alega que el acta registrada no pasó; por enmienda, o cuando se solicite variar algún nombre u otra circunstancia, sea esencial o accidental.
+*CUÁNDO SE PUEDE PEDIR LA RECTIFICACIÓN O LA MODIFICACIÓN DE ACTAS. Habrá lugar a pedir la rectificación de actas del estado civil por falsedad; por modificación, cuando se alega que el acta registrada no pasó; por enmienda, o cuando se solicite variar algún nombre u otra circunstancia, sea esencial o accidental.*
 
 *OBSERVACIÓN GENERAL.- El artículo Segundo del Decreto No. 1759 arriba señalado, establece que se derogan las fracciones I y II del presente artículo; sin embargo dentro del cuerpo del mismo deroga las fracciones I y III. No encontrándose fe de erratas a la fecha.*
 
@@ -3898,7 +3898,7 @@ SENTENCIA SOBRE RECTIFICACIÓN O MODIFICACIÓN DE ACTAS DEL ESTADO CIVIL. El jui
 
 *REFORMA VIGENTE.- Reformado por artículo cuarto del Decreto No. 357, publicado en el Periódico Oficial “Tierra y Libertad” No. 4549 de 2007/08/15. Vigencia: 2007/08/16. Antes decía:*
 
-ACLARACIÓN, COMPLEMENTACIÓN O AMPLIACIÓN DE LAS ACTAS DEL ESTADO CIVIL. La aclaración, complementación o ampliación de las actas del estado civil, o cuando se tratare de errores mecanográficos, ortográficos o cualesquiera que no varíen el contenido, ni los datos esenciales de los documentos originales, deberá solicitarse ante el Director del Registro Civil del Estado de Morelos, mediante escrito que contenga la mención del error en cuestión, quien examinará la solicitud y si lo considera procedente ordenará las correcciones, enviando copia al Oficial del Registro Civil correspondiente.
+*ACLARACIÓN, COMPLEMENTACIÓN O AMPLIACIÓN DE LAS ACTAS DEL ESTADO CIVIL. La aclaración, complementación o ampliación de las actas del estado civil, o cuando se tratare de errores mecanográficos, ortográficos o cualesquiera que no varíen el contenido, ni los datos esenciales de los documentos originales, deberá solicitarse ante el Director del Registro Civil del Estado de Morelos, mediante escrito que contenga la mención del error en cuestión, quien examinará la solicitud y si lo considera procedente ordenará las correcciones, enviando copia al Oficial del Registro Civil correspondiente.*
 
 ###### ARTÍCULO 458 bis.
 
@@ -3928,15 +3928,15 @@ PROCEDENCIA DE LA RECTIFICACIÓN O MODIFICACIÓN POR RESOLUCIÓN ADMINISTRATIVA.
 
 *REFORMA VIGENTE.- Reformados los numerales 1, 4, 6, 8, 9 y 10 por artículo SEGUNDO del Decreto No. 1759, publicado en el Periódico Oficial “Tierra y Libertad” No. 5236 de fecha 2014/11/12. Vigencia 2014/11/13. Antes decían: 1. Cuando se trate de errores ortográficos, de escritura, mecanográficos o los generados por los medios electrónicos, de cómputo o de sistematización utilizados o cualesquiera que no alteren sustancialmente los datos esenciales del documento original.*
 
-4\. Cuando se trate de modificar mediante una complementación o abreviación de alguno de los nombres de pila de las personas de cuyo acto del estado civil se trate o de aquellas personas en el acta relacionadas.
+*4\. Cuando se trate de modificar mediante una complementación o abreviación de alguno de los nombres de pila de las personas de cuyo acto del estado civil se trate o de aquellas personas en el acta relacionadas.*
 
-6\. Cuando se trate de modificar o rectificar los demás datos de los contrayentes o de las personas que se relacionan con el estado civil de las personas cuya acta pretenda modificarse siempre y cuando los documentos que sirvan de base para acreditar el error u omisión no hayan sido modificados con posterioridad a la celebración del acto civil de que se trate y conste tal situación en el expediente de vida de la persona de cuyo dato pretenda modificarse.
+*6\. Cuando se trate de modificar o rectificar los demás datos de los contrayentes o de las personas que se relacionan con el estado civil de las personas cuya acta pretenda modificarse siempre y cuando los documentos que sirvan de base para acreditar el error u omisión no hayan sido modificados con posterioridad a la celebración del acto civil de que se trate y conste tal situación en el expediente de vida de la persona de cuyo dato pretenda modificarse.*
 
-8\. Cuando por error mecanográfico o de redacción se haya impuesto de manera incorrecta el sexo de la persona de cuyo estado civil se trate, siempre y cuando por la lógica se desprenda que el nombre corresponde a uno u otro sexo, que el expediente de vida acredite el sexo que se pretende y que un médico certifique tal situación.
+*8\. Cuando por error mecanográfico o de redacción se haya impuesto de manera incorrecta el sexo de la persona de cuyo estado civil se trate, siempre y cuando por la lógica se desprenda que el nombre corresponde a uno u otro sexo, que el expediente de vida acredite el sexo que se pretende y que un médico certifique tal situación.*
 
-9\. Cuando se trate de modificar el mes de nacimiento de la persona de cuyo estado civil se trate, siempre y cuando se acredite con el expediente de vida y lo permita el orden lógico seguido en los libros de registro.
+*9\. Cuando se trate de modificar el mes de nacimiento de la persona de cuyo estado civil se trate, siempre y cuando se acredite con el expediente de vida y lo permita el orden lógico seguido en los libros de registro.*
 
-10\. La complementación o aclaración de los datos insertos en un acta de defunción siempre y cuando se acrediten con el expediente de vida de la persona cuya defunción fue asentada y mediante escrito aclaratorio bajo protesta de decir verdad de la persona que proporcionó los datos con los que fueron llenados tanto el certificado de defunción como el acta misma.
+*10\. La complementación o aclaración de los datos insertos en un acta de defunción siempre y cuando se acrediten con el expediente de vida de la persona cuya defunción fue asentada y mediante escrito aclaratorio bajo protesta de decir verdad de la persona que proporcionó los datos con los que fueron llenados tanto el certificado de defunción como el acta misma.*
 
 *REFORMA VIGENTE.- Adicionado por artículo cuarto del Decreto No. 357, publicado en el Periódico Oficial “Tierra y Libertad” No. 4549 de 2007/08/15. Vigencia: 2007/08/16.*
 
@@ -3950,13 +3950,13 @@ Analizará la solicitud, cotejará el acta original y examinará los documentos 
 
 *REFORMA VIGENTE.- Reformado por artículo cuarto del Decreto No. 357, publicado en el Periódico Oficial “Tierra y Libertad” No. 4549 de 2007/08/15. Vigencia: 2007/08/16. Antes decía:*
 
-QUIÉNES PUEDEN SOLICITAR LA RECTIFICACIÓN O MODIFICACIÓN DE ACTAS. Pueden pedir la rectificación o modificación de una acta del estado civil:
+*QUIÉNES PUEDEN SOLICITAR LA RECTIFICACIÓN O MODIFICACIÓN DE ACTAS. Pueden pedir la rectificación o modificación de una acta del estado civil:*
 
-I. Las personas de cuyo estado se trate o sus legítimos representantes;
+*I. Las personas de cuyo estado se trate o sus legítimos representantes;*
 
-II. Las que se mencionan en el acta como relacionadas con el estado civil de la persona, cuya acta se pretende rectificar, pero únicamente por lo que respecta a los datos del propio promovente; y,
+*II. Las que se mencionan en el acta como relacionadas con el estado civil de la persona, cuya acta se pretende rectificar, pero únicamente por lo que respecta a los datos del propio promovente; y,*
 
-III. Los herederos de las personas comprendidas en las dos fracciones anteriores.
+*III. Los herederos de las personas comprendidas en las dos fracciones anteriores.*
 
 ###### ARTÍCULO 460.
 
@@ -3966,7 +3966,7 @@ RESOLUCIÓN ADMINISTRATIVA SOBRE RECTIFICACIÓN O MODIFICACIÓN DE ACTAS DEL EST
 
 *REFORMA VIGENTE.- Reformado por artículo cuarto del Decreto No. 357, publicado en el Periódico Oficial “Tierra y Libertad” No. 4549 de 2007/08/15. Vigencia: 2007/08/16. Antes decía:*
 
-TRÁMITE DE LA RECTIFICACIÓN. El juicio sobre rectificación o modificación se tramitará en la vía de controversia familiar contra el Oficial del Registro Civil ante quien consta el acta de que se trata, excluyendo la audiencia de conciliación, por lo que el Juez deberá depurar el procedimiento al momento de fijar la litis, antes de abrir el juicio a prueba.
+*TRÁMITE DE LA RECTIFICACIÓN. El juicio sobre rectificación o modificación se tramitará en la vía de controversia familiar contra el Oficial del Registro Civil ante quien consta el acta de que se trata, excluyendo la audiencia de conciliación, por lo que el Juez deberá depurar el procedimiento al momento de fijar la litis, antes de abrir el juicio a prueba.*
 
 ###### ARTÍCULO 461.
 
@@ -3976,9 +3976,9 @@ DEL EXPEDIENTE DE VIDA.- Para efectos del presente capítulo el expediente de vi
 
 *REFORMA VIGENTE.- Reformado por artículo cuarto del Decreto No. 357, publicado en el Periódico Oficial “Tierra y Libertad” No. 4549 de 2007/08/15. Vigencia: 2007/08/16. Antes decía:*
 
-SENTENCIA SOBRE RECTIFICACIÓN O MODIFICACIÓN DE ACTAS DEL ESTADO CIVIL. El juicio concluirá con el dictado de la sentencia que será apelable en efecto suspensivo.
+*SENTENCIA SOBRE RECTIFICACIÓN O MODIFICACIÓN DE ACTAS DEL ESTADO CIVIL. El juicio concluirá con el dictado de la sentencia que será apelable en efecto suspensivo.*
 
-Una vez ejecutoriada la sentencia, se comunicará al Oficial del Registro Civil para que haga referencia de ella al margen del acta impugnada, sea que el fallo conceda o niegue la rectificación.
+*Una vez ejecutoriada la sentencia, se comunicará al Oficial del Registro Civil para que haga referencia de ella al margen del acta impugnada, sea que el fallo conceda o niegue la rectificación.*
 
 ## LIBRO QUINTO · DE LOS PROCEDIMIENTOS NO CONTENCIOSOS
 
@@ -4018,7 +4018,7 @@ Derogado
 
 *REFORMA VIGENTE.- Derogado por artículo cuarto del Decreto No. 357, publicado en el Periódico Oficial “Tierra y Libertad” No. 4549 de 2007/08/15. Vigencia: 2007/08/16. Antes decía:*
 
-INTERVENCIÓN DEL MINISTERIO PÚBLICO. En todos los procedimientos no contenciosos tendrá participación el Ministerio Público.
+*INTERVENCIÓN DEL MINISTERIO PÚBLICO. En todos los procedimientos no contenciosos tendrá participación el Ministerio Público.*
 
 #### CAPÍTULO II · REGLAS DE TRÁMITE
 
@@ -4098,7 +4098,7 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por artículo segundo del Decreto No. 675, publicado en el Periódico Oficial “Tierra y Libertad” No. 5426, Segunda Sección, de fecha 2016/08/17. Vigencia 2016/08/18. Antes decía: AUTORIZACIÓN JUDICIAL PARA EL MATRIMONIO DE UN MENOR. Cuando se solicite que el Juez supla el consentimiento para que un menor pueda contraer matrimonio, oirá a los interesados en una junta en la que recibirá las pruebas y dictará resolución, levantándose una sola acta con las diligencias. Si la resolución fuere favorable, se expedirá desde luego copia certificada para su presentación al Oficial del Registro Civil. Si fuere adversa, sin necesidad de apelación se remitirá el expediente al Tribunal Superior para que, oyendo a los interesados, confirme o revoque la determinación.*
 
-La persona menor de edad que, deseando contraer matrimonio, necesite acudir a la autoridad competente para suplir el consentimiento de sus padres, puede solicitar su depósito. El Juez, después de recibir una información sobre el particular, oyendo a los padres y sin formalidades especiales, decidirá si decreta o no el depósito.
+*La persona menor de edad que, deseando contraer matrimonio, necesite acudir a la autoridad competente para suplir el consentimiento de sus padres, puede solicitar su depósito. El Juez, después de recibir una información sobre el particular, oyendo a los padres y sin formalidades especiales, decidirá si decreta o no el depósito.*
 
 ### TÍTULO TERCERO · AUTORIZACIÓN AL INCAPAZ PARA ENAJENACIÓN DE SUS BIENES
 
@@ -4192,7 +4192,7 @@ La demanda será formulada por escrito por ambos cónyuges, quienes deberán sus
 
 *REFORMA VIGENTE.- Reformado el párrafo primero y se deroga el párrafo tercero, por artículo primero del Decreto No. 1329 publicado en el Periódico Oficial “Tierra y Libertad” No. 5452 de fecha 2016/12/07. Vigencia 2016/12/08. Antes decía: DE LA TRAMITACIÓN JUDICIAL DE LOS ASUNTOS DE DIVORCIO POR MUTUO CONSENTIMIENTO. El divorcio por mutuo consentimiento deberá ser declarado por un Juez de lo Familiar y procederá siempre y cuando exista manifestación expresa de la libre voluntad de los cónyuges de disolver el vínculo matrimonial y se llenen los requisitos que este Código señala y exige.*
 
-El divorcio voluntario no puede pedirse sino pasado un año de la celebración del matrimonio.
+*El divorcio voluntario no puede pedirse sino pasado un año de la celebración del matrimonio.*
 
 *REFORMA VIGENTE.- Derogado el tercer párrafo, por artículo segundo del Decreto No. 675, publicado en el Periódico Oficial “Tierra y Libertad” No. 5426 Segunda Sección de fecha 2016/08/17. Vigencia 2016/08/18. Antes decía: El consorte menor de edad necesita de tutor especial para solicitar el divorcio por mutuo consentimiento.*
 
@@ -4220,7 +4220,7 @@ VII. La manera de efectuar el régimen de visitas a los descendientes, si hubier
 
 *REFORMA VIGENTE.- Reformado el párrafo primero y la fracción VI por artículo cuarto del Decreto No. 357, publicado en el Periódico Oficial “Tierra y Libertad” No. 4549 de 2007/08/15. Vigencia: 2007/08/16. Antes decían: DOCUMENTOS QUE DEBEN PRESENTAR LOS CONSORTES QUE PRETENDEN DIVORCIARSE. Cuando ambos consortes convengan en divorciarse, deberán ocurrir al Tribunal competente a manifestar su voluntad, presentando el convenio que exige este artículo; documento expedido por el Departamento de Orientación Familiar del Tribunal o del Sistema para el Desarrollo Integral de la Familia en que conste que los cónyuges han recibido asesoría legal y psicológica sobre la trascendencia de la unidad familiar y los efectos del divorcio, en especial sobre la importancia del cumplimiento de las obligaciones respecto de los hijos, así como copia certificada del acta de matrimonio y de las de nacimiento de los hijos menores e incapacitados.*
 
-VI. Informe del bien que servirá como garantía de alimentos, cuyo valor no podrá ser inferior al equivalente de seis meses de pensión alimenticia. En caso de otorgarse la garantía en cantidad líquida, deberá expresarse además el lugar en que queda a disposición del acreedor; y
+*VI. Informe del bien que servirá como garantía de alimentos, cuyo valor no podrá ser inferior al equivalente de seis meses de pensión alimenticia. En caso de otorgarse la garantía en cantidad líquida, deberá expresarse además el lugar en que queda a disposición del acreedor; y*
 
 ###### ARTÍCULO 490.
 
@@ -4322,35 +4322,35 @@ El divorcio así obtenido, no surtirá efectos legales si se comprueba que los c
 
 *REFORMA VIGENTE.- Reformado de manera integral, (se elimina la fracción I, creando tres fracciones nuevas, por lo tanto, se integra de cinco párrafos), por artículo segundo del Decreto No. 1297, publicado en el Periódico Oficial “Tierra y Libertad” No. 5450 de fecha 2016/11/30. Vigencia 2016/12/01. Antes decía: I. Ser mayores de edad,*
 
-Se deberá presenta además, documento original de certificado médico, en donde conste que la cónyuge no está embarazada.
+*Se deberá presenta además, documento original de certificado médico, en donde conste que la cónyuge no está embarazada.*
 
-La Oficialía del Registro Civil correspondiente, previa identificación de los consortes levantará un acta en la que se hará constar la solicitud de divorcio y citará a los cónyuges a que se presenten a ratificarla dentro de los quince días siguientes.
+*La Oficialía del Registro Civil correspondiente, previa identificación de los consortes levantará un acta en la que se hará constar la solicitud de divorcio y citará a los cónyuges a que se presenten a ratificarla dentro de los quince días siguientes.*
 
-Si los consortes ratifican, en ese acto se recibirán dos testigos debidamente identificados a quienes les consten los datos manifestados en la solicitud de divorcio y la Oficialía del Registro Civil correspondiente los declarará divorciados, levantando el acta respectiva y haciendo la anotación correspondiente en el acta de matrimonio y en la de nacimiento.
+*Si los consortes ratifican, en ese acto se recibirán dos testigos debidamente identificados a quienes les consten los datos manifestados en la solicitud de divorcio y la Oficialía del Registro Civil correspondiente los declarará divorciados, levantando el acta respectiva y haciendo la anotación correspondiente en el acta de matrimonio y en la de nacimiento.*
 
-El divorcio así obtenido, no surtirá efectos legales si se comprueba que los cónyuges tienen hijos menores de veinticinco años de edad con los que tengan obligación alimentaria o que siendo mayores de esa edad dependen económicamente de los divorciantes o que se acredite fehacientemente que la cónyuge se encontraba embarazada al momento de realizar el trámite de divorcio administrativo, lo mismo sucederá si se acredita que no han liquidado la sociedad conyugal, sufriendo ambos las penas que establezca el código de la materia.
+*El divorcio así obtenido, no surtirá efectos legales si se comprueba que los cónyuges tienen hijos menores de veinticinco años de edad con los que tengan obligación alimentaria o que siendo mayores de esa edad dependen económicamente de los divorciantes o que se acredite fehacientemente que la cónyuge se encontraba embarazada al momento de realizar el trámite de divorcio administrativo, lo mismo sucederá si se acredita que no han liquidado la sociedad conyugal, sufriendo ambos las penas que establezca el código de la materia.*
 
 *REFORMA SIN VIGENCIA.- Adicionado un párrafo segundo, recorriéndose en su orden los actuales segundo, tercero y cuarto para ser tercero, cuarto y quinto, reformando además el actual párrafo quinto por artículo Único del Decreto No. 1442, publicado en el Periódico Oficial “Tierra y Libertad” No. 5194 de fecha 2014/06/11. Vigencia 2014/06/12. Antes decía: El divorcio así obtenido, no surtirá efectos legales si se comprueba que los cónyuges tienen hijos menores de veinticinco años de edad con los que tengan obligación alimentaría o que siendo mayores de esa edad dependen económicamente de los divorciantes, lo mismo sucederá si se acredita que no han liquidado la sociedad conyugal sufriendo ambos las penas que establezca el código de la materia.*
 
 *REFORMA SIN VIGENCIA.- Reformado por Artículo Primero del Decreto No. 436 publicado en el Periódico Oficial “Tierra y Libertad” No. 4809 de fecha 2010/06/16. Vigencia: 2010/06/17. Antes decía: EL DIVORCIO ADMINISTRATIVO.- El divorcio administrativo procede a petición expresa de los cónyuges casados dentro del Estado de Morelos o tengan su domicilio habitual en él, bajo el régimen de separación de bienes o que habiendo tenido algún tipo de sociedad conyugal, ésta se haya liquidado de común acuerdo. Debe tramitarse ante la Dirección General del Registro Civil del Estado de Morelos, comprobando con copias certificadas lo siguiente:*
 
-La Dirección General del Registro Civil, previa identificación de los consortes levantará un acta en la que se hará constar la solicitud de divorcio y citará a los cónyuges a que se presenten a ratificarla dentro de los quince días siguientes.
+*La Dirección General del Registro Civil, previa identificación de los consortes levantará un acta en la que se hará constar la solicitud de divorcio y citará a los cónyuges a que se presenten a ratificarla dentro de los quince días siguientes.*
 
-Si los consortes ratifican, en ese acto se recibirán dos testigos debidamente identificados a quienes les consten los datos manifestados en la solicitud de divorcio y la Dirección General del Registro Civil los declarará divorciados, levantando el acta respectiva y haciendo la anotación correspondiente en la de matrimonio y en la de nacimiento.
+*Si los consortes ratifican, en ese acto se recibirán dos testigos debidamente identificados a quienes les consten los datos manifestados en la solicitud de divorcio y la Dirección General del Registro Civil los declarará divorciados, levantando el acta respectiva y haciendo la anotación correspondiente en la de matrimonio y en la de nacimiento.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo cuarto del Decreto No. 357, publicado en el Periódico Oficial “Tierra y Libertad” No. 4549 de 2007/08/15. Vigencia: 2007/08/16. Antes decía:*
 
-EL DIVORCIO ADMINISTRATIVO. El divorcio administrativo procede a petición expresa de los cónyuges casados bajo el régimen de separación de bienes o que habiendo tenido algún tipo de sociedad conyugal, ésta se haya liquidado de común acuerdo. Debe tramitarse ante el Oficial del Registro Civil del lugar donde tuvieron su último domicilio o donde contrajeron matrimonio; comprobando con copias certificadas lo siguiente:
+*EL DIVORCIO ADMINISTRATIVO. El divorcio administrativo procede a petición expresa de los cónyuges casados bajo el régimen de separación de bienes o que habiendo tenido algún tipo de sociedad conyugal, ésta se haya liquidado de común acuerdo. Debe tramitarse ante el Oficial del Registro Civil del lugar donde tuvieron su último domicilio o donde contrajeron matrimonio; comprobando con copias certificadas lo siguiente:*
 
-1.- Ser mayores de edad, no tener hijos en común.
+*1.- Ser mayores de edad, no tener hijos en común.*
 
-2.- Tener hijos mayores de veinticinco años que ya no tengan derecho a recibir alimentos.
+*2.- Tener hijos mayores de veinticinco años que ya no tengan derecho a recibir alimentos.*
 
-El Oficial del Registro Civil, previa identificación de los consortes, levantarán un acta en que harán constar la solicitud del divorcio y citará a los cónyuges para que se presenten a ratificarla dentro de los quince días siguientes.
+*El Oficial del Registro Civil, previa identificación de los consortes, levantarán un acta en que harán constar la solicitud del divorcio y citará a los cónyuges para que se presenten a ratificarla dentro de los quince días siguientes.*
 
-Si los consortes ratifican, en ese acto se recibirán dos testigos debidamente identificados a quienes les consten los datos manifestados en la solicitud de divorcio y el Oficial del Registro Civil los declarará divorciados, levantando el acta respectiva y haciendo la anotación correspondiente en la del matrimonio.
+*Si los consortes ratifican, en ese acto se recibirán dos testigos debidamente identificados a quienes les consten los datos manifestados en la solicitud de divorcio y el Oficial del Registro Civil los declarará divorciados, levantando el acta respectiva y haciendo la anotación correspondiente en la del matrimonio.*
 
-El divorcio así obtenido, no surtirá efectos legales si se comprueba que los cónyuges tienen hijos menores de veinticinco años de edad o que siendo mayores dependen económicamente de los divorciantes, lo mismo sucederá si se acredita que no han liquidado la sociedad conyugal, sufriendo ambos las penas que establezca el código de la materia.
+*El divorcio así obtenido, no surtirá efectos legales si se comprueba que los cónyuges tienen hijos menores de veinticinco años de edad o que siendo mayores dependen económicamente de los divorciantes, lo mismo sucederá si se acredita que no han liquidado la sociedad conyugal, sufriendo ambos las penas que establezca el código de la materia.*
 
 *OBSERVACIÓN GENERAL.- El Decreto No. 1442, publicado en el Periódico Oficial “Tierra y Libertad” No. 5194 de fecha 2014/06/11, establece que se reforma el presente artículo; sin embargo dentro del cuerpo del mismo sólo esta adicionando un segundo párrafo y reforma el párrafo cuarto. No encontrándose fe de erratas a la fecha.*
 
@@ -4468,7 +4468,7 @@ VI. En el caso de adopción internacional, el adoptante deberá acreditar su leg
 
 *REFORMA VIGENTE.- Reformadas las fracciones III y V por Artículo Tercero del Decreto No. 355 de fecha 2010/04/21. Antes decía: III. Si hubieren transcurrido menos de tres meses del abandono, se decretará el depósito de quien se pretenda adoptar a favor del presunto adoptante, entretanto se consuma dicho plazo;*
 
-V. En el supuesto en que el menor haya sido entregado a alguna institución pública por quienes ejerzan la patria potestad para promover su adopción, no se requerirá que transcurra el plazo de tres meses; y
+*V. En el supuesto en que el menor haya sido entregado a alguna institución pública por quienes ejerzan la patria potestad para promover su adopción, no se requerirá que transcurra el plazo de tres meses; y*
 
 ###### ARTÍCULO 510.
 
@@ -5032,7 +5032,7 @@ Derogado
 
 *REFORMA VIGENTE.- Derogado por artículo cuarto del Decreto No. 357, publicado en el Periódico Oficial “Tierra y Libertad” No. 4549 de 2007/08/15. Vigencia: 2007/08/16. Antes decía:*
 
-REVISIÓN DE SENTENCIA OFICIOSA. La revisión de las sentencias recaídas en los juicios sobre rectificación de actas del Registro Civil y sobre nulidad de matrimonio, abre de oficio la segunda instancia con intervención del Ministerio Público. Aunque las partes no expresaren agravios ni promovieren pruebas, el tribunal examinará la legalidad de la sentencia de primera instancia, quedando en suspenso sus efectos hasta que se dicte resolución. En igual forma se procederá cuando por disposición expresa de la ley tenga lugar la revisión de oficio.
+*REVISIÓN DE SENTENCIA OFICIOSA. La revisión de las sentencias recaídas en los juicios sobre rectificación de actas del Registro Civil y sobre nulidad de matrimonio, abre de oficio la segunda instancia con intervención del Ministerio Público. Aunque las partes no expresaren agravios ni promovieren pruebas, el tribunal examinará la legalidad de la sentencia de primera instancia, quedando en suspenso sus efectos hasta que se dicte resolución. En igual forma se procederá cuando por disposición expresa de la ley tenga lugar la revisión de oficio.*
 
 ###### ARTÍCULO 572.
 
@@ -6397,8 +6397,6 @@ SOLICITUD DE INFORMACIÓN DE OTORGAMIENTO DE TESTAMENTOS. Una vez radicado el ju
 ###### ARTÍCULO 703.
 
 NECESIDAD DE UN TESTAMENTO VÁLIDO PARA LA APERTURA DE LA TESTAMENTARÍA. La herencia testamentaria se abre cuando hay testamento válido otorgado de acuerdo con las formalidades establecidas por la Ley. Si el testador dispone sólo de una parte de sus bienes, por el resto se abrirá la sucesión intestada, tramitándose conjuntamente y bajo la común representación del albacea testamentario
-
-.
 
 ###### ARTÍCULO 704.
 

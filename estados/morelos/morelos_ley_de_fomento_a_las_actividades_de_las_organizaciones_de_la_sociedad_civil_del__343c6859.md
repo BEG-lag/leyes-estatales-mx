@@ -71,7 +71,7 @@ VI.- Procurar la coordinación entre las Organizaciones y las Dependencias y Ent
 
 *REFORMA VIGENTE.- Reformados los incisos o) y p) y se adiciona un inciso q), todos de la fracción I, por artículo Único del Decreto No. 1356, publicado en el Periódico Oficial “Tierra y Libertad” No. 5188 de fecha 2014/05/28. Vigencia 2014/05/29. Antes decían: o) Asistencia Alimentaría, y*
 
-p) Cooperación para el desarrollo Comunitario y Asistencia Pública.
+*p) Cooperación para el desarrollo Comunitario y Asistencia Pública.*
 
 *REFORMA VIGENTE.- Reformada la fracción VI por artículo Primero del Decreto No.1217 publicado en el Periódico Oficial “Tierra y Libertad” No. 5158 de fecha 2014/01/22. Vigencia 2014/01/23. Antes decía: VI. Procurar la coordinación entre las asociaciones y sociedades civiles y las Dependencias y Entidades del gobierno estatal y municipal.*
 
@@ -153,17 +153,17 @@ IV. Dos personas representantes de las organizaciones, los cuales serán designa
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforman las fracciones I, II, III y IV, por Artículo Único del Decreto No. 451, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo \*9.- …*
+*REFORMA VIGENTE.- Se reforman las fracciones I, II, III y IV, por Artículo Único del Decreto No. 451, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo 9.- …*
 
-…
+*…*
 
-I. Un representante de la Secretaría,
+*I. Un representante de la Secretaría,*
 
-II. Un representante de la Secretaría de la Contraloría Estatal o Municipal según corresponda.
+*II. Un representante de la Secretaría de la Contraloría Estatal o Municipal según corresponda.*
 
-III.- Un representante del Poder Legislativo del Estado, que para el caso de la Comisión Estatal, deberá ser el Diputado Presidente de la Comisión de Participación Ciudadana y Reforma Política; Respecto de las Comisiones Municipales, será el Regidor que presida dicha Comisión; En el supuesto de que no exista esta Comisión en algunos Municipios, corresponderá al cabildo designar al Regidor que represente al Municipio.
+*III.- Un representante del Poder Legislativo del Estado, que para el caso de la Comisión Estatal, deberá ser el Diputado Presidente de la Comisión de Participación Ciudadana y Reforma Política; Respecto de las Comisiones Municipales, será el Regidor que presida dicha Comisión; En el supuesto de que no exista esta Comisión en algunos Municipios, corresponderá al cabildo designar al Regidor que represente al Municipio.*
 
-IV. Dos representantes de las organizaciones, los cuales serán designados conforme la convocatoria y al procedimiento establecido en el reglamento de la presente Ley.
+*IV. Dos representantes de las organizaciones, los cuales serán designados conforme la convocatoria y al procedimiento establecido en el reglamento de la presente Ley.*
 
 *REFORMA VIGENTE.- Reformada la fracción III por artículo Único del Decreto No. 1219 publicado en el Periódico Oficial “Tierra y Libertad” No. 5158 de fecha 2014/01/22. Vigencia 2014/01/23. Antes decía: III. Un representante del Poder Legislativo del Estado, el cual para el caso de la Comisión Estatal, será el diputado presidente de la Comisión de Participación Ciudadana; para el caso de las Comisiones Municipales será el regidor encargado de la propia comisión; y*
 
@@ -213,11 +213,11 @@ La comisión deberá establecer las disposiciones reglamentarias necesarias para
 
 *REFORMA VIGENTE.- Se reforma la fracción VIII, por Artículo Único del Decreto No. 451, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo 11.- …*
 
-I. a la VII. …
+*I. a la VII. …*
 
-VIII. Entregar un informe semestral de las acciones de fomento y de los apoyos y estímulos otorgados a favor de organizaciones que se acojan a esta ley, al Titular del Ejecutivo Estatal o Municipal, según sea el caso para efectos de su evaluación y publicación en términos de lo dispuesto por la Ley de Información Pública, Estadística y Protección de Datos Personales del Estado de Morelos.
+*VIII. Entregar un informe semestral de las acciones de fomento y de los apoyos y estímulos otorgados a favor de organizaciones que se acojan a esta ley, al Titular del Ejecutivo Estatal o Municipal, según sea el caso para efectos de su evaluación y publicación en términos de lo dispuesto por la Ley de Información Pública, Estadística y Protección de Datos Personales del Estado de Morelos.*
 
-…
+*…*
 
 #### CAPÍTULO TERCERO · DE LOS DERECHOS Y OBLIGACIONES DE LAS ORGANIZACIONES
 
@@ -265,11 +265,11 @@ VIII. Notificar a la Secretaría la disolución de la organización, así como e
 
 *REFORMA VIGENTE.- Se reforman las fracciones VII y VIII, por Artículo Único del Decreto No. 451, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo 13.- …*
 
-I. a la VI. …
+*I. a la VI. …*
 
-VII. Promover la profesionalización y capacitación de sus integrantes.
+*VII. Promover la profesionalización y capacitación de sus integrantes.*
 
-VIII. Notificar a la Secretaría la disolución de la organización, así como el destino y beneficiario de los bienes que le hayan sido otorgados como apoyo, en términos de la disolución.
+*VIII. Notificar a la Secretaría la disolución de la organización, así como el destino y beneficiario de los bienes que le hayan sido otorgados como apoyo, en términos de la disolución.*
 
 *OBSERVACIÓN GENERAL.- En el Artículo Único del Decreto No. 451, se observa que establece un párrafo segundo quedando como “…”, sin embargo, el presente artículo no cuenta con un segundo párrafo. Sin que a la fecha exista fe de erratas al respecto.*
 
@@ -301,7 +301,7 @@ La Secretaría Estatal, con el objeto de mantener el registro actualizado de las
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por Artículo Único del Decreto No. 451, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo \*18.- La Secretaría Estatal, con el objeto de mantener el registro actualizado de las organizaciones participantes deberá llevar el control en los libros de gobierno que para el efecto se autoricen con la firma del Secretario, debidamente entresellados y foliados.*
+*REFORMA VIGENTE.- Reformado por Artículo Único del Decreto No. 451, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo 18.- La Secretaría Estatal, con el objeto de mantener el registro actualizado de las organizaciones participantes deberá llevar el control en los libros de gobierno que para el efecto se autoricen con la firma del Secretario, debidamente entresellados y foliados.*
 
 *OBSERVACIÓN GENERAL.- Fe de erratas publicada en el Periódico Oficial “Tierra y Libertad” No. 4592 de 2008/02/06.*
 
@@ -325,13 +325,13 @@ f) Nombre de las personas que las integran.
 
 *REFORMA VIGENTE.- Se reforman los incisos b y f, por Artículo Único del Decreto No. 451, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo 19.- …*
 
-a) …
+*a) …*
 
-b) Nombre del o los representantes;
+*b) Nombre del o los representantes;*
 
-c) a la e) …
+*c) a la e) …*
 
-f) Integrantes.
+*f) Integrantes.*
 
 ###### Artículo 20.
 
@@ -373,11 +373,11 @@ IX.- Realizar actividades de autobeneficio o beneficio mutuo, distribuir remanen
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma la fracción IX, por Artículo Único del Decreto No. 451, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo \*23.- …*
+*REFORMA VIGENTE.- Se reforma la fracción IX, por Artículo Único del Decreto No. 451, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo 23.- …*
 
-I. a la VIII.- …
+*I. a la VIII.- …*
 
-IX.- Realizar actividades de autobeneficio o beneficio mutuo, distribuir remanentes financieros o materiales provenientes de los apoyos o estímulos públicos entre sus integrantes.
+*IX.- Realizar actividades de autobeneficio o beneficio mutuo, distribuir remanentes financieros o materiales provenientes de los apoyos o estímulos públicos entre sus integrantes.*
 
 *REFORMA VIGENTE.- Adicionadas las fracciones VIII y IX por artículo Único del Decreto No. 1357, publicado en el Periódico Oficial “Tierra y Libertad” No. 5188 de fecha 2014/05/28. Vigencia 2014/05/29.*
 

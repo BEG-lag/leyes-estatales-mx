@@ -61,7 +61,7 @@ VIII.- Los demás servidores públicos en los términos que establezcan esta Ley
 
 *REFORMA VIGENTE.- Reformadas las fracciones II (SIN VIGENCIA) y III por artículo primero del Decreto No. 2, publicado en el Periódico Oficial “Tierra y Libertad” No. 5984 de fecha 2021/09/09. Vigencia: 2021/09/10. Antes decía: II.- El Consejo de la Judicatura Estatal;*
 
-III.- Los Juzgados de Primera Instancia;
+*III.- Los Juzgados de Primera Instancia;*
 
 *VINCULACION.- La fracción VIII remite al Código Procesal Civil para el Estado Libre y Soberano de Morelos y al Código de Procedimientos Penales para el Estado Libre y Soberano de Morelos.*
 
@@ -95,15 +95,15 @@ VII.- Las demás que los ordenamientos legales les impongan.
 
 *REFORMA VIGENTE.- Se Reforma la fracción II del Artículo 5, por ARTÍCULO ÚNICO del Decreto número 1099, publicado en el Periódico Oficial “Tierra y Libertad” No. 6208, de fecha 2023/07/12. Vigencia: 2023/07/13. Antes decía: Artículo 5. …*
 
-I. …
+*I. …*
 
-II.- Ajustar sus procedimientos y resoluciones a las leyes;
+*II.- Ajustar sus procedimientos y resoluciones a las leyes;*
 
-III. a la VII. …
+*III. a la VII. …*
 
 *REFORMA VIGENTE.- Reformadas las fracciones V y VI por artículo primero y adicionada la fracción VII por artículo segundo del Decreto No. 2, publicado en el Periódico Oficial “Tierra y Libertad” No. 5984 de fecha 2021/09/09. Vigencia: 2021/09/10. Antes decía: V.- Proporcionar a las autoridades competentes los datos e informes que éstos pidan, cuando así proceda conforme a la ley; y*
 
-VI.- Las demás que los ordenamientos legales les impongan;
+*VI.- Las demás que los ordenamientos legales les impongan;*
 
 ###### ARTÍCULO 6.
 
@@ -113,7 +113,7 @@ Son días y horas hábiles para el despacho en el Tribunal Superior de Justicia,
 
 *REFORMA VIGENTE.- Reformado por artículo cuarto del Decreto No. 1307, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07. Antes decía: Son días y horas hábiles para el despacho en el Tribunal Superior de Justicia, Junta de Administración, Vigilancia y Disciplina del Poder Judicial; Juzgados de Primera Instancia, Menores y de Paz, de lunes a viernes, de las ocho a las quince horas, salvo los días en que oficialmente se suspendan las labores. Quedan exceptuados los asuntos de carácter penal y los casos en que por disposición de la ley o a juicio del Pleno del Tribunal o de la Junta de Administración, Vigilancia y Disciplina del Poder Judicial, en su caso, fuere necesario laborar en días y horas diversos.*
 
-Así mismo, por cuanto a la materia laboral se estará a lo dispuesto por los artículos 715 y 716; de la Ley Federal del Trabajo; así como lo establecido en el ordinal 928, fracción III, del mismo ordenamiento federal, en este último caso, la Junta de Administración, Vigilancia y Disciplina del Poder Judicial determinará el personal que cubrirá las guardias permanentes.
+*Así mismo, por cuanto a la materia laboral se estará a lo dispuesto por los artículos 715 y 716; de la Ley Federal del Trabajo; así como lo establecido en el ordinal 928, fracción III, del mismo ordenamiento federal, en este último caso, la Junta de Administración, Vigilancia y Disciplina del Poder Judicial determinará el personal que cubrirá las guardias permanentes.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo primero y adicionado el párrafo segundo por artículo segundo del Decreto No. 2, publicado en el Periódico Oficial “Tierra y Libertad” No. 5984 de fecha 2021/09/09. Vigencia: 2021/09/10. Antes decía: Son días y horas hábiles para el despacho en el Tribunal Superior de Justicia, Consejo de la Judicatura Estatal, Juzgados de Primera Instancia, Menores y de Paz, de lunes a viernes, de las ocho a las quince horas, salvo los días en que oficialmente se suspendan las labores. Quedan exceptuados los asuntos de carácter penal y los casos en que por disposición de la ley o a juicio del pleno del tribunal o del Consejo, en su caso, fuere necesario laborar en días y horas diversos.*
 
@@ -229,7 +229,7 @@ Tratándose del sistema penal acusatorio y adversarial, los juzgados podrán int
 
 *REFORMA VIGENTE.- Reformados los párrafos primero y segundo (SIN VIGENCIA) por artículo primero del Decreto No. 2, publicado en el Periódico Oficial “Tierra y Libertad” No. 5984 de fecha 2021/09/09. Vigencia: 2021/09/10. Antes decía: En cada distrito judicial y en cada demarcación habrá el número de juzgados de primera instancia y menores que fueren necesarios, en materia civil, penal o mixta, los que serán denominados conforme al número progresivo que les asigne el Tribunal Superior de Justicia y tendrán su residencia en la cabecera distrital o demarcacional o en el lugar que el Pleno del propio Tribunal determine, sin modificar su jurisdicción.*
 
-El Pleno del Tribunal podrá acordar, dentro de las posibilidades presupuestales, la conformación de Juzgados, integrados cada uno de ellos por los Jueces que sean necesarios para una mejor prestación del servicio judicial, quienes actuarán de forma unitaria o colegiada de conformidad con lo dispuesto por la Ley. En estos casos el Pleno designará a uno de los Jueces como coordinador.
+*El Pleno del Tribunal podrá acordar, dentro de las posibilidades presupuestales, la conformación de Juzgados, integrados cada uno de ellos por los Jueces que sean necesarios para una mejor prestación del servicio judicial, quienes actuarán de forma unitaria o colegiada de conformidad con lo dispuesto por la Ley. En estos casos el Pleno designará a uno de los Jueces como coordinador.*
 
 *REFORMA VIGENTE.- Reformado el párrafo tercero por artículo TERCERO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decía: Tratándose del sistema penal acusatorio y adversarial, los juzgados podrán integrarse con jueces que asuman atribuciones de garantía y de juicio oral, siempre y cuando un mismo juez no desempeñe ambas funciones en un mismo asunto.*
 
@@ -285,9 +285,9 @@ Los magistrados del Tribunal Superior de Justicia, ejercerán sus funciones en p
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1307, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07. Antes decía: Los Magistrados Numerarios del Tribunal Superior de Justicia, ejercerán sus funciones en Pleno o en Salas, según lo determine esta Ley; podrán ser cambiados de adscripción de Sala cuando así lo aprueben, por lo menos, las dos terceras partes de los Magistrados Numerarios integrantes del propio Tribunal.*
 
-Los Magistrados Interinos, cubrirán las ausencias temporales superiores a treinta días y ausencias definitivas de los Magistrados Numerarios, en este último caso, hasta en tanto haga la designación correspondiente el Congreso del Estado de Morelos, y entre en funciones el profesionista designado como Magistrado Numerario.
+*Los Magistrados Interinos, cubrirán las ausencias temporales superiores a treinta días y ausencias definitivas de los Magistrados Numerarios, en este último caso, hasta en tanto haga la designación correspondiente el Congreso del Estado de Morelos, y entre en funciones el profesionista designado como Magistrado Numerario.*
 
-Durante su ejercicio, los Magistrados Interinos integrarán la Sala correspondiente a quien suplan, además tendrán voz y voto en el Pleno y tendrá las mismas consideraciones y prerrogativas que un Magistrado Numerario.
+*Durante su ejercicio, los Magistrados Interinos integrarán la Sala correspondiente a quien suplan, además tendrán voz y voto en el Pleno y tendrá las mismas consideraciones y prerrogativas que un Magistrado Numerario.*
 
 *REFORMA SIN VIGENCIA.- Adicionados los párrafos segundo y tercero por artículo Segundo del Decreto No. 1371, publicado en el Periódico Oficial “Tierra y Libertad” No. 5187 de fecha 2014/05/21. Vigencia 2014/05/22.*
 
@@ -333,11 +333,11 @@ b) Sea por retiro forzoso al alcanzar la edad máxima de setenta años de edad o
 
 *NOTAS:*
 
-*REFORMA VIGENTE: - Se Reforma el Artículo 26 Bis, por ARTÍCULO PRIMERO dispositivo del Decreto 1102, publicado en el Periódico Oficial “Tierra y Libertad” número 6209 EXTRAORDINARIA, de fecha 2023/07/14. Vigencia: 2023/07/14. Antes decía: ARTÍCULO \*26 BIS.- Los Magistrados del Poder Judicial del Estado de Morelos tendrán derecho al Haber por Retiro, en los casos que la Constitución Política del Estado Libre y Soberano de Morelos determina, cuando:*
+*REFORMA VIGENTE: - Se Reforma el Artículo 26 Bis, por ARTÍCULO PRIMERO dispositivo del Decreto 1102, publicado en el Periódico Oficial “Tierra y Libertad” número 6209 EXTRAORDINARIA, de fecha 2023/07/14. Vigencia: 2023/07/14. Antes decía: ARTÍCULO 26 BIS.- Los Magistrados del Poder Judicial del Estado de Morelos tendrán derecho al Haber por Retiro, en los casos que la Constitución Política del Estado Libre y Soberano de Morelos determina, cuando:*
 
-a) Sea por retiro forzoso al alcanzar la edad máxima de sesenta y cinco años de edad o les sobrevenga incapacidad física o mental que los imposibilite para el desempeño del cargo, o
+*a) Sea por retiro forzoso al alcanzar la edad máxima de sesenta y cinco años de edad o les sobrevenga incapacidad física o mental que los imposibilite para el desempeño del cargo, o*
 
-b) Se cumplan los plazos máximos de seis años sin ser ratificado, o catorce años en el ejercicio del cargo de Magistrado.
+*b) Se cumplan los plazos máximos de seis años sin ser ratificado, o catorce años en el ejercicio del cargo de Magistrado.*
 
 *OBSERVACIÓN GENERAL.- El artículo cuarto dispositivo del Decreto no. 1307 refiere una reforma al inciso a) del artículo 26 Bis, sin embargo dentro del cuerpo del Decreto no se prevé ninguna modificación al respecto. No encontrándose fe de erratas a la fecha.*
 
@@ -349,11 +349,11 @@ Al separarse del cargo, los magistrados y magistradas a que se refiere el artíc
 
 *NOTAS:*
 
-*REFORMA VIGENTE: - Se Reforma el Artículo 26 Ter, por ARTÍCULO PRIMERO dispositivo del Decreto 1102, publicado en el Periódico Oficial “Tierra y Libertad” número 6209 EXTRAORDINARIA, de fecha 2023/07/14. Vigencia: 2023/07/14. Antes decía: ARTÍCULO \*26 TER.- El Haber por Retiro consiste en una prestación económica que se cubrirá mediante único pago, en una sola exhibición, el cual se integrará por lo siguiente:*
+*REFORMA VIGENTE: - Se Reforma el Artículo 26 Ter, por ARTÍCULO PRIMERO dispositivo del Decreto 1102, publicado en el Periódico Oficial “Tierra y Libertad” número 6209 EXTRAORDINARIA, de fecha 2023/07/14. Vigencia: 2023/07/14. Antes decía: ARTÍCULO 26 TER.- El Haber por Retiro consiste en una prestación económica que se cubrirá mediante único pago, en una sola exhibición, el cual se integrará por lo siguiente:*
 
-I. El equivalente a tres meses del salario que el Magistrado perciba en el momento en que corresponda el pago de esta prestación, y
+*I. El equivalente a tres meses del salario que el Magistrado perciba en el momento en que corresponda el pago de esta prestación, y*
 
-II. El equivalente a un mes de salario por cada dos años de servicios prestados como Magistrado.
+*II. El equivalente a un mes de salario por cada dos años de servicios prestados como Magistrado.*
 
 *REFORMA VIGENTE.- Adicionado por artículo único del Decreto No. 2014, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281, de fecha 2015/04/22. Vigencia: 2015/04/23.*
 
@@ -371,9 +371,9 @@ El área competente del tribunal de que se trate, procederá a efectuar el cálc
 
 *NOTAS:*
 
-*REFORMA VIGENTE: - Se Reforma el Artículo 26 Quinquies, por ARTÍCULO PRIMERO dispositivo del Decreto 1102, publicado en el Periódico Oficial “Tierra y Libertad” número 6209 EXTRAORDINARIA, de fecha 2023/07/14. Vigencia: 2023/07/14. Antes decía: ARTÍCULO \*26 QUINQUIES.- El área competente del Tribunal de que se trate procederá a efectuar el cálculo de la prestación que corresponda al Magistrado por concepto de haber por retiro, y una vez determinada esa cuantía del Haber por Retiro se procederá a su liquidación; para lo cual se deberá notificar al interesado el acuerdo en que se determine la cuantía, señalando con precisión los trámites que deban cubrirse para obtener el pago de esta prestación.*
+*REFORMA VIGENTE: - Se Reforma el Artículo 26 Quinquies, por ARTÍCULO PRIMERO dispositivo del Decreto 1102, publicado en el Periódico Oficial “Tierra y Libertad” número 6209 EXTRAORDINARIA, de fecha 2023/07/14. Vigencia: 2023/07/14. Antes decía: ARTÍCULO 26 QUINQUIES.- El área competente del Tribunal de que se trate procederá a efectuar el cálculo de la prestación que corresponda al Magistrado por concepto de haber por retiro, y una vez determinada esa cuantía del Haber por Retiro se procederá a su liquidación; para lo cual se deberá notificar al interesado el acuerdo en que se determine la cuantía, señalando con precisión los trámites que deban cubrirse para obtener el pago de esta prestación.*
 
-Cuando durante la tramitación del Haber por Retiro falleciere el Magistrado, esta prestación se deberá otorgar a sus beneficiarios.
+*Cuando durante la tramitación del Haber por Retiro falleciere el Magistrado, esta prestación se deberá otorgar a sus beneficiarios.*
 
 *REFORMA VIGENTE.- Adicionado por artículo único del Decreto No. 2014, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281, de fecha 2015/04/22. Vigencia: 2015/04/23.*
 
@@ -383,9 +383,9 @@ Cuando la conclusión del plazo para el ejercicio del cargo ocurra por cuestión
 
 *NOTAS:*
 
-*REFORMA VIGENTE: - Se Reforma el Artículo 26 Sexies, por ARTÍCULO PRIMERO dispositivo del Decreto 1102, publicado en el Periódico Oficial “Tierra y Libertad” número 6209 EXTRAORDINARIA, de fecha 2023/07/14. Vigencia: 2023/07/14. Antes decía: ARTÍCULO \*26 SEXIES.- Las disposiciones contenidas en los artículos 26 Bis, 26 Ter, 26 Quater y 26 Quinquies de esta Ley, referentes al Haber por Retiro, resultan aplicables para los Magistrados del Tribunal de lo Contencioso Administrativo y del Tribunal Unitario de Justicia para Adolescentes.*
+*REFORMA VIGENTE: - Se Reforma el Artículo 26 Sexies, por ARTÍCULO PRIMERO dispositivo del Decreto 1102, publicado en el Periódico Oficial “Tierra y Libertad” número 6209 EXTRAORDINARIA, de fecha 2023/07/14. Vigencia: 2023/07/14. Antes decía: ARTÍCULO 26 SEXIES.- Las disposiciones contenidas en los artículos 26 Bis, 26 Ter, 26 Quater y 26 Quinquies de esta Ley, referentes al Haber por Retiro, resultan aplicables para los Magistrados del Tribunal de lo Contencioso Administrativo y del Tribunal Unitario de Justicia para Adolescentes.*
 
-De la misma manera, las disposiciones antes señaladas resultarán aplicables a los Magistrados del Tribunal Electoral de Morelos que hayan fungido antes de la Reforma Constitucional en Materia Político-Electoral y que no hayan sido ratificados por el Senado de la República.
+*De la misma manera, las disposiciones antes señaladas resultarán aplicables a los Magistrados del Tribunal Electoral de Morelos que hayan fungido antes de la Reforma Constitucional en Materia Político-Electoral y que no hayan sido ratificados por el Senado de la República.*
 
 *REFORMA VIGENTE.- Adicionado por artículo único del Decreto No. 2014, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281, de fecha 2015/04/22. Vigencia: 2015/04/23.*
 
@@ -471,31 +471,31 @@ XXVIII.- Las demás que le confieran la Constitución de los Estados Unidos Mexi
 
 *REFORMA VIGENTE: Se reforma la fracción V del artículo 29 del presente ordenamiento, por ARTÍCULO ÚNICO dispositivo del Decreto 2131, publicado en el Periódico Oficial “Tierra y Libertad” número 6335, de fecha 2024/07/31. Vigencia: 2024/08/01. Antes decía: ARTÍCULO 29.- …*
 
-I.- a la XIV.- …
+*I.- a la XIV.- …*
 
-XV.- Elegir cada dos años al Presidente del Tribunal Superior de Justicia;
+*XV.- Elegir cada dos años al Presidente del Tribunal Superior de Justicia;*
 
-XVI.- a XXVII.- …
+*XVI.- a XXVII.- …*
 
 *REFORMA VIGENTE.- Se Reforma la fracción XXV del Articulo 29; y se Adiciona en el Artículo 29 una fracción XXVII y se recorre esta última para quedar como XXVIII; todos de la Ley Orgánica del Poder Judicial del Estado de Morelos, por ARTÍCULOS PRIMERO y SEGUNDO dispositivos del Decreto 1102, publicado en el Periódico Oficial “Tierra y Libertad” número 6209 EXTRAORDINARIA, de fecha 2023/07/14. Vigencia: 2023/07/14. Antes decía: Artículo 29.- …*
 
-I. a la XXIV. …
+*I. a la XXIV. …*
 
-XXV.- Expedir su propio reglamento; y
+*XXV.- Expedir su propio reglamento; y*
 
-XXVI.- …
+*XXVI.- …*
 
-XXVII.- Las demás que le confieran la Constitución de la Republica, la Constitución del Estado y las leyes.
+*XXVII.- Las demás que le confieran la Constitución de la Republica, la Constitución del Estado y las leyes.*
 
 *REFORMA VIGENTE.- Reformada la fracción XIV por artículo primero, derogada la fracción XXIII por artículo segundo y reformada las fracciones I y XVI por artículo cuarto del Decreto No. 1307, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07. Antes decía: I.- Iniciar ante el Congreso del Estado las Leyes y Decretos que tiendan a mejorar la organización de los Tribunales, la Legislación Civil y Penal, los Procedimientos Judiciales y, en general, los ordenamientos relacionados con la mejor administración de justicia;*
 
-XIV.- Nombrar, remover y cambiar de adscripción al Secretario General de Acuerdos, a los Secretarios de Acuerdos de la Salas, a los Secretarios de Amparos, Actuarios, Secretarios de estudio y cuenta, y oficiales judiciales adscritos a las áreas antes citadas, todos ellos del Tribunal;
+*XIV.- Nombrar, remover y cambiar de adscripción al Secretario General de Acuerdos, a los Secretarios de Acuerdos de la Salas, a los Secretarios de Amparos, Actuarios, Secretarios de estudio y cuenta, y oficiales judiciales adscritos a las áreas antes citadas, todos ellos del Tribunal;*
 
-XXIII.- Derogada.
+*XXIII.- Derogada.*
 
-XXVI.- Conocer de las excusas, recusaciones y conflictos de competencia de los jueces o Tribunales Laborales, y
+*XXVI.- Conocer de las excusas, recusaciones y conflictos de competencia de los jueces o Tribunales Laborales, y*
 
-XXVII.- Las demás que le confieran las leyes.
+*XXVII.- Las demás que le confieran las leyes.*
 
 *OBSERVACIÓN GENERAL.- Los artículos primero y segundo respectivamente únicamente señalan la reforma de la fracción XIV y derogación de la fracción XXIII, máxime cuando esta última fracción ya se encontraba derogada a la fecha de publicación del Decreto 1307. En ese sentido, no se señalan de manera específica las demás disposiciones jurídicas a modificar, pues se reforman a su vez las fracciones XXVI y XXVII. El artículo dispositivo cuarto señala una reforma a la fracción XVI, sin embargo dentro del cuerpo del Decreto no se contempla dicha modificación. No encontrándose fe de erratas a la fecha.*
 
@@ -503,11 +503,11 @@ XXVII.- Las demás que le confieran las leyes.
 
 *REFORMA VIGENTE.- Reformadas las fracciones XII y XIV por Artículo Primero y derogadas las fracciones IV y XIII por Artículo Tercero del Decreto No. 890, publicado en el Periódico Oficial “Tierra y Libertad” No. 4629 de fecha 2008/07/23. Vigencia: 2008/07/24. Antes decía: XII.- Llamar a su presencia a los Jueces para asuntos relacionados con la buena marcha de la administración de justicia, y pedir en cualquier tiempo copia de diligencias o los expedientes originales que se tramiten en los juzgados, cuidando de no interrumpir los términos previstos en la ley ni el regular procedimiento;*
 
-XIV.- Nombrar, remover y cambiar de adscripción al Secretario General de Acuerdos, a los Secretarios de Acuerdos de la Salas, a los Secretarios de Amparos, Actuarios y Secretarios de estudio y cuenta, todos ellos del Tribunal;
+*XIV.- Nombrar, remover y cambiar de adscripción al Secretario General de Acuerdos, a los Secretarios de Acuerdos de la Salas, a los Secretarios de Amparos, Actuarios y Secretarios de estudio y cuenta, todos ellos del Tribunal;*
 
-IV.- Conocer de las causas por delitos comunes u oficiales de los Jueces;
+*IV.- Conocer de las causas por delitos comunes u oficiales de los Jueces;*
 
-XIII.- Acordar la práctica de visitas a los Juzgados y otras dependencias del Poder Judicial, en comisión de uno o varios Magistrados;
+*XIII.- Acordar la práctica de visitas a los Juzgados y otras dependencias del Poder Judicial, en comisión de uno o varios Magistrados;*
 
 *OBSERVACION: En la fracción XIV dice: Secretarios de Acuerdos de la Salas; debe decir: Secretarios de Acuerdos de las Salas, no ha sido publicado en el Periódico Oficial Fe de erratas al respecto.*
 
@@ -589,9 +589,9 @@ XIX.- Las demás que le confieran las leyes.
 
 *REFORMA VIGENTE.- Reformada la fracción XI por Artículo Primero y derogadas las fracciones XV y XVI por Artículo Tercero del Decreto No. 890, publicado en el Periódico Oficial “Tierra y Libertad” No. 4629 de fecha 2008/07/23. Vigencia: 2008/07/24. Antes decía: XI.- Poner en conocimiento del Pleno o del Consejo de la Judicatura Estatal, según corresponda, la ausencia absoluta de los Jueces, de los Secretarios y demás empleados, así como las licencias que por más de cinco días soliciten;*
 
-XV.- Llamar a su presencia a los Jueces para asuntos relacionados con la marcha de la administración de justicia y pedir en cualquier tiempo copia de diligencias o los expedientes originales que se tramiten en los juzgados, cuidando de no interrumpir los términos previstos en la ley ni el normal procedimiento;
+*XV.- Llamar a su presencia a los Jueces para asuntos relacionados con la marcha de la administración de justicia y pedir en cualquier tiempo copia de diligencias o los expedientes originales que se tramiten en los juzgados, cuidando de no interrumpir los términos previstos en la ley ni el normal procedimiento;*
 
-XVI.- Practicar visitas a los juzgados cuando lo estime pertinente, para cerciorarse de la asistencia y corrección del personal, de si el despacho de los procesos y juicios es correcto y dictar todas las providencias que le parezcan convenientes para la buena marcha de la administración de justicia;
+*XVI.- Practicar visitas a los juzgados cuando lo estime pertinente, para cerciorarse de la asistencia y corrección del personal, de si el despacho de los procesos y juicios es correcto y dictar todas las providencias que le parezcan convenientes para la buena marcha de la administración de justicia;*
 
 ###### ARTÍCULO 36.
 
@@ -641,9 +641,9 @@ VIII.- Conocer de los demás asuntos que les encomiende esta ley.
 
 *REFORMA VIGENTE.- Reformadas las fracciones I (sin vigencia), II y VI por Artículo Primero y adicionadas las fracciones VII y VIII por Artículo Segundo del Decreto No. 890, publicado en el Periódico Oficial “Tierra y Libertad” No. 4629 de fecha 2008/07/23. Vigencia: 2008/07/24. Antes decía: I.- Distribuir por riguroso turno los asuntos entre él y los demás miembros de la Sala, para su estudio y presentación oportuna del proyecto de resolución que en cada uno deba dictarse;*
 
-II.- Presidir las sesiones y audiencias plenarias de Sala y dirigir su desarrollo;
+*II.- Presidir las sesiones y audiencias plenarias de Sala y dirigir su desarrollo;*
 
-VI.- Conocer de los demás asuntos que les encomiende esta ley.
+*VI.- Conocer de los demás asuntos que les encomiende esta ley.*
 
 ###### ARTÍCULO 41.
 
@@ -673,9 +673,9 @@ De no ser aceptada la propuesta de solución formulada por el ponente, uno de lo
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero del Decreto No. 890, publicado en el Periódico Oficial “Tierra y Libertad” No. 4629 de fecha 2008/07/23. Vigencia: 2008/07/24. Antes decía: Encontrándose el juicio o proceso en estado de sentencia, presentará el Magistrado ponente proyecto ante el Pleno de la Sala respectiva, para sus discusión. El proyecto aprobado por mayoría de votos tendrá carácter de resolución.*
 
-De no ser aprobado el proyecto, éste será devuelto al Magistrado ponente para que lo modifique de acuerdo con el criterio de la mayoría. En caso de que no esté de acuerdo el ponente con ello, podrá sostener su proyecto como voto particular, debiendo entregar el expediente al Presidente para el efecto de que lo turne a otro Magistrado de la Sala a fin de que se formule nuevo proyecto, de acuerdo con la opinión prevaleciente de la mayoría.
+*De no ser aprobado el proyecto, éste será devuelto al Magistrado ponente para que lo modifique de acuerdo con el criterio de la mayoría. En caso de que no esté de acuerdo el ponente con ello, podrá sostener su proyecto como voto particular, debiendo entregar el expediente al Presidente para el efecto de que lo turne a otro Magistrado de la Sala a fin de que se formule nuevo proyecto, de acuerdo con la opinión prevaleciente de la mayoría.*
 
-En todo caso el Magistrado disidente con la mayoría podrá presentar voto particular.
+*En todo caso el Magistrado disidente con la mayoría podrá presentar voto particular.*
 
 *OBSERVACION: En el Primer párrafo dice: para sus discusión; debe decir: para su discusión, no ha sido publicada en el Periódico Oficial Fe de erratas al respeto.*
 
@@ -729,11 +729,11 @@ En el procedimiento penal acusatorio y adversarial el Secretario de Acuerdos de 
 
 *REFORMA VIGENTE.- Reformadas las fracciones I, II y VI por Artículo Primero; adicionados dos párrafos finales por Artículo Segundo y derogada la fracción VII por Artículo Tercero del Decreto No. 890, publicado en el Periódico Oficial “Tierra y Libertad” No. 4629 de fecha 2008/07/23. Vigencia: 2008/07/24. Antes decía: I.- Los recursos de apelación, denegada apelación y demás que la ley conceda contra las resoluciones de los Jueces de primera instancia y menores, dictados en los procesos del orden penal;*
 
-III.- Los asuntos sobre competencia que se susciten en las materias que les correspondan;
+*III.- Los asuntos sobre competencia que se susciten en las materias que les correspondan;*
 
-VI.- La orientación técnica al personal del Poder Judicial en los asuntos en materia penal; y
+*VI.- La orientación técnica al personal del Poder Judicial en los asuntos en materia penal; y*
 
-VII.- Los demás asuntos que les señalen las leyes.
+*VII.- Los demás asuntos que les señalen las leyes.*
 
 ###### ARTÍCULO 46.
 
@@ -833,15 +833,15 @@ Con excepción a lo antes expuesto en este artículo, el Secretario General de A
 
 *NOTAS:*
 
-*REFORMA VIGENTE: Se reforma el primer párrafo y la fracción I, y se adiciona una fracción III, recorriéndose en su orden las subsecuentes al artículo 48, por ARTÍCULO SÉPTIMO dispositivo del Decreto No. 2352, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343, de fecha 2024/09/04. Vigencia 2024/09/05. Antes decía: ARTÍCULO \*48.- Para ser funcionario del Tribunal Superior de Justicia se requiere:*
+*REFORMA VIGENTE: Se reforma el primer párrafo y la fracción I, y se adiciona una fracción III, recorriéndose en su orden las subsecuentes al artículo 48, por ARTÍCULO SÉPTIMO dispositivo del Decreto No. 2352, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343, de fecha 2024/09/04. Vigencia 2024/09/05. Antes decía: ARTÍCULO 48.- Para ser funcionario del Tribunal Superior de Justicia se requiere:*
 
-I.- Ser Mexicano por Nacimiento;
+*I.- Ser Mexicano por Nacimiento;*
 
-II. …
+*II. …*
 
 *REFORMA VIGENTE.- Reformada la fracción II y el último párrafo por artículo primero del Decreto No. 1307, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07. Antes decía: II.- Tener título profesional de abogado o licenciado en derecho con experiencia mínima de tres años; se exceptúa de este requisito al Oficial Mayor;*
 
-Con excepción a lo antes expuesto en este artículo, el Secretario General de Acuerdos y el Oficial Mayor, deberán contar con título y cédula profesional con expedición mínima de cinco años y contar cuando menos con veintiocho años cumplidos a la fecha de su designación.
+*Con excepción a lo antes expuesto en este artículo, el Secretario General de Acuerdos y el Oficial Mayor, deberán contar con título y cédula profesional con expedición mínima de cinco años y contar cuando menos con veintiocho años cumplidos a la fecha de su designación.*
 
 *OBSERVACIÓN GENERAL.- El artículo primero dispositivo del Decreto 1307 refiere una reforma a la fracción II y al último párrafo del artículo 48, sin embargo el artículo en comento no cuenta con el referido párrafo, por lo que se trata de una adición de un último párrafo y no de una reforma. No encontrándose fe de erratas a la fecha.*
 
@@ -893,7 +893,7 @@ VII.- Los demás que el Tribunal Pleno o el Presidente del mismo le señalen.
 
 *REFORMA VIGENTE.- Derogadas las fracciones V y VI por Artículo Tercero del Decreto No. 890, publicado en el Periódico Oficial “Tierra y Libertad” No. 4629 de fecha 2008/07/23. Vigencia: 2008/07/24. Antes decía: V.- devolver a sus juzgados de origen, en su oportunidad, los autos de los juicios o procesos de que haya conocido el Tribunal o las Salas, con los testimonios respectivos;*
 
-VI.- Remitir los autos radicados en el Tribunal cuando deban ser diligenciados fuera de la jurisdicción, atendiendo el trámite respectivo; y
+*VI.- Remitir los autos radicados en el Tribunal cuando deban ser diligenciados fuera de la jurisdicción, atendiendo el trámite respectivo; y*
 
 ###### ARTÍCULO 51.
 
@@ -1013,31 +1013,31 @@ IX.- Oficiales de intendencia.
 
 *REFORMA VIGENTE.- Reformadas las fracciones II y VII por artículo tercero del Decreto No. 2, publicado en el Periódico Oficial “Tierra y Libertad” No. 5984 de fecha 2021/09/09. Vigencia: 2021/09/10. Antes decía: II.- Secretarios de acuerdos de los juzgados, independientemente de las funciones que desempeñen, ya sea civiles, penales, y actuarios de los propios juzgados;*
 
-VII.- Auxiliares de oficina;
+*VII.- Auxiliares de oficina;*
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero del Decreto No. 890, publicado en el Periódico Oficial “Tierra y Libertad” No. 4629 de fecha 2008/07/23. Vigencia: 2008/07/24. Antes decía: El personal de la administración de justicia del Estado será de confianza o de base, de acuerdo con la naturaleza de la función que desempeñe. Son empleados de confianza, aquéllos cuya actividad implique funciones de dirección, administración, inspección o vigilancia. En su caso, es de aplicación supletoria de la presente ley, la del Servicio Civil del Estado de Morelos, teniendo las siguientes categorías:*
 
-I.- Secretarios de acuerdos de los juzgados, independientemente de las funciones que desempeñen, ya sea civiles, penales, y actuarios de los propios juzgados;
+*I.- Secretarios de acuerdos de los juzgados, independientemente de las funciones que desempeñen, ya sea civiles, penales, y actuarios de los propios juzgados;*
 
-II.- Secretarios de acuerdos y actuarios de los juzgados menores;
+*II.- Secretarios de acuerdos y actuarios de los juzgados menores;*
 
-III.- Empleados de las diversas oficinas administrativas;
+*III.- Empleados de las diversas oficinas administrativas;*
 
-IV.- Taquimecanógrafos;
+*IV.- Taquimecanógrafos;*
 
-V.- Mecanógrafos;
+*V.- Mecanógrafos;*
 
-VI.- Auxiliares de oficina;
+*VI.- Auxiliares de oficina;*
 
-VII.- Intendentes del tribunal; y
+*VII.- Intendentes del tribunal; y*
 
-VIII.- Oficiales de intendencia.
+*VIII.- Oficiales de intendencia.*
 
 *NOTAS:*
 
 *REFORMA VIGENTE.- Reformadas las fracciones II y VII por artículo primero del Decreto No. 2, publicado en el Periódico Oficial “Tierra y Libertad” No. 5984 de fecha 2021/09/09. Vigencia: 2021/09/10. Antes decía: II.- Secretarios de acuerdos de los juzgados, independientemente de las funciones que desempeñen, ya sea civiles, penales, y actuarios de los propios juzgados;*
 
-VII.- Auxiliares de oficina;
+*VII.- Auxiliares de oficina;*
 
 *VINCULACION.- Remite a la Ley del Servicio Civil del Estado de Morelos.*
 
@@ -1051,7 +1051,7 @@ Los secretarios de acuerdos que sean nombrados interinamente Jueces, al término
 
 *REFORMA VIGENTE.- Reformado el segundo párrafo y adicionado un tercero por artículo primero y reformado el párrafo primero por artículo cuarto, del Decreto No. 1307, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07. Antes decía: Los nombramientos que expida el Pleno del Tribunal Superior de Justicia o el Consejo de la Judicatura Estatal, según el caso, tendrán el carácter de definitivos, interinos o supernumerarios. Son definitivos los nombramientos que se otorguen para cubrir una plaza vacante en forma permanente; interinos, para cubrir una plaza vacante en virtud de una ausencia temporal, y supernumerarios, para atender trabajos extraordinarios o para una obra o por tiempo determinado.*
 
-Los Secretarios de acuerdos que sean nombrados interinamente Jueces, al término de su encargo serán restituidos al puesto que desempeñaban con anterioridad a su nombramiento.
+*Los Secretarios de acuerdos que sean nombrados interinamente Jueces, al término de su encargo serán restituidos al puesto que desempeñaban con anterioridad a su nombramiento.*
 
 *OBSERVACIÓN GENERAL.- El artículo primero dispositivo del Decreto No. 1307, señala la adición de un tercer párrafo al artículo 59, sin embargo dentro del cuerpo del Decreto no se prevé dicha modificación. No encontrándose fe de erratas a la fecha.*
 
@@ -1067,7 +1067,7 @@ No podrá ser considerado en el escalafón o en la convocatoria, aquella persona
 
 *REFORMA VIGENTE.- Adicionado un párrafo tercero por artículo tercero y reformados los párrafos primero y segundo por artículo cuarto y reformado el párrafo primero por artículo cuarto, del Decreto No. 1307, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07. Antes decía: Las vacantes definitivas del personal serán cubiertas mediante convocatoria de aspirantes, al efecto el Tribunal o el Consejo de la Judicatura Estatal, después de convocar, seleccionará a quienes reúnan los mayores conocimientos y mejores antecedentes.*
 
-En la selección se dará preferencia al escalafón, y en caso de que ninguno reúna los requisitos anteriores, el Tribunal o el Consejo de la Judicatura Estatal, convocará a personas ajenas a la administración de justicia, eligiéndose, previo examen, al más competente, cuyos antecedentes garanticen su buena conducta y honorabilidad.
+*En la selección se dará preferencia al escalafón, y en caso de que ninguno reúna los requisitos anteriores, el Tribunal o el Consejo de la Judicatura Estatal, convocará a personas ajenas a la administración de justicia, eligiéndose, previo examen, al más competente, cuyos antecedentes garanticen su buena conducta y honorabilidad.*
 
 ###### ARTÍCULO 61.
 
@@ -1113,7 +1113,7 @@ XV.- Las demás personas, físicas o jurídicas, a quienes las leyes encomienden
 
 *REFORMA VIGENTE.- Reformadas las fracciones II y IV por artículo cuarto del Decreto No. 1307, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07. Antes decía: II.- El Director de Prevención y Readaptación Social y demás servidores públicos designados por esa dirección;*
 
-IV.- El Director del Registro Público de la Propiedad y del Comercio;
+*IV.- El Director del Registro Público de la Propiedad y del Comercio;*
 
 *REFORMA VIGENTE.- Derogadas las fracciones VII y IX por Artículo Tercero del Decreto No. 890, publicado en el Periódico Oficial “Tierra y Libertad” No. 4629 de fecha 2008/07/23. Vigencia: 2008/07/24.*
 
@@ -1171,31 +1171,31 @@ X.- No ser ministro de culto religioso alguno.
 
 *NOTAS:*
 
-*REFORMA VIGENTE: Se reforma el primer párrafo y la fracción I, se adiciona la fracción VII, recorriéndose en su orden las subsecuentes del artículo 65, por ARTÍCULO SÉPTIMO dispositivo del Decreto No. 2352, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343, de fecha 2024/09/04. Vigencia 2024/09/05. Antes decía: ARTÍCULO \*65.- Para ser Juez de primera instancia o menor se requiere:*
+*REFORMA VIGENTE: Se reforma el primer párrafo y la fracción I, se adiciona la fracción VII, recorriéndose en su orden las subsecuentes del artículo 65, por ARTÍCULO SÉPTIMO dispositivo del Decreto No. 2352, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343, de fecha 2024/09/04. Vigencia 2024/09/05. Antes decía: ARTÍCULO 65.- Para ser Juez de primera instancia o menor se requiere:*
 
-I.- Ser mexicano por nacimiento, en Pleno goce de sus derechos civiles y políticos;
+*I.- Ser mexicano por nacimiento, en Pleno goce de sus derechos civiles y políticos;*
 
 *REFORMA VIGENTE.- Reformadas las fracciones II, III, IV y V, por artículo primero del Decreto No. 1307, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07. Antes decía: II.- Tener veinticinco años de edad cumplidos;*
 
-III.- Tener título y cédula profesionales de abogado o licenciado en derecho, expedidos conforme a la ley y registrados en el Tribunal Superior de Justicia;
+*III.- Tener título y cédula profesionales de abogado o licenciado en derecho, expedidos conforme a la ley y registrados en el Tribunal Superior de Justicia;*
 
-IV.- Haber obtenido la licenciatura en derecho con un promedio mínimo de ocho, o en su caso, obtener dicha calificación en los estudios de maestría o doctorado en derecho;
+*IV.- Haber obtenido la licenciatura en derecho con un promedio mínimo de ocho, o en su caso, obtener dicha calificación en los estudios de maestría o doctorado en derecho;*
 
-V.- Tener tres años de práctica forense o continuidad de servicios dentro de la carrera judicial por ese término y sustentar y aprobar los concursos de mérito y exámenes de oposición, que el Consejo de la Judicatura Estatal determine;
+*V.- Tener tres años de práctica forense o continuidad de servicios dentro de la carrera judicial por ese término y sustentar y aprobar los concursos de mérito y exámenes de oposición, que el Consejo de la Judicatura Estatal determine;*
 
-VII.- No tener enfermedad o impedimento físico que lo incapacite para el ejercicio de su cargo;
+*VII.- No tener enfermedad o impedimento físico que lo incapacite para el ejercicio de su cargo;*
 
 *OBSERVACIÓN GENERAL.- Dentro del cuerpo del Decreto No. 1307 se deroga la fracción VII del artículo 65, máxime cuando esta modificación se señala de manera precisa en los artículos dispositivos del Decreto. No encontrándose fe de erratas a la fecha.*
 
 *REFORMA VIGENTE.- Reformadas las fracciones IV, V, VI, VII y VIII por Artículo Primero del Decreto No. 890, publicado en el Periódico Oficial “Tierra y Libertad” No. 4629 de fecha 2008/07/23. Vigencia: 2008/07/24. Antes decía: IV.- Tener tres años de práctica forense o continuidad de servicios dentro de la carrera judicial por ese término y sustentar y aprobar los concursos de mérito o exámenes de oposición, según sea el caso, que el Consejo de la Judicatura Estatal determine;*
 
-V.- No haber sido condenado en sentencia firme por delito grave intencional ni en juicio de responsabilidad administrativa;
+*V.- No haber sido condenado en sentencia firme por delito grave intencional ni en juicio de responsabilidad administrativa;*
 
-VI.- No tener enfermedad o impedimento físico que lo incapacite para el ejercicio de su cargo;
+*VI.- No tener enfermedad o impedimento físico que lo incapacite para el ejercicio de su cargo;*
 
-VII.- Ser de honradez y probidad notorios; y
+*VII.- Ser de honradez y probidad notorios; y*
 
-VIII.- No ser ministro de culto religioso alguno.
+*VIII.- No ser ministro de culto religioso alguno.*
 
 ###### ARTÍCULO 66.
 
@@ -1209,17 +1209,17 @@ La Junta de Administración, Vigilancia y Disciplina, podrá determinar que sean
 
 *REFORMA VIGENTE.- Reformado por artículo cuarto del Decreto No. 1307, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07. Antes decía: La plantilla del personal de los juzgados será la siguiente: un juez, uno o más secretarios, uno o más actuarios y el número de empleados auxiliares que determine la Junta de Administración, Vigilancia y Disciplina del Poder Judicial.*
 
-Los juzgados que funcionen conforme al sistema procesal penal acusatorio y adversarial, tendrán los funcionarios y el personal administrativo auxiliar necesarios para su buen funcionamiento, que determine la Junta de Administración, Vigilancia y Disciplina del Poder Judicial.
+*Los juzgados que funcionen conforme al sistema procesal penal acusatorio y adversarial, tendrán los funcionarios y el personal administrativo auxiliar necesarios para su buen funcionamiento, que determine la Junta de Administración, Vigilancia y Disciplina del Poder Judicial.*
 
-La Junta de Administración, Vigilancia y Disciplina del Poder Judicial podrá determinar que sean prestados servicios comunes de notificación, ejecución, oficialías de parte y otras áreas para varios juzgados de un mismo distrito o circuito judicial.
+*La Junta de Administración, Vigilancia y Disciplina del Poder Judicial podrá determinar que sean prestados servicios comunes de notificación, ejecución, oficialías de parte y otras áreas para varios juzgados de un mismo distrito o circuito judicial.*
 
-Los Tribunales Laborales, se conformarán e integrarán por un juez especializado en materia laboral por uno o más secretarios, funcionarios y empleados conforme a las disposiciones que para ese efecto emita la Junta de Administración, Vigilancia y Disciplina del Poder Judicial, en términos de lo dispuesto por la Ley Federal del Trabajo.
+*Los Tribunales Laborales, se conformarán e integrarán por un juez especializado en materia laboral por uno o más secretarios, funcionarios y empleados conforme a las disposiciones que para ese efecto emita la Junta de Administración, Vigilancia y Disciplina del Poder Judicial, en términos de lo dispuesto por la Ley Federal del Trabajo.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo primero y adicionada un cuarto párrafo por artículo segundo del Decreto No. 2, publicado en el Periódico Oficial “Tierra y Libertad” No. 5984 de fecha 2021/09/09. Vigencia: 2021/09/10. Antes decía: La planta de personal de los juzgados será la siguiente: un Juez, uno o más Secretarios, uno o más Actuarios y el número de empleados auxiliares que determine el Consejo de la Judicatura Estatal.*
 
-Los juzgados que funcionen conforme al sistema procesal penal acusatorio y adversarial, tendrán los funcionarios y el personal administrativo auxiliar que determine el Consejo de la Judicatura, necesarios para su buen funcionamiento.
+*Los juzgados que funcionen conforme al sistema procesal penal acusatorio y adversarial, tendrán los funcionarios y el personal administrativo auxiliar que determine el Consejo de la Judicatura, necesarios para su buen funcionamiento.*
 
-El Consejo de la Judicatura podrá determinar que sean prestados servicios comunes de notificación, ejecución, oficialías de parte y otras áreas para varios juzgados de un mismo distrito o circuito judicial.
+*El Consejo de la Judicatura podrá determinar que sean prestados servicios comunes de notificación, ejecución, oficialías de parte y otras áreas para varios juzgados de un mismo distrito o circuito judicial.*
 
 *REFORMA SIN VIGENCIA.- Adicionados los párrafos segundo y tercero por Artículo Segundo del Decreto No. 890, publicado en el Periódico Oficial “Tierra y Libertad” No. 4629 de fecha 2008/07/23. Vigencia: 2008/07/24.*
 
@@ -1283,7 +1283,7 @@ Para todos los efectos legales, se consideran jueces de primera instancia en mat
 
 *REFORMA VIGENTE.- Reformada la fracción I por artículo primero y adicionada la fracción III, recorriéndose en su orden las subsecuente hasta llegar a la V por artículo segundo del Decreto No. 2, publicado en el Periódico Oficial “Tierra y Libertad” No. 5984 de fecha 2021/09/09. Vigencia: 2021/09/10. Antes decía: I. Civiles;*
 
-IV.- Mixtos.
+*IV.- Mixtos.*
 
 *OBSERVACIÓN GENERAL.- Dentro del cuerpo del Decreto No. 2 se prevé una reforma a la fracción I, por artículo primero y la adición de la fracción III, recorriéndose su orden las subsecuentes hasta llegar a las V, por artículo segundo, sin embargo, la actual fracción V y de acuerdo a la publicación oficial, contempla un párrafo que se duplica con el último párrafo del artículo, aunado que la numeración consecutiva de las fracciones es incorrecta ya que se repite la fracción III. No encontrándose fe de erratas a la fecha.*
 
@@ -1317,7 +1317,7 @@ IV.- Las demás que les asignen las leyes.
 
 *REFORMA VIGENTE.- Reformado el inciso B) de la fracción I y la fracción II por artículo segundo del Decreto No. 357, publicado en el Periódico Oficial “Tierra y Libertad” No. 6090 de fecha 2022/07/06. Vigencia: 2022/07/07. Antes decía: B).- Juicios de naturaleza civil o mercantil, con excepción de aquellos a que se refiere el capítulo VII del Libro Quinto del Código Procesal Civil;*
 
-II.- En general, conocer en primera instancia de todos los asuntos civiles que correspondan a su jurisdicción; son excepción a esta regla, los casos de urgencia, los de excusas, los de recusación y aquellos asuntos civiles en que las partes se sometan expresamente a su jurisdicción;
+*II.- En general, conocer en primera instancia de todos los asuntos civiles que correspondan a su jurisdicción; son excepción a esta regla, los casos de urgencia, los de excusas, los de recusación y aquellos asuntos civiles en que las partes se sometan expresamente a su jurisdicción;*
 
 ###### ARTÍCULO 69.
 
@@ -1357,7 +1357,7 @@ VIII.- Las demás que le otorgue la ley.
 
 *REFORMA VIGENTE.- Reformado el párrafo inicial y la fracción III por artículo TERCERO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decían: Los jueces de garantía actuarán en forma unitaria y tendrán las siguientes atribuciones:*
 
-III.- Decidir sobre la libertad o prisión preventiva y demás medidas cautelares de los imputados;
+*III.- Decidir sobre la libertad o prisión preventiva y demás medidas cautelares de los imputados;*
 
 *REFORMA VIGENTE.- Adicionado por Artículo Segundo del Decreto No. 890, publicado en el Periódico Oficial “Tierra y Libertad” No. 4629 de fecha 2008/07/23. Vigencia: 2008/07/24.*
 
@@ -1529,17 +1529,17 @@ Tratándose de los juzgados penales del sistema procesal penal acusatorio y adve
 
 *REFORMA VIGENTE.- Reformadas las fracciones III, IV, V, VIII, X, XIII por artículo cuarto del Decreto No. 1307, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07. Antes decía: III.- Remitir oportunamente al archivo judicial general, por conducto de la presidencia del Consejo, los expedientes que lo ameriten y ordene la ley;*
 
-IV.- Los Jueces mixtos de primera instancia y los del ramo penal, deberán visitar mensualmente los centros preventivos y de readaptación social ubicados dentro de su jurisdicción, informando necesariamente del resultado de tales visitas a la presidencia del Tribunal;
+*IV.- Los Jueces mixtos de primera instancia y los del ramo penal, deberán visitar mensualmente los centros preventivos y de readaptación social ubicados dentro de su jurisdicción, informando necesariamente del resultado de tales visitas a la presidencia del Tribunal;*
 
-V.- Informar anualmente al tribunal superior de los delitos mas frecuentes en su distrito;
+*V.- Informar anualmente al tribunal superior de los delitos mas frecuentes en su distrito;*
 
-VIII.- Proponer al Consejo de la Judicatura Estatal, quien decidirá, al personal que deba trabajar a sus órdenes, con sujeción a lo dispuesto sobre la materia en esta ley, y tomarle la protesta respectiva;
+*VIII.- Proponer al Consejo de la Judicatura Estatal, quien decidirá, al personal que deba trabajar a sus órdenes, con sujeción a lo dispuesto sobre la materia en esta ley, y tomarle la protesta respectiva;*
 
-X.- Cuidar el estricto respeto a las garantías constitucionales en su jurisdicción y la moralidad de sus subalternos; en su caso, hacerlo del conocimiento del Consejo de la Judicatura Estatal;
+*X.- Cuidar el estricto respeto a las garantías constitucionales en su jurisdicción y la moralidad de sus subalternos; en su caso, hacerlo del conocimiento del Consejo de la Judicatura Estatal;*
 
-XII.- Conceder licencias a los empleados a sus órdenes, hasta por cinco días, dando aviso inmediatamente de ello al Presidente del Consejo de la Judicatura Estatal;
+*XII.- Conceder licencias a los empleados a sus órdenes, hasta por cinco días, dando aviso inmediatamente de ello al Presidente del Consejo de la Judicatura Estatal;*
 
-XIII.- Llevar los libros de gobierno y demás que ordenen las disposiciones legales relativas o el Consejo de la Judicatura Estatal; y
+*XIII.- Llevar los libros de gobierno y demás que ordenen las disposiciones legales relativas o el Consejo de la Judicatura Estatal; y*
 
 *OBSERVACIÓN GENERAL.- Dentro del cuerpo del Decreto No. 1307 se deroga la fracción XII del artículo 73, máxime cuando dicha modificación no se señala de manera precisa en los artículos dispositivos del Decreto de mérito. No encontrándose fe de erratas a la fecha.*
 
@@ -1547,7 +1547,7 @@ XIII.- Llevar los libros de gobierno y demás que ordenen las disposiciones lega
 
 *REFORMA VIGENTE.- Reformadas las fracciones V (SIN VIGENCIA) y VII por Artículo Primero del Decreto No. 890, publicado en el Periódico Oficial “Tierra y Libertad” No. 4629 de fecha 2008/07/23. Vigencia: 2008/07/24. Antes decía: V.- Informar anualmente al tribunal superior de los delitos mas frecuentes en su distrito y de las medidas correctivas que a su juicio fueren pertinentes;*
 
-VII.- Cumplir con los programas de actualización que determine el Instituto de Capacitación Judicial, así como vigilar y ordenar a los Secretarios que cumplan con el deber de verificar la puntual asistencia del personal a sus labores, dentro de las horas de servicio y el desempeño del trabajo que se le encomiende;
+*VII.- Cumplir con los programas de actualización que determine el Instituto de Capacitación Judicial, así como vigilar y ordenar a los Secretarios que cumplan con el deber de verificar la puntual asistencia del personal a sus labores, dentro de las horas de servicio y el desempeño del trabajo que se le encomiende;*
 
 *REFORMA SIN VIGENCIA.- Adicionado un párrafo final por Artículo Segundo del Decreto No. 890, publicado en el Periódico Oficial “Tierra y Libertad” No. 4629 de fecha 2008/07/23. Vigencia: 2008/07/24.*
 
@@ -1623,17 +1623,17 @@ VI. No estar sentenciado por los delitos de agresión sexual, violencia familiar
 
 *REFORMA VIGENTE: Se reforma el primer párrafo y las fracciones I, IV y V, y se adiciona una fracción VI al artículo 79, por ARTÍCULO SÉPTIMO dispositivo del Decreto No. 2352, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343, de fecha 2024/09/04. Vigencia 2024/09/05. Antes decía: ARTÍCULO 79.- Para ser Juez de Paz se requiere:*
 
-I.- Ser mexicano por nacimiento en Pleno ejercicio de sus derechos y preferentemente morelense;
+*I.- Ser mexicano por nacimiento en Pleno ejercicio de sus derechos y preferentemente morelense;*
 
-II. a la III. …
+*II. a la III. …*
 
-IV.- Contar con título y cédula profesional de licenciado en derecho;
+*IV.- Contar con título y cédula profesional de licenciado en derecho;*
 
-V. …
+*V. …*
 
 *REFORMA VIGENTE.- Reformadas las fracciones II y IV por artículo primero del Decreto No. 1307, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07. Antes decía: II.- Tener por lo menos veintitrés años a la fecha de su designación;*
 
-IV.- Ser, por lo menos, pasante de la carrera de derecho; y
+*IV.- Ser, por lo menos, pasante de la carrera de derecho; y*
 
 ###### ARTÍCULO 80.
 
@@ -1731,9 +1731,9 @@ VI.- Excusarse en los casos en que tenga impedimento de acuerdo con las leyes ap
 
 *REFORMA VIGENTE.- Reformada la fracción VI por artículo primero, derogada la fracción III por artículo segundo y reformada la fracción IV por artículo cuarto del Decreto No. 1307, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07. Antes decía: III.- Visitar los reclusorios municipales, e informar del resultado al juez menor de la demarcación correspondiente;*
 
-IV.- Informar mensualmente, dentro de los primeros tres días de cada mes, al juzgado menor de la demarcación correspondiente, de todos los asuntos que se ventilen en su juzgado, enviando copia del mismo al Tribunal Superior de Justicia;
+*IV.- Informar mensualmente, dentro de los primeros tres días de cada mes, al juzgado menor de la demarcación correspondiente, de todos los asuntos que se ventilen en su juzgado, enviando copia del mismo al Tribunal Superior de Justicia;*
 
-VI.- Excusarse en los casos en que tenga impedimento de acuerdo con las leyes aplicables, en cuyo caso conocerá del asunto el juez de paz suplente.
+*VI.- Excusarse en los casos en que tenga impedimento de acuerdo con las leyes aplicables, en cuyo caso conocerá del asunto el juez de paz suplente.*
 
 ###### ARTÍCULO 90.
 
@@ -1755,7 +1755,7 @@ Y DE LOS ADMINISTRADORES
 
 *REFORMA VIGENTE.- Reformada la denominación del presente capítulo por Artículo Primero del Decreto No. 890, publicado en el Periódico Oficial “Tierra y Libertad” No. 4629 de fecha 2008/07/23. Vigencia: 2008/07/24. Antes decía: CAPÍTULO QUINTO*
 
-DE LOS SECRETARIOS DE ACUERDOS Y DE LOS ACTUARIOS.
+*DE LOS SECRETARIOS DE ACUERDOS Y DE LOS ACTUARIOS.*
 
 ###### ARTÍCULO 92.
 
@@ -1805,19 +1805,19 @@ XVI.- Las demás que les encomiende la ley o su superior jerárquico.
 
 *REFORMA VIGENTE.- Reformado el párrafo primero y la fracción XI por artículo cuarto del Decreto No. 1307, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07. Antes decía: Los secretarios de acuerdos o secretarios instructores de los juzgados serán nombrados por la Junta de Administración, Vigilancia y Disciplina del Poder Judicial, y tendrán las siguientes atribuciones:*
 
-XI.- Mostrar los expediente a las partes, cuando éstas lo soliciten, especialmente cuando se haya publicado resolución en el boletín judicial y esté corriendo un término;
+*XI.- Mostrar los expediente a las partes, cuando éstas lo soliciten, especialmente cuando se haya publicado resolución en el boletín judicial y esté corriendo un término;*
 
 *REFORMA VIGENTE.- Reformado el párrafo primero (SIN VIGENCIA), así como las fracciones I, III, IV, XII IX, XII y XV por artículo primero y adicionada la fracción XVI por artículo segundo del Decreto No. 2, publicado en el Periódico Oficial “Tierra y Libertad” No. 5984 de fecha 2021/09/09. Vigencia: 2021/09/10. Antes decía: Los Secretarios de acuerdos de los juzgados serán nombrados por el Consejo de la Judicatura Estatal, y tendrán las siguientes atribuciones y deberes: I.- Dar fe y autorizar con su firma las actuaciones que en su función le imponga la ley o le encomiende el juez;*
 
-III.- Asentar en autos, dentro del término, las certificaciones que procedan de oficio o por mandato judicial;
+*III.- Asentar en autos, dentro del término, las certificaciones que procedan de oficio o por mandato judicial;*
 
-IV.- Cumplir oportunamente en sus términos las resoluciones judiciales firmes;
+*IV.- Cumplir oportunamente en sus términos las resoluciones judiciales firmes;*
 
-IX.- Entregar oportunamente los expedientes de notificaciones personales o pendientes de diligencias a los Actuarios, cuando deban efectuarse fuera del juzgado;
+*IX.- Entregar oportunamente los expedientes de notificaciones personales o pendientes de diligencias a los Actuarios, cuando deban efectuarse fuera del juzgado;*
 
-XII.- Remitir al archivo judicial general, al terminar el año, los expedientes cuyo envió sea forzoso conforme a la ley; mismos que deberán estar debidamente foliados;
+*XII.- Remitir al archivo judicial general, al terminar el año, los expedientes cuyo envió sea forzoso conforme a la ley; mismos que deberán estar debidamente foliados;*
 
-XV.- Las demás que les encomienden la ley o el titular de su dependencia.
+*XV.- Las demás que les encomienden la ley o el titular de su dependencia.*
 
 ###### ARTÍCULO 94.
 
@@ -1879,7 +1879,7 @@ La designación será realizada por la Junta de Administración, Vigilancia y Di
 
 *REFORMA VIGENTE.- Reformado por artículo primero y adicionado un segundo párrafo por artículo tercero del Decreto No. 1307, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07. Antes decía: I.- Ser mayor de veinticinco años;*
 
-II.- Ser profesionista titulado, con amplia experiencia en administración;
+*II.- Ser profesionista titulado, con amplia experiencia en administración;*
 
 *OBSERVACIÓN GENERAL.- El artículo primero dispositivo del Decreto No. 1307 refiere una reforma al artículo 94 TER, sin embargo, dentro del cuerpo del Decreto únicamente se modifica la fracción I y II, sin señalar de manera precisa las disposiciones jurídicas a reformar. No encontrándose fe de erratas a la fecha.*
 
@@ -2049,11 +2049,11 @@ En la designación de los integrantes de la Junta de Administración, Vigilancia
 
 *REFORMA VIGENTE.- Reformadas las fracciones I, II y III y el último párrafo por artículo primero del Decreto No. 1307, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07. Antes decía: La designación de los Consejeros se hará en los siguientes términos: I.- El Presidente del Consejo, que lo será el Presidente del Tribunal Superior de Justicia por el sólo hecho de su elección como tal por el Pleno de dicho Tribunal;*
 
-II.- El Magistrado Numerario que elija el Pleno del Tribunal;
+*II.- El Magistrado Numerario que elija el Pleno del Tribunal;*
 
-III.- El representante del Ejecutivo del Estado, mediante nombramiento directo del titular del propio poder ejecutivo, quien podrá revocarlo o substituirlo en cualquier tiempo;
+*III.- El representante del Ejecutivo del Estado, mediante nombramiento directo del titular del propio poder ejecutivo, quien podrá revocarlo o substituirlo en cualquier tiempo;*
 
-En todo momento este funcionario estará impedido para patrocinar o prestar asesoría en asuntos contenciosos de cualquier naturaleza, salvo las excepciones que la ley adjetiva del Código Civil para el Estado de Morelos establece, en el caso de los juzgadores.
+*En todo momento este funcionario estará impedido para patrocinar o prestar asesoría en asuntos contenciosos de cualquier naturaleza, salvo las excepciones que la ley adjetiva del Código Civil para el Estado de Morelos establece, en el caso de los juzgadores.*
 
 *OBSERVACIÓN GENERAL.- El artículo primero dispositivo del Decreto No. 1307 únicamente señala una reforma a las fracciones I, II, III y al último párrafo del artículo, sin embargo dentro del cuerpo del Decreto también se modifica el párrafo primero y se adiciona un párrafo, sin que tales modificaciones se señalen de manera específica en los artículos dispositivos. No encontrándose fe de erratas a la fecha.*
 
@@ -2071,7 +2071,7 @@ Las decisiones de la Junta de Administración, Vigilancia y Disciplina serán in
 
 *REFORMA VIGENTE.- Reformado por artículo cuarto del Decreto No. 1307, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07. Antes decía: Las sesiones y deliberaciones del Consejo tendrán validez con la asistencia de por lo menos tres Consejeros, se celebrarán bajo la dirección de su Presidente o, en su defecto, el Magistrado que lo supla interinamente como Presidente del Tribunal.*
 
-Las decisiones del Consejo serán inatacables.
+*Las decisiones del Consejo serán inatacables.*
 
 ###### ARTÍCULO 116.
 
@@ -2147,21 +2147,21 @@ XXVIII.- Las demás que le confieran la Constitución Política del Estado Libre
 
 *REFORMA VIGENTE.- Se Reforma la fracción XXVI del Articulo 117; y se Adiciona en el Artículo 117 una fracción XXVII y se recorre esta última para quedar como XXVIII; todos de la Ley Orgánica del Poder Judicial del Estado de Morelos, por ARTÍCULOS PRIMERO y SEGUNDO dispositivos del Decreto 1102, publicado en el Periódico Oficial “Tierra y Libertad” número 6209 EXTRAORDINARIA, de fecha 2023/07/14. Vigencia: 2023/07/14. Antes decía: Artículo 117.- …*
 
-I. a la XXV. …
+*I. a la XXV. …*
 
-XXVI. Ordenar la práctica de visitas a los juzgados cuando lo estime pertinente, para cerciorarse de la asistencia y corrección del personal, de si el despacho de los procesos y juicios es correcto y dictar todas las providencias que le parezcan convenientes para la buena marcha de la administración de justicia; y,
+*XXVI. Ordenar la práctica de visitas a los juzgados cuando lo estime pertinente, para cerciorarse de la asistencia y corrección del personal, de si el despacho de los procesos y juicios es correcto y dictar todas las providencias que le parezcan convenientes para la buena marcha de la administración de justicia; y,*
 
-XXVII.- Las demás que le confieran las leyes.
+*XXVII.- Las demás que le confieran las leyes.*
 
 *REFORMA VIGENTE.- Reformado el párrafo primero y las fracciones VII, XX y XXI por artículo primero, derogada la fracción I por artículo segundo, adicionada una fracción XXVIII por artículo tercero y el párrafo primero y sus fracciones XX y XXI por artículo cuarto del Decreto No. 1307, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07. Antes decía: Corresponde al Consejo de la Judicatura Estatal:*
 
-I.- Presentar a consideración del Congreso terna para la designación de Magistrados del Tribunal Superior de Justicia;
+*I.- Presentar a consideración del Congreso terna para la designación de Magistrados del Tribunal Superior de Justicia;*
 
-VII.- Adscribir, cambiar de adscripción, sancionar y destituir a los Jueces, cualquiera que sea su denominación, por el voto de la mayoría simple del total de los miembros del Consejo;
+*VII.- Adscribir, cambiar de adscripción, sancionar y destituir a los Jueces, cualquiera que sea su denominación, por el voto de la mayoría simple del total de los miembros del Consejo;*
 
-XX.- Conceder licencia, por el término legal, al Presidente del Consejo, Consejeros, Jueces y demás personal con excepción de los señalados en la fracción XIV del artículo 29;
+*XX.- Conceder licencia, por el término legal, al Presidente del Consejo, Consejeros, Jueces y demás personal con excepción de los señalados en la fracción XIV del artículo 29;*
 
-XXI.- Intervenir en los asuntos relativos a los juicios de amparo promovidos en contra de resoluciones dictadas por el propio Consejo;
+*XXI.- Intervenir en los asuntos relativos a los juicios de amparo promovidos en contra de resoluciones dictadas por el propio Consejo;*
 
 *OBSERVACIÓN GENERAL.- El artículo cuarto dispositivo del Decreto No. 1307 refiere las mismas modificaciones previstas en el diverso primero, por lo que resulta innecesario volver a citarlo. Por otro lado, el artículo dispositivo tercero señala la adición de una fracción XXVIII al artículo 117, sin embargo dentro del cuerpo del Decreto no se prevé dicha modificación. No encontrándose fe de erratas a la fecha.*
 
@@ -2221,23 +2221,23 @@ XVI.- Los demás que le confieran las leyes.
 
 *REFORMA VIGENTE.- Reformado el párrafo primero y las fracciones II, III, IV, VI, VIII, IX, X, XI y XIV por artículo cuarto del Decreto No. 1307, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07. Antes decía: Son atribuciones del Presidente del Consejo de la Judicatura Estatal:*
 
-II.- Ejecutar los acuerdos del Consejo;
+*II.- Ejecutar los acuerdos del Consejo;*
 
-III.- Suscribir con el Secretario General del Consejo la correspondencia, circulares, acuerdos y actas de sesiones del Consejo;
+*III.- Suscribir con el Secretario General del Consejo la correspondencia, circulares, acuerdos y actas de sesiones del Consejo;*
 
-IV.- Disponer el trámite de los asuntos competencia del Consejo, para su resolución por éste;
+*IV.- Disponer el trámite de los asuntos competencia del Consejo, para su resolución por éste;*
 
-VI.- Recibir las quejas administrativas, de palabra o por escrito, que presenten los funcionarios o empleados del Tribunal y de los juzgados en relación con sus labores, y las de los litigantes por demora o faltas cometidas en la administración de justicia. Cuando las faltas fueren menores podrá dictar las medidas pertinentes y necesarias para su corrección y cuando fueren graves, dará cuenta al Consejo de la Judicatura Estatal quien determinará lo que corresponda;
+*VI.- Recibir las quejas administrativas, de palabra o por escrito, que presenten los funcionarios o empleados del Tribunal y de los juzgados en relación con sus labores, y las de los litigantes por demora o faltas cometidas en la administración de justicia. Cuando las faltas fueren menores podrá dictar las medidas pertinentes y necesarias para su corrección y cuando fueren graves, dará cuenta al Consejo de la Judicatura Estatal quien determinará lo que corresponda;*
 
-VIII.- Proponer al Consejo, en el ámbito de la competencia de éste, las medidas que juzgue conducentes para la mejor administración de justicia;
+*VIII.- Proponer al Consejo, en el ámbito de la competencia de éste, las medidas que juzgue conducentes para la mejor administración de justicia;*
 
-IX.- Informar al Consejo acerca de las medidas o medios administrativos adoptados, respecto de los asuntos competencia del propio Consejo;
+*IX.- Informar al Consejo acerca de las medidas o medios administrativos adoptados, respecto de los asuntos competencia del propio Consejo;*
 
-X.- Nombrar, con carácter provisional y en casos urgentes, a los funcionarios y empleados del Poder Judicial, sometiendo tales nombramientos al Consejo en los casos y competencia de éste, para su ratificación o rectificación;
+*X.- Nombrar, con carácter provisional y en casos urgentes, a los funcionarios y empleados del Poder Judicial, sometiendo tales nombramientos al Consejo en los casos y competencia de éste, para su ratificación o rectificación;*
 
-XI.- Formular y someter a la consideración del Consejo de la Judicatura Estatal el presupuesto anual del Poder Judicial; así como respetar las partidas y sus denominaciones ya establecidas en las erogaciones presupuestales;
+*XI.- Formular y someter a la consideración del Consejo de la Judicatura Estatal el presupuesto anual del Poder Judicial; así como respetar las partidas y sus denominaciones ya establecidas en las erogaciones presupuestales;*
 
-XIV.- Poner en conocimiento del Pleno o del Consejo de la Judicatura Estatal, según corresponda, la ausencia absoluta de los Jueces, de los Secretarios y demás empleados, así como las licencias que por más de cinco días soliciten;
+*XIV.- Poner en conocimiento del Pleno o del Consejo de la Judicatura Estatal, según corresponda, la ausencia absoluta de los Jueces, de los Secretarios y demás empleados, así como las licencias que por más de cinco días soliciten;*
 
 *REFORMA SIN VIGENCIA.- Reformada la fracción XI por artículo único del Decreto No. 2621, publicado en el Periódico Oficial “Tierra y Libertad” No. 5312, de fecha 2015/07/29. Vigencia: 2015/07/30. Antes decía: XI.- Formular y someter a la consideración del Consejo de la Judicatura Estatal el presupuesto anual del Poder Judicial;*
 
@@ -2269,9 +2269,9 @@ IV.- Un Director General de Administración.
 
 *REFORMA VIGENTE.- Reformado el párrafo primero y las fracciones II y III por artículo cuarto del Decreto No. 1307, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07. Antes decía: Para el ejercicio de sus atribuciones, el Consejo de la Judicatura Estatal contará con los siguientes funcionarios:*
 
-II.- Los Jueces Auxiliares del Magistrado Visitador General que el Consejo de la Judicatura Estatal determine;
+*II.- Los Jueces Auxiliares del Magistrado Visitador General que el Consejo de la Judicatura Estatal determine;*
 
-III.- Un Secretario General; y
+*III.- Un Secretario General; y*
 
 ###### ARTÍCULO 121.
 
@@ -2315,11 +2315,11 @@ XII.- Las demás que expresamente le señalen la presente ley, el Reglamento de 
 
 *REFORMA VIGENTE.- Reformadas las fracciones V, IX, XI y XII por artículo cuarto del Decreto No. 1307, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07. Antes decía: V.- Recibir las quejas de los funcionarios, empleados del Poder Judicial, de los procesados, defensores, Agentes del Ministerio Público y litigantes en general, dando de inmediato cuenta al Consejo de la Judicatura Estatal, por conducto de su Presidente;*
 
-IX.- Adoptar la medidas necesarias para que el público pueda presentar sus peticiones y quejas;
+*IX.- Adoptar la medidas necesarias para que el público pueda presentar sus peticiones y quejas;*
 
-XI.- Comunicar a los Magistrados y Jueces las irregularidades y deficiencias que notare en el área de los derechos humanos con la finalidad de que sean corregidas e informar del resultado al Presidente, al Pleno o al Consejo, según corresponda; y
+*XI.- Comunicar a los Magistrados y Jueces las irregularidades y deficiencias que notare en el área de los derechos humanos con la finalidad de que sean corregidas e informar del resultado al Presidente, al Pleno o al Consejo, según corresponda; y*
 
-XII.- Las demás que expresamente le señalen la presente ley, el reglamento interior del Tribunal y demás leyes relativas, así como el Pleno del Tribunal o su Presidente, o el Consejo de la Judicatura, según corresponda.
+*XII.- Las demás que expresamente le señalen la presente ley, el reglamento interior del Tribunal y demás leyes relativas, así como el Pleno del Tribunal o su Presidente, o el Consejo de la Judicatura, según corresponda.*
 
 ###### ARTÍCULO 123.
 
@@ -2339,7 +2339,7 @@ V.- Las demás que señalen las leyes.
 
 *REFORMA VIGENTE.- Reformadas las fracciones II y III por artículo cuarto del Decreto No. 1307, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07. Antes decía: I.- Prestar auxilio al Magistrado Visitador General, así como a los Magistrados comisionados para ello, en las visitas o inspecciones que éstos realicen en los juzgados a su cargo, tomando nota de todas aquellas circunstancias que deban obrar en el acta de la visita o que deban ponerse en conocimiento del Consejo, según las instrucciones que reciban del Magistrado Visitador;*
 
-II.- Practicar las investigaciones, revisiones, diligencias y encomiendas que les asignen el Consejo de la Judicatura Estatal, el Presidente del mismo, o los Magistrados, los visitadores o el Magistrado Visitador General;
+*II.- Practicar las investigaciones, revisiones, diligencias y encomiendas que les asignen el Consejo de la Judicatura Estatal, el Presidente del mismo, o los Magistrados, los visitadores o el Magistrado Visitador General;*
 
 *OBSERVACIÓN GENERAL.- El artículo cuarto dispositivo del Decreto No. 1307, señala una reforma a las fracciones II y III del artículo 123, sin embargo, dentro del cuerpo del Decreto solo se reforman las fracciones I y II. No encontrándose fe de erratas a la fecha.*
 
@@ -2377,23 +2377,23 @@ Las faltas temporales del Secretario General de Acuerdos de la Junta de Administ
 
 *REFORMA VIGENTE.- Reformado el primer y último párrafo, así como las fracciones I, II, III, IV, VI, VII, VIII y X por artículo cuarto del Decreto No. 1307, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07. Antes decía: Son obligaciones del Secretario General de Acuerdos del Consejo de la Judicatura Estatal:*
 
-I.- Asistir al acuerdo del Consejo con voz informativa;
+*I.- Asistir al acuerdo del Consejo con voz informativa;*
 
-II.- Levantar las actas de las sesiones plenarias, firmándolas con los integrantes del Consejo;
+*II.- Levantar las actas de las sesiones plenarias, firmándolas con los integrantes del Consejo;*
 
-III.- Atender y cumplimentar los acuerdos e instrucciones que reciba del Consejo o del Presidente del mismo;
+*III.- Atender y cumplimentar los acuerdos e instrucciones que reciba del Consejo o del Presidente del mismo;*
 
-IV.- Dar cuenta diariamente al Presidente del Consejo, bajo su más estricta responsabilidad y dentro de las veinticuatro horas siguientes a su exhibición, con los escritos, promociones y avisos presentados por los interesados, así como con los oficios y demás documentos que se reciban;
+*IV.- Dar cuenta diariamente al Presidente del Consejo, bajo su más estricta responsabilidad y dentro de las veinticuatro horas siguientes a su exhibición, con los escritos, promociones y avisos presentados por los interesados, así como con los oficios y demás documentos que se reciban;*
 
-VI.- Dar fe de los actos del Consejo de la Judicatura Estatal;
+*VI.- Dar fe de los actos del Consejo de la Judicatura Estatal;*
 
-VII.- Expedir las certificaciones del Consejo en materia de su competencia;
+*VII.- Expedir las certificaciones del Consejo en materia de su competencia;*
 
-VIII.- Expedir las certificaciones que el propio Consejo o la ley le encomienden;
+*VIII.- Expedir las certificaciones que el propio Consejo o la ley le encomienden;*
 
-X.- Las demás que determinen las leyes, el reglamento interior, el Consejo o el Presidente del mismo.
+*X.- Las demás que determinen las leyes, el reglamento interior, el Consejo o el Presidente del mismo.*
 
-Las faltas temporales del Secretario General del Consejo serán cubiertas por el Secretario General de Acuerdos del Tribunal.
+*Las faltas temporales del Secretario General del Consejo serán cubiertas por el Secretario General de Acuerdos del Tribunal.*
 
 ###### ARTÍCULO 126.
 
@@ -2427,9 +2427,9 @@ VIII.- Las demás que señalen las disposiciones jurídicas o le sean delegadas 
 
 *REFORMA VIGENTE.- Reformado el párrafo primero y las fracciones II, VI y VIII, por artículo cuarto del Decreto No. 1307, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07. Antes decía: Son atribuciones de la Dirección General de Administración, previo acuerdo con el Presidente del Consejo de la Judicatura Estatal: II.- Definir, organizar, coordinar y administrar la elaboración del presupuesto así como su erogación, de acuerdo a las disposiciones establecidas sobre la materia y la autorización del Consejo y el Presidente del mismo;*
 
-VI.- Proponer al Consejo de la Judicatura Estatal, por conducto de su Presidente, los proyectos de ley, reglamentos y demás disposiciones jurídicas en el ámbito de su competencia;
+*VI.- Proponer al Consejo de la Judicatura Estatal, por conducto de su Presidente, los proyectos de ley, reglamentos y demás disposiciones jurídicas en el ámbito de su competencia;*
 
-VIII.- Las demás que señalen las disposiciones jurídicas o le sean delegadas por el Consejo de la Judicatura Estatal o por su Presidente.
+*VIII.- Las demás que señalen las disposiciones jurídicas o le sean delegadas por el Consejo de la Judicatura Estatal o por su Presidente.*
 
 *REFORMA VIGENTE.- Reformada la fracción II por artículo único del Decreto No. 2621, publicado en el Periódico Oficial “Tierra y Libertad” No. 5312, de fecha 2015/07/29. Vigencia: 2015/07/30. Antes decía: II.- Definir, organizar, coordinar y administrar la elaboración del presupuesto así como su erogación, de acuerdo a las disposiciones establecidas sobre la materia y la autorización del Consejo y el Presidente del mismo;*
 
@@ -2469,7 +2469,7 @@ IV.- Los demás documentos y registros que las leyes determinen.
 
 *REFORMA VIGENTE.- Reformada la fracción I por artículo primero y reformada la fracción III por artículo cuarto del Decreto No. 1307, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07. Antes decía: I.- Todos los expedientes concluidos por los Tribunales del Poder Judicial del Estado;*
 
-III.- Los libros de gobierno de los tribunales de los que no se requiera su permanencia en los mismos, actas de Plenos, actas de Sesiones del Consejo de la Judicatura Estatal, y copia de los informes de la Presidencia del Tribunal Superior de Justicia y del Consejo; y
+*III.- Los libros de gobierno de los tribunales de los que no se requiera su permanencia en los mismos, actas de Plenos, actas de Sesiones del Consejo de la Judicatura Estatal, y copia de los informes de la Presidencia del Tribunal Superior de Justicia y del Consejo; y*
 
 *REFORMA VIGENTE.- Reformada la fracción IV por Artículo Primero del Decreto No. 890, publicado en el Periódico Oficial “Tierra y Libertad” No. 4629 de fecha 2008/07/23. Vigencia: 2008/07/24. Antes decía: IV.- Los demás documentos que las leyes determinen.*
 
@@ -2603,11 +2603,11 @@ VIII.- Las demás que prescriban las leyes y reglamentos relativos y aquellas qu
 
 *REFORMA VIGENTE.- Reformadas las fracciones II, III, V y VIII por artículo cuarto del Decreto No. 1307, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07. Antes decía: II.- Ordenar las obras conforme al sistema de clasificación que apruebe el Presidente del Consejo, formando catálogo y fichero de clasificación de ellas;*
 
-III.- Formar cada semestre listas de obras nuevas para su adquisición o para empastar, listas que entregara al Presidente del Consejo con el presupuesto de costo correspondiente;
+*III.- Formar cada semestre listas de obras nuevas para su adquisición o para empastar, listas que entregara al Presidente del Consejo con el presupuesto de costo correspondiente;*
 
-V.- Controlar el funcionamiento de la biblioteca, facilitando libros, documentos y revistas a los Magistrados, Consejeros, funcionarios del Tribunal y Jueces, previo recibo y por término que no exceda de veinte días;
+*V.- Controlar el funcionamiento de la biblioteca, facilitando libros, documentos y revistas a los Magistrados, Consejeros, funcionarios del Tribunal y Jueces, previo recibo y por término que no exceda de veinte días;*
 
-VIII.- Las demás que prescriban las leyes y reglamentos relativos y aquellas que se deriven de las instrucciones del Presidente del Consejo.
+*VIII.- Las demás que prescriban las leyes y reglamentos relativos y aquellas que se deriven de las instrucciones del Presidente del Consejo.*
 
 #### CAPÍTULO TERCERO · DEL BOLETÍN JUDICIAL
 
@@ -2651,7 +2651,7 @@ La composición y funcionamiento del instituto se regirá por el Reglamento Inte
 
 *REFORMA VIGENTE.- Reformado (SIN VIGENCIA PÁRRAFO PRIMERO) por Artículo Primero del Decreto No. 890, publicado en el Periódico Oficial “Tierra y Libertad” No. 4629 de fecha 2008/07/23. Vigencia: 2008/07/24. Antes decía: La Presidencia del Consejo de la Judicatura Estatal tendrá bajo su dependencia al Instituto Técnico, cuyas funciones serán las de adiestrar el personal que deba prestar sus servicios en el Poder Judicial, mejorar la capacidad del que esté laborando y especializar a los servidores públicos en las distintas ramas de la administración de justicia.*
 
-La composición y funcionamiento del instituto se regirá por el Reglamento Interior del Consejo.
+*La composición y funcionamiento del instituto se regirá por el Reglamento Interior del Consejo.*
 
 ###### ARTÍCULO 146.
 
@@ -2681,25 +2681,25 @@ Derogado.
 
 *OBSERVACIÓN: Derogado por Artículo Segundo Transitorio de la Ley del Fondo Auxiliar para la Administración de Justicia del Estado de Morelos, publicado en el Periódico Oficial “Tierra y Libertad” No. 4861 Sexta Sección de fecha 2010/12/31. Vigencia: 2011/01/01. Antes decía: El Fondo Auxiliar para la Administración de Justicia, se integra con:*
 
-a).- El monto de las cauciones otorgadas para garantizar la libertad provisional, que se hagan efectivas en los casos señalados por los artículos respectivos del Código de Procedimientos Penales;
+*a).- El monto de las cauciones otorgadas para garantizar la libertad provisional, que se hagan efectivas en los casos señalados por los artículos respectivos del Código de Procedimientos Penales;*
 
-b).- El monto de las cauciones otorgadas para obtener los beneficios de la libertad preparatoria y la condena condicional, que se hagan efectivas en los casos previstos por las disposiciones correspondientes del Código Penal;
+*b).- El monto de las cauciones otorgadas para obtener los beneficios de la libertad preparatoria y la condena condicional, que se hagan efectivas en los casos previstos por las disposiciones correspondientes del Código Penal;*
 
-c).- Las multas que por cualquier causa impongan el Tribunal Superior de Justicia y los Jueces;
+*c).- Las multas que por cualquier causa impongan el Tribunal Superior de Justicia y los Jueces;*
 
-d).- Los intereses que se generen por las inversiones de los depósitos en dinero o valores que se efectúen ante los tribunales judiciales;
+*d).- Los intereses que se generen por las inversiones de los depósitos en dinero o valores que se efectúen ante los tribunales judiciales;*
 
-e).- Los objetos e instrumentos materia del delito que sean de uso lícito en la forma y términos previstos por el Código Penal;
+*e).- Los objetos e instrumentos materia del delito que sean de uso lícito en la forma y términos previstos por el Código Penal;*
 
-f).- Los muebles y valores depositados por cualquier motivo ante los tribunales judiciales que no fueren retirados por el depositario o por quien tenga derecho a ello;
+*f).- Los muebles y valores depositados por cualquier motivo ante los tribunales judiciales que no fueren retirados por el depositario o por quien tenga derecho a ello;*
 
-g).- Los ingresos que generen el Boletín Judicial y el Instituto Técnico;
+*g).- Los ingresos que generen el Boletín Judicial y el Instituto Técnico;*
 
-h).- Los ingresos provenientes de contratos, convenios o concesiones celebrados por el Presidente con terceros, previa la aprobación del Consejo de la Judicatura Estatal, de servicios dentro de inmuebles del Poder Judicial;
+*h).- Los ingresos provenientes de contratos, convenios o concesiones celebrados por el Presidente con terceros, previa la aprobación del Consejo de la Judicatura Estatal, de servicios dentro de inmuebles del Poder Judicial;*
 
-i).- Los ingresos derivados de la expedición de copias certificadas o autorizadas; y
+*i).- Los ingresos derivados de la expedición de copias certificadas o autorizadas; y*
 
-j).- Cualesquier otros ingresos que por cualquier título obtenga el Poder Judicial.
+*j).- Cualesquier otros ingresos que por cualquier título obtenga el Poder Judicial.*
 
 *VINCULACION.- El inciso a), remite al Código de Procedimientos Penales para el Estado Libre y Soberano de Morelos; el inciso b), remite al Código Penal para el Estado Libre y Soberano de Morelos.*
 
@@ -2735,11 +2735,11 @@ Derogado.
 
 *OBSERVACIÓN: Derogado por Artículo Segundo Transitorio de la Ley del Fondo Auxiliar para la Administración de Justicia del Estado de Morelos, publicado en el Periódico Oficial “Tierra y Libertad” No. 4861 Sexta Sección de fecha 2010/12/31. Vigencia: 2011/01/01. Antes decía: El Presidente del Consejo de la Judicatura Estatal tendrá a su cargo y bajo su responsabilidad el manejo y administración del fondo conforme a las bases siguientes:*
 
-I.- Podrán invertirse las cantidades que integran el fondo en la adquisición de títulos de renta a plazo fijo, en representación del Poder Judicial del Estado de Morelos, que será el titular de los certificados y documentos que expidan las instituciones de crédito con motivo de las inversiones;
+*I.- Podrán invertirse las cantidades que integran el fondo en la adquisición de títulos de renta a plazo fijo, en representación del Poder Judicial del Estado de Morelos, que será el titular de los certificados y documentos que expidan las instituciones de crédito con motivo de las inversiones;*
 
-II.- Dará informe detallado al Consejo de la Judicatura Estatal, en acatamiento a lo dispuesto en el artículo 119, fracción IX de esta ley, del resultado de los ingresos y movimientos de las inversiones, así como de las erogaciones efectuadas durante cada período de su gestión; y
+*II.- Dará informe detallado al Consejo de la Judicatura Estatal, en acatamiento a lo dispuesto en el artículo 119, fracción IX de esta ley, del resultado de los ingresos y movimientos de las inversiones, así como de las erogaciones efectuadas durante cada período de su gestión; y*
 
-III.- Ordenará la práctica de las auditorias que considere necesarias, para verificar que el manejo del fondo se realiza adecuada y legalmente, informando de su resultado a los miembros del Consejo de la Judicatura y al Pleno del Tribunal Superior de Justicia.
+*III.- Ordenará la práctica de las auditorias que considere necesarias, para verificar que el manejo del fondo se realiza adecuada y legalmente, informando de su resultado a los miembros del Consejo de la Judicatura y al Pleno del Tribunal Superior de Justicia.*
 
 ###### ARTÍCULO 153.
 
@@ -2749,17 +2749,17 @@ Derogado.
 
 *OBSERVACIÓN: Derogado por Artículo Segundo Transitorio de la Ley del Fondo Auxiliar para la Administración de Justicia del Estado de Morelos, publicado en el Periódico Oficial “Tierra y Libertad” No. 4861 Sexta Sección de fecha 2010/12/31. Vigencia: 2011/01/01. Antes decía: El fondo se aplicará a los siguientes conceptos:*
 
-I.- Adquisición de mobiliario y equipo; libros de consulta para la biblioteca; bienes inmuebles necesarios para el establecimiento de oficinas, no consideradas en el presupuesto, y acondicionamiento de éstos y de los ya existentes, cuyo gasto no este considerado en el presupuesto;
+*I.- Adquisición de mobiliario y equipo; libros de consulta para la biblioteca; bienes inmuebles necesarios para el establecimiento de oficinas, no consideradas en el presupuesto, y acondicionamiento de éstos y de los ya existentes, cuyo gasto no este considerado en el presupuesto;*
 
-II.- Pago de rentas y demás servicios;
+*II.- Pago de rentas y demás servicios;*
 
-III.- Capacitación, mejoramiento y especialización profesional de los servidores públicos del Poder Judicial;
+*III.- Capacitación, mejoramiento y especialización profesional de los servidores públicos del Poder Judicial;*
 
-IV.- Otorgamiento de estímulos y recompensas económicas a la planta de servidores públicos del Poder Judicial, autorizados por el Consejo de la Judicatura Estatal;
+*IV.- Otorgamiento de estímulos y recompensas económicas a la planta de servidores públicos del Poder Judicial, autorizados por el Consejo de la Judicatura Estatal;*
 
-V.- Participación de Magistrados y Jueces en congresos o comisiones; y
+*V.- Participación de Magistrados y Jueces en congresos o comisiones; y*
 
-VI.- Lo demás que, a juicio del Consejo, se requiera para la mejor administración de justicia.
+*VI.- Lo demás que, a juicio del Consejo, se requiera para la mejor administración de justicia.*
 
 #### CAPÍTULO SEXTO · DEL CENTRO DE COMPUTACIÓN E INFORMÁTICA
 
@@ -2781,11 +2781,11 @@ V.- La información sobre el contenido del Centro de Cómputo e Informática só
 
 *REFORMA VIGENTE.- Reformado el párrafo primero y las fracciones III, IV y V por artículo cuarto del Decreto No. 1307, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07. Antes decía: El Centro de Cómputo e Informática del Poder Judicial estará a cargo de un jefe con conocimiento técnico especializado; tendrá los auxiliares necesarios y dependerá del Consejo de la Judicatura Estatal con las funciones siguientes:*
 
-III.- La computarización de las actividades del Tribunal y el Consejo de la Judicatura Estatal en áreas de administración, contabilidad, recursos humanos, materiales y otras que se requieran;
+*III.- La computarización de las actividades del Tribunal y el Consejo de la Judicatura Estatal en áreas de administración, contabilidad, recursos humanos, materiales y otras que se requieran;*
 
-IV.- El registro computarizado e informática de todas aquéllas actividades de apoyo al servicio de la administración de justicia, que se determine por el Consejo de la Judicatura Estatal o la presidencia del mismo; y
+*IV.- El registro computarizado e informática de todas aquéllas actividades de apoyo al servicio de la administración de justicia, que se determine por el Consejo de la Judicatura Estatal o la presidencia del mismo; y*
 
-V.- La información sobre el contenido del centro de cómputo e informática sólo podrá proporcionarse a Magistrados Consejeros y Jueces. El Presidente del Consejo de la Judicatura Estatal podrá autorizar la información a otros interesados, previa solicitud por escrito de éstos con indicación expresa de los puntos materia del informe y justificación de su interés legítimo.
+*V.- La información sobre el contenido del centro de cómputo e informática sólo podrá proporcionarse a Magistrados Consejeros y Jueces. El Presidente del Consejo de la Judicatura Estatal podrá autorizar la información a otros interesados, previa solicitud por escrito de éstos con indicación expresa de los puntos materia del informe y justificación de su interés legítimo.*
 
 ###### ARTÍCULO 155.
 
@@ -2825,9 +2825,9 @@ VI.- Las demás que señalen las disposiciones jurídicas o le sean encomendadas
 
 *REFORMA VIGENTE.- Reformadas las fracciones III, V y VI por artículo cuarto del Decreto No. 1307, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07. Antes decía: III.- Servir de órgano de consulta y realizar las auditorias que a juicio del Consejo de la Judicatura Estatal y del Presidente se requieran en las dependencias y organismos auxiliares del Poder Judicial, informando de los resultados, observaciones y recomendaciones al Presidente, para que en caso necesario se establezca el seguimiento y la aplicación de dichas observaciones y recomendaciones;*
 
-V.- Ser enlace con la Contraloría General del Estado, para la recepción y registro de las declaraciones patrimoniales de los servidores públicos del Poder Judicial; y
+*V.- Ser enlace con la Contraloría General del Estado, para la recepción y registro de las declaraciones patrimoniales de los servidores públicos del Poder Judicial; y*
 
-VI.- Las demás que señalen las disposiciones jurídicas o le sean delegadas por el Consejo de la Judicatura Estatal o por el Presidente.
+*VI.- Las demás que señalen las disposiciones jurídicas o le sean delegadas por el Consejo de la Judicatura Estatal o por el Presidente.*
 
 #### CAPÍTULO OCTAVO · DE LA INTENDENCIA
 
@@ -3137,9 +3137,9 @@ XXI.- Las demás que determinen otras leyes u ordenamientos aplicables.
 
 *REFORMA VIGENTE.- Derogada la fracción XX por artículo segundo y reformadas las fracciones X y XVI por artículo cuarto del Decreto No. 1307, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07. Antes decía: X.- No respetar los mecanismos establecidos por el Consejo de la Judicatura del Estado para la designación de auxiliares de la administración de justicia;*
 
-XVI.- Desobeceder injustificadamente las circulares y ordenes expedidas por el Tribunal Superior de Justicia y Consejo de la Judicatura Estatal;
+*XVI.- Desobeceder injustificadamente las circulares y ordenes expedidas por el Tribunal Superior de Justicia y Consejo de la Judicatura Estatal;*
 
-XX.- Las establecidas en el artículo 27 de la Ley de Responsabilidades de los Servidores Públicos del Estado de Morelos, en lo que no sean contrarias a la naturaleza de la función jurisdiccional; y
+*XX.- Las establecidas en el artículo 27 de la Ley de Responsabilidades de los Servidores Públicos del Estado de Morelos, en lo que no sean contrarias a la naturaleza de la función jurisdiccional; y*
 
 *REFORMA VIGENTE.- Reformada la fracción I por Artículo Primero del Decreto No. 890, publicado en el Periódico Oficial “Tierra y Libertad” No. 4629 de fecha 2008/07/23. Vigencia: 2008/07/24. Antes decía: I.- Abstenerse, sin causa justificada, de dictar las resoluciones en los negocios de su conocimiento, dentro de los términos o plazos que señala la ley;*
 
@@ -3185,9 +3185,9 @@ VIII.- Las demás que señalen otras leyes u ordenamientos aplicables.
 
 *REFORMA VIGENTE.- Reformado el párrafo primero (SIN VIGENCIA) y las fracciones IV y VII por Artículo Primero del Decreto No. 890, publicado en el Periódico Oficial “Tierra y Libertad” No. 4629 de fecha 2008/07/23. Vigencia: 2008/07/24. Antes decía: Son faltas de los Secretarios de Acuerdos:*
 
-IV.- Descuidar el trámite o la conservación de los expedientes, procesos, tocas, escritos, documentos, objetos y valores que tengan a su cargo;
+*IV.- Descuidar el trámite o la conservación de los expedientes, procesos, tocas, escritos, documentos, objetos y valores que tengan a su cargo;*
 
-VII.- No cumplir con las atribuciones en el ámbito de su competencia de lo que establecen los artículos 49, 51 y 93 de esta ley; y
+*VII.- No cumplir con las atribuciones en el ámbito de su competencia de lo que establecen los artículos 49, 51 y 93 de esta ley; y*
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero del Decreto no. 700 publicado en el POEM 4403 de fecha 2005/07/20.*
 
@@ -3281,11 +3281,11 @@ D).- Concluido el término señalado en el inciso b), y de no existir diligencia
 
 *REFORMA VIGENTE.- Reformados los incisos C) y D) por artículo cuarto del Decreto No. 1307, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07. Antes decía: C).- El Presidente del Consejo de la Judicatura Estatal o el Magistrado Visitador General gozarán de libertad para la práctica de cualquier diligencia probatoria que consideren necesaria y que no sea contraria al derecho o a la moral, para el esclarecimiento de los hechos.*
 
-D).- Concluido el término señalado en el inciso b), y de no existir diligencias probatorias adicionales, o habiendo concluido la práctica de éstas, el Magistrado Visitador General, en su caso, formulará su dictamen de responsabilidad o irresponsabilidad administrativa, así como la propuesta de sanción, dentro de un plazo de diez días. Con lo anterior se dará cuenta al Consejo, a efecto de que éste proceda, en su caso, en los términos de lo dispuesto por el artículo 26 de esta ley, sin perjuicio de que ordene la repetición o ampliación de pruebas.
+*D).- Concluido el término señalado en el inciso b), y de no existir diligencias probatorias adicionales, o habiendo concluido la práctica de éstas, el Magistrado Visitador General, en su caso, formulará su dictamen de responsabilidad o irresponsabilidad administrativa, así como la propuesta de sanción, dentro de un plazo de diez días. Con lo anterior se dará cuenta al Consejo, a efecto de que éste proceda, en su caso, en los términos de lo dispuesto por el artículo 26 de esta ley, sin perjuicio de que ordene la repetición o ampliación de pruebas.*
 
-CAPÍTULO
+*CAPÍTULO*
 
-DE LAS SANCIONES
+*DE LAS SANCIONES*
 
 *NOTAS:*
 
@@ -3341,7 +3341,7 @@ La destitución e inhabilitación del cargo sólo procederán cuando los servido
 
 *REFORMA VIGENTE.- Reformado el inciso e) de la fracción I por Artículo Primero y adicionado el inciso f) de la fracción I por Artículo Segundo del Decreto No. 890, publicado en el Periódico Oficial “Tierra y Libertad” No. 4629 de fecha 2008/07/23. Vigencia: 2008/07/24. Antes decía:*
 
-e).- El artículo 183 de la presente ley, con excepción de las fracciones XVII y XVIII.
+*e).- El artículo 183 de la presente ley, con excepción de las fracciones XVII y XVIII.*
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero del Decreto no. 700 publicado en el POEM 4403 de fecha 2005/07/20.*
 

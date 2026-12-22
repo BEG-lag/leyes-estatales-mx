@@ -75,9 +75,9 @@ En caso de que el quejoso o denunciante comparezca personalmente ante la autorid
 
 *REFORMA VIGENTE.- Reformadas las fracciones IV y VII, así como el último párrafo, por artículo primero del Decreto No. 1236, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5194, de fecha 2014/06/11. Vigencia 2014/06/12. Antes decían: IV. El nombre y cargo del o los servidores públicos a quienes se les imputan los hechos, en caso de que sean de su conocimiento o la manifestación bajo protesta de decir verdad que lo desconocen.*
 
-VII. En caso de que el quejoso o denunciante cuente con elementos de prueba, deberá adjuntarlos a la queja o denuncia. Tratándose de juicio político, la aportación de dichos elementos será esencial.
+*VII. En caso de que el quejoso o denunciante cuente con elementos de prueba, deberá adjuntarlos a la queja o denuncia. Tratándose de juicio político, la aportación de dichos elementos será esencial.*
 
-En caso de que el quejoso o denunciante comparezca personalmente ante la autoridad, esta deberá recibir su declaración, asentando en ella el lugar, fecha, hora, sus generales, así como una relación sucinta de los hechos motivo de la comparecencia. Dichos datos deberán cubrir en esencia, los requisitos enumerados en las fracciones anteriores.
+*En caso de que el quejoso o denunciante comparezca personalmente ante la autoridad, esta deberá recibir su declaración, asentando en ella el lugar, fecha, hora, sus generales, así como una relación sucinta de los hechos motivo de la comparecencia. Dichos datos deberán cubrir en esencia, los requisitos enumerados en las fracciones anteriores.*
 
 ###### ARTÍCULO 5.
 
@@ -219,33 +219,33 @@ XI. En la sesión del Pleno, el Congreso erigido en Jurado de Declaración, oir�
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 632, publicado en el Periódico Oficial “Tierra y Libertad”, No. 4604, de fecha 2008/04/02. Antes decía: El juicio político se desahogará de acuerdo con los requisitos y procedimiento siguientes:*
 
-I. La denuncia será presentada ante la oficialía de partes del Congreso del Estado;
+*I. La denuncia será presentada ante la oficialía de partes del Congreso del Estado;*
 
-II. Recibida que sea la denuncia, será turnada inmediatamente a la Junta Política y de Gobierno, quien, una vez que sea ratificada dentro del termino de tres días hábiles a su presentación, calificará lo siguiente:
+*II. Recibida que sea la denuncia, será turnada inmediatamente a la Junta Política y de Gobierno, quien, una vez que sea ratificada dentro del termino de tres días hábiles a su presentación, calificará lo siguiente:*
 
-a) Si fue presentada dentro del plazo y términos legales; y
+*a) Si fue presentada dentro del plazo y términos legales; y*
 
-b) Que el denunciado sea considerado sujeto de juicio político.
+*b) Que el denunciado sea considerado sujeto de juicio político.*
 
-III. Si la denuncia no reúne los requisitos anteriores, la Junta Política y de Gobierno, dentro de un plazo de cinco días hábiles a partir de su presentación, emitirá un dictamen fundado y motivado mediante el cual la desechará de plano, con independencia de que pueda volver a presentarse con posterioridad; Si la denuncia reúne dichos requisitos, la Junta Política y de Gobierno, dentro del mismo plazo, emitirá un dictamen fundado y motivado al cual adjuntará la denuncia y lo turnará a la Comisión Instructora del procedimiento;
+*III. Si la denuncia no reúne los requisitos anteriores, la Junta Política y de Gobierno, dentro de un plazo de cinco días hábiles a partir de su presentación, emitirá un dictamen fundado y motivado mediante el cual la desechará de plano, con independencia de que pueda volver a presentarse con posterioridad; Si la denuncia reúne dichos requisitos, la Junta Política y de Gobierno, dentro del mismo plazo, emitirá un dictamen fundado y motivado al cual adjuntará la denuncia y lo turnará a la Comisión Instructora del procedimiento;*
 
-IV. Una vez recibida la denuncia por la Comisión Instructora, procederá a emplazar al denunciado en el domicilio proporcionado por éste en su declaración patrimonial o en el domicilio laboral si continúa en funciones, corriéndole traslado con las constancias que integran el expediente.
+*IV. Una vez recibida la denuncia por la Comisión Instructora, procederá a emplazar al denunciado en el domicilio proporcionado por éste en su declaración patrimonial o en el domicilio laboral si continúa en funciones, corriéndole traslado con las constancias que integran el expediente.*
 
-En caso de que al denunciado no pueda ser emplazado en ninguno de los domicilios precisados, se procederá a notificarle por edictos, los cuales se publicarán por tres veces de uno en uno semanalmente en el órgano de difusión oficial del Gobierno del Estado y en uno de los periódicos de mayor circulación en la Entidad;
+*En caso de que al denunciado no pueda ser emplazado en ninguno de los domicilios precisados, se procederá a notificarle por edictos, los cuales se publicarán por tres veces de uno en uno semanalmente en el órgano de difusión oficial del Gobierno del Estado y en uno de los periódicos de mayor circulación en la Entidad;*
 
-V. El denunciado, dentro de un plazo de quince días hábiles, contados a partir del día siguiente en que surte efectos la notificación realizada en los términos del párrafo primero de la fracción anterior, o contados a partir del día siguiente de la última publicación en el caso de notificación por edictos, deberá contestar los hechos que se le imputan. En su contestación, deberá señalar domicilio para oír y recibir notificaciones, designar representante legal que cuente con cédula profesional de Licenciado en Derecho, personas autorizadas para oír y recibir notificaciones, debiendo además ofrecer sus pruebas;
+*V. El denunciado, dentro de un plazo de quince días hábiles, contados a partir del día siguiente en que surte efectos la notificación realizada en los términos del párrafo primero de la fracción anterior, o contados a partir del día siguiente de la última publicación en el caso de notificación por edictos, deberá contestar los hechos que se le imputan. En su contestación, deberá señalar domicilio para oír y recibir notificaciones, designar representante legal que cuente con cédula profesional de Licenciado en Derecho, personas autorizadas para oír y recibir notificaciones, debiendo además ofrecer sus pruebas;*
 
-VI. Si concluido el plazo anterior no comparece por si o por medio de su representante legal, se seguirá el juicio en rebeldía, perdiendo el contumaz su derecho a contestar los hechos denunciados en su contra, teniéndolos por ciertos y perdiendo su derecho a ofrecer pruebas;
+*VI. Si concluido el plazo anterior no comparece por si o por medio de su representante legal, se seguirá el juicio en rebeldía, perdiendo el contumaz su derecho a contestar los hechos denunciados en su contra, teniéndolos por ciertos y perdiendo su derecho a ofrecer pruebas;*
 
-VII. En caso de existencia de pruebas que requieran diligencia especial para su desahogo, la Comisión Instructora procederá a señalar fecha y hora para su desahogo, el cual no excederá de quince días hábiles.
+*VII. En caso de existencia de pruebas que requieran diligencia especial para su desahogo, la Comisión Instructora procederá a señalar fecha y hora para su desahogo, el cual no excederá de quince días hábiles.*
 
-Una vez desahogadas las pruebas en la misma diligencia, la Comisión Instructora procederá a declarar abierto el período de alegatos, en el cual el denunciado o su representante legal, los presentarán por escrito o pudiendo formularlos verbalmente en un tiempo no mayor a treinta minutos;
+*Una vez desahogadas las pruebas en la misma diligencia, la Comisión Instructora procederá a declarar abierto el período de alegatos, en el cual el denunciado o su representante legal, los presentarán por escrito o pudiendo formularlos verbalmente en un tiempo no mayor a treinta minutos;*
 
-VIII. Cerrado el período de alegatos, en la propia diligencia, la Comisión Instructora declarará cerrada la instrucción procediendo en el acto a turnar los autos para su resolución, la cual deberá dictarse en un plazo no mayor a veinte días hábiles contados a partir de la fecha del acuerdo;
+*VIII. Cerrado el período de alegatos, en la propia diligencia, la Comisión Instructora declarará cerrada la instrucción procediendo en el acto a turnar los autos para su resolución, la cual deberá dictarse en un plazo no mayor a veinte días hábiles contados a partir de la fecha del acuerdo;*
 
-IX. Concluido el plazo señalado para emitir la resolución en que se contengan las conclusiones de la Comisión Instructora, esta solicitará a la Secretaría del Congreso, con autorización de la Conferencia, la inclusión en el Orden del día de la sesión ordinaria siguiente para la discusión y aprobación del dictamen emitido; y
+*IX. Concluido el plazo señalado para emitir la resolución en que se contengan las conclusiones de la Comisión Instructora, esta solicitará a la Secretaría del Congreso, con autorización de la Conferencia, la inclusión en el Orden del día de la sesión ordinaria siguiente para la discusión y aprobación del dictamen emitido; y*
 
-X. En la sesión del Pleno, se oirá al acusado, a su defensor o a ambos si quisieren, la Secretaría, por instrucciones de la Presidencia, dará lectura a las conclusiones contenidas en el dictamen emitido por la Comisión Instructora, sometiéndolo por instrucciones de la Presidencia a discusión y votación, debiéndose resolver el asunto por mayoría calificada del número de los integrantes del congreso.
+*X. En la sesión del Pleno, se oirá al acusado, a su defensor o a ambos si quisieren, la Secretaría, por instrucciones de la Presidencia, dará lectura a las conclusiones contenidas en el dictamen emitido por la Comisión Instructora, sometiéndolo por instrucciones de la Presidencia a discusión y votación, debiéndose resolver el asunto por mayoría calificada del número de los integrantes del congreso.*
 
 ###### ARTÍCULO 17.
 
@@ -353,29 +353,29 @@ El Consejero Jurídico del Poder Ejecutivo, el Oficial Mayor del Poder Ejecutivo
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 632, publicado en el Periódico Oficial “Tierra y Libertad”, No. 4604, de fecha 2008/04/02. Antes decía: Para proceder en contra de los funcionarios públicos a que se refiere el artículo 8 de la presente Ley, por la probable responsabilidad penal en que hubieren incurrido, el Congreso del Estado, por mayoría absoluta de los Diputados integrantes, deberá declarar la procedencia o improcedencia de acuerdo con el siguiente procedimiento:*
 
-I. La solicitud deberá ser presentada ante la oficialía de partes del Congreso del Estado, quien de manera inmediata, conjuntamente con las constancias que la integran la remitirá al Pleno para el trámite correspondiente;
+*I. La solicitud deberá ser presentada ante la oficialía de partes del Congreso del Estado, quien de manera inmediata, conjuntamente con las constancias que la integran la remitirá al Pleno para el trámite correspondiente;*
 
-II. Recibida que sea la solicitud ante la Junta Política y de Gobierno, esta la analizará y, dentro del plazo de cinco días hábiles, emitirá acuerdo fundado y motivado mediante el cual remite las constancias a la Comisión de Gobernación y Gran Jurado;
+*II. Recibida que sea la solicitud ante la Junta Política y de Gobierno, esta la analizará y, dentro del plazo de cinco días hábiles, emitirá acuerdo fundado y motivado mediante el cual remite las constancias a la Comisión de Gobernación y Gran Jurado;*
 
-III. Una vez radicada la solicitud por la Comisión de Gobernación y Gran Jurado, se notificará al funcionario de que se trate en los términos previstos por la fracción IV del artículo 16 de la presente Ley y le dará vista por el término de cinco días hábiles para que señale domicilio en la ciudad de Cuernavaca y manifieste lo que en derecho proceda;
+*III. Una vez radicada la solicitud por la Comisión de Gobernación y Gran Jurado, se notificará al funcionario de que se trate en los términos previstos por la fracción IV del artículo 16 de la presente Ley y le dará vista por el término de cinco días hábiles para que señale domicilio en la ciudad de Cuernavaca y manifieste lo que en derecho proceda;*
 
-IV. Concluido el plazo previsto por la fracción anterior, la Comisión Instructora procederá dentro de los ocho días hábiles siguientes a dictaminar de plano la solicitud presentada, la cual remitirá conjuntamente con las constancias al Pleno del Congreso para su discusión y votación;
+*IV. Concluido el plazo previsto por la fracción anterior, la Comisión Instructora procederá dentro de los ocho días hábiles siguientes a dictaminar de plano la solicitud presentada, la cual remitirá conjuntamente con las constancias al Pleno del Congreso para su discusión y votación;*
 
-V. La resolución del pleno, será notificada personalmente a la autoridad peticionaria y al funcionario probable responsable;
+*V. La resolución del pleno, será notificada personalmente a la autoridad peticionaria y al funcionario probable responsable;*
 
-VI. Si la solicitud se declara procedente, el funcionario público quedará suspendido en el ejercicio de su encargo y quedará a disposición de la autoridad común;
+*VI. Si la solicitud se declara procedente, el funcionario público quedará suspendido en el ejercicio de su encargo y quedará a disposición de la autoridad común;*
 
-VII. En caso de improcedencia, la causa quedará suspensa, sin perjuicio de su continuación una vez que el probable responsable haya concluido su encargo.
+*VII. En caso de improcedencia, la causa quedará suspensa, sin perjuicio de su continuación una vez que el probable responsable haya concluido su encargo.*
 
-La resolución del Congreso del Estado será inatacable.
+*La resolución del Congreso del Estado será inatacable.*
 
-TÍTULO \*CUARTO (DEROGADO)
+*TÍTULO CUARTO (DEROGADO*
 
 *NOTAS:*
 
 *REFORMA VIGENTE.- Derogado el presente Título por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: DE LA RESPONSABILIDAD ADMINISTRATIVA*
 
-CAPÍTULO \*I (DEROGADO)
+*CAPÍTULO I (DEROGADO*
 
 *NOTAS:*
 
@@ -389,7 +389,7 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: Los Servidores Públicos en el desempeño de sus funciones, deberán cumplir con sus obligaciones bajo los principios de legalidad, honradez, lealtad, imparcialidad y eficiencia en el desempeño del empleo, cargo o comisión.*
 
-La responsabilidad administrativa de los servidores públicos tendrá lugar con motivo de las faltas cometidas en el desempeño de sus funciones lo que podrá ser concomitante con las demás responsabilidades previstas en esta Ley así como en la legislación común.
+*La responsabilidad administrativa de los servidores públicos tendrá lugar con motivo de las faltas cometidas en el desempeño de sus funciones lo que podrá ser concomitante con las demás responsabilidades previstas en esta Ley así como en la legislación común.*
 
 *REFORMA SIN VIGENCIA.- Adicionado el primer párrafo, recorriéndose en su orden el primer párrafo por artículo único del Decreto No. 221 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5073, de fecha 2013/03/04. Vigencia 2013/03/05.*
 
@@ -401,67 +401,67 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: Dará origen a responsabilidades administrativas el incumplimiento de las siguientes obligaciones:*
 
-I. Cumplir con diligencia el servicio que tenga encomendado y abstenerse de cualquier acto u omisión que cause la suspensión o deficiencia de dicho servicio o implique el ejercicio indebido de un empleo, cargo o comisión;
+*I. Cumplir con diligencia el servicio que tenga encomendado y abstenerse de cualquier acto u omisión que cause la suspensión o deficiencia de dicho servicio o implique el ejercicio indebido de un empleo, cargo o comisión;*
 
-II. Formular y ejecutar, apegándose al principio de legalidad los planes, programas y presupuestos correspondientes a su competencia y cumplir con las Leyes y Reglamentos que determinen las formas de manejo de bienes y recursos económicos de la Federación, del Estado, de los Municipios así como los que provengan de cuotas de recuperación;
+*II. Formular y ejecutar, apegándose al principio de legalidad los planes, programas y presupuestos correspondientes a su competencia y cumplir con las Leyes y Reglamentos que determinen las formas de manejo de bienes y recursos económicos de la Federación, del Estado, de los Municipios así como los que provengan de cuotas de recuperación;*
 
-III. Rendir cuentas sobre el ejercicio de las funciones que tenga conferidas y coadyuvar en la rendición de cuentas de la gestión pública federal, proporcionando la documentación e información que le sea requerida en los términos que establezcan las disposiciones legales correspondientes;
+*III. Rendir cuentas sobre el ejercicio de las funciones que tenga conferidas y coadyuvar en la rendición de cuentas de la gestión pública federal, proporcionando la documentación e información que le sea requerida en los términos que establezcan las disposiciones legales correspondientes;*
 
-IV. Utilizar los recursos humanos y materiales, así como las facultades que estén atribuidas y la información a que tenga acceso por su función, exclusivamente para los fines a que estén destinados;
+*IV. Utilizar los recursos humanos y materiales, así como las facultades que estén atribuidas y la información a que tenga acceso por su función, exclusivamente para los fines a que estén destinados;*
 
-V. Custodiar y conservar la documentación e información que por razón de su empleo, cargo o comisión esté a su cuidado o a la cual tenga acceso;
+*V. Custodiar y conservar la documentación e información que por razón de su empleo, cargo o comisión esté a su cuidado o a la cual tenga acceso;*
 
-VI. Observar buena conducta, respetar la persona y órdenes de sus superiores jerárquicos y dar buen trato a sus subalternos; asimismo, informar a quien corresponda los casos de incumplimiento en el desempeño del cargo o empleo de los Servidores Públicos de que conozca;
+*VI. Observar buena conducta, respetar la persona y órdenes de sus superiores jerárquicos y dar buen trato a sus subalternos; asimismo, informar a quien corresponda los casos de incumplimiento en el desempeño del cargo o empleo de los Servidores Públicos de que conozca;*
 
-VII. Abstenerse de autorizar a sus subordinados licencias, permisos, suspensiones o faltas a las labores cuando no tenga facultad para ello o sin justificación;
+*VII. Abstenerse de autorizar a sus subordinados licencias, permisos, suspensiones o faltas a las labores cuando no tenga facultad para ello o sin justificación;*
 
-VIII. Abstenerse de desempeñar algún otro empleo, cargo o comisión oficial o particular que la Ley prohíba;
+*VIII. Abstenerse de desempeñar algún otro empleo, cargo o comisión oficial o particular que la Ley prohíba;*
 
-IX. Abstenerse de autorizar la selección, contratación, nombramiento o designación de personas que se encuentren inhabilitadas por resolución firme de la autoridad competente para ocupar un empleo o cargo en el servicio público;
+*IX. Abstenerse de autorizar la selección, contratación, nombramiento o designación de personas que se encuentren inhabilitadas por resolución firme de la autoridad competente para ocupar un empleo o cargo en el servicio público;*
 
-X. Excusarse de intervenir en cualquier forma en la atención, tramitación o resolución de asuntos en los que tenga interés personal familiar o de negocios, incluyendo aquellos de los que pueda resultar algún beneficio para el, su cónyuge o parientes consanguíneos hasta el cuarto grado, por afinidad o civiles, o para terceros con los que tenga relaciones profesionales, laborales o de negocios, o para socios o sociedades de las que el Servidor Público o las personas antes referidas formen o hayan formado parte;
+*X. Excusarse de intervenir en cualquier forma en la atención, tramitación o resolución de asuntos en los que tenga interés personal familiar o de negocios, incluyendo aquellos de los que pueda resultar algún beneficio para el, su cónyuge o parientes consanguíneos hasta el cuarto grado, por afinidad o civiles, o para terceros con los que tenga relaciones profesionales, laborales o de negocios, o para socios o sociedades de las que el Servidor Público o las personas antes referidas formen o hayan formado parte;*
 
-XI. Presentar ante la autoridad competente, con oportunidad y veracidad las declaraciones de intereses y de situación patrimonial, en los términos de Ley. Así como autorizar su publicidad en los casos previstos en el segundo párrafo del artículo 78 de esta Ley;
+*XI. Presentar ante la autoridad competente, con oportunidad y veracidad las declaraciones de intereses y de situación patrimonial, en los términos de Ley. Así como autorizar su publicidad en los casos previstos en el segundo párrafo del artículo 78 de esta Ley;*
 
-XII. Abstenerse, durante el ejercicio de sus funciones de solicitar, aceptar o recibir por sí o por interpósita persona, dinero u objetos, mediante enajenación a su favor, o en precio notoriamente inferior a aquel al que el bien de que se trate tenga en el mercado ordinario, o cualquier donación, empleo, cargo o comisión para sí, o para las personas a que se refiere la fracción IX, y que procedan de cualquier persona física o moral cuyas actividades profesionales, comerciales o industriales se encuentren directamente vinculadas, reguladas o supervisadas por el Servidor Público de que se trate en el desempeño de su empleo, cargo o comisión y que implique intereses en conflicto. Esta prevención es aplicable hasta un año después de que se haya retirado del empleo, cargo o comisión;
+*XII. Abstenerse, durante el ejercicio de sus funciones de solicitar, aceptar o recibir por sí o por interpósita persona, dinero u objetos, mediante enajenación a su favor, o en precio notoriamente inferior a aquel al que el bien de que se trate tenga en el mercado ordinario, o cualquier donación, empleo, cargo o comisión para sí, o para las personas a que se refiere la fracción IX, y que procedan de cualquier persona física o moral cuyas actividades profesionales, comerciales o industriales se encuentren directamente vinculadas, reguladas o supervisadas por el Servidor Público de que se trate en el desempeño de su empleo, cargo o comisión y que implique intereses en conflicto. Esta prevención es aplicable hasta un año después de que se haya retirado del empleo, cargo o comisión;*
 
-XIII. Atender con diligencia las instrucciones, requerimientos o resoluciones que reciba de otras autoridades o de los titulares de las áreas de auditoría;
+*XIII. Atender con diligencia las instrucciones, requerimientos o resoluciones que reciba de otras autoridades o de los titulares de las áreas de auditoría;*
 
-XIII-A.- Responder las recomendaciones que le presente el Organismo Protector de los Derechos Humanos, y en el supuesto de que decida no aceptar o no cumplir las recomendaciones, deberá hacer pública su negativa, fundándola y motivándola en términos de lo dispuesto por la Constitución Federal, la Constitución Local y la Ley de Comisión de Derechos Humanos.
+*XIII-A.- Responder las recomendaciones que le presente el Organismo Protector de los Derechos Humanos, y en el supuesto de que decida no aceptar o no cumplir las recomendaciones, deberá hacer pública su negativa, fundándola y motivándola en términos de lo dispuesto por la Constitución Federal, la Constitución Local y la Ley de Comisión de Derechos Humanos.*
 
-XIII-B.- Atender los llamados que a solicitud del Organismo de Protección de los Derechos Humanos, realice el Pleno del Congreso, o en sus recesos de la Diputación Permanente, a comparecer ante dichos Órganos Legislativos, a efecto de que expliquen el motivo de su negativa a aceptar o cumplir las recomendaciones del Organismo Protector de los Derechos Humanos, en términos de lo dispuesto por la Constitución Federal, la Constitución Local y la Ley de la Comisión de Derechos Humanos del Estado de Morelos.
+*XIII-B.- Atender los llamados que a solicitud del Organismo de Protección de los Derechos Humanos, realice el Pleno del Congreso, o en sus recesos de la Diputación Permanente, a comparecer ante dichos Órganos Legislativos, a efecto de que expliquen el motivo de su negativa a aceptar o cumplir las recomendaciones del Organismo Protector de los Derechos Humanos, en términos de lo dispuesto por la Constitución Federal, la Constitución Local y la Ley de la Comisión de Derechos Humanos del Estado de Morelos.*
 
-XIV. Denunciar por escrito ante la autoridad sancionadora, los actos u omisiones que en ejercicio de sus funciones cometa algún servidor público, que pueda constituir responsabilidad política, administrativa o de cualquier otra naturaleza, en los términos de esta Ley y otros ordenamientos aplicables;
+*XIV. Denunciar por escrito ante la autoridad sancionadora, los actos u omisiones que en ejercicio de sus funciones cometa algún servidor público, que pueda constituir responsabilidad política, administrativa o de cualquier otra naturaleza, en los términos de esta Ley y otros ordenamientos aplicables;*
 
-XV. Abstenerse de inhibir por sí o por interpósita persona, utilizando cualquier medio, a los posibles quejosos o denunciantes, con el fin de evitar la formulación o presentación de quejas o denuncias o realizar, con motivo de ello, cualquier acto u omisión que redunde en perjuicio del interés de quien la formule o presente; y
+*XV. Abstenerse de inhibir por sí o por interpósita persona, utilizando cualquier medio, a los posibles quejosos o denunciantes, con el fin de evitar la formulación o presentación de quejas o denuncias o realizar, con motivo de ello, cualquier acto u omisión que redunde en perjuicio del interés de quien la formule o presente; y*
 
-XVI. Abstenerse de aprovechar la posición que su empleo, cargo o comisión le confiere para inducir a que otro servidor público efectúe, retrase u omita realizar algún acto de su competencia, que le reporte cualquier beneficio, provecho o ventaja para sí o para alguna de las personas a que se refiere la fracción X.
+*XVI. Abstenerse de aprovechar la posición que su empleo, cargo o comisión le confiere para inducir a que otro servidor público efectúe, retrase u omita realizar algún acto de su competencia, que le reporte cualquier beneficio, provecho o ventaja para sí o para alguna de las personas a que se refiere la fracción X.*
 
-XVII. Abstenerse de autorizar para sí o para otro servidor público, una remuneración mayor a la asignada al Presidente de la República en el respectivo Presupuesto de Egresos de la Federación;
+*XVII. Abstenerse de autorizar para sí o para otro servidor público, una remuneración mayor a la asignada al Presidente de la República en el respectivo Presupuesto de Egresos de la Federación;*
 
-XVIII. Abstenerse de aprobar, para sí o para algún servidor público el salario o sueldo cuyo monto resulte mayor o igual al sueldo o salario asignado al superior jerárquico de dicho servidor público, excepto en los siguientes casos: cuando el importe sea producto del cumplimiento de las condiciones generales del trabajo que se pacten; o cuando derive de un trabajo técnico calificado o especializado de la función en encomendada, siempre y que en cualquiera de los casos, el monto no exceda la mitad de la remuneración asignada al Presidente de la República de conformidad al Presupuesto de Egresos de la Federación correspondiente;
+*XVIII. Abstenerse de aprobar, para sí o para algún servidor público el salario o sueldo cuyo monto resulte mayor o igual al sueldo o salario asignado al superior jerárquico de dicho servidor público, excepto en los siguientes casos: cuando el importe sea producto del cumplimiento de las condiciones generales del trabajo que se pacten; o cuando derive de un trabajo técnico calificado o especializado de la función en encomendada, siempre y que en cualquiera de los casos, el monto no exceda la mitad de la remuneración asignada al Presidente de la República de conformidad al Presupuesto de Egresos de la Federación correspondiente;*
 
-XIX. Abstenerse de aprobar, para sí o para otro, el pago en numerario o en especie, con el fin de percibir una remuneración mayor a la asignada al Presidente de la República en el Presupuesto de Egresos de la Federación respectivo, utilizando para ello: terceras personas, mecanismos, artificios, conceptos o denominaciones que den la falsa apariencia de ser ajenas a la remuneración o sueldo autorizado;
+*XIX. Abstenerse de aprobar, para sí o para otro, el pago en numerario o en especie, con el fin de percibir una remuneración mayor a la asignada al Presidente de la República en el Presupuesto de Egresos de la Federación respectivo, utilizando para ello: terceras personas, mecanismos, artificios, conceptos o denominaciones que den la falsa apariencia de ser ajenas a la remuneración o sueldo autorizado;*
 
-XX. Abstenerse de aprobar, para sí o para otro, el pago en numerario o en especie, de una remuneración igual o mayor a la asignada al superior jerárquico inmediato en el Presupuesto de Egresos respectivo, utilizando para ello a terceras personas, mecanismos, artificios, conceptos o denominaciones que den la falsa apariencia de ser iguales o menores a la remuneración del inmediato superior.
+*XX. Abstenerse de aprobar, para sí o para otro, el pago en numerario o en especie, de una remuneración igual o mayor a la asignada al superior jerárquico inmediato en el Presupuesto de Egresos respectivo, utilizando para ello a terceras personas, mecanismos, artificios, conceptos o denominaciones que den la falsa apariencia de ser iguales o menores a la remuneración del inmediato superior.*
 
-XXI. Abstenerse de negar la información o documentación que el poder legislativo de Morelos, por conducto de la autoridad competente le requiera para conocer íntegra y detalladamente el monto y la composición de las remuneraciones de los servidores públicos, o bien de cualquier otro elemento que incida en la valoración de la iniciativa del Presupuesto de Egresos y sus reformas o adecuaciones.
+*XXI. Abstenerse de negar la información o documentación que el poder legislativo de Morelos, por conducto de la autoridad competente le requiera para conocer íntegra y detalladamente el monto y la composición de las remuneraciones de los servidores públicos, o bien de cualquier otro elemento que incida en la valoración de la iniciativa del Presupuesto de Egresos y sus reformas o adecuaciones.*
 
-XXII. Abstenerse de autorizar jubilaciones, pensiones, haberes de retiro o liquidaciones por servicios prestados, préstamos o créditos, sin que estén previstos en la ley, decreto acuerdo de cabildo, contrato colectivo, condiciones generales de trabajo o el presupuesto de egresos.
+*XXII. Abstenerse de autorizar jubilaciones, pensiones, haberes de retiro o liquidaciones por servicios prestados, préstamos o créditos, sin que estén previstos en la ley, decreto acuerdo de cabildo, contrato colectivo, condiciones generales de trabajo o el presupuesto de egresos.*
 
-XXIII.- Cumplir, en tiempo y forma, con aquellas disposiciones transitorias de leyes y decretos, que en virtud de su competencia deba llevar a cabo.
+*XXIII.- Cumplir, en tiempo y forma, con aquellas disposiciones transitorias de leyes y decretos, que en virtud de su competencia deba llevar a cabo.*
 
-XXIV. Cumplir con lo establecido en el último párrafo, del artículo 1º, de la Constitución Política de los Estados Unidos Mexicanos.
+*XXIV. Cumplir con lo establecido en el último párrafo, del artículo 1º, de la Constitución Política de los Estados Unidos Mexicanos.*
 
-XXV. Realizar el procedimiento establecido en la Ley de Entrega Recepción de la Administración Pública para el Estado de Morelos y sus Municipios, en los términos señalados en la misma, en caso de que el servidor público concluya su función, renuncie o por cualquier otra causa se separe de su empleo, cargo o comisión.
+*XXV. Realizar el procedimiento establecido en la Ley de Entrega Recepción de la Administración Pública para el Estado de Morelos y sus Municipios, en los términos señalados en la misma, en caso de que el servidor público concluya su función, renuncie o por cualquier otra causa se separe de su empleo, cargo o comisión.*
 
-XXVI. Garantizar el acceso de un servidor público por elección o designación al ejercicio de su función o a la realización de programas, proyectos o actividades inherentes a la misma;
+*XXVI. Garantizar el acceso de un servidor público por elección o designación al ejercicio de su función o a la realización de programas, proyectos o actividades inherentes a la misma;*
 
-XXVII. Garantizar que un servidor público por elección o designación integre comisiones, comités y otras instancias inherentes a su cargo o asista a las sesiones, o reuniones de los mismos;
+*XXVII. Garantizar que un servidor público por elección o designación integre comisiones, comités y otras instancias inherentes a su cargo o asista a las sesiones, o reuniones de los mismos;*
 
-XXVIII. Abstenerse de imponer estereotipos de género en la realización de actividades y tareas ajenas a las funciones y atribuciones de su cargo, así como la asignación de responsabilidades que tengan como propósito la limitación del ejercicio de sus funciones, y
+*XXVIII. Abstenerse de imponer estereotipos de género en la realización de actividades y tareas ajenas a las funciones y atribuciones de su cargo, así como la asignación de responsabilidades que tengan como propósito la limitación del ejercicio de sus funciones, y*
 
-XXIX. Garantizar las retribuciones, emolumentos o prerrogativas a que tienen derecho los funcionarios públicos en el ejercicio de un cargo de elección popular o por designación.
+*XXIX. Garantizar las retribuciones, emolumentos o prerrogativas a que tienen derecho los funcionarios públicos en el ejercicio de un cargo de elección popular o por designación.*
 
 *REFORMA SIN VIGENCIA.- Adicionadas las fracciones XXVI, XXVII, XXVIII y XXIX, por artículo tercero del Decreto No. 1806 publicado en el Periódico Oficial “Tierra y Libertad” No. 5488 de fecha 2017/04/12. Vigencia 2017/04/13.*
 
@@ -471,7 +471,7 @@ XXIX. Garantizar las retribuciones, emolumentos o prerrogativas a que tienen der
 
 *REFORMA SIN VIGENCIA.- Se suprime el primer párrafo y se recorre y reforma en su lugar el segundo párrafo, y se adicionan las fracciones XIII-A y XIII-B, por artículo único del Decreto No. 221 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5073, de fecha 2013/03/04. Vigencia 2013/03/05. Antes decían: Son obligaciones de los servidores públicos salvaguardar legalidad, honradez, lealtad, imparcialidad y eficiencia en el desempeño del empleo, cargo o comisión.*
 
-Dará origen a responsabilidades administrativas el incumplimiento de los siguientes deberes:
+*Dará origen a responsabilidades administrativas el incumplimiento de los siguientes deberes:*
 
 *REFORMA SIN VIGENCIA.- Adicionada la fracción XXIII por artículo primero del Decreto No. 1663, publicado en el Periódico Oficial “Tierra y Libertad”, No. 4963, de fecha 2012/04/04. Vigencia 2012/04/05.*
 
@@ -507,9 +507,9 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: Intervienen en el procedimiento administrativo de responsabilidad:*
 
-I. La autoridad sancionadora; y
+*I. La autoridad sancionadora; y*
 
-II. El servidor público denunciado, a quien se le denominará probable responsable.
+*II. El servidor público denunciado, a quien se le denominará probable responsable.*
 
 *REFORMA SIN VIGENCIA.- Reformado el párrafo inicial por artículo único del Decreto No. 995 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5142, de fecha 2013/11/20. Vigencia 2013/11/21. Antes decía: Son partes en el procedimiento administrativo de responsabilidad:*
 
@@ -529,9 +529,9 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: El probable responsable, en el primer escrito con el que comparezca ante la autoridad sancionadora, deberá designar domicilio procesal para oír y recibir notificaciones.*
 
-Cuando no señale domicilio para oír y recibir notificaciones, estas, aún las de carácter personal, se le notificaran mediante cédula que se fije en los estrados que establezca en sus instalaciones la autoridad sancionadora.
+*Cuando no señale domicilio para oír y recibir notificaciones, estas, aún las de carácter personal, se le notificaran mediante cédula que se fije en los estrados que establezca en sus instalaciones la autoridad sancionadora.*
 
-En tanto no se haga nueva designación de domicilio, las notificaciones se seguirán practicando en el domicilio originalmente señalado. En caso de que el domicilio designado se encuentre desocupado o sea inexistente, el notificador asentará razón del hecho dando cuenta a su superior inmediato, debiéndose ordenar en este caso, que las subsecuentes notificaciones que deban de practicarse de manera personal, se realicen mediante cédula que se fije en los estrados de la autoridad sancionadora, a fin de que no se vea interrumpido el procedimiento.
+*En tanto no se haga nueva designación de domicilio, las notificaciones se seguirán practicando en el domicilio originalmente señalado. En caso de que el domicilio designado se encuentre desocupado o sea inexistente, el notificador asentará razón del hecho dando cuenta a su superior inmediato, debiéndose ordenar en este caso, que las subsecuentes notificaciones que deban de practicarse de manera personal, se realicen mediante cédula que se fije en los estrados de la autoridad sancionadora, a fin de que no se vea interrumpido el procedimiento.*
 
 ###### ARTÍCULO 33.
 
@@ -541,17 +541,17 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: Para el eficaz cumplimiento de las funciones encomendadas a las autoridades sancionadoras, podrán emplear de manera indistinta las siguientes medidas de apremio:*
 
-I. Apercibimiento.
+*I. Apercibimiento.*
 
-II. Multa, hasta por el equivalente de cien veces el valor diario de la Unidad de Medida y Actualización.
+*II. Multa, hasta por el equivalente de cien veces el valor diario de la Unidad de Medida y Actualización.*
 
-III. Auxilio de la fuerza pública; y
+*III. Auxilio de la fuerza pública; y*
 
-IV. Fractura de cerraduras si fuere necesario.
+*IV. Fractura de cerraduras si fuere necesario.*
 
-Las autoridades sancionadoras, podrán solicitar directamente y deberá prestárseles el auxilio de la fuerza pública, cuando actúen para cumplimentar una determinación que se encuentre dentro del ámbito de su competencia siempre que la naturaleza del asunto de que se trate lo requiera.
+*Las autoridades sancionadoras, podrán solicitar directamente y deberá prestárseles el auxilio de la fuerza pública, cuando actúen para cumplimentar una determinación que se encuentre dentro del ámbito de su competencia siempre que la naturaleza del asunto de que se trate lo requiera.*
 
-Lo anterior sin perjuicio de las responsabilidades en que incurran los servidores públicos omisos.
+*Lo anterior sin perjuicio de las responsabilidades en que incurran los servidores públicos omisos.*
 
 *REFORMA SIN VIGENCIA.- Reformada la fracción II, por artículo único del Decreto No. 1496 publicado en el Periódico Oficial “Tierra y Libertad” No. 5478 de fecha 2017/03/01. Vigencia 2017/03/02. Antes decía: II. Multa, hasta por el equivalente de cien días de salario mínimo general vigente en el Estado.*
 
@@ -563,15 +563,15 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: Las sanciones por faltas administrativas consistirán en:*
 
-I. Amonestación;
+*I. Amonestación;*
 
-II. Suspensión del cargo hasta por seis meses;
+*II. Suspensión del cargo hasta por seis meses;*
 
-III. Multa hasta por dos tantos más del monto del daño o perjuicios causados por motivo de la responsabilidad administrativa acreditada;
+*III. Multa hasta por dos tantos más del monto del daño o perjuicios causados por motivo de la responsabilidad administrativa acreditada;*
 
-IV. Destitución del empleo, cargo o comisión; e
+*IV. Destitución del empleo, cargo o comisión; e*
 
-V. Inhabilitación temporal para desempeñar empleo, cargo o comisión en el servicio público.
+*V. Inhabilitación temporal para desempeñar empleo, cargo o comisión en el servicio público.*
 
 ###### ARTÍCULO 35.
 
@@ -581,19 +581,19 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: Por el incumplimiento de los deberes que se imponen al servidor público en el artículo 27 de esta Ley, se le podrá imponer las sanciones siguientes:*
 
-I. Cuando se trate de infracciones a los deberes contenidos en las fracciones VI, VII, XIII y XIV, se impondrá al servidor público responsable la sanción de amonestación;
+*I. Cuando se trate de infracciones a los deberes contenidos en las fracciones VI, VII, XIII y XIV, se impondrá al servidor público responsable la sanción de amonestación;*
 
-II. Cuando se trate de infracciones a los deberes contenidos en las fracciones I y V, se impondrá al servidor público responsable la sanción de suspensión del cargo, empleo o comisión hasta por seis meses;
+*II. Cuando se trate de infracciones a los deberes contenidos en las fracciones I y V, se impondrá al servidor público responsable la sanción de suspensión del cargo, empleo o comisión hasta por seis meses;*
 
-III. Cuando se trate de infracciones a los deberes contenidos en las fracciones II, III, IV, VIII, IX, XV y XVI, se impondrá al servidor público responsable la sanción de destitución;
+*III. Cuando se trate de infracciones a los deberes contenidos en las fracciones II, III, IV, VIII, IX, XV y XVI, se impondrá al servidor público responsable la sanción de destitución;*
 
-IV. Cuando se trate de infracciones a los deberes contenidos en las fracciones X, XII y XXVI a la XXIX se impondrá al servidor público responsable la sanción de destitución o inhabilitación temporal hasta por seis años;
+*IV. Cuando se trate de infracciones a los deberes contenidos en las fracciones X, XII y XXVI a la XXIX se impondrá al servidor público responsable la sanción de destitución o inhabilitación temporal hasta por seis años;*
 
-V. En los casos previstos en las fracciones XVII a XXIII del artículo anterior y en general, cuando la conducta desplegada por el servidor público responsable se advierta que causa daños o perjuicios al servicio y al erario público, la sanción será de destitución o inhabilitación hasta por ocho años, debiéndose imponer la multa prevista en la fracción III del artículo anterior.
+*V. En los casos previstos en las fracciones XVII a XXIII del artículo anterior y en general, cuando la conducta desplegada por el servidor público responsable se advierta que causa daños o perjuicios al servicio y al erario público, la sanción será de destitución o inhabilitación hasta por ocho años, debiéndose imponer la multa prevista en la fracción III del artículo anterior.*
 
-VI. Cuando del resultado de la conducta del servidor público se desprende además que se pusieron en riesgo inminente o se afectaron significativamente los intereses jurídicos del Estado o los valores máximos que el Estado tutela a sus gobernados, como son la vida, la salud y su libertad, se impondrá como sanción la inhabilitación por doce años para ejercer el servicio público, debiéndose imponer también la multa prevista por la fracción III del artículo anterior.
+*VI. Cuando del resultado de la conducta del servidor público se desprende además que se pusieron en riesgo inminente o se afectaron significativamente los intereses jurídicos del Estado o los valores máximos que el Estado tutela a sus gobernados, como son la vida, la salud y su libertad, se impondrá como sanción la inhabilitación por doce años para ejercer el servicio público, debiéndose imponer también la multa prevista por la fracción III del artículo anterior.*
 
-VII. Cuando del resultado de la conducta del servidor público se desprenda cualquier práctica discriminatoria, se impondrá como sanción suspensión del cargo, empleo o comisión por nueve meses sin goce de sueldo o inhabilitación hasta por tres años para ejercer el servicio público.
+*VII. Cuando del resultado de la conducta del servidor público se desprenda cualquier práctica discriminatoria, se impondrá como sanción suspensión del cargo, empleo o comisión por nueve meses sin goce de sueldo o inhabilitación hasta por tres años para ejercer el servicio público.*
 
 *REFORMA SIN VIGENCIA.- Reformada la fracción IV, por artículo tercero del Decreto No. 1806 publicado en el Periódico Oficial “Tierra y Libertad” No. 5488 de fecha 2017/04/12. Vigencia 2017/04/13. Antes decía: IV. Cuando se trate de infracciones a los deberes contenidos en las fracciones X y XII, se impondrá al servidor público responsable la sanción de inhabilitación temporal hasta por seis años;*
 
@@ -601,7 +601,7 @@ VII. Cuando del resultado de la conducta del servidor público se desprenda cual
 
 *REFORMA SIN VIGENCIA.- Reformada la fracción V por artículo tercero del Decreto No. 125 publicado en el Periódico Oficial “Tierra y Libertad” No. 4788, de fecha 2010/03/10. Antes decía: V. Cuando de la conducta desplegada por el servidor público responsable, se advierta que cause daños o perjuicios al erario público, la sanción será de inhabilitación hasta por ochos años, debiéndose imponer también la multa prevista por la fracción III del artículo anterior; y*
 
-CAPÍTULO \*II (DEROGADO)
+*CAPÍTULO II (DEROGADO*
 
 *NOTAS:*
 
@@ -615,17 +615,17 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: Se notificarán personalmente:*
 
-I. El emplazamiento o primera notificación;
+*I. El emplazamiento o primera notificación;*
 
-II. El auto que ordene prevención de la queja o denuncia o su desechamiento;
+*II. El auto que ordene prevención de la queja o denuncia o su desechamiento;*
 
-III. El primer auto que se dicte, después de dejar de actuar por más de sesenta días naturales;
+*III. El primer auto que se dicte, después de dejar de actuar por más de sesenta días naturales;*
 
-IV. Cuando a criterio de la autoridad se trate de un caso urgente o exista motivo para ello; y
+*IV. Cuando a criterio de la autoridad se trate de un caso urgente o exista motivo para ello; y*
 
-V. La resolución definitiva que se dicte.
+*V. La resolución definitiva que se dicte.*
 
-Las notificaciones surtirán sus efectos al día hábil siguiente en que se hubieren realizado.
+*Las notificaciones surtirán sus efectos al día hábil siguiente en que se hubieren realizado.*
 
 ###### ARTÍCULO 37.
 
@@ -651,13 +651,13 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: Los servidores públicos podrán ser emplazados a procedimiento administrativo en su domicilio particular, en el domicilio proporcionado por éste en su declaración patrimonial o en el domicilio laboral si continúa en funciones, previo cercioramiento de la persona designada para practicar el emplazamiento de que efectivamente es su domicilio personal o domicilio laboral. Para tal efecto, deberán prestarse las facilidades necesarias tendientes a emplazar al probable responsable.*
 
-Si en la primera búsqueda el servidor público no se encuentra en su domicilio, se le dejará citatorio para el día hábil siguiente, apercibido de que en caso de no esperar a la persona designada en la hora hábil que señale el citatorio, se procederá a realizar el emplazamiento mediante cédula que se fije en la puerta de acceso de su domicilio.
+*Si en la primera búsqueda el servidor público no se encuentra en su domicilio, se le dejará citatorio para el día hábil siguiente, apercibido de que en caso de no esperar a la persona designada en la hora hábil que señale el citatorio, se procederá a realizar el emplazamiento mediante cédula que se fije en la puerta de acceso de su domicilio.*
 
-Para el caso de que el emplazamiento se realice en el domicilio laboral del probable responsable, este deberá ser indefectiblemente atendido de manera personal.
+*Para el caso de que el emplazamiento se realice en el domicilio laboral del probable responsable, este deberá ser indefectiblemente atendido de manera personal.*
 
-En caso de negativa de recepción de los documentos de emplazamiento, para que el probable responsable quede legalmente emplazado al procedimiento administrativo de responsabilidad iniciado en su contra, bastará con la sola fijación de la cédula en la puerta de acceso de su domicilio o el asiento de la negativa y los datos precisos que identifiquen la media filiación del probable responsable.
+*En caso de negativa de recepción de los documentos de emplazamiento, para que el probable responsable quede legalmente emplazado al procedimiento administrativo de responsabilidad iniciado en su contra, bastará con la sola fijación de la cédula en la puerta de acceso de su domicilio o el asiento de la negativa y los datos precisos que identifiquen la media filiación del probable responsable.*
 
-Tratándose de ex servidores públicos, el emplazamiento deberá efectuarse en su domicilio personal, siguiéndose al efecto las formalidades establecidas por el Código Procesal Civil para el Estado Libre y Soberano de Morelos, con la salvedad de que, si habiéndose entregado citatorio, el ex servidor público no espera al notificador el día y hora señalados, se procederá previo apercibimiento, a fijar cédula en la puerta de acceso a su domicilio teniéndose por hecho el emplazamiento, quedando los autos originales del expediente a su disposición para su consulta y efectos legales.
+*Tratándose de ex servidores públicos, el emplazamiento deberá efectuarse en su domicilio personal, siguiéndose al efecto las formalidades establecidas por el Código Procesal Civil para el Estado Libre y Soberano de Morelos, con la salvedad de que, si habiéndose entregado citatorio, el ex servidor público no espera al notificador el día y hora señalados, se procederá previo apercibimiento, a fijar cédula en la puerta de acceso a su domicilio teniéndose por hecho el emplazamiento, quedando los autos originales del expediente a su disposición para su consulta y efectos legales.*
 
 ###### ARTÍCULO 40.
 
@@ -667,23 +667,23 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: Las cédulas de notificación deberán contener por los menos los siguientes requisitos:*
 
-I. Nombre del quejoso o denunciante;
+*I. Nombre del quejoso o denunciante;*
 
-II. Nombre del probable responsable;
+*II. Nombre del probable responsable;*
 
-III. Domicilio en el cual se le emplaza y notifica personalmente;
+*III. Domicilio en el cual se le emplaza y notifica personalmente;*
 
-IV. Trascripción íntegra del acuerdo que debe notificar;
+*IV. Trascripción íntegra del acuerdo que debe notificar;*
 
-V. Hora, día, mes y año en que se practica la notificación;
+*V. Hora, día, mes y año en que se practica la notificación;*
 
-VI. Nombre, cargo y firma autógrafa del notificador;
+*VI. Nombre, cargo y firma autógrafa del notificador;*
 
-VII. Los datos que permitan la identificación del notificador; y
+*VII. Los datos que permitan la identificación del notificador; y*
 
-VIII. Los datos que permitan la identificación del expediente.
+*VIII. Los datos que permitan la identificación del expediente.*
 
-CAPÍTULO \*III (DEROGADO)
+*CAPÍTULO III (DEROGADO*
 
 *NOTAS:*
 
@@ -705,15 +705,15 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: El procedimiento de responsabilidad administrativa dará inicio con motivo de:*
 
-I. La presentación de una queja o denuncia;
+*I. La presentación de una queja o denuncia;*
 
-II. Las observaciones no solventadas que se deriven de una auditoría o revisión practicada por los órganos de control facultados para ello y la Secretaría de la Contraloría a través de sus Direcciones Generales o Contralorías Internas, incluyendo las que se desprendan de las auditorías practicadas por despachos externos en aquellos casos previstos por la Ley;
+*II. Las observaciones no solventadas que se deriven de una auditoría o revisión practicada por los órganos de control facultados para ello y la Secretaría de la Contraloría a través de sus Direcciones Generales o Contralorías Internas, incluyendo las que se desprendan de las auditorías practicadas por despachos externos en aquellos casos previstos por la Ley;*
 
-III. Un informe especial del que se desprendan observaciones relevantes a juicio del auditor u órgano de control interno; y
+*III. Un informe especial del que se desprendan observaciones relevantes a juicio del auditor u órgano de control interno; y*
 
-IV. Una resolución judicial firme que decrete la responsabilidad penal, civil o patrimonial de un servidor público, siempre y cuando no haya prescrito la responsabilidad administrativa.
+*IV. Una resolución judicial firme que decrete la responsabilidad penal, civil o patrimonial de un servidor público, siempre y cuando no haya prescrito la responsabilidad administrativa.*
 
-Los instrumentos que se precisan en las fracciones II a IV de este artículo, harán las veces de denuncia. Los servidores públicos en contra de quienes se enderecen adquirirán la calidad de probables responsables, y el promovente o accionante, coadyuvará con la autoridad sancionadora en los términos que esta proponga, salvo cuando los actos de origen provengan de auditoras externas.
+*Los instrumentos que se precisan en las fracciones II a IV de este artículo, harán las veces de denuncia. Los servidores públicos en contra de quienes se enderecen adquirirán la calidad de probables responsables, y el promovente o accionante, coadyuvará con la autoridad sancionadora en los términos que esta proponga, salvo cuando los actos de origen provengan de auditoras externas.*
 
 ###### ARTÍCULO 43.
 
@@ -723,11 +723,11 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: Recibidos cualquiera de los instrumentos que dan origen al procedimiento de responsabilidad, la autoridad sancionadora, dentro del término veinticuatro horas, dictará un acuerdo por el que:*
 
-I. De reunirse los requisitos establecidos por esta ley para formular la queja o denuncia, dictará acuerdo de radicación del procedimiento administrativo de responsabilidad, mandando emplazar al denunciado que haya sido señalado como probable responsable, para que comparezca a dar contestación a la queja o denuncia entablada en su contra, oponga sus defensas, excepciones y ofrezca las pruebas que a su derecho corresponda;
+*I. De reunirse los requisitos establecidos por esta ley para formular la queja o denuncia, dictará acuerdo de radicación del procedimiento administrativo de responsabilidad, mandando emplazar al denunciado que haya sido señalado como probable responsable, para que comparezca a dar contestación a la queja o denuncia entablada en su contra, oponga sus defensas, excepciones y ofrezca las pruebas que a su derecho corresponda;*
 
-II. Si los instrumentos de origen fueren obscuros o irregulares, la autoridad sancionadora, por una sola vez, prevendrá al quejoso o denunciante para que en un plazo de tres días hábiles, la aclare, corrija o complete, con la finalidad de que reúna los requisitos establecidos por esta Ley, señalando en concreto sus defectos, hecho lo cual, le dará curso en términos de la fracción anterior; y
+*II. Si los instrumentos de origen fueren obscuros o irregulares, la autoridad sancionadora, por una sola vez, prevendrá al quejoso o denunciante para que en un plazo de tres días hábiles, la aclare, corrija o complete, con la finalidad de que reúna los requisitos establecidos por esta Ley, señalando en concreto sus defectos, hecho lo cual, le dará curso en términos de la fracción anterior; y*
 
-III. Si transcurrido el plazo previsto por la fracción que antecede, el promovente no subsana la prevención, se le tendrá por no interpuesta la queja o denuncia, sin perjuicio de que con posterioridad, pueda volver a ejercitar nuevamente su acción.
+*III. Si transcurrido el plazo previsto por la fracción que antecede, el promovente no subsana la prevención, se le tendrá por no interpuesta la queja o denuncia, sin perjuicio de que con posterioridad, pueda volver a ejercitar nuevamente su acción.*
 
 ###### ARTÍCULO 44.
 
@@ -737,29 +737,29 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por la disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: El acuerdo de radicación deberá contener los siguientes requisitos:*
 
-I. Lugar, día, mes y año en que se dicte;
+*I. Lugar, día, mes y año en que se dicte;*
 
-II. La orden de que se radique el asunto y se registre en el libro de gobierno con el número que le corresponda;
+*II. La orden de que se radique el asunto y se registre en el libro de gobierno con el número que le corresponda;*
 
-III. Señalar con precisión los hechos que se imputan al probable responsable;
+*III. Señalar con precisión los hechos que se imputan al probable responsable;*
 
-IV. Precisar las hipótesis normativas que con la conducta del probable responsable se violentan;
+*IV. Precisar las hipótesis normativas que con la conducta del probable responsable se violentan;*
 
-V. Ordenar el emplazamiento a procedimiento del probable responsable;
+*V. Ordenar el emplazamiento a procedimiento del probable responsable;*
 
-VI. Comisionar a quien deba practicar el emplazamiento;
+*VI. Comisionar a quien deba practicar el emplazamiento;*
 
-VII. Decretar las medidas de apremio que conforme a la Ley deban aplicarse;
+*VII. Decretar las medidas de apremio que conforme a la Ley deban aplicarse;*
 
-VIII. Hacer del conocimiento del probable responsable el plazo que tiene para contestar, oponer sus defensas y excepciones y ofrecer las pruebas que estime convenientes para su defensa;
+*VIII. Hacer del conocimiento del probable responsable el plazo que tiene para contestar, oponer sus defensas y excepciones y ofrecer las pruebas que estime convenientes para su defensa;*
 
-IX. Hacer del conocimiento del probable responsable el derecho que tiene de señalar domicilio procesal y designar Licenciado en Derecho que lo represente o en su defecto, informarle del derecho que tiene de acudir a las instancias legales que proporcionen asesoría legal gratuita;
+*IX. Hacer del conocimiento del probable responsable el derecho que tiene de señalar domicilio procesal y designar Licenciado en Derecho que lo represente o en su defecto, informarle del derecho que tiene de acudir a las instancias legales que proporcionen asesoría legal gratuita;*
 
-X. Decretar las medidas provisionales que se estimen convenientes cuando el caso así lo amerite;
+*X. Decretar las medidas provisionales que se estimen convenientes cuando el caso así lo amerite;*
 
-XI. El fundamento legal en que se apoye; y
+*XI. El fundamento legal en que se apoye; y*
 
-XII. Firma autógrafa de la autoridad que dicta el acuerdo y sello oficial.
+*XII. Firma autógrafa de la autoridad que dicta el acuerdo y sello oficial.*
 
 ###### ARTÍCULO 45.
 
@@ -769,7 +769,7 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: Los escritos de queja o denuncia y de contestación, fijan en primer lugar el debate. En el caso del llamamiento de un tercero, se establecerá la controversia con el escrito de contestación de éste y con el escrito de contestación a la vista que rinda el probable responsable que haya solicitado el llamamiento del tercero, o bien, con el acuerdo en el que se le declare precluido su derecho para dar contestación a la vista.*
 
-En caso de rebeldía, se entenderá fijado el debate por el auto en que se haga la declaración correspondiente.
+*En caso de rebeldía, se entenderá fijado el debate por el auto en que se haga la declaración correspondiente.*
 
 ###### ARTÍCULO 46.
 
@@ -787,17 +787,17 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: La autoridad sancionadora podrá decretar como medida precautoria, al inicio del procedimiento administrativo de responsabilidad y hasta antes de que se dicte la resolución definitiva, la suspensión provisional del cargo del probable responsable, cuando:*
 
-I. Con su permanencia, se corra el riesgo de afectación para los gobernados y las instituciones;
+*I. Con su permanencia, se corra el riesgo de afectación para los gobernados y las instituciones;*
 
-II. Exista la posibilidad de que las evidencias o pruebas puedan ser alteradas, destruidas o modificadas; y
+*II. Exista la posibilidad de que las evidencias o pruebas puedan ser alteradas, destruidas o modificadas; y*
 
-III. Así lo solicite su superior jerárquico, fundando y motivando la causa de su petición, para que sea calificada por la autoridad sancionadora.
+*III. Así lo solicite su superior jerárquico, fundando y motivando la causa de su petición, para que sea calificada por la autoridad sancionadora.*
 
-La suspensión provisional se decretará mediante acuerdo de la autoridad sancionadora, en el que funde y motive la causa generadora de la misma.
+*La suspensión provisional se decretará mediante acuerdo de la autoridad sancionadora, en el que funde y motive la causa generadora de la misma.*
 
-Al resolverse en definitiva el procedimiento de responsabilidad administrativa, la autoridad sancionadora deberá pronunciarse en torno a la suspensión provisional decretada.
+*Al resolverse en definitiva el procedimiento de responsabilidad administrativa, la autoridad sancionadora deberá pronunciarse en torno a la suspensión provisional decretada.*
 
-En el supuesto que el servidor público suspendido temporalmente no resultare responsable de los hechos que se le imputan, la dependencia o entidad en que preste sus servicios, lo restituirá en el goce de sus derechos y le cubrirá las percepciones que debió recibir durante el tiempo en se halló suspendido.
+*En el supuesto que el servidor público suspendido temporalmente no resultare responsable de los hechos que se le imputan, la dependencia o entidad en que preste sus servicios, lo restituirá en el goce de sus derechos y le cubrirá las percepciones que debió recibir durante el tiempo en se halló suspendido.*
 
 ###### ARTÍCULO 48.
 
@@ -807,7 +807,7 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: El servidor público en contra de quien se instaure el procedimiento de responsabilidad administrativa, formulará su contestación a la queja o denuncia dentro del plazo de quince días hábiles, refiriéndose a cada uno de los hechos que se le imputan, admitiéndolos o negándolos, expresando los que ignore por no ser propios o refiriéndose como considere que ocurrieron. Cuando el probable responsable aduzca hechos o Derecho incompatibles con los señalados por el actor en la queja o denuncia, se tendrá por contestada en sentido negativo de éstos últimos. El silencio y las evasivas harán que se tengan por admitidos los hechos y el Derecho sobre los que no se suscitó controversia. La negación de los hechos no entraña la admisión del Derecho, salvo lo previsto en el párrafo siguiente.*
 
-La falta de contestación de la queja o denuncia presumirá la aceptación de los hechos, la cual para constituir prueba plena debe ser adminiculada con otros probatorios que la favorezcan; sin embargo, se tendrá por contestada en sentido negativo, en los casos en que el emplazamiento se hubiere hecho por edictos.
+*La falta de contestación de la queja o denuncia presumirá la aceptación de los hechos, la cual para constituir prueba plena debe ser adminiculada con otros probatorios que la favorezcan; sin embargo, se tendrá por contestada en sentido negativo, en los casos en que el emplazamiento se hubiere hecho por edictos.*
 
 *REFORMA SIN VIGENCIA.- Reformado el segundo párrafo por artículo sexto del Decreto No. 1236, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5194, de fecha 2014/06/11. Vigencia 2014/06/12. Antes decía: Se presumirán confesados los hechos de la queja o denuncia que se deje de contestar; sin embargo, se tendrá por contestada en sentido negativo en los casos en que el emplazamiento se hubiere hecho por edictos.*
 
@@ -835,7 +835,7 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: Si el denunciado quiere llamar a procedimiento a un tercero, deberá manifestarlo en el mismo escrito de contestación. La petición posterior no será tramitada, a menos de que se trate de un hecho desconocido para el probable responsable al momento de rendir su contestación. Sin perjuicio de lo anterior, la autoridad sancionadora podrá de oficio, llamar a un servidor público sobre el que originalmente no recayó la queja o denuncia, si de los hechos que constituyen la materia de la controversia, se deriva su posible participación ya sea de manera directa o indirecta en los mismos.*
 
-CAPÍTULO \*IV (DEROGADO)
+*CAPÍTULO IV (DEROGADO*
 
 *NOTAS:*
 
@@ -849,7 +849,7 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: El ofrecimiento de pruebas se realizará conjuntamente con la contestación de la queja o denuncia, salvo que se trate de pruebas supervenientes.*
 
-Son admisibles como medios de prueba, aquellos elementos que puedan producir convicción en el ánimo de la autoridad sancionadora acerca de los hechos controvertidos o dudosos, salvo la confesional por posiciones, declaración de parte y aquellas contrarias a derecho, a la moral y a las buenas costumbres.
+*Son admisibles como medios de prueba, aquellos elementos que puedan producir convicción en el ánimo de la autoridad sancionadora acerca de los hechos controvertidos o dudosos, salvo la confesional por posiciones, declaración de parte y aquellas contrarias a derecho, a la moral y a las buenas costumbres.*
 
 *REFORMA SIN VIGENCIA.- Reformado el segundo párrafo por artículo sexto del Decreto No. 1236, publicado en el Periódico Oficial “Tierra y Libertad,” No. 5194, de fecha 2014/06/11. Vigencia 2014/06/12. Antes decía: Son admisibles como medios de prueba aquellos elementos que puedan producir convicción en el ánimo de la autoridad sancionadora acerca de los hechos controvertidos o dudosos, salvo la confesional, declaración de parte y aquellas contrarias al derecho, a la moral y a las buenas costumbres.*
 
@@ -861,21 +861,21 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: Son improcedentes y la autoridad sancionadora podrá desechar de plano las pruebas que se rindan:*
 
-I. Para demostrar hechos que no son materia de la litis o que no han sido alegados por las partes;
+*I. Para demostrar hechos que no son materia de la litis o que no han sido alegados por las partes;*
 
-II. Para evidenciar hechos que han sido admitidos por las partes y sobre los que no se suscitó controversia al fijarse la litis;
+*II. Para evidenciar hechos que han sido admitidos por las partes y sobre los que no se suscitó controversia al fijarse la litis;*
 
-III. Para justificar hechos inverosímiles o imposibles de existir por ser incompatibles con las leyes de la naturaleza o el Derecho;
+*III. Para justificar hechos inverosímiles o imposibles de existir por ser incompatibles con las leyes de la naturaleza o el Derecho;*
 
-IV. Para demostrar hechos que suponen una presunción legal absoluta. No obstante, se admitirán aquellos que combaten una presunción legal relativa que favorece a la otra parte;
+*IV. Para demostrar hechos que suponen una presunción legal absoluta. No obstante, se admitirán aquellos que combaten una presunción legal relativa que favorece a la otra parte;*
 
-V. Que se consideren inmorales o impertinentes;
+*V. Que se consideren inmorales o impertinentes;*
 
-VI. Con fines notoriamente maliciosos o dilatorios;
+*VI. Con fines notoriamente maliciosos o dilatorios;*
 
-VII. En número excesivo o innecesario en relación con otras probanzas sobre los mismos hechos; y
+*VII. En número excesivo o innecesario en relación con otras probanzas sobre los mismos hechos; y*
 
-VIII. En los casos prohibidos de manera expresa por la Ley.
+*VIII. En los casos prohibidos de manera expresa por la Ley.*
 
 ###### ARTÍCULO 54.
 
@@ -885,7 +885,7 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: Las pruebas deben ser ofrecidas relacionándolas con cada uno de los hechos controvertidos, señalando con precisión lo que se pretende acreditar o desvirtuar con cada uno de ellos. Si no se hace relación de las pruebas ofrecidas en forma precisa con los hechos controvertidos, serán desechadas. Su ofrecimiento, admisión y desahogo se hará cumpliendo con los requisitos que de manera específica respecto de cada uno de los distintos medios de prueba se establecen en el Código Procesal Civil para el Estado Libre y Soberano de Morelos.*
 
-Los documentos que se acompañen con la queja o denuncia, contestación y escritos adicionales, a criterio de la autoridad sancionadora, podrán ser tomados como prueba, aunque las partes no las ofrezcan.
+*Los documentos que se acompañen con la queja o denuncia, contestación y escritos adicionales, a criterio de la autoridad sancionadora, podrán ser tomados como prueba, aunque las partes no las ofrezcan.*
 
 ###### ARTÍCULO 55.
 
@@ -903,7 +903,7 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: La autoridad sancionadora podrá decretar en cualquier tiempo la práctica o ampliación de cualquiera diligencia probatoria, siempre que sea conducente para el conocimiento de la verdad sobre los hechos cuestionados. En la práctica de éstas diligencias, la autoridad actuará como estime procedente para obtener el mejor resultado de ellas, sin lesionar el derecho de las personas, oyéndolas y procurando su igualdad.*
 
-La autoridad sancionadora para cerciorarse de la veracidad de los hechos debatidos o inciertos, podrá examinar personas, documentos, objetos y lugares; consultar a peritos y, en general, ordenar o practicar cualquier diligencia que estime necesaria para esclarecer las cuestiones relacionadas con los procedimientos de responsabilidad administrativa.
+*La autoridad sancionadora para cerciorarse de la veracidad de los hechos debatidos o inciertos, podrá examinar personas, documentos, objetos y lugares; consultar a peritos y, en general, ordenar o practicar cualquier diligencia que estime necesaria para esclarecer las cuestiones relacionadas con los procedimientos de responsabilidad administrativa.*
 
 ###### ARTÍCULO 57.
 
@@ -913,7 +913,7 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: Las partes están obligadas a otorgar las facilidades necesarias a la autoridad sancionadora para que se practique el desahogo de las diligencias ordenadas dentro del procedimiento.*
 
-Los terceros están obligados, en todo tiempo, a prestar auxilio a la autoridad sancionadora en la indagación de la verdad, de conformidad con las condiciones y términos que establezca su reglamentación, en consecuencia, deberán, sin demora, exhibir documentos y elementos que tengan en su poder o permitir su inspección, cuando para ello fueren requeridos.
+*Los terceros están obligados, en todo tiempo, a prestar auxilio a la autoridad sancionadora en la indagación de la verdad, de conformidad con las condiciones y términos que establezca su reglamentación, en consecuencia, deberán, sin demora, exhibir documentos y elementos que tengan en su poder o permitir su inspección, cuando para ello fueren requeridos.*
 
 ###### ARTÍCULO 58.
 
@@ -923,9 +923,9 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: Solo los hechos controvertidos o dudosos están sujetos a prueba. La autoridad sancionadora debe recibir las pruebas que le presenten las partes siempre que estén permitidas por la Ley y se refieran a los puntos cuestionados.*
 
-Cuando la recepción de una prueba pueda ofender la moral, las diligencias respectivas serán reservadas.
+*Cuando la recepción de una prueba pueda ofender la moral, las diligencias respectivas serán reservadas.*
 
-Contra la resolución de admisión o desechamiento de una prueba no procederá recurso alguno.
+*Contra la resolución de admisión o desechamiento de una prueba no procederá recurso alguno.*
 
 ###### ARTÍCULO 59.
 
@@ -935,13 +935,13 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: Las pruebas se declararán desiertas si al momento fijado para su desahogo por la autoridad sancionadora, no se encuentran debidamente preparadas por cualquier causa imputable al oferente de las mismas. Tratándose de la prueba testimonial, se declarará desierta cuando:*
 
-I. No comparezca un testigo, siempre y cuando su presentación haya quedado a cargo del oferente de la prueba, salvo la existencia de causa de fuerza mayor justificable;
+*I. No comparezca un testigo, siempre y cuando su presentación haya quedado a cargo del oferente de la prueba, salvo la existencia de causa de fuerza mayor justificable;*
 
-II. El domicilio proporcionado por el oferente de la prueba para la citación del testigo no exista o no sea el correcto; y
+*II. El domicilio proporcionado por el oferente de la prueba para la citación del testigo no exista o no sea el correcto; y*
 
-III. No se exhiba a más tardar el día y hora fijado para su desahogo, el interrogatorio escrito al tenor del cual deben declarar los testigos.
+*III. No se exhiba a más tardar el día y hora fijado para su desahogo, el interrogatorio escrito al tenor del cual deben declarar los testigos.*
 
-Si son varios los testigos y solo respecto de alguno o algunos de ellos se actualizan las hipótesis previstas en las fracciones anteriores, se declarará desierta la prueba solo por cuanto al testimonio de estos últimos, pero deberá desahogarse respecto de los demás.
+*Si son varios los testigos y solo respecto de alguno o algunos de ellos se actualizan las hipótesis previstas en las fracciones anteriores, se declarará desierta la prueba solo por cuanto al testimonio de estos últimos, pero deberá desahogarse respecto de los demás.*
 
 ###### ARTÍCULO 60.
 
@@ -959,7 +959,7 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: El desahogo de las pruebas que no se encuentren debidamente preparadas por causas ajenas a los probables responsables podrá diferirse cuantas veces sea necesario, debiéndose señalar nueva fecha para su desahogo dentro de los quince días hábiles siguientes.*
 
-CAPÍTULO \*V (DEROGADO)
+*CAPÍTULO V (DEROGADO*
 
 *NOTAS:*
 
@@ -973,7 +973,7 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: Desahogadas las pruebas en su totalidad, dentro de los veinte días hábiles siguientes, la autoridad sancionadora citará a las partes a una audiencia de alegatos, en la que éstas podrán alegar por escrito, por sí o por medio de su representante legal, procurando la mayor brevedad y concisión. No se podrá hacer uso de la palabra por más de quince minutos.*
 
-CAPÍTULO \*VI (DEROGADO)
+*CAPÍTULO VI (DEROGADO*
 
 *NOTAS:*
 
@@ -995,13 +995,13 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: La resolución definitiva contendrá al menos los siguientes elementos:*
 
-I. La expresión del lugar y la fecha en que se dicte, la autoridad que resuelve así como el nombre del servidor público en contra de quien se instruye el procedimiento, el cargo que desempeña o desempeñaba al momento de ocurrir los hechos que se le imputan y el número de expediente que identifica al caso;
+*I. La expresión del lugar y la fecha en que se dicte, la autoridad que resuelve así como el nombre del servidor público en contra de quien se instruye el procedimiento, el cargo que desempeña o desempeñaba al momento de ocurrir los hechos que se le imputan y el número de expediente que identifica al caso;*
 
-II. Establecerá en párrafos separados una narración sucinta de las actuaciones que obran en el expediente a resolverse, que se identificará con la palabra “Resultandos”, procurando en todo caso que las actuaciones narren de forma efectiva los hechos, pruebas y alegatos que las partes hagan valer;
+*II. Establecerá en párrafos separados una narración sucinta de las actuaciones que obran en el expediente a resolverse, que se identificará con la palabra “Resultandos”, procurando en todo caso que las actuaciones narren de forma efectiva los hechos, pruebas y alegatos que las partes hagan valer;*
 
-III. Continuará expresando con la palabra “Considerando” y en párrafos separados, lo relativo a la competencia de la autoridad que resuelve; el objeto del procedimiento disciplinario; la fijación de la litis o debate; una relación pormenorizada de todas y cada una de las pruebas que obren en autos; la valoración individual de cada una de estas pruebas expresando fundada y motivadamente sus conclusiones; la valoración conjunta de las pruebas a las que haya sido procedente concederles valor probatorio y hayan sido valoradas individualmente; señalando fundada y motivadamente las conclusiones a las que llegue la autoridad; la procedencia o no del fincamiento de responsabilidad; y
+*III. Continuará expresando con la palabra “Considerando” y en párrafos separados, lo relativo a la competencia de la autoridad que resuelve; el objeto del procedimiento disciplinario; la fijación de la litis o debate; una relación pormenorizada de todas y cada una de las pruebas que obren en autos; la valoración individual de cada una de estas pruebas expresando fundada y motivadamente sus conclusiones; la valoración conjunta de las pruebas a las que haya sido procedente concederles valor probatorio y hayan sido valoradas individualmente; señalando fundada y motivadamente las conclusiones a las que llegue la autoridad; la procedencia o no del fincamiento de responsabilidad; y*
 
-IV. La conclusión definitiva, expresando la palabra “Puntos Resolutivos”, mediante los cuales establezca el sentido de sus consideraciones, la individualización de la sanción o absolución, la forma en que habrá de ejecutarse la misma, su alcance y la forma de su cumplimiento.
+*IV. La conclusión definitiva, expresando la palabra “Puntos Resolutivos”, mediante los cuales establezca el sentido de sus consideraciones, la individualización de la sanción o absolución, la forma en que habrá de ejecutarse la misma, su alcance y la forma de su cumplimiento.*
 
 ###### ARTÍCULO 65.
 
@@ -1011,19 +1011,19 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: Para la imposición de las sanciones administrativas, la resolución definitiva deberá contener la individualización de la sanción considerando los siguientes elementos:*
 
-I. La gravedad de la responsabilidad en los términos previstos por esta Ley, así como la conveniencia de suprimir prácticas viciosas que infrinjan, en cualquier forma, las disposiciones de esta ley o las que se dicten con base en ella, de conformidad con el criterio fundado y motivado de la autoridad sancionadora;
+*I. La gravedad de la responsabilidad en los términos previstos por esta Ley, así como la conveniencia de suprimir prácticas viciosas que infrinjan, en cualquier forma, las disposiciones de esta ley o las que se dicten con base en ella, de conformidad con el criterio fundado y motivado de la autoridad sancionadora;*
 
-II. El dolo, mala fe o intención con la que se condujo el servidor público infractor al momento de cometer la falta;
+*II. El dolo, mala fe o intención con la que se condujo el servidor público infractor al momento de cometer la falta;*
 
-III. Las circunstancias sociales y económicas del servidor público que se desprendan del expediente personal y de la totalidad de las constancias que obren en autos. En todo caso deberá considerarse cuando menos el origen social, cultura, preparación académica, idiosincrasia, estado civil, salario, otros ingresos y dependientes económicos, sin perjuicio de considerar cualquier otro aspecto personal que pueda advertirse de las constancias que obren en autos, ya sea en beneficio o perjuicio del servidor público;
+*III. Las circunstancias sociales y económicas del servidor público que se desprendan del expediente personal y de la totalidad de las constancias que obren en autos. En todo caso deberá considerarse cuando menos el origen social, cultura, preparación académica, idiosincrasia, estado civil, salario, otros ingresos y dependientes económicos, sin perjuicio de considerar cualquier otro aspecto personal que pueda advertirse de las constancias que obren en autos, ya sea en beneficio o perjuicio del servidor público;*
 
-IV. El nivel jerárquico y antecedentes en el servicio público responsable, considerando en cada caso que el incremento de la jerarquía en el servicio público incrementa proporcionalmente el grado de responsabilidad que se tiene impuesto. De igual forma se considerarán como antecedentes menores, las exhortaciones, notas de extrañamiento o cualquier otra medida disciplinaria dictada en contra del servidor público en ejercicio de sus atribuciones y que consten en su expediente personal;
+*IV. El nivel jerárquico y antecedentes en el servicio público responsable, considerando en cada caso que el incremento de la jerarquía en el servicio público incrementa proporcionalmente el grado de responsabilidad que se tiene impuesto. De igual forma se considerarán como antecedentes menores, las exhortaciones, notas de extrañamiento o cualquier otra medida disciplinaria dictada en contra del servidor público en ejercicio de sus atribuciones y que consten en su expediente personal;*
 
-V. Las condiciones exteriores del servidor público, como el ambiente y medios laborales, cargas y herramientas de trabajo, así como cualquier otra circunstancia que rodee al servidor público y que influya de algún modo en la ejecución de la conducta infractora;
+*V. Las condiciones exteriores del servidor público, como el ambiente y medios laborales, cargas y herramientas de trabajo, así como cualquier otra circunstancia que rodee al servidor público y que influya de algún modo en la ejecución de la conducta infractora;*
 
-VI. Los medios de ejecución utilizados por el servidor público al momento de cometer la falta administrativa. Deberá considerarse si el servidor público actuó premeditada, intencional o dolosamente, así como el ánimo de su actuación; y
+*VI. Los medios de ejecución utilizados por el servidor público al momento de cometer la falta administrativa. Deberá considerarse si el servidor público actuó premeditada, intencional o dolosamente, así como el ánimo de su actuación; y*
 
-VII. La reincidencia en el incumplimiento de las obligaciones impuestas por la función pública a todos los servidores públicos. Para tal efecto, se considera que existe reincidencia cuando al servidor público de que se trate se le haya impuesto, por resolución firme de autoridad competente, otra sanción derivada de responsabilidad administrativa.
+*VII. La reincidencia en el incumplimiento de las obligaciones impuestas por la función pública a todos los servidores públicos. Para tal efecto, se considera que existe reincidencia cuando al servidor público de que se trate se le haya impuesto, por resolución firme de autoridad competente, otra sanción derivada de responsabilidad administrativa.*
 
 *REFORMA SIN VIGENCIA.- Reformada la fracción VII por artículo séptimo del Decreto No. 1236, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5194, de fecha 2014/06/11. Vigencia 2014/06/12. Antes decía: VII. La reincidencia en el incumplimiento de las obligaciones impuestas por la función pública a todos los servidores públicos. Para este efecto deberán considerarse las sanciones administrativas, penales, sentencias civiles, laborales o de cualquier otra naturaleza, impuestas al servidor público en ejercicio de sus atribuciones y que hayan sido declaradas firmes por las autoridades competentes.*
 
@@ -1053,11 +1053,11 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: El procedimiento de responsabilidad administrativa se dará por terminado cuando:*
 
-I. Habiendo causado ejecutoria la resolución, se cumplimente en su totalidad;
+*I. Habiendo causado ejecutoria la resolución, se cumplimente en su totalidad;*
 
-II. Durante la tramitación del procedimiento fallezca el probable responsable; y
+*II. Durante la tramitación del procedimiento fallezca el probable responsable; y*
 
-III. Se declare fundada cualquiera de las excepciones de previo y especial pronunciamiento que por su naturaleza impidan su continuación.
+*III. Se declare fundada cualquiera de las excepciones de previo y especial pronunciamiento que por su naturaleza impidan su continuación.*
 
 ###### ARTÍCULO 69.
 
@@ -1075,9 +1075,9 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: Las correcciones disciplinarias se impondrán por el superior jerárquico del servidor público, otorgándole la garantía de audiencia y levantándose acta circunstanciada de hechos en la que se establecerán: los motivos, la inconveniencia de realizar actos contrarios a los principios de legalidad, probidad, lealtad y eficiencia en el desempeño del empleo, cargo o comisión, las manifestaciones de defensa del trabajador y el extrañamiento de su conducta o exhortación a conducirse con apego a dichos principios.*
 
-El acta circunstanciada se otorgará por duplicado, un tanto será para el trabajador y el otro se integrará a su expediente laboral.
+*El acta circunstanciada se otorgará por duplicado, un tanto será para el trabajador y el otro se integrará a su expediente laboral.*
 
-CAPÍTULO \*VII (DEROGADO)
+*CAPÍTULO VII (DEROGADO*
 
 *NOTAS:*
 
@@ -1091,15 +1091,15 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: El plazo de la prescripción de las acciones que pueda ejercitar la autoridad sancionadora y de las sanciones que pueda imponer al servidor público responsable por el incumplimiento de los deberes contenidos en el artículo 27 de la presente Ley, prescribirán en tres años.*
 
-Tratándose de infracciones graves que refiere el artículo 28 de la presente Ley, el plazo de prescripción será de cinco años.
+*Tratándose de infracciones graves que refiere el artículo 28 de la presente Ley, el plazo de prescripción será de cinco años.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo único del Decreto No. 1767, publicado en el Periódico Oficial “Tierra y Libertad”, No. 4978, de fecha 2012/05/16. Vigencia 2012/05/17. Antes decía: El plazo de la prescripción de las acciones que pueda ejercitar la autoridad sancionadora y de las sanciones que pueda imponer al servidor público responsable por el incumplimiento de los deberes contenidos en el artículo 27 de la presente Ley, ocurrirá:*
 
-I. En tres años por la infracción de los deberes a que se refieren las fracciones II, III, IV, VIII, IX, X, XI, XII, XV y XVI;
+*I. En tres años por la infracción de los deberes a que se refieren las fracciones II, III, IV, VIII, IX, X, XI, XII, XV y XVI;*
 
-II. En un año por la infracción de los deberes contenidos por la fracciones I, V, XIII; y
+*II. En un año por la infracción de los deberes contenidos por la fracciones I, V, XIII; y*
 
-III. En seis meses por la infracción de los deberes contenidos en las fracciones VI, VII y XIV.
+*III. En seis meses por la infracción de los deberes contenidos en las fracciones VI, VII y XIV.*
 
 ###### ARTÍCULO 72.
 
@@ -1109,11 +1109,11 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: El término de la prescripción iniciará a partir de la fecha en que se haya cometido la infracción motivo de responsabilidad si fuere realizada en un solo acto o, a partir de la fecha en que haya concluido si trata de actos continuos y, se interrumpirá por cualquier acto de gestión debidamente notificado al probable responsable que, relacionado con la conducta u omisión que se le imputa practique o realice la autoridad sancionadora.*
 
-El estudio de la prescripción procederá de oficio o a instancia de parte.
+*El estudio de la prescripción procederá de oficio o a instancia de parte.*
 
 *REFORMA SIN VIGENCIA.- Reformado el párrafo segundo por artículo único del Decreto No. 1767, publicado en el Periódico Oficial “Tierra y Libertad”, No. 4978, de fecha 2012/05/16. Vigencia 2012/05/17. Antes decía: El estudio de la prescripción procederá únicamente a instancia de parte.*
 
-CAPÍTULO \*VIII (DEROGADO)
+*CAPÍTULO VIII (DEROGADO*
 
 *NOTAS:*
 
@@ -1129,21 +1129,21 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: La caducidad de la instancia es de orden público, irrenunciable, y no puede ser materia de convenio entre las partes, operará de pleno derecho una vez transcurridos ciento ochenta días naturales desde la fecha en que se interpuso la queja o denuncia, o se haya iniciado el procedimiento de responsabilidad sin haberse practicado notificación alguna al probable responsable y se sujetará a las siguientes normas:*
 
-I. La autoridad sancionadora la declarará de oficio o a petición del probable responsable cuando concurran las circunstancias a que se refiere el presente artículo;
+*I. La autoridad sancionadora la declarará de oficio o a petición del probable responsable cuando concurran las circunstancias a que se refiere el presente artículo;*
 
-II. La caducidad extingue el procedimiento, pero no la pretensión sancionadora, en consecuencia se puede iniciar nueva queja o denuncia, sin perjuicio de lo dispuesto para la prescripción;
+*II. La caducidad extingue el procedimiento, pero no la pretensión sancionadora, en consecuencia se puede iniciar nueva queja o denuncia, sin perjuicio de lo dispuesto para la prescripción;*
 
-III. La caducidad de la instancia convierte en ineficaces las actuaciones del procedimiento y las cosas deben volver al estado que tenían antes de la presentación de la queja o denuncia;
+*III. La caducidad de la instancia convierte en ineficaces las actuaciones del procedimiento y las cosas deben volver al estado que tenían antes de la presentación de la queja o denuncia;*
 
-IV. Las pruebas rendidas en el procedimiento de responsabilidad extinguido por caducidad, podrán ser invocadas en el nuevo si se promoviere, siempre que se ofrezcan y precisen en la forma legal; y
+*IV. Las pruebas rendidas en el procedimiento de responsabilidad extinguido por caducidad, podrán ser invocadas en el nuevo si se promoviere, siempre que se ofrezcan y precisen en la forma legal; y*
 
-V. El plazo de la caducidad sólo se interrumpirá:
+*V. El plazo de la caducidad sólo se interrumpirá:*
 
-a) Por actuaciones de la autoridad que impliquen impulso u ordenación al procedimiento de responsabilidad;
+*a) Por actuaciones de la autoridad que impliquen impulso u ordenación al procedimiento de responsabilidad;*
 
-b) Que dichos actos de impulso u ordenación guarden relación inmediata y directa con la instancia; y
+*b) Que dichos actos de impulso u ordenación guarden relación inmediata y directa con la instancia; y*
 
-c) Que sean debidamente notificados al probable responsable.
+*c) Que sean debidamente notificados al probable responsable.*
 
 ###### ARTÍCULO 74.
 
@@ -1153,19 +1153,19 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por la disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: La suspensión del procedimiento produce la interrupción del plazo de la caducidad, y tiene lugar:*
 
-I. Cuando por fuerza mayor la autoridad sancionadora o el probable responsable no puedan actuar; y
+*I. Cuando por fuerza mayor la autoridad sancionadora o el probable responsable no puedan actuar; y*
 
-II. En los casos en que es necesario esperar la resolución de un procedimiento previo o conexo por la misma autoridad sancionadora o por otras autoridades;
+*II. En los casos en que es necesario esperar la resolución de un procedimiento previo o conexo por la misma autoridad sancionadora o por otras autoridades;*
 
-Contra la declaración de caducidad o denegación de ésta no procede recurso alguno.
+*Contra la declaración de caducidad o denegación de ésta no procede recurso alguno.*
 
-TÍTULO \*QUINTO (DEROGADO)
+*TÍTULO QUINTO (DEROGADO*
 
 *NOTAS:*
 
 *REFORMA VIGENTE.- Derogado el presente Título por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: DE LOS BIENES DEL SERVIDOR PÚBLICO*
 
-CAPÍTULO \*ÚNICO (DEROGADO)
+*CAPÍTULO ÚNICO (DEROGADO*
 
 *NOTAS:*
 
@@ -1179,11 +1179,11 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: La Secretaría de la Contraloría recibirá y registrará las declaraciones patrimoniales de los servidores públicos de los Poderes Ejecutivo y Judicial, así como la que corresponda a los Titulares y Consejeros de los órganos autónomos y los titulares de la administración pública paraestatal, mientras que la Auditoría Superior de Fiscalización del Congreso del Estado, hará lo propio con las declaraciones patrimoniales de los servidores públicos del Poder Legislativo y Ayuntamientos, así como la de los titulares de los organismos descentralizados que integran la administración pública paramunicipal.*
 
-La Secretaría de la Contraloría y la Auditoría Superior de Fiscalización reglamentarán la forma y requisitos para la presentación de la declaración de situación patrimonial de los servidores públicos en el ámbito de su competencia y el monto de las sanciones económicas a imponer por el incumplimiento de la obligación de presentación de dichas declaraciones.
+*La Secretaría de la Contraloría y la Auditoría Superior de Fiscalización reglamentarán la forma y requisitos para la presentación de la declaración de situación patrimonial de los servidores públicos en el ámbito de su competencia y el monto de las sanciones económicas a imponer por el incumplimiento de la obligación de presentación de dichas declaraciones.*
 
 *REFORMA SIN VIGENCIA.-Reformados los párrafos primero y segundo, por artículo segundo del Decreto No. 986, publicado en el Periódico Oficial “Tierra y Libertad”, No. 4654, de fecha 2008/11/05. Antes decía: La Secretaría de la Contraloría recibirá y registrará las declaraciones patrimoniales de los servidores públicos de los Poderes Ejecutivo y Judicial, así como la que corresponda a los Titulares y Consejeros de los órganos autónomos y los titulares de la administración pública paraestatal, mientras que la Auditoría Superior Gubernamental del Congreso del Estado, hará lo propio con las declaraciones patrimoniales de los servidores públicos del Poder Legislativo y Ayuntamientos, así como la de los titulares de los organismos descentralizados que integran la administración pública paramunicipal.*
 
-La Secretaría de la Contraloría y la Auditoría Superior Gubernamental reglamentarán la forma y requisitos para la presentación de la declaración de situación patrimonial de los servidores públicos en el ámbito de su competencia y el monto de las sanciones económicas a imponer por el incumplimiento de la obligación de presentación de dichas declaraciones.
+*La Secretaría de la Contraloría y la Auditoría Superior Gubernamental reglamentarán la forma y requisitos para la presentación de la declaración de situación patrimonial de los servidores públicos en el ámbito de su competencia y el monto de las sanciones económicas a imponer por el incumplimiento de la obligación de presentación de dichas declaraciones.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo único del Decreto No. 632, publicado en el Periódico Oficial “Tierra y Libertad”, No. 4604, de fecha 2008/04/02. Antes decía: La Secretaría de la Contraloría, recibirá y registrará las declaraciones patrimoniales de los servidores públicos de los Poderes del Estado, Ejecutivo, Legislativo y Judicial, así como la que corresponda a los consejeros de los órganos autónomos y los titulares de la administración pública paraestatal, mientras que, la Auditoría Superior Gubernamental del Congreso del Estado, hará lo propio con las declaraciones patrimoniales de los servidores públicos de los Ayuntamientos, así como la de los titulares de los organismos descentralizados que integran la administración pública paramunicipal.*
 
@@ -1205,11 +1205,11 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: La declaración de bienes se presentará por los servidores públicos, bajo protesta de decir verdad:*
 
-I. De inicio. Dentro de los treinta días naturales siguientes a la toma de posesión del cargo;
+*I. De inicio. Dentro de los treinta días naturales siguientes a la toma de posesión del cargo;*
 
-II. De modificación. Durante el mes de enero de cada año; y
+*II. De modificación. Durante el mes de enero de cada año; y*
 
-III. De conclusión. Dentro de los treinta días naturales siguientes a la conclusión del cargo.
+*III. De conclusión. Dentro de los treinta días naturales siguientes a la conclusión del cargo.*
 
 ###### ARTÍCULO 78.
 
@@ -1219,7 +1219,7 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: La Secretaría de la Contraloría del Estado, el Consejo de la Judicatura y Auditoría Superior de Fiscalización, deberán publicar, respectivamente, el reglamento y el catálogo de servidores públicos obligados a rendir su declaración patrimonial.*
 
-En la Administración Pública Estatal, los servidores públicos titulares de las Secretarías, Dependencias y Entidades, así como aquellos que ocupen cargos inferiores hasta el nivel jerárquico de Subsecretario o equivalente, además de los directores generales de la administración paraestatal, deberán autorizar que se hagan públicas sus declaraciones de intereses y de situación patrimonial, en la versión que establezca la Secretaría de la Contraloría del Poder Ejecutivo Estatal, en la cual se determinarán los datos del declarante que deban hacerse públicos conforme a los principios de máxima publicidad y transparencia, sin perjuicio de la protección de datos personales de terceros. Dichos servidores harán público además el cumplimiento de sus obligaciones fiscales.
+*En la Administración Pública Estatal, los servidores públicos titulares de las Secretarías, Dependencias y Entidades, así como aquellos que ocupen cargos inferiores hasta el nivel jerárquico de Subsecretario o equivalente, además de los directores generales de la administración paraestatal, deberán autorizar que se hagan públicas sus declaraciones de intereses y de situación patrimonial, en la versión que establezca la Secretaría de la Contraloría del Poder Ejecutivo Estatal, en la cual se determinarán los datos del declarante que deban hacerse públicos conforme a los principios de máxima publicidad y transparencia, sin perjuicio de la protección de datos personales de terceros. Dichos servidores harán público además el cumplimiento de sus obligaciones fiscales.*
 
 *REFORMA SIN VIGENCIA.- Adicionado un segundo párrafo por artículo segundo del Decreto No. 753, publicado en el Periódico Oficial “Tierra y Libertad” No. 5417 de fecha 2016/07/25. Vigencia 2016/07/26.*
 
@@ -1235,7 +1235,7 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria octava de la Ley de Responsabilidades Administrativas para el Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5514 de fecha 2017/07/19. Antes decía: El servidor público que no presente su declaración de bienes en los plazos previstos por el artículo 77 y en la forma y tiempo establecidos por las autoridades receptoras en su reglamentación interna, se hará acreedor a multa de un mínimo de ocho a un máximo de veinte veces el valor diario de la Unidad de Medida y Actualización.*
 
-Se aplicará la misma sanción para los servidores públicos que incumplan lo dispuesto por el segundo párrafo del artículo inmediato anterior.
+*Se aplicará la misma sanción para los servidores públicos que incumplan lo dispuesto por el segundo párrafo del artículo inmediato anterior.*
 
 *REFORMA SIN VIGENCIA.- Reformado el párrafo primero por artículo único del Decreto No. 1496 publicado en el Periódico Oficial “Tierra y Libertad” No. 5478 de fecha 2017/03/01. Vigencia 2017/03/02. Antes decía: El servidor público que no presente su declaración de bienes en los plazos previstos por el artículo 77 y en la forma y tiempo establecidos por las autoridades receptoras en su reglamentación interna, se hará acreedor a multa de un mínimo de ocho a un máximo de veinte días de salario mínimo general vigente en el Estado de Morelos.*
 

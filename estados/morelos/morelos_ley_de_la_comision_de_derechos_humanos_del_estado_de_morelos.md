@@ -69,21 +69,21 @@ XIX.- Conciliación: Es el instrumento por medio del cual la Comisión aplica lo
 
 *REFORMA VIGENTE.- Reformadas las fracciones IX, X, XI, XV, XVI, XVIII y XIX, por artículo único del Decreto No. 960, publicado en el Periódico Oficial “Tierra y Libertad” No. 5907 de fecha 2021/01/27. Vigencia: 2021/01/28. Antes decía: IX.- Principio de Presunción: Por medio de este principio se permite dispensar al quejoso de la carga de la prueba y además permite que los procedimientos que se ventilan en la Comisión deban ser lo menos gravosos para el antes mencionado.*
 
-X.- Recomendación: Es el instrumento por medio del cual la Comisión expresa su convicción de que se ha producido una violación a los Derechos Humanos, que contiene las medidas necesarias para subsanarla, y solicita a la autoridad responsable, inicie los procedimientos necesarios a efecto de aplicar las sanciones correspondientes a los servidores públicos que han incurrido en las conductas violatorias de Derechos Humanos. La recomendación tiene como naturaleza jurídica la no vinculación y su carácter público.
+*X.- Recomendación: Es el instrumento por medio del cual la Comisión expresa su convicción de que se ha producido una violación a los Derechos Humanos, que contiene las medidas necesarias para subsanarla, y solicita a la autoridad responsable, inicie los procedimientos necesarios a efecto de aplicar las sanciones correspondientes a los servidores públicos que han incurrido en las conductas violatorias de Derechos Humanos. La recomendación tiene como naturaleza jurídica la no vinculación y su carácter público.*
 
-XI.- Acuerdo de no responsabilidad: Es el pronunciamiento que realiza la Comisión, respecto de la no acreditación de los actos u omisiones presuntamente violatorios a los Derechos Humanos, atribuidos a autoridades y/o servidores públicos.
+*XI.- Acuerdo de no responsabilidad: Es el pronunciamiento que realiza la Comisión, respecto de la no acreditación de los actos u omisiones presuntamente violatorios a los Derechos Humanos, atribuidos a autoridades y/o servidores públicos.*
 
-XII.- Solicitud: Es el acto formal por virtud del cual la Comisión propone las medidas necesarias para la protección y aseguramiento de los Derechos Humanos, con la finalidad de evitar la reiteración de aquellos actos u omisiones de las autoridades y servidores públicos que corresponda.
+*XII.- Solicitud: Es el acto formal por virtud del cual la Comisión propone las medidas necesarias para la protección y aseguramiento de los Derechos Humanos, con la finalidad de evitar la reiteración de aquellos actos u omisiones de las autoridades y servidores públicos que corresponda.*
 
-XV.- Servidor Público: Toda persona que desempeña un empleo, cargo o comisión de cualquier naturaleza en la Administración Pública centralizada o descentralizada de los poderes Ejecutivo, Legislativo y Judicial del Estado, sus respectivas empresas de participación estatal mayoritaria órganos desconcentrados, organizaciones y sociedades asimiladas a aquéllas, así como fideicomisos públicos.
+*XV.- Servidor Público: Toda persona que desempeña un empleo, cargo o comisión de cualquier naturaleza en la Administración Pública centralizada o descentralizada de los poderes Ejecutivo, Legislativo y Judicial del Estado, sus respectivas empresas de participación estatal mayoritaria órganos desconcentrados, organizaciones y sociedades asimiladas a aquéllas, así como fideicomisos públicos.*
 
-XVI.- Queja: Es el medio por el cual a petición de parte o por denuncia pública se hacen del conocimiento de la Comisión, hechos u omisiones que constituyen una presunta violación a los Derechos Humanos, por parte de alguna autoridad o servidor público.
+*XVI.- Queja: Es el medio por el cual a petición de parte o por denuncia pública se hacen del conocimiento de la Comisión, hechos u omisiones que constituyen una presunta violación a los Derechos Humanos, por parte de alguna autoridad o servidor público.*
 
-XVII.- Quejoso: Toda persona que por sí o a través de representante, inicia procedimiento ante la Comisión, por considerar vulnerados sus Derechos Humanos, por actos u omisiones producidas en su agravio por parte de alguna autoridad o servidor público.
+*XVII.- Quejoso: Toda persona que por sí o a través de representante, inicia procedimiento ante la Comisión, por considerar vulnerados sus Derechos Humanos, por actos u omisiones producidas en su agravio por parte de alguna autoridad o servidor público.*
 
-XVIII.- Cumplimiento: Es el conjunto de actos mediante los cuales la autoridad responsable hace efectiva la recomendación, solicitud o el resultado de la conciliación a favor del quejoso y ordena el empleo de los elementos y mecanismos a su alcance para ejecutarla.
+*XVIII.- Cumplimiento: Es el conjunto de actos mediante los cuales la autoridad responsable hace efectiva la recomendación, solicitud o el resultado de la conciliación a favor del quejoso y ordena el empleo de los elementos y mecanismos a su alcance para ejecutarla.*
 
-XIX.- Conciliación: Es el instrumento por medio del cual la Comisión aplica los principios de inmediación y celeridad, procede en casos no graves y parte del consentimiento del quejoso, así como del reconocimiento de la autoridad de que cometió una violación a los derechos humanos; el convenio de conciliación debe incluir medidas para reparar el daño, la petición de sanciones a los responsables de la violación y las medidas que garanticen la no repetición de ese tipo de hechos.
+*XIX.- Conciliación: Es el instrumento por medio del cual la Comisión aplica los principios de inmediación y celeridad, procede en casos no graves y parte del consentimiento del quejoso, así como del reconocimiento de la autoridad de que cometió una violación a los derechos humanos; el convenio de conciliación debe incluir medidas para reparar el daño, la petición de sanciones a los responsables de la violación y las medidas que garanticen la no repetición de ese tipo de hechos.*
 
 *REFORMA VIGENTE.- Se adiciona la fracción XIX al presente artículo por Artículo Primero del Decreto No. 1204 publicado en el Periódico Oficial “Tierra y Libertad” No. 4709 de fecha 2009/05/20.*
 
@@ -105,7 +105,7 @@ Cuando en un mismo hecho, estuvieren involucrados tanto autoridades y servidoras
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 960, publicado en el Periódico Oficial “Tierra y Libertad” No. 5907 de fecha 2021/01/27. Vigencia: 2021/01/28. Antes decía: La Comisión protegerá dentro de su territorio los Derechos Humanos de toda persona mexicana o extranjera que se encuentre en el interior de la entidad Federativa y conocerá de aquellas quejas relacionadas con presuntas violaciones a los Derechos esenciales, cuando éstas fueren imputadas a autoridades y servidores públicos estatales y/o municipales, salvo lo dispuesto en el artículo 60 de la Ley de la Comisión Nacional de los Derechos Humanos.*
 
-Cuando en un mismo hecho, estuvieren involucrados tanto autoridades o servidores públicos del Estado o Municipios de Morelos, así como de la Federación, la competencia se surtirá a favor de la Comisión Nacional de los Derechos Humanos.
+*Cuando en un mismo hecho, estuvieren involucrados tanto autoridades o servidores públicos del Estado o Municipios de Morelos, así como de la Federación, la competencia se surtirá a favor de la Comisión Nacional de los Derechos Humanos.*
 
 ###### ARTÍCULO 5.
 
@@ -129,7 +129,7 @@ La Comisión para el ejercicio de sus funciones contará con una Secretaría Eje
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 960, publicado en el Periódico Oficial “Tierra y Libertad” No. 5907 de fecha 2021/01/27. Vigencia: 2021/01/28. Antes decía: La Comisión se integrará con un Presidente y un Consejo Consultivo, integrado por seis consejeros con carácter honorífico quienes no podrán desempeñar ningún cargo como servidor público. Serán electos conforme a lo dispuesto por el artículo 14 de este ordenamiento.*
 
-La Comisión para el ejercicio de sus funciones contará con una Secretaría Ejecutiva y 5 Visitadores, así como del personal profesional, técnico y administrativo aprobado en su presupuesto, para la realización de sus actividades.
+*La Comisión para el ejercicio de sus funciones contará con una Secretaría Ejecutiva y 5 Visitadores, así como del personal profesional, técnico y administrativo aprobado en su presupuesto, para la realización de sus actividades.*
 
 ###### ARTÍCULO 7.
 
@@ -151,13 +151,13 @@ De igual forma será competente para conocer de todas las presuntas violaciones 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por Artículo único del Decreto No. 1518, publicado en el Periódico Oficial “Tierra y Libertad”, número 6611 Segunda Sección, de fecha 2026/10/07. Vigencia: 2026/10/08. Antes decía: ARTÍCULO \*7. …*
+*REFORMA VIGENTE.- Reformado por Artículo único del Decreto No. 1518, publicado en el Periódico Oficial “Tierra y Libertad”, número 6611 Segunda Sección, de fecha 2026/10/07. Vigencia: 2026/10/08. Antes decía: ARTÍCULO 7. …*
 
-a) a la e) …
+*a) a la e) …*
 
-La Visitaduría itinerante conocerá entre otros asuntos, los relacionados con presuntas violaciones a los Derechos Humanos de pueblos y comunidades indígenas, campesinas o campesinos y problemas del campo, agropecuarios, ambientales y de los migrantes, siempre y cuando el problema planteado sea de competencia local.
+*La Visitaduría itinerante conocerá entre otros asuntos, los relacionados con presuntas violaciones a los Derechos Humanos de pueblos y comunidades indígenas, campesinas o campesinos y problemas del campo, agropecuarios, ambientales y de los migrantes, siempre y cuando el problema planteado sea de competencia local.*
 
-…
+*…*
 
 *OBSERVACIÓN GENERAL.- El Artículo único del Decreto No. 1518, establece la reforma integral del presente artículo; sin embargo, en el contenido del articulado permanente, se observa únicamente la reforma al segundo párrafo, asimismo, en materia de técnica legislativa, se destaca que en el articulado permanente no se prevé lo correspondiente al vigente inciso e) del presente artículo; precepto que, al no sufrir reforma o modificación alguna, queda en sus términos vigente, por lo que su texto debió preverse con tres puntos suspensivos “…” a efecto de señalar que permanece incólume. Sin que a la fecha exista fe de erratas al respecto.*
 
@@ -199,13 +199,13 @@ XIV.- Las demás que le otorgue la presente Ley y el Reglamento Interno de la Co
 
 *REFORMA VIGENTE.- Reformadas las fracciones II y V, por artículo único del Decreto No. 960, publicado en el Periódico Oficial “Tierra y Libertad” No. 5907 de fecha 2021/01/27. Vigencia: 2021/01/28. Antes decía: II. Conocer e investigar a petición de parte o por denuncia pública, sobre actos u omisiones de servidores públicos estatales o municipales, que hayan violado los Derechos Humanos, o bien cuando los particulares cometan ilícitos con la anuencia o tolerancia de algún servidor público o autoridad, o cuando éstos se nieguen infundadamente a ejercer las atribuciones que legalmente les correspondan en relación con dichos ilícitos;*
 
-V. Procurar la conciliación entre los quejosos y las autoridades señaladas como responsables, así como la inmediata solución del conflicto planteado, cuando la naturaleza del caso lo permita, salvo aquellos asuntos que atenten contra la vida y la integridad física del quejoso;
+*V. Procurar la conciliación entre los quejosos y las autoridades señaladas como responsables, así como la inmediata solución del conflicto planteado, cuando la naturaleza del caso lo permita, salvo aquellos asuntos que atenten contra la vida y la integridad física del quejoso;*
 
 *REFORMA VIGENTE.- Se adiciona la fracción XIV y se reforman las fracciones VI, VII y XIII del presente artículo por Artículo Tercero del Decreto No. 1204 publicado en el Periódico Oficial “Tierra y Libertad” No. 4709 de fecha 2009/05/20. Antes decía: VI. Impulsar la observancia de los Derechos Humanos en el Estado, mediante la promoción, estudio, enseñanza, divulgación y protección de los Derechos Humanos en el ámbito estatal y municipal, pudiendo coordinar esfuerzos con las autoridades de ambos niveles; VII. Formular propuestas de reformas al orden normativo de las diversas autoridades del Estado y de los municipios correspondientes, que redunden en una mejor defensa y protección de los Derechos Humanos; XIII. Las demás que le otorgue la presente Ley y el Reglamento Interno de la Comisión.*
 
 *REFORMA VIGENTE.- Reformada la fracción X por Artículo Único del Decreto No. 633, publicado en el Periódico Oficial “Tierra y Libertad” No. 4606 de fecha 2008/04/09. Antes decía:*
 
-X. Verificar el respeto a los Derechos Humanos en el sistema penitenciario, y de readaptación social del Estado; así como todo centro de reclusión preventivo y actividades relacionadas con la Procuración de Justicia y Seguridad Pública, pudiendo realizar con la Comisión de Justicia y Derechos Humanos del Congreso del Estado, todas aquellas visitas periódicas de inspección y vigilancia a los mencionados centros de reclusión;
+*X. Verificar el respeto a los Derechos Humanos en el sistema penitenciario, y de readaptación social del Estado; así como todo centro de reclusión preventivo y actividades relacionadas con la Procuración de Justicia y Seguridad Pública, pudiendo realizar con la Comisión de Justicia y Derechos Humanos del Congreso del Estado, todas aquellas visitas periódicas de inspección y vigilancia a los mencionados centros de reclusión;*
 
 ###### ARTÍCULO 9.
 
@@ -237,7 +237,7 @@ El Consejo Consultivo apoyará a la Comisión en el ejercicio de sus atribucione
 
 *REFORMA VIGENTE.- Reformados los párrafos primero y segundo por artículo único del Decreto No. 960, publicado en el Periódico Oficial “Tierra y Libertad” No. 5907 de fecha 2021/01/27. Vigencia: 2021/01/28. Antes decía: La Comisión contará con un Consejo Consultivo, integrado por seis consejeros y el Presidente de la Comisión, quien lo será también del Consejo.*
 
-Los cargos de los miembros del Consejo Consultivo serán honoríficos y no podrán desempeñar ningún cargo como servidores públicos. El presidente devengará el salario que de acuerdo al presupuesto anual se permita y autorice el Consejo
+*Los cargos de los miembros del Consejo Consultivo serán honoríficos y no podrán desempeñar ningún cargo como servidores públicos. El presidente devengará el salario que de acuerdo al presupuesto anual se permita y autorice el Consejo*
 
 ###### ARTÍCULO 11.
 
@@ -265,7 +265,7 @@ IX. Las demás que les otorgue la presente Ley y el Reglamento Interno de la Com
 
 *REFORMA VIGENTE.- Reformadas las fracciones III y IV por artículo único del Decreto No. 960, publicado en el Periódico Oficial “Tierra y Libertad” No. 5907 de fecha 2021/01/27. Vigencia: 2021/01/28. Antes decía: III. Opinar sobre el proyecto del informe anual que el Presidente de la Comisión presente al Congreso del Estado y al Ejecutivo del Estado;*
 
-IV. Previo estudio, análisis, documentación y demás elementos que lo integren, aprobar el proyecto de presupuesto anual y el informe del ejercicio presupuestal de la Comisión, que les presente el Presidente;
+*IV. Previo estudio, análisis, documentación y demás elementos que lo integren, aprobar el proyecto de presupuesto anual y el informe del ejercicio presupuestal de la Comisión, que les presente el Presidente;*
 
 ###### ARTÍCULO 12.
 
@@ -299,7 +299,7 @@ V. Gozar de buena reputación.
 
 *REFORMA VIGENTE.- Reformadas las fracciones I y III por artículo único del Decreto No. 960, publicado en el Periódico Oficial “Tierra y Libertad” No. 5907 de fecha 2021/01/27. Vigencia: 2021/01/28. Antes decía: I. Ser ciudadano mexicano, con residencia en el Estado, no menor a cinco años anteriores a la fecha de su nombramiento;*
 
-III. No haber sido condenado por delito doloso;
+*III. No haber sido condenado por delito doloso;*
 
 ###### ARTÍCULO 14.
 
@@ -321,9 +321,9 @@ Los y las suplentes asumirán la función de consejero solamente en caso de ause
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 960, publicado en el Periódico Oficial “Tierra y Libertad” No. 5907 de fecha 2021/01/27. Vigencia: 2021/01/28. Antes decía: El Congreso del Estado en la misma sesión en que designa a los consejeros titulares, elegirá tres consejeros suplentes de entre los registrados, en orden de prelación.*
 
-Los suplentes asumirán la función de consejero solamente en caso de ausencia definitiva de un miembro del Consejo, tomando en consideración el orden en que hayan sido designados, de acuerdo a la lista numerada emitida por el Congreso, quien los mandará llamar a efecto de entregarles el nombramiento respectivo y proceder a la toma de protesta de Ley.
+*Los suplentes asumirán la función de consejero solamente en caso de ausencia definitiva de un miembro del Consejo, tomando en consideración el orden en que hayan sido designados, de acuerdo a la lista numerada emitida por el Congreso, quien los mandará llamar a efecto de entregarles el nombramiento respectivo y proceder a la toma de protesta de Ley.*
 
-OBSEVACION GENERAL.- El artículo único dispositivo del Decreto No. 960 refiere una reforma al artículo 15 de la presente Ley, sin embargo, dentro del cuerpo del Decreto únicamente se reforman los párrafos segundo y tercero, sin señalar de manera específica las disposiciones jurídicas a modificar. No encontrándose fe de erratas a la fecha.
+*OBSEVACION GENERAL.- El artículo único dispositivo del Decreto No. 960 refiere una reforma al artículo 15 de la presente Ley, sin embargo, dentro del cuerpo del Decreto únicamente se reforman los párrafos segundo y tercero, sin señalar de manera específica las disposiciones jurídicas a modificar. No encontrándose fe de erratas a la fecha.*
 
 #### CAPÍTULO TERCERO · DEL PRESIDENTE O PRESIDENTA
 
@@ -371,13 +371,13 @@ XVI. Las demás que le señale la presente Ley y su Reglamento Interno.
 
 *REFORMA VIGENTE.- Reformadas las fracciones III, XIV y XV, por artículo único del Decreto No. 960, publicado en el Periódico Oficial “Tierra y Libertad” No. 5907 de fecha 2021/01/27. Vigencia: 2021/01/28. Antes decía: El Presidente de la Comisión será electo por el Congreso del Estado, por el voto de las dos terceras partes de sus miembros y protestará el cargo ante ellos, en la sesión que se señale para el efecto y tendrá las siguientes atribuciones y obligaciones:*
 
-III. Nombrar y remover a los funcionarios y al personal de la Comisión, de acuerdo a las necesidades del servicio. Cuando algún servidor público de la Comisión incurra en las causales de responsabilidad previstas en los ordenamientos legales de la materia, se estará a lo dispuesto por la Ley de Servicio Civil del Estado de Morelos, en lo relativo a las relaciones laborales, así como a la Ley de Responsabilidad de los Servidores Públicos del Estado de Morelos, si fuese necesario.
+*III. Nombrar y remover a los funcionarios y al personal de la Comisión, de acuerdo a las necesidades del servicio. Cuando algún servidor público de la Comisión incurra en las causales de responsabilidad previstas en los ordenamientos legales de la materia, se estará a lo dispuesto por la Ley de Servicio Civil del Estado de Morelos, en lo relativo a las relaciones laborales, así como a la Ley de Responsabilidad de los Servidores Públicos del Estado de Morelos, si fuese necesario.*
 
-XIV. Intervenir por sí o por medio de los visitadores en los procedimientos sobre protección de los Derechos Humanos conforme a la legislación aplicable;
+*XIV. Intervenir por sí o por medio de los visitadores en los procedimientos sobre protección de los Derechos Humanos conforme a la legislación aplicable;*
 
-XV. Rendir los informes que le sean solicitados por los Consejeros Consultivos, que tengan por objeto conocer la situación que guarda la Comisión para el mejor desempeño de sus atribuciones; y
+*XV. Rendir los informes que le sean solicitados por los Consejeros Consultivos, que tengan por objeto conocer la situación que guarda la Comisión para el mejor desempeño de sus atribuciones; y*
 
-OBSEVACION GENERAL.- El artículo único dispositivo del Decreto No. 960 refiere una reforma a las fracciones III, XIV y XV, del artículo 16 de la presente Ley, sin embargo, dentro del cuerpo del Decreto se prevé una reforma al párrafo primero, sin señalar de manera específica dicha modificación. No encontrándose fe de erratas a la fecha.
+*OBSEVACION GENERAL.- El artículo único dispositivo del Decreto No. 960 refiere una reforma a las fracciones III, XIV y XV, del artículo 16 de la presente Ley, sin embargo, dentro del cuerpo del Decreto se prevé una reforma al párrafo primero, sin señalar de manera específica dicha modificación. No encontrándose fe de erratas a la fecha.*
 
 *REFORMA VIGENTE.- Se reforma la fracción V del presente artículo por Artículo Cuarto del Decreto No. 1204 publicado en el Periódico Oficial “Tierra y Libertad” No. 4709 de fecha 2009/05/20. Antes decía: V. Presentar ante el Pleno del Congreso del Estado, un informe anual de las actividades de la Comisión durante el segundo período de sesiones, enviando copia del mismo al Ejecutivo del Estado para su conocimiento; así como los informes especiales cuando sean requeridos por la Comisión de Justicia y Derechos Humanos del Congreso;*
 
@@ -407,11 +407,11 @@ VIII. No desempeñar ni haber desempeñado cargo de Secretario o Subsecretario d
 
 *REFORMA VIGENTE.- Reformadas las fracciones I y III, por artículo único del Decreto No. 960, publicado en el Periódico Oficial “Tierra y Libertad” No. 5907 de fecha 2021/01/27. Vigencia: 2021/01/28. Antes decía: El Presidente de la Comisión deberá reunir para su nombramiento los siguientes requisitos:*
 
-I. Ser ciudadano mexicano por nacimiento, en pleno ejercicio de sus derechos políticos y civiles y con residencia en el Estado no menor a cinco años a la fecha de su nombramiento;
+*I. Ser ciudadano mexicano por nacimiento, en pleno ejercicio de sus derechos políticos y civiles y con residencia en el Estado no menor a cinco años a la fecha de su nombramiento;*
 
-III. No haber sido condenado por delito doloso;
+*III. No haber sido condenado por delito doloso;*
 
-OBSEVACION GENERAL.- El artículo único dispositivo del Decreto No. 960 refiere una reforma a las fracciones I y III, del artículo 17 de la presente Ley, sin embargo, dentro del cuerpo del Decreto se prevé una reforma al párrafo primero, sin señalar de manera específica dicha modificación. No encontrándose fe de erratas a la fecha.
+*OBSEVACION GENERAL.- El artículo único dispositivo del Decreto No. 960 refiere una reforma a las fracciones I y III, del artículo 17 de la presente Ley, sin embargo, dentro del cuerpo del Decreto se prevé una reforma al párrafo primero, sin señalar de manera específica dicha modificación. No encontrándose fe de erratas a la fecha.*
 
 *REFORMA VIGENTE.- Reformada la fracción VIII por artículo ÚNICO del Decreto No. 1486, publicado en el Periódico Oficial “Tierra y Libertad” No. 5207 de fecha 2014/07/23. Vigencia 2014/07/24. Antes decía: VIII. No desempeñar ni haber desempeñado cargo de Secretario o Subsecretario de Despacho o Procurador General de Justicia del Estado, en el año anterior a su designación;*
 
@@ -425,7 +425,7 @@ Las ausencias del presidente o la presidenta serán cubiertas por la o el Secret
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 960, publicado en el Periódico Oficial “Tierra y Libertad” No. 5907 de fecha 2021/01/27. Vigencia: 2021/01/28. Antes decía: El Presidente podrá ausentarse hasta por un mes con causa justificada, previa autorización del Consejo Consultivo. En caso de ausencias mayores, previo aviso que formule al Consejo Consultivo, solicitará autorización al Congreso del Estado, quien en su caso lo aprobará por mayoría simple.*
 
-Las ausencias del Presidente serán cubiertas por el Secretario Ejecutivo.
+*Las ausencias del Presidente serán cubiertas por el Secretario Ejecutivo.*
 
 ###### ARTÍCULO 19.
 
@@ -455,9 +455,9 @@ En los casos anteriores, el presidente o presidenta de la Comisión deberá ser 
 
 *REFORMA VIGENTE.- Reformado el último párrafo por artículo único del Decreto No. 960, publicado en el Periódico Oficial “Tierra y Libertad” No. 5907 de fecha 2021/01/27. Vigencia: 2021/01/28. Antes decía: La gestión del Presidente concluirá por las siguientes causas:*
 
-En los casos anteriores, el Presidente de la Comisión deberá ser sustituido interinamente por el Secretario Ejecutivo, hasta en tanto el Congreso del Estado designe al Presidente, cuyo plazo no será mayor a noventa días naturales.
+*En los casos anteriores, el Presidente de la Comisión deberá ser sustituido interinamente por el Secretario Ejecutivo, hasta en tanto el Congreso del Estado designe al Presidente, cuyo plazo no será mayor a noventa días naturales.*
 
-OBSEVACION GENERAL.- El artículo único dispositivo del Decreto No. 960 refiere una reforma al artículo 20 de la presente Ley, sin embargo, dentro del cuerpo del Decreto únicamente se reforman los párrafos primero y segundo, sin señalar de manera específica las disposiciones jurídicas a modificar. No encontrándose fe de erratas a la fecha.
+*OBSEVACION GENERAL.- El artículo único dispositivo del Decreto No. 960 refiere una reforma al artículo 20 de la presente Ley, sin embargo, dentro del cuerpo del Decreto únicamente se reforman los párrafos primero y segundo, sin señalar de manera específica las disposiciones jurídicas a modificar. No encontrándose fe de erratas a la fecha.*
 
 ###### ARTÍCULO 21.
 
@@ -495,9 +495,9 @@ VI. Gozar de buena reputación.
 
 *REFORMA VIGENTE.- Reformadas las fracciones, I, III y IV por artículo único del Decreto No. 960, publicado en el Periódico Oficial “Tierra y Libertad” No. 5907 de fecha 2021/01/27. Vigencia: 2021/01/28. Antes decía: I. Ser ciudadano mexicano en pleno ejercicio de sus derechos;*
 
-III. Tener título y cédula profesional legalmente expedidos, que lo acredite como Licenciado en Derecho y tener cuando menos tres años de experiencia profesional;
+*III. Tener título y cédula profesional legalmente expedidos, que lo acredite como Licenciado en Derecho y tener cuando menos tres años de experiencia profesional;*
 
-IV. No haber sido condenado por delito doloso;
+*IV. No haber sido condenado por delito doloso;*
 
 *REFORMA VIGENTE.- Se adiciona la fracción VI y se reforma la fracción V del presente artículo por Artículo Quinto del Decreto No. 1204 publicado en el Periódico Oficial “Tierra y Libertad” No. 4709 de fecha 2009/05/20. Antes decía: V. Gozar de buena reputación.*
 
@@ -523,15 +523,15 @@ VII. Las demás que le encomiende el presidente o presidenta, en términos de Le
 
 *REFORMA VIGENTE.- Reformadas las fracciones I, III, IV, VI, VI y VII por artículo único del Decreto No. 960, publicado en el Periódico Oficial “Tierra y Libertad” No. 5907 de fecha 2021/01/27. Vigencia: 2021/01/28. Antes decía: I. Proponer al Consejo Consultivo y al Presidente de la Comisión, las políticas generales que en materia de Derechos Humanos habrá de seguir la Comisión ante los organismos gubernamentales y no gubernamentales;*
 
-III. Colaborar con el Presidente de la Comisión en la elaboración de los informes mensuales, anuales, así como de los especiales;
+*III. Colaborar con el Presidente de la Comisión en la elaboración de los informes mensuales, anuales, así como de los especiales;*
 
-IV. Apoyar al Presidente en la elaboración del anteproyecto de presupuesto de la Comisión y supervisar su debida aplicación;
+*IV. Apoyar al Presidente en la elaboración del anteproyecto de presupuesto de la Comisión y supervisar su debida aplicación;*
 
-V. Coordinar las actividades de los visitadores y auxiliares jurídicos, en el desempeño de sus funciones, con el propósito de establecer y unificar criterios de actuación, así como los lineamientos generales que en materia de Derechos Humanos habrá de seguir la Comisión;
+*V. Coordinar las actividades de los visitadores y auxiliares jurídicos, en el desempeño de sus funciones, con el propósito de establecer y unificar criterios de actuación, así como los lineamientos generales que en materia de Derechos Humanos habrá de seguir la Comisión;*
 
-VI. Elaborar las actas de las sesiones del Consejo Consultivo de la Comisión, llevando el registro debido de los acuerdos y actas correspondientes, teniendo el carácter de Secretario Técnico en todas las sesiones que se celebren por el Consejo de la Comisión; y
+*VI. Elaborar las actas de las sesiones del Consejo Consultivo de la Comisión, llevando el registro debido de los acuerdos y actas correspondientes, teniendo el carácter de Secretario Técnico en todas las sesiones que se celebren por el Consejo de la Comisión; y*
 
-VII. Las demás que le encomiende el Presidente, en términos de Ley.
+*VII. Las demás que le encomiende el Presidente, en términos de Ley.*
 
 *REFORMA VIGENTE.- Se adiciona la fracción VII y se reforman las fracciones II, V, VI del presente artículo por Artículo Sexto del Decreto No. 1204 publicado en el Periódico Oficial “Tierra y Libertad” No. 4709 de fecha 2009/05/20. Antes decía: II. Elaborar las actas de las sesiones del Consejo Consultivo de la Comisión, llevando el registro debido de los acuerdos y actas correspondientes, teniendo el carácter de Secretario Técnico en todas las sesiones que se celebren por el Consejo de la Comisión; V. Coordinar las actividades de los visitadores, en el desempeño de sus funciones, con el propósito de establecer y unificar criterios de actuación así como los lineamientos generales que en materia de Derechos Humanos habrá de seguir la Comisión; y; VI. Las demás que le encomiende el Presidente, en términos de Ley.*
 
@@ -575,13 +575,13 @@ VIII.- Las demás que le señale la presente Ley, el Reglamento Interior y el Pr
 
 *REFORMA VIGENTE.- Reformadas las fracciones I, II, IV y VII por artículo único del Decreto No. 960, publicado en el Periódico Oficial “Tierra y Libertad” No. 5907 de fecha 2021/01/27. Vigencia: 2021/01/28. Antes decía: I. Recibir, prevenir, admitir o desechar las quejas presentadas por los afectados, sus representantes o los denunciantes ante la Comisión, previa fundamentación y motivación;*
 
-II. Iniciar a petición de parte la investigación de las quejas que le sean presentadas, por el quejoso, por grupos o asociaciones sociales por sí o por representantes legales, sobre denuncias de posibles violaciones a Derechos Humanos en el Estado de Morelos, que afecten el interés social, y que resulten de la investigación de los actos u omisiones de servidores públicos o funcionarios, o pongan en riesgo la protección de los derechos fundamentales en el Estado de Morelos;
+*II. Iniciar a petición de parte la investigación de las quejas que le sean presentadas, por el quejoso, por grupos o asociaciones sociales por sí o por representantes legales, sobre denuncias de posibles violaciones a Derechos Humanos en el Estado de Morelos, que afecten el interés social, y que resulten de la investigación de los actos u omisiones de servidores públicos o funcionarios, o pongan en riesgo la protección de los derechos fundamentales en el Estado de Morelos;*
 
-V. Coordinar entre visitadores los trabajos relacionados con las diligencias, procedimientos y demás actividades tendientes a la integración de los expedientes que se encuentren fuera de su jurisdicción;
+*V. Coordinar entre visitadores los trabajos relacionados con las diligencias, procedimientos y demás actividades tendientes a la integración de los expedientes que se encuentren fuera de su jurisdicción;*
 
-VII. Certificar copias a solicitud de parte, por requerimiento de la autoridad o previa autorización del Secretario Ejecutivo;
+*VII. Certificar copias a solicitud de parte, por requerimiento de la autoridad o previa autorización del Secretario Ejecutivo;*
 
-OBSEVACION GENERAL.- El artículo único dispositivo del Decreto No. 960 refiere una reforma a la fracción IV del artículo 20 de la presente Ley, sin embargo, dentro del cuerpo del Decreto no se prevé dicha modificación. En ese sentido se advierte una reforma a la fracción V, máxime cuando tal modificación no se señala de manera específica en el artículo único dispositivo del Decreto en comento. No encontrándose fe de erratas a la fecha.
+*OBSEVACION GENERAL.- El artículo único dispositivo del Decreto No. 960 refiere una reforma a la fracción IV del artículo 20 de la presente Ley, sin embargo, dentro del cuerpo del Decreto no se prevé dicha modificación. En ese sentido se advierte una reforma a la fracción V, máxime cuando tal modificación no se señala de manera específica en el artículo único dispositivo del Decreto en comento. No encontrándose fe de erratas a la fecha.*
 
 *REFORMA VIGENTE.- Se adiciona la fracción VIII y se reforma la fracción VII del presente artículo por Artículo Séptimo del Decreto No. 1204 publicado en el Periódico Oficial “Tierra y Libertad” No. 4709 de fecha 2009/05/20. Antes decía: VII. Las demás que le señale la presente Ley, el Reglamento Interior y el Presidente de la Comisión.*
 
@@ -601,7 +601,7 @@ En el supuesto de que las y los quejosos no puedan identificar a las autoridades
 
 *REFORMA VIGENTE.- Reformados los párrafos segundo y tercero por artículo único del Decreto No. 960, publicado en el Periódico Oficial “Tierra y Libertad” No. 5907 de fecha 2021/01/27. Vigencia: 2021/01/28. Antes decía: En caso de menores de edad, discapacitados, indígenas, mayores de edad disminuidos o perturbados en su inteligencia que no puedan gobernarse por si mismos o manifestar su voluntad por algún medio, privados de su libertad por alguna autoridad competente, o en casos urgentes, podrá presentarse por sí o por otros, ya sea por comparecencia, por escrito o por cualquier medio electrónico, queja y en todo caso se iniciará el procedimiento correspondiente, en el que una vez que el personal de la Comisión califique la procedibilidad de la reclamación y quede acreditada la presunción de la inexistencia de una violación a los derechos humanos; predominará la palabra hablada no escrita, complementada con la utilización mínima de documentación, debiéndose levantar acta debidamente circunstanciada, misma que deberá contener los datos de identificación del quejoso, así como de ser posible de la identidad del servidor público, además de establecer de manera inmediata comunicación directa con el promovente y los señalados como responsables, dando cumplimiento al principio de inmediación, convocando a una audiencia en la que se desahogara el procedimiento de queja.*
 
-En el supuesto de que los quejosos no puedan identificar a las autoridades o servidores públicos cuyos actos u omisiones consideren haber afectado sus derechos fundamentales, la instancia será admitida, debiendo proporcionar posteriormente datos que permitan su identificación.
+*En el supuesto de que los quejosos no puedan identificar a las autoridades o servidores públicos cuyos actos u omisiones consideren haber afectado sus derechos fundamentales, la instancia será admitida, debiendo proporcionar posteriormente datos que permitan su identificación.*
 
 *REFORMA VIGENTE.- Se adiciona y se reforma (sic) un párrafo al presente artículo por Artículo Octavo del Decreto No. 1204 publicado en el Periódico Oficial “Tierra y Libertad” No. 4709 de fecha 2009/05/20. Antes decía: En caso de menores de edad, discapacitados, indígenas, mayores de edad disminuidos o perturbados en su inteligencia que no puedan gobernarse por si mismos, o manifestar su voluntad por algún medio, privados de su libertad por alguna autoridad competente, o en casos urgentes, podrá presentarse por sí o por otros, ya sea por comparecencia, por escrito o por cualquier medio electrónico, queja y en todo caso se iniciará el procedimiento correspondiente, cuando se violen presuntamente derechos fundamentales; debiéndose levantar acta debidamente circunstanciada, misma que deberá contener los datos mínimos de identificación del quejoso, así como de ser posible de la identidad del servidor público.*
 
@@ -621,7 +621,7 @@ Cuando las y los quejosos o las y los agraviados se encuentren recluidos en un c
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 960, publicado en el Periódico Oficial “Tierra y Libertad” No. 5907 de fecha 2021/01/27. Vigencia: 2021/01/28. Antes decía: No se admitirán comunicaciones anónimas, por lo que toda queja deberá ratificarse dentro de los diez días naturales siguientes a su presentación, si el quejoso no se identifica y la suscribe en un primer momento se dejaran a salvo sus derechos previo acuerdo correspondiente.*
 
-Cuando los quejosos o agraviados se encuentren recluidos en un centro de detención o reclusión, sus quejas deberán ser transmitidas sin demora alguna a la Comisión a través de los visitadores.
+*Cuando los quejosos o agraviados se encuentren recluidos en un centro de detención o reclusión, sus quejas deberán ser transmitidas sin demora alguna a la Comisión a través de los visitadores.*
 
 ###### ARTÍCULO 30.
 
@@ -633,13 +633,13 @@ Cuando una quejosa o un quejoso hubieran designado persona de su confianza, y po
 
 *REFORMA VIGENTE. Se reforma el artículo 30 del presente ordenamiento, por ARTICULO ÚNICO del DECRETO MIL CIENTO CINCUENTA Y TRES POR EL QUE SE REFORMA EL ARTÍCULO 30 DE LA LEY DE LA COMISIÓN DE DERECHOS HUMANOS DEL ESTADO DE MORELOS, publicado en el Periódico Oficial “Tierra y Libertad”, número 6610 Sexta Sección, de fecha 2026/09/30. Vigencia 2026/10/01. Antes Decía: Articulo 30.*
 
-La Comisión deberá poner a disposición de las y los reclamantes, formularios que faciliten el trámite, y en todo caso, orientará a los comparecientes sobre el contenido de su queja o reclamación. Las quejas también podrán presentarse oralmente, cuando las y los comparecientes no puedan leer o escribir o por discapacidad, estén privadas o privados de su libertad o sean menores de edad, debiendo ratificarse de ser posible ante las y los visitadores en el mismo acto por sí o por sus representantes. Tratándose de personas que no hablen o entiendan el idioma español, se les proporcionará gratuitamente un traductor.
+*La Comisión deberá poner a disposición de las y los reclamantes, formularios que faciliten el trámite, y en todo caso, orientará a los comparecientes sobre el contenido de su queja o reclamación. Las quejas también podrán presentarse oralmente, cuando las y los comparecientes no puedan leer o escribir o por discapacidad, estén privadas o privados de su libertad o sean menores de edad, debiendo ratificarse de ser posible ante las y los visitadores en el mismo acto por sí o por sus representantes. Tratándose de personas que no hablen o entiendan el idioma español, se les proporcionará gratuitamente un traductor.*
 
-Cuando un una quejosa o quejoso habiendo designado persona de su confianza y en caso de posterior revocación de su designación, éste deberá hacerlo saber a la Comisión, dentro de un término de cinco días naturales posteriores al acaecimiento de dicha circunstancia; en caso contrario las notificaciones y actuaciones posteriores se le notificarán por estrados.
+*Cuando un una quejosa o quejoso habiendo designado persona de su confianza y en caso de posterior revocación de su designación, éste deberá hacerlo saber a la Comisión, dentro de un término de cinco días naturales posteriores al acaecimiento de dicha circunstancia; en caso contrario las notificaciones y actuaciones posteriores se le notificarán por estrados.*
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 960, publicado en el Periódico Oficial “Tierra y Libertad” No. 5907 de fecha 2021/01/27. Vigencia: 2021/01/28. Antes decía: La Comisión deberá poner a disposición de los reclamantes, formularios que faciliten el trámite, y en todo caso, orientará a los comparecientes sobre el contenido de su queja o reclamación. Las quejas también podrán presentarse oralmente, cuando los comparecientes no puedan leer o escribir o por discapacidad, estén privados de su libertad o sean menores de edad, debiendo ratificarse de ser posible ante los Visitadores en el mismo acto por sí o por sus representantes. Tratándose de personas que no hablen o entiendan el idioma español, se les proporcionará gratuitamente un traductor.*
 
-Cuando un quejoso habiendo designado persona de su confianza y en caso de posterior revocación de su designación, éste deberá hacerlo saber a la Comisión, dentro de un término de cinco días naturales posteriores al acaecimiento de dicha circunstancia; en caso contrario las notificaciones y actuaciones posteriores se le notificarán por Estrados.
+*Cuando un quejoso habiendo designado persona de su confianza y en caso de posterior revocación de su designación, éste deberá hacerlo saber a la Comisión, dentro de un término de cinco días naturales posteriores al acaecimiento de dicha circunstancia; en caso contrario las notificaciones y actuaciones posteriores se le notificarán por Estrados.*
 
 ###### ARTÍCULO 31.
 
@@ -707,7 +707,7 @@ La falta de rendición de informe o pruebas en que apoye sus resolución o actos
 
 *REFORMA VIGENTE.- Se reforma el presente artículo por Artículo Décimo Tercero del Decreto No. 1204 publicado en el Periódico Oficial “Tierra y Libertad” No. 4709 de fecha 2009/05/20. Antes decía: En el informe que deberán rendir las autoridades señaladas como responsables contra las cuales se interponga queja, éstas harán constar los antecedentes del asunto, los fundamentos y motivaciones de sus actos u omisiones impugnadas, debiendo acompañar con el informe sus pruebas respectivas, así como los elementos documentales o de archivo electrónico relacionados con la información que considere necesaria.*
 
-La falta de rendición del informe o de la documentación que lo apoye, o bien el retraso injustificado en su presentación, serán sancionadas conforme a lo establecido por el Reglamento de esta Ley.
+*La falta de rendición del informe o de la documentación que lo apoye, o bien el retraso injustificado en su presentación, serán sancionadas conforme a lo establecido por el Reglamento de esta Ley.*
 
 ###### ARTÍCULO 38.
 
@@ -741,7 +741,7 @@ Bajo ninguna circunstancia se negará al personal de la Comisión el acceso a la
 
 *REFORMA VIGENTE.- Reformado los párrafos segundo y tercero por artículo único del Decreto No. 960, publicado en el Periódico Oficial “Tierra y Libertad” No. 5907 de fecha 2021/01/27. Vigencia: 2021/01/28. Antes decía: La Comisión podrá solicitar a los particulares o servidores públicos que deban comparecer como peritos o testigos, en términos del Reglamento Interno de ésta Comisión, así como practicar visitas e inspecciones y efectuar todas las acciones que conforme a derecho juzgue convenientes para el mejor conocimiento en la integración de la Investigación.*
 
-Bajo ninguna circunstancia se negará al personal de la Comisión el acceso a las personas, servidores públicos, dependencias o documentos que se relacionen con las investigaciones que realicen en el cumplimiento de sus funciones, de la observancia a los principios señalados en esta Ley y su Reglamento Interno.
+*Bajo ninguna circunstancia se negará al personal de la Comisión el acceso a las personas, servidores públicos, dependencias o documentos que se relacionen con las investigaciones que realicen en el cumplimiento de sus funciones, de la observancia a los principios señalados en esta Ley y su Reglamento Interno.*
 
 ###### ARTÍCULO 41.
 

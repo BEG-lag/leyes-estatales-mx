@@ -37,7 +37,7 @@ El Estado de Morelos se divide en treinta y seis municipios, que son los siguien
 
 REFOMA SIN VIGENCIA.- Reformado por artículo tercero del Decreto No. 815 publicado en el Periódico Oficial “Tierra y Libertad” No. 4856 de 2010/12/08. Antes decía: El Estado de Morelos se divide en treinta y tres municipios, que son los siguientes: Amacuzac, Atlatlahucan, Axochiapan, Ayala, Coatlán del Río, Cuautla, Cuernavaca, Emiliano Zapata, Huitzilac, Jantetelco, Jiutepec, Jojutla, Jonacatepec, Mazatepec, Miacatlán, Ocuituco, Puente de Ixtla, Temixco, Temoac, Tepalcingo, Tepoztlán, Tetecala, Tetela del Volcán, Tlalnepantla, Tlaltizapán, Tlaquiltenango, Tlayacapan, Totolapan, Xochitepec, Yautepec, Yecapixtla, Zacatepec y Zacualpan.
 
-REFOMA SIN VIGENCIA.- Reformado el presente artículo por Decreto 1062 publicado en el POEM 4276 de fecha 2003/09/03
+*REFOMA SIN VIGENCIA.- Reformado el presente artículo por Decreto 1062 publicado en el POEM 4276 de fecha 2003/09/03*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo 1o. del Decreto No. 19 de 1938/12/23 POEM No. 800 de 1938/12/25.*
 
@@ -183,7 +183,7 @@ Amacuitlapilco, El Peñón, Jonacatepec de Leandro Valle, Cabecera del Municipio
 
 *REFORMA VIGENTE.- Reformado por artículo segundo del Decreto No. 879, publicado en el Periódico Oficial “Tierra y Libertad” No. 5430 de fecha 2016/08/31. Vigencia 2016/09/01. Antes decía: Corresponden a la jurisdicción del Municipio de Jonacatepec, los siguientes centros de población:*
 
-Amacuitlapilco, El Peñón, JONACATEPEC, Cabecera del Municipio; Tetelilla y Tlayca.
+*Amacuitlapilco, El Peñón, JONACATEPEC, Cabecera del Municipio; Tetelilla y Tlayca.*
 
 ###### ARTÍCULO 16.
 

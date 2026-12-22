@@ -4,7 +4,7 @@ slug: morelos_ley_del_deporte_y_cultura_fisica_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
 last_reform: '2024-10-30'
-articles: 164
+articles: 165
 source: https://marcojuridico.morelos.gob.mx/documentos/2805/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
@@ -276,25 +276,25 @@ k) Los representantes en el Estado del Consejo Nacional del Deporte Estudiantil 
 
 *REFORMA VIGENTE.- Reformado (SIN VIGENCIA INCISO B)) por artículo único del Decreto No. 273 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5074, de fecha 2013/03/06. Vigencia: 2013/03/07. Antes decía: El Consejo se integrará por:*
 
-a) El titular del Ejecutivo Estatal, quien lo presidirá;
+*a) El titular del Ejecutivo Estatal, quien lo presidirá;*
 
-b) El Secretario de Desarrollo Humano y Social;
+*b) El Secretario de Desarrollo Humano y Social;*
 
-c) El Secretario de Salud;
+*c) El Secretario de Salud;*
 
-d) El Director del Instituto del Deporte y Cultura Física del Estado, quien fungirá como Secretario Técnico;
+*d) El Director del Instituto del Deporte y Cultura Física del Estado, quien fungirá como Secretario Técnico;*
 
-e) El Director del Instituto Morelense de la Juventud;
+*e) El Director del Instituto Morelense de la Juventud;*
 
-f) Por once Coordinadores Municipales del Deporte, designados por el Instituto de Desarrollo y Fortalecimiento Municipal de Morelos;
+*f) Por once Coordinadores Municipales del Deporte, designados por el Instituto de Desarrollo y Fortalecimiento Municipal de Morelos;*
 
-g) Por un representante de las Agrupaciones y Organismos Deportivos, inscritos en el Registro Estatal del Deporte, designados en asamblea, de cada una de las siguientes disciplinas: Deporte de Combate; Deporte de Conjunto; Deporte Adaptado; Deporte Acuático; Deporte Individual y Deporte Extremo o de Alto Riesgo;
+*g) Por un representante de las Agrupaciones y Organismos Deportivos, inscritos en el Registro Estatal del Deporte, designados en asamblea, de cada una de las siguientes disciplinas: Deporte de Combate; Deporte de Conjunto; Deporte Adaptado; Deporte Acuático; Deporte Individual y Deporte Extremo o de Alto Riesgo;*
 
-h) Un representante del Consejo Coordinador Empresarial del Estado;
+*h) Un representante del Consejo Coordinador Empresarial del Estado;*
 
-i) Un representante de los trabajadores, acreditado ante la Junta Local de Conciliación y Arbitraje del Estado; y
+*i) Un representante de los trabajadores, acreditado ante la Junta Local de Conciliación y Arbitraje del Estado; y*
 
-j) Los representantes en el Estado del Consejo Nacional del Deporte Estudiantil de la Educación Básica, Media Superior y Superior.
+*j) Los representantes en el Estado del Consejo Nacional del Deporte Estudiantil de la Educación Básica, Media Superior y Superior.*
 
 *REFORMA SIN VIGENCIA.- Reformado el inciso b) por artículo primero del Decreto No. 1144 publicado en el Periódico Oficial No. 4666 “Tierra y Libertad” de fecha 2008/12/12. Antes decía: b) El Secretario de Educación*
 
@@ -566,27 +566,27 @@ Los nombramientos de los miembros de la Junta de Gobierno serán honoríficos y 
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 833 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5166, de fecha 2014/02/26. Vigencia 2014/02/27. Antes decía: La Junta de Gobierno es el órgano máximo del Instituto y se integrará por los siguientes miembros propietarios:*
 
-I. El Secretario de Desarrollo Humano y Social, como titular de la dependencia coordinadora del sector, quien la presidirá por sí o por el servidor que éste designe;
+*I. El Secretario de Desarrollo Humano y Social, como titular de la dependencia coordinadora del sector, quien la presidirá por sí o por el servidor que éste designe;*
 
-II. El titular de la Secretaría de Finanzas y Planeación;
+*II. El titular de la Secretaría de Finanzas y Planeación;*
 
-III. El titular de la Oficialía Mayor;
+*III. El titular de la Oficialía Mayor;*
 
-IV. El titular de la Secretaría de Salud;
+*IV. El titular de la Secretaría de Salud;*
 
-V. El Titular de la Secretaría de Desarrollo Urbano y Obras Públicas;
+*V. El Titular de la Secretaría de Desarrollo Urbano y Obras Públicas;*
 
-VI. El Titular de la Secretaría de Desarrollo Económico;
+*VI. El Titular de la Secretaría de Desarrollo Económico;*
 
-VII. El Rector de la Universidad Autónoma del Estado de Morelos, y
+*VII. El Rector de la Universidad Autónoma del Estado de Morelos, y*
 
-VIII. Órgano de Vigilancia.
+*VIII. Órgano de Vigilancia.*
 
-Por cada propietario habrá un suplente que actuará en caso de faltas temporales del titular, en los términos que señale el Reglamento Interior del Instituto.
+*Por cada propietario habrá un suplente que actuará en caso de faltas temporales del titular, en los términos que señale el Reglamento Interior del Instituto.*
 
-Para el funcionamiento la Junta de Gobierno contará con un Secretario Técnico, quién será el Director General del Instituto, quien participará con derecho a voz, pero no a voto.
+*Para el funcionamiento la Junta de Gobierno contará con un Secretario Técnico, quién será el Director General del Instituto, quien participará con derecho a voz, pero no a voto.*
 
-Los nombramientos de los miembros de la Junta de Gobierno serán honoríficos y no devengarán retribución alguna como integrantes de este órgano de gobierno.
+*Los nombramientos de los miembros de la Junta de Gobierno serán honoríficos y no devengarán retribución alguna como integrantes de este órgano de gobierno.*
 
 *REFORMA SIN VIGENCIA.- Reformada la fracción I por artículo primero del Decreto No. 1144 publicado en el Periódico Oficial “Tierra y Libertad”, No. 4666, de fecha 2008/12/12. Antes decía: I.- El Secretario de Educación, como titular de la dependencia coordinadora del sector, quien la presidirá por sí o por el servidor que éste designe.*
 
@@ -624,9 +624,9 @@ IV. Tener 25 años de edad al momento de su nombramiento.
 
 *REFORMA VIGENTE.- Reformadas las fracciones I, III y IV, por artículo único del Decreto No. 1166 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5172, de fecha 2014/03/26. Vigencia 2014/03/27. Antes decían: I. Ser preferentemente ciudadano morelense y acreditar tener conocimiento en la materia para el buen desempeño de su función;*
 
-III. Contar preferentemente con Título y Cédula Profesional a nivel Licenciatura en cualquiera de las siguientes especialidades: Educación Física, Entrenamiento deportivo, Cultura Física, Administración Deportiva, además tener experiencia y liderazgo en gestión administrativa, deportiva y social; y
+*III. Contar preferentemente con Título y Cédula Profesional a nivel Licenciatura en cualquiera de las siguientes especialidades: Educación Física, Entrenamiento deportivo, Cultura Física, Administración Deportiva, además tener experiencia y liderazgo en gestión administrativa, deportiva y social; y*
 
-IV. Ser mayor de veinticinco años.
+*IV. Ser mayor de veinticinco años.*
 
 *REFORMA VIGENTE.- Reformada la fracción II por artículo único del Decreto No. 832 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5118, de fecha 2013/09/25. Vigencia 2013/09/26. Antes decía: II. Estar en pleno ejercicio de sus derechos y no tener alguno de los impedimentos señalados en el artículo 30 fracciones I, III y IV de la Ley de los Organismos Auxiliares de la Administración Pública del Estado de Morelos;*
 
@@ -636,7 +636,9 @@ El Consejo Consultivo Estatal del Deporte estará integrado conforme se establec
 
 #### CAPÍTULO QUINTO · DE LAS ATRIBUCIONES DE LA JUNTA DE GOBIERNO Y DEL DIRECTOR GENERAL
 
-ARTÍCULO.- \*36.- La Junta de Gobierno, tendrá las siguientes atribuciones y facultades no delegables, además de las señaladas en la Ley de Orgánica de la Administración Pública del Estado de Morelos;
+###### ARTÍCULO 36.
+
+La Junta de Gobierno, tendrá las siguientes atribuciones y facultades no delegables, además de las señaladas en la Ley de Orgánica de la Administración Pública del Estado de Morelos;
 
 I. Aprobar las acciones de planificación y programación deportiva que le presente el Director General;
 
@@ -760,7 +762,7 @@ XXXIII. Las demás que le señale, confiera y delegue la Junta de Gobierno, así
 
 *REFORMA VIGENTE.- Reformado el primer párrafo y la fracción IV por artículo único del Decreto No. 832 publicado en el Periódico Oficial “Tierra y Libertad” No. 5118 de fecha 2013/09/25. Vigencia 2013/09/26. Antes decían: El Director General tendrá las siguientes facultades y obligaciones, además de las señaladas en la Ley de los Organismos Auxiliares de la Administración Pública del Estado de Morelos:*
 
-IV. Tener la representación legal del Instituto del Deporte y Cultura Física en los términos y condiciones señalados en la Ley de Organismos Auxiliares para la Administración Pública del Estado de Morelos;
+*IV. Tener la representación legal del Instituto del Deporte y Cultura Física en los términos y condiciones señalados en la Ley de Organismos Auxiliares para la Administración Pública del Estado de Morelos;*
 
 *REFORMA VIGENTE.- Reformada la fracción XXIV por artículo único del Decreto No. 831 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5118, de fecha 2013/09/25. Vigencia 2013/09/26. Antes decía: XXIV. Celebrar y suscribir convenios de coordinación, colaboración y concertación inherentes a los objetivos del Instituto y del Sistema y Programa Estatales del Deporte y Cultura Física;*
 
@@ -1274,7 +1276,7 @@ Los cargos de los miembros del Patronato serán honoríficos y se seleccionarán
 
 *REFORMA VIGENTE.- Reformado el párrafo primero y segundo por artículo único del Decreto No. 652, publicado en el Periódico Oficial “Tierra y Libertad” No.5780, de fecha 2020/02/05. Vigencia: 2020/02/06. Antes decía: El Museo contará con un Patronato denominado Patronato del Museo del Deporte y Cultura Física del Estado de Morelos, que estará integrado por el Secretario de Desarrollo Social y el Director del Instituto del Deporte en el Estado, quienes representarán a la Junta de Gobierno y por cinco miembros designados y removidos libremente por el Titular del Instituto del Deporte.*
 
-El Secretario de Desarrollo Social, presidirá el Patronato y se designarán de entre los integrantes de éste a un Vicepresidente, un Secretario de Sesiones, un Tesorero y Vocales.
+*El Secretario de Desarrollo Social, presidirá el Patronato y se designarán de entre los integrantes de éste a un Vicepresidente, un Secretario de Sesiones, un Tesorero y Vocales.*
 
 *REFORMA VIGENTE.- Adicionado por artículo único del Decreto No. 1666, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5224, de fecha 2014/10/08. Vigencia 2015/01/01.*
 
@@ -1288,7 +1290,7 @@ Las Asambleas deberán contar con la asistencia de cuando menos la mitad más un
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 652, publicado en el Periódico Oficial “Tierra y Libertad” No.5780, de fecha 2020/02/05. Vigencia: 2020/02/06. Antes decía: El Patronato del Museo, celebrará Sesiones Ordinarias cada tres meses y las Extraordinarias que se requieran, a citación expresa del Secretario de Desarrollo Social o a petición de la mayoría de sus miembros.*
 
-Las Asambleas deberán contar con la asistencia de cuando menos la mitad más uno de los miembros del Patronato y las resoluciones que se tomen deberán ser por mayoría de votos de los asistentes, teniendo el Secretario de Desarrollo social el voto de calidad, en caso de empate.
+*Las Asambleas deberán contar con la asistencia de cuando menos la mitad más uno de los miembros del Patronato y las resoluciones que se tomen deberán ser por mayoría de votos de los asistentes, teniendo el Secretario de Desarrollo social el voto de calidad, en caso de empate.*
 
 *REFORMA VIGENTE.- Adicionado por artículo único del Decreto No. 1666, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5224, de fecha 2014/10/08. Vigencia 2015/01/01.*
 
@@ -1624,9 +1626,9 @@ Los deportistas, integrantes del cuerpo técnico de los equipos o deportistas y 
 
 *REFORMA VIGENTE.- Reformado el segundo párrafo, por artículo primero del Decreto No. 327, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5394, de fecha 2016/05/04. Vigencia 2016/05/05. Antes decía: Corresponde a las autoridades en materia de seguridad pública, tránsito y protección civil, estatales y municipales en el ámbito de sus respectivas competencias, la obligación de asegurar la integridad de los asistentes y la prevención de la violencia; asimismo, garantizar un mejor control de la audiencia y facilitar la intervención en su caso, de los servicios médicos que serán obligatorios en espectáculos deportivos masivos.*
 
-CAPÍTULO \*CUARTO
+*CAPÍTULO CUARTO*
 
-DE LA PREVENCIÓN DE LA VIOLENCIA
+*DE LA PREVENCIÓN DE LA VIOLENCIA*
 
 *NOTAS:*
 
@@ -1890,15 +1892,15 @@ DECLARACIÓN DE INVALIDEZ: Mediante resolución del Pleno de la Suprema Corte de
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 327, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5394, de fecha 2016/05/04. Vigencia 2016/05/05. Antes decía: A los infractores de esta Ley, a su Reglamento y normatividad aplicable de acuerdo a su disciplina deportiva, conforme a la gravedad de la falta, la cual será calificada por las instancias competentes a que alude el artículo 129 del presente ordenamiento, se les impondrán, generalmente en prelación, las siguientes sanciones:*
 
-I. Apercibimiento por escrito;
+*I. Apercibimiento por escrito;*
 
-II. Amonestación por escrito;
+*II. Amonestación por escrito;*
 
-III. Reducción o cancelación de apoyos o estímulos económicos y suspensión temporal o definitiva en el uso de las instalaciones deportivas oficiales;
+*III. Reducción o cancelación de apoyos o estímulos económicos y suspensión temporal o definitiva en el uso de las instalaciones deportivas oficiales;*
 
-IV. Suspensión temporal del reconocimiento del carácter con el que hayan obtenido el Registro en el Sistema; y
+*IV. Suspensión temporal del reconocimiento del carácter con el que hayan obtenido el Registro en el Sistema; y*
 
-V. Cancelación del Registro en el Sistema.
+*V. Cancelación del Registro en el Sistema.*
 
 ###### ARTÍCULO 133.
 

@@ -73,9 +73,9 @@ XVII. Sistema: Sistema Estatal de Políticas con las juventudes y desde las juve
 
 *REFORMA VIGENTE.- Se adiciona una fracción XVI, recorriéndose en su orden la vigente XVI para ser XVII, por ARTÍCULO QUINTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 3. …*
 
-I. a la XV. …
+*I. a la XV. …*
 
-XVI. Sistema: Sistema Estatal de Políticas con las juventudes y desde las juventudes.
+*XVI. Sistema: Sistema Estatal de Políticas con las juventudes y desde las juventudes.*
 
 ###### Artículo 4.
 
@@ -157,19 +157,19 @@ También se entenderá como discriminación la xenofobia y el antisemitismo en c
 
 *REFORMA VIGENTE.- Se reforma el tercer párrafo de la fracción III, por ARTÍCULO QUINTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 6. …*
 
-I. a la II. …
+*I. a la II. …*
 
-III. …
+*III. …*
 
-…
+*…*
 
-Los Planes y Programas realizados por las diversas instancias de Gobierno deberán trabajar para que las condiciones económicas, culturales y sociales que generan inequidad, explotación y abuso de las personas adolescentes y jóvenes sean atendidas y solucionadas.
+*Los Planes y Programas realizados por las diversas instancias de Gobierno deberán trabajar para que las condiciones económicas, culturales y sociales que generan inequidad, explotación y abuso de las personas adolescentes y jóvenes sean atendidas y solucionadas.*
 
-…
+*…*
 
-…
+*…*
 
-IV. a la V. …
+*IV. a la V. …*
 
 *OBSERVACIÓN GENERAL.- En el ARTÍCULO QUINTO del Decreto No. 05 que se analiza, menciona que se reforma el tercer párrafo de la fracción I, sin embargo, del análisis de dicho Decreto, se observa que la reforma es al tercer párrafo de la fracción III.*
 
@@ -373,9 +373,9 @@ Las autoridades del sector salud en el Estado crearán Programas de Orientación
 
 *REFORMA VIGENTE.- Se reforman los párrafos sexto y noveno, por ARTÍCULO QUINTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía:*
 
-El Ejecutivo adoptará e implementará políticas con las juventudes y desde las juventudes, de información sobre sexualidad dentro y fuera de los planteles de educación formal, estos últimos siempre y cuando estén incorporados a un órgano del propio Gobierno del Estado, estableciendo Planes, campañas y Programas que aseguren la información, la divulgación científica y el pleno y responsable ejercicio de dicha información. Para ello el sector salud dará legitimidad, espacio y recursos para las personas adolescentes y jóvenes como parte activa de los programas de salud sexual.
+*El Ejecutivo adoptará e implementará políticas con las juventudes y desde las juventudes, de información sobre sexualidad dentro y fuera de los planteles de educación formal, estos últimos siempre y cuando estén incorporados a un órgano del propio Gobierno del Estado, estableciendo Planes, campañas y Programas que aseguren la información, la divulgación científica y el pleno y responsable ejercicio de dicha información. Para ello el sector salud dará legitimidad, espacio y recursos para las personas adolescentes y jóvenes como parte activa de los programas de salud sexual.*
 
-El Ejecutivo garantizará el acceso universal de las personas adolescentes y jóvenes a los servicios de promoción, prevención, detección oportuna y tratamiento temprano de VIH/ SIDA/ ITS; dado por la oferta institucional en educación sexual y en el conocimiento del estatus serológico.
+*El Ejecutivo garantizará el acceso universal de las personas adolescentes y jóvenes a los servicios de promoción, prevención, detección oportuna y tratamiento temprano de VIH/ SIDA/ ITS; dado por la oferta institucional en educación sexual y en el conocimiento del estatus serológico.*
 
 ###### Artículo 24.
 
@@ -401,9 +401,9 @@ La autoridad correspondiente, conforme al ámbito de sus respectivas competencia
 
 *REFORMA VIGENTE.- Se reforman los párrafos quinto y sexto, por ARTÍCULO QUINTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía:*
 
-A través de las dependencias de gobierno pertinentes el Poder Ejecutivo impulsará el reconocimiento y el apoyo de la identidad cultural y lingüística específica de las personas adolescentes y jóvenes con discapacidad, incluidas la Lengua de Señas Mexicana y la cultura de los sordos; para ello deberá partir de la capacitación de recursos humanos, el uso de materiales y tecnología con la finalidad de lograr su integración en las actividades culturales; fomentando la elaboración de materiales de lectura, inclusive en Sistema Braille u otros formatos accesibles.
+*A través de las dependencias de gobierno pertinentes el Poder Ejecutivo impulsará el reconocimiento y el apoyo de la identidad cultural y lingüística específica de las personas adolescentes y jóvenes con discapacidad, incluidas la Lengua de Señas Mexicana y la cultura de los sordos; para ello deberá partir de la capacitación de recursos humanos, el uso de materiales y tecnología con la finalidad de lograr su integración en las actividades culturales; fomentando la elaboración de materiales de lectura, inclusive en Sistema Braille u otros formatos accesibles.*
 
-La autoridad promoverá y garantizará, por todos los medios a su alcance, la promoción de las expresiones culturales de las personas adolescentes y jóvenes, y el intercambio cultural a nivel nacional e internacional; contemplará mecanismos para el acceso de las personas adolescentes y jóvenes a distintas manifestaciones culturales, además de un sistema promotor de iniciativas culturales juveniles, poniendo énfasis en rescatar elementos culturales de los sectores populares y de los pueblos indígenas asentados en el Estado.
+*La autoridad promoverá y garantizará, por todos los medios a su alcance, la promoción de las expresiones culturales de las personas adolescentes y jóvenes, y el intercambio cultural a nivel nacional e internacional; contemplará mecanismos para el acceso de las personas adolescentes y jóvenes a distintas manifestaciones culturales, además de un sistema promotor de iniciativas culturales juveniles, poniendo énfasis en rescatar elementos culturales de los sectores populares y de los pueblos indígenas asentados en el Estado.*
 
 ###### Artículo 26.
 
@@ -519,7 +519,7 @@ La Administración Pública Estatal promoverá a través de políticas públicas
 
 *REFORMA VIGENTE.- Se reforman los párrafos cuarto y quinto, por ARTÍCULO QUINTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Las dependencias correspondientes impulsarán los mecanismos para el acceso de todas las personas adolescentes y jóvenes con discapacidad, a la práctica deportiva, a la actividad física y al disfrute de espectáculos deportivos; así como un programa de promoción y apoyo para las iniciativas deportivas juveniles.*
 
-El Ejecutivo promoverá a través de políticas públicas, programas y acciones, aquellos mecanismos de acceso a los recursos de las instancias necesarias, para impulsar el deporte o actividades físicas y espacios adecuados para los mismos.
+*El Ejecutivo promoverá a través de políticas públicas, programas y acciones, aquellos mecanismos de acceso a los recursos de las instancias necesarias, para impulsar el deporte o actividades físicas y espacios adecuados para los mismos.*
 
 ###### Artículo 33.
 
@@ -595,21 +595,21 @@ VIII. Cualquier otra que le asigne la Ley.
 
 *REFORMA VIGENTE.- Se reforma el artículo 36, por ARTÍCULO QUINTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 36. Se establece el Sistema Estatal de Políticas con las juventudes y desde las juventudes como el mecanismo de planeación, coordinación, seguimiento y evaluación de las políticas con las juventudes y desde las juventudes, de la Administración Pública del Estado de Morelos.*
 
-Las funciones del Sistema son:
+*Las funciones del Sistema son:*
 
-I. Aprobar los Lineamientos Generales de Políticas con las juventudes y desde las juventudes, de la Administración Pública del Estado de Morelos;
+*I. Aprobar los Lineamientos Generales de Políticas con las juventudes y desde las juventudes, de la Administración Pública del Estado de Morelos;*
 
-II. Coadyuvar en la planeación de las Políticas, Programas, Proyectos, Acciones y Campañas con las juventudes y desde las juventudes, de la Administración Pública del Estado de Morelos;
+*II. Coadyuvar en la planeación de las Políticas, Programas, Proyectos, Acciones y Campañas con las juventudes y desde las juventudes, de la Administración Pública del Estado de Morelos;*
 
-III. Aprobar y dar seguimiento al Programa Estatal con las juventudes y desde las juventudes, para el período de Gobierno, mismo que deberá ser publicado en el Periódico Oficial del Estado;
+*III. Aprobar y dar seguimiento al Programa Estatal con las juventudes y desde las juventudes, para el período de Gobierno, mismo que deberá ser publicado en el Periódico Oficial del Estado;*
 
-IV. Establecer programas, proyectos, acciones y campañas transversales entre los miembros del Sistema para garantizar los Derechos de las personas adolescentes y jóvenes;
+*IV. Establecer programas, proyectos, acciones y campañas transversales entre los miembros del Sistema para garantizar los Derechos de las personas adolescentes y jóvenes;*
 
-V. Recibir de los titulares de las secretarías, organismos y dependencias de la Administración Pública del Estado un informe detallado, de carácter anual, de los Programas, Proyectos, Acciones y Campañas que entre su población objetivo se encuentren las personas adolescentes y jóvenes;
+*V. Recibir de los titulares de las secretarías, organismos y dependencias de la Administración Pública del Estado un informe detallado, de carácter anual, de los Programas, Proyectos, Acciones y Campañas que entre su población objetivo se encuentren las personas adolescentes y jóvenes;*
 
-VI. Recibir los reportes, informes y recomendaciones que presente el Instituto Morelense de las Personas Adolescentes y Jóvenes; y
+*VI. Recibir los reportes, informes y recomendaciones que presente el Instituto Morelense de las Personas Adolescentes y Jóvenes; y*
 
-VII. Cualquier otra que le asigne la Ley.
+*VII. Cualquier otra que le asigne la Ley.*
 
 *OBSERVACIÓN GENERAL.- En el ARTÍCULO QUINTO del Decreto No. 05, se prevé la reforma de las fracciones I a la VIII, sin embargo, del análisis del Decreto, se observa que dicha reforma se refiere a la fracción VII y no a la VIII, ya que no existe la fracción VIII. Sin que a la fecha exista fe de erratas al respecto.*
 
@@ -625,9 +625,9 @@ Las personas titulares de los Poderes Legislativo y Judicial, las personas titul
 
 *REFORMA VIGENTE.- Se reforma el artículo 37, por ARTÍCULO QUINTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 37. El Sistema Estatal de Políticas con las juventudes y desde las juventudes será presidido por el Gobernador del Estado y el Director General del Instituto será el Secretario del Sistema.*
 
-Los integrantes del Sistema serán las Secretarías, Organismos y Dependencias que señale la Ley Orgánica de la Administración Pública del Estado de Morelos, su participación será normada de acuerdo al Reglamento que se expida para la presente Ley.
+*Los integrantes del Sistema serán las Secretarías, Organismos y Dependencias que señale la Ley Orgánica de la Administración Pública del Estado de Morelos, su participación será normada de acuerdo al Reglamento que se expida para la presente Ley.*
 
-Los titulares de los Poderes Legislativo y Judicial, los titulares de los Órganos Autónomos del Estado, así como los integrantes del Concejo de las Juventudes del Estado de Morelos, la conferencia Municipal de Adolescencia y Juventud y de la Oficina podrán asistir a las sesiones del Sistema con carácter de invitados en caso que la temática de la agenda y las sesiones del Sistema así lo ameriten. El Secretario del Sistema hará la invitación correspondiente.
+*Los titulares de los Poderes Legislativo y Judicial, los titulares de los Órganos Autónomos del Estado, así como los integrantes del Concejo de las Juventudes del Estado de Morelos, la conferencia Municipal de Adolescencia y Juventud y de la Oficina podrán asistir a las sesiones del Sistema con carácter de invitados en caso que la temática de la agenda y las sesiones del Sistema así lo ameriten. El Secretario del Sistema hará la invitación correspondiente.*
 
 ###### Artículo 38.
 
@@ -655,15 +655,15 @@ V. Cualquier otra que la presente Ley y su reglamento le asigne.
 
 *REFORMA VIGENTE.- Se reforma el artículo 39, por ARTÍCULO QUINTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 39. El Secretario del Sistema Estatal de Políticas con las juventudes y desde las juventudes tendrá por funciones:*
 
-I. Proponer la agenda y las sesiones del Sistema al Gobernador del Estado para su aprobación;
+*I. Proponer la agenda y las sesiones del Sistema al Gobernador del Estado para su aprobación;*
 
-II. Citar a las sesiones ordinarias y extraordinarias del Sistema;
+*II. Citar a las sesiones ordinarias y extraordinarias del Sistema;*
 
-III. Presidir la sesión del Sistema en caso de ausencia del Gobernador del Estado;
+*III. Presidir la sesión del Sistema en caso de ausencia del Gobernador del Estado;*
 
-IV. Dar cuenta de los acuerdos tomados en el Sistema; y
+*IV. Dar cuenta de los acuerdos tomados en el Sistema; y*
 
-V. Cualquier otra que la presente Ley y su reglamento le asigne.
+*V. Cualquier otra que la presente Ley y su reglamento le asigne.*
 
 ###### Artículo 40.
 
@@ -721,7 +721,7 @@ El Proyecto del Programa Estatal con las juventudes y desde las juventudes será
 
 *REFORMA VIGENTE.- Se reforma el artículo 47, por ARTÍCULO QUINTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 47. El Instituto Morelense de las Personas Adolescentes y Jóvenes elaborará el Proyecto de Programa Estatal con las juventudes y desde las juventudes, el cual contendrá un diagnóstico de la situación de la adolescencia y las Juventudes en el Estado y el conjunto de los Ejes, Líneas Estratégicas y Acciones específicas a realizarse durante la administración del Gobierno del Estado como resultado de los Foros y dará a conocer los indicadores generales de medición de los objetivos del Programa.*
 
-El Proyecto del Programa Estatal con las juventudes y desde las juventudes será presentado, previa opinión favorable de la Oficina al Pleno del Sistema, los integrantes del Sistema podrán realizar observaciones y, en su caso, propondrán los cambios que consideren convenientes, el Gobernador del Estado definirá si las observaciones y propuestas son de aceptarse o rechazarse.
+*El Proyecto del Programa Estatal con las juventudes y desde las juventudes será presentado, previa opinión favorable de la Oficina al Pleno del Sistema, los integrantes del Sistema podrán realizar observaciones y, en su caso, propondrán los cambios que consideren convenientes, el Gobernador del Estado definirá si las observaciones y propuestas son de aceptarse o rechazarse.*
 
 #### CAPÍTULO VI · DEL INSTITUTO MORELENSE DE LAS PERSONAS ADOLESCENTES Y JÓVENES
 
@@ -735,7 +735,7 @@ Tendrá su domicilio en el Estado de Morelos.
 
 *REFORMA VIGENTE.- Se reforma el artículo 48, por ARTÍCULO QUINTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 48. Se crea el Instituto Morelense de las Personas Adolescentes y Jóvenes como órgano desconcentrado del Poder Ejecutivo con autonomía de gestión. Teniendo como finalidad la rectoría sobre las políticas de la Administración Pública del Estado dirigidas a las personas adolescentes y jóvenes, y el cumplimiento de las disposiciones de la presente Ley.*
 
-Tendrá su domicilio en la Ciudad de Cuernavaca, Morelos.
+*Tendrá su domicilio en la Ciudad de Cuernavaca, Morelos.*
 
 ###### Artículo 49.
 
@@ -821,19 +821,19 @@ El desempeño de las personas integrantes del Consejo Técnico será honorífico
 
 *REFORMA VIGENTE.- Se reforma el artículo 52, por ARTÍCULO QUINTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 52. El Consejo Técnico se integrará por:*
 
-a).- El Gobernador del Estado; quien será Presidente;
+*a).- El Gobernador del Estado; quien será Presidente;*
 
-b).- El Titular de la Secretaría de Desarrollo Social; Vocal;
+*b).- El Titular de la Secretaría de Desarrollo Social; Vocal;*
 
-c).- El Titular de la Secretaría de Hacienda, quien será Vocal;
+*c).- El Titular de la Secretaría de Hacienda, quien será Vocal;*
 
-d).- El Titular de la Secretaría de Administración, quien será Vocal; y
+*d).- El Titular de la Secretaría de Administración, quien será Vocal; y*
 
-e).- El Titular de la Secretaría de la Contraloría, quien será Vocal.
+*e).- El Titular de la Secretaría de la Contraloría, quien será Vocal.*
 
-El Director General del Instituto asistirá con el carácter de Secretario Técnico.
+*El Director General del Instituto asistirá con el carácter de Secretario Técnico.*
 
-El desempeño de los miembros del Consejo Técnico será honorífico. Los integrantes del Consejo podrán designar representantes que les sustituyan en sus ausencias, en ningún caso podrán nombrar representantes con cargo inferior al de Director General o su equivalente.
+*El desempeño de los miembros del Consejo Técnico será honorífico. Los integrantes del Consejo podrán designar representantes que les sustituyan en sus ausencias, en ningún caso podrán nombrar representantes con cargo inferior al de Director General o su equivalente.*
 
 ###### Artículo 53.
 
@@ -857,7 +857,7 @@ VII. Las demás que se establezcan en la presente Ley y los demás ordenamientos
 
 *REFORMA VIGENTE.- Se reforman las fracciones I y VI, por ARTÍCULO QUINTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: I. Aprobar y modificar, en su caso, el Reglamento Interior del Instituto a propuesta del Director y remitirlo al Ejecutivo para su publicación;*
 
-VI. Aprobar el informe anual de actividades que le presente el Director General; y
+*VI. Aprobar el informe anual de actividades que le presente el Director General; y*
 
 ###### Artículo 54.
 
@@ -869,7 +869,7 @@ El Consejo Técnico, sesionará válidamente con la asistencia de por lo menos l
 
 *REFORMA VIGENTE.- Se reforma el artículo 54, por ARTÍCULO QUINTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 54. El Consejo Técnico celebrará sesiones ordinarias por lo menos cuatro veces por año y las extraordinarias a que convoque su Presidente, el Secretario Técnico o la mayoría de los integrantes.*
 
-El Consejo Técnico, sesionará válidamente con la asistencia de por lo menos la mitad más uno de sus miembros.
+*El Consejo Técnico, sesionará válidamente con la asistencia de por lo menos la mitad más uno de sus miembros.*
 
 ###### Artículo 55.
 
@@ -889,7 +889,7 @@ V. Las demás que establezcan las disposiciones legales aplicables.
 
 *REFORMA VIGENTE.- Se reforma el párrafo primero, por ARTÍCULO QUINTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 55. Corresponde al Presidente del Consejo Técnico:*
 
-I. a la V. …
+*I. a la V. …*
 
 ###### Artículo 56.
 
@@ -913,25 +913,25 @@ En la designación de la persona titular de la Dirección General se deberá gar
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el artículo 57, por ARTÍCULO QUINTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo \*57. Para ser director general del instituto se requiere:*
+*REFORMA VIGENTE.- Se reforma el artículo 57, por ARTÍCULO QUINTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 57. Para ser director general del instituto se requiere:*
 
-I. Ser morelense en pleno ejercicio de sus derechos, de dieciocho a veintinueve años cumplidos, al momento de su designación, de conformidad con lo establecido en el artículo 3, fracción II de la ley;
+*I. Ser morelense en pleno ejercicio de sus derechos, de dieciocho a veintinueve años cumplidos, al momento de su designación, de conformidad con lo establecido en el artículo 3, fracción II de la ley;*
 
-II. Contar con los conocimientos y experiencia en Programas y políticas con las juventudes y desde las juventudes; y,
+*II. Contar con los conocimientos y experiencia en Programas y políticas con las juventudes y desde las juventudes; y,*
 
-III. Cumplir con los requerimientos que establece la normatividad aplicable a los servidores públicos.
+*III. Cumplir con los requerimientos que establece la normatividad aplicable a los servidores públicos.*
 
-En la designación de la persona titular de la Dirección General se deberá garantizar, bajo el principio de representación paritaria, la alternancia entre hombres y mujeres en la titularidad del Instituto, por lo que se asignará género distinto al de la persona que haya ostentado el cargo en el periodo anterior.
+*En la designación de la persona titular de la Dirección General se deberá garantizar, bajo el principio de representación paritaria, la alternancia entre hombres y mujeres en la titularidad del Instituto, por lo que se asignará género distinto al de la persona que haya ostentado el cargo en el periodo anterior.*
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 673, publicado en el Periódico Oficial “Tierra y Libertad” No. 6160, de fecha 2023/01/11. Vigencia. 2023/01/12. Antes decía: Para ser Director General del Instituto se requiere:*
 
-I. Ser Morelense en pleno ejercicio de sus derechos;
+*I. Ser Morelense en pleno ejercicio de sus derechos;*
 
-II. Contar con los conocimientos y experiencia en Programas y políticas con las juventudes y desde las juventudes;
+*II. Contar con los conocimientos y experiencia en Programas y políticas con las juventudes y desde las juventudes;*
 
-III. Cumplir son los requerimientos que establece la normatividad aplicable a los servidores públicos; y
+*III. Cumplir son los requerimientos que establece la normatividad aplicable a los servidores públicos; y*
 
-IV. Gozar de buena reputación y no haber sido condenado por delito intencional que amerite pena corpórea.
+*IV. Gozar de buena reputación y no haber sido condenado por delito intencional que amerite pena corpórea.*
 
 ###### Artículo 58.
 
@@ -959,15 +959,15 @@ IX. Las demás que establezcan las disposiciones legales aplicables.
 
 *REFORMA VIGENTE.- Se reforma el párrafo primero y las fracciones II y VI, por ARTÍCULO QUINTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 58. El Director General del Instituto tendrá las siguientes atribuciones:*
 
-I. …
+*I. …*
 
-II. Asistir con carácter de secretario a las sesiones que se celebre el Consejo Técnico con voz y voto, así como también ejecutar los acuerdos y disposiciones del Consejo Técnico;
+*II. Asistir con carácter de secretario a las sesiones que se celebre el Consejo Técnico con voz y voto, así como también ejecutar los acuerdos y disposiciones del Consejo Técnico;*
 
-III. a la V. …
+*III. a la V. …*
 
-VI. Nombrar y remover libremente a los servidores públicos de las Unidades Administrativas establecidas por el Reglamento Interior con apego a la normatividad aplicable;
+*VI. Nombrar y remover libremente a los servidores públicos de las Unidades Administrativas establecidas por el Reglamento Interior con apego a la normatividad aplicable;*
 
-VII. a la IX. …
+*VII. a la IX. …*
 
 *OBSERVACIÓN GENERAL.- En el ARTÍCULO QUINTO del Decreto No. 05, se prevé la reforma de las fracciones II y VI, sin embargo, del análisis del Decreto, se observa que también se reforma el párrafo primero.*
 
@@ -1021,11 +1021,11 @@ Las personas profesionales que se incorporen a la Oficina serán nombrados por t
 
 *REFORMA VIGENTE.- Se reforma el artículo 62, por ARTÍCULO QUINTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 62. La Oficina estará conformada por tres profesionales en materia de juventud o evaluación de políticas públicas con las juventudes y desde las juventudes.*
 
-El Director General del Instituto emitirá Convocatoria Pública para la selección por concurso de oposición de los profesionales señalados en este artículo, la cual deberá establecer los requisitos de elegibilidad que disponga el Reglamento de la presente Ley. El Director del Instituto presentará una terna, de entre quienes hayan acreditado el proceso de selección, para su designación por el Gobernador del Estado.
+*El Director General del Instituto emitirá Convocatoria Pública para la selección por concurso de oposición de los profesionales señalados en este artículo, la cual deberá establecer los requisitos de elegibilidad que disponga el Reglamento de la presente Ley. El Director del Instituto presentará una terna, de entre quienes hayan acreditado el proceso de selección, para su designación por el Gobernador del Estado.*
 
-Los profesionales de la Oficina sólo podrán ser removidos de sus funciones por el Gobernador del Estado cuando en el ejercicio de sus funciones transgredan en forma grave o reiterada las disposiciones contenidas en las Leyes.
+*Los profesionales de la Oficina sólo podrán ser removidos de sus funciones por el Gobernador del Estado cuando en el ejercicio de sus funciones transgredan en forma grave o reiterada las disposiciones contenidas en las Leyes.*
 
-Los profesionales que se incorporen a la Oficina serán nombrados por tiempo determinado para permitir su salida y el nombramiento de nuevos integrantes de manera escalonada. Un integrante será nombrado por un periodo de cuatro años, un miembro será nombrado por un período de cinco años y un miembro será nombrado por un período de seis años.
+*Los profesionales que se incorporen a la Oficina serán nombrados por tiempo determinado para permitir su salida y el nombramiento de nuevos integrantes de manera escalonada. Un integrante será nombrado por un periodo de cuatro años, un miembro será nombrado por un período de cinco años y un miembro será nombrado por un período de seis años.*
 
 ###### Artículo 63.
 
@@ -1107,109 +1107,109 @@ La integración del concejo y el Pleno en mención deberá de garantizar la pari
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el artículo 67, por ARTÍCULO QUINTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo \*67. El Concejo de las Juventudes del Estado de Morelos estará integrado de la siguiente manera con miembros con derecho a voz y voto:*
+*REFORMA VIGENTE.- Se reforma el artículo 67, por ARTÍCULO QUINTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 67. El Concejo de las Juventudes del Estado de Morelos estará integrado de la siguiente manera con miembros con derecho a voz y voto:*
 
-I. Una presidenta o un presidente que será el Director General del Instituto;
+*I. Una presidenta o un presidente que será el Director General del Instituto;*
 
-II. Una secretaria o secretario técnico, que será nombrado por el presidente del Concejo de las Juventudes del Estado de Morelos; y
+*II. Una secretaria o secretario técnico, que será nombrado por el presidente del Concejo de las Juventudes del Estado de Morelos; y*
 
-III. Las y los integrantes del Pleno que serán:
+*III. Las y los integrantes del Pleno que serán:*
 
-a) Un representante estudiantil;
+*a) Un representante estudiantil;*
 
-b) Un representante de la comunidad LGBTI;
+*b) Un representante de la comunidad LGBTI;*
 
-c) Un representante de las juventudes indígenas;
+*c) Un representante de las juventudes indígenas;*
 
-d) Un representante promovente de la cultura;
+*d) Un representante promovente de la cultura;*
 
-e) Dos representantes que promuevan los derechos de las mujeres;
+*e) Dos representantes que promuevan los derechos de las mujeres;*
 
-f) Un representante de jóvenes con discapacidad;
+*f) Un representante de jóvenes con discapacidad;*
 
-g) Un representante del deporte;
+*g) Un representante del deporte;*
 
-h) Un representante que promueva la salud integral de las personas adolescentes y jóvenes;
+*h) Un representante que promueva la salud integral de las personas adolescentes y jóvenes;*
 
-i) Un representante del ámbito científico, tecnológico o académico;
+*i) Un representante del ámbito científico, tecnológico o académico;*
 
-j) Un representante empresarial;
+*j) Un representante empresarial;*
 
-k) Un representante de seguridad pública;
+*k) Un representante de seguridad pública;*
 
-l) Un representante del sector campesino;
+*l) Un representante del sector campesino;*
 
-m) Un representante del sector ambientalista;
+*m) Un representante del sector ambientalista;*
 
-n) Dos representantes que promuevan los Derechos Humanos;
+*n) Dos representantes que promuevan los Derechos Humanos;*
 
-o) Un representante que promueva la participación ciudadana,
+*o) Un representante que promueva la participación ciudadana,*
 
-p) Un representante de asociaciones religiosas.
+*p) Un representante de asociaciones religiosas.*
 
-La integración del consejo deberá estar conformado por lo menos de tres adolescentes, con el objetico de dar voz al interior de la toma de decisiones del Consejo de las Juventudes del Estado de Morelos.
+*La integración del consejo deberá estar conformado por lo menos de tres adolescentes, con el objetico de dar voz al interior de la toma de decisiones del Consejo de las Juventudes del Estado de Morelos.*
 
-La directora o director general del instituto emitirá convocatoria pública para la selección de los integrantes señalados en la fracción III de este artículo, en la cual deberán establecerse los requisitos de elegibilidad, atendiendo a criterios de representatividad y desempeño.
+*La directora o director general del instituto emitirá convocatoria pública para la selección de los integrantes señalados en la fracción III de este artículo, en la cual deberán establecerse los requisitos de elegibilidad, atendiendo a criterios de representatividad y desempeño.*
 
-Las y los postulantes de cada categoría que hayan cumplido con los requisitos serán convocados por el Instituto y deberán elegir por consenso a quien ocupará cada uno de los asientos del Concejo, en caso de no haber llegado al consenso en el periodo que señale la convocatoria el director general del instituto someterá a consideración del gobernador del estado una terna para ocupar el espacio de representación en cuestión. Una vez resueltos la totalidad de los asientos del concejo, el director general del instituto enviará al gobernador del estado la relación de integrantes del concejo para ser ratificada y publicada en el Periódico Oficial.
+*Las y los postulantes de cada categoría que hayan cumplido con los requisitos serán convocados por el Instituto y deberán elegir por consenso a quien ocupará cada uno de los asientos del Concejo, en caso de no haber llegado al consenso en el periodo que señale la convocatoria el director general del instituto someterá a consideración del gobernador del estado una terna para ocupar el espacio de representación en cuestión. Una vez resueltos la totalidad de los asientos del concejo, el director general del instituto enviará al gobernador del estado la relación de integrantes del concejo para ser ratificada y publicada en el Periódico Oficial.*
 
-Las y los miembros del concejo serán designados en carácter honorífico y no recibirán remuneración alguna. Su período será de tres años sin posibilidad de reelección.
+*Las y los miembros del concejo serán designados en carácter honorífico y no recibirán remuneración alguna. Su período será de tres años sin posibilidad de reelección.*
 
-Quienes hayan participado en el proceso de selección y no resultaran integrantes del concejo podrán formar mesas de trabajo temáticas que servirán de apoyo a quienes ocupen los asientos del Concejo.
+*Quienes hayan participado en el proceso de selección y no resultaran integrantes del concejo podrán formar mesas de trabajo temáticas que servirán de apoyo a quienes ocupen los asientos del Concejo.*
 
-La presidenta o presidente del concejo podrá invitar sin derecho a voto a representantes de organizaciones juveniles o jóvenes destacados para opinar sobre asuntos que puedan interesar al concejo.
+*La presidenta o presidente del concejo podrá invitar sin derecho a voto a representantes de organizaciones juveniles o jóvenes destacados para opinar sobre asuntos que puedan interesar al concejo.*
 
-La integración del concejo y el Pleno en mención deberá de garantizar la paridad de género, esto con el objetivo de que mujeres y hombres tengan las mismas oportunidades de representar a los adolescentes y jóvenes del estado.
+*La integración del concejo y el Pleno en mención deberá de garantizar la paridad de género, esto con el objetivo de que mujeres y hombres tengan las mismas oportunidades de representar a los adolescentes y jóvenes del estado.*
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto por el que ese aprueban observaciones realizadas por el Ejecutivo del Estado, al decreto Número Novecientos Cincuenta y Seis por el cual se adiciona un párrafo al artículo 67 de la Ley de las Personas Adolescentes y Jóvenes en el Estado de Morelos y al Decreto Número Novecientos Cincuenta y Siete por el que se reforman y adicionan diversas disposiciones de la Ley de las Personas Adolescentes y Jóvenes en el Estado de Morelos, publicado en el Periódico Oficial “Tierra y Libertad” No 5954 Segunda Sección de fecha, 2021/06/16. Vigencia: 2021/06/17. Antes decía: El Concejo de las Juventudes del Estado de Morelos estará integrado de la siguiente manera con miembros con derecho a voz y voto:*
 
-I. Un Presidente que será el Director General del Instituto;
+*I. Un Presidente que será el Director General del Instituto;*
 
-II. Un Secretario Técnico, que será nombrado por el Presidente del Concejo de las Juventudes del Estado de Morelos; y
+*II. Un Secretario Técnico, que será nombrado por el Presidente del Concejo de las Juventudes del Estado de Morelos; y*
 
-III. Los integrantes del pleno que serán:
+*III. Los integrantes del pleno que serán:*
 
-a) Un integrante de alguna organización estudiantil;
+*a) Un integrante de alguna organización estudiantil;*
 
-b) Un integrante de algún colectivo LGBTI;
+*b) Un integrante de algún colectivo LGBTI;*
 
-c) Un integrante de alguna organización indígena;
+*c) Un integrante de alguna organización indígena;*
 
-d) Un integrante de alguna organización de carácter cultural o artístico;
+*d) Un integrante de alguna organización de carácter cultural o artístico;*
 
-e) Un integrante de alguna colectivo que promueva los derechos de las mujeres;
+*e) Un integrante de alguna colectivo que promueva los derechos de las mujeres;*
 
-f) Un integrante de alguna organización de jóvenes con discapacidad;
+*f) Un integrante de alguna organización de jóvenes con discapacidad;*
 
-g) Un integrante de alguna organización de jóvenes deportistas;
+*g) Un integrante de alguna organización de jóvenes deportistas;*
 
-h) Dos integrantes de organizaciones que promuevan la salud integral de las personas adolescentes y jóvenes;
+*h) Dos integrantes de organizaciones que promuevan la salud integral de las personas adolescentes y jóvenes;*
 
-i) Un integrante de alguna organización del ámbito de la ciencia, la tecnología o la academia;
+*i) Un integrante de alguna organización del ámbito de la ciencia, la tecnología o la academia;*
 
-j) Un integrante de alguna organización empresarial;
+*j) Un integrante de alguna organización empresarial;*
 
-k) Un integrante de alguna organización sindical;
+*k) Un integrante de alguna organización sindical;*
 
-l) Un integrante de alguna organización campesina;
+*l) Un integrante de alguna organización campesina;*
 
-m) Un integrante de alguna organización ambientalista;
+*m) Un integrante de alguna organización ambientalista;*
 
-n) Dos integrantes de alguna organización en el ámbito de los Derechos Humanos;
+*n) Dos integrantes de alguna organización en el ámbito de los Derechos Humanos;*
 
-o) Dos integrantes de alguna organización de adolescentes o jóvenes en el ámbito de la participación ciudadana; y
+*o) Dos integrantes de alguna organización de adolescentes o jóvenes en el ámbito de la participación ciudadana; y*
 
-p) Dos integrantes de asociaciones religiosas.
+*p) Dos integrantes de asociaciones religiosas.*
 
-El Director General del Instituto emitirá Convocatoria Pública para la selección de los integrantes señalados en la fracción III de este artículo, en la cual deberán establecerse los requisitos de elegibilidad, atendiendo a criterios de representatividad y desempeño.
+*El Director General del Instituto emitirá Convocatoria Pública para la selección de los integrantes señalados en la fracción III de este artículo, en la cual deberán establecerse los requisitos de elegibilidad, atendiendo a criterios de representatividad y desempeño.*
 
-Los postulantes de cada categoría que hayan cumplido con los requisitos serán convocados por el Instituto y deberán elegir por consenso a quien ocupará cada uno de los asientos del Concejo, en caso de no haber llegado al consenso en el periodo que señale la convocatoria el Director General del Instituto someterá a consideración del Gobernador del Estado una terna para ocupar el espacio de representación en cuestión. Una vez resueltos la totalidad de los asientos del Concejo, el Director General del Instituto enviará al Gobernador del Estado la relación de integrantes del Concejo para ser ratificada y publicada en el Periódico Oficial.
+*Los postulantes de cada categoría que hayan cumplido con los requisitos serán convocados por el Instituto y deberán elegir por consenso a quien ocupará cada uno de los asientos del Concejo, en caso de no haber llegado al consenso en el periodo que señale la convocatoria el Director General del Instituto someterá a consideración del Gobernador del Estado una terna para ocupar el espacio de representación en cuestión. Una vez resueltos la totalidad de los asientos del Concejo, el Director General del Instituto enviará al Gobernador del Estado la relación de integrantes del Concejo para ser ratificada y publicada en el Periódico Oficial.*
 
-Los miembros del Concejo serán designados en carácter honorífico y no recibirán remuneración alguna. Su período será de tres años sin posibilidad de reelección.
+*Los miembros del Concejo serán designados en carácter honorífico y no recibirán remuneración alguna. Su período será de tres años sin posibilidad de reelección.*
 
-Quienes hayan participado en el proceso de selección y no resultaran integrantes del Concejo podrán formar mesas de trabajo temáticas que servirán de apoyo a quienes ocupen los asientos del Concejo.
+*Quienes hayan participado en el proceso de selección y no resultaran integrantes del Concejo podrán formar mesas de trabajo temáticas que servirán de apoyo a quienes ocupen los asientos del Concejo.*
 
-El Presidente del Concejo podrá invitar sin derecho a voto a representantes de organizaciones juveniles o jóvenes destacados para opinar sobre asuntos que puedan interesar al Concejo.
+*El Presidente del Concejo podrá invitar sin derecho a voto a representantes de organizaciones juveniles o jóvenes destacados para opinar sobre asuntos que puedan interesar al Concejo.*
 
 ###### Artículo 68.
 
@@ -1283,17 +1283,17 @@ f).- Una persona representante del Concejo de las Juventudes del Estado de Morel
 
 *REFORMA VIGENTE.- Se reforma el artículo 75, por ARTÍCULO QUINTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 75. Los proyectos serán seleccionados por un Comité Técnico integrado de la siguiente manera:*
 
-a).- El Titular de la Secretaría de Hacienda o en su representación el titular de la Subsecretaría de Planeación; que será Presidente;
+*a).- El Titular de la Secretaría de Hacienda o en su representación el titular de la Subsecretaría de Planeación; que será Presidente;*
 
-b).- El Titular de la Dirección General del Instituto, quien fungirá como Secretario Técnico y sólo tendrá voz;
+*b).- El Titular de la Dirección General del Instituto, quien fungirá como Secretario Técnico y sólo tendrá voz;*
 
-c).- Un representante de la conferencia Municipal de Adolescencia y Juventud;
+*c).- Un representante de la conferencia Municipal de Adolescencia y Juventud;*
 
-d).- Un representante de los integrantes del Sistema;
+*d).- Un representante de los integrantes del Sistema;*
 
-e).- Los integrantes de la Oficina; y
+*e).- Los integrantes de la Oficina; y*
 
-f).- Un representante del Concejo de las Juventudes del Estado de Morelos.
+*f).- Un representante del Concejo de las Juventudes del Estado de Morelos.*
 
 ###### Artículo 76.
 
@@ -1345,19 +1345,19 @@ Cada distinción será premiada mediante recompensa económica, de acuerdo con l
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforman los párrafos primero y segundo, por ARTÍCULO QUINTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo \*79. El Premio Estatal de la Juventud será otorgado anualmente por el Poder Ejecutivo, por conducto del Instituto Morelense de las Personas Adolescentes y Jóvenes en las siguientes distinciones:*
+*REFORMA VIGENTE.- Se reforman los párrafos primero y segundo, por ARTÍCULO QUINTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 79. El Premio Estatal de la Juventud será otorgado anualmente por el Poder Ejecutivo, por conducto del Instituto Morelense de las Personas Adolescentes y Jóvenes en las siguientes distinciones:*
 
-a).- a la n).- …
+*a).- a la n).- …*
 
-Cada distinción será premiada mediante recompensa económica, de acuerdo con la capacidad presupuestal, diploma firmado por el Gobernador del Estado y será otorgado en ceremonia oficial el día 12 de agosto de cada año.
+*Cada distinción será premiada mediante recompensa económica, de acuerdo con la capacidad presupuestal, diploma firmado por el Gobernador del Estado y será otorgado en ceremonia oficial el día 12 de agosto de cada año.*
 
 *REFORMA VIGENTE: Se Reforman los incisos l) y m) y se Adiciona el inciso n) del Artículo 79 del presente ordenamiento, por ARTÍCULO ÚNICO y ARTÍCULO 2 del Decreto No. 1254, publicado en el Periódico Oficial “Tierra y Libertad” No. 6235, de fecha 2023/09/27. Vigencia. 2023/09/28. Antes decía: Artículo 79.- …*
 
-a).- a la k).- …
+*a).- a la k).- …*
 
-l).- Participación en el deporte y promoción de la activación física; y
+*l).- Participación en el deporte y promoción de la activación física; y*
 
-m).- Promoción de la equidad de género.
+*m).- Promoción de la equidad de género.*
 
 ###### Artículo 80.
 
@@ -1571,15 +1571,15 @@ V. El Tribunal Superior de Justicia.- Para conocer del juicio político como jur
 
 *REFORMA VIGENTE.- Se reforma el artículo 90, por ARTÍCULO QUINTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 90. Son autoridades sancionadoras en los términos que establece la presente Ley y en el ámbito de su competencia:*
 
-I. La Auditoría Superior de Fiscalización.- Para conocer de las quejas o denuncias en contra de los servidores públicos del Poder Legislativo del Gobierno del Estado y de los titulares de los órganos autónomos constitucionales;
+*I. La Auditoría Superior de Fiscalización.- Para conocer de las quejas o denuncias en contra de los servidores públicos del Poder Legislativo del Gobierno del Estado y de los titulares de los órganos autónomos constitucionales;*
 
-II. La Secretaría de la Contraloría.- Para conocer de las quejas o denuncias en contra de los servidores públicos del Poder Ejecutivo del Gobierno del Estado de Morelos y de las Entidades Paraestatales, así como de aquellos que ejerzan recursos federales y estatales a través de Convenios;
+*II. La Secretaría de la Contraloría.- Para conocer de las quejas o denuncias en contra de los servidores públicos del Poder Ejecutivo del Gobierno del Estado de Morelos y de las Entidades Paraestatales, así como de aquellos que ejerzan recursos federales y estatales a través de Convenios;*
 
-III. El Consejo de la Judicatura.- Para conocer de las quejas o denuncias en contra de los Servidores Públicos del Poder Judicial del Gobierno del Estado;
+*III. El Consejo de la Judicatura.- Para conocer de las quejas o denuncias en contra de los Servidores Públicos del Poder Judicial del Gobierno del Estado;*
 
-IV. Las Contralorías Municipales.- Para conocer quejas o denuncias en contra de los servidores públicos de los Ayuntamientos; y
+*IV. Las Contralorías Municipales.- Para conocer quejas o denuncias en contra de los servidores públicos de los Ayuntamientos; y*
 
-V. El Tribunal Superior de Justicia.- Para conocer del juicio político como jurado de sentencia.
+*V. El Tribunal Superior de Justicia.- Para conocer del juicio político como jurado de sentencia.*
 
 ###### Artículo 91.
 
@@ -1713,7 +1713,7 @@ SEXTA. Para el cumplimiento de la presente Ley, la Persona Titular del Poder Eje
 
 SÉPTIMA. Las atribuciones conferidas en otros ordenamientos jurídicos o instrumentos que se refieran a la Secretaría de Obras Públicas, Secretaría de Turismo y Cultura, a la Secretaría de Desarrollo Social y a la Comisión Estatal de Seguridad Pública, se entenderán asignadas y referidas a la Secretaría de Infraestructura, a la Secretaría de Turismo, a la Secretaría de Cultura, a la Secretaría de Bienestar y a la Secretaría de Seguridad y Protección Ciudadana, respectivamente; lo que implica también la asignación correspondiente de todos los recursos humanos, materiales, organizacionales, financieros y presupuestarios, en términos de la normativa aplicable.
 
-OCTAVA. Las funciones, facultades, derechos y obligaciones establecidos a cargo de la Secretaría de Obras Públicas, de la Secretaría de Desarrollo Social, de la Secretaría de Movilidad y Transporte, y a la Comisión Estatal de Seguridad Pública en cualquier ordenamiento legal, así como en contratos, convenios o acuerdos celebrados con Secretarías, Dependencias o Entidades de la Administración Pública Estatal, Federal y de los Municipios, o con cualquier persona física o moral, continuarán a cargo de la Secretaría de Infraestructura, de la Secretaría de Bienestar, de la Secretaría de Gobierno y de la Secretaría de Seguridad y Protección Ciudadana, respectivamente, por virtud de las facultades y atribuciones conferidas a éstas mediante el presente Decreto.
+OCTAVA. Las funciones, facultades, derechos y obligaciones establecidos a cargo de la Secretaría de Obras Públicas, de la Secretaría de Desarrollo Social, de la Secretaría de Movilidad y Transporte, y a la Comisión Estatal de Seguridad Pública en cualquier ordenamiento legal, así como en contratos, convenios o acuerdos celebrados con Secretarías, Dependencias o Entidades de la Administración Pública Estatal, Federal y de los Municipios, o con cualquier persona física o moral, continuarán a cargo de la Secretaría de Infraestructura, de la Secretaría de Bienestar, de la Secretaría de Gobierno y de la Secretaría de Seguridad y Protección Ciudadana, respectivamente, por virtud de las facultades y atribuciones conferidas a éstas mediante el presente Decreto.
 
 NOVENA. Cuando alguna atribución de las Secretarías o Dependencias establecidas en la Ley Orgánica de la Administración Pública del Estado Libre y Soberano de Morelos que se abroga pase a otra dependencia, se transferirán también los recursos humanos, materiales, organizacionales, informáticos, financieros, presupuestales autorizados en el Presupuesto Anual de Egresos del Estado y demás que resulten necesarios por virtud del presente Decreto; lo cual será coordinado y supervisado por las Secretarías de Hacienda, de Administración y de la Contraloría, así como de la Jefatura de la Oficina de la Gubernatura del Estado, en el ámbito de sus atribuciones, contando para ello con un plazo no mayor a 60 días hábiles, contados a partir de la entrada en vigor del presente Decreto.
 

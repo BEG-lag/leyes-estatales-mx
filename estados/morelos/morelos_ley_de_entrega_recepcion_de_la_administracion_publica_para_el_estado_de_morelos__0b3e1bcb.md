@@ -53,7 +53,7 @@ Corresponderá a los titulares de las dependencias, ayuntamientos y entidades, d
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 2342, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo 3.- Las disposiciones de este ordenamiento serán aplicables a los servidores públicos desde los titulares de los Poderes Ejecutivo, Legislativo Judicial, de los ayuntamientos, de las entidades paraestatales y paramunicipales, hasta el nivel jerárquico correspondiente a jefe de departamento o sus equivalentes, y a los demás servidores públicos que por la naturaleza e importancia de sus funciones deban realizar el acto de entrega-recepción.*
 
-…
+*…*
 
 ###### Artículo 4.
 
@@ -73,19 +73,19 @@ La omisión en el cumplimiento de las obligaciones hará procedente la aplicaci�
 
 *REFORMA VIGENTE.- Se reforma el último párrafo por ARTÍCULO ÚNICO del Decreto No. 2342, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo 4.- …*
 
-I. a la III. …
+*I. a la III. …*
 
-…
+*…*
 
-La omisión en el cumplimiento de las obligaciones, hará procedente la aplicación de lo previsto en la Ley de Responsabilidades Administrativas para el Estado de Morelos.
+*La omisión en el cumplimiento de las obligaciones, hará procedente la aplicación de lo previsto en la Ley de Responsabilidades Administrativas para el Estado de Morelos.*
 
 *REFORMA VIGENTE.- Se reforma el último párrafo por ARTÍCULO ÚNICO del Decreto No. 1096, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo 4.- …*
 
-I. a la III. …
+*I. a la III. …*
 
-…
+*…*
 
-La omisión en el cumplimiento de las obligaciones, hará procedente la aplicación de lo previsto en la Ley Estatal de Responsabilidades de los Servidores Públicos.
+*La omisión en el cumplimiento de las obligaciones, hará procedente la aplicación de lo previsto en la Ley Estatal de Responsabilidades de los Servidores Públicos.*
 
 ###### Artículo 5.
 
@@ -119,13 +119,13 @@ En caso de urgencia para la ley entrega-recepción, a criterio del superior jer�
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el párrafo inicial por ARTÍCULO ÚNICO del Decreto No. 2342, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo \*7.- Todo servidor público que se encuentre sujeto a la presente ley deberá llevar a cabo el proceso de entrega recepción correspondiente, en un plazo no mayor a quince días hábiles, contados a partir de la fecha en que se presente la renuncia, se notifique la baja o se lleve a cabo el cambio de cargo o cualquier otra causal que separe al servidor público de sus funciones; para cuyo efecto, el superior jerárquico entrante o la persona que deba recibir el cargo, y en caso de incumplimiento a este precepto, se deslindarán las responsabilidades, imponiéndosele, en su caso, las sanciones correspondientes en los términos de la Ley de Responsabilidades Administrativas para el Estado de Morelos y de más ordenamientos aplicables.*
+*REFORMA VIGENTE.- Se reforma el párrafo inicial por ARTÍCULO ÚNICO del Decreto No. 2342, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo 7.- Todo servidor público que se encuentre sujeto a la presente ley deberá llevar a cabo el proceso de entrega recepción correspondiente, en un plazo no mayor a quince días hábiles, contados a partir de la fecha en que se presente la renuncia, se notifique la baja o se lleve a cabo el cambio de cargo o cualquier otra causal que separe al servidor público de sus funciones; para cuyo efecto, el superior jerárquico entrante o la persona que deba recibir el cargo, y en caso de incumplimiento a este precepto, se deslindarán las responsabilidades, imponiéndosele, en su caso, las sanciones correspondientes en los términos de la Ley de Responsabilidades Administrativas para el Estado de Morelos y de más ordenamientos aplicables.*
 
-…
+*…*
 
 *REFORMA VIGENTE.- Se reforma el párrafo inicial por ARTÍCULO ÚNICO del Decreto No. 1096, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo 7.- Todo servidor público que se encuentre sujeto a la presente ley deberá llevar a cabo el proceso de entrega recepción correspondiente, en un plazo no mayor a quince días hábiles, contados a partir de la fecha en que se presente la renuncia, se notifique la baja o se lleve a cabo el cambio de cargo o cualquier otra causal que separe al servidor público de sus funciones; para cuyo efecto, el superior jerárquico entrante o la persona que deba recibir el cargo, y en caso de incumplimiento a este precepto, se deslindarán las responsabilidades, imponiéndosele, en su caso, las sanciones correspondientes en los términos de la ley estatal de responsabilidades de los servidores públicos y de más ordenamientos aplicables.*
 
-…
+*…*
 
 ###### Artículo 8.
 
@@ -143,13 +143,13 @@ Para el caso de que el servidor público entrante o la autoridad correspondiente
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado el párrafo final por ARTÍCULO ÚNICO del Decreto No. 2342, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo \*9.- …*
+*REFORMA VIGENTE.- Reformado el párrafo final por ARTÍCULO ÚNICO del Decreto No. 2342, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo 9.- …*
 
-Para el caso de que el servidor público entrante o la autoridad correspondiente no procedieran de conformidad con el párrafo anterior, incurrirán en responsabilidad en los términos de la Ley de Responsabilidades Administrativas para el Estado de Morelos.
+*Para el caso de que el servidor público entrante o la autoridad correspondiente no procedieran de conformidad con el párrafo anterior, incurrirán en responsabilidad en los términos de la Ley de Responsabilidades Administrativas para el Estado de Morelos.*
 
-*REFORMA VIGENTE.- Se reforma el párrafo segundo por ARTÍCULO ÚNICO del Decreto No. 1096, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo \*9.- …*
+*REFORMA VIGENTE.- Se reforma el párrafo segundo por ARTÍCULO ÚNICO del Decreto No. 1096, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo 9.- …*
 
-Para el caso de que el servidor público entrante o la autoridad correspondiente no procedieran de conformidad con el párrafo anterior, incurrirán en responsabilidad en los términos de la Ley Estatal de Responsabilidades de los Servidores Públicos.
+*Para el caso de que el servidor público entrante o la autoridad correspondiente no procedieran de conformidad con el párrafo anterior, incurrirán en responsabilidad en los términos de la Ley Estatal de Responsabilidades de los Servidores Públicos.*
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 673, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5404, de fecha 2016/06/15. Vigencia 2016/06/16. Antes decía: En el caso de que el servidor público entrante encuentre irregularidades en los documentos y recursos recibidos, y dicha información esté inmersa en la información recibida, dentro del término de treinta días hábiles, contados a partir de la fecha de entrega-recepción del despacho, deberá hacerlas del conocimiento del órgano interno de control correspondiente, para que en un plazo de quince días hábiles sean aclaradas por el servidor público saliente o, en su caso, para que se proceda de conformidad al régimen de responsabilidades de los servidores públicos y demás ordenamientos aplicables.*
 
@@ -227,29 +227,29 @@ Los servidores públicos involucrados en la ejecución de los trabajos de la Ent
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el inciso d), de la fracción I y el inciso c), del apartado A, de la fracción II, por ARTÍCULO ÚNICO del Decreto No. 2342, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo \*11.- …*
+*REFORMA VIGENTE.- Se reforma el inciso d), de la fracción I y el inciso c), del apartado A, de la fracción II, por ARTÍCULO ÚNICO del Decreto No. 2342, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo 11.- …*
 
-I.- …
+*I.- …*
 
-a).- a la c).- …
+*a).- a la c).- …*
 
-d).- Un representante de la Secretaría de Gestión e Innovación Gubernamental.
+*d).- Un representante de la Secretaría de Gestión e Innovación Gubernamental.*
 
-II.- …
+*II.- …*
 
-A. …
+*A. …*
 
-a).- y b).- …
+*a).- y b).- …*
 
-c).- El titular del área que conforme a sus respectivas leyes orgánicas o reglamentos internos corresponda llevar el inventario de los bienes y recursos asignados; y,
+*c).- El titular del área que conforme a sus respectivas leyes orgánicas o reglamentos internos corresponda llevar el inventario de los bienes y recursos asignados; y,*
 
-d).-
+*d).-*
 
-B. …
+*B. …*
 
-a) a la c) …
+*a) a la c) …*
 
-III. y IV. …
+*III. y IV. …*
 
 *REFORMA VIGENTE.- Se Adiciona el inciso c) del apartado B de la fracción II del presente Artículo, por ARTÍCULO ÚNICO del Decreto No. 1,252, publicado en el Periódico Oficial “Tierra y Libertad” No. 6245, de fecha 2023/10/25. Vigencia: 2023/10/26.*
 
@@ -539,7 +539,7 @@ La intervención en el acto de entrega recepción que la Ley establezca de las p
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 2342, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo \*19.- La intervención de los representantes de la Entidad Superior de Auditoría y Fiscalización que la Ley establezca, la Secretaría de la Contraloría, el Consejo de la Judicatura del Poder Judicial y los demás órganos internos de control, según corresponda a su competencia, se dará directamente en los casos en que exista controversia en cuanto a la interpretación y cumplimiento de la presente Ley.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 2342, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo 19.- La intervención de los representantes de la Entidad Superior de Auditoría y Fiscalización que la Ley establezca, la Secretaría de la Contraloría, el Consejo de la Judicatura del Poder Judicial y los demás órganos internos de control, según corresponda a su competencia, se dará directamente en los casos en que exista controversia en cuanto a la interpretación y cumplimiento de la presente Ley.*
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 2186, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5289, de fecha 2015/05/27. Vigencia: 2015/05/28. Antes decía: La intervención de los representantes de la Auditoría Superior de Fiscalización que la Ley establezca, la Secretaría de la Contraloría, el Consejo de la Judicatura del Poder Judicial y los demás órganos internos de control, según corresponda a su competencia, se dará directamente en los casos en que exista controversia en cuanto a la interpretación y cumplimiento de la presente Ley.*
 
@@ -567,9 +567,9 @@ El Órgano de Administración Judicial del Poder Judicial del Estado de Morelos,
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 2342, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo 22.- …*
 
-La Secretaría de Gestión e Innovación Gubernamental, en el ámbito del Poder Ejecutivo, fungirá como autoridad certificadora en materia de firma electrónica.
+*La Secretaría de Gestión e Innovación Gubernamental, en el ámbito del Poder Ejecutivo, fungirá como autoridad certificadora en materia de firma electrónica.*
 
-El Consejo de la Judicatura, así como los órganos internos de control del Poder Legislativo, organismos públicos autónomos y de los ayuntamientos de los municipios del Estado, que utilicen el esquema de producción de firma electrónica para el manejo de la información, podrán fungir también con el carácter de autoridades certificadoras o, en su caso, convenir la utilización de la infraestructura del Poder Ejecutivo del Estado a cargo de la Secretaría de Gestión e Innovación Gubernamental.
+*El Consejo de la Judicatura, así como los órganos internos de control del Poder Legislativo, organismos públicos autónomos y de los ayuntamientos de los municipios del Estado, que utilicen el esquema de producción de firma electrónica para el manejo de la información, podrán fungir también con el carácter de autoridades certificadoras o, en su caso, convenir la utilización de la infraestructura del Poder Ejecutivo del Estado a cargo de la Secretaría de Gestión e Innovación Gubernamental.*
 
 ###### Artículo 23.
 
@@ -583,13 +583,13 @@ En caso de los servidores públicos entrantes de los municipios y entidades para
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 2342, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo \*24.- Durante los siguientes cuarenta y cinco días hábiles contados a partir del acto de entrega el funcionario que reciba podrá requerir al funcionario que entregó, la información o aclaraciones adicionales que considere necesarias, tal solicitud deberá hacérsele por escrito y notificada en el domicilio que haya designado en el acta de Entregarecepción el servidor público saliente, el requerido deberá comparecer personalmente o por escrito dentro de los tres días hábiles siguientes a la recepción de la notificación a manifestar lo que corresponda, en caso de no comparecer o no informar por escrito dentro del término concedido, el servidor público entrante deberá notificar tal omisión al órgano de control interno para que proceda de conformidad con la Ley de Responsabilidades Administrativas para el Estado de Morelos.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 2342, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo 24.- Durante los siguientes cuarenta y cinco días hábiles contados a partir del acto de entrega el funcionario que reciba podrá requerir al funcionario que entregó, la información o aclaraciones adicionales que considere necesarias, tal solicitud deberá hacérsele por escrito y notificada en el domicilio que haya designado en el acta de Entregarecepción el servidor público saliente, el requerido deberá comparecer personalmente o por escrito dentro de los tres días hábiles siguientes a la recepción de la notificación a manifestar lo que corresponda, en caso de no comparecer o no informar por escrito dentro del término concedido, el servidor público entrante deberá notificar tal omisión al órgano de control interno para que proceda de conformidad con la Ley de Responsabilidades Administrativas para el Estado de Morelos.*
 
-…
+*…*
 
-*REFORMA VIGENTE.- Reformado el párrafo inicial por ARTÍCULO ÚNICO del Decreto No. 1096, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo \*24.- Durante los siguientes cuarenta y cinco días hábiles contados a partir del acto de entrega el funcionario que reciba podrá requerir al funcionario que entregó, la información o aclaraciones adicionales que considere necesarias, tal solicitud deberá hacérsele por escrito y notificada en el domicilio que haya designado en el acta de Entrega-recepción el servidor público saliente, el requerido deberá comparecer personalmente o por escrito dentro de los tres días hábiles siguientes a la recepción de la notificación a manifestar lo que corresponda, en caso de no comparecer o no informar por escrito dentro del término concedido, el servidor público entrante deberá notificar tal omisión al órgano de control interno para que proceda de conformidad con la Ley Estatal de Responsabilidades de los Servidores Públicos del Estado.*
+*REFORMA VIGENTE.- Reformado el párrafo inicial por ARTÍCULO ÚNICO del Decreto No. 1096, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo 24.- Durante los siguientes cuarenta y cinco días hábiles contados a partir del acto de entrega el funcionario que reciba podrá requerir al funcionario que entregó, la información o aclaraciones adicionales que considere necesarias, tal solicitud deberá hacérsele por escrito y notificada en el domicilio que haya designado en el acta de Entrega-recepción el servidor público saliente, el requerido deberá comparecer personalmente o por escrito dentro de los tres días hábiles siguientes a la recepción de la notificación a manifestar lo que corresponda, en caso de no comparecer o no informar por escrito dentro del término concedido, el servidor público entrante deberá notificar tal omisión al órgano de control interno para que proceda de conformidad con la Ley Estatal de Responsabilidades de los Servidores Públicos del Estado.*
 
-…
+*…*
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 673, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5404, de fecha 2016/06/15. Vigencia 2016/06/16. Antes decía: Durante los siguientes 30 días hábiles contados a partir del acto de entrega el funcionario que reciba podrá requerir al funcionario que entregó, la información o aclaraciones adicionales que considere necesarias, tal solicitud deberá hacérsele por escrito y notificada en el domicilio que haya designado en el acta de Entrega-recepción el servidor público saliente, el requerido deberá comparecer personalmente o por escrito dentro de los tres días hábiles siguientes a la recepción de la notificación a manifestar lo que corresponda, en caso de no comparecer o no informar por escrito dentro del término concedido, el servidor público entrante deberá notificar tal omisión al órgano de control interno para que proceda de conformidad con la Ley Estatal de Responsabilidades de los Servidores Públicos del Estado.*
 
@@ -655,33 +655,33 @@ En este caso, las aclaraciones, informaciones, requerimientos y, en su caso, el 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el párrafo final por ARTÍCULO ÚNICO del Decreto No. 1096, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo \*28.- …*
+*REFORMA VIGENTE.- Se reforma el párrafo final por ARTÍCULO ÚNICO del Decreto No. 1096, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo 28.- …*
 
-…
+*…*
 
-…
+*…*
 
-…
+*…*
 
-…
+*…*
 
-…
+*…*
 
-…
+*…*
 
-…
+*…*
 
-…
+*…*
 
-…
+*…*
 
-En este caso, las aclaraciones, informaciones, requerimientos y, en su caso, el inicio de cualquier procedimiento o proceso sancionatorio, independientemente de su naturaleza, se dirigirá al servidor público que haya tenido a su cargo directamente las funciones cuya aclaración, información o responsabilidad se requieran, en términos de la Ley Orgánica para el Congreso del Estado, de la Ley de Fiscalización Superior del Estado de Morelos, de la Ley Estatal de Responsabilidades de los Servidores Públicos, así como de las demás disposiciones legales y reglamentarias que resulten aplicables.
+*En este caso, las aclaraciones, informaciones, requerimientos y, en su caso, el inicio de cualquier procedimiento o proceso sancionatorio, independientemente de su naturaleza, se dirigirá al servidor público que haya tenido a su cargo directamente las funciones cuya aclaración, información o responsabilidad se requieran, en términos de la Ley Orgánica para el Congreso del Estado, de la Ley de Fiscalización Superior del Estado de Morelos, de la Ley Estatal de Responsabilidades de los Servidores Públicos, así como de las demás disposiciones legales y reglamentarias que resulten aplicables.*
 
 *REFORMA VIGENTE.- Reformados los párrafos tercero, octavo y noveno por artículo único del Decreto No. 2186, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5289, de fecha 2015/05/27. Vigencia: 2015/05/28. Antes decía: Dicha Comisión Instaladora, por conducto de su Presidente, coordinará e instruirá a los órganos del Poder Legislativo, incluido el órgano de Auditoría Superior de Fiscalización, y en general, a todas las áreas administrativas, para que, sin excepción alguna, apliquen el procedimiento administrativo de entrega-recepción con respecto a los recursos humanos, materiales y financieros, así como la información y documentación del Poder Legislativo a que aluden los artículos 5 y 14 de este ordenamiento.*
 
-Las Secretarías de Administración y Finanzas, y la de Servicios Legislativos y Parlamentarios, serán las responsables de integrar toda la información y documentación inherentes a las demás dependencias y áreas administrativas del Congreso, incluyendo la relativa a la de la Auditoría Superior de Fiscalización del Congreso.
+*Las Secretarías de Administración y Finanzas, y la de Servicios Legislativos y Parlamentarios, serán las responsables de integrar toda la información y documentación inherentes a las demás dependencias y áreas administrativas del Congreso, incluyendo la relativa a la de la Auditoría Superior de Fiscalización del Congreso.*
 
-Ambas Secretarias certificarán la validez, congruencia y certeza de la información relativa a dichos órganos y áreas administrativas del Congreso.
+*Ambas Secretarias certificarán la validez, congruencia y certeza de la información relativa a dichos órganos y áreas administrativas del Congreso.*
 
 ###### Artículo 29.
 
@@ -719,7 +719,7 @@ Para facilitar la entrega-recepción de las administraciones municipales el órg
 
 *REFORMA VIGENTE.- Reformados los párrafos segundo y tercero por artículo único del Decreto No. 2186, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5289, de fecha 2015/05/27. Vigencia: 2015/05/28. Antes decía: En caso de los servidores públicos de los municipios y entidades paramunicipales tal obligación deberá cumplirse además ante el representante del órgano de la Auditoría Superior de Fiscalización que la Ley establezca.*
 
-Para facilitar la entrega-recepción de las administraciones municipales el órgano de la Auditoría Superior de Fiscalización expedirá los formatos respectivos.
+*Para facilitar la entrega-recepción de las administraciones municipales el órgano de la Auditoría Superior de Fiscalización expedirá los formatos respectivos.*
 
 #### CAPÍTULO CUARTO · DE LAS NOTIFICACIONES
 
@@ -765,21 +765,21 @@ Si una vez realizado el requerimiento, el servidor público saliente dejare de c
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el párrafo final por ARTÍCULO ÚNICO del Decreto No. 2342, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo \*39.- …*
+*REFORMA VIGENTE.- Se reforma el párrafo final por ARTÍCULO ÚNICO del Decreto No. 2342, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo 39.- …*
 
-…
+*…*
 
-…
+*…*
 
-Si no obstante el requerimiento realizado, el servidor público saliente dejare de cumplir esta disposición, incurrirá en responsabilidad administrativa por lo que se le sancionará en términos de lo dispuesto en la Ley de Responsabilidades Administrativas para el Estado de Morelos, independientemente de las posibles responsabilidades de tipo penal, civil, que en su caso, hubiere incurrido con motivo del desempeño de su función.
+*Si no obstante el requerimiento realizado, el servidor público saliente dejare de cumplir esta disposición, incurrirá en responsabilidad administrativa por lo que se le sancionará en términos de lo dispuesto en la Ley de Responsabilidades Administrativas para el Estado de Morelos, independientemente de las posibles responsabilidades de tipo penal, civil, que en su caso, hubiere incurrido con motivo del desempeño de su función.*
 
-*REFORMA VIGENTE.- Se reforma el párrafo final por ARTÍCULO ÚNICO del Decreto No. 1096, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo \*39.- …*
+*REFORMA VIGENTE.- Se reforma el párrafo final por ARTÍCULO ÚNICO del Decreto No. 1096, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo 39.- …*
 
-…
+*…*
 
-…
+*…*
 
-Si no obstante el requerimiento realizado, el servidor público saliente dejare de cumplir esta disposición, incurrirá en responsabilidad administrativa por lo que se le sancionará en términos de lo dispuesto en la Ley Estatal de Responsabilidades de los Servidores Públicos, independientemente de las posibles responsabilidades de tipo penal, civil, que en su caso, hubiere incurrido con motivo del desempeño de su función.
+*Si no obstante el requerimiento realizado, el servidor público saliente dejare de cumplir esta disposición, incurrirá en responsabilidad administrativa por lo que se le sancionará en términos de lo dispuesto en la Ley Estatal de Responsabilidades de los Servidores Públicos, independientemente de las posibles responsabilidades de tipo penal, civil, que en su caso, hubiere incurrido con motivo del desempeño de su función.*
 
 *REFORMA VIGENTE.- Reformado el párrafo tercero por artículo único del Decreto No. 2186, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5289, de fecha 2015/05/27. Vigencia: 2015/05/28. Antes decía: En caso de los servidores públicos entrantes de los municipios y entidades paramunicipales tal circunstancia deberá además notificarse al órgano de la Auditoría Superior de Fiscalización que la Ley establezca, para los efectos del párrafo que antecede.*
 
@@ -789,13 +789,13 @@ La vigilancia del exacto cumplimiento de las presentes disposiciones, en el ámb
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 2342, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo \*40.- La vigilancia del exacto cumplimiento de las presentes disposiciones, en el ámbito de su competencia, queda a cargo de la Secretaría de la Contraloría y del Consejo de la Judicatura del Poder Judicial, así como de los órganos internos de control de los organismos públicos autónomos y de la Contraloría Municipal y el órgano de la Entidad Superior de Auditoría y Fiscalización que la Ley establezca en el caso de los ayuntamientos de los municipios del Estado.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 2342, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo 40.- La vigilancia del exacto cumplimiento de las presentes disposiciones, en el ámbito de su competencia, queda a cargo de la Secretaría de la Contraloría y del Consejo de la Judicatura del Poder Judicial, así como de los órganos internos de control de los organismos públicos autónomos y de la Contraloría Municipal y el órgano de la Entidad Superior de Auditoría y Fiscalización que la Ley establezca en el caso de los ayuntamientos de los municipios del Estado.*
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 2186, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5289, de fecha 2015/05/27. Vigencia: 2015/05/28. Antes decía: La vigilancia del exacto cumplimiento de las presentes disposiciones, en el ámbito de su competencia, queda a cargo de la Secretaría de la Contraloría y del Consejo de la Judicatura del Poder Judicial, así como de los órganos internos de control de los organismos públicos autónomos y de la Contraloría Municipal y el órgano de la Auditoría Superior de Fiscalización que la Ley establezca en el caso de los ayuntamientos de los municipios del Estado.*
 
 *REFORMA VIGENTE.- Derogado el segundo párrafo, por artículo único del Decreto No. 2077, publicado en el Periódico Oficial “Tierra y Libertad” No. 5277, de fecha 2015/04/01. Vigencia: 2015/04/02. Antes decía: Por lo antes expuesto, esta Comisión Dictaminadora de Puntos Constitucionales y Legislación, considera procedente la existencia de la iniciativa de Ley de Entrega-recepción, por lo que se contemplará en un artículo transitorio, la abrogación de la Ley vigente la cual fue publicada en el Periódico Oficial “Tierra y libertad”, número 4268, de fecha 30 de julio de 2003.*
 
-Por lo anteriormente expuesto, esta Soberanía ha tenido a bien expedir los siguientes:
+*Por lo anteriormente expuesto, esta Soberanía ha tenido a bien expedir los siguientes:*
 
 ## TRANSITORIOS
 

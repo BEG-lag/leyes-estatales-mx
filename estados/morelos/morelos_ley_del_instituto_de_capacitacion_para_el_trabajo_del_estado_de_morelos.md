@@ -59,7 +59,7 @@ VIII.- Las demás que sean afines a su naturaleza.
 
 *REFORMA VIGENTE.- Reformadas las fracciones II y IV por Artículo Primero del Decreto No. 431 publicado en el Periódico Oficial “Tierra y Libertad” No. 4811 de fecha 2010/06/23. Vigencia: 2010/06/24. Antes decía: II.- Formular los planes y programas de estudio que imparta, así como las modalidades educativas, que garanticen la estructuración de aprendizajes que sean acordes con los requerimientos de la industria y los servicios, a fin de presentarlos a la consideración de la Junta Directiva;*
 
-IV.- Observar las disposiciones académicas correspondientes a la capacitación formal para el trabajo que imparte la Secretaría de Educación Pública, por conducto de la Sub-Secretaría de Educación e Investigación Tecnológica;
+*IV.- Observar las disposiciones académicas correspondientes a la capacitación formal para el trabajo que imparte la Secretaría de Educación Pública, por conducto de la Sub-Secretaría de Educación e Investigación Tecnológica;*
 
 ###### ARTICULO 4.
 
@@ -89,7 +89,7 @@ El Instituto contará con un órgano de vigilancia, que se integrará por un Com
 
 *REFORMA VIGENTE.- Reformado el primer párrafo y la fracción III por Artículo Primero y se adiciona un último párrafo por Artículo Segundo del Decreto No. 431 publicado en el Periódico Oficial “Tierra y Libertad” No. 4811 de fecha 2010/06/23. Vigencia: 2010/06/24. Antes decía: Las autoridades y órganos de apoyo del Instituto de Capacitación para el Trabajo del Estado de Morelos serán:*
 
-III.- Los Jefes de Area;
+*III.- Los Jefes de Area;*
 
 ###### ARTICULO 6.
 
@@ -115,7 +115,7 @@ Con excepción del Presidente, cada integrante nombrará un suplente que asista 
 
 *REFORMA VIGENTE.- Reformadas las fracciones III y IV por artículo único del Decreto No. 2110, publicado en el Periódico Oficial “Tierra y Libertad” No. 5277, de fecha 2015/04/01. Vigencia: 2015/04/02. Antes decía: III.- La persona titular de la Secretaría de Finanzas y Planeación;*
 
-IV.- La persona titular de la Secretaría de Gestión e Innovación;
+*IV.- La persona titular de la Secretaría de Gestión e Innovación;*
 
 *REFORMA VIGENTE.- Reformada la fracción I por Artículo Primero y se adicionan las fracciones III y IV, recorriéndose en su orden las actuales para ser V y VI, respectivamente, y un último párrafo por Artículo Segundo del Decreto No. 431 publicado en el Periódico Oficial “Tierra y Libertad” No. 4811 de fecha 2010/06/23. Vigencia: 2010/06/24. Antes decía: I.- Dos representantes del Gobierno del Estado que serán designados por el Gobernador Constitucional de la Entidad, uno de los cuales la presidirá;*
 
@@ -173,7 +173,7 @@ A las sesiones de la Junta Directiva podrán asistir el Director General del Ins
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero del Decreto No. 431 publicado en el Periódico Oficial “Tierra y Libertad” No. 4811 de fecha 2010/06/23. Vigencia: 2010/06/24. Antes decía: La Junta Directiva sesionará de manera ordinaria cada seis meses a convocatoria de su Presidente y podrá celebrar sesiones extraordinarias cuando así lo requieran el Presidente o tres de sus miembros. Las resoluciones se tomarán por mayoría de votos de los asistentes teniendo el Presidente voto de calidad en caso de empate.*
 
-El Director General podrá asistir a las sesiones de la Junta Directiva y tendrá voz pero sin derecho a voto.
+*El Director General podrá asistir a las sesiones de la Junta Directiva y tendrá voz pero sin derecho a voto.*
 
 ###### ARTICULO 10.
 
@@ -189,9 +189,9 @@ III.- Las demás que se requieran para el funcionamiento legal de su cargo.
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero del Decreto No. 431 publicado en el Periódico Oficial “Tierra y Libertad” No. 4811 de fecha 2010/06/23. Vigencia: 2010/06/24. Antes decía: El Presidente de la Junta Directiva tendrá las siguientes funciones:*
 
-I.- Presidir personalmente o a través de la persona que al efecto designe, las sesiones extraordinarias; y
+*I.- Presidir personalmente o a través de la persona que al efecto designe, las sesiones extraordinarias; y*
 
-II.- Convocar al Consejo a sesiones extraordinarias.
+*II.- Convocar al Consejo a sesiones extraordinarias.*
 
 ###### ARTICULO 11.
 
@@ -251,13 +251,13 @@ XII.- Las demás que fije la Junta Directiva dentro de su ámbito de competencia
 
 *REFORMA VIGENTE.- Reformadas las fracciones I, II, V, VI, VII y VIII por Artículo Primero y se adicionan las fracciones IX y X, recorriéndose en su orden las subsiguientes por Artículo Segundo del Decreto No. 431 publicado en el Periódico Oficial “Tierra y Libertad” No. 4811 de fecha 2010/06/23. Vigencia: 2010/06/24. Antes decía: I.- Administrar y representar legalmente al Instituto, con todas las facultades generales y las especiales que requieran cláusula, conforme a la Ley, sin limitación alguna, en los términos del artículo 2762 del Código Civil del Estado de Morelos; del uso de estas facultades dará inmediata cuenta la Junta Directiva;*
 
-II.- Elaborar, presentar y ejecutar el programa de actividades del organismo;
+*II.- Elaborar, presentar y ejecutar el programa de actividades del organismo;*
 
-V.- Proponer a la Junta Directiva los nombramientos de los Jefes de Area y Directores de Plantel;
+*V.- Proponer a la Junta Directiva los nombramientos de los Jefes de Area y Directores de Plantel;*
 
-VI.- Someter a la aprobación de la Junta Directiva los proyectos de Reglamento y condiciones generales de trabajo, así como expedir los manuales necesarios para su correcto funcionamiento;
+*VI.- Someter a la aprobación de la Junta Directiva los proyectos de Reglamento y condiciones generales de trabajo, así como expedir los manuales necesarios para su correcto funcionamiento;*
 
-VIII.- Nombrar al personal de apoyo técnico y administrativo que se requiera para el adecuado funcionamiento del Instituto;
+*VIII.- Nombrar al personal de apoyo técnico y administrativo que se requiera para el adecuado funcionamiento del Instituto;*
 
 *OBSERVACIÓN GENERAL.- En el Periódico Oficial No. 4811 de fecha 2010/06/23 dice que se reforma la fracción VII pero no viene el texto de reforma; quedando el texto anterior, no existiendo fe de erratas a la fecha.*
 
@@ -269,7 +269,7 @@ El Instituto contará con cuatro áreas específicas: de Planeación, Técnica A
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero del Decreto No. 431 publicado en el Periódico Oficial “Tierra y Libertad” No. 4811 de fecha 2010/06/23. Vigencia: 2010/06/24. Antes decía: El Instituto contará con cuatro áreas específicas: Area de planeación, área técnica, área de vinculación y apoyo académico y área administrativa.*
 
-Cada una de estas áreas tendrá un responsable.
+*Cada una de estas áreas tendrá un responsable.*
 
 ###### ARTICULO 16.
 
@@ -289,15 +289,15 @@ V.- Las funciones que se requieran dentro de su ámbito de competencia.
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero del Decreto No. 431 publicado en el Periódico Oficial “Tierra y Libertad” No. 4811 de fecha 2010/06/23. Vigencia: 2010/06/24. Antes decía: Corresponde al Jefe del Area de planeación:*
 
-I.- Integrar el programa anual de actividades del Instituto y presentarlo a la consideración del Director General;
+*I.- Integrar el programa anual de actividades del Instituto y presentarlo a la consideración del Director General;*
 
-II.- Evaluar las necesidades estatales de capacitación y establecer las prioridades para su atención;
+*II.- Evaluar las necesidades estatales de capacitación y establecer las prioridades para su atención;*
 
-III.- Coordinar la asignación de recursos de acuerdo a los programas prioritarios del Instituto;
+*III.- Coordinar la asignación de recursos de acuerdo a los programas prioritarios del Instituto;*
 
-IV.- Proponer las especialidades a impartir, así como realizar los estudios de factibilidad para la creación de nuevos planteles dependientes del Instituto; y
+*IV.- Proponer las especialidades a impartir, así como realizar los estudios de factibilidad para la creación de nuevos planteles dependientes del Instituto; y*
 
-V.- Integrar la estadística básica del Instituto.
+*V.- Integrar la estadística básica del Instituto.*
 
 ###### ARTICULO 17.
 
@@ -335,13 +335,13 @@ XIV.- Las demás funciones que se requieran dentro de su ámbito de competencia.
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero del Decreto No. 431 publicado en el Periódico Oficial “Tierra y Libertad” No. 4811 de fecha 2010/06/23. Vigencia: 2010/06/24. Antes decía: Corresponde al Jefe del Area Técnica:*
 
-I.- Realizar la investigación necesaria, con la colaboración de los Directores de plantel, para proponer al Director General los contenidos, planes y programas de estudio, métodos, medios, materiales didácticos y normas pedagógicas para la capacitación;
+*I.- Realizar la investigación necesaria, con la colaboración de los Directores de plantel, para proponer al Director General los contenidos, planes y programas de estudio, métodos, medios, materiales didácticos y normas pedagógicas para la capacitación;*
 
-II.- Supervisar y controlar la ejecución del calendario escolar y los planes y programas de estudio, vigilando su cumplimiento;
+*II.- Supervisar y controlar la ejecución del calendario escolar y los planes y programas de estudio, vigilando su cumplimiento;*
 
-III.- Coordinar los servicios de asesoría académica y técnico-pedagógica; y
+*III.- Coordinar los servicios de asesoría académica y técnico-pedagógica; y*
 
-IV.- Coordinar la integración, organización y operación de las bibliotecas de los planteles del Instituto.
+*IV.- Coordinar la integración, organización y operación de las bibliotecas de los planteles del Instituto.*
 
 ###### ARTICULO 18.
 
@@ -361,15 +361,15 @@ V.- Realizar las demás funciones que se requieran dentro de su ámbito de compe
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero del Decreto No. 431 publicado en el Periódico Oficial “Tierra y Libertad” No. 4811 de fecha 2010/06/23. Vigencia: 2010/06/24. Antes decía: Corresponde al Jefe del Area de vinculación y apoyo académico:*
 
-I.- Proponer al Director General las normas y lineamientos que regulen las actividades de vinculación entre el Instituto y los sectores productivos de bienes y servicios: público, social y privado;
+*I.- Proponer al Director General las normas y lineamientos que regulen las actividades de vinculación entre el Instituto y los sectores productivos de bienes y servicios: público, social y privado;*
 
-II.- Llevar a cabo las actividades de control escolar en el Instituto de acuerdo con la normatividad establecida por la Secretaría de Educación Pública;
+*II.- Llevar a cabo las actividades de control escolar en el Instituto de acuerdo con la normatividad establecida por la Secretaría de Educación Pública;*
 
-III.- Tramitar la certificación y acreditación de la capacitación formal que realicen los planteles del Instituto;
+*III.- Tramitar la certificación y acreditación de la capacitación formal que realicen los planteles del Instituto;*
 
-IV.- Promover la aplicación de un sistema de seguimiento de egresados e informar periódicamente del mismo al Director General; y
+*IV.- Promover la aplicación de un sistema de seguimiento de egresados e informar periódicamente del mismo al Director General; y*
 
-V.- Tramitar la acreditación y certificación del saber demostrado ante la Secretaría de Educación Pública.
+*V.- Tramitar la acreditación y certificación del saber demostrado ante la Secretaría de Educación Pública.*
 
 ###### ARTICULO 19.
 
@@ -387,11 +387,11 @@ IV.- Realizar las demás funciones que se requieran dentro de su ámbito de comp
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero del Decreto No. 431 publicado en el Periódico Oficial “Tierra y Libertad” No. 4811 de fecha 2010/06/23. Vigencia: 2010/06/24. Antes decía: Corresponde al Jefe del Area Administrativa:*
 
-I.- Planear, organizar, coordinar, evaluar y controlar la administración de los recursos humanos, financieros, materiales y los servicios generales que requiera el Instituto;
+*I.- Planear, organizar, coordinar, evaluar y controlar la administración de los recursos humanos, financieros, materiales y los servicios generales que requiera el Instituto;*
 
-II.- Organizar y dirigir la operación de los procesos y administración y pago de las remuneraciones al personal dependiente del Instituto; y
+*II.- Organizar y dirigir la operación de los procesos y administración y pago de las remuneraciones al personal dependiente del Instituto; y*
 
-III.- Establecer y mantener actualizados los sistemas de contabilidad y control presupuestario del Instituto, a fin de reportar semestralmente al Director General.
+*III.- Establecer y mantener actualizados los sistemas de contabilidad y control presupuestario del Instituto, a fin de reportar semestralmente al Director General.*
 
 #### CAPITULO III · DEL PATRIMONIO
 

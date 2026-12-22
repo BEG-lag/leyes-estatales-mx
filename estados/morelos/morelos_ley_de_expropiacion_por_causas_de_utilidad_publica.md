@@ -85,7 +85,7 @@ Contra la resolución administrativa del recurso, el afectado podrá ejercer las
 
 REFORMA VIAGENTE.- Reformados los párrafos primero y segundo, por artículo único del Decreto No. 2075, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5277, de fecha 2015/04/01. Vigencia: 2015/04/92. Antes decía: El recurso de inconformidad se interpondrá ante el titular de la Procuraduría General de Justicia en el Estado, quien en vista de las alegaciones del recurrente pedirá informe al Secretario General de Gobierno, quien deberá rendirlo en el término de cinco días acompañando el expediente y decreto impugnado.
 
-Cuando el recurrente hubiere ofrecido pruebas al interponer el recurso, el titular de la Dirección Jurídica de la Procuraduría abrirá una dilación probatoria por diez días, agotadas la pruebas y formulados los alegatos que en su caso se presentarán en el término de tres días contados a partir de la conclusión de la dilación probatoria, la autoridad instructora dará cuenta al Ejecutivo del Estado para que resuelva lo que corresponda.
+*Cuando el recurrente hubiere ofrecido pruebas al interponer el recurso, el titular de la Dirección Jurídica de la Procuraduría abrirá una dilación probatoria por diez días, agotadas la pruebas y formulados los alegatos que en su caso se presentarán en el término de tres días contados a partir de la conclusión de la dilación probatoria, la autoridad instructora dará cuenta al Ejecutivo del Estado para que resuelva lo que corresponda.*
 
 ###### ARTICULO 8.
 

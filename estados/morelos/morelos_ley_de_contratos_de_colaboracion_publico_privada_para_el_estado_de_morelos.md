@@ -1227,47 +1227,47 @@ ARTÍCULO \*TERCERO.- El Ejecutivo del Estado expedirá el Reglamento de esta le
 
 *REFORMA VIGENTE.- Reformado por Artículo Único del Decreto No. 437 publicado en el Periódico Oficial “Tierra y Libertad” No. 4809 de fecha 2010/06/16. Vigencia: 2010/06/17. Antes decía: El Ejecutivo del Estado expedirá el Reglamento de esta ley y los lineamientos a que se hace mención en la misma, en un plazo no mayor de noventa días calendario, contado a partir de la iniciación de la vigencia de esta Ley.*
 
-Recinto Legislativo al primer día del mes de julio de dos mil ocho.
+*Recinto Legislativo al primer día del mes de julio de dos mil ocho.*
 
-ATENTAMENTE.
+*ATENTAMENTE.*
 
-“SUFRAGIO EFECTIVO. NO REELECCIÓN“.
+*“SUFRAGIO EFECTIVO. NO REELECCIÓN“.*
 
-LOS CC. DIPUTADOS INTEGRANTES DE LA MESA DIRECTIVA DEL CONGRESO DEL ESTADO.
+*LOS CC. DIPUTADOS INTEGRANTES DE LA MESA DIRECTIVA DEL CONGRESO DEL ESTADO.*
 
-DIP. MARTHA PATRICIA FRANCO GUTIÉRREZ
+*DIP. MARTHA PATRICIA FRANCO GUTIÉRREZ*
 
-PRESIDENTA
+*PRESIDENTA*
 
-DIP. PEDRO DELGADO SALGADO
+*DIP. PEDRO DELGADO SALGADO*
 
-VICEPRESIDENTE
+*VICEPRESIDENTE*
 
-DIP. FRANCISCO LEÓN Y VÉLEZ RIVERA
+*DIP. FRANCISCO LEÓN Y VÉLEZ RIVERA*
 
-SECRETARIO
+*SECRETARIO*
 
-DIP. JAIME SÁNCHEZ VÉLEZ
+*DIP. JAIME SÁNCHEZ VÉLEZ*
 
-SECRETARIO
+*SECRETARIO*
 
-RÚBRICAS.
+*RÚBRICAS.*
 
-Por tanto mando se imprima, publique circule y se le dé el debido cumplimiento.
+*Por tanto mando se imprima, publique circule y se le dé el debido cumplimiento.*
 
-Dado en la Residencia del Poder Ejecutivo en la Ciudad de Cuernavaca, Capital del Estado de Morelos, a los catorce días del mes de Julio de dos mil ocho.
+*Dado en la Residencia del Poder Ejecutivo en la Ciudad de Cuernavaca, Capital del Estado de Morelos, a los catorce días del mes de Julio de dos mil ocho.*
 
-“SUFRAGIO EFECTIVO. NO REELECCIÓN”.
+*“SUFRAGIO EFECTIVO. NO REELECCIÓN”.*
 
-GOBERNADOR CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE MORELOS
+*GOBERNADOR CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE MORELOS*
 
-DR. MARCO ANTONIO ADAME CASTILLO
+*DR. MARCO ANTONIO ADAME CASTILLO*
 
-SECRETARIO DE GOBIERNO
+*SECRETARIO DE GOBIERNO*
 
-LIC. SERGIO ALVAREZ MATA
+*LIC. SERGIO ALVAREZ MATA*
 
-RÚBRICA
+*RÚBRICA*
 
 DECRETO NÚMERO CUATROCIENTOS TREINTA Y SIETE.
 

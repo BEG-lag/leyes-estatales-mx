@@ -63,15 +63,15 @@ XIV. Diseñar e implementar los apoyos directos, estímulos fiscales, créditos,
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 609, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/26. Antes decía: ARTICULO 2.- …*
 
-I. …
+*I. …*
 
-II. Impulsar el desarrollo rural en forma integral y sustentable;
+*II. Impulsar el desarrollo rural en forma integral y sustentable;*
 
-III. a la V. …
+*III. a la V. …*
 
-VI. Asegurar el desarrollo rural mediante el proceso de planeación a todos los niveles, definiendo un programa estatal que permita conseguir los resultados esperados, mediante el seguimiento y evaluación sistemática por parte de los actores involucrados en el mismo;
+*VI. Asegurar el desarrollo rural mediante el proceso de planeación a todos los niveles, definiendo un programa estatal que permita conseguir los resultados esperados, mediante el seguimiento y evaluación sistemática por parte de los actores involucrados en el mismo;*
 
-VII. a la XIV. …
+*VII. a la XIV. …*
 
 ###### ARTICULO 3.
 
@@ -179,93 +179,93 @@ XLVI. Sustentabilidad: La sustentabilidad ambiental, referida a la necesidad de 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 609, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/26. Antes decía: ARTICULO \*4.- Para los efectos de esta Ley, se entiende por:*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 609, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/26. Antes decía: ARTICULO 4.- Para los efectos de esta Ley, se entiende por:*
 
-I. Actividades rurales: Los procesos productivos primarios basados en recursos naturales renovables como son: agricultura, ganadería, silvicultura, pesca, acuacultura y apicultura; de transformación y de servicios del sector rural;
+*I. Actividades rurales: Los procesos productivos primarios basados en recursos naturales renovables como son: agricultura, ganadería, silvicultura, pesca, acuacultura y apicultura; de transformación y de servicios del sector rural;*
 
-II. Actividades económicas: Las actividades agropecuarias y otras actividades productivas, industriales, comerciales y de servicios;
+*II. Actividades económicas: Las actividades agropecuarias y otras actividades productivas, industriales, comerciales y de servicios;*
 
-III. Actores de la sociedad rural: Personas físicas o morales de los sectores social y privado que integran la sociedad rural;
+*III. Actores de la sociedad rural: Personas físicas o morales de los sectores social y privado que integran la sociedad rural;*
 
-IV. Agricultura orgánica. El sistema integral de gestión de la producción que fomenta y mejora la salud del agro sistema, y en particular la biodiversidad, los ciclos biológicos y la actividad biológica del suelo;
+*IV. Agricultura orgánica. El sistema integral de gestión de la producción que fomenta y mejora la salud del agro sistema, y en particular la biodiversidad, los ciclos biológicos y la actividad biológica del suelo;*
 
-V. Autogestión: Capacidad de las personas en lo individual y en forma organizada de elegir y ejercer plenamente sus derechos sociales para planear y actuar en la construcción de su propio desarrollo;
+*V. Autogestión: Capacidad de las personas en lo individual y en forma organizada de elegir y ejercer plenamente sus derechos sociales para planear y actuar en la construcción de su propio desarrollo;*
 
-VI. Organización coadyuvante: Organismos que inciden en el sector rural en apoyo a las autoridades competentes y concurrentes, emanados de un ordenamiento legal;
+*VI. Organización coadyuvante: Organismos que inciden en el sector rural en apoyo a las autoridades competentes y concurrentes, emanados de un ordenamiento legal;*
 
-VII. Autoridad competente: el Titular del Poder Ejecutivo del Estado, La Secretaría de Desarrollo Agropecuario y los Municipios;
+*VII. Autoridad competente: el Titular del Poder Ejecutivo del Estado, La Secretaría de Desarrollo Agropecuario y los Municipios;*
 
-VIII. Autoridad concurrente: las dependencias y entidades que inciden en el sector rural en el ámbito de sus competencias;
+*VIII. Autoridad concurrente: las dependencias y entidades que inciden en el sector rural en el ámbito de sus competencias;*
 
-IX. Bienestar Social: Satisfacción de las necesidades materiales y culturales de la población, incluidas entre otras, la seguridad social, vivienda, educación, salud, empleo e infraestructura de servicios básicos;
+*IX. Bienestar Social: Satisfacción de las necesidades materiales y culturales de la población, incluidas entre otras, la seguridad social, vivienda, educación, salud, empleo e infraestructura de servicios básicos;*
 
-X. Comercio justo: La representación más directa y solidaria entre el consumidor y el productor, al eliminar la intermediación excesiva, procurando un trato comercial más justo tanto para el productor como para el consumidor;
+*X. Comercio justo: La representación más directa y solidaria entre el consumidor y el productor, al eliminar la intermediación excesiva, procurando un trato comercial más justo tanto para el productor como para el consumidor;*
 
-XI. Comisión: La Comisión Intersecretarial para el desarrollo rural del Estado de Morelos;
+*XI. Comisión: La Comisión Intersecretarial para el desarrollo rural del Estado de Morelos;*
 
-XII Comité Técnico: El órgano de apoyo al Consejo Estatal de Desarrollo Rural Sustentable;
+*XII Comité Técnico: El órgano de apoyo al Consejo Estatal de Desarrollo Rural Sustentable;*
 
-XIII. Consejo Mexicano: El Consejo Mexicano para el Desarrollo Rural Sustentable;
+*XIII. Consejo Mexicano: El Consejo Mexicano para el Desarrollo Rural Sustentable;*
 
-XIV. Consejo Estatal: El Consejo Estatal para el Desarrollo Rural Sustentable (CEDERS);
+*XIV. Consejo Estatal: El Consejo Estatal para el Desarrollo Rural Sustentable (CEDERS);*
 
-XV. Consejo Regional: El Consejo para el Desarrollo Rural Sustentable de cada una de las Regiones del Estado de Morelos (CONREDERS);
+*XV. Consejo Regional: El Consejo para el Desarrollo Rural Sustentable de cada una de las Regiones del Estado de Morelos (CONREDERS);*
 
-XVI. Consejo Municipal: El Consejo Municipal para el Desarrollo Rural Sustentable (COMUDERS);
+*XVI. Consejo Municipal: El Consejo Municipal para el Desarrollo Rural Sustentable (COMUDERS);*
 
-XVII. Consejo Comunitario: El Consejo que en cada localidad se constituye para el desarrollo rural sustentable (COCODERS);
+*XVII. Consejo Comunitario: El Consejo que en cada localidad se constituye para el desarrollo rural sustentable (COCODERS);*
 
-XVIII. Concurrencia: La acción e inversión conjunta de esfuerzos y recursos entre sociedad y entre diferentes órdenes de gobierno; en el logro de los objetivos del desarrollo rural sustentable;
+*XVIII. Concurrencia: La acción e inversión conjunta de esfuerzos y recursos entre sociedad y entre diferentes órdenes de gobierno; en el logro de los objetivos del desarrollo rural sustentable;*
 
-XIX. Desarrollo Rural Sustentable: El mejoramiento integral del bienestar social de la población y de las acciones económicas en el territorio comprendido fuera de los núcleos considerados urbanos de acuerdo con las disposiciones aplicables, asegurando la conservación permanente de los recursos naturales, la biodiversidad y los servicios ambientales de dicho territorio;
+*XIX. Desarrollo Rural Sustentable: El mejoramiento integral del bienestar social de la población y de las acciones económicas en el territorio comprendido fuera de los núcleos considerados urbanos de acuerdo con las disposiciones aplicables, asegurando la conservación permanente de los recursos naturales, la biodiversidad y los servicios ambientales de dicho territorio;*
 
-XX. Desertificación: La pérdida de la capacidad productiva de las tierras, causada por el hombre, en cualquiera de los ecosistemas existentes en el territorio del Estado de Morelos;
+*XX. Desertificación: La pérdida de la capacidad productiva de las tierras, causada por el hombre, en cualquiera de los ecosistemas existentes en el territorio del Estado de Morelos;*
 
-XXI. Entidad Parafinanciera: Organismo privado, acreditado ante la Banca para realizar operaciones de crédito en beneficio de sus asociados;
+*XXI. Entidad Parafinanciera: Organismo privado, acreditado ante la Banca para realizar operaciones de crédito en beneficio de sus asociados;*
 
-XXII. Estado: El Estado Libre y Soberano de Morelos;
+*XXII. Estado: El Estado Libre y Soberano de Morelos;*
 
-XXIII. Estímulos Fiscales: Los incentivos otorgados por el Estado a través de beneficios preferentes en el ejercicio de la tributación;
+*XXIII. Estímulos Fiscales: Los incentivos otorgados por el Estado a través de beneficios preferentes en el ejercicio de la tributación;*
 
-XXIV. Integral: La articulación social, económica, ambiental y cultural que propicia el desarrollo del sector rural de manera sostenible y sustentable;
+*XXIV. Integral: La articulación social, económica, ambiental y cultural que propicia el desarrollo del sector rural de manera sostenible y sustentable;*
 
-XXV. Investigación y transferencia de tecnología: La investigación y la modernización tecnológicas aplicadas a las actividades rurales, así como las acciones que tengan por objeto el fomento de productividad, calidad, inocuidad, mejoramiento genético, protección, control y erradicación de enfermedades de las especies vegetales y animales; así como todas aquellas acciones que permitan disponer de mayor eficiencia y eficacia de los procesos productivos y de servicios en el medio rural;
+*XXV. Investigación y transferencia de tecnología: La investigación y la modernización tecnológicas aplicadas a las actividades rurales, así como las acciones que tengan por objeto el fomento de productividad, calidad, inocuidad, mejoramiento genético, protección, control y erradicación de enfermedades de las especies vegetales y animales; así como todas aquellas acciones que permitan disponer de mayor eficiencia y eficacia de los procesos productivos y de servicios en el medio rural;*
 
-XXVI. Ley: La Ley de Desarrollo Rural Sustentable del Estado de Morelos;
+*XXVI. Ley: La Ley de Desarrollo Rural Sustentable del Estado de Morelos;*
 
-XXVII.- Marginalidad: La definida de acuerdo con los criterios establecidos por el Instituto Nacional de Estadística y Geografía y el Consejo Nacional de Población (CONAPO);
+*XXVII.- Marginalidad: La definida de acuerdo con los criterios establecidos por el Instituto Nacional de Estadística y Geografía y el Consejo Nacional de Población (CONAPO);*
 
-XXVIII. Órdenes de Gobierno: Los gobiernos Federal, Estatal y Municipal;
+*XXVIII. Órdenes de Gobierno: Los gobiernos Federal, Estatal y Municipal;*
 
-XXIX. Organismos Genéticamente Modificados: Cualquier organismo que posea una combinación de material genético que se haya obtenido mediante la aplicación de la biotecnología moderna;
+*XXIX. Organismos Genéticamente Modificados: Cualquier organismo que posea una combinación de material genético que se haya obtenido mediante la aplicación de la biotecnología moderna;*
 
-XXX. Participación ciudadana: Derecho de los ciudadanos para participar de manera permanente, integral y sistemática en la política económica y social para el desarrollo rural;
+*XXX. Participación ciudadana: Derecho de los ciudadanos para participar de manera permanente, integral y sistemática en la política económica y social para el desarrollo rural;*
 
-XXXI. Productos básicos y estratégicos: Aquellos que forman parte de la dieta de la mayoría de la población o diferenciada por regiones y los productos agropecuarios cuyo proceso productivo se relaciona con segmentos significativos de la población rural u objetivos estratégicos estatales y/o nacionales, definidos por la ley o por considerarlos así por el Consejo Estatal;
+*XXXI. Productos básicos y estratégicos: Aquellos que forman parte de la dieta de la mayoría de la población o diferenciada por regiones y los productos agropecuarios cuyo proceso productivo se relaciona con segmentos significativos de la población rural u objetivos estratégicos estatales y/o nacionales, definidos por la ley o por considerarlos así por el Consejo Estatal;*
 
-XXXII. Programa Especial Concurrente. El programa especial Concurrente para el desarrollo rural sustentable que incluye el conjunto de Programas Sectoriales relacionados con las materias motivo de esta Ley, de las dependencias federales y estatales para el Estado de Morelos y para los Municipio;
+*XXXII. Programa Especial Concurrente. El programa especial Concurrente para el desarrollo rural sustentable que incluye el conjunto de Programas Sectoriales relacionados con las materias motivo de esta Ley, de las dependencias federales y estatales para el Estado de Morelos y para los Municipio;*
 
-XXXIII. Programas Sectoriales: Los programas específicos tanto del Gobierno Federal como Estatal que establecen las políticas, objetivos, presupuestos e instrumentos para cada uno de los ámbitos del desarrollo rural sustentable;
+*XXXIII. Programas Sectoriales: Los programas específicos tanto del Gobierno Federal como Estatal que establecen las políticas, objetivos, presupuestos e instrumentos para cada uno de los ámbitos del desarrollo rural sustentable;*
 
-XXXIV. Recursos naturales: Todos aquellos bienes naturales renovables y no renovables susceptibles de aprovechamiento a través de los procesos productivos rurales y proveedores de servicios ambientales como son: tierras, bosques, recursos minerales, agua, recursos genéticos, comunidades vegetativas y animales;
+*XXXIV. Recursos naturales: Todos aquellos bienes naturales renovables y no renovables susceptibles de aprovechamiento a través de los procesos productivos rurales y proveedores de servicios ambientales como son: tierras, bosques, recursos minerales, agua, recursos genéticos, comunidades vegetativas y animales;*
 
-XXXV. Secretaría: Secretaría de Desarrollo Agropecuario;
+*XXXV. Secretaría: Secretaría de Desarrollo Agropecuario;*
 
-XXXVI. Seguridad Alimentaria: El abasto oportuno, suficiente e incluyente de los alimentos a la población;
+*XXXVI. Seguridad Alimentaria: El abasto oportuno, suficiente e incluyente de los alimentos a la población;*
 
-XXXVII. Servicio: Institución pública responsable de la ejecución de programas y acciones especificas en una materia;
+*XXXVII. Servicio: Institución pública responsable de la ejecución de programas y acciones especificas en una materia;*
 
-XXXVIII. Servicios Ambientales: Los beneficios que obtiene la sociedad de los recursos naturales, tales como la provisión y calidad del agua, la captura de contaminantes, generación de oxígeno, la mitigación del efecto de los fenómenos naturales adversos, el paisaje y la recreación entre otros. estipulados en las leyes específicas de la materia;
+*XXXVIII. Servicios Ambientales: Los beneficios que obtiene la sociedad de los recursos naturales, tales como la provisión y calidad del agua, la captura de contaminantes, generación de oxígeno, la mitigación del efecto de los fenómenos naturales adversos, el paisaje y la recreación entre otros. estipulados en las leyes específicas de la materia;*
 
-XXXIX. Silvicultura: La teoría y práctica de controlar el establecimiento, composición, constitución, crecimiento y desarrollo de los ecosistemas forestales para la continua producción de bienes y servicios;
+*XXXIX. Silvicultura: La teoría y práctica de controlar el establecimiento, composición, constitución, crecimiento y desarrollo de los ecosistemas forestales para la continua producción de bienes y servicios;*
 
-XL. Sistema: Mecanismo de concurrencia y coordinación de las funciones de las diversas dependencias e instancias públicas y privadas, en donde cada una de ellas participa de acuerdo con sus atribuciones y competencias para lograr un determinado propósito;
+*XL. Sistema: Mecanismo de concurrencia y coordinación de las funciones de las diversas dependencias e instancias públicas y privadas, en donde cada una de ellas participa de acuerdo con sus atribuciones y competencias para lograr un determinado propósito;*
 
-XLI. Sistema Producto o Cadena Productiva: Es un sistema con una incidencia operativa que conduce a tratar los aspectos de organización y regulación de la oferta (abarcando las actividades de producción, transformación y distribución de los productos agroalimentarios) y facilita el control de calidad a lo largo de toda la cadena productiva; cadena que incluye a todos los agentes (públicos y privados) y operaciones (de producción, transformación, distribución, financiación) que participan en la elaboración y transporte de un producto o grupo de productos hasta la etapa final de utilización. Incorpora también los mecanismos de regulación del flujo de productos e insumos;
+*XLI. Sistema Producto o Cadena Productiva: Es un sistema con una incidencia operativa que conduce a tratar los aspectos de organización y regulación de la oferta (abarcando las actividades de producción, transformación y distribución de los productos agroalimentarios) y facilita el control de calidad a lo largo de toda la cadena productiva; cadena que incluye a todos los agentes (públicos y privados) y operaciones (de producción, transformación, distribución, financiación) que participan en la elaboración y transporte de un producto o grupo de productos hasta la etapa final de utilización. Incorpora también los mecanismos de regulación del flujo de productos e insumos;*
 
-XLII. Soberanía Alimentaria: La libre determinación del país en materia de producción, abasto y acceso de alimentos a toda la población, garantía de tener los alimentos que la población requiere mediante su propia producción; y
+*XLII. Soberanía Alimentaria: La libre determinación del país en materia de producción, abasto y acceso de alimentos a toda la población, garantía de tener los alimentos que la población requiere mediante su propia producción; y*
 
-XLIII. Sustentabilidad: La sustentabilidad ambiental, referida a la necesidad de que el impacto del proceso de desarrollo no destruya de manera irreversible la capacidad de carga del ecosistema.
+*XLIII. Sustentabilidad: La sustentabilidad ambiental, referida a la necesidad de que el impacto del proceso de desarrollo no destruya de manera irreversible la capacidad de carga del ecosistema.*
 
 *REFORMA VIGENTE.- Reformada la fracción I por artículo único del Decreto No. 257, publicado en el Periódico Oficial “Tierra y Libertad” No. 5722 Segunda Sección de fecha 2019/07/10. Vigencia: 2019/07/11. Antes decía: I. Actividades rurales: Los procesos productivos primarios basados en recursos naturales renovables como son: agricultura, ganadería, silvicultura, pesca y acuacultura; de transformación y de servicios del sector rural;*
 
@@ -309,13 +309,13 @@ Las cuales serán coordinadas para los efectos de la presente Ley por la Secreta
 
 *REFORMA VIGENTE.- Reformadas las fracciones I, II, V, VI y VIII por artículo único del Decreto No. 562 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5149, de fecha 2013/12/18. Vigencia 2013/12/19. Antes decían: I. Secretaría de Finanzas y Planeación;*
 
-II. Secretaría de Desarrollo Humano y Social;
+*II. Secretaría de Desarrollo Humano y Social;*
 
-V. Secretaría de Desarrollo Urbano y Obras Públicas;
+*V. Secretaría de Desarrollo Urbano y Obras Públicas;*
 
-VI. Secretaría de Desarrollo Económico;
+*VI. Secretaría de Desarrollo Económico;*
 
-VIII. Comisión Estatal del Agua y Medio Ambiente (CEAMA) del Estado de Morelos.
+*VIII. Comisión Estatal del Agua y Medio Ambiente (CEAMA) del Estado de Morelos.*
 
 ###### ARTÍCULO 7.
 
@@ -355,31 +355,31 @@ XV. Las que acrediten y autorice el Ejecutivo Estatal por conducto de la Secreta
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 609, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/26. Antes decía: ARTICULO 7.- Son organizaciones coadyuvantes en el desarrollo rural, las emanadas de sus respectivos ordenamientos legales:*
 
-I. Consejo Estatal de Desarrollo Rural Sustentable;
+*I. Consejo Estatal de Desarrollo Rural Sustentable;*
 
-II. Consejos Regionales de el Desarrollo Rural Sustentable;
+*II. Consejos Regionales de el Desarrollo Rural Sustentable;*
 
-III. Consejos Municipales de Desarrollo Rural Sustentable;
+*III. Consejos Municipales de Desarrollo Rural Sustentable;*
 
-IV. Consejos Comunitarios de Desarrollo Rural Sustentable;
+*IV. Consejos Comunitarios de Desarrollo Rural Sustentable;*
 
-V. Comités por sistema producto;
+*V. Comités por sistema producto;*
 
-VI. Uniones de Ejidos;
+*VI. Uniones de Ejidos;*
 
-VII. Consejos estatales de productores por rama productiva;
+*VII. Consejos estatales de productores por rama productiva;*
 
-VIII. Uniones Ganaderas Estatales;
+*VIII. Uniones Ganaderas Estatales;*
 
-IX. Organizaciones Campesinas con cobertura regional o estatal;
+*IX. Organizaciones Campesinas con cobertura regional o estatal;*
 
-X. Comités Estatales de Sanidad Vegetal y animal;
+*X. Comités Estatales de Sanidad Vegetal y animal;*
 
-XI. Fundación Produce de Morelos;
+*XI. Fundación Produce de Morelos;*
 
-XII. Sistemas y servicios especializados de apoyo al sector rural; y
+*XII. Sistemas y servicios especializados de apoyo al sector rural; y*
 
-XIII. Las que acrediten y autorice el Consejo Estatal.
+*XIII. Las que acrediten y autorice el Consejo Estatal.*
 
 ###### ARTICULO 8.
 
@@ -411,13 +411,13 @@ X. Las demás que le otorguen la presente Ley, reglamentos; normatividad aplicab
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 609, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/26. Antes decía: ARTICULO \*9.- Son atribuciones del Titular del Poder Ejecutivo del Estado, entre otras:*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 609, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/26. Antes decía: ARTICULO 9.- Son atribuciones del Titular del Poder Ejecutivo del Estado, entre otras:*
 
-I. a la VII. …
+*I. a la VII. …*
 
-VIII. Contribuir a la Soberanía y seguridad alimentaria, mediante el impulso de la producción agropecuaria del estado;
+*VIII. Contribuir a la Soberanía y seguridad alimentaria, mediante el impulso de la producción agropecuaria del estado;*
 
-IX. y X. …
+*IX. y X. …*
 
 *REFORMA VIGENTE.- Se adiciona la fracción VIII, por artículo único del Decreto No. 473, publicado en el Periódico Oficial “Tierra y Libertad” No. 6110 Extraordinaria, de fecha 2022/09/01. Vigencia 2022/09/02.*
 
@@ -467,21 +467,21 @@ XV. Contribuir a la Soberanía y seguridad alimentaria, mediante el impulso de l
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 609, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/26. Antes decía: ARTICULO \*11.- …*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 609, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/26. Antes decía: ARTICULO 11.- …*
 
-I. y II. …
+*I. y II. …*
 
-III. Rescatar la cultura tradicional de las comunidades campesinas, relacionada con la producción armónica de bienes de origen agropecuario, acuícola y apícola, de forma múltiple y diversificada;
+*III. Rescatar la cultura tradicional de las comunidades campesinas, relacionada con la producción armónica de bienes de origen agropecuario, acuícola y apícola, de forma múltiple y diversificada;*
 
-IV. …
+*IV. …*
 
-V. Asegurar el manejo sostenido de los recursos naturales que se emplean en la producción agropecuaria, mediante el uso múltiple de los mismos, buscando la diversificación productiva y la participación activa de las comunidades indígenas, ejidatarios, productores rurales y demás personas físicas y morales que se desempeñen en el sector;
+*V. Asegurar el manejo sostenido de los recursos naturales que se emplean en la producción agropecuaria, mediante el uso múltiple de los mismos, buscando la diversificación productiva y la participación activa de las comunidades indígenas, ejidatarios, productores rurales y demás personas físicas y morales que se desempeñen en el sector;*
 
-VI. a la XIII. …
+*VI. a la XIII. …*
 
-XIV. Diseñar e implementar los apoyos directos, estímulos fiscales, créditos, fianzas, seguros, fondos, fideicomisos, o cualquier otro instrumento económico que permitan el desarrollo de la infraestructura productiva a lo largo de las cadenas, así́ como el fortalecimiento de esquemas modernos de comercialización y mercado, que permitan el fortalecimiento y la defensa del productor; y,
+*XIV. Diseñar e implementar los apoyos directos, estímulos fiscales, créditos, fianzas, seguros, fondos, fideicomisos, o cualquier otro instrumento económico que permitan el desarrollo de la infraestructura productiva a lo largo de las cadenas, así como el fortalecimiento de esquemas modernos de comercialización y mercado, que permitan el fortalecimiento y la defensa del productor; y,*
 
-XV. …
+*XV. …*
 
 *REFORMA VIGENTE.- Reformadas las fracciones XIII y XIV, y se adiciona la fracción XV, por artículo único del Decreto No. 473, publicado en el Periódico Oficial “Tierra y Libertad” No. 6110 Extraordinaria, de fecha 2022/09/01. Vigencia 2022/09/02. Antes decía: XIII. Promover ante la sociedad la cultura que permita dignificar la actividad del campesino, como base del sustento social que genera los alimentos que esta consume; y XIV. Diseñar e implementar los apoyos directos, estímulos fiscales, créditos, fianzas, seguros, fondos, fideicomisos, o cualquier otro instrumento económico que permitan el desarrollo de la infraestructura productiva a lo largo de las cadenas, así como el fortalecimiento de esquemas modernos de comercialización y mercado, que permitan el fortalecimiento y la defensa del productor.*
 
@@ -529,7 +529,7 @@ La planeación del desarrollo rural corresponde al Ejecutivo Estatal por conduct
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 609, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/26. Antes decía: ARTICULO 16.- La rectoría de la planeación estatal corresponde al Ejecutivo Estatal, a los Ayuntamientos en sus respectivos ámbitos de injerencia, con la coadyuvancia de dependencias y entidades de la administración pública.*
 
-La planeación del desarrollo rural corresponde al Consejo Estatal, a los Consejos Regionales, a los Consejos Municipales y a los Consejos Comunitarios dentro de sus respectivos territorios, en el marco de las disposiciones de la Ley Federal de Desarrollo Rural Sustentable y a Ley de Planeación del Estado de Morelos y demás normatividad aplicable.
+*La planeación del desarrollo rural corresponde al Consejo Estatal, a los Consejos Regionales, a los Consejos Municipales y a los Consejos Comunitarios dentro de sus respectivos territorios, en el marco de las disposiciones de la Ley Federal de Desarrollo Rural Sustentable y a Ley de Planeación del Estado de Morelos y demás normatividad aplicable.*
 
 ###### ARTICULO 17.
 
@@ -563,17 +563,17 @@ En cualquiera de las regiones se deberá promover la agroecología a través de 
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 609, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/26. Antes decía: ARTICULO 19.- …*
 
-I. y II. …
+*I. y II. …*
 
-III. Región Noreste con: Yecapixtla, Ocuituco, Tetela del Volcán, Zacualpan de Amilpas y Temoac;
+*III. Región Noreste con: Yecapixtla, Ocuituco, Tetela del Volcán, Zacualpan de Amilpas y Temoac;*
 
-IV. …
+*IV. …*
 
-V. Región Oriente con: Jantetelco, Jonacatepec, Tepalcingo y Axochiapan;
+*V. Región Oriente con: Jantetelco, Jonacatepec, Tepalcingo y Axochiapan;*
 
-VI. Región Sur con; Tlaltizapán, Puente de Ixtla, Zacatepec, Jojutla y Tlaquiltenango; y
+*VI. Región Sur con; Tlaltizapán, Puente de Ixtla, Zacatepec, Jojutla y Tlaquiltenango; y*
 
-VII. Región Poniente con; Miacatlán, Coatlán del Rió, Tetecala, Mazatepec y Amacuzac.
+*VII. Región Poniente con; Miacatlán, Coatlán del Rió, Tetecala, Mazatepec y Amacuzac.*
 
 ###### ARTICULO 20.
 
@@ -591,11 +591,11 @@ El Comité Técnico, será presidido por la Persona Titular de la Secretaría, y
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 609, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/26. Antes decía: ARTICULO \*21.- Se crea el Comité Técnico Consultivo, como órgano de apoyo al Consejo Estatal, con representantes que éste determine y que cuenten con amplio reconocimiento y capacidad técnica demostrada, y con la participación permanente de un representante de la Comisión de Desarrollo Agropecuario del Congreso del Estado, el cual tendrá derecho a voz pero no a voto.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 609, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/26. Antes decía: ARTICULO 21.- Se crea el Comité Técnico Consultivo, como órgano de apoyo al Consejo Estatal, con representantes que éste determine y que cuenten con amplio reconocimiento y capacidad técnica demostrada, y con la participación permanente de un representante de la Comisión de Desarrollo Agropecuario del Congreso del Estado, el cual tendrá derecho a voz pero no a voto.*
 
-Dentro de este mismo, se creará un Subcomité Técnico Especializado en turismo rural, que estará integrado por empresas de turismo comunitario rural y/o prestadores de servicios turísticos de la materia, como un área de apoyo del Comité Técnico Consultivo.
+*Dentro de este mismo, se creará un Subcomité Técnico Especializado en turismo rural, que estará integrado por empresas de turismo comunitario rural y/o prestadores de servicios turísticos de la materia, como un área de apoyo del Comité Técnico Consultivo.*
 
-A las reuniones del Subcomité Técnico Especializado asistirán como invitados permanentes los representantes de la Secretaría de Turismo Estatal y de la Comisión de Turismo del Congreso del Estado de Morelos, con derecho a voz solamente.
+*A las reuniones del Subcomité Técnico Especializado asistirán como invitados permanentes los representantes de la Secretaría de Turismo Estatal y de la Comisión de Turismo del Congreso del Estado de Morelos, con derecho a voz solamente.*
 
 *REFORMA VIGENTE.- Adicionados los párrafos segundo y tercero por artículo primero del Decreto No. 1267, publicado en el Periódico Oficial “Tierra y Libertad”, No. 4916, de fecha 2011/09/01. Vigencia 2011/09/02.*
 
@@ -617,7 +617,7 @@ VI. Las demás que se establezcan en su reglamento de integración y funcionamie
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 609, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/26. Antes decía: ARTICULO \*22.- El Comité Técnico y el Subcomité Técnico especializado serán presididos por el Secretario de Desarrollo Agropecuario.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 609, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/26. Antes decía: ARTICULO 22.- El Comité Técnico y el Subcomité Técnico especializado serán presididos por el Secretario de Desarrollo Agropecuario.*
 
 *REFORMA VIGENTE.- Reformado por artículo segundo del Decreto No. 1267, publicado en el Periódico Oficial “Tierra y Libertad”, No. 4916, de fecha 2011/09/01. Vigencia 2011/09/02. Antes decía: El Comité Técnico será presidido por el Secretario de Desarrollo Agropecuario.*
 
@@ -767,21 +767,21 @@ XI. Las demás necesarias para el cumplimiento del objeto de esta Ley.
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 609, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/26. Antes decía: ARTÍCULO \*27.- …*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 609, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/26. Antes decía: ARTÍCULO 27.- …*
 
-I. y II. …
+*I. y II. …*
 
-III. Fomento a la investigación, capacitación y transferencia tecnológica;
+*III. Fomento a la investigación, capacitación y transferencia tecnológica;*
 
-IV. a la XI. …
+*IV. a la XI. …*
 
 *REFORMA VIGENTE.- Se reforma la fracción IX, se adiciona la fracción X, recorriéndose en su orden la subsecuente, por ARTÍCULO ÚNICO del Decreto No. 80, publicado en el Periódico Oficial “Tierra y Libertad”, número 6414, de fecha 2025/04/09. Vigencia: 2025/04/10. Antes decía: ARTICULO 27.- …*
 
-I. a la VIII. …
+*I. a la VIII. …*
 
-IX. La reclasificación de los municipios y localidades marginadas atendiendo a la realidad estatal, además de lo que especifica la normatividad federal; y
+*IX. La reclasificación de los municipios y localidades marginadas atendiendo a la realidad estatal, además de lo que especifica la normatividad federal; y*
 
-X. Las demás necesarias para el cumplimiento del objeto de esta Ley.
+*X. Las demás necesarias para el cumplimiento del objeto de esta Ley.*
 
 ###### ARTICULO 28.
 
@@ -869,25 +869,25 @@ XVII. Los demás que se consideren en el propio Consejo Estatal.
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 609, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/26. Antes decía: ARTICULO 33.- Son atribuciones del Consejo Estatal del Desarrollo Rural Sustentable, entre otras que señala la Ley, establecer a través de la información y metodología disponibles en las diferentes dependencias y entidades públicas y privadas, una tipología de productores y sujetos del ámbito rural elegibles para canalizar adecuadamente los apoyos del desarrollo rural.*
 
-…
+*…*
 
-I. a la VIII. …
+*I. a la VIII. …*
 
-IX. Investigación y transferencia tecnológica;
+*IX. Investigación y transferencia tecnológica;*
 
-X. …
+*X. …*
 
-XI. Inspección y certificación de semillas;
+*XI. Inspección y certificación de semillas;*
 
-XII. Normalización e inspección de productos agropecuarios y del almacenamiento;
+*XII. Normalización e inspección de productos agropecuarios y del almacenamiento;*
 
-XIII. …
+*XIII. …*
 
-XIV. Capacitación y asistencia técnica rural integral;
+*XIV. Capacitación y asistencia técnica rural integral;*
 
-XV. Asuntos Agrarios que afectan al Desarrollo Rural Sustentable, y
+*XV. Asuntos Agrarios que afectan al Desarrollo Rural Sustentable, y*
 
-XVI. Los demás que se consideren en el propio Consejo Estatal.
+*XVI. Los demás que se consideren en el propio Consejo Estatal.*
 
 ###### ARTICULO 34.
 
@@ -929,9 +929,9 @@ XIV. Las demás que les asignen esta Ley, los reglamentos de la misma y los conv
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 609, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/26. Antes decía: ARTÍCULO 35.- …*
 
-I. a la XII. …
+*I. a la XII. …*
 
-XIII. Las demás que les asignen esta Ley, los reglamentos de la misma y los convenios que conforme a dichos ordenamientos se celebren.
+*XIII. Las demás que les asignen esta Ley, los reglamentos de la misma y los convenios que conforme a dichos ordenamientos se celebren.*
 
 ###### ARTÍCULO 36.
 
@@ -941,9 +941,9 @@ Además, contará con la participación permanente de una persona representante 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 609, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/26. Antes decía: ARTÍCULO \*36.- El Consejo Municipal de Desarrollo Rural Sustentable podrá ser presidido por el Presidente Municipal y participarán servidores públicos del Gobierno Estatal, representantes en el Municipio, de las dependencias federales, de la Comisión Intersecretarial para el Desarrollo Rural Sustentable y representantes de las organizaciones sociales y privadas con cobertura en el Municipio.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 609, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/26. Antes decía: ARTÍCULO 36.- El Consejo Municipal de Desarrollo Rural Sustentable podrá ser presidido por el Presidente Municipal y participarán servidores públicos del Gobierno Estatal, representantes en el Municipio, de las dependencias federales, de la Comisión Intersecretarial para el Desarrollo Rural Sustentable y representantes de las organizaciones sociales y privadas con cobertura en el Municipio.*
 
-Además, contará con la participación permanente de un representante de la Comisión de Desarrollo Agropecuario del Congreso del Estado, el cual tendrá́ derecho a voz pero no a voto.
+*Además, contará con la participación permanente de un representante de la Comisión de Desarrollo Agropecuario del Congreso del Estado, el cual tendrá derecho a voz pero no a voto.*
 
 *REFORMA VIGENTE.- Se adiciona un segundo párrafo al artículo 36, por ARTICULO ÚNICO del Decreto No. 807, publicado en el Periódico Oficial “Tierra y Libertad” No. 6180, de fecha 2023/03/29. Vigencia 2023/03/30. Antes decía: ARTÍCULO 36.- El Consejo Municipal de Desarrollo Rural Sustentable podrá ser presidido por el Presidente Municipal y participarán servidores públicos del Gobierno Estatal, representantes en el Municipio, de las dependencias federales, de la Comisión Intersecretarial para el Desarrollo Rural Sustentable y representantes de las organizaciones sociales y privadas con cobertura en el Municipio.*
 
@@ -975,9 +975,9 @@ X. Difusión.
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 609, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/26. Antes decía: ARTÍCULO 37.- …*
 
-I. La planeación de desarrollo rural integral y sustentable;
+*I. La planeación de desarrollo rural integral y sustentable;*
 
-II. a la X. …
+*II. a la X. …*
 
 ###### ARTÍCULO 38.
 
@@ -1015,11 +1015,11 @@ IX. Elaborar el Reglamento Interno del Consejo.
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 609, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/26. Antes decía: ARTICULO 39.- …*
 
-I. y II. …
+*I. y II. …*
 
-III. Hacer propuestas para la realización de obras y acciones en beneficio de la comunidad, de acuerdo a los lineamientos del Programa Especial Concurrente (PEC) y mediante el método de planeación participativa;
+*III. Hacer propuestas para la realización de obras y acciones en beneficio de la comunidad, de acuerdo a los lineamientos del Programa Especial Concurrente (PEC) y mediante el método de planeación participativa;*
 
-IV. a la IX. …
+*IV. a la IX. …*
 
 ###### ARTÍCULO 40.
 
@@ -1081,21 +1081,21 @@ XXVII. Las demás que le confieran las leyes.
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 609, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/26. Antes decía: ARTICULO \*40.- Es competencia de la Secretaría de Desarrollo Agropecuario;*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 609, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/26. Antes decía: ARTICULO 40.- Es competencia de la Secretaría de Desarrollo Agropecuario;*
 
-I. a la III. …
+*I. a la III. …*
 
-IV. Fomentar y apoyar los Programas de Investigación en: agricultura, ganadería, acuacultura, apicultura, avicultura, así como de investigación social y divulgación de técnicas y sistemas innovadores que mejoren la productividad en el sector;
+*IV. Fomentar y apoyar los Programas de Investigación en: agricultura, ganadería, acuacultura, apicultura, avicultura, así como de investigación social y divulgación de técnicas y sistemas innovadores que mejoren la productividad en el sector;*
 
-V. a la XI. …
+*V. a la XI. …*
 
-XII. Realizar campañas permanentes para prevenir y combatir con productos autorizados: plagas y enfermedades que atacan las especies vegetales y animales, en coordinación con las dependencias y entidades competentes;
+*XII. Realizar campañas permanentes para prevenir y combatir con productos autorizados: plagas y enfermedades que atacan las especies vegetales y animales, en coordinación con las dependencias y entidades competentes;*
 
-XIII. a la XXII. …
+*XIII. a la XXII. …*
 
-XXIII. Promover la cultura empresarial en el sector rural;
+*XXIII. Promover la cultura empresarial en el sector rural;*
 
-XXIV. a la XXVII. …
+*XXIV. a la XXVII. …*
 
 *REFORMA VIGENTE.- Reformada la fracción XV por artículo único del Decreto No. 257, publicado en el Periódico Oficial “Tierra y Libertad” No. 5722 Segunda Sección de fecha 2019/07/10. Vigencia: 2019/07/11. Antes decía: XV. Participar en la organización y patrocinio de ferias, exposiciones, concursos forestales, agrícolas, ganaderos, avícolas, frutícolas, artesanales y de servicios rurales en el Estado, en coordinación con las autoridades competentes;*
 
@@ -1333,9 +1333,9 @@ Derogado
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se deroga el presente artículo, por la disposición SÉPTIMA transitoria de la Ley de Desarrollo Rural Sustentable del Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 6199, de fecha 2023/05/31. Antes decía: ARTÍCULO \*66 SEXIES. La protección y conservación de las abejas, debe ser prioritaria en el estado de Morelos, por los beneficios que otorgan a la conservación de la biodiversidad y los servicios ambientales a través de la polinización tanto en plantas de la vegetación natural como la cultivada.*
+*REFORMA VIGENTE.- Se deroga el presente artículo, por la disposición SÉPTIMA transitoria de la Ley de Desarrollo Rural Sustentable del Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 6199, de fecha 2023/05/31. Antes decía: ARTÍCULO 66 SEXIES. La protección y conservación de las abejas, debe ser prioritaria en el estado de Morelos, por los beneficios que otorgan a la conservación de la biodiversidad y los servicios ambientales a través de la polinización tanto en plantas de la vegetación natural como la cultivada.*
 
-La secretaría se coordinará con autoridades federales, estatales y municipales para la prevención y el control de actividades de las personas que dañen a las abejas y a la apicultura, sujetándose a las normas, lineamientos y procedimientos que se establezcan a nivel federal.
+*La secretaría se coordinará con autoridades federales, estatales y municipales para la prevención y el control de actividades de las personas que dañen a las abejas y a la apicultura, sujetándose a las normas, lineamientos y procedimientos que se establezcan a nivel federal.*
 
 *REFORMA SIN VIGENCIA.- Adicionado por artículo único del Decreto No. 1312, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07.*
 
@@ -1345,7 +1345,7 @@ Derogado
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se deroga el presente artículo, por la disposición SÉPTIMA transitoria de la Ley de Desarrollo Rural Sustentable del Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 6199, de fecha 2023/05/31. Antes decía: ARTÍCULO \*66 SEPTIES. La Secretaría de Desarrollo Agropecuario, deberá firmar con asociaciones apícolas o instituciones educativas convenios de colaboración para elaborar un plan de capacitación para las áreas municipales de protección civil y las de ecología y protección al medio ambiente, con la finalidad de instruirlos para el cuidado, preservación y retiro de enjambres de abejas, así como la importancia de salvaguardarlas. Además de realizar campañas de concientización ciudadana acerca del cuidado y preservación de las abejas.*
+*REFORMA VIGENTE.- Se deroga el presente artículo, por la disposición SÉPTIMA transitoria de la Ley de Desarrollo Rural Sustentable del Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 6199, de fecha 2023/05/31. Antes decía: ARTÍCULO 66 SEPTIES. La Secretaría de Desarrollo Agropecuario, deberá firmar con asociaciones apícolas o instituciones educativas convenios de colaboración para elaborar un plan de capacitación para las áreas municipales de protección civil y las de ecología y protección al medio ambiente, con la finalidad de instruirlos para el cuidado, preservación y retiro de enjambres de abejas, así como la importancia de salvaguardarlas. Además de realizar campañas de concientización ciudadana acerca del cuidado y preservación de las abejas.*
 
 *REFORMA SIN VIGENCIA.- Adicionado por artículo único del Decreto No. 1312, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07.*
 
@@ -1355,7 +1355,7 @@ Derogado
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se deroga el presente artículo, por la disposición SÉPTIMA transitoria de la Ley de Desarrollo Rural Sustentable del Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 6199, de fecha 2023/05/31. Antes decía: ARTÍCULO \*66 OCTIES. Las Secretarias de Desarrollo Agropecuario, de Medio Ambiente y Recursos Naturales y las autoridades municipales, en el ámbito de su competencia, promoverán campañas de concientización ciudadana acerca del cuidado y preservación de las abejas, en las que se fomenten conductas de respeto por parte del ser humano hacia ellas.*
+*REFORMA VIGENTE.- Se deroga el presente artículo, por la disposición SÉPTIMA transitoria de la Ley de Desarrollo Rural Sustentable del Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 6199, de fecha 2023/05/31. Antes decía: ARTÍCULO 66 OCTIES. Las Secretarias de Desarrollo Agropecuario, de Medio Ambiente y Recursos Naturales y las autoridades municipales, en el ámbito de su competencia, promoverán campañas de concientización ciudadana acerca del cuidado y preservación de las abejas, en las que se fomenten conductas de respeto por parte del ser humano hacia ellas.*
 
 *REFORMA SIN VIGENCIA.- Adicionado por artículo único del Decreto No. 1312, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07.*
 
@@ -1365,7 +1365,7 @@ Derogado
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se deroga el presente artículo, por la disposición SÉPTIMA transitoria de la Ley de Desarrollo Rural Sustentable del Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 6199, de fecha 2023/05/31. Antes decía: ARTÍCULO \*66 NONIES. La Secretaría de Desarrollo Agropecuario en coordinación con las Comisiones Legislativas de Desarrollo Agropecuario y Medio Ambiente, Recursos Naturales y Agua, así como las autoridades municipales, para conmemorar el día mundial de las abejas, que se celebra el 20 de mayo, se implementará en el estado el 20 de mayo de cada año como el “DÍA ESTATAL DE LAS ABEJAS” y para ello se organizara un concurso estatal, así como programas de actividades sociales y culturales, con la amplia participación de la ciudadanía.*
+*REFORMA VIGENTE.- Se deroga el presente artículo, por la disposición SÉPTIMA transitoria de la Ley de Desarrollo Rural Sustentable del Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 6199, de fecha 2023/05/31. Antes decía: ARTÍCULO 66 NONIES. La Secretaría de Desarrollo Agropecuario en coordinación con las Comisiones Legislativas de Desarrollo Agropecuario y Medio Ambiente, Recursos Naturales y Agua, así como las autoridades municipales, para conmemorar el día mundial de las abejas, que se celebra el 20 de mayo, se implementará en el estado el 20 de mayo de cada año como el “DÍA ESTATAL DE LAS ABEJAS” y para ello se organizara un concurso estatal, así como programas de actividades sociales y culturales, con la amplia participación de la ciudadanía.*
 
 *REFORMA SIN VIGENCIA.- Adicionado por artículo único del Decreto No. 1312, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07.*
 
@@ -1375,17 +1375,17 @@ Derogado
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se deroga el presente artículo, por la disposición SÉPTIMA transitoria de la Ley de Desarrollo Rural Sustentable del Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 6199, de fecha 2023/05/31. Antes decía: ARTÍCULO \*66 DECIES. Para la conservación y protección de las abejas, los ayuntamientos, deberán:*
+*REFORMA VIGENTE.- Se deroga el presente artículo, por la disposición SÉPTIMA transitoria de la Ley de Desarrollo Rural Sustentable del Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 6199, de fecha 2023/05/31. Antes decía: ARTÍCULO 66 DECIES. Para la conservación y protección de las abejas, los ayuntamientos, deberán:*
 
-a) Atender las denuncias sobre riesgos relacionados con la presencia de abejas;
+*a) Atender las denuncias sobre riesgos relacionados con la presencia de abejas;*
 
-b) Fomentar la participación de asociaciones civiles protectoras del medio ambiente, en la instrumentación de acciones de protección y preservación de las abejas;
+*b) Fomentar la participación de asociaciones civiles protectoras del medio ambiente, en la instrumentación de acciones de protección y preservación de las abejas;*
 
-c) Contemplar en sus ordenamientos municipales, las acciones para la protección, cuidado y conservación de las abejas;
+*c) Contemplar en sus ordenamientos municipales, las acciones para la protección, cuidado y conservación de las abejas;*
 
-d) Celebrar convenios con el estado para capacitar a los cuerpos de protección civil y bomberos en el manejo y protección de enjambres.
+*d) Celebrar convenios con el estado para capacitar a los cuerpos de protección civil y bomberos en el manejo y protección de enjambres.*
 
-En la atención de denuncias por riesgo de colmenas, las autoridades municipales en la medida de lo posible, deberá de preservar la integridad del enjambre y llevarlo a su habitad o entregarlo a los apicultores.
+*En la atención de denuncias por riesgo de colmenas, las autoridades municipales en la medida de lo posible, deberá de preservar la integridad del enjambre y llevarlo a su habitad o entregarlo a los apicultores.*
 
 *REFORMA SIN VIGENCIA.- Adicionado por artículo único del Decreto No. 1312, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07.*
 
@@ -1395,7 +1395,7 @@ Derogado
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se deroga el presente artículo, por la disposición SÉPTIMA transitoria de la Ley de Desarrollo Rural Sustentable del Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 6199, de fecha 2023/05/31. Antes decía: ARTÍCULO \*66 UNDECIES. La captura y destrucción de los enjambres se realizará exclusivamente por personal autorizado por las autoridades correspondientes, ajustando su labor en todo momento a las normas oficiales que para tal efecto se establezcan*
+*REFORMA VIGENTE.- Se deroga el presente artículo, por la disposición SÉPTIMA transitoria de la Ley de Desarrollo Rural Sustentable del Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 6199, de fecha 2023/05/31. Antes decía: ARTÍCULO 66 UNDECIES. La captura y destrucción de los enjambres se realizará exclusivamente por personal autorizado por las autoridades correspondientes, ajustando su labor en todo momento a las normas oficiales que para tal efecto se establezcan*
 
 *REFORMA SIN VIGENCIA.- Adicionado por artículo único del Decreto No. 1312, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/10/07.*
 
@@ -1419,13 +1419,13 @@ IV. Reconocer que las campesinas, campesinos, integrantes de las comunidades ind
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 609, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/26. Antes decía: ARTICULO 67.- El rescate de la cultura tradicional para hacer producir la tierra, conservando los recursos naturales tiene como propósitos:*
 
-I. Garantizar que los métodos tradicionales de producción y conservación de los recursos naturales, tengan la misma importancia económica y social que la agricultura de carácter comercial;
+*I. Garantizar que los métodos tradicionales de producción y conservación de los recursos naturales, tengan la misma importancia económica y social que la agricultura de carácter comercial;*
 
-II. Fortalecer el modelo de producción diversificado para el autoconsumo, que eleve significativamente el nivel de nutrición de las comunidades rurales en el corto y largo plazo, consolidando la identidad y cohesión social;
+*II. Fortalecer el modelo de producción diversificado para el autoconsumo, que eleve significativamente el nivel de nutrición de las comunidades rurales en el corto y largo plazo, consolidando la identidad y cohesión social;*
 
-III. Mostrar que son viables los modelos alternativos y propios, que consideran a la tierra no sólo como un medio de producción, sino como un espacio de recreación e identidad cultural, social, económica, política; y
+*III. Mostrar que son viables los modelos alternativos y propios, que consideran a la tierra no sólo como un medio de producción, sino como un espacio de recreación e identidad cultural, social, económica, política; y*
 
-IV. Reconocer que los productores rurales y la población rural en general, han hecho grandes aportes con el conocimiento empírico sobre el ambiente, desarrollo y aplicación de tecnologías adecuadas, adaptación de cultivos, aprovechamiento de plantas para fines medicinales, ornamentales e industriales, no solo para su propio desarrollo, sino también aportando valores sociales y culturales a la sociedad en su conjunto.
+*IV. Reconocer que los productores rurales y la población rural en general, han hecho grandes aportes con el conocimiento empírico sobre el ambiente, desarrollo y aplicación de tecnologías adecuadas, adaptación de cultivos, aprovechamiento de plantas para fines medicinales, ornamentales e industriales, no solo para su propio desarrollo, sino también aportando valores sociales y culturales a la sociedad en su conjunto.*
 
 ###### ARTÍCULO 68.
 
@@ -1445,11 +1445,11 @@ V. Fomentar la integración de prácticas agroecológicas dentro de los modelos 
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 609, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/26. Antes decía: ARTICULO 68.- La Secretaría en coordinación con las Dependencias de la administración pública estatal o federal que corresponda, los gobiernos municipales, los productores rurales y sus organizaciones, realizará en materia de cultura tradicional e identidad cultural las siguientes acciones:*
 
-I. y II. …
+*I. y II. …*
 
-III. Diseñar e implementar los programas y apoyos, dirigidos a rescatar la cultura e identidad relacionada con la producción y conservación tradicional, que incluya el fortalecimiento de sus formas tradicionales de gobierno y de toma de decisiones, la capacitación de núcleos dirigentes en cuestiones culturales, recuperación de la lengua autóctona y preservación de la memoria histórica; y
+*III. Diseñar e implementar los programas y apoyos, dirigidos a rescatar la cultura e identidad relacionada con la producción y conservación tradicional, que incluya el fortalecimiento de sus formas tradicionales de gobierno y de toma de decisiones, la capacitación de núcleos dirigentes en cuestiones culturales, recuperación de la lengua autóctona y preservación de la memoria histórica; y*
 
-IV. Fortalecer la identidad cultural de los productores rurales, incluidas las comunidades indígenas, a fin de que puedan expresar y desarrollar sus modos de producción y conservación de los recursos, así como su idioma, tradición, toma de decisiones, como expresión de una cultura propia.
+*IV. Fortalecer la identidad cultural de los productores rurales, incluidas las comunidades indígenas, a fin de que puedan expresar y desarrollar sus modos de producción y conservación de los recursos, así como su idioma, tradición, toma de decisiones, como expresión de una cultura propia.*
 
 ###### ARTÍCULO 69.
 
@@ -1573,15 +1573,15 @@ XVI. Las demás aplicables.
 
 *REFORMA VIGENTE.- Reformadas las fracciones I, III, VI, IX, XI y XII por artículo único del Decreto No. 257, publicado en el Periódico Oficial “Tierra y Libertad” No. 5722 Segunda Sección de fecha 2019/07/10. Vigencia: 2019/07/11. Antes decía: I. Vigilar el cumplimiento de las normas oficiales mexicanas y técnicas, y generar en su caso, aquellas que en la entidad sean necesarias para el control y uso de plaguicidas, fertilizantes, medicamentos biológicos y sustancias toxicas en las áreas agrícolas, pecuarias y acuícolas, que permitan obtener productos de calidad certificada;*
 
-III. Apoyar a la autoridad correspondiente en la inspección de empresas fabricantes, distribuidoras y comercializadoras de insumos y productos químicos y biológicos para uso agropecuario, acuícola y forestal;
+*III. Apoyar a la autoridad correspondiente en la inspección de empresas fabricantes, distribuidoras y comercializadoras de insumos y productos químicos y biológicos para uso agropecuario, acuícola y forestal;*
 
-VI. Mantener un registro de los productos con nula o baja residualidad, que puedan ser utilizados en las campañas sanitarias agrícolas, ganaderas y forestales;
+*VI. Mantener un registro de los productos con nula o baja residualidad, que puedan ser utilizados en las campañas sanitarias agrícolas, ganaderas y forestales;*
 
-IX. Apoyar a la autoridad correspondiente en la inspección de: granjas pecuarias, acuícolas, avícolas, salas de sacrificio animal y demás áreas de proceso y comercialización, para verificar el cumplimiento de las normas sanitarias;
+*IX. Apoyar a la autoridad correspondiente en la inspección de: granjas pecuarias, acuícolas, avícolas, salas de sacrificio animal y demás áreas de proceso y comercialización, para verificar el cumplimiento de las normas sanitarias;*
 
-XI. Instrumentar programas específicos para detectar, prevenir, controlar y combatir plagas y enfermedades en la agricultura, ganadería, y acuacultura;
+*XI. Instrumentar programas específicos para detectar, prevenir, controlar y combatir plagas y enfermedades en la agricultura, ganadería, y acuacultura;*
 
-XII. Coordinar acciones con los tres órdenes de gobierno para la inspección, verificación, control sanitario y certificación de todos los productos y subproductos agropecuarios y acuícolas, así como de la aplicación de sanciones;
+*XII. Coordinar acciones con los tres órdenes de gobierno para la inspección, verificación, control sanitario y certificación de todos los productos y subproductos agropecuarios y acuícolas, así como de la aplicación de sanciones;*
 
 ###### ARTICULO 81.
 
@@ -1735,17 +1735,17 @@ VII. Evaluar, validar, registrar y difundir tecnologías, procesos, insumos, equ
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 609, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/26. Antes decía: ARTICULO \*95.- El Ejecutivo Estatal, a través de la Secretaría y los propios productores, estructurarán el Sistema Estatal de Investigación y Transferencia Tecnológica para el Desarrollo Rural Sustentable, orientado a los propósitos siguientes:*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 609, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/26. Antes decía: ARTICULO 95.- El Ejecutivo Estatal, a través de la Secretaría y los propios productores, estructurarán el Sistema Estatal de Investigación y Transferencia Tecnológica para el Desarrollo Rural Sustentable, orientado a los propósitos siguientes:*
 
-I. a la VI. …
+*I. a la VI. …*
 
-VII. Evaluar, validar, registrar y difundir tecnologías, procesos, insumos equipos y servicios técnicos.
+*VII. Evaluar, validar, registrar y difundir tecnologías, procesos, insumos equipos y servicios técnicos.*
 
 *REFORMA VIGENTE.- Reformadas las fracciones II, IV y VI por artículo único del Decreto No. 257, publicado en el Periódico Oficial “Tierra y Libertad” No. 5722 Segunda Sección de fecha 2019/07/10. Vigencia: 2019/07/11. Antes decía: II. Fortalecer la generación participativa, validación, transferencia y adopción de tecnología agropecuaria y acuícola, así como en la definición de las políticas en materia de investigación y transferencia tecnológica;*
 
-IV. Propiciar la vinculación de los centros de investigación y docencia agropecuaria y forestal de carácter internacional, nacional, estatal y local, con los habitantes y productores rurales;
+*IV. Propiciar la vinculación de los centros de investigación y docencia agropecuaria y forestal de carácter internacional, nacional, estatal y local, con los habitantes y productores rurales;*
 
-VI. Facilitar la investigación y la transferencia tecnológica para la eficaz reconversión productiva hacia cultivos, especies pecuarias y acuícolas, entre otros, que sean competitivas, fortalezcan la producción, incorporen mayor valor agregado y consoliden las cadenas productivas para elevar la calidad de vida en el medio rural; y
+*VI. Facilitar la investigación y la transferencia tecnológica para la eficaz reconversión productiva hacia cultivos, especies pecuarias y acuícolas, entre otros, que sean competitivas, fortalezcan la producción, incorporen mayor valor agregado y consoliden las cadenas productivas para elevar la calidad de vida en el medio rural; y*
 
 ###### ARTICULO 96.
 
@@ -1855,9 +1855,9 @@ XI. Priorizar la implementación de los Espacios de Transición Agroecológica (
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 609, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/26. Antes decía: ARTICULO 107.- …*
 
-I. a la IX. …
+*I. a la IX. …*
 
-X. En general contribuir a elevar el nivel educativo y tecnológico en el medio rural.
+*X. En general contribuir a elevar el nivel educativo y tecnológico en el medio rural.*
 
 ###### ARTICULO 108.
 
@@ -1911,11 +1911,11 @@ XI. Las demás atribuciones necesarias para el cumplimiento de los propósitos q
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 609, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/26. Antes decía: ARTICULO 109.- …*
 
-I. a la IX. …
+*I. a la IX. …*
 
-X. Establecer los procedimientos de evaluación continua y la integración de un padrón calificado de prestadores de servicios profesionales; y
+*X. Establecer los procedimientos de evaluación continua y la integración de un padrón calificado de prestadores de servicios profesionales; y*
 
-XI. Las demás atribuciones necesarias para el cumplimiento de los propósitos que le determina esta Ley.
+*XI. Las demás atribuciones necesarias para el cumplimiento de los propósitos que le determina esta Ley.*
 
 *OBSERVACIÓN GENERAL.- Derivado del análisis del articulado dentro del cuerpo del Decreto No. 609, se observa la duplicidad de las fracciones XI, únicamente por cuanto a su numeración y así en su contenido. Sin que a la fecha exista fe de erratas al respecto.*
 
@@ -1955,9 +1955,9 @@ VIII. Las demás materias que impulsen el desarrollo rural integral sustentable.
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 609, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/26. Antes decía: ARTÍCULO 112.- …*
 
-I. a la VI. …
+*I. a la VI. …*
 
-VII. Las demás materias que impulsen el desarrollo rural integral sustentable.
+*VII. Las demás materias que impulsen el desarrollo rural integral sustentable.*
 
 ### TÍTULO CUARTO · DE LA ORGANIZACIÓN PRODUCTIVA, EL DESARROLLO SOCIAL, EL DERECHO CIUDADANO DE DENUNCIA Y LA CONTRALORÍA SOCIAL
 
@@ -2055,7 +2055,7 @@ Bajo el principio de equidad y para disminuir las asimetrías, la Secretaría, c
 
 ###### ARTÍCULO 128.
 
-Toda persona, grupos sociales, organizaciones no gubernamentales, asociaciones y sociedades podrán presentar denuncias ante las autoridades competentes de los hechos, acciones y omisiones que:
+Toda persona, grupos sociales, organizaciones no gubernamentales, asociaciones y sociedades podrán presentar denuncias ante las autoridades competentes de los hechos, acciones y omisiones que:
 
 I. Cause daño a los recursos naturales, la biodiversidad, la soberanía, la seguridad alimentaria;
 
@@ -2083,7 +2083,7 @@ XI. Se cometa en contravención a lo dispuesto en la presente Ley y demás orden
 
 *REFORMA VIGENTE.- Se Reforma el Artículo 128, por ARTÍCULO ÚNICO del Decreto No. 1278, publicado en el Periódico Oficial “Tierra y Libertad” No. 6228 Extraordinaria, de fecha 2023/09/14. Vigencia 2023/09/15. Antes decía: ARTICULO 128.- Toda persona que acredite interés jurídico o interés social en los supuestos de las fracciones I, II y III, podrá presentar quejas y/o denuncias ante las autoridades competentes de los hechos, acciones y omisiones que:*
 
-I. a la XI. …
+*I. a la XI. …*
 
 ###### ARTÍCULO 129.
 
@@ -2095,7 +2095,7 @@ El denunciante podrá aportar todos los elementos de prueba con los que cuente p
 
 *REFORMA VIGENTE.- Se Reforma el Artículo 129, por ARTÍCULO ÚNICO del Decreto No. 1278, publicado en el Periódico Oficial “Tierra y Libertad” No. 6228 Extraordinaria, de fecha 2023/09/14. Vigencia 2023/09/15. Antes decía: ARTICULO 129.- A toda persona que presente queja o denuncia, a petición de parte, tendrá la orientación requerida, con el objeto de coadyuvar en la defensa de los intereses de los productores rurales y en general de los habitantes del medio rural, ante las autoridades que corresponda.*
 
-El denunciante o quejoso deberá aportar todos los elementos de prueba con que cuente para sustentar su denuncia y se tramitará conforme al procedimiento establecido por la legislación correspondiente; es supletorio el Código Procesal Civil para el Estado Libre y Soberano de Morelos.
+*El denunciante o quejoso deberá aportar todos los elementos de prueba con que cuente para sustentar su denuncia y se tramitará conforme al procedimiento establecido por la legislación correspondiente; es supletorio el Código Procesal Civil para el Estado Libre y Soberano de Morelos.*
 
 #### CAPÍTULO V · DE LA CONTRALORÍA SOCIAL
 

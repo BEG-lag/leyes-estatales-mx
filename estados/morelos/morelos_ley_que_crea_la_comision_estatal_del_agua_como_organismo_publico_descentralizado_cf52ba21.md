@@ -115,11 +115,11 @@ Para el ejercicio de sus atribuciones, la Comisión Estatal del Agua podrá cele
 
 *REFORMA VIGENTE.- Reformado en sus párrafos primero y último y las fracciones I y XIX por artículo Segundo, y se adiciona una fracción XXXIII, recorriéndose en su orden la actual XXIII para ser XXXIV por artículo Tercero del Decreto No. 8, publicado en el Periódico Oficial “Tierra y Libertad” No. 5035 de fecha 2012/10/15. Vigencia 2012/10/16. Antes decían: La Comisión Estatal del Agua y Medio Ambiente tendrá las siguientes funciones en materia de agua, sin menoscabo de las conferidas a los Ayuntamientos u Organismos Operadores de Agua Potable:*
 
-I. Proponer las acciones relativas a la planeación y programación hidráulica, en el ámbito de su competencia, en coordinación con los organismos federales cuando así se requiera; así como con los ayuntamientos y organismos prestadores del servicio de agua potable;
+*I. Proponer las acciones relativas a la planeación y programación hidráulica, en el ámbito de su competencia, en coordinación con los organismos federales cuando así se requiera; así como con los ayuntamientos y organismos prestadores del servicio de agua potable;*
 
-XIX. Conocer de todos los asuntos que en forma general o específica interesen al buen funcionamiento de los servicios públicos de agua potable ecología y medio ambiente, así como del reuso de las aguas residuales;
+*XIX. Conocer de todos los asuntos que en forma general o específica interesen al buen funcionamiento de los servicios públicos de agua potable ecología y medio ambiente, así como del reuso de las aguas residuales;*
 
-Para el ejercicio de sus atribuciones, la Comisión Estatal del Agua y Medio Ambiente podrá celebrar acuerdos de coordinación con los Ayuntamientos, otros estados y la Federación. Igualmente, podrá celebrar acuerdos de coordinación con instituciones de otros países, observando para ello, la legislación aplicable.
+*Para el ejercicio de sus atribuciones, la Comisión Estatal del Agua y Medio Ambiente podrá celebrar acuerdos de coordinación con los Ayuntamientos, otros estados y la Federación. Igualmente, podrá celebrar acuerdos de coordinación con instituciones de otros países, observando para ello, la legislación aplicable.*
 
 ###### Artículo 4.
 
@@ -129,35 +129,35 @@ Derogado
 
 *REFORMA VIGENTE.- Derogado por artículo Cuarto del Decreto No. 8, publicado en el Periódico Oficial “Tierra y Libertad” No. 5035 de fecha 2012/10/15. Vigencia 2012/10/16. Antes decía: La Comisión Estatal del Agua y Medio Ambiente tendrá las siguientes funciones en materia de equilibrio ecológico y protección al ambiente, sin menoscabo de las que la propia Ley en la materia le concede:*
 
-I. Ejercer las atribuciones que la Ley del Equilibrio Ecológico y la Protección al Ambiente confiere al Ejecutivo Estatal y a sus dependencias.
+*I. Ejercer las atribuciones que la Ley del Equilibrio Ecológico y la Protección al Ambiente confiere al Ejecutivo Estatal y a sus dependencias.*
 
-II. Formular y conducir la política ecológica y de protección al ambiente del Estado de Morelos;
+*II. Formular y conducir la política ecológica y de protección al ambiente del Estado de Morelos;*
 
-III. Formular los criterios ecológicos que deberán observarse en la aplicación de la política ecológica del Estado, en el aprovechamiento racional de los elementos naturales, en el ordenamiento ecológico estatal, en la preservación y restauración del equilibrio ecológico, la protección de las áreas naturales de jurisdicción estatal y en la prevención y control de la contaminación del aire y el agua, con la participación que en su caso corresponda a otras dependencias del Ejecutivo Estatal;
+*III. Formular los criterios ecológicos que deberán observarse en la aplicación de la política ecológica del Estado, en el aprovechamiento racional de los elementos naturales, en el ordenamiento ecológico estatal, en la preservación y restauración del equilibrio ecológico, la protección de las áreas naturales de jurisdicción estatal y en la prevención y control de la contaminación del aire y el agua, con la participación que en su caso corresponda a otras dependencias del Ejecutivo Estatal;*
 
-IV. Proponer al Ejecutivo Estatal la celebración de acuerdos de coordinación con la Federación, para la expedición de normas técnicas ecológicas estatales;
+*IV. Proponer al Ejecutivo Estatal la celebración de acuerdos de coordinación con la Federación, para la expedición de normas técnicas ecológicas estatales;*
 
-V. Aplicar, en la esfera de su competencia la Ley del Equilibrio Ecológico y la Protección al Ambiente del Estado de Morelos y sus Reglamentos, las normas técnicas ecológicas estatales que se expidan en coordinación con la Federación, y vigilar su observancia;
+*V. Aplicar, en la esfera de su competencia la Ley del Equilibrio Ecológico y la Protección al Ambiente del Estado de Morelos y sus Reglamentos, las normas técnicas ecológicas estatales que se expidan en coordinación con la Federación, y vigilar su observancia;*
 
-VI. Formular y desarrollar programas y realizar las acciones que le competen, a fin de preservar y restaurar el equilibrio ecológico y proteger el ambiente, coordinándose, en su caso, con las demás dependencias del Ejecutivo Estatal, según sus respectivas esferas de competencia, o con los Municipios de la entidad;
+*VI. Formular y desarrollar programas y realizar las acciones que le competen, a fin de preservar y restaurar el equilibrio ecológico y proteger el ambiente, coordinándose, en su caso, con las demás dependencias del Ejecutivo Estatal, según sus respectivas esferas de competencia, o con los Municipios de la entidad;*
 
-VII. Proponer al Ejecutivo Estatal la expedición de disposiciones para preservar y restaurar el equilibrio ecológico y proteger el ambiente en la entidad;
+*VII. Proponer al Ejecutivo Estatal la expedición de disposiciones para preservar y restaurar el equilibrio ecológico y proteger el ambiente en la entidad;*
 
-VIII. Proponer al Ejecutivo Estatal la adopción de medidas necesarias para la prevención y control de emergencias ecológicas y contingencias ambientales y aplicarlas en el ámbito de su competencia;
+*VIII. Proponer al Ejecutivo Estatal la adopción de medidas necesarias para la prevención y control de emergencias ecológicas y contingencias ambientales y aplicarlas en el ámbito de su competencia;*
 
-IX. Coordinar la aplicación, por parte de las dependencias y entidades de la Administración Pública Estatal, de las medidas que determine el Ejecutivo estatal para la prevención y control de emergencias ecológicas y contingencias ambientales;
+*IX. Coordinar la aplicación, por parte de las dependencias y entidades de la Administración Pública Estatal, de las medidas que determine el Ejecutivo estatal para la prevención y control de emergencias ecológicas y contingencias ambientales;*
 
-X. Establecer las bases para la administración y organización de las áreas naturales protegidas de jurisdicción estatal, en coordinación con las comunidades de la zona;
+*X. Establecer las bases para la administración y organización de las áreas naturales protegidas de jurisdicción estatal, en coordinación con las comunidades de la zona;*
 
-XI. Coordinar estudios y acciones para proponer al Ejecutivo del Estado y a la Federación, la creación y preservación de áreas naturales protegidas, con la intervención que corresponda a otras dependencias de la Administración Pública Estatal y a los ayuntamientos, involucrando a las comunidades de la zona y con la intervención que corresponda a los municipios, otras dependencias de la Administración Pública Estatal, y en su caso, otras dependencias de la Administración Pública Federal;
+*XI. Coordinar estudios y acciones para proponer al Ejecutivo del Estado y a la Federación, la creación y preservación de áreas naturales protegidas, con la intervención que corresponda a otras dependencias de la Administración Pública Estatal y a los ayuntamientos, involucrando a las comunidades de la zona y con la intervención que corresponda a los municipios, otras dependencias de la Administración Pública Estatal, y en su caso, otras dependencias de la Administración Pública Federal;*
 
-XII. Vigilar el cumplimiento del ordenamiento ecológico estatal, en coordinación con las demás dependencias del Ejecutivo Estatal y con el apoyo de los Municipios;
+*XII. Vigilar el cumplimiento del ordenamiento ecológico estatal, en coordinación con las demás dependencias del Ejecutivo Estatal y con el apoyo de los Municipios;*
 
-XIII. Recibir quejas con relación del orden ecológico y medio ambiental, investigar, vigilar y en su caso sancionar a las personas físicas o morales que deterioren la ecología y el medio ambiente;
+*XIII. Recibir quejas con relación del orden ecológico y medio ambiental, investigar, vigilar y en su caso sancionar a las personas físicas o morales que deterioren la ecología y el medio ambiente;*
 
-XIV. Proporcionar asistencia técnica y recomendaciones a los Gobiernos Municipales cuando éstos así lo soliciten, para la realización de acciones relacionadas con la preservación y restauración del equilibrio ecológico y la protección al ambiente. Así como la concertación de éstas con el sector social y privado; y
+*XIV. Proporcionar asistencia técnica y recomendaciones a los Gobiernos Municipales cuando éstos así lo soliciten, para la realización de acciones relacionadas con la preservación y restauración del equilibrio ecológico y la protección al ambiente. Así como la concertación de éstas con el sector social y privado; y*
 
-XV. Promover la participación de inversionistas en la construcción de nuevas obras de acuacultura y ecoturismo, así como la inversión en proyectos de fuentes alternas de generación de energía y protección de los recursos naturales no renovables, a fin de lograr un desarrollo sustentable.
+*XV. Promover la participación de inversionistas en la construcción de nuevas obras de acuacultura y ecoturismo, así como la inversión en proyectos de fuentes alternas de generación de energía y protección de los recursos naturales no renovables, a fin de lograr un desarrollo sustentable.*
 
 ###### Artículo 5.
 
@@ -253,15 +253,15 @@ La Junta de Gobierno, cuando así lo considere, podrá invitar a sus sesiones a 
 
 *REFORMA VIGENTE.- Reformadas las fracciones III, IV, V, VI, VII y VIII por artículo Segundo del Decreto No. 8, publicado en el Periódico Oficial “Tierra y Libertad” No. 5035 de fecha 2012/10/15. Vigencia 2012/10/16. Antes decían: III. El Secretario de Hacienda;*
 
-IV. El Secretario de Desarrollo Económico;
+*IV. El Secretario de Desarrollo Económico;*
 
-V. El Secretario de Desarrollo Agropecuario;
+*V. El Secretario de Desarrollo Agropecuario;*
 
-VI. El Secretario de Desarrollo Urbano y Obras Públicas;
+*VI. El Secretario de Desarrollo Urbano y Obras Públicas;*
 
-VII. El Secretario de Salud; y
+*VII. El Secretario de Salud; y*
 
-VIII. El Secretario Ejecutivo de la Comisión Estatal del Agua y Medio Ambiente, quien actuará como Secretario Técnico de la Junta de Gobierno.
+*VIII. El Secretario Ejecutivo de la Comisión Estatal del Agua y Medio Ambiente, quien actuará como Secretario Técnico de la Junta de Gobierno.*
 
 ###### Artículo 10.
 
@@ -301,7 +301,7 @@ El Consejo Consultivo, cuando así lo considere, podrá invitar a sus sesiones a
 
 *REFORMA VIGENTE.- Reformado el párrafo primero y la fracción I por artículo Segundo del Decreto No. 8, publicado en el Periódico Oficial “Tierra y Libertad” No. 5035 de fecha 2012/10/15. Vigencia 2012/10/16. Antes decían: El Consejo Consultivo de la Comisión Estatal del Agua y Medio Ambiente, se integrará por:*
 
-I. El Secretario Ejecutivo de la Comisión Estatal del Agua y Medio Ambiente, quien lo presidirá;
+*I. El Secretario Ejecutivo de la Comisión Estatal del Agua y Medio Ambiente, quien lo presidirá;*
 
 ###### Artículo 11.
 
@@ -361,15 +361,15 @@ XII. Aprobar y expedir el Reglamento Interno de la Comisión Estatal del Agua y 
 
 *REFORMA VIGENTE.- Reformadas las fracciones V, VII, VIII, IX, X y XII por artículo Segundo del Decreto No. 8, publicado en el Periódico Oficial “Tierra y Libertad” No. 5035 de fecha 2012/10/15. Vigencia 2012/10/16. Antes decían: V. Autorizar la propuesta de cuotas y tarifas que le presente el Secretario Ejecutivo cuando la Comisión Estatal del Agua y Medio Ambiente preste directamente los servicios de agua potable, alcantarillado y saneamiento, a fin de que dicha propuesta sea presentada al Congreso del Estado para su aprobación, de acuerdo con lo establecido en la Ley Estatal de Agua Potable;*
 
-VII. Aprobar el Proyecto Estratégico de Desarrollo de La Comisión Estatal del Agua y Medio Ambiente que le presente el Secretario Ejecutivo y supervisar que se actualice periódicamente;
+*VII. Aprobar el Proyecto Estratégico de Desarrollo de La Comisión Estatal del Agua y Medio Ambiente que le presente el Secretario Ejecutivo y supervisar que se actualice periódicamente;*
 
-VIII. Resolver sobre los asuntos que en materia de servicios públicos de agua potable ecología y medio ambiente, así como del reuso de las aguas residuales, someta a su consideración el Secretario Ejecutivo;
+*VIII. Resolver sobre los asuntos que en materia de servicios públicos de agua potable ecología y medio ambiente, así como del reuso de las aguas residuales, someta a su consideración el Secretario Ejecutivo;*
 
-IX. Autorizar la solicitud, conforme a la legislación aplicable, de los créditos que sean necesarios para la prestación de los servicios públicos de agua potable ecología y medio ambiente, así como del reuso de las aguas residuales y realización de las obras; para someterlas a la consideración del H. Congreso del Estado.
+*IX. Autorizar la solicitud, conforme a la legislación aplicable, de los créditos que sean necesarios para la prestación de los servicios públicos de agua potable ecología y medio ambiente, así como del reuso de las aguas residuales y realización de las obras; para someterlas a la consideración del H. Congreso del Estado.*
 
-X. Aprobar los proyectos de inversión de la Comisión Estatal del Agua y Medio Ambiente;
+*X. Aprobar los proyectos de inversión de la Comisión Estatal del Agua y Medio Ambiente;*
 
-XII. Aprobar y expedir el Reglamento Interno de la Comisión Estatal del Agua y Medio Ambiente y sus modificaciones, así como los manuales de organización, de procedimientos y de servicios al público;
+*XII. Aprobar y expedir el Reglamento Interno de la Comisión Estatal del Agua y Medio Ambiente y sus modificaciones, así como los manuales de organización, de procedimientos y de servicios al público;*
 
 ###### Artículo 14.
 
@@ -427,17 +427,17 @@ XVIII. Las demás que le señale la Junta de Gobierno, la Ley Estatal de Agua Po
 
 *REFORMA VIGENTE.- Reformadas las fracciones IV, V, VI, VIII, XIV, XVII y XVIII por artículo Segundo del Decreto No. 8, publicado en el Periódico Oficial “Tierra y Libertad” No. 5035 de fecha 2012/10/15. Vigencia 2012/10/16. Antes decían: IV. Nombrar y remover a los funcionarios y demás personal de apoyo de la Comisión Estatal del Agua y Medio Ambiente;*
 
-V. Tener la representación legal de la Comisión Estatal del Agua y Medio Ambiente, con todas las facultades generales y especiales que requieran poder o cláusula especial conforme a la ley; así como otorgar poderes para pleitos y cobranzas, formular querellas y denuncias, otorgar el perdón extintivo de la acción penal o civil, elaborar y absolver posiciones, así como promover y desistirse del juicio de amparo; así como revocarlos y sustituirlos; además, en su caso, para efectuar los trámites para la desincorporación de los bienes del dominio público que se quieran enajenar;
+*V. Tener la representación legal de la Comisión Estatal del Agua y Medio Ambiente, con todas las facultades generales y especiales que requieran poder o cláusula especial conforme a la ley; así como otorgar poderes para pleitos y cobranzas, formular querellas y denuncias, otorgar el perdón extintivo de la acción penal o civil, elaborar y absolver posiciones, así como promover y desistirse del juicio de amparo; así como revocarlos y sustituirlos; además, en su caso, para efectuar los trámites para la desincorporación de los bienes del dominio público que se quieran enajenar;*
 
-VI. Ordenar que se elabore el Proyecto Estratégico de Desarrollo de la Comisión Estatal del Agua y Medio Ambiente y actualizarlo periódicamente, sometiéndolo a la aprobación de la Junta de Gobierno;
+*VI. Ordenar que se elabore el Proyecto Estratégico de Desarrollo de la Comisión Estatal del Agua y Medio Ambiente y actualizarlo periódicamente, sometiéndolo a la aprobación de la Junta de Gobierno;*
 
-VIII. Coordinar las actividades técnicas, administrativas y financieras de la Comisión Estatal del Agua y Medio Ambiente para lograr una mayor eficiencia, eficacia y economía;
+*VIII. Coordinar las actividades técnicas, administrativas y financieras de la Comisión Estatal del Agua y Medio Ambiente para lograr una mayor eficiencia, eficacia y economía;*
 
-XIV. Ordenar que se practiquen las visitas de inspección y verificación, de conformidad con lo señalado en la Ley Estatal de Agua Potable, Ley del Equilibrio Ecológico y la Protección al Ambiente del Estado de Morelos y sus Reglamentos;
+*XIV. Ordenar que se practiquen las visitas de inspección y verificación, de conformidad con lo señalado en la Ley Estatal de Agua Potable, Ley del Equilibrio Ecológico y la Protección al Ambiente del Estado de Morelos y sus Reglamentos;*
 
-XVII. Someter a la aprobación de la Junta de Gobierno el Reglamento Interno de la Comisión Estatal del Agua y Medio Ambiente y sus modificaciones; y
+*XVII. Someter a la aprobación de la Junta de Gobierno el Reglamento Interno de la Comisión Estatal del Agua y Medio Ambiente y sus modificaciones; y*
 
-XVIII. Las demás que le señale la Junta de Gobierno, la Ley Estatal de Agua Potable, la Ley del Equilibrio Ecológico y la Protección al Ambiente del Estado de Morelos y sus Reglamentos, el Reglamento Interior de la propia Comisión Estatal del Agua y Medio Ambiente, y los demás ordenamientos aplicables.
+*XVIII. Las demás que le señale la Junta de Gobierno, la Ley Estatal de Agua Potable, la Ley del Equilibrio Ecológico y la Protección al Ambiente del Estado de Morelos y sus Reglamentos, el Reglamento Interior de la propia Comisión Estatal del Agua y Medio Ambiente, y los demás ordenamientos aplicables.*
 
 #### CAPÍTULO SEXTO · DISPOSICIONES GENERALES
 

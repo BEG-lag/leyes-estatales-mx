@@ -63,7 +63,7 @@ XV. Acreditación: Es el documento por medio del cual el Centro autoriza y adscr
 
 *REFORMA VIGENTE.- Se reforman las fracciones VIII y XV del presente artículo por artículo único del Decreto No. 1143 publicado en el Periódico Oficial “Tierra y Libertad”, No. 4666, de fecha 2008/12/12. Antes decía: VIII.- Negociación: Es en donde las partes en conflicto buscan la solución al mismo, mediante el diálogo entre éstas, previo acuerdo, sin la intervención de un tercero en el proceso y sólo se les auxiliará para la redacción del Acuerdo Reparatorio;*
 
-XV.-Acreditación: Es el documento por medio del cual el Centro desconcentra a las unidades de orientación ciudadana, para prestar el servicio.
+*XV.-Acreditación: Es el documento por medio del cual el Centro desconcentra a las unidades de orientación ciudadana, para prestar el servicio.*
 
 #### CAPÍTULO SEGUNDO · DEL CENTRO DE JUSTICIA ALTERNATIVA Y SUS UNIDADES
 
@@ -117,7 +117,7 @@ XV. Promover la Cooperación estatal y nacional para el uso de los medios altern
 
 *REFORMA VIGENTE.- Se reforman las fracciones V y IX del presente artículo por artículo único del Decreto No. 1143 publicado en el Periódico Oficial “Tierra y Libertad”, No. 4666, de fecha 2008/12/12. Antes decía: V.- Autorizar la Desconcentración de Unidades por medio de acreditaciones de su personal y supervisarlos periódicamente,*
 
-IX.- Suscribir a través del Director General del Centro y con el visto bueno del Procurador, convenios de colaboración, así como cartas de intensión y otros instrumentos jurídicos, con instituciones afines, tanto nacionales como extranjeras para cumplimentar los objetivos del Centro .
+*IX.- Suscribir a través del Director General del Centro y con el visto bueno del Procurador, convenios de colaboración, así como cartas de intensión y otros instrumentos jurídicos, con instituciones afines, tanto nacionales como extranjeras para cumplimentar los objetivos del Centro .*
 
 #### CAPÍTULO TERCERO · DE SU ESTRUCTURA
 
@@ -141,17 +141,17 @@ III. Ministerios Públicos, personal jurídico, administrativo, notificadores y 
 
 *REFORMA VIGENTE.- Se reforma el presente artículo, por artículo único del Decreto No. 1143 publicado en el Periódico Oficial “Tierra y Libertad”, No. 4666, de fecha 2008/12/12. Antes decía: El Centro estará integrado por los órganos siguientes:*
 
-I. Dirección General, y
+*I. Dirección General, y*
 
-II. Subdirección de Acuerdos Reparatorios de cada Zona.
+*II. Subdirección de Acuerdos Reparatorios de cada Zona.*
 
-En cada Zona habrá las siguientes jefaturas:
+*En cada Zona habrá las siguientes jefaturas:*
 
-I. Jefatura de Orientadores Ciudadanos;
+*I. Jefatura de Orientadores Ciudadanos;*
 
-II. Jefatura de Notificadores, y
+*II. Jefatura de Notificadores, y*
 
-III. Personal jurídico, administrativo, orientadores ciudadanos, notificadores y los especialistas, que el presupuesto permita.
+*III. Personal jurídico, administrativo, orientadores ciudadanos, notificadores y los especialistas, que el presupuesto permita.*
 
 ###### ARTÍCULO 9.
 
@@ -179,7 +179,7 @@ IV. Los demás requisitos que establezca la ley, su respectivo reglamento y dem�
 
 *REFORMA VIGENTE.- Reformadas las fracciones I y III por artículo único del Decreto No. 917 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5124, de fecha 2013/10/09. Vigencia 2013/10/10. Antes decían: I. Poseer grado de Licenciatura o equivalente con cédula profesional con registro federal y estatal;*
 
-III. Acreditar capacitación relacionada con la función Sustantiva del Centro;
+*III. Acreditar capacitación relacionada con la función Sustantiva del Centro;*
 
 ###### ARTÍCULO 11.
 
@@ -223,15 +223,15 @@ XVI. Las demás que conforme a las disposiciones de esta ley y su reglamento le 
 
 *REFORMA VIGENTE.- Se reforma las fracciones III, V, VI, IX, X y XIV del presente artículo, por artículo único del Decreto No. 1143 publicado en el Periódico Oficial “Tierra y Libertad”, No. 4666, de fecha 2008/12/12. Antes decía: III.- Representar al Centro y celebrar convenios de colaboración necesarios para el desarrollo del mismo;*
 
-V.- Expedir las acreditaciones del Centro;
+*V.- Expedir las acreditaciones del Centro;*
 
-VI.- Autorizar la desconcentración de las Unidades de Orientación Ciudadana
+*VI.- Autorizar la desconcentración de las Unidades de Orientación Ciudadana*
 
-IX.- Proponer al Procurador reglamentos institucionales, y los manuales de procedimientos y de organización del Centro y sus unidades desconcentradas, así como los formatos de las sesiones que se utilizan en el Centro, revisarlos anualmente y en caso actualizarlos el mismo;
+*IX.- Proponer al Procurador reglamentos institucionales, y los manuales de procedimientos y de organización del Centro y sus unidades desconcentradas, así como los formatos de las sesiones que se utilizan en el Centro, revisarlos anualmente y en caso actualizarlos el mismo;*
 
-X.- Proponer al Procurador las designaciones como subdirectores, así como al personal del Centro;
+*X.- Proponer al Procurador las designaciones como subdirectores, así como al personal del Centro;*
 
-XIV.- Sancionar los Acuerdos reparatorios que resuelvan los conflictos que se le presenten al Centro.
+*XIV.- Sancionar los Acuerdos reparatorios que resuelvan los conflictos que se le presenten al Centro.*
 
 ###### ARTÍCULO 12.
 
@@ -267,15 +267,15 @@ VIII. Las demás que conforme a las disposiciones de esta ley y su reglamento in
 
 *REFORMA VIGENTE.- Se reforma el primer párrafo y fracciones I, II, IV, V, VII del presente artículo, por artículo único del Decreto No. 1143 publicado en el Periódico Oficial “Tierra y Libertad”, No. 4666, de fecha 2008/12/12. Antes decía: Los Subdirectores tendrán las siguientes facultades:*
 
-I. Turnar los asuntos que les sean planteados al prestador del servicio que corresponda tratándose de sedes, e informar a los usuarios de los privados;
+*I. Turnar los asuntos que les sean planteados al prestador del servicio que corresponda tratándose de sedes, e informar a los usuarios de los privados;*
 
-II. Cuidar el buen funcionamiento de la Subdirección;
+*II. Cuidar el buen funcionamiento de la Subdirección;*
 
-IV. Recibir, integrar y proponer al Centro, para su acreditación o certificación a los aspirantes a prestadores de servicio;
+*IV. Recibir, integrar y proponer al Centro, para su acreditación o certificación a los aspirantes a prestadores de servicio;*
 
-V. Realizar visitas de inspección y supervisión de los prestadores de servicios;
+*V. Realizar visitas de inspección y supervisión de los prestadores de servicios;*
 
-VII. Proporcionar al Centro datos para el control de registro de prestadores de servicio así como mantenerlo actualizado, y
+*VII. Proporcionar al Centro datos para el control de registro de prestadores de servicio así como mantenerlo actualizado, y*
 
 ###### ARTÍCULO 14.
 
@@ -295,9 +295,9 @@ V. Las demás que esta ley y el reglamente le confiera.
 
 *REFORMA VIGENTE.- Se reforma el primer párrafo y fracciones I, II, del presente artículo, por artículo único del Decreto No. 1143 publicado en el Periódico Oficial “Tierra y Libertad”, No. 4666, de fecha 2008/12/12. Antes decía: Los Jefes de departamento tendrán las siguientes Facultades y obligaciones:*
 
-I. Acordar con el Subdirector el despacho de los asuntos de las Áreas administrativas adscritas a su cargo;
+*I. Acordar con el Subdirector el despacho de los asuntos de las Áreas administrativas adscritas a su cargo;*
 
-II. Auxiliar al subdirector en los informes que tiene que rendir.
+*II. Auxiliar al subdirector en los informes que tiene que rendir.*
 
 ###### ARTÍCULO 15.
 
@@ -327,7 +327,7 @@ VI. Contar con título profesional, cuando el prestador no sea licenciado en Der
 
 *REFORMA VIGENTE.- Se reforma el primer párrafo y fracción V, del presente artículo, por artículo único del Decreto No. 1143 publicado en el Periódico Oficial “Tierra y Libertad”, No. 4666, de fecha 2008/12/12. Antes decía: Los prestadores del servicio deberán certificarse ante el Centro cubriendo los siguientes requisitos:*
 
-V. Aprobar las evaluaciones en los términos de esta ley y su Reglamento.
+*V. Aprobar las evaluaciones en los términos de esta ley y su Reglamento.*
 
 ###### ARTÍCULO 18.
 
@@ -351,7 +351,7 @@ VII. Estas disposiciones también tienen que ser cumplidas por los especialistas
 
 *REFORMA VIGENTE.- Se reforma el primer párrafo y fracción I, del presente artículo, por artículo único del Decreto No. 1143 publicado en el Periódico Oficial “Tierra y Libertad”, No. 4666, de fecha 2008/12/12. Antes decía: Son obligaciones de los prestadores de servicio, las siguientes:*
 
-I. Desarrollar el método alternativo elegido en los términos que se establezcan en el convenio o cláusula compromisoria suscrita por los participantes, los prestadores del servicio atendiendo a la naturaleza del caso aplicará el método adecuado para solucionarlo.
+*I. Desarrollar el método alternativo elegido en los términos que se establezcan en el convenio o cláusula compromisoria suscrita por los participantes, los prestadores del servicio atendiendo a la naturaleza del caso aplicará el método adecuado para solucionarlo.*
 
 ###### ARTÍCULO 19.
 
@@ -427,15 +427,15 @@ XV. Alternatividad: Procurará el Especialista proponer diversas soluciones al c
 
 *REFORMA VIGENTE.- Se reforma las fracciones V, VI, VII, IX, XI y XII del presente artículo, por artículo único del Decreto No. 1143 publicado en el Periódico Oficial “Tierra y Libertad”, No. 4666, de fecha 2008/12/12. Antes decía: V. Neutralidad: EI prestador del servicio alternativo deberá actuar de forma independiente y libre no solo de intereses jurídicos, si no de prejuicios personales;*
 
-VI. Imparcialidad: EI prestador del medio alternativo procederá con rectitud sin predisposición en favor o en contra de alguna de las partes;
+*VI. Imparcialidad: EI prestador del medio alternativo procederá con rectitud sin predisposición en favor o en contra de alguna de las partes;*
 
-VII. Equidad: EI prestador del servicio deberá generar condiciones de igualdad para que las partes actúen dentro del procedimiento sin ventajas indebidas;
+*VII. Equidad: EI prestador del servicio deberá generar condiciones de igualdad para que las partes actúen dentro del procedimiento sin ventajas indebidas;*
 
-IX. Honestidad. El prestador del medio alterno deberá excusarse de participar cuando reconozca que sus capacidades, limitaciones o intereses personales puedan afectar el procedimiento
+*IX. Honestidad. El prestador del medio alterno deberá excusarse de participar cuando reconozca que sus capacidades, limitaciones o intereses personales puedan afectar el procedimiento*
 
-XI. Economía: Los prestadores del servicio procuraran ahorrar tiempo y gastos a las partes;
+*XI. Economía: Los prestadores del servicio procuraran ahorrar tiempo y gastos a las partes;*
 
-XII. Inmediatez: El prestador del servicio tendrá conocimiento directo del conflicto y de las partes;
+*XII. Inmediatez: El prestador del servicio tendrá conocimiento directo del conflicto y de las partes;*
 
 ###### ARTÍCULO 26.
 
@@ -547,7 +547,7 @@ VI. Por resolución del Director de Zona de Acuerdos Reparatorios de cada zona, 
 
 *REFORMA VIGENTE.- Se reforman las fracciones IV y VI del presente artículo, por artículo único del Decreto No. 1143 publicado en el Periódico Oficial “Tierra y Libertad”, No. 4666, de fecha 2008/12/12. Antes decía: IV. Por inasistencia injustificada de ambas partes de manera reitera a las sesiones, o por dos inasistencias injustificadas de una de los partes;*
 
-VI.- Por resolución del Director General o del Subdirector de Acuerdos Reparatorios de Zona, cuando de la conducta de las partes se desprenda que no hay voluntad para llegar a un arreglo.
+*VI.- Por resolución del Director General o del Subdirector de Acuerdos Reparatorios de Zona, cuando de la conducta de las partes se desprenda que no hay voluntad para llegar a un arreglo.*
 
 ###### ARTÍCULO 41.
 

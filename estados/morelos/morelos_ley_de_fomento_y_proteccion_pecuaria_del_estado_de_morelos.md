@@ -1421,7 +1421,7 @@ En caso de omitir el informe mensual de pieles registradas en los términos de d
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 1475 publicado en el Periódico Oficial “Tierra y Libertad” No. 5478 de fecha 2017/03/01. Vigencia 2017/03/02. Antes decía: Las violaciones a las disposiciones establecidas por el artículo 42 de la presente Ley, serán sancionadas con multa de doscientos a quinientos veces el salario mínimo general vigente del Estado.*
 
-En caso de omitir el informe mensual de pieles registradas en los términos de dicho artículo, se aplicará una multa de quince a treinta veces el salario mínimo general vigente en la Entidad; y en caso de reincidencia, se procederá a ejecutar la clausura temporal y la aplicación, en forma duplicada, de una multa hasta su regularización.
+*En caso de omitir el informe mensual de pieles registradas en los términos de dicho artículo, se aplicará una multa de quince a treinta veces el salario mínimo general vigente en la Entidad; y en caso de reincidencia, se procederá a ejecutar la clausura temporal y la aplicación, en forma duplicada, de una multa hasta su regularización.*
 
 ###### Artículo 204.
 
@@ -1455,7 +1455,7 @@ Se tendrá un término de tres días hábiles, a partir de la fecha de notificac
 
 *REFORMA VIGENTE.- Reformada la fracción II y párrafo primero de la fracción III, por artículo único del Decreto No. 1475 publicado en el Periódico Oficial “Tierra y Libertad” No. 5478 de fecha 2017/03/01. Vigencia 2017/03/02. Antes decía: II. La violación a la fracción I de los artículos 75, 76 y 91 de la presente Ley, será sancionada con multa de cincuenta a doscientos veces el salario mínimo general vigente en el Estado;*
 
-III. La violación al artículo 98 de la presente Ley, se sancionará con multa de diez a cincuenta veces el salario mínimo general vigente en el Estado; además de la contraprestación que se origine por la regularización del Certificado Zoo-sanitario, y se procederá en la forma siguiente:
+*III. La violación al artículo 98 de la presente Ley, se sancionará con multa de diez a cincuenta veces el salario mínimo general vigente en el Estado; además de la contraprestación que se origine por la regularización del Certificado Zoo-sanitario, y se procederá en la forma siguiente:*
 
 ###### Artículo 206.
 

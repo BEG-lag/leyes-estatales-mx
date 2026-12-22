@@ -151,29 +151,29 @@ La representación de la Junta Directiva frente a cualquier autoridad administra
 
 *REFORMA VIGENTE CON EXCEPCIÓN (derivado de la reforma mediante ejemplar No. 6106).- Reformado por artículo primero del Decreto No. 723 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5108, de fecha 2013/07/31. Vigencia 2013/08/01. Antes decía: La Junta Directiva será el órgano supremo del “Hospital del Niño Morelense” y se integrará por los siguientes miembros:*
 
-I. El Secretario de Salud;
+*I. El Secretario de Salud;*
 
-II. El Secretario de Hacienda;
+*II. El Secretario de Hacienda;*
 
-III. El Oficial Mayor del Gobierno del Estado;
+*III. El Oficial Mayor del Gobierno del Estado;*
 
-IV. El Contralor General;
+*IV. El Contralor General;*
 
-V. La Presidenta del Sistema para el Desarrollo Integral de la Familia;
+*V. La Presidenta del Sistema para el Desarrollo Integral de la Familia;*
 
-VI. El Titular de los Servicios de Salud en el Estado; y
+*VI. El Titular de los Servicios de Salud en el Estado; y*
 
-VII. El Presidente del Patronato;
+*VII. El Presidente del Patronato;*
 
-Por cada miembro propietario, habrá un suplente.
+*Por cada miembro propietario, habrá un suplente.*
 
-La Junta Directiva será presidida por el Secretario de Salud, y contará con un Secretario Técnico que será el Titular de los Servicios de Salud en el Estado, quien presidirá la Junta en ausencia del presidente.
+*La Junta Directiva será presidida por el Secretario de Salud, y contará con un Secretario Técnico que será el Titular de los Servicios de Salud en el Estado, quien presidirá la Junta en ausencia del presidente.*
 
-Los cargos de los integrantes de la Junta serán honoríficos.
+*Los cargos de los integrantes de la Junta serán honoríficos.*
 
 *REFORMA SIN VIGENCIA.- Reformada la fracción I y el penúltimo párrafo por Decreto No. 813 publicado en el Periódico Oficial “Tierra y Libertad”, 4234, de fecha 2003/01/15. Vigencia: 2003/01/16. Antes decía: “I. El Secretario de Bienestar Social;*
 
-La Junta Directiva será presidida por el Secretario de Bienestar Social, y contará con un Secretario Técnico que será el Titular de los Servicios de Salud en el Estado, quien presidirá la Junta en ausencia del presidente.”
+*La Junta Directiva será presidida por el Secretario de Bienestar Social, y contará con un Secretario Técnico que será el Titular de los Servicios de Salud en el Estado, quien presidirá la Junta en ausencia del presidente.”*
 
 ###### ARTÍCULO 10.
 
@@ -231,25 +231,25 @@ XV. Establecer las normas y bases para hacer la cancelación de adeudos a favor 
 
 *REFORMA VIGENTE CON EXCEPCIÓN (derivado de la reforma mediante ejemplar No. 6106).- Reformado por artículo primero del Decreto No. 723 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5108, de fecha 2013/07/31. Vigencia 2013/08/01. Antes decía: Corresponde a la Junta Directiva:*
 
-I. Revisar, modificar y autorizar el proyecto de presupuesto anual de ingresos y egresos del Hospital, a fin de que se sometan a la consideración de las autoridades respectivas y, una vez sancionado, vigilar su correcta aplicación;
+*I. Revisar, modificar y autorizar el proyecto de presupuesto anual de ingresos y egresos del Hospital, a fin de que se sometan a la consideración de las autoridades respectivas y, una vez sancionado, vigilar su correcta aplicación;*
 
-II. Aprobar el Estatuto Orgánico, el Reglamento Interior, los Manuales y demás documentos técnico-administrativos para el buen funcionamiento del Hospital;
+*II. Aprobar el Estatuto Orgánico, el Reglamento Interior, los Manuales y demás documentos técnico-administrativos para el buen funcionamiento del Hospital;*
 
-III. Aprobar los planes de labores, los programas e informes de actividades y estados financieros periódicos;
+*III. Aprobar los planes de labores, los programas e informes de actividades y estados financieros periódicos;*
 
-IV. Vigilar el cumplimiento de la política y normas que se determinen en materia de cuotas de recuperación, información en salud, investigación, superación profesional y técnica y otras similares;
+*IV. Vigilar el cumplimiento de la política y normas que se determinen en materia de cuotas de recuperación, información en salud, investigación, superación profesional y técnica y otras similares;*
 
-V. Autorizar la aplicación y asignación de aquellos recursos que hayan sido captados por el Hospital a través de donativos o de ingresos por los servicios que preste;
+*V. Autorizar la aplicación y asignación de aquellos recursos que hayan sido captados por el Hospital a través de donativos o de ingresos por los servicios que preste;*
 
-VI. Aprobar los sueldos y prestaciones de los trabajadores, de conformidad a lo dispuesto en la Ley del Servicio Civil y el Presupuesto de Egresos autorizado;
+*VI. Aprobar los sueldos y prestaciones de los trabajadores, de conformidad a lo dispuesto en la Ley del Servicio Civil y el Presupuesto de Egresos autorizado;*
 
-VII. Nombrar a los miembros del Patronato y removerlos por causa justificada, con excepción del Presidente del mismo, quien será designado por el Presidente de la Junta Directiva;
+*VII. Nombrar a los miembros del Patronato y removerlos por causa justificada, con excepción del Presidente del mismo, quien será designado por el Presidente de la Junta Directiva;*
 
-VIII. Autorizar al Director General para que de manera directa realice los trámites administrativos relacionados con los movimientos en la plantilla del personal del “Hospital del Niño Morelense”, con la obligación de notificar sus incidencias oportunamente;
+*VIII. Autorizar al Director General para que de manera directa realice los trámites administrativos relacionados con los movimientos en la plantilla del personal del “Hospital del Niño Morelense”, con la obligación de notificar sus incidencias oportunamente;*
 
-IX. Facultar al Director General para que realice la adquisición de insumos, bienes y/o servicios conforme a la normatividad y bajo los parámetros que establece la ley de la materia, así como las demás disposiciones aplicables; y
+*IX. Facultar al Director General para que realice la adquisición de insumos, bienes y/o servicios conforme a la normatividad y bajo los parámetros que establece la ley de la materia, así como las demás disposiciones aplicables; y*
 
-X. Las demás funciones que le confiera la Ley de Organismos Auxiliares de la Administración Pública Estatal, el Estatuto Orgánico y las disposiciones reglamentarias del “Hospital del Niño Morelense”.
+*X. Las demás funciones que le confiera la Ley de Organismos Auxiliares de la Administración Pública Estatal, el Estatuto Orgánico y las disposiciones reglamentarias del “Hospital del Niño Morelense”.*
 
 *OBSERVACIÓN GENERAL.- Fe de Erratas a la fracción II, publicada en el POEM 4006 de fecha 1999/10/06.*
 
@@ -275,17 +275,17 @@ Cuando exista cambio de titular del Poder Ejecutivo, procederá el nombramiento 
 
 *REFORMA VIGENTE.- Reformado primero y segundo párrafo, por artículo único del Decreto No. 409, publicado en el Periódico Oficial “Tierra y Libertad” No. 6106, de fecha 2022/08/24. Vigencia 2022/08/25. Antes decía: El Gobernador del Estado nombrará libremente al Director General del “Hospital del Niño Morelense”, de conformidad con lo dispuesto en el artículo 83 de la Ley Orgánica de la Administración Pública del Estado de Morelos.*
 
-Para ser Director General del ”Hospital del Niño Morelense”, además de los requisitos que establece el citado artículo 83 de la Ley Orgánica de la Administración Pública del Estado de Morelos, se deben satisfacer los siguientes:
+*Para ser Director General del ”Hospital del Niño Morelense”, además de los requisitos que establece el citado artículo 83 de la Ley Orgánica de la Administración Pública del Estado de Morelos, se deben satisfacer los siguientes:*
 
 *REFORMA VIGENTE CON EXCEPCIÓN (derivado de la reforma mediante ejemplar No. 6106).- Reformado por artículo primero del Decreto No. 723 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5108, de fecha 2013/07/31. Vigencia 2013/08/01. Antes decía: El Director General será nombrado y removido por el Gobernador del Estado.*
 
-Para ser Director General, además de los requisitos que establece la Ley de Organismos Auxiliares de la Administración Pública Estatal, se requiere:
+*Para ser Director General, además de los requisitos que establece la Ley de Organismos Auxiliares de la Administración Pública Estatal, se requiere:*
 
-I. Ser médico especialista en pediatría con Título y Cédula Profesional legalmente expedidos;
+*I. Ser médico especialista en pediatría con Título y Cédula Profesional legalmente expedidos;*
 
-II. Estar reconocido por el Consejo Mexicano de Certificación en Pediatría; y
+*II. Estar reconocido por el Consejo Mexicano de Certificación en Pediatría; y*
 
-III. Contar con reconocida solvencia moral.
+*III. Contar con reconocida solvencia moral.*
 
 ###### ARTÍCULO 13.
 
@@ -399,15 +399,15 @@ El “Hospital del Niño Morelense” contará con un Comisario Público, design
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 409, publicado en el Periódico Oficial “Tierra y Libertad” No. 6106, de fecha 2022/08/24. Vigencia 2022/08/25. Antes decía: El “Hospital del Niño Morelense” contará con un Comisario Público propietario y un suplente, designados por la Secretaría de la Contraloría.*
 
-Las funciones del Comisario Público serán las de evaluar, vigilar y dar seguimiento a las actividades administrativas del organismo, realizar los estudios sobre la eficiencia con la cual se ejerzan los recursos financieros de la Institución, para ello solicitará a la Dirección General o a las unidades administrativas correspondientes la información correspondiente; en caso de negativa o resistencia de poner a su disposición la información y documentación necesaria, lo hará del conocimiento de la Junta Directiva, a fin de tomar las medidas pertinentes y conducentes para su entrega al Comisario, sin menoscabo de las tareas específicas que le asigne la Secretaría de la Contraloría.
+*Las funciones del Comisario Público serán las de evaluar, vigilar y dar seguimiento a las actividades administrativas del organismo, realizar los estudios sobre la eficiencia con la cual se ejerzan los recursos financieros de la Institución, para ello solicitará a la Dirección General o a las unidades administrativas correspondientes la información correspondiente; en caso de negativa o resistencia de poner a su disposición la información y documentación necesaria, lo hará del conocimiento de la Junta Directiva, a fin de tomar las medidas pertinentes y conducentes para su entrega al Comisario, sin menoscabo de las tareas específicas que le asigne la Secretaría de la Contraloría.*
 
-La Junta Directiva y el Director General deberán proporcionar la información que solicite el Comisario, a efecto de que pueda cumplir con sus funciones.
+*La Junta Directiva y el Director General deberán proporcionar la información que solicite el Comisario, a efecto de que pueda cumplir con sus funciones.*
 
-El Comisario participará en las sesiones de la Junta Directiva con voz pero sin voto.
+*El Comisario participará en las sesiones de la Junta Directiva con voz pero sin voto.*
 
 *REFORMA SIN VIGENCIA.- Reformados los párrafos primero y segundo por artículo primero del Decreto No. 723 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5108, de fecha 2013/07/31. Vigencia 2013/08/01. Antes decía: El “Hospital del Niño Morelense” contará con un Comisario Público propietario y un suplente, designados por la Contraloría General del Estado.*
 
-La función del Comisario Público será vigilar la actividad del organismo, y realizar estudios sobre la eficiencia con la cual se ejerzan los desembolsos en los rubros de gasto corriente e inversión; para ello solicitará a la Junta Directiva y al Director General la información que se requiera y ejecutará los actos que exija el cumplimiento adecuado de sus funciones, sin menoscabo de las tareas especificadas que le asigne la Contraloría General del Estado.
+*La función del Comisario Público será vigilar la actividad del organismo, y realizar estudios sobre la eficiencia con la cual se ejerzan los desembolsos en los rubros de gasto corriente e inversión; para ello solicitará a la Junta Directiva y al Director General la información que se requiera y ejecutará los actos que exija el cumplimiento adecuado de sus funciones, sin menoscabo de las tareas especificadas que le asigne la Contraloría General del Estado.*
 
 ###### ARTÍCULO 19.
 

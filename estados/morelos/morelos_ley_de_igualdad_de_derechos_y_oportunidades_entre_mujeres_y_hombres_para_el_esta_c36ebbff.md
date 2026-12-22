@@ -25,7 +25,7 @@ La presente Ley tiene por objeto regular, promover y garantizar el derecho a la 
 
 *NOTAS:*
 
-*REFORMA VIGENTE: Se reforma el artículo 1 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto 1614, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia: 2024/02/29. Antes decía: Artículo \*1.- La presente Ley tiene por objeto regular y garantizar el derecho a la igualdad entre mujeres y hombres, en el ámbito público y privado promoviendo el empoderamiento de las mujeres y la lucha contra toda discriminación basada en el género, mediante la coordinación entre los diferentes órganos de gobierno de acciones y el establecimiento de mecanismos institucionales y políticas públicas de aceleramiento para la igualdad; es de orden público, de interés social y de observancia general y obligatoria para todo el Estado de Morelos.*
+*REFORMA VIGENTE: Se reforma el artículo 1 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto 1614, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia: 2024/02/29. Antes decía: Artículo 1.- La presente Ley tiene por objeto regular y garantizar el derecho a la igualdad entre mujeres y hombres, en el ámbito público y privado promoviendo el empoderamiento de las mujeres y la lucha contra toda discriminación basada en el género, mediante la coordinación entre los diferentes órganos de gobierno de acciones y el establecimiento de mecanismos institucionales y políticas públicas de aceleramiento para la igualdad; es de orden público, de interés social y de observancia general y obligatoria para todo el Estado de Morelos.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo segundo del Decreto No. 14, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5695 Alcance, de fecha 2019/04/10. Vigencia 2019/04/11. Antes decía: La presente Ley tiene por objeto regular y garantizar el derecho a la igualdad entre mujeres y hombres, en el ámbito público y privado promoviendo el empoderamiento de las mujeres, mediante la coordinación entre los diferentes órganos de gobierno de acciones y el establecimiento de mecanismos institucionales y políticas públicas de aceleramiento para la igualdad, es de orden público, de interés social y de observancia general y obligatoria para todo el Estado de Morelos.*
 
@@ -45,13 +45,13 @@ IV.- Los contenidos en la Constitución Política de los Estados Unidos Mexicano
 
 *REFORMA VIGENTE: Se reforman las fracciones III y IV del artículo 2 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto 1614, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia: 2024/02/29. Antes decía: Artículo 2 .- …*
 
-I.- a II.- …
+*I.- a II.- …*
 
-III.- La equidad;
+*III.- La equidad;*
 
-IV.- La autodeterminación; y,
+*IV.- La autodeterminación; y,*
 
-IV.- Los contenidos en la Constitución Política de los Estados Unidos Mexicanos y en la Constitución Política para el Estado Libre y Soberano de Morelos.
+*IV.- Los contenidos en la Constitución Política de los Estados Unidos Mexicanos y en la Constitución Política para el Estado Libre y Soberano de Morelos.*
 
 ###### Artículo 3.
 
@@ -59,9 +59,9 @@ Son sujetos de los derechos que establece esta Ley, las mujeres y los hombres qu
 
 *NOTAS:*
 
-*REFORMA VIGENTE: Se reforma el artículo 3 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto 1614, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia: 2024/02/29. Antes decía: Artículo \*3.- Son sujetos de los derechos que establece esta Ley, las mujeres y los hombres que se encuentren en el territorio del Estado Libre y Soberano de Morelos, que por razón de su sexo, independientemente de su edad, estado civil, profesión, cultura, origen étnico o nacional, condición social, salud, religión, opinión, discapacidad o preferencia sexual, se encuentren con algún tipo de desventaja, trato diferenciado o ante la violación del principio de igualdad que esta Ley tutela.*
+*REFORMA VIGENTE: Se reforma el artículo 3 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto 1614, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia: 2024/02/29. Antes decía: Artículo 3.- Son sujetos de los derechos que establece esta Ley, las mujeres y los hombres que se encuentren en el territorio del Estado Libre y Soberano de Morelos, que por razón de su sexo, independientemente de su edad, estado civil, profesión, cultura, origen étnico o nacional, condición social, salud, religión, opinión, discapacidad o preferencia sexual, se encuentren con algún tipo de desventaja, trato diferenciado o ante la violación del principio de igualdad que esta Ley tutela.*
 
-La trasgresión a los principios y programas que esta Ley prevé será sancionada de conformidad a lo dispuesto por la Ley Estatal de Responsabilidades de los Servidores Públicos.
+*La trasgresión a los principios y programas que esta Ley prevé será sancionada de conformidad a lo dispuesto por la Ley Estatal de Responsabilidades de los Servidores Públicos.*
 
 ###### Artículo 4.
 
@@ -125,73 +125,73 @@ XX. Brecha salarial de género. Es la diferencia de retribución salarial entre 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma la fracción II y se adicionan las fracciones XIX y XX, por ARTÍCULO PRIMERO dispositivo del Decreto No. 543, publicado en el Periódico Oficial “Tierra y Libertad”, número 6476, de fecha 2025/10/15. Vigencia: 2025/10/16. Antes decía: Artículo \*5.- …*
+*REFORMA VIGENTE.- Se reforma la fracción II y se adicionan las fracciones XIX y XX, por ARTÍCULO PRIMERO dispositivo del Decreto No. 543, publicado en el Periódico Oficial “Tierra y Libertad”, número 6476, de fecha 2025/10/15. Vigencia: 2025/10/16. Antes decía: Artículo 5.- …*
 
-I. …
+*I. …*
 
-II. Discriminación, a toda distinción, exclusión, restricción o preferencia que, por acción u omisión, con intención o sin ella; no sea objetiva, racional ni proporcional y tenga por objeto o resultado obstaculizar, restringir, impedir, anular o menoscabar el reconocimiento, goce o el ejercicio de los derechos humanos y libertades, cuando se base en uno o más de los motivos siguientes: origen étnico o nacional, el color de piel, la cultura, el sexo, el género, la edad, las discapacidades, la condición social, económica, de salud o jurídica, la religión, las opiniones, la orientación sexual, la identidad de género, el estado civil, la situación familiar, las responsabilidades familiares, la apariencia física, las características genéticas, la condición migratoria, el embarazo, la lengua, el idioma, la identidad o filiación política, los antecedentes penales o cualquier otro motivo.
+*II. Discriminación, a toda distinción, exclusión, restricción o preferencia que, por acción u omisión, con intención o sin ella; no sea objetiva, racional ni proporcional y tenga por objeto o resultado obstaculizar, restringir, impedir, anular o menoscabar el reconocimiento, goce o el ejercicio de los derechos humanos y libertades, cuando se base en uno o más de los motivos siguientes: origen étnico o nacional, el color de piel, la cultura, el sexo, el género, la edad, las discapacidades, la condición social, económica, de salud o jurídica, la religión, las opiniones, la orientación sexual, la identidad de género, el estado civil, la situación familiar, las responsabilidades familiares, la apariencia física, las características genéticas, la condición migratoria, el embarazo, la lengua, el idioma, la identidad o filiación política, los antecedentes penales o cualquier otro motivo.*
 
-También se entenderá como discriminación la homofobia, la misoginia, la transfobia, cualquier manifestación de xenofobia, la segregación racial y otras formas conexas de intolerancia;
+*También se entenderá como discriminación la homofobia, la misoginia, la transfobia, cualquier manifestación de xenofobia, la segregación racial y otras formas conexas de intolerancia;*
 
-III. a la XVIII. …
+*III. a la XVIII. …*
 
 *REFORMA VIGENTE: Se reforman las fracciones IV, VIII, XVL Y XVII y se adiciona la fracción XVIII del artículo 5 del presente ordenamiento, por ARTÍCULOS PRIMERO y SEGUNDO dispositivos del Decreto 1614, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia: 2024/02/29. Antes decía: Artículo 5.- …*
 
-I.- a la III.- …
+*I.- a la III.- …*
 
-IV. Equidad de Género, al principio conforme al cual el hombre y la mujer acceden con justicia e igualdad al uso, control y beneficios de los bienes y servicios de la sociedad, incluyéndose aquellos socialmente valorados, oportunidades y recompensas, con la finalidad de lograr la participación equitativa de las mujeres en la toma de decisiones, el trato digno, las oportunidades y los beneficios del desarrollo, en todos los ámbitos de la vida política, económica, social, cultural y familiar;
+*IV. Equidad de Género, al principio conforme al cual el hombre y la mujer acceden con justicia e igualdad al uso, control y beneficios de los bienes y servicios de la sociedad, incluyéndose aquellos socialmente valorados, oportunidades y recompensas, con la finalidad de lograr la participación equitativa de las mujeres en la toma de decisiones, el trato digno, las oportunidades y los beneficios del desarrollo, en todos los ámbitos de la vida política, económica, social, cultural y familiar;*
 
-V.- a la XII.- …
+*V.- a la XII.- …*
 
-XIII.- Perspectiva de género, a la metodología y los mecanismos que permiten identificar, cuestionar y valorar la discriminación, desigualdad y exclusión de las mujeres, que se pretende justificar con base en las diferencias biológicas entre mujeres y hombres, así como las acciones que deben emprenderse para actuar sobre los factores de género y crear las condiciones de cambio que permitan avanzar en la construcción de la igualdad de género. Promueve la igualdad entre los géneros a través de la equidad, el adelanto y bienestar de las mujeres; contribuye a construir una sociedad en donde las mujeres y hombres tengan el mismo valor, la igualdad de derechos y oportunidades para acceder a los recursos económicos y a la representación política y social en los ámbitos de toma de decisiones;
+*XIII.- Perspectiva de género, a la metodología y los mecanismos que permiten identificar, cuestionar y valorar la discriminación, desigualdad y exclusión de las mujeres, que se pretende justificar con base en las diferencias biológicas entre mujeres y hombres, así como las acciones que deben emprenderse para actuar sobre los factores de género y crear las condiciones de cambio que permitan avanzar en la construcción de la igualdad de género. Promueve la igualdad entre los géneros a través de la equidad, el adelanto y bienestar de las mujeres; contribuye a construir una sociedad en donde las mujeres y hombres tengan el mismo valor, la igualdad de derechos y oportunidades para acceder a los recursos económicos y a la representación política y social en los ámbitos de toma de decisiones;*
 
-XIV.- a XV.- …
+*XIV.- a XV.- …*
 
-XVI.- Sistema Estatal, al Sistema Estatal para la Igualdad entre Mujeres y Hombres; y
+*XVI.- Sistema Estatal, al Sistema Estatal para la Igualdad entre Mujeres y Hombres; y*
 
-XVII.- Transversalidad, al proceso que permite garantizar la incorporación de la perspectiva de género con el objetivo de valorar las implicaciones que tiene para las mujeres y los hombres cualquier acción que se programe, tratándose de legislación, políticas públicas, actividades administrativas, económicas y culturales en las instituciones públicas y privadas, que concrete el principio de igualdad sustantiva.
+*XVII.- Transversalidad, al proceso que permite garantizar la incorporación de la perspectiva de género con el objetivo de valorar las implicaciones que tiene para las mujeres y los hombres cualquier acción que se programe, tratándose de legislación, políticas públicas, actividades administrativas, económicas y culturales en las instituciones públicas y privadas, que concrete el principio de igualdad sustantiva.*
 
 *REFORMA VIGENTE.- Reformado por artículo segundo del Decreto No. 14, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5695 Alcance, de fecha 2019/04/10. Vigencia 2019/04/11. Antes decía: Para los efectos de esta Ley se entenderá por:*
 
-I.- Ley.- Ley de Igualdad de Derechos y Oportunidades entre Mujeres y Hombres en el Estado de Morelos;
+*I.- Ley.- Ley de Igualdad de Derechos y Oportunidades entre Mujeres y Hombres en el Estado de Morelos;*
 
-II.- Instituto.- Instituto de la Mujer para el Estado de Morelos;
+*II.- Instituto.- Instituto de la Mujer para el Estado de Morelos;*
 
-III.- Instancias.- Dirección de la Instancia Municipal de la mujer;
+*III.- Instancias.- Dirección de la Instancia Municipal de la mujer;*
 
-IV.- Igualdad entre mujeres y hombres.- Implica la eliminación de toda forma de discriminación en cualquiera de los ámbitos de la vida, que se genere por pertenecer a cualquier sexo;
+*IV.- Igualdad entre mujeres y hombres.- Implica la eliminación de toda forma de discriminación en cualquiera de los ámbitos de la vida, que se genere por pertenecer a cualquier sexo;*
 
-V.- Igualdad real o sustantiva.- Es el acceso al mismo trato y oportunidades, para el reconocimiento, goce o ejercicio de los derechos humanos y las libertades fundamentales, siendo parte de esta:
+*V.- Igualdad real o sustantiva.- Es el acceso al mismo trato y oportunidades, para el reconocimiento, goce o ejercicio de los derechos humanos y las libertades fundamentales, siendo parte de esta:*
 
-a).- La igualdad jurídica;
+*a).- La igualdad jurídica;*
 
-b).- La igualdad de oportunidades;
+*b).- La igualdad de oportunidades;*
 
-c).- La igualdad salarial, y
+*c).- La igualdad salarial, y*
 
-d).- La igualdad de género.
+*d).- La igualdad de género.*
 
-VI.- Igualdad de Oportunidades.- Es el acceso igualitario al pleno desarrollo de las mujeres y los hombres, en los ámbitos público y privado, originado por la creación de políticas públicas que reconozcan que ambos géneros tienen necesidades diferentes y que construyan instrumentos capaces de atender esas diferencias;
+*VI.- Igualdad de Oportunidades.- Es el acceso igualitario al pleno desarrollo de las mujeres y los hombres, en los ámbitos público y privado, originado por la creación de políticas públicas que reconozcan que ambos géneros tienen necesidades diferentes y que construyan instrumentos capaces de atender esas diferencias;*
 
-VII.- Sexo.- Características distintivas de las personas en razón de su conformación biológica para la procreación;
+*VII.- Sexo.- Características distintivas de las personas en razón de su conformación biológica para la procreación;*
 
-VIII.- Género.- Asignación que socialmente se hace a mujeres y hombres de determinados valores, creencias, atributos, interpretaciones, roles, representaciones y características;
+*VIII.- Género.- Asignación que socialmente se hace a mujeres y hombres de determinados valores, creencias, atributos, interpretaciones, roles, representaciones y características;*
 
-IX.- Equidad de Género.- Principio conforme al cual el hombre y la mujer acceden con justicia e igualdad al uso, control y beneficios de los bienes y servicios de la sociedad, incluyéndose aquellos socialmente valorados, oportunidades y recompensas, con la finalidad de lograr la participación equitativa de las mujeres en la toma de decisiones, el trato digno, las oportunidades y los beneficios del desarrollo, en todos los ámbitos de la vida política, económica, social, cultural y familiar;
+*IX.- Equidad de Género.- Principio conforme al cual el hombre y la mujer acceden con justicia e igualdad al uso, control y beneficios de los bienes y servicios de la sociedad, incluyéndose aquellos socialmente valorados, oportunidades y recompensas, con la finalidad de lograr la participación equitativa de las mujeres en la toma de decisiones, el trato digno, las oportunidades y los beneficios del desarrollo, en todos los ámbitos de la vida política, económica, social, cultural y familiar;*
 
-X.- Perspectiva de género.- Es una visión científica, analítica y política sobre las mujeres y los hombres, que propone eliminar las causas de opresión de género como la desigualdad, la injusticia, la jerarquización de las personas basada en el género. Promueve la igualdad entre los géneros a través de la equidad, el adelanto y bienestar de las mujeres; contribuye a construir una sociedad en donde las mujeres y hombres tengan el mismo valor, la igualdad de derechos y oportunidades para acceder a los recursos económicos y a la representación política y social en los ámbitos de toma de decisiones;
+*X.- Perspectiva de género.- Es una visión científica, analítica y política sobre las mujeres y los hombres, que propone eliminar las causas de opresión de género como la desigualdad, la injusticia, la jerarquización de las personas basada en el género. Promueve la igualdad entre los géneros a través de la equidad, el adelanto y bienestar de las mujeres; contribuye a construir una sociedad en donde las mujeres y hombres tengan el mismo valor, la igualdad de derechos y oportunidades para acceder a los recursos económicos y a la representación política y social en los ámbitos de toma de decisiones;*
 
-XI.- Transversalidad.- Es el proceso que permite garantizar la incorporación de la perspectiva de género con el objetivo de valorar las implicaciones que tiene para las mujeres y los hombres cualquier acción que se programe, tratándose de legislación, políticas públicas, actividades administrativas, económicas y culturales en las instituciones públicas y privadas, que concrete el principio de igualdad.
+*XI.- Transversalidad.- Es el proceso que permite garantizar la incorporación de la perspectiva de género con el objetivo de valorar las implicaciones que tiene para las mujeres y los hombres cualquier acción que se programe, tratándose de legislación, políticas públicas, actividades administrativas, económicas y culturales en las instituciones públicas y privadas, que concrete el principio de igualdad.*
 
-XII.- Discriminación.- Cualquier tipo de distinción, exclusión o restricción, que tenga por objeto o por resultado menoscabar o anular el reconocimiento, goce o ejercicio de las personas, sobre la base de la igualdad de oportunidades con equidad de género, de los derechos humanos y las libertades fundamentales en las esferas política, económica, social, cultural y civil o en cualquier otra esfera; en concordancia con los instrumentos nacionales e internacionales ratificados por el Estado Mexicano;
+*XII.- Discriminación.- Cualquier tipo de distinción, exclusión o restricción, que tenga por objeto o por resultado menoscabar o anular el reconocimiento, goce o ejercicio de las personas, sobre la base de la igualdad de oportunidades con equidad de género, de los derechos humanos y las libertades fundamentales en las esferas política, económica, social, cultural y civil o en cualquier otra esfera; en concordancia con los instrumentos nacionales e internacionales ratificados por el Estado Mexicano;*
 
-XIII.- Acciones positivas o afirmativas.- Es el conjunto de medidas de carácter temporal, correctivo, compensatorio y de promoción; encaminadas a acelerar la igualdad de hecho entre mujeres y hombres, aplicables en tanto subsista la discriminación, desigualdad de trato y de oportunidades;
+*XIII.- Acciones positivas o afirmativas.- Es el conjunto de medidas de carácter temporal, correctivo, compensatorio y de promoción; encaminadas a acelerar la igualdad de hecho entre mujeres y hombres, aplicables en tanto subsista la discriminación, desigualdad de trato y de oportunidades;*
 
-XIV.- Paridad.- Estrategia política que tiene por objetivo garantizar una participación equilibrada de mujeres y hombres en todos los ámbitos de la sociedad, particularmente en la toma de decisiones;
+*XIV.- Paridad.- Estrategia política que tiene por objetivo garantizar una participación equilibrada de mujeres y hombres en todos los ámbitos de la sociedad, particularmente en la toma de decisiones;*
 
-XV.- Sistema.- El Sistema Estatal para la Igualdad entre Mujeres y Hombres; y
+*XV.- Sistema.- El Sistema Estatal para la Igualdad entre Mujeres y Hombres; y*
 
-XVI.- Programa.- El Programa Estatal para la Igualdad entre Mujeres y Hombres.
+*XVI.- Programa.- El Programa Estatal para la Igualdad entre Mujeres y Hombres.*
 
 ###### Artículo 6.
 
@@ -199,7 +199,7 @@ La igualdad entre mujeres y hombres es un derecho e implica la eliminación de n
 
 *NOTAS:*
 
-*REFORMA VIGENTE: Se reforma el artículo 6 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto 1614, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia: 2024/02/29. Antes decía: Artículo \*6.- La igualdad entre mujeres y hombres implica la eliminación de normas o prácticas discriminatorias, que tienen por efecto impedir o anular el reconocimiento o el ejercicio del derecho a la igualdad de oportunidades y de trato entre mujeres y hombres, niños, niñas, adolescentes, adultos mayores por pertenecer a cualquier sexo, etnia, edad, condición social o económica, estado civil, condiciones de salud, embarazo, lengua, religión entre otras.*
+*REFORMA VIGENTE: Se reforma el artículo 6 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto 1614, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia: 2024/02/29. Antes decía: Artículo 6.- La igualdad entre mujeres y hombres implica la eliminación de normas o prácticas discriminatorias, que tienen por efecto impedir o anular el reconocimiento o el ejercicio del derecho a la igualdad de oportunidades y de trato entre mujeres y hombres, niños, niñas, adolescentes, adultos mayores por pertenecer a cualquier sexo, etnia, edad, condición social o económica, estado civil, condiciones de salud, embarazo, lengua, religión entre otras.*
 
 ### TÍTULO II · DE LAS AUTORIDADES E INSTITUCIONES
 
@@ -215,7 +215,7 @@ Los Poderes Ejecutivo, Legislativo y Judicial, los Ayuntamientos y los Órganos 
 
 *NOTAS:*
 
-*REFORMA VIGENTE: Se reforma el artículo 7 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto 1614, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia: 2024/02/29. Antes decía: Artículo \*7.- El Estado, el Instituto de la Mujer para el Estado de Morelos y los Ayuntamientos, por medio de las Instancias, ejercerán sus atribuciones en materia de esta Ley, de conformidad con la distribución de competencias previstas en la misma y en los demás ordenamientos aplicables.*
+*REFORMA VIGENTE: Se reforma el artículo 7 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto 1614, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia: 2024/02/29. Antes decía: Artículo 7.- El Estado, el Instituto de la Mujer para el Estado de Morelos y los Ayuntamientos, por medio de las Instancias, ejercerán sus atribuciones en materia de esta Ley, de conformidad con la distribución de competencias previstas en la misma y en los demás ordenamientos aplicables.*
 
 ###### Artículo 7 Bis.
 
@@ -247,7 +247,7 @@ En la integración y funcionamiento del Sistema, se contará con la participaci�
 
 *NOTAS:*
 
-*REFORMA VIGENTE: Se reforma el artículo 8 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto 1614, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia: 2024/02/29. Antes decía: Artículo \*8.- Para la integración y funcionamiento del Sistema Estatal, el Gobierno y los Ayuntamientos del Estado por conducto de sus Unidades municipales, participarán en el conforme a las bases de coordinación que se establezcan en el Reglamento de la presente Ley.*
+*REFORMA VIGENTE: Se reforma el artículo 8 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto 1614, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia: 2024/02/29. Antes decía: Artículo 8.- Para la integración y funcionamiento del Sistema Estatal, el Gobierno y los Ayuntamientos del Estado por conducto de sus Unidades municipales, participarán en el conforme a las bases de coordinación que se establezcan en el Reglamento de la presente Ley.*
 
 ###### Artículo 9.
 
@@ -267,15 +267,15 @@ VI.- Proponer iniciativas y políticas de cooperación para el desarrollo de mec
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma la fracción VI por ARTÍCULO PRIMERO dispositivo del Decreto No. 543, publicado en el Periódico Oficial “Tierra y Libertad”, número 6476, de fecha 2025/10/15. Vigencia: 2025/10/16. Antes decía: Artículo \*9.- …*
+*REFORMA VIGENTE.- Se reforma la fracción VI por ARTÍCULO PRIMERO dispositivo del Decreto No. 543, publicado en el Periódico Oficial “Tierra y Libertad”, número 6476, de fecha 2025/10/15. Vigencia: 2025/10/16. Antes decía: Artículo 9.- …*
 
-I.- a la V.- …
+*I.- a la V.- …*
 
-VI.- Proponer iniciativas y políticas de cooperación para el desarrollo de mecanismos de participación igualitaria de mujeres y hombres, en los ámbitos de la economía, toma de decisiones, así como en la vida social, cultural y civil del Estado y los municipios.
+*VI.- Proponer iniciativas y políticas de cooperación para el desarrollo de mecanismos de participación igualitaria de mujeres y hombres, en los ámbitos de la economía, toma de decisiones, así como en la vida social, cultural y civil del Estado y los municipios.*
 
 *REFORMA VIGENTE: Se reforma el párrafo primero del artículo 9 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto 1614, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia: 2024/02/29. Antes decía: Artículo 9.- El Gobierno del Estado, a través de la Secretaría, Dependencia o entidad que corresponda, según la materia de que se trate, o los Ayuntamientos a través de las Instancias, podrán suscribir convenios o acuerdos de coordinación, con la coparticipación del Instituto, a fin de:*
 
-I.- a la VI.- …
+*I.- a la VI.- …*
 
 *REFORMA VIGENTE.- Reformada la fracción I por artículo segundo del Decreto No. 14, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5695 Alcance, de fecha 2019/04/10. Vigencia 2019/04/11. Antes decía: I.- Fortalecer sus funciones y atribuciones en materia de institucionalización de los principios de igualdad y no discriminación, hacia el interior de su estructura orgánica y hacia las formas de prestación de los servicios y atención al público;*
 
@@ -325,17 +325,17 @@ XII. Las demás que esta Ley y otros ordenamientos aplicables le confieren.
 
 *REFORMA VIGENTE: Se reforman las fracciones IV, VIII, X y se adicionan las fracciones XI y XII, recorriéndose en su orden la vigente XI para ser XII del presente ordenamiento, por ARTÍCULOS PRIMERO y SEGUNDO dispositivos del Decreto 1614, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia: 2024/02/29. Antes decía: Artículo 12.- …*
 
-I.- a la III.- …
+*I.- a la III.- …*
 
-IV. Crear e instrumentar el Programa Estatal de conformidad a lo establecido en el Plan Estatal de Desarrollo;
+*IV. Crear e instrumentar el Programa Estatal de conformidad a lo establecido en el Plan Estatal de Desarrollo;*
 
-VIII. Crear y fortalecer los mecanismos institucionales de promoción de la igualdad entre mujeres y hombres, y de empoderamiento de aquéllas, a través del Instituto;
+*VIII. Crear y fortalecer los mecanismos institucionales de promoción de la igualdad entre mujeres y hombres, y de empoderamiento de aquéllas, a través del Instituto;*
 
-IX. …
+*IX. …*
 
-X. Crear en cada una de las dependencias y entidades que conforman la administración pública del Estado, los mecanismos, institucionales apropiados para el cumplimiento de los objetivos de esta Ley, tanto en las relaciones internas, como en el servicio al público; y
+*X. Crear en cada una de las dependencias y entidades que conforman la administración pública del Estado, los mecanismos, institucionales apropiados para el cumplimiento de los objetivos de esta Ley, tanto en las relaciones internas, como en el servicio al público; y*
 
-XI. Los demás que esta Ley y otros ordenamientos aplicables le confieren.
+*XI. Los demás que esta Ley y otros ordenamientos aplicables le confieren.*
 
 ###### Artículo 13.
 
@@ -355,11 +355,11 @@ V. Coordinar las acciones para la transversalidad de la perspectiva de género e
 
 *REFORMA VIGENTE: Se reforman las fracciones III, IV y se adiciona la fracción V del presente ordenamiento, por ARTÍCULOS PRIMERO y SEGUNDO dispositivos del Decreto 1614, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia: 2024/02/29. Antes decía: Artículo 13.- …*
 
-I. a II. …
+*I. a II. …*
 
-III. Garantizar que las disposiciones legales necesarias para promover los principios, políticas y objetivos que sobre la igualdad entre mujeres y hombres se expidan, se consideren las acciones presupuestales necesarias para garantizar su ejecución; y
+*III. Garantizar que las disposiciones legales necesarias para promover los principios, políticas y objetivos que sobre la igualdad entre mujeres y hombres se expidan, se consideren las acciones presupuestales necesarias para garantizar su ejecución; y*
 
-IV. Capacitar, en coordinación con el Instituto a todo su personal en materia de proceso legislativo con perspectiva de género y mecanismos de promoción y vigencia de los derechos humanos.
+*IV. Capacitar, en coordinación con el Instituto a todo su personal en materia de proceso legislativo con perspectiva de género y mecanismos de promoción y vigencia de los derechos humanos.*
 
 *REFORMA VIGENTE.- Reformada la fracción I por artículo segundo del Decreto No. 14, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5695 Alcance, de fecha 2019/04/10. Vigencia 2019/04/11. Antes decía: Vigilar que el marco jurídico estatal esté debidamente armonizado con los compromisos internacionales suscritos por México, en materia de igualdad y no discriminación, así como con las normas federales en la materia;*
 
@@ -377,11 +377,11 @@ III. Garantizará que todas las actuaciones judiciales tengan por sustento los p
 
 *REFORMA VIGENTE: Se reforma la fracción II del artículo 14 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto 1614, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia: 2024/02/29. Antes decía: Artículo 14.- …*
 
-I. …
+*I. …*
 
-II. Capacitará a las magistradas, magistrados; jueces y juezas y al personal judicial, en materia de derechos humanos, derechos específicos de personas y grupos considerados vulnerables, en teoría de género, y en los mecanismos de administración de justicia con perspectiva de género; y
+*II. Capacitará a las magistradas, magistrados; jueces y juezas y al personal judicial, en materia de derechos humanos, derechos específicos de personas y grupos considerados vulnerables, en teoría de género, y en los mecanismos de administración de justicia con perspectiva de género; y*
 
-III. …
+*III. …*
 
 *REFORMA VIGENTE.- Reformada la fracción III por artículo segundo del Decreto No. 14, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5695 Alcance, de fecha 2019/04/10. Vigencia 2019/04/11. Antes decía: III. Garantizará que todas las actuaciones judiciales tengan por sustento los principios de la Constitución Federal, la Constitución del Estado, y los Convenios Internacionales suscritos por México, en materia de derechos humanos, igualdad y no discriminación.*
 
@@ -459,35 +459,35 @@ XIII. El establecimiento de medidas tendientes a erradicar en todos los ámbitos
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el párrafo inicial, la fracción I, y se adiciona la fracción XIII, por ARTÍCULO PRIMERO dispositivo del Decreto No. 543, publicado en el Periódico Oficial “Tierra y Libertad”, número 6476, de fecha 2025/10/15. Vigencia: 2025/10/16. Antes decía: Artículo \*18.- La política estatal en materia de igualdad entre mujeres y hombres, deberá establecer las acciones conducentes para lograr la igualdad sustantiva en los ámbitos, económica, política, social y cultural.*
+*REFORMA VIGENTE.- Se reforma el párrafo inicial, la fracción I, y se adiciona la fracción XIII, por ARTÍCULO PRIMERO dispositivo del Decreto No. 543, publicado en el Periódico Oficial “Tierra y Libertad”, número 6476, de fecha 2025/10/15. Vigencia: 2025/10/16. Antes decía: Artículo 18.- La política estatal en materia de igualdad entre mujeres y hombres, deberá establecer las acciones conducentes para lograr la igualdad sustantiva en los ámbitos, económica, política, social y cultural.*
 
-Esta política deberá considerar, como mínimo, los siguientes lineamientos:
+*Esta política deberá considerar, como mínimo, los siguientes lineamientos:*
 
-I. Promover la igualdad entre mujeres y hombres en todos los ámbitos de la vida;
+*I. Promover la igualdad entre mujeres y hombres en todos los ámbitos de la vida;*
 
-II. a la XII. …
+*II. a la XII. …*
 
-*REFORMA VIGENTE: Se reforma el párrafo primero y las fracciones II, IV, X y XI; se adiciona la fracción XII del presente artículo, por ARTÍCULOS PRIMERO y SEGUNDO dispositivos del Decreto 1614, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia: 2024/02/29. Antes decía: Artículo \*18.- La política estatal en materia de igualdad entre mujeres y hombres, deberá establecer las acciones conducentes para lograr la igualdad sustantiva en los ámbitos, económica, política, social y cultural.*
+*REFORMA VIGENTE: Se reforma el párrafo primero y las fracciones II, IV, X y XI; se adiciona la fracción XII del presente artículo, por ARTÍCULOS PRIMERO y SEGUNDO dispositivos del Decreto 1614, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia: 2024/02/29. Antes decía: Artículo 18.- La política estatal en materia de igualdad entre mujeres y hombres, deberá establecer las acciones conducentes para lograr la igualdad sustantiva en los ámbitos, económica, política, social y cultural.*
 
-…
+*…*
 
-I. …
+*I. …*
 
-II. Promover el empoderamiento de las mujeres, en especial en los ámbitos educativo, laboral y político;
+*II. Promover el empoderamiento de las mujeres, en especial en los ámbitos educativo, laboral y político;*
 
-III. …
+*III. …*
 
-IV. Fomentar la participación y representación política equilibrada entre mujeres y hombres;
+*IV. Fomentar la participación y representación política equilibrada entre mujeres y hombres;*
 
-V. a la IX. …
+*V. a la IX. …*
 
-X. La utilización de un lenguaje no sexista en el ámbito administrativo y su fomento en la totalidad de las relaciones sociales, y
+*X. La utilización de un lenguaje no sexista en el ámbito administrativo y su fomento en la totalidad de las relaciones sociales, y*
 
-XI. En materia de educación, la inclusión entre sus fines de la formación en el respeto de los derechos y libertades y de la igualdad entre mujeres y hombres, así como en el ejercicio de la tolerancia y de la libertad dentro de los principios democráticos de convivencia; y la inclusión dentro de sus principios de calidad, de la eliminación de los obstáculos que dificultan la igualdad efectiva entre mujeres y hombres.
+*XI. En materia de educación, la inclusión entre sus fines de la formación en el respeto de los derechos y libertades y de la igualdad entre mujeres y hombres, así como en el ejercicio de la tolerancia y de la libertad dentro de los principios democráticos de convivencia; y la inclusión dentro de sus principios de calidad, de la eliminación de los obstáculos que dificultan la igualdad efectiva entre mujeres y hombres.*
 
 *REFORMA VIGENTE.- Reformadas las fracciones VI, VII y adicionadas las fracciones VIII, IX, X y XI por artículo segundo del Decreto No. 14, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5695 Alcance, de fecha 2019/04/10. Vigencia 2019/04/11. Antes decía: VI. Promover la eliminación de estereotipos establecidos en función del sexo; e*
 
-VII. Instrumentar acciones de formación y capacitación permanente con perspectiva de género, para servidoras y servidores públicos encargados de la planeación y programación de las políticas públicas, en materia de igualdad y no discriminación.
+*VII. Instrumentar acciones de formación y capacitación permanente con perspectiva de género, para servidoras y servidores públicos encargados de la planeación y programación de las políticas públicas, en materia de igualdad y no discriminación.*
 
 #### CAPÍTULO SEGUNDO · DE LOS INSTRUMENTOS DE POLÍTICA EN MATERIA DE IGUALDAD ENTRE MUJERES Y HOMBRES
 
@@ -505,9 +505,9 @@ III. La Observancia en materia de Igualdad entre Mujeres y Hombres, correspondie
 
 *REFORMA VIGENTE: Se reforman las fracciones I y II; se adiciona la fracción III del presente artículo, por ARTÍCULOS PRIMERO y SEGUNDO dispositivos del Decreto 1614, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia: 2024/02/29. Antes decía: Artículo 19.- …*
 
-I. El Sistema Estatal para la Igualdad entre Mujeres y Hombres; y
+*I. El Sistema Estatal para la Igualdad entre Mujeres y Hombres; y*
 
-II. El Programa Estatal para la Igualdad entre Mujeres y Hombres.
+*II. El Programa Estatal para la Igualdad entre Mujeres y Hombres.*
 
 ###### Artículo 20.
 
@@ -587,57 +587,57 @@ Las atribuciones y responsabilidades, de cada integrante serán definidas en el 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el artículo 24, por ARTÍCULO SÉPTIMO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo \*24.- …*
+*REFORMA VIGENTE.- Se reforma el artículo 24, por ARTÍCULO SÉPTIMO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 24.- …*
 
-I. El Poder Ejecutivo, recayendo el seguimiento en la Secretaría de Gobierno;
+*I. El Poder Ejecutivo, recayendo el seguimiento en la Secretaría de Gobierno;*
 
-II. El Instituto de la Mujer para el Estado de Morelos;
+*II. El Instituto de la Mujer para el Estado de Morelos;*
 
-III. El Poder Legislativo, representado por la persona titular de la Presidencia de la Mesa Directiva, recayendo el seguimiento en la Comisión de Igualdad de Género;
+*III. El Poder Legislativo, representado por la persona titular de la Presidencia de la Mesa Directiva, recayendo el seguimiento en la Comisión de Igualdad de Género;*
 
-IV. El Poder Judicial, representado por la persona titular de la Comisión de la Unidad de Igualdad de Género y Derechos Humanos, recayendo el seguimiento en la persona titular de la Unidad de Igualdad de Género y Derechos Humanos, ambas del Tribunal Superior de Justicia del Estado de Morelos;
+*IV. El Poder Judicial, representado por la persona titular de la Comisión de la Unidad de Igualdad de Género y Derechos Humanos, recayendo el seguimiento en la persona titular de la Unidad de Igualdad de Género y Derechos Humanos, ambas del Tribunal Superior de Justicia del Estado de Morelos;*
 
-V. Comisión de Derechos Humanos del Estado de Morelos;
+*V. Comisión de Derechos Humanos del Estado de Morelos;*
 
-VI. Secretaría de Administración;
+*VI. Secretaría de Administración;*
 
-VII. Secretaría de Desarrollo Social;
+*VII. Secretaría de Desarrollo Social;*
 
-VIII. Secretaría de la Contraloría;
+*VIII. Secretaría de la Contraloría;*
 
-IX. Secretaría de Desarrollo Agropecuario;
+*IX. Secretaría de Desarrollo Agropecuario;*
 
-X. Secretaría de Obras Públicas;
+*X. Secretaría de Obras Públicas;*
 
-XI. Secretaría de Turismo y Cultura;
+*XI. Secretaría de Turismo y Cultura;*
 
-XII. Secretaría del Trabajo y Desarrollo Económico;
+*XII. Secretaría del Trabajo y Desarrollo Económico;*
 
-XIII. Secretaría de Desarrollo Sustentable;
+*XIII. Secretaría de Desarrollo Sustentable;*
 
-XIV. Secretaría de Movilidad y Transporte;
+*XIV. Secretaría de Movilidad y Transporte;*
 
-XV. Instituto Morelense de las Personas Adolescentes y Jóvenes;
+*XV. Instituto Morelense de las Personas Adolescentes y Jóvenes;*
 
-XVI. Instituto del Deporte y Cultura Física del Estado de Morelos;
+*XVI. Instituto del Deporte y Cultura Física del Estado de Morelos;*
 
-XVII. Instituto Morelense de Radio y Televisión;
+*XVII. Instituto Morelense de Radio y Televisión;*
 
-XVIII. Coordinación de Comunicación Social del Poder Ejecutivo Estatal;
+*XVIII. Coordinación de Comunicación Social del Poder Ejecutivo Estatal;*
 
-XIX. El Instituto de Desarrollo y Fortalecimiento Municipal del Estado de Morelos, a través de la persona titular y la persona que represente la presidencia de la Junta de Gobierno, y
+*XIX. El Instituto de Desarrollo y Fortalecimiento Municipal del Estado de Morelos, a través de la persona titular y la persona que represente la presidencia de la Junta de Gobierno, y*
 
-XX. El número que determine el Sistema de personas representantes de las organizaciones civiles estatales y academia, que acrediten trabajo relacionado con la materia de igualdad, se integrarán al mismo especificada su participación mediante acuerdo.
+*XX. El número que determine el Sistema de personas representantes de las organizaciones civiles estatales y academia, que acrediten trabajo relacionado con la materia de igualdad, se integrarán al mismo especificada su participación mediante acuerdo.*
 
-Cada integrante podrá nombrar para las sesiones, reuniones o mesas de trabajo a representantes con grado jerárquico inferior inmediato, y capacidad de toma de decisiones, dando aviso a la Secretaría Ejecutiva y haciéndolo constar por escrito.
+*Cada integrante podrá nombrar para las sesiones, reuniones o mesas de trabajo a representantes con grado jerárquico inferior inmediato, y capacidad de toma de decisiones, dando aviso a la Secretaría Ejecutiva y haciéndolo constar por escrito.*
 
-Las atribuciones y responsabilidades, de cada integrante serán definidas en el Reglamento de la Ley.
+*Las atribuciones y responsabilidades, de cada integrante serán definidas en el Reglamento de la Ley.*
 
 *REFORMA VIGENTE: Se reforma el artículo 24 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto 1614, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia: 2024/02/29. Antes decía: Artículo 24.- Formarán parte del Sistema Estatal, a través de sus titulares o representantes de los mismos, las dependencias y entidades de la administración pública estatal, que generen o deban generar programas, proyectos o acciones relacionados con el objeto de esta Ley.*
 
-Los Ayuntamientos ejerciendo la representación en el Presidente Municipal que recaiga la representación ante el Instituto de Desarrollo Municipal del Estado de Morelos.
+*Los Ayuntamientos ejerciendo la representación en el Presidente Municipal que recaiga la representación ante el Instituto de Desarrollo Municipal del Estado de Morelos.*
 
-La sociedad civil a través de las organizaciones involucradas en el tema.
+*La sociedad civil a través de las organizaciones involucradas en el tema.*
 
 ###### Artículo 25.
 
@@ -645,15 +645,15 @@ El Sistema será presidido por la persona titular de la Secretaría de Gobierno 
 
 *NOTAS:*
 
-*REFORMA VIGENTE: Se reforma el artículo 25 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto 1614, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia: 2024/02/29. Antes decía: Artículo \*25.- El Sistema Estatal será presidido por el Instituto, a través de su Junta Directiva. El Gobernador del Estado será Presidente Honorario del mismo. El Sistema Estatal sesionará de manera ordinaria tres veces al año, y extraordinaria cuando así se requiera, y de conformidad con lo que se establezca en el Reglamento de esta Ley.*
+*REFORMA VIGENTE: Se reforma el artículo 25 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto 1614, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia: 2024/02/29. Antes decía: Artículo 25.- El Sistema Estatal será presidido por el Instituto, a través de su Junta Directiva. El Gobernador del Estado será Presidente Honorario del mismo. El Sistema Estatal sesionará de manera ordinaria tres veces al año, y extraordinaria cuando así se requiera, y de conformidad con lo que se establezca en el Reglamento de esta Ley.*
 
-Formarán parte del Sistema Estatal, una persona representante del Congreso del Estado; una persona representante del Poder Judicial; y la persona titular de la Comisión de Derechos Humanos del Estado de Morelos. Las y los representantes de las organizaciones civiles estatales relacionadas con la materia, se integrarán al mismo por invitación del propio Sistema Estatal. En ningún caso, las organizaciones invitadas podrán rebasar la mitad del número de dependencias, entidades e instituciones públicas integrantes del Sistema Estatal.
+*Formarán parte del Sistema Estatal, una persona representante del Congreso del Estado; una persona representante del Poder Judicial; y la persona titular de la Comisión de Derechos Humanos del Estado de Morelos. Las y los representantes de las organizaciones civiles estatales relacionadas con la materia, se integrarán al mismo por invitación del propio Sistema Estatal. En ningún caso, las organizaciones invitadas podrán rebasar la mitad del número de dependencias, entidades e instituciones públicas integrantes del Sistema Estatal.*
 
 *REFORMA VIGENTE.- Reformado por artículo segundo del Decreto No. 14, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5695 Alcance, de fecha 2019/04/10. Vigencia 2019/04/11. Antes decía: El Sistema será presidido por el Instituto de la Mujer en el Estado de Morelos, a través de su Junta Directiva. El Gobernador del Estado será Presidente Honorario del mismo. El Sistema Estatal sesionará de manera ordinaria tres veces al año, y extraordinaria cuando así se requiera, y de conformidad con lo que se establezca en el Reglamento de esta Ley.*
 
-Formarán parte del Sistema Estatal, una o un representante del Congreso del Estado; una o un representante del Poder Judicial; y la o el Titular de la Comisión Estatal de Derechos Humanos.
+*Formarán parte del Sistema Estatal, una o un representante del Congreso del Estado; una o un representante del Poder Judicial; y la o el Titular de la Comisión Estatal de Derechos Humanos.*
 
-Las y los representantes de las organizaciones civiles estatales relacionadas con la materia, se integrarán al mismo, por invitación del propio Sistema Estatal. En ningún caso, las organizaciones invitadas podrán rebasar la mitad del número de dependencias, entidades e instituciones públicas integrantes del Sistema Estatal.
+*Las y los representantes de las organizaciones civiles estatales relacionadas con la materia, se integrarán al mismo, por invitación del propio Sistema Estatal. En ningún caso, las organizaciones invitadas podrán rebasar la mitad del número de dependencias, entidades e instituciones públicas integrantes del Sistema Estatal.*
 
 ###### Artículo 26.
 
@@ -679,9 +679,9 @@ VIII. Participar en el Sistema Nacional, conforme lo determinen las bases de coo
 
 *REFORMA VIGENTE.- Reformada la fracción I por ARTÍCULO PRIMERO dispositivo del Decreto No. 543, publicado en el Periódico Oficial “Tierra y Libertad”, número 6476, de fecha 2025/10/15. Vigencia: 2025/10/16. Antes decía: Artículo 26.- …*
 
-I. Promover la igualdad entre mujeres y hombres, y contribuir a la erradicación de todas las formas de discriminación a la diversidad entre los seres humanos;
+*I. Promover la igualdad entre mujeres y hombres, y contribuir a la erradicación de todas las formas de discriminación a la diversidad entre los seres humanos;*
 
-II. a la VIII. …
+*II. a la VIII. …*
 
 ###### Artículo 27.
 
@@ -707,19 +707,19 @@ VI. Las demás que se requieran para el cumplimiento del objeto del Sistema; y l
 
 *REFORMA VIGENTE: Se reforma el artículo 28 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto 1614, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia: 2024/02/29. Antes decía: Artículo 28.- Para el cumplimento de los objetivos de esta Ley, y del Sistema Estatal, el Instituto tendrá las siguientes atribuciones:*
 
-I. Proponer al Sistema Estatal los lineamientos para la política estatal en materia de igualdad entre hombres y mujeres, en términos de las leyes aplicables y en concordancia con los programas establecidos por el Ejecutivo Federal;
+*I. Proponer al Sistema Estatal los lineamientos para la política estatal en materia de igualdad entre hombres y mujeres, en términos de las leyes aplicables y en concordancia con los programas establecidos por el Ejecutivo Federal;*
 
-II. Diseñar, con la participación de las dependencias y entidades que conforman el Sistema Estatal, el proyecto para el Programa Estatal;
+*II. Diseñar, con la participación de las dependencias y entidades que conforman el Sistema Estatal, el proyecto para el Programa Estatal;*
 
-III. Proponer al Sistema Estatal las bases de coordinación de los programas de igualdad entre mujeres y hombres, de las dependencias y entidades de la administración pública estatal, así como los grupos que, por funciones y programas a fines, determinen;
+*III. Proponer al Sistema Estatal las bases de coordinación de los programas de igualdad entre mujeres y hombres, de las dependencias y entidades de la administración pública estatal, así como los grupos que, por funciones y programas a fines, determinen;*
 
-IV. Asesorar a las dependencias y entidades competentes, sobre la asignación de los recursos que requieran los programas de igualdad entre mujeres y hombres;
+*IV. Asesorar a las dependencias y entidades competentes, sobre la asignación de los recursos que requieran los programas de igualdad entre mujeres y hombres;*
 
-V. Apoyar la coordinación entre las dependencias y entidades estatales para formar y capacitar a su personal en materia de igualdad entre mujeres y hombres;
+*V. Apoyar la coordinación entre las dependencias y entidades estatales para formar y capacitar a su personal en materia de igualdad entre mujeres y hombres;*
 
-VI. Promover la participación de la sociedad civil en la promoción de la igualdad entre mujeres y hombres; y
+*VI. Promover la participación de la sociedad civil en la promoción de la igualdad entre mujeres y hombres; y*
 
-VII. Las demás que se requieran para el cumplimiento del objeto del Sistema Estatal; y las que determinen las disposiciones generales aplicables.
+*VII. Las demás que se requieran para el cumplimiento del objeto del Sistema Estatal; y las que determinen las disposiciones generales aplicables.*
 
 #### CAPÍTULO CUARTO · DEL PROGRAMA ESTATAL PARA LA IGUALDAD ENTRE MUJERES Y HOMBRES
 
@@ -729,7 +729,7 @@ El Programa deriva del Plan Estatal de Desarrollo, y tomará en cuenta las desig
 
 *NOTAS:*
 
-*REFORMA VIGENTE: Se reforma el artículo 29 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto 1614, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia: 2024/02/29. Antes decía: Artículo \*29.- El Programa Estatal para la Igualdad entre Mujeres y Hombres deriva del Plan Estatal de Desarrollo, y tomará en cuenta las desigualdades que prevalezcan en cada región del Estado.*
+*REFORMA VIGENTE: Se reforma el artículo 29 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto 1614, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia: 2024/02/29. Antes decía: Artículo 29.- El Programa Estatal para la Igualdad entre Mujeres y Hombres deriva del Plan Estatal de Desarrollo, y tomará en cuenta las desigualdades que prevalezcan en cada región del Estado.*
 
 ###### Artículo 30.
 
@@ -775,13 +775,13 @@ V. Diseño, implementación, ejecución y evaluación de políticas públicas y 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el párrafo inicial y se adiciona la fracción V, por ARTÍCULO PRIMERO dispositivo del Decreto No. 543, publicado en el Periódico Oficial “Tierra y Libertad”, número 6476, de fecha 2025/10/15. Vigencia: 2025/10/16. Antes decía: Artículo \*33.- Será objetivo de la política estatal, el fortalecimiento de la igualdad entre mujeres y hombres en materia de:*
+*REFORMA VIGENTE.- Se reforma el párrafo inicial y se adiciona la fracción V, por ARTÍCULO PRIMERO dispositivo del Decreto No. 543, publicado en el Periódico Oficial “Tierra y Libertad”, número 6476, de fecha 2025/10/15. Vigencia: 2025/10/16. Antes decía: Artículo 33.- Será objetivo de la política estatal, el fortalecimiento de la igualdad entre mujeres y hombres en materia de:*
 
-I. a la IV. …
+*I. a la IV. …*
 
 *REFORMA VIGENTE.- Reformadas las fracciones II, III y adicionada la fracción IV por artículo segundo del Decreto No. 14, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5695 Alcance, de fecha 2019/04/10. Vigencia 2019/04/11. Antes decía: II. Desarrollo de acciones para fomentar la integración de políticas públicas con perspectiva de género, en materia política, social y económica; e*
 
-III. Impulsar liderazgos igualitarios en todos los ámbitos de la vida.
+*III. Impulsar liderazgos igualitarios en todos los ámbitos de la vida.*
 
 #### CAPÍTULO SEGUNDO · DE LA IGUALDAD ENTRE MUJERES Y HOMBRES EN LA VIDA ECONÓMICA ESTATAL
 
@@ -833,41 +833,41 @@ XIII. Reducir y erradicar la brecha salarial y la segregación de las personas p
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el párrafo inicial, las fracciones I y III, y se adiciona la fracción XIII, por ARTÍCULO PRIMERO dispositivo del Decreto No. 543, publicado en el Periódico Oficial “Tierra y Libertad”, número 6476, de fecha 2025/10/15. Vigencia: 2025/10/16. Antes decía: Artículo \*35.- Para los efectos de lo previsto en el artículo anterior, las autoridades de la Administración Pública Estatal, garantizarán el principio de igualdad sustantiva en el ámbito del empleo, así como el derecho fundamental a la no discriminación contra las mujeres en las ofertas laborales, en la formación y promoción profesional, en las condiciones de trabajo, incluidas las retributivas, y en la afiliación y participación en las organizaciones sindicales, empresariales o en cualquier organización cuyos miembros ejerzan una profesión concreta, para lo cual desarrollarán las siguientes acciones:*
+*REFORMA VIGENTE.- Se reforma el párrafo inicial, las fracciones I y III, y se adiciona la fracción XIII, por ARTÍCULO PRIMERO dispositivo del Decreto No. 543, publicado en el Periódico Oficial “Tierra y Libertad”, número 6476, de fecha 2025/10/15. Vigencia: 2025/10/16. Antes decía: Artículo 35.- Para los efectos de lo previsto en el artículo anterior, las autoridades de la Administración Pública Estatal, garantizarán el principio de igualdad sustantiva en el ámbito del empleo, así como el derecho fundamental a la no discriminación contra las mujeres en las ofertas laborales, en la formación y promoción profesional, en las condiciones de trabajo, incluidas las retributivas, y en la afiliación y participación en las organizaciones sindicales, empresariales o en cualquier organización cuyos miembros ejerzan una profesión concreta, para lo cual desarrollarán las siguientes acciones:*
 
-I. Promover la revisión de los sistemas fiscales para reducir los factores que relegan la incorporación de las personas al mercado de trabajo, en razón de su sexo;
+*I. Promover la revisión de los sistemas fiscales para reducir los factores que relegan la incorporación de las personas al mercado de trabajo, en razón de su sexo;*
 
-II. …
+*II. …*
 
-III. Fomentar el acceso a los puestos directivos de las personas que, en razón de su sexo, están relegadas;
+*III. Fomentar el acceso a los puestos directivos de las personas que, en razón de su sexo, están relegadas;*
 
-IV. a la XII. …
+*IV. a la XII. …*
 
 *REFORMA VIGENTE.- Reformada la fracción IX, y adicionadas las fracciones X y XI, recorriéndose la que era fracción X para ser XII, todo en el artículo 35, por artículo único del Decreto No. 641, publicado en el Periódico Oficial “Tierra y Libertad” No. 5862, de fecha 2020/09/11. Vigencia: 2020/09/12. Antes decía: IX. Promover condiciones de trabajo que eviten el acoso sexual y su prevención por medio de la elaboración y difusión de códigos de buenas prácticas, campañas informativas o acciones de formación; y*
 
 *REFORMA VIGENTE.- Reformado (SIN VIGENCIA FRACCIÓN IX) por artículo segundo del Decreto No. 14, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5695 Alcance, de fecha 2019/04/10. Vigencia 2019/04/11. Antes decía: Para los efectos de lo previsto en el artículo anterior, las autoridades, las dependencias y entidades de la administración pública del Estado, desarrollarán las siguientes acciones:*
 
-I. Promover la revisión de los sistemas fiscales para reducir los factores que relegan la incorporación de las personas al mercado de trabajo, en razón de su sexo;
+*I. Promover la revisión de los sistemas fiscales para reducir los factores que relegan la incorporación de las personas al mercado de trabajo, en razón de su sexo;*
 
-II. Fomentar la incorporación a la educación y formación de las personas que en razón de su sexo están relegadas;
+*II. Fomentar la incorporación a la educación y formación de las personas que en razón de su sexo están relegadas;*
 
-III. Fomentar el acceso a los puestos directivos de las personas que, en razón de su sexo, están relegadas;
+*III. Fomentar el acceso a los puestos directivos de las personas que, en razón de su sexo, están relegadas;*
 
-IV. Apoyar el perfeccionamiento y la coordinación de los sistemas estadísticos estatales, para un mejor conocimiento de las cuestiones relativas a la igualdad entre mujeres y hombres y la transversalización de la perspectiva de género en la estrategia estatal laboral;
+*IV. Apoyar el perfeccionamiento y la coordinación de los sistemas estadísticos estatales, para un mejor conocimiento de las cuestiones relativas a la igualdad entre mujeres y hombres y la transversalización de la perspectiva de género en la estrategia estatal laboral;*
 
-V. Financiar las acciones de información, concientización y sensibilización destinadas a fomentar la igualdad entre mujeres y hombres, en todas las dependencias y entidades de la administración pública del Estado;
+*V. Financiar las acciones de información, concientización y sensibilización destinadas a fomentar la igualdad entre mujeres y hombres, en todas las dependencias y entidades de la administración pública del Estado;*
 
-VI. Vincular todas las acciones financiadas para el adelanto y empoderamiento de las mujeres;
+*VI. Vincular todas las acciones financiadas para el adelanto y empoderamiento de las mujeres;*
 
-VII. Evitar la segregación de las personas por razón de su sexo, en el mercado de trabajo;
+*VII. Evitar la segregación de las personas por razón de su sexo, en el mercado de trabajo;*
 
-VIII. Diseñar y aplicar lineamientos que aseguren la igualdad en la contratación del personal en la administración pública;
+*VIII. Diseñar y aplicar lineamientos que aseguren la igualdad en la contratación del personal en la administración pública;*
 
-IX. Diseñar políticas y programas de desarrollo y reducción de la pobreza con perspectiva de género;
+*IX. Diseñar políticas y programas de desarrollo y reducción de la pobreza con perspectiva de género;*
 
-XI. Establecer estímulos y certificados de igualdad que se concederán anualmente a las empresas que hayan aplicado políticas y prácticas en la materia.
+*XI. Establecer estímulos y certificados de igualdad que se concederán anualmente a las empresas que hayan aplicado políticas y prácticas en la materia.*
 
-X. Reforzar la cooperación entre los tres órdenes de gobierno, para supervisar la aplicación de las acciones que establece este artículo.
+*X. Reforzar la cooperación entre los tres órdenes de gobierno, para supervisar la aplicación de las acciones que establece este artículo.*
 
 #### CAPÍTULO III · DE LA PARTICIPACIÓN Y REPRESENTACIÓN POLÍTICA IGUALITARIA DE LAS MUJERES Y LOS HOMBRES
 
@@ -895,17 +895,17 @@ VI. Fomentar la participación equilibrada y sin discriminación contra la mujer
 
 *REFORMA VIGENTE.- Reformado por artículo segundo del Decreto No. 14, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5695 Alcance, de fecha 2019/04/10. Vigencia 2019/04/11. Antes decía: Para los efectos de lo previsto en el artículo anterior, las autoridades correspondientes desarrollarán las siguientes acciones:*
 
-I. Garantizar el trabajo parlamentario con perspectiva de género en concordancia con los Tratados Internacionales;
+*I. Garantizar el trabajo parlamentario con perspectiva de género en concordancia con los Tratados Internacionales;*
 
-II. Instrumentar los mecanismos para que la educación en todos sus niveles, se realice en el marco de la igualdad entre mujeres y hombres, y se cree conciencia de la necesidad de eliminar todas las formas de discriminación;
+*II. Instrumentar los mecanismos para que la educación en todos sus niveles, se realice en el marco de la igualdad entre mujeres y hombres, y se cree conciencia de la necesidad de eliminar todas las formas de discriminación;*
 
-III. Promover la participación igualitaria entre mujeres y hombres en los cargos de elección popular;
+*III. Promover la participación igualitaria entre mujeres y hombres en los cargos de elección popular;*
 
-IV. Promover la participación y representación igualitaria entre mujeres y hombres dentro de las estructuras de los partidos políticos;
+*IV. Promover la participación y representación igualitaria entre mujeres y hombres dentro de las estructuras de los partidos políticos;*
 
-V. Fomentar la participación equitativa de mujeres y hombres en todos los niveles de la administración pública estatal considerando primordialmente el primer nivel de gobierno; y
+*V. Fomentar la participación equitativa de mujeres y hombres en todos los niveles de la administración pública estatal considerando primordialmente el primer nivel de gobierno; y*
 
-VII. Fomentar la participación equilibrada y sin discriminación de mujeres y hombres en los procesos de selección, contratación y ascensos en la administración pública estatal y municipal.
+*VII. Fomentar la participación equilibrada y sin discriminación de mujeres y hombres en los procesos de selección, contratación y ascensos en la administración pública estatal y municipal.*
 
 #### CAPÍTULO CUARTO · DE LA IGUALDAD DE ACCESO Y EL PLENO DISFRUTE DE LOS DERECHOS SOCIALES PARA LAS MUJERES Y LOS HOMBRES
 
@@ -1007,9 +1007,9 @@ VI. Vigilar que el contenido de la publicidad gubernamental o institucional a tr
 
 *REFORMA VIGENTE.- Reformado por artículo segundo del Decreto No. 14, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5695 Alcance, de fecha 2019/04/10. Vigencia 2019/04/11. Antes decía: Para los efectos de lo previsto en el artículo anterior, las autoridades correspondientes desarrollarán las siguientes acciones:*
 
-I. Promover acciones que contribuyan a erradicar todas las formas de discriminación por razón de género y sus estereotipos; y
+*I. Promover acciones que contribuyan a erradicar todas las formas de discriminación por razón de género y sus estereotipos; y*
 
-II. Desarrollar actividades de concientización y sensibilización sobre la importancia de la igualdad entre mujeres y hombres para la erradicación de estereotipos.
+*II. Desarrollar actividades de concientización y sensibilización sobre la importancia de la igualdad entre mujeres y hombres para la erradicación de estereotipos.*
 
 #### CAPÍTULO SÉPTIMO · DEL DERECHO A LA INFORMACIÓN Y LA PARTICIPACIÓN SOCIAL EN MATERIA DE IGUALDAD ENTRE MUJERES Y HOMBRES
 
@@ -1087,19 +1087,19 @@ Debiendo participar sociedad civil y Academia, conforme lo señale el Reglamento
 
 *REFORMA VIGENTE.- Se reforma el artículo 47 Quater, por ARTÍCULO SÉPTIMO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 47 Quater.- El Comité referido en el artículo que antecede, será conformado de la manera siguiente:*
 
-I. La Secretaría de Gobierno;
+*I. La Secretaría de Gobierno;*
 
-II. La Secretaría de hacienda;
+*II. La Secretaría de hacienda;*
 
-III. La Secretaría de Administración;
+*III. La Secretaría de Administración;*
 
-IV. El Instituto de Desarrollo y Fortalecimiento Municipal del Estado de Morelos;
+*IV. El Instituto de Desarrollo y Fortalecimiento Municipal del Estado de Morelos;*
 
-V. El instituto de la Mujer para el Estado de Morelos, y
+*V. El instituto de la Mujer para el Estado de Morelos, y*
 
-VI. La Comisión de Derechos Humanos del Estado de Morelos.
+*VI. La Comisión de Derechos Humanos del Estado de Morelos.*
 
-Debiendo participar sociedad civil y Academia, conforme lo señale el Reglamento de esta Ley.
+*Debiendo participar sociedad civil y Academia, conforme lo señale el Reglamento de esta Ley.*
 
 *REFORMA VIGENTE: Se adiciona el artículo 47 Quater del presente ordenamiento, por ARTÍCULO SEGUNDO dispositivo del Decreto 1614, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia: 2024/02/29.*
 
@@ -1111,7 +1111,7 @@ El incumplimiento a los principios y programas que esta Ley dispone, por parte d
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el artículo 48, por ARTÍCULO SÉPTIMO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo \*48.- El incumplimiento a los principios y programas que esta Ley dispone, por parte de las autoridades de los Poderes Ejecutivo, Legislativo y Judicial, los Ayuntamientos, y Órganos Constitucionales Autónomos, será sancionado de conformidad con la Ley Estatal de Responsabilidades de los Servidores Públicos, la Ley de Responsabilidades Administrativas para el Estado de Morelos y Ley para Prevenir y Eliminar la Discriminación en el Estado; lo anterior, sin perjuicio de las penas que resulten aplicables por la comisión de algún delito previsto en la legislación aplicable.*
+*REFORMA VIGENTE.- Se reforma el artículo 48, por ARTÍCULO SÉPTIMO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 48.- El incumplimiento a los principios y programas que esta Ley dispone, por parte de las autoridades de los Poderes Ejecutivo, Legislativo y Judicial, los Ayuntamientos, y Órganos Constitucionales Autónomos, será sancionado de conformidad con la Ley Estatal de Responsabilidades de los Servidores Públicos, la Ley de Responsabilidades Administrativas para el Estado de Morelos y Ley para Prevenir y Eliminar la Discriminación en el Estado; lo anterior, sin perjuicio de las penas que resulten aplicables por la comisión de algún delito previsto en la legislación aplicable.*
 
 *REFORMA VIGENTE: Se reforma el artículo 48 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto 1614, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia: 2024/02/29. Antes decía: Artículo 48.- La violación a los principios y programas que esta Ley dispone, por parte de las Autoridades del Estado de Morelos y Municipios, será sancionada de conformidad a la Ley Estatal de Responsabilidades de los Servidores Públicos de la entidad y, en su caso, las aplicables que regulen esta materia, lo anterior sin perjuicio de las penas que resulten aplicables por la comisión de algún delito previsto por el Código Penal para el Estado de Morelos.*
 
@@ -1243,7 +1243,7 @@ SEXTA. Para el cumplimiento de la presente Ley, la Persona Titular del Poder Eje
 
 SÉPTIMA. Las atribuciones conferidas en otros ordenamientos jurídicos o instrumentos que se refieran a la Secretaría de Obras Públicas, Secretaría de Turismo y Cultura, a la Secretaría de Desarrollo Social y a la Comisión Estatal de Seguridad Pública, se entenderán asignadas y referidas a la Secretaría de Infraestructura, a la Secretaría de Turismo, a la Secretaría de Cultura, a la Secretaría de Bienestar y a la Secretaría de Seguridad y Protección Ciudadana, respectivamente; lo que implica también la asignación correspondiente de todos los recursos humanos, materiales, organizacionales, financieros y presupuestarios, en términos de la normativa aplicable.
 
-OCTAVA. Las funciones, facultades, derechos y obligaciones establecidos a cargo de la Secretaría de Obras Públicas, de la Secretaría de Desarrollo Social, de la Secretaría de Movilidad y Transporte, y a la Comisión Estatal de Seguridad Pública en cualquier ordenamiento legal, así como en contratos, convenios o acuerdos celebrados con Secretarías, Dependencias o Entidades de la Administración Pública Estatal, Federal y de los Municipios, o con cualquier persona física o moral, continuarán a cargo de la Secretaría de Infraestructura, de la Secretaría de Bienestar, de la Secretaría de Gobierno y de la Secretaría de Seguridad y Protección Ciudadana, respectivamente, por virtud de las facultades y atribuciones conferidas a éstas mediante el presente Decreto.
+OCTAVA. Las funciones, facultades, derechos y obligaciones establecidos a cargo de la Secretaría de Obras Públicas, de la Secretaría de Desarrollo Social, de la Secretaría de Movilidad y Transporte, y a la Comisión Estatal de Seguridad Pública en cualquier ordenamiento legal, así como en contratos, convenios o acuerdos celebrados con Secretarías, Dependencias o Entidades de la Administración Pública Estatal, Federal y de los Municipios, o con cualquier persona física o moral, continuarán a cargo de la Secretaría de Infraestructura, de la Secretaría de Bienestar, de la Secretaría de Gobierno y de la Secretaría de Seguridad y Protección Ciudadana, respectivamente, por virtud de las facultades y atribuciones conferidas a éstas mediante el presente Decreto.
 
 NOVENA. Cuando alguna atribución de las Secretarías o Dependencias establecidas en la Ley Orgánica de la Administración Pública del Estado Libre y Soberano de Morelos que se abroga pase a otra dependencia, se transferirán también los recursos humanos, materiales, organizacionales, informáticos, financieros, presupuestales autorizados en el Presupuesto Anual de Egresos del Estado y demás que resulten necesarios por virtud del presente Decreto; lo cual será coordinado y supervisado por las Secretarías de Hacienda, de Administración y de la Contraloría, así como de la Jefatura de la Oficina de la Gubernatura del Estado, en el ámbito de sus atribuciones, contando para ello con un plazo no mayor a 60 días hábiles, contados a partir de la entrada en vigor del presente Decreto.
 

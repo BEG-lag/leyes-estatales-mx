@@ -341,9 +341,9 @@ En cada caso, la Dirección de Profesiones expedirá una credencial que contendr
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por artículo PRIMERO dispositivo del Decreto No. 1142, publicado en el Periódico Oficial “Tierra y Libertad”, número 6562, de fecha 2026/05/27. Vigencia: 2026/05/28. Antes decía: ARTÍCULO \*29.- Los pasantes de las distintas actividades profesionales podrán ejercer la práctica por el término de tres años, previa autorización de la Dirección de Profesiones, a la que se le comprobará con informes de la Facultad o Escuela correspondiente la capacidad y buena conducta de los estudiantes, así como que han terminado sus estudios y que tan sólo les falta la presentación de sus exámenes profesionales.*
+*REFORMA VIGENTE.- Reformado por artículo PRIMERO dispositivo del Decreto No. 1142, publicado en el Periódico Oficial “Tierra y Libertad”, número 6562, de fecha 2026/05/27. Vigencia: 2026/05/28. Antes decía: ARTÍCULO 29.- Los pasantes de las distintas actividades profesionales podrán ejercer la práctica por el término de tres años, previa autorización de la Dirección de Profesiones, a la que se le comprobará con informes de la Facultad o Escuela correspondiente la capacidad y buena conducta de los estudiantes, así como que han terminado sus estudios y que tan sólo les falta la presentación de sus exámenes profesionales.*
 
-En cada caso, se le extenderá al interesado una credencial en que figuren datos de identificación, el tiempo de validez del permiso y otras más que se considere conveniente para el desarrollo de su trabajo.
+*En cada caso, se le extenderá al interesado una credencial en que figuren datos de identificación, el tiempo de validez del permiso y otras más que se considere conveniente para el desarrollo de su trabajo.*
 
 *REFORMA VIGENTE.- Reformado por Artículo 3 del Decreto No. 90 de 1972/12/05 POEM No. 2575 de 1972/12/20.*
 

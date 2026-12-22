@@ -77,19 +77,19 @@ XVIII. Tasa de Mortalidad por enfermedad isquémica del corazón, proporción de
 
 *REFORMA VIGENTE.- Se reforman las fracciones III, X y XIV, por Artículo Único del Decreto No. 533, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 2. …*
 
-I. y II. …
+*I. y II. …*
 
-III. Asesores expertos, miembros de la comunidad médica o afines que estén capacitados para asistir, asesorar, capacitar o formar parte del Sistema Integral para la atención de Eventos por Muerte Súbita Cardíaca;
+*III. Asesores expertos, miembros de la comunidad médica o afines que estén capacitados para asistir, asesorar, capacitar o formar parte del Sistema Integral para la atención de Eventos por Muerte Súbita Cardíaca;*
 
-IV. a la IX. …
+*IV. a la IX. …*
 
-X. Instructores, Aquellas personas acreditadas por la Secretaría de Salud del Gobierno Federal para brindar servicios de capacitación en reanimación cardiopulmonar básica y uso del desfibrilador automático externo.
+*X. Instructores, Aquellas personas acreditadas por la Secretaría de Salud del Gobierno Federal para brindar servicios de capacitación en reanimación cardiopulmonar básica y uso del desfibrilador automático externo.*
 
-XI. a la XIII. …
+*XI. a la XIII. …*
 
-XIV. Primer Respondiente, el personal de un edificio o espacio cardioprotegido capacitado por institución educativa o por una empresa privada acreditadas por la Secretaría de Salud del Gobierno Federal, para iniciar la cadena de la supervivencia y asistir a la víctima que requiere de reanimación cardiopulmonar básica y el uso del desfibrilador automático externo a consecuencia de un paro cardíaco;
+*XIV. Primer Respondiente, el personal de un edificio o espacio cardioprotegido capacitado por institución educativa o por una empresa privada acreditadas por la Secretaría de Salud del Gobierno Federal, para iniciar la cadena de la supervivencia y asistir a la víctima que requiere de reanimación cardiopulmonar básica y el uso del desfibrilador automático externo a consecuencia de un paro cardíaco;*
 
-XV. a la XVIII. …
+*XV. a la XVIII. …*
 
 ###### Artículo 3.
 
@@ -113,11 +113,11 @@ VII. Aplicar las sanciones correspondientes, previo procedimiento administrativo
 
 *REFORMA VIGENTE.- Reformada la fracción II, por Artículo Único del Decreto No. 533, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 3. El Sistema Integral para la Atención de Eventos por Muerte Súbita Cardíaca es un cuerpo colegiado de carácter honorífico que se integrará con Protección Civil, la Comisión Estatal de Seguridad y Asesores Expertos; será coordinado por la Secretaría y tendrá siguientes funciones:*
 
-I. …
+*I. …*
 
-II. Acreditar y registrar a los profesionales de la salud o empresas privadas que en los términos de esta ley califiquen para ser instructores de servicios de capacitación en reanimación cardiopulmonar y uso del sistema de acceso público a la desfibrilación temprana a través del uso del desfibrilador automático externo, en inmuebles y espacios públicos o privados cardioprotegidos.
+*II. Acreditar y registrar a los profesionales de la salud o empresas privadas que en los términos de esta ley califiquen para ser instructores de servicios de capacitación en reanimación cardiopulmonar y uso del sistema de acceso público a la desfibrilación temprana a través del uso del desfibrilador automático externo, en inmuebles y espacios públicos o privados cardioprotegidos.*
 
-III. a la VII. …
+*III. a la VII. …*
 
 *OBSERVACIÓN GENERAL.- El Artículo Único del Decreto No. 533, únicamente prevé la reforma a la fracción II; sin embargo, dentro del cuerpo de dicho Decreto, se observa también la reforma al párrafo inicial. Sin que a la fecha exista fe de erratas al respecto.*
 
@@ -153,7 +153,7 @@ III. Verificar, para el caso de los eventos con una afluencia mayor a 1,500 pers
 
 *REFORMA VIGENTE.- Reformado por Artículo Único del Decreto No. 533, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 7. Los administradores o responsables de los espacios y eventos públicos o privados que sean reconocidos por el Sistema Integral para la Atención de Eventos por Muerte Súbita Cardiaca como espacios, inmuebles o eventos cardioprotegidos, serán los encargados de:*
 
-I. a la III. …
+*I. a la III. …*
 
 ###### Artículo 8.
 
@@ -195,9 +195,9 @@ b) Estar acreditado como persona instructora o proveedora en reanimación cardio
 
 *REFORMA VIGENTE.- Reformados los incisos a) y b) por Artículo Único del Decreto No. 533, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 14. …*
 
-a) Ser médico cirujano, enfermera, técnicos en atención médica prehospitalaria u otro profesional de la salud acreditado con formación específica en reanimación cardiopulmonar y uso de desfibrilador automático externo, y
+*a) Ser médico cirujano, enfermera, técnicos en atención médica prehospitalaria u otro profesional de la salud acreditado con formación específica en reanimación cardiopulmonar y uso de desfibrilador automático externo, y*
 
-b) Estar acreditado como instructor o proveedor en reanimación cardiopulmonar básica, por la SMC.
+*b) Estar acreditado como instructor o proveedor en reanimación cardiopulmonar básica, por la SMC.*
 
 ###### Artículo 15.
 
@@ -239,7 +239,7 @@ En todos los supuestos, se deberá cumplir con lo establecido en los artículos 
 
 *REFORMA VIGENTE.- Reformado por Artículo Único del Decreto No. 533, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 19. Los responsables de los eventos públicos o privados que tengan una afluencia o concentración de 1,500 personas o más y que no cumplan con las diligencias correspondientes para realizar un evento cardioprotegido, no podrán llevar a cabo el evento y, de hacerlo, serán acreedores a una multa de cien a trescientas unidades de medida y actualización por parte del Sistema Integral para la Atención de Eventos por Muerte Súbita Cardiaca, previo procedimiento establecido en la ley correspondiente.*
 
-En todos los supuestos, se deberá cumplir con lo establecido en los artículos 5 y 6 de la Ley, y se deberá contar con las certificaciones correspondientes por parte de los organizadores o administradores de los espacios e inmuebles que hace referencia el presente ordenamiento.
+*En todos los supuestos, se deberá cumplir con lo establecido en los artículos 5 y 6 de la Ley, y se deberá contar con las certificaciones correspondientes por parte de los organizadores o administradores de los espacios e inmuebles que hace referencia el presente ordenamiento.*
 
 ## TRANSITORIOS
 

@@ -37,9 +37,9 @@ II.- Acreditar su residencia en el territorio de Morelos, con anterioridad de ci
 
 *REFORMA VIGENTE.- Se reforma la fracción I, por Artículo Único del Decreto No. 459, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: ARTICULO 2.- Se consideran Veteranos de la Revolución Mexicana en el Estado de Morelos, a todas aquellas personas que además de satisfacer los requisitos que se esteblecen en el Capítulo II de esta Ley; reúnan los siguientes requisitos:*
 
-I.- Ser Morelense por nacimiento o por residencia, en los términos de los Artículos 10 y 11 de la Constitución Política del Estado.
+*I.- Ser Morelense por nacimiento o por residencia, en los términos de los Artículos 10 y 11 de la Constitución Política del Estado.*
 
-II.- …
+*II.- …*
 
 *OBSERVACIÓN GENERAL.- El Artículo Único del Decreto No. 459, únicamente prevé la reforma a la fracción I; sin embargo, dentro del cuerpo de dicho Decreto, se observa también la reforma al párrafo inicial. Sin que a la fecha exista fe de erratas al respecto.*
 
@@ -63,9 +63,9 @@ II.- Quienes comprueben haber sido reconocidos como Personas Veteranas de la Rev
 
 *REFORMA VIGENTE.- Se reforma la fracción II, por Artículo Único del Decreto No. 459, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: ARTICULO 4.- Para los efectos de esta Ley, se consideran Veteranos de la Revolución Mexicana:*
 
-I.- …
+*I.- …*
 
-II.- Quienes comprueben haber sido reconocidos como Veteranos de la Revolución por la Secretaría de la Defensa Nacional y haber militado en el Ejercito Libertador del Sur.
+*II.- Quienes comprueben haber sido reconocidos como Veteranos de la Revolución por la Secretaría de la Defensa Nacional y haber militado en el Ejercito Libertador del Sur.*
 
 *OBSERVACIÓN GENERAL.- El Artículo Único del Decreto No. 459, únicamente prevé la reforma a la fracción II; sin embargo, dentro del cuerpo de dicho Decreto, se observa también la reforma al párrafo inicial. Sin que a la fecha exista fe de erratas al respecto.*
 
@@ -85,11 +85,11 @@ III.- Una persona más por el Frente Zapatista de la República.
 
 *REFORMA VIGENTE.- Se reforman las fracciones I, II y III, por Artículo Único del Decreto No. 459, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: ARTICULO 5.- …*
 
-I.- Uno por el Titular del Poder Ejecutivo del Estado.
+*I.- Uno por el Titular del Poder Ejecutivo del Estado.*
 
-II.- Otro por el Presidente del H. Tribunal Superior de Justicia del Estado.
+*II.- Otro por el Presidente del H. Tribunal Superior de Justicia del Estado.*
 
-III.- Uno más por el Frente Zapatista de la República.
+*III.- Uno más por el Frente Zapatista de la República.*
 
 ###### ARTICULO 6.
 
@@ -101,7 +101,7 @@ Las personas mencionadas durarán en su cargo tres años y no disfrutarán honor
 
 *REFORMA VIGENTE.- Reformado por Artículo Único del Decreto No. 459, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: ARTICULO 6.- La Comisión de Estudio y Dictamen de Antecedentes Revolucionarios será presidida por el Representante del Ejecutivo y fungirá como Secretario el Representante del H. Tribunal Superior de Justicia del Estado. El Representante del Frente Zapatista despeñará el cargo de Vocal.*
 
-Los funcionarios mencionados durarán en su cargo tres años y no disfrutarán honorarios, pero el Gobierno del Estado proporcionará a la Comisión todos los medios necesarios para el desarrollo de sus funciones.
+*Los funcionarios mencionados durarán en su cargo tres años y no disfrutarán honorarios, pero el Gobierno del Estado proporcionará a la Comisión todos los medios necesarios para el desarrollo de sus funciones.*
 
 ###### ARTICULO 7.
 
@@ -117,19 +117,19 @@ II.- Estudiar y dictaminar respecto de las solicitudes y documentación que pres
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforman las fracciones I y II, por Artículo Único del Decreto No. 459, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: ARTICULO \*8.- …*
+*REFORMA VIGENTE.- Se reforman las fracciones I y II, por Artículo Único del Decreto No. 459, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: ARTICULO 8.- …*
 
-I.- Recibir las solicitudes que presenten los Veteranos de la Revolución para disfrutar de los beneficios que otorga la presente Ley; y
+*I.- Recibir las solicitudes que presenten los Veteranos de la Revolución para disfrutar de los beneficios que otorga la presente Ley; y*
 
-II.- Estudiar y dictaminar respecto de las solicitudes y documentación que presenten los interesados, resolviendo en su oportunidad si se les conceden o no los beneficios, estímulos y recompensas que se establecen en esta Ley.
+*II.- Estudiar y dictaminar respecto de las solicitudes y documentación que presenten los interesados, resolviendo en su oportunidad si se les conceden o no los beneficios, estímulos y recompensas que se establecen en esta Ley.*
 
 *REFORMA VIGENTE.- Reformada la fracción I, por disposición transitoria novena del Decreto No. 1371, publicada en el Periódico Oficial “Tierra y Libertad” No. 5458 de fecha 2016/12/22. Antes decía: I.- Recibir las solicitudes que presenten los Veteranos de la Revolución, las viudas y sus descendientes para disfrutar de los beneficios que otorga la presente Ley.*
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 1448, publicado en el Periódico Oficial “Tierra y Libertad”, No. 4939, de fecha 2011/12/14. Vigencia 2011/12/15. Antes decía: La Comisión de Estudio y Dictamen de Antecedentes Revolucionarios tendrá las siguientes atribuciones:*
 
-I.- Recibir las solicitudes que presenten los Veteranos de la Revolución, para disfrutar de los beneficios que otorga la presente Ley.
+*I.- Recibir las solicitudes que presenten los Veteranos de la Revolución, para disfrutar de los beneficios que otorga la presente Ley.*
 
-II.- Estudiar y dictaminar respecto de las solicitudes y documentación que presentan los interesados, resolviendo en su oportunidad si se les conceden o nó los Beneficios, Estímulos y Recompensas que se establecen en esta Ley.
+*II.- Estudiar y dictaminar respecto de las solicitudes y documentación que presentan los interesados, resolviendo en su oportunidad si se les conceden o nó los Beneficios, Estímulos y Recompensas que se establecen en esta Ley.*
 
 #### CAPITULO IV · DE LOS BENEFICIOS, ESTIMULOS Y RECOMPENSAS
 
@@ -149,37 +149,37 @@ V.- En caso de defunción de las personas veteranas, además del seguro de vida 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforman las fracciones I, II, III y V, por Artículo Único del Decreto No. 459, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: ARTICULO \*9.- El Gobierno del Estado otorgará a los Veteranos:*
+*REFORMA VIGENTE.- Se reforman las fracciones I, II, III y V, por Artículo Único del Decreto No. 459, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: ARTICULO 9.- El Gobierno del Estado otorgará a los Veteranos:*
 
-I.- Pensión vitalicia no menor de treinta salarios mínimos mensuales, previo dictamen de la Comisión de Estudio y Dictamen de Antecedentes Revolucionarios, que sancionará el Titular del Poder Ejecutivo.
+*I.- Pensión vitalicia no menor de treinta salarios mínimos mensuales, previo dictamen de la Comisión de Estudio y Dictamen de Antecedentes Revolucionarios, que sancionará el Titular del Poder Ejecutivo.*
 
-II. Servicio Médico gratuito en los hospitales del Gobierno del Estado.
+*II. Servicio Médico gratuito en los hospitales del Gobierno del Estado.*
 
-III.- Un seguro de vida por la cantidad de treinta mil pesos, cuya prima será pagada por el Gobierno del Estado, cumpliendo el o los interesados los requisitos que fije la Institución Aseguradora.
+*III.- Un seguro de vida por la cantidad de treinta mil pesos, cuya prima será pagada por el Gobierno del Estado, cumpliendo el o los interesados los requisitos que fije la Institución Aseguradora.*
 
-IV.- …
+*IV.- …*
 
-V.- En caso de defunción del veterano, además del seguro de vida mencionado en la fracción III, se cubrirá a los deudos del Veterano la cantidad de doce mil pesos para gastos funerarios.
+*V.- En caso de defunción del veterano, además del seguro de vida mencionado en la fracción III, se cubrirá a los deudos del Veterano la cantidad de doce mil pesos para gastos funerarios.*
 
 *OBSERVACIÓN GENERAL.- El Artículo Único del Decreto No. 459, únicamente prevé la reforma a las fracciones I, II, III y V; sin embargo, dentro del cuerpo de dicho Decreto, se observa también la reforma al párrafo inicial. Sin que a la fecha exista fe de erratas al respecto.*
 
 *REFORMA VIGENTE.- Reformado el primer párrafo y la fracción II, por disposición transitoria novena del Decreto No. 1371, publicada en el Periódico Oficial “Tierra y Libertad” No. 5458 de fecha 2016/12/22. Antes decía: El Gobierno del Estado otorgará a los Veteranos, sus viudas y a sus descendientes hasta la segunda generación:*
 
-II.- Servicio Médico gratuito en los hospitales del Gobierno del Estado.
+*II.- Servicio Médico gratuito en los hospitales del Gobierno del Estado.*
 
-Este derecho lo disfrutará la esposa o la concubina del Veterano y sus descendientes hasta la segunda generación.
+*Este derecho lo disfrutará la esposa o la concubina del Veterano y sus descendientes hasta la segunda generación.*
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 1448, publicado en el Periódico Oficial “Tierra y Libertad”, No. 4939, de fecha 2011/12/14. Vigencia 2012/01/01. Antes decía: El Gobierno del Estado otorgará a los Veteranos:*
 
-I.- Pensión vitalicia no menor de quinientos pesos mensuales, previo dictamen de la Comisión de Estudio y Dictamen de Antecedentes Revolucionarios, sancionará el Titular del Poder Ejecutivo.
+*I.- Pensión vitalicia no menor de quinientos pesos mensuales, previo dictamen de la Comisión de Estudio y Dictamen de Antecedentes Revolucionarios, sancionará el Titular del Poder Ejecutivo.*
 
-II.- Servicio Médico gratuito en los hospitales del Gobierno del Estado. Este derecho lo disfrutará la esposa o la concubina del Veterano.
+*II.- Servicio Médico gratuito en los hospitales del Gobierno del Estado. Este derecho lo disfrutará la esposa o la concubina del Veterano.*
 
-III.- Un seguro de vida por la cantidad de diez mil pesos, cuya prima será pagada por el Gobierno del Estado, cumpliendo el interesado los requisitos que fije la Institución Aseguradora.
+*III.- Un seguro de vida por la cantidad de diez mil pesos, cuya prima será pagada por el Gobierno del Estado, cumpliendo el interesado los requisitos que fije la Institución Aseguradora.*
 
-IV.- Diplomas y condecoraciones previo dictamen de la Comisión de Estudio y Dictamen de Antencedentes Revolucionarios y
+*IV.- Diplomas y condecoraciones previo dictamen de la Comisión de Estudio y Dictamen de Antencedentes Revolucionarios y*
 
-V.- En caso de Defunción del Veterano, además del seguro de vida mencionado en el inciso III, se cubrirá a los deudos del Veterano la cantidad de dos mil pesos para gastos funerarios.
+*V.- En caso de Defunción del Veterano, además del seguro de vida mencionado en el inciso III, se cubrirá a los deudos del Veterano la cantidad de dos mil pesos para gastos funerarios.*
 
 ###### ARTÍCULO 10.
 
@@ -187,11 +187,11 @@ En las ceremonias cívicas que organice el Gobierno o los Ayuntamientos del Esta
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por Artículo Único del Decreto No. 459, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: ARTICULO \*10.- En las ceremonias cívicas que organice el Gobierno o los Ayuntamientos del Estado, los Veteranos de la Revolución tendrán un lugar de honor.*
+*REFORMA VIGENTE.- Reformado por Artículo Único del Decreto No. 459, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: ARTICULO 10.- En las ceremonias cívicas que organice el Gobierno o los Ayuntamientos del Estado, los Veteranos de la Revolución tendrán un lugar de honor.*
 
 *REFORMA VIGENTE.- Reformado por disposición transitoria novena del Decreto No. 1371, publicada en el Periódico Oficial “Tierra y Libertad” No. 5458 de fecha 2016/12/22. Antes decía:*
 
-En las ceremonias cívicas que organice el Gobierno o los Ayuntamientos del Estado, los Veteranos de la Revolución, sus viudas y descendientes tendrán un lugar de honor.
+*En las ceremonias cívicas que organice el Gobierno o los Ayuntamientos del Estado, los Veteranos de la Revolución, sus viudas y descendientes tendrán un lugar de honor.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo único del Decreto No. 1448, publicado en el Periódico Oficial “Tierra y Libertad”, No. 4939, de fecha 2011/12/14. Vigencia 2011/12/15. Antes decía: En las ceremonias cívicas que organice el Gobierno o los Ayuntamientos del Estado, los Veteranos de la Revolución tendrán un lugar de honor.*
 
@@ -209,7 +209,7 @@ III.- Una granja avícola que no exceda de mil aves.
 
 *REFORMA VIGENTE.- Se reforma el primer párrafo por Artículo Único del Decreto No. 459, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: ARTICULO 11.- Los Veteranos de la Revolución cuyos derechos hayan sido reconocidos en los términos de la presente Ley, gozarán de una exención del cincuenta por ciento de los impuestos estatales y municipales, cuando sean propietarios de:*
 
-I.- a la III.- …
+*I.- a la III.- …*
 
 ###### ARTICULO 12.
 

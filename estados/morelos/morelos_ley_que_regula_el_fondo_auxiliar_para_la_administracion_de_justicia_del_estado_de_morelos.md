@@ -109,9 +109,9 @@ B) Recursos ajenos constituidos por depósitos en efectivo o en valores, que por
 
 *REFORMA VIGENTE.- Reformadas las fracciones I, II y XI del apartado A por artículo único del Decreto No. 1102, publicado en el Periódico Oficial “Tierra y Libertad” No. 5899 de fecha 2020/12/31. Vigencia: 2021/01/01. Antes decía: I. El monto de las cauciones otorgadas para garantizar la libertad provisional, que se hagan efectivas en los casos señalados por los artículos respectivos del Código de Procedimientos Penales.*
 
-III. Las multas que por cualquier causa impongan el Tribunal Superior de Justicia, sus Salas, el Consejo de la Judicatura Estatal, la Visitaduría General y los Jueces.
+*III. Las multas que por cualquier causa impongan el Tribunal Superior de Justicia, sus Salas, el Consejo de la Judicatura Estatal, la Visitaduría General y los Jueces.*
 
-XI. Los ingresos provenientes de contratos, convenios o concesiones celebrados por el Presidente del Consejo, previa aprobación de dicho cuerpo colegiado, con terceros, relacionados con prestadores de servicios dentro de inmuebles del Poder Judicial.
+*XI. Los ingresos provenientes de contratos, convenios o concesiones celebrados por el Presidente del Consejo, previa aprobación de dicho cuerpo colegiado, con terceros, relacionados con prestadores de servicios dentro de inmuebles del Poder Judicial.*
 
 ###### ARTÍCULO 7.
 
@@ -223,15 +223,15 @@ XXIII. Las demás que la legislación señale.
 
 *REFORMA VIGENTE.- Reformado el párrafo primero y las fracciones V, inciso b), IX, XIX y XXI por artículo único del Decreto No. 1102, publicado en el Periódico Oficial “Tierra y Libertad” No. 5899 de fecha 2020/12/31. Vigencia: 2021/01/01. Antes decía: El Consejo, tendrá las siguientes facultades con relación al Fondo Auxiliar:*
 
-V. Recibir mensualmente del servidor público señalado en la fracción que antecede, la información financiera sobre:
+*V. Recibir mensualmente del servidor público señalado en la fracción que antecede, la información financiera sobre:*
 
-b) La identificación de los movimientos contables correspondientes, apoyados con los Estados Financieros para el informe que deba rendir el Presidente del Consejo.
+*b) La identificación de los movimientos contables correspondientes, apoyados con los Estados Financieros para el informe que deba rendir el Presidente del Consejo.*
 
-IX. Otorgar los estímulos económicos a los servidores públicos destacados de los Tribunales del Poder Judicial, con excepción de integrantes de Consejo y Magistrados.
+*IX. Otorgar los estímulos económicos a los servidores públicos destacados de los Tribunales del Poder Judicial, con excepción de integrantes de Consejo y Magistrados.*
 
-XIX. Autorizar auditorías externas para verificar el manejo y administración del Fondo Auxiliar, para lo cual el Consejo designará al Contador Público o despacho de contadores públicos que deban efectuar dicha auditoría del Fondo Auxiliar.
+*XIX. Autorizar auditorías externas para verificar el manejo y administración del Fondo Auxiliar, para lo cual el Consejo designará al Contador Público o despacho de contadores públicos que deban efectuar dicha auditoría del Fondo Auxiliar.*
 
-XXI. Autorizar préstamos vía transferencias bancarias del Fondo Auxiliar a la cuenta corriente del Tribunal, en cuyo caso, se deberá garantizar que al término del ejercicio fiscal, dichas transferencias hayan sido devueltas en su totalidad sin cobro de intereses.
+*XXI. Autorizar préstamos vía transferencias bancarias del Fondo Auxiliar a la cuenta corriente del Tribunal, en cuyo caso, se deberá garantizar que al término del ejercicio fiscal, dichas transferencias hayan sido devueltas en su totalidad sin cobro de intereses.*
 
 ###### ARTÍCULO 14.
 
@@ -251,13 +251,13 @@ V. Informar sobre el estado que guarda la administración del Fondo Auxiliar en 
 
 *REFORMA VIGENTE.- Reformado el párrafo primero y las fracciones I, II, III y IV por artículo único del Decreto No. 1102, publicado en el Periódico Oficial “Tierra y Libertad” No. 5899 de fecha 2020/12/31. Vigencia: 2021/01/01. Antes decía: El Presidente del Consejo deberá:*
 
-I. Remitir al Consejo para su aprobación el informe trimestral sobre el estado que guarda el Fondo Auxiliar.
+*I. Remitir al Consejo para su aprobación el informe trimestral sobre el estado que guarda el Fondo Auxiliar.*
 
-II. Presentar el presupuesto anual de egresos del Fondo Auxiliar ante el Consejo para su aprobación.
+*II. Presentar el presupuesto anual de egresos del Fondo Auxiliar ante el Consejo para su aprobación.*
 
-III. Presentar, en caso necesario, solicitud de transferencias, ampliaciones y reducciones al presupuesto anual de egresos autorizado ante el Consejo para su aprobación.
+*III. Presentar, en caso necesario, solicitud de transferencias, ampliaciones y reducciones al presupuesto anual de egresos autorizado ante el Consejo para su aprobación.*
 
-IV. Facilitar a quien el Consejo designe la vigilancia sobre el ejercicio y administración del Fondo Auxiliar.
+*IV. Facilitar a quien el Consejo designe la vigilancia sobre el ejercicio y administración del Fondo Auxiliar.*
 
 #### CAPÍTULO IV · DEL DESTINO DEL FONDO AUXILIAR
 
@@ -293,9 +293,9 @@ XII. Los demás que, a consideración de la Junta, se requieran para la mejor ad
 
 *REFORMA VIGENTE.- Reformado el párrafo primero y las fracciones VII, XI y XII por artículo único del Decreto No. 1102, publicado en el Periódico Oficial “Tierra y Libertad” No. 5899 de fecha 2020/12/31. Vigencia: 2021/01/01. Antes decía: Los recursos propios del Fondo Auxiliar, se aplicarán conforme a lo que establezca el Consejo, así como para:*
 
-VII. Otorgar estímulos y recompensas económicas a los servidores públicos destacados de los Tribunales del Poder Judicial, con excepción de integrantes del Consejo y Magistrados;
+*VII. Otorgar estímulos y recompensas económicas a los servidores públicos destacados de los Tribunales del Poder Judicial, con excepción de integrantes del Consejo y Magistrados;*
 
-XI.- Los demás que, a juicio del Consejo, se requieran para la mejor administración de justicia.
+*XI.- Los demás que, a juicio del Consejo, se requieran para la mejor administración de justicia.*
 
 OBSERVACIÓN GENERAL. El artículo único del Decreto No, 11020, refiere una reforma a la fracción XII del artículo 15 de la presente Ley, máxime cuando el artículo referido no cuenta con tal fracción, apreciándose del cuerpo del Decreto la adición de una fracción XII, sin que tal modificación se especifique en el citado artículo dispositivo del Decreto. No encontrándose fe de erratas a la fecha.
 

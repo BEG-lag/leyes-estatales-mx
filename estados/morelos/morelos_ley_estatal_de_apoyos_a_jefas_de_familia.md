@@ -55,13 +55,13 @@ V. Las políticas públicas compensatorias para contrarrestar la vulnerabilidad 
 
 *REFORMA VIGENTE.- Reformado por artículo décimo del Decreto No. 14, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5695 Alcance, de fecha 2019/04/10. Vigencia 2019/04/11. Antes decía: Son principios rectores de la presente Ley:*
 
-I. La igualdad de oportunidades para todas las mujeres jefas de familia,
+*I. La igualdad de oportunidades para todas las mujeres jefas de familia,*
 
-II. El bienestar físico y mental de las jefas de familia y sus beneficiarios,
+*II. El bienestar físico y mental de las jefas de familia y sus beneficiarios,*
 
-III. La integración de las jefas de familia a la vida económica y social sin discriminación ni exclusión, y
+*III. La integración de las jefas de familia a la vida económica y social sin discriminación ni exclusión, y*
 
-IV. Las políticas públicas compensatorias para contrarrestar la vulnerabilidad económica y social de las jefas de familia.
+*IV. Las políticas públicas compensatorias para contrarrestar la vulnerabilidad económica y social de las jefas de familia.*
 
 #### CAPÍTULO II · DE LOS DERECHOS DE LAS JEFAS DE FAMILIA
 

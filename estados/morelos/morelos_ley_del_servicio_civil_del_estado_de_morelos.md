@@ -33,9 +33,9 @@ Dado que por la naturaleza de su función, al ser depositarios de un poder, u os
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO SEXTO dispositivo del Decreto No. 997, publicado en el Periódico Oficial “Tierra y Libertad”, número 6506 Extraordinaria, de fecha 2025/12/22. Vigencia: 2026/01/01. Antes decía: Artículo \*2.- El trabajador al servicio del Estado, es la persona física que presta un servicio subordinado en forma permanente o transitoria, en virtud de nombramiento expedido a su favor por alguno de los Poderes del Estado, por un Municipio, o por una Entidad Paraestatal o Paramunicipal. Tienen ese mismo carácter quienes laboran sujetos a lista de raya o figuran en las nóminas de las anteriores instituciones.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO SEXTO dispositivo del Decreto No. 997, publicado en el Periódico Oficial “Tierra y Libertad”, número 6506 Extraordinaria, de fecha 2025/12/22. Vigencia: 2026/01/01. Antes decía: Artículo 2.- El trabajador al servicio del Estado, es la persona física que presta un servicio subordinado en forma permanente o transitoria, en virtud de nombramiento expedido a su favor por alguno de los Poderes del Estado, por un Municipio, o por una Entidad Paraestatal o Paramunicipal. Tienen ese mismo carácter quienes laboran sujetos a lista de raya o figuran en las nóminas de las anteriores instituciones.*
 
-Dado que por la naturaleza de su función, al ser depositarios de un poder, u ostentar la representación de un organismo y por carecer de la condición de subordinación, quedan excluidos de la definición prevista en el párrafo que antecede, el Gobernador, los Magistrados Numerarios, Supernumerarios e integrantes del Consejo de la Judicatura del Tribunal Superior de Justicia, los Magistrados integrantes del Tribunal Contencioso Administrativo y del Tribunal Unitario de Justicia para Adolescentes, así como los Magistrados integrantes del Tribunal Estatal Electoral; los Diputados locales, los Presidentes Municipales, Síndicos y Regidores integrantes de los 33 Cabildos de la Entidad, los Titulares de las Dependencias que integran la Administración Pública Paraestatal y Paramunicipal.
+*Dado que por la naturaleza de su función, al ser depositarios de un poder, u ostentar la representación de un organismo y por carecer de la condición de subordinación, quedan excluidos de la definición prevista en el párrafo que antecede, el Gobernador, los Magistrados Numerarios, Supernumerarios e integrantes del Consejo de la Judicatura del Tribunal Superior de Justicia, los Magistrados integrantes del Tribunal Contencioso Administrativo y del Tribunal Unitario de Justicia para Adolescentes, así como los Magistrados integrantes del Tribunal Estatal Electoral; los Diputados locales, los Presidentes Municipales, Síndicos y Regidores integrantes de los 33 Cabildos de la Entidad, los Titulares de las Dependencias que integran la Administración Pública Paraestatal y Paramunicipal.*
 
 *REFORMA VIGENTE.- Reformado el párrafo primero y adicionado el párrafo segundo por artículo Único del Decreto No. 208 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5108, de fecha 2013/07/31. Vigencia 2014/01/01. Antes decía: El trabajador al servicio del Estado es la persona física que presta un servicio en forma permanente o transitoria, en virtud de nombramiento expedido a su favor por alguno de los Poderes del Estado, por un Municipio, o por una Entidad Paraestatal o Paramunicipal. Tienen ese mismo carácter quienes laboran sujetos a lista de raya o figuran en las nóminas de las anteriores instituciones.*
 
@@ -107,7 +107,7 @@ Los trabajadores de confianza, sólo disfrutarán de las medidas de protección 
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 265 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5053, de fecha 2012/12/26. Vigencia 2012/12/27. Antes decía: Esta Ley regirá las relaciones laborales entre los Poderes del Estado o los Municipios con sus trabajadores de base. Los empleados de confianza y los eventuales sólo tendrán los derechos que les sean aplicables de acuerdo con esta Ley y la costumbre.*
 
-Los beneficios de la seguridad social son aplicables a todos los trabajadores mencionados en el Artículo 2 de este ordenamiento.
+*Los beneficios de la seguridad social son aplicables a todos los trabajadores mencionados en el Artículo 2 de este ordenamiento.*
 
 ###### Artículo 9.
 
@@ -363,37 +363,37 @@ XI. Los que determinen las Leyes Federales y Locales, así como en los casos de 
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 1387 publicado en el Periódico Oficial “Tierra y Libertad” No. 5479 de fecha 2017/03/08. Vigencia 2017/03/09. Antes decía: 1 enero;*
 
-El primer lunes de febrero, en conmemoración del 5 de febrero;
+*El primer lunes de febrero, en conmemoración del 5 de febrero;*
 
-El tercer lunes de marzo, en conmemoración del 21 de marzo;
+*El tercer lunes de marzo, en conmemoración del 21 de marzo;*
 
-10 abril;
+*10 abril;*
 
-1 mayo;
+*1 mayo;*
 
-16 septiembre;
+*16 septiembre;*
 
-1 y 2 noviembre;
+*1 y 2 noviembre;*
 
-25 diciembre y los que determinen las Leyes Federales y Locales, así como en los casos de elecciones ordinarias federales y locales para participar en la jornada electoral.
+*25 diciembre y los que determinen las Leyes Federales y Locales, así como en los casos de elecciones ordinarias federales y locales para participar en la jornada electoral.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo único del Decreto No.1650, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5224, de fecha 2014/10/08. Vigencia 2014/08/09. Antes decía: Serán días de descanso obligatorio los siguientes:*
 
-1 enero;
+*1 enero;*
 
-5 febrero;
+*5 febrero;*
 
-21 marzo;
+*21 marzo;*
 
-10 abril;
+*10 abril;*
 
-1 mayo;
+*1 mayo;*
 
-16 septiembre;
+*16 septiembre;*
 
-1 y 2 noviembre;
+*1 y 2 noviembre;*
 
-25 diciembre y los que determinen las Leyes federales y locales, así como en los casos de elecciones ordinarias federales y locales para participar en la jornada electoral.
+*25 diciembre y los que determinen las Leyes federales y locales, así como en los casos de elecciones ordinarias federales y locales para participar en la jornada electoral.*
 
 ###### Artículo 33.
 
@@ -425,7 +425,7 @@ En cumplimiento de las obligaciones del Estado de reducir la brecha salarial de 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO TERCERO dispositivo del Decreto No. 543, publicado en el Periódico Oficial “Tierra y Libertad”, número 6476, de fecha 2025/10/15. Vigencia: 2025/10/16. Antes decía: Artículo \*36.- El salario, será fijado libremente por el Gobierno del Estado o los Municipios, en el presupuesto de egresos. Será uniforme para los trabajadores de una misma categoría, sin distinción de género.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO TERCERO dispositivo del Decreto No. 543, publicado en el Periódico Oficial “Tierra y Libertad”, número 6476, de fecha 2025/10/15. Vigencia: 2025/10/16. Antes decía: Artículo 36.- El salario, será fijado libremente por el Gobierno del Estado o los Municipios, en el presupuesto de egresos. Será uniforme para los trabajadores de una misma categoría, sin distinción de género.*
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1651, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5224, de fecha 2014/10/08. Vigencia 2014/10/09. Antes decía: El salario será fijado libremente por el Gobierno del Estado o los Municipios en el presupuesto de egresos. Será uniforme para los trabajadores de una misma categoría.*
 
@@ -479,9 +479,9 @@ Dado que por la naturaleza de su función, al ser depositarios de un poder u ost
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se adiciona un segundo párrafo, recorriendo en su orden el subsecuente para ser tercer párrafo, por ARTÍCULO SEXTO dispositivo del Decreto No. 997, publicado en el Periódico Oficial “Tierra y Libertad”, número 6506 Extraordinaria, de fecha 2025/12/22. Vigencia: 2026/01/01. Antes decía: Artículo \*42.- …*
+*REFORMA VIGENTE.- Se adiciona un segundo párrafo, recorriendo en su orden el subsecuente para ser tercer párrafo, por ARTÍCULO SEXTO dispositivo del Decreto No. 997, publicado en el Periódico Oficial “Tierra y Libertad”, número 6506 Extraordinaria, de fecha 2025/12/22. Vigencia: 2026/01/01. Antes decía: Artículo 42.- …*
 
-Dado que por la naturaleza de su función, al ser depositarios de un poder u ostentar la representación de un organismo y por carecer de la condición de subordinación, quedan excluidos para gozar de esta prerrogativa de Ley, el Gobernador, los Magistrados Numerarios, Supernumerarios e integrantes del Consejo de la Judicatura del Tribunal Superior de Justicia, los Magistrados integrantes del Tribunal Contencioso Administrativo y del Tribunal Unitario de Justicia para Adolescentes, así como los Magistrados integrantes del Tribunal Estatal Electoral; los Diputados locales, los Presidentes Municipales, Síndicos y Regidores integrantes de los 33 Cabildos de la Entidad, los Titulares de las Dependencias que integran la Administración Pública Paraestatal y Paramunicipal.
+*Dado que por la naturaleza de su función, al ser depositarios de un poder u ostentar la representación de un organismo y por carecer de la condición de subordinación, quedan excluidos para gozar de esta prerrogativa de Ley, el Gobernador, los Magistrados Numerarios, Supernumerarios e integrantes del Consejo de la Judicatura del Tribunal Superior de Justicia, los Magistrados integrantes del Tribunal Contencioso Administrativo y del Tribunal Unitario de Justicia para Adolescentes, así como los Magistrados integrantes del Tribunal Estatal Electoral; los Diputados locales, los Presidentes Municipales, Síndicos y Regidores integrantes de los 33 Cabildos de la Entidad, los Titulares de las Dependencias que integran la Administración Pública Paraestatal y Paramunicipal.*
 
 *REFORMA VIGENTE.- Adicionado el párrafo segundo por artículo único del Decreto No. 208 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5108, de fecha 2013/07/31. Vigencia 2014/01/01.*
 
@@ -665,17 +665,17 @@ XVIII Permitir al trabajador la asistencia a asambleas y actos sindicales a soli
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se adiciona el inciso f) a la fracción XVI, por ARTÍCULO ÚNICO del Decreto No. 625, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo \*45.- …*
+*REFORMA VIGENTE.- Se adiciona el inciso f) a la fracción XVI, por ARTÍCULO ÚNICO del Decreto No. 625, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo 45.- …*
 
-I. a la XV. …
+*I. a la XV. …*
 
-XVI. …
+*XVI. …*
 
-a).- a la c).- …
+*a).- a la c).- …*
 
-d).- A trabajadores que sufran enfermedades no profesionales; y
+*d).- A trabajadores que sufran enfermedades no profesionales; y*
 
-e).- Por razones de carácter personal del trabajador;
+*e).- Por razones de carácter personal del trabajador;*
 
 *REFORMA VIGENTE.- Reformada la fracción XII por artículo segundo del Decreto No. 1651, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5224, de fecha 2014/10/08. Vigencia 2014/10/09. Antes decía: XII.- Preferir en igualdad de condiciones a los trabajadores sindicalizados, respecto de los que no lo estuvieran, así como los que con anterioridad hubieran prestado satisfactoriamente servicios al Gobierno del Estado o a los Municipios;*
 
@@ -767,9 +767,9 @@ X.- Actividades sociales, culturales y deportivas.
 
 *REFORMA VIGENTE.- Reformado el párrafo primero y la fracción VI por artículo primero del Decreto No. 899 publicado en el Periódico Oficial “Tierra y Libertad”, No. 4644, de fecha 2008/09/24. Vigencia 2008/09/25. Antes decía: Los trabajadores en materia de prestaciones sociales tendrán derecho a:*
 
-VI.- Los beneficios derivados por riesgos y enfermedades de trabajo, por enfermedades no laborales y maternidad;
+*VI.- Los beneficios derivados por riesgos y enfermedades de trabajo, por enfermedades no laborales y maternidad;*
 
-Se consideran riesgos de trabajo los accidentes y enfermedades a que están expuestos los trabajadores en ejercicio o con motivo de las actividades que desempeñen en el centro de trabajo.
+*Se consideran riesgos de trabajo los accidentes y enfermedades a que están expuestos los trabajadores en ejercicio o con motivo de las actividades que desempeñen en el centro de trabajo.*
 
 ###### Artículo 55.
 
@@ -797,13 +797,13 @@ La violación a estas disposiciones será considerada como despido injustificado
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se adiciona un tercer párrafo, recorriéndose en su orden los subsecuentes párrafos por ARTÍCULO TERCERO dispositivo del Decreto No. 223, publicado en el Periódico Oficial “Tierra y Libertad”, número 6431, de fecha 2025/05/28. Vigencia: 2025/05/29. Antes decía: Artículo \*55 B.- …*
+*REFORMA VIGENTE.- Se adiciona un tercer párrafo, recorriéndose en su orden los subsecuentes párrafos por ARTÍCULO TERCERO dispositivo del Decreto No. 223, publicado en el Periódico Oficial “Tierra y Libertad”, número 6431, de fecha 2025/05/28. Vigencia: 2025/05/29. Antes decía: Artículo 55 B.- …*
 
-En caso de maternidad por adopción, con fines de adaptación con su menor hijo, la madre gozará de una licencia de cuarenta y cinco días naturales.
+*En caso de maternidad por adopción, con fines de adaptación con su menor hijo, la madre gozará de una licencia de cuarenta y cinco días naturales.*
 
-En todo caso, la madre conservará el pago salarial integro, su empleo, cargo o comisión y, en general, no podrán ser suspendidos o disminuidos sus derechos de trabajo y seguridad social.
+*En todo caso, la madre conservará el pago salarial integro, su empleo, cargo o comisión y, en general, no podrán ser suspendidos o disminuidos sus derechos de trabajo y seguridad social.*
 
-La violación a estas disposiciones, será considerada como despido injustificado.
+*La violación a estas disposiciones, será considerada como despido injustificado.*
 
 *NOTA ACLARATORIA: En materia de técnica legislativa, se destaca que en el articulado permanente, no se prevé lo correspondiente al vigente párrafo segundo del presente artículo 55 B; precepto que, al no sufrir reforma o modificación alguna, queda en sus términos vigente, por lo que su texto debió preverse con tres puntos suspensivos “…” a efecto de señalar que permanece incólume.*
 
@@ -821,7 +821,7 @@ Artículo '\*55 D.- Los cónyuges o concubinarios, por concepto de paternidad y 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO CUARTO dispositivo del Decreto No. 223, publicado en el Periódico Oficial “Tierra y Libertad”, número 6431, de fecha 2025/05/28. Vigencia: 2025/05/29. Antes decía: Artículo \*55 D.- Los cónyuges o concubinarios, por concepto de paternidad y con el propósito de ayudar a la madre en las tareas posteriores al parto o adopción, disfrutarán de un período de quince días hábiles con goce de salario íntegro; al efecto, el área de recursos humanos de la entidad en que preste sus servicios, reglamentará las medidas de comprobación, vigilancia y control necesarias para el cumplimiento del fin.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO CUARTO dispositivo del Decreto No. 223, publicado en el Periódico Oficial “Tierra y Libertad”, número 6431, de fecha 2025/05/28. Vigencia: 2025/05/29. Antes decía: Artículo 55 D.- Los cónyuges o concubinarios, por concepto de paternidad y con el propósito de ayudar a la madre en las tareas posteriores al parto o adopción, disfrutarán de un período de quince días hábiles con goce de salario íntegro; al efecto, el área de recursos humanos de la entidad en que preste sus servicios, reglamentará las medidas de comprobación, vigilancia y control necesarias para el cumplimiento del fin.*
 
 *REFORMA VIGENTE.- Reformado el presente Artículo, por ARTÍCULO ÚNICO del Decreto No. 1,327 publicado en el Periódico Oficial “Tierra y Libertad”, No. 6245, de fecha 2023/10/25. Vigencia 2023/10/26. Antes decía: Artículo 55 D.- Los cónyuges o concubinarios, por concepto de paternidad y con el propósito de ayudar a la madre en las tareas posteriores al parto o adopción, disfrutarán de un período de quince días naturales con goce de salario integro; al efecto, el área de recursos humanos de la entidad en que preste sus servicios, reglamentará las medidas de comprobación, vigilancia y control necesarias para el cumplimiento del fin.*
 
@@ -847,11 +847,11 @@ El trabajador que se hubiera separado justificada o injustificadamente de su fue
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 778, publicado en el Periódico Oficial “Tierra y Libertad” No. 4620 de fecha 2008/06/18. Antes decía: Las prestaciones a que se refiere la fracción VII del Artículo 54 de esta Ley, se otorgarán mediante Decreto que expida el Congreso del Estado una vez satisfechos los requisitos que éste ordenamiento establece.*
 
-DECLARACIÓN DE INVALIDEZ: Mediante resolución del Pleno de la Suprema Corte de Justicia de la Nación con fecha 20 de mayo de 2014 dictada en la controversia constitucional 20/2013 se declaró la invalidez del artículo 56 de la presente Ley. La declaratoria de invalidez comenzó a surtir sus efectos el 21 de mayo de 2014, y para los efectos precisados en la parte final del considerando de la ejecutoria, siendo solo para las partes. En cuanto a los efectos de esta declaración de invalidez ver las tesis de jurisprudencia que llevan por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249)] Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249)]
+*DECLARACIÓN DE INVALIDEZ: Mediante resolución del Pleno de la Suprema Corte de Justicia de la Nación con fecha 20 de mayo de 2014 dictada en la controversia constitucional 20/2013 se declaró la invalidez del artículo 56 de la presente Ley. La declaratoria de invalidez comenzó a surtir sus efectos el 21 de mayo de 2014, y para los efectos precisados en la parte final del considerando de la ejecutoria, siendo solo para las partes. En cuanto a los efectos de esta declaración de invalidez ver las tesis de jurisprudencia que llevan por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249)] Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249)]*
 
-CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA. (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)
+*CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA. (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281*
 
-DECLARACIÓN DE INVALIDEZ: Mediante resoluciones del Pleno de la Suprema Corte de Justicia de la Nación con fecha 08 de noviembre de 2010 dictadas en las controversias constitucionales 89/2008, 90/2008, 91/2008 y 92/2008 se declaró la invalidez del artículo 56, de la presente Ley. La declaratoria de invalidez comenzó a surtir sus efectos el 15 de diciembre de 2010, y para los efectos precisados en la parte final del último considerando de las ejecutorias, siendo solo para las partes. Sentencias publicadas en el Diario Oficial de la Federación los días 18, 19, 20 y 21 de enero del 2011. En cuanto a los efectos de esta declaración de invalidez ver la tesis de jurisprudencia que lleva por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249)
+*DECLARACIÓN DE INVALIDEZ: Mediante resoluciones del Pleno de la Suprema Corte de Justicia de la Nación con fecha 08 de noviembre de 2010 dictadas en las controversias constitucionales 89/2008, 90/2008, 91/2008 y 92/2008 se declaró la invalidez del artículo 56, de la presente Ley. La declaratoria de invalidez comenzó a surtir sus efectos el 15 de diciembre de 2010, y para los efectos precisados en la parte final del último considerando de las ejecutorias, siendo solo para las partes. Sentencias publicadas en el Diario Oficial de la Federación los días 18, 19, 20 y 21 de enero del 2011. En cuanto a los efectos de esta declaración de invalidez ver la tesis de jurisprudencia que lleva por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249*
 
 ###### Artículo 57.
 
@@ -893,7 +893,7 @@ La Comisión de Trabajo, Previsión y Seguridad Social del Congreso del Estado d
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO SEXTO dispositivo del Decreto No. 997, publicado en el Periódico Oficial “Tierra y Libertad”, número 6506 Extraordinaria, de fecha 2025/12/22. Vigencia: 2026/01/01. Antes decía: Artículo \*57 BIS.- La Comisión de Trabajo, Previsión y Seguridad Social del Congreso del Estado de Morelos y los Cabildos Municipales, en su caso, al momento de realizar el trámite de otorgamiento de una pensión a los trabajadores al servicio del Estado y de los Municipios de nuestro Estado, tienen la facultad de realizar la investigación correspondiente tendiente a comprobar fehacientemente los datos que acrediten la antigüedad necesaria para el goce de la misma.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO SEXTO dispositivo del Decreto No. 997, publicado en el Periódico Oficial “Tierra y Libertad”, número 6506 Extraordinaria, de fecha 2025/12/22. Vigencia: 2026/01/01. Antes decía: Artículo 57 BIS.- La Comisión de Trabajo, Previsión y Seguridad Social del Congreso del Estado de Morelos y los Cabildos Municipales, en su caso, al momento de realizar el trámite de otorgamiento de una pensión a los trabajadores al servicio del Estado y de los Municipios de nuestro Estado, tienen la facultad de realizar la investigación correspondiente tendiente a comprobar fehacientemente los datos que acrediten la antigüedad necesaria para el goce de la misma.*
 
 *REFORMA VIGENTE.- Adicionado por artículo único del Decreto No. 796, publicado en el Periódico Oficial “Tierra y Libertad” No. 5875 de fecha 2020/11/04. Vigencia: 2020/11/05.*
 
@@ -991,13 +991,13 @@ En todos los casos estarán sujetos a lo dispuesto por el párrafo primero del a
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el párrafo inicial por ARTÍCULO SEXTO dispositivo del Decreto No. 997, publicado en el Periódico Oficial “Tierra y Libertad”, número 6506 Extraordinaria, de fecha 2025/12/22. Vigencia: 2026/01/01. Antes decía: Artículo \*58.- La pensión por jubilación se otorgará a los trabajadores que hayan prestado sus servicios en cualquiera de los tres Poderes del Estado y/o de los Municipios, de conformidad con las siguientes disposiciones:*
+*REFORMA VIGENTE.- Se reforma el párrafo inicial por ARTÍCULO SEXTO dispositivo del Decreto No. 997, publicado en el Periódico Oficial “Tierra y Libertad”, número 6506 Extraordinaria, de fecha 2025/12/22. Vigencia: 2026/01/01. Antes decía: Artículo 58.- La pensión por jubilación se otorgará a los trabajadores que hayan prestado sus servicios en cualquiera de los tres Poderes del Estado y/o de los Municipios, de conformidad con las siguientes disposiciones:*
 
-I. y II. …
+*I. y II. …*
 
-…
+*…*
 
-…
+*…*
 
 *REFORMA VIGENTE.- Adicionado un último párrafo por Decreto No. 218 publicado en el Periódico Oficial “Tierra y Libertad” No. 5058 Alcance de fecha 2013/01/16. Vigencia: 2013/01/17.*
 
@@ -1117,9 +1117,9 @@ En ningún caso, el monto de la pensión podrá exceder de 300 veces el salario 
 
 *REFORMA VIGENTE.- Reformados los incisos b) y c) del párrafo segundo, por artículo tercero del Decreto No. 357, publicado en el Periódico Oficial “Tierra y Libertad” No. 6090 de fecha 2022/07/06. Vigencia: 2022/07/07. Antes decía: b).- Por fallecimiento del servidor público por causas ajenas al servicio se aplicarán los porcentajes a que se refiere la fracción I del artículo 58 de esta Ley, si así procede, según la antigüedad del trabajador, en caso de no encontrarse dentro de las hipótesis referidas se deberá otorgar el equivalente a 40 veces el salario mínimo general vigente en la entidad.*
 
-c).- Por fallecimiento del servidor público pensionado, si la pensión se le había concedido por jubilación, cesantía en edad avanzada o invalidez, la última de que hubiere gozado el pensionado.
+*c).- Por fallecimiento del servidor público pensionado, si la pensión se le había concedido por jubilación, cesantía en edad avanzada o invalidez, la última de que hubiere gozado el pensionado.*
 
-ADDÉNDUM DE ACLARACIÓN Y MODIFICACIÓN DE REDACCIÓN AL PROYECTO DE DECRETO NÚMERO 354 publicado en el POEM No. 4163 de 2002/01/11.
+*ADDÉNDUM DE ACLARACIÓN Y MODIFICACIÓN DE REDACCIÓN AL PROYECTO DE DECRETO NÚMERO 354 publicado en el POEM No. 4163 de 2002/01/11.*
 
 *REFORMA VIGENTE.- Se adiciona un tercer párrafo con tres incisos y un cuarto párrafo por Artículo Único del Decreto No. 354 publicado en el Periódico Oficial “Tierra y Libertad”, No. 4163, de 2002/01/11.*
 

@@ -147,35 +147,35 @@ XV.-Proceso Productivo: Conjunto de actividades relacionadas con la extracción,
 
 *REFORMA VIGENTE.- Reformada la numeración de las fracciones del presente artículo por artículo Único del Decreto No. 1231, publicado en el Periódico Oficial “Tierra y Libertad” No. 5167 de fecha 2014/03/05. Vigencia 2014/03/06. Antes decían: I.- Ley.- Ley de Bioaditivo y Fomento para el Reciclaje de Aceites Vegetales y Grasas Animales Residuales para el Estado de Morelos.*
 
-II.- Gobierno Estatal.- Gobierno del Estado Libre y Soberano de Morelos.
+*II.- Gobierno Estatal.- Gobierno del Estado Libre y Soberano de Morelos.*
 
-III.- Gobiernos Municipales.- Las Municipios que integran el territorio del Estado Libre y Soberano de Morelos.
+*III.- Gobiernos Municipales.- Las Municipios que integran el territorio del Estado Libre y Soberano de Morelos.*
 
-IV.- Bioaditivo: Producto de la transesterificación de aceites vegetales o grasas de animales residuales, que posee características fisicoquímicas igual o similares a las del biodiesel.
+*IV.- Bioaditivo: Producto de la transesterificación de aceites vegetales o grasas de animales residuales, que posee características fisicoquímicas igual o similares a las del biodiesel.*
 
-V.- Aceites Vegetales Residuales: Aceites vegetales (cártamo, maíz, canola, coco, soya, etc.) que han sido utilizados en la preparación de alimentos y sirven de materia prima para la elaboración del bioaditivo a través de un proceso de transesterificación.
+*V.- Aceites Vegetales Residuales: Aceites vegetales (cártamo, maíz, canola, coco, soya, etc.) que han sido utilizados en la preparación de alimentos y sirven de materia prima para la elaboración del bioaditivo a través de un proceso de transesterificación.*
 
-VI.- Grasas Animales Residuales: Grasas de origen animal que han sido utilizadas en la elaboración de alimentos. También se consideran grasas animales los desechos grasos resultado de la preparación de alimentos de origen animal y que sirven de materia prima para la elaboración del bioaditivo a través de un proceso de transesterificación.
+*VI.- Grasas Animales Residuales: Grasas de origen animal que han sido utilizadas en la elaboración de alimentos. También se consideran grasas animales los desechos grasos resultado de la preparación de alimentos de origen animal y que sirven de materia prima para la elaboración del bioaditivo a través de un proceso de transesterificación.*
 
-VII.- Transesterificación: Proceso de intercambiar el grupo alcoxi de un éster por otro alcohol catalizadas mediante la adición de un ácido o una base para producir bioaditivo (a partir de los aceites vegetales o grasas animales), y poliéster.
+*VII.- Transesterificación: Proceso de intercambiar el grupo alcoxi de un éster por otro alcohol catalizadas mediante la adición de un ácido o una base para producir bioaditivo (a partir de los aceites vegetales o grasas animales), y poliéster.*
 
-VI. Disposición Final: Acción de depositar en la refinería o confinar permanentemente los aceites vegetales y grasas animales residuales en sitios e instalaciones cuyas características permitan el reciclaje y/o eviten la contaminación del medio ambiente para su procesamiento.
+*VI. Disposición Final: Acción de depositar en la refinería o confinar permanentemente los aceites vegetales y grasas animales residuales en sitios e instalaciones cuyas características permitan el reciclaje y/o eviten la contaminación del medio ambiente para su procesamiento.*
 
-VII. Proceso Productivo: Conjunto de actividades relacionadas con la extracción, beneficio, transformación, procesamiento y/o utilización de aceites vegetales y animales residuales para producir bioaditivo.
+*VII. Proceso Productivo: Conjunto de actividades relacionadas con la extracción, beneficio, transformación, procesamiento y/o utilización de aceites vegetales y animales residuales para producir bioaditivo.*
 
-IX.- Separación.- Separar los aceites vegetales usados y grasas animales usadas (manteca de cerdo)
+*IX.- Separación.- Separar los aceites vegetales usados y grasas animales usadas (manteca de cerdo*
 
-I. Recolección.- Recolectar periódicamente los aceites y/o grasas debidamente etiquetados
+*I. Recolección.- Recolectar periódicamente los aceites y/o grasas debidamente etiquetados*
 
-XI.- Acopio.- Establecer lugares de acopio con recipientes de 200 litros etiquetados.
+*XI.- Acopio.- Establecer lugares de acopio con recipientes de 200 litros etiquetados.*
 
-II. Entrega.- Los recipientes de aceites y/o grasas usados deberán trasladarse a una disposición final.
+*II. Entrega.- Los recipientes de aceites y/o grasas usados deberán trasladarse a una disposición final.*
 
-XIII.- Reutilización: El empleo de un material o residuo previamente usado, sin que medie un proceso de transformación;
+*XIII.- Reutilización: El empleo de un material o residuo previamente usado, sin que medie un proceso de transformación;*
 
-XIV.- Proceso Productivo: Conjunto de actividades relacionadas con la extracción, beneficio, transformación, procesamiento y/o utilización de aceites vegetales y animales residuales para producir Bioaditivo;
+*XIV.- Proceso Productivo: Conjunto de actividades relacionadas con la extracción, beneficio, transformación, procesamiento y/o utilización de aceites vegetales y animales residuales para producir Bioaditivo;*
 
-COMPETENCIA
+*COMPETENCIA*
 
 ###### ARTÍCULO 7.
 

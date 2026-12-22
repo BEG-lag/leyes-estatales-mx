@@ -831,7 +831,7 @@ VIII. No haber sido inhabilitado para desempeñar un empleo, cargo o comisión e
 
 *REFORMA VIGENTE: Se reforma la fracción I y se adiciona una fracción VI al artículo 75, recorriéndose en su orden las subsecuentes, por ARTÍCULO QUINTO dispositivo del Decreto No. 2352, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343, de fecha 2024/09/04. Vigencia 2024/09/05. Antes decía: Artículo 73. …*
 
-I. Ser ciudadano mexicano por nacimiento, de preferencia morelense, y estar en pleno ejercicio de sus derechos políticos y civiles;
+*I. Ser ciudadano mexicano por nacimiento, de preferencia morelense, y estar en pleno ejercicio de sus derechos políticos y civiles;*
 
 *REFORMA VIGENTE.- Derogada la fracción III por el artículo sexto del Decreto No. 2589, publicado en el Periódico Oficial “Tierra y Libertad” número 5578 de fecha 2018/02/15. Antes decía: III. No tener más de sesenta y cinco años de edad, ni menos de treinta y cinco, el día de la designación;*
 

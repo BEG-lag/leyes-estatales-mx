@@ -27,7 +27,7 @@ La aplicación de la presente Ley corresponde al Gobierno del Estado de Morelos,
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 2146, publicada en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia: 2015/04/23. Antes decía: La presente Ley es de orden público, de interés social y de observancia general en el Estado de Morelos.*
 
-La aplicación de la presente Ley corresponde al Gobierno del Estado de Morelos, en el ámbito de sus respectivas competencias de conformidad con lo establecido en la Ley General de Salud, la Ley de Salud del Estado de Morelos y las Normas Oficiales Mexicanas en la materia.
+*La aplicación de la presente Ley corresponde al Gobierno del Estado de Morelos, en el ámbito de sus respectivas competencias de conformidad con lo establecido en la Ley General de Salud, la Ley de Salud del Estado de Morelos y las Normas Oficiales Mexicanas en la materia.*
 
 ###### Artículo 2.
 
@@ -59,19 +59,19 @@ VII. Sobrepeso y obesidad, a la acumulación anormal o excesiva de grasa que pue
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 2146, publicada en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia: 2015/04/23. Antes decía: Para los efectos de esta Ley se entiende por:*
 
-I. Consejo Estatal: El Consejo Estatal para la Prevención, Control, Atención y Tratamiento Integral de Trastornos Alimenticios en el Estado de Morelos.
+*I. Consejo Estatal: El Consejo Estatal para la Prevención, Control, Atención y Tratamiento Integral de Trastornos Alimenticios en el Estado de Morelos.*
 
-II. Gobernador: El Gobernador del Estado de Morelos.
+*II. Gobernador: El Gobernador del Estado de Morelos.*
 
-III. Ley: Ley para la Prevención y Tratamiento de Trastornos Alimenticios en el Estado de Morelos.
+*III. Ley: Ley para la Prevención y Tratamiento de Trastornos Alimenticios en el Estado de Morelos.*
 
-IV. Programa Estatal: El Programa Estatal para la Prevención, Tratamiento y Combate de trastornos Alimenticios.
+*IV. Programa Estatal: El Programa Estatal para la Prevención, Tratamiento y Combate de trastornos Alimenticios.*
 
-V. Secretaría de Salud: La Secretaría de Salud del Estado de Morelos.
+*V. Secretaría de Salud: La Secretaría de Salud del Estado de Morelos.*
 
-VI. Secretaría de Educación: La Secretaría de Educación del Estado de Morelos.
+*VI. Secretaría de Educación: La Secretaría de Educación del Estado de Morelos.*
 
-VII. Trastornos o Desórdenes Alimenticios: Se consideran Trastornos Alimenticios el sobrepeso, la obesidad, bulimia, anorexia nerviosa y las demás enfermedades que la reglamentación determine, relacionadas con inadecuadas formas de ingesta alimentaria.
+*VII. Trastornos o Desórdenes Alimenticios: Se consideran Trastornos Alimenticios el sobrepeso, la obesidad, bulimia, anorexia nerviosa y las demás enfermedades que la reglamentación determine, relacionadas con inadecuadas formas de ingesta alimentaria.*
 
 ###### Artículo 4.
 
@@ -121,7 +121,7 @@ Las dependencias, Órganos Desconcentrados y Entidades que integran la Administr
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 2146, publicada en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia: 2015/04/23. Antes decía: La prevención y tratamiento de Trastornos Alimenticios son un asunto prioritario.*
 
-Las dependencias, Órganos Desconcentrados y Entidades que integran la Administración Pública del Estado de Morelos, así como los órganos de gobierno y autónomos, en el ámbito de sus respectivas competencias, desarrollarán acciones para dar cumplimiento al objeto de la presente Ley, utilizando incluso nuevas tecnologías de la información y comunicación.
+*Las dependencias, Órganos Desconcentrados y Entidades que integran la Administración Pública del Estado de Morelos, así como los órganos de gobierno y autónomos, en el ámbito de sus respectivas competencias, desarrollarán acciones para dar cumplimiento al objeto de la presente Ley, utilizando incluso nuevas tecnologías de la información y comunicación.*
 
 ###### Artículo 8.
 
@@ -153,23 +153,23 @@ VII. Las demás que le reconozcan esta Ley y otras normas aplicables.
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 2146, publicada en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia: 2015/04/23. Antes decía: Corresponde al Gobierno del Estado de Morelos:*
 
-I. Formular el Programa Estatal para la Prevención, Tratamiento y Combate de Trastornos Alimenticios.
+*I. Formular el Programa Estatal para la Prevención, Tratamiento y Combate de Trastornos Alimenticios.*
 
-II. Promover, y ampliar de manera permanentemente, la adopción del programa social para la prevención y combate de la obesidad, sobrepeso y Trastornos Alimenticios en el Estado de Morelos.
+*II. Promover, y ampliar de manera permanentemente, la adopción del programa social para la prevención y combate de la obesidad, sobrepeso y Trastornos Alimenticios en el Estado de Morelos.*
 
-III. Promover las participación de Organizaciones no Gubernamentales, en las acciones previstas por el Programa Estatal;
+*III. Promover las participación de Organizaciones no Gubernamentales, en las acciones previstas por el Programa Estatal;*
 
-IV. Proponer acciones tendientes a eliminar la discriminación y la estigmatización en el ámbito laboral, educacional y/o social, frente al padecimiento de Trastornos Alimenticios.
+*IV. Proponer acciones tendientes a eliminar la discriminación y la estigmatización en el ámbito laboral, educacional y/o social, frente al padecimiento de Trastornos Alimenticios.*
 
-V. Garantizar el conocimiento, difusión y acceso a la información de la sociedad en general, en materia de prevención y combate de Trastornos Alimenticios, a través de las Escuelas para Bajar de Peso;
+*V. Garantizar el conocimiento, difusión y acceso a la información de la sociedad en general, en materia de prevención y combate de Trastornos Alimenticios, a través de las Escuelas para Bajar de Peso;*
 
-VI. Motivar y apoyar la participación social, pública y privada en la prevención y combate de Trastornos Alimenticios, así como promover la celebración de convenios de colaboración con estos sectores para la operatividad de las Escuelas para Bajar de Peso, y
+*VI. Motivar y apoyar la participación social, pública y privada en la prevención y combate de Trastornos Alimenticios, así como promover la celebración de convenios de colaboración con estos sectores para la operatividad de las Escuelas para Bajar de Peso, y*
 
-VII. Las demás que le reconozcan esta Ley y otras normas aplicables.
+*VII. Las demás que le reconozcan esta Ley y otras normas aplicables.*
 
 *REFORMA SIN VIGENCIA.- Reformadas las fracciones V y VI por artículo Único del Decreto No. 921 publicado en el Periódico Oficial “Tierra y Libertad” No. 5124 de fecha 2013/10/09. Vigencia 2013/10/10. Antes decían: V. Garantizar el conocimiento, difusión y acceso a la información de la sociedad en general, en materia de prevención y combate de Trastornos Alimenticios.*
 
-VI. Motivar y apoyar la participación social, pública y privada en la prevención y combate de Trastornos Alimenticios.
+*VI. Motivar y apoyar la participación social, pública y privada en la prevención y combate de Trastornos Alimenticios.*
 
 ###### Artículo 10.
 
@@ -179,7 +179,7 @@ El Programa Estatal será el principal instrumento de acción gubernamental en m
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 2146, publicada en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia: 2015/04/23. Antes decía: El Programa Estatal para la Prevención, Tratamiento y Combate de Trastornos Alimenticios será el principal instrumento de acción gubernamental en materia de esta Ley.*
 
-Dicho programa deberá ser incluido como un apartado específico en los Programas e Informes del Gobierno del Estado de Morelos, así como en el Proyecto de Presupuesto de Egresos de cada año y en el Decreto respectivo.
+*Dicho programa deberá ser incluido como un apartado específico en los Programas e Informes del Gobierno del Estado de Morelos, así como en el Proyecto de Presupuesto de Egresos de cada año y en el Decreto respectivo.*
 
 ###### Artículo 11.
 
@@ -203,19 +203,19 @@ VII. Las demás que le reconozcan esta Ley y otras normas aplicables.
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 2146, publicada en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia: 2015/04/23. Antes decía: Corresponde a la Secretaría de Salud:*
 
-I. Formular el Programa Estatal para la Prevención, Tratamiento y Combate de Trastornos Alimenticios;
+*I. Formular el Programa Estatal para la Prevención, Tratamiento y Combate de Trastornos Alimenticios;*
 
-II. Garantizar la disponibilidad de servicios de salud para la prevención, combate y tratamiento de Trastornos Alimenticios;
+*II. Garantizar la disponibilidad de servicios de salud para la prevención, combate y tratamiento de Trastornos Alimenticios;*
 
-III. Formular normas para la evaluación y control contra los Trastornos Alimenticios;
+*III. Formular normas para la evaluación y control contra los Trastornos Alimenticios;*
 
-IV. Promover, especialmente entre los niños y adolescentes, conductas nutricionales saludables;
+*IV. Promover, especialmente entre los niños y adolescentes, conductas nutricionales saludables;*
 
-V. Diseñar e instrumentar acciones para el diagnóstico temprano y atención de las personas que presenten algún Trastorno Alimenticio, específicamente la bulimia anorexia y obesidad;
+*V. Diseñar e instrumentar acciones para el diagnóstico temprano y atención de las personas que presenten algún Trastorno Alimenticio, específicamente la bulimia anorexia y obesidad;*
 
-VI. Implementar Escuelas para Bajar de Peso, de conformidad con las necesidades detectadas y la disponibilidad de recursos, para cuyo efecto podrá celebrar los convenios de colaboración que se requieran, y
+*VI. Implementar Escuelas para Bajar de Peso, de conformidad con las necesidades detectadas y la disponibilidad de recursos, para cuyo efecto podrá celebrar los convenios de colaboración que se requieran, y*
 
-VII. Las demás que le reconozcan esta Ley y otras normas aplicables.
+*VII. Las demás que le reconozcan esta Ley y otras normas aplicables.*
 
 *REFORMA SIN VIGENCIA.- Adicionada la fracción VI recorriéndose la actual VI para ser VII por artículo Único del Decreto No. 921 publicado en el Periódico Oficial “Tierra y Libertad” No. 5124 de fecha 2013/10/09. Vigencia 2013/10/10.*
 
@@ -239,9 +239,9 @@ En el Reglamento que al efecto se expida, se determinará lo referente a la orga
 
 *REFORMA VIGENTE.- Reformado el párrafo inicial, la fracción III y el último párrafo por artículo primero del Decreto No. 2146, publicada en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia: 2015/04/23. Antes decía: Las Escuelas para Bajar de Peso serán los espacios en los cuales la Secretaría de Salud, a través de la Dirección encargada del Programa Estatal, impulsará y llevará a cabo acciones de capacitación y asesoría tendientes a lograr la prevención de los trastornos alimenticios, conforme a los fines siguientes:*
 
-III. Socializar la importancia de eliminar los malos hábitos en la alimentación y los riesgos que provocan los trastornos alimenticios;
+*III. Socializar la importancia de eliminar los malos hábitos en la alimentación y los riesgos que provocan los trastornos alimenticios;*
 
-En el reglamento que al efecto se expida, se determinará lo referente a la organización, operatividad y funcionamiento de las Escuelas para Bajar de Peso.
+*En el reglamento que al efecto se expida, se determinará lo referente a la organización, operatividad y funcionamiento de las Escuelas para Bajar de Peso.*
 
 *REFORMA VIGENTE.- Adicionado por artículo Único del Decreto No. 921 publicado en el Periódico Oficial “Tierra y Libertad” No. 5124 de fecha 2013/10/09. Vigencia 2013/10/10.*
 
@@ -275,7 +275,7 @@ VI. Las demás que le reconozcan esta Ley y otras normas aplicables.
 
 *REFORMA VIGENTE.- Reformadas las fracciones II y V, por artículo primero del Decreto No. 2146, publicada en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia: 2015/04/23. Antes decía: II. Dar cumplimiento del programa y de las Leyes aplicables para la prevención y tratamiento de Trastornos Alimenticios en el Estado de Morelos, en todas las Instituciones Educativas, públicas y privadas del sistema educativo morelense, en todos sus niveles;*
 
-V. Realizar talleres y reuniones para dar a conocer a los padres de familia, cuestiones relativas a la prevención de Trastornos Alimenticios y los peligros de los estilos de vida no saludables.
+*V. Realizar talleres y reuniones para dar a conocer a los padres de familia, cuestiones relativas a la prevención de Trastornos Alimenticios y los peligros de los estilos de vida no saludables.*
 
 ###### Artículo 13 Bis.
 
@@ -323,23 +323,23 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por artículo tercero del Decreto No. 2146, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia: 2015/04/23. Antes decía: El Consejo estará integrado por:*
 
-I. El Secretario o Secretaria de Salud, como Presidente;
+*I. El Secretario o Secretaria de Salud, como Presidente;*
 
-II. El Secretario o Secretaría de Educación;
+*II. El Secretario o Secretaría de Educación;*
 
-III. El Director o Directora del Programa Estatal para la Prevención, Control, Atención y Tratamiento de Trastornos Alimenticios;
+*III. El Director o Directora del Programa Estatal para la Prevención, Control, Atención y Tratamiento de Trastornos Alimenticios;*
 
-IV. Un Secretario Técnico;
+*IV. Un Secretario Técnico;*
 
-V. El Diputado Presidente de la Comisión de Salud del Congreso del Estado;
+*V. El Diputado Presidente de la Comisión de Salud del Congreso del Estado;*
 
-VI. Tres representantes del sector social y tres representantes del sector privado, todos del Estado de Morelos.
+*VI. Tres representantes del sector social y tres representantes del sector privado, todos del Estado de Morelos.*
 
-Los integrantes de los sectores social y privado, serán propuestos por el Secretario de Salud, cuya trayectoria profesional o actividades los vincule con los objetivos del Consejo.
+*Los integrantes de los sectores social y privado, serán propuestos por el Secretario de Salud, cuya trayectoria profesional o actividades los vincule con los objetivos del Consejo.*
 
-Todos los integrantes del Consejo, tienen carácter honorífico y cuentan con los mismos derechos de voz y voto.
+*Todos los integrantes del Consejo, tienen carácter honorífico y cuentan con los mismos derechos de voz y voto.*
 
-El Secretario Técnico, será designado por el Presidente del Consejo y sus facultades se encontrarán reguladas en el reglamento respectivo.
+*El Secretario Técnico, será designado por el Presidente del Consejo y sus facultades se encontrarán reguladas en el reglamento respectivo.*
 
 ###### Artículo 17.
 
@@ -349,7 +349,7 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por artículo tercero del Decreto No. 2146, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia: 2015/04/23. Antes decía: El Consejo podrá crear comités y grupos de trabajo, tanto de carácter permanente como transitorio, para el estudio y atención de los asuntos específicos relacionados con sus atribuciones.*
 
-La integración de los comités, así como de la organización y funcionamiento del Consejo, se sujetará a lo que disponga su Reglamento Interno que deberá ser elaborado por el Secretario Técnico de conformidad a lo dispuesto en esta Ley.
+*La integración de los comités, así como de la organización y funcionamiento del Consejo, se sujetará a lo que disponga su Reglamento Interno que deberá ser elaborado por el Secretario Técnico de conformidad a lo dispuesto en esta Ley.*
 
 ###### Artículo 18.
 
@@ -367,11 +367,11 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por artículo tercero del Decreto No. 2146, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia: 2015/04/23. Antes decía: En el caso del Director del Programa Estatal, dependerá de la Secretaría de Salud y será nombrado por el Secretario de Salud, cumpliendo con los requisitos siguientes:*
 
-I. Ser ciudadano Mexicano en pleno ejercicio de sus derechos;
+*I. Ser ciudadano Mexicano en pleno ejercicio de sus derechos;*
 
-II. Tener Título de Licenciado en Nutrición, Medicina, Psicología o equivalente;
+*II. Tener Título de Licenciado en Nutrición, Medicina, Psicología o equivalente;*
 
-III. Contar con amplia experiencia, mínima de tres años comprobable, en el tema.
+*III. Contar con amplia experiencia, mínima de tres años comprobable, en el tema.*
 
 ###### Artículo 20.
 
@@ -381,7 +381,7 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por artículo tercero del Decreto No. 2146, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia: 2015/04/23. Antes decía: El Pleno del Consejo sesionará de manera ordinaria cada cuatro meses y de manera extraordinaria cada vez que lo convoque el Secretario Técnico.*
 
-A las reuniones del Consejo podrán ser invitados especialistas, funcionarios públicos, entre otros, cuya trayectoria profesional o actividades los vincule con los objetos del Consejo.
+*A las reuniones del Consejo podrán ser invitados especialistas, funcionarios públicos, entre otros, cuya trayectoria profesional o actividades los vincule con los objetos del Consejo.*
 
 ###### Artículo 21.
 
@@ -391,37 +391,37 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por artículo tercero del Decreto No. 2146, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia: 2015/04/23. Antes decía: El Consejo tendrá las siguientes funciones:*
 
-I. Diseñar y evaluar políticas de prevención y atención integral relacionadas con Trastornos Alimenticios, así como en materia del fomento y adopción social de hábitos alimenticios y nutricionales correctos;
+*I. Diseñar y evaluar políticas de prevención y atención integral relacionadas con Trastornos Alimenticios, así como en materia del fomento y adopción social de hábitos alimenticios y nutricionales correctos;*
 
-II. Formular normas para la evaluación y control contra los Trastornos Alimenticios;
+*II. Formular normas para la evaluación y control contra los Trastornos Alimenticios;*
 
-III. Proponer el desarrollo de actividades de investigación en la materia;
+*III. Proponer el desarrollo de actividades de investigación en la materia;*
 
-IV. Desarrollar actividades de difusión, televisivas, radiales y gráficas, dirigidas a la población en general y a grupos de riesgo en particular, a fin de concientizar sobre los riesgos en la salud que ocasionan las dietas sin control médico y de instruir a la población sobre hábitos alimenticios saludables y adecuados a cada etapa de crecimiento;
+*IV. Desarrollar actividades de difusión, televisivas, radiales y gráficas, dirigidas a la población en general y a grupos de riesgo en particular, a fin de concientizar sobre los riesgos en la salud que ocasionan las dietas sin control médico y de instruir a la población sobre hábitos alimenticios saludables y adecuados a cada etapa de crecimiento;*
 
-V. Funcionar como un organismo de consulta permanente en materia de estrategias y programas encaminados hacia la prevención y atención integral de Trastornos Alimenticios, así como de fomento y adopción de hábitos alimenticios y nutricionales correctos;
+*V. Funcionar como un organismo de consulta permanente en materia de estrategias y programas encaminados hacia la prevención y atención integral de Trastornos Alimenticios, así como de fomento y adopción de hábitos alimenticios y nutricionales correctos;*
 
-VI. Elaborar y difundir campañas informativas relativas a Trastornos Alimenticios, en particular:
+*VI. Elaborar y difundir campañas informativas relativas a Trastornos Alimenticios, en particular:*
 
-a) Sobre las características de los mismos y de sus consecuencias;
+*a) Sobre las características de los mismos y de sus consecuencias;*
 
-b) Sobre sus aspectos clínicos, nutricionales, psicológicos y sociales y de las formas apropiadas e inapropiadas de su tratamiento;
+*b) Sobre sus aspectos clínicos, nutricionales, psicológicos y sociales y de las formas apropiadas e inapropiadas de su tratamiento;*
 
-c) Sobre el derecho y promoción de la salud.
+*c) Sobre el derecho y promoción de la salud.*
 
-VII. Desempeñarse como un organismo de vinculación entre los sectores público, social y privado, en materia de prevención y atención integral de los desórdenes alimenticios.
+*VII. Desempeñarse como un organismo de vinculación entre los sectores público, social y privado, en materia de prevención y atención integral de los desórdenes alimenticios.*
 
-VIII. Proponer la firma de acuerdos, convenios, bases de colaboración o instrumentos jurídicos que se requieran para la prevención y atención de Trastornos Alimenticios, con instituciones y organismos de los sectores público, social y privado, así como con otras entidades de la Federación, organismos no gubernamentales e internacionales;
+*VIII. Proponer la firma de acuerdos, convenios, bases de colaboración o instrumentos jurídicos que se requieran para la prevención y atención de Trastornos Alimenticios, con instituciones y organismos de los sectores público, social y privado, así como con otras entidades de la Federación, organismos no gubernamentales e internacionales;*
 
-IX. Impulsar y fomentar la investigación y divulgación en materia de cultura de alimentación;
+*IX. Impulsar y fomentar la investigación y divulgación en materia de cultura de alimentación;*
 
-X. Realizar seminarios, talleres, conferencias y/o programas de difusión que contribuyan al conocimiento de los problemas que traen aparejado los diferentes Trastornos Alimenticios y las formas de prevención;
+*X. Realizar seminarios, talleres, conferencias y/o programas de difusión que contribuyan al conocimiento de los problemas que traen aparejado los diferentes Trastornos Alimenticios y las formas de prevención;*
 
-XI. Detectar adecuadamente las situaciones de vulnerabilidad y promover acciones y estrategias para abordarlas a través de una adecuada orientación y/o derivación;
+*XI. Detectar adecuadamente las situaciones de vulnerabilidad y promover acciones y estrategias para abordarlas a través de una adecuada orientación y/o derivación;*
 
-XII. Expedir su Reglamento Interno;
+*XII. Expedir su Reglamento Interno;*
 
-XIII. Las demás que le reconozca el Gobernador del Estado, en los términos de la presente Ley.
+*XIII. Las demás que le reconozca el Gobernador del Estado, en los términos de la presente Ley.*
 
 #### CAPÍTULO IV · EVALUACIÓN DE ACCIONES PARA LA PREVENCIÓN Y TRATAMIENTO DE TRASTORNOS ALIMENTICIOS.
 

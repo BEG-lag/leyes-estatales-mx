@@ -4,7 +4,7 @@ slug: morelos_ley_de_desarrollo_forestal_sustentable_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
 last_reform: '2024-10-29'
-articles: 150
+articles: 151
 source: https://marcojuridico.morelos.gob.mx/documentos/2761/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
@@ -18,6 +18,18 @@ numbering_gaps:
 
 # Ley de Desarrollo Forestal Sustentable del Estado de Morelos
 
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO I · OBJETO Y APLICACIÓN DE LA LEY
+
+###### ARTÍCULO 1.
+
+La presente Ley es de orden público e interés social y tiene por objeto garantizar la conservación y protección de los recursos forestales en el Estado de Morelos, promoviendo su restauración, mejora, sustentabilidad, aprovechamiento racional, el fomento al desarrollo en investigación y asesoría y gestión forestal, apoyándose en la solidaridad colectiva y la cohesión territorial, así como distribuir las competencias que en materia forestal correspondan al gobierno estatal y los gobiernos municipales. Así como regular el manejo y uso del fuego en las actividades relacionadas con el sector agropecuario, forestal o de otra índole, con el propósito de prevenir y disminuir incendios forestales y daño a los ecosistemas.
+
+*NOTAS:*
+
+*REFORMA VIGENTE.- Se reforma el artículo 1 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto No. 1887, publicado en el Periódico Oficial “Tierra y Libertad” número 6309, de fecha 2024/05/15. Vigencia: 2024/05/16. Antes decía: La presente Ley es de orden público e interés social y tiene por objeto garantizar la conservación y protección de los recursos forestales en el Estado de Morelos, promoviendo su restauración, mejora, sustentabilidad, aprovechamiento racional, el fomento al desarrollo en investigación y asesoría y gestión forestal, apoyándose en la solidaridad colectiva y la cohesión territorial, así como distribuir las competencias que en materia forestal correspondan al gobierno estatal y los gobiernos municipales.*
+
 ###### ARTÍCULO 2.
 
 Las disposiciones de esta Ley son aplicables en los terrenos forestales, temporalmente forestales, preferentemente forestales y en los terrenos de uso agropecuario y colindantes, cualquiera que sea su régimen de propiedad o tenencia.
@@ -28,7 +40,7 @@ Los bosques y selvas, independientemente de su titularidad, desempeñan una func
 
 *REFORMA VIGENTE.- Se reforma el artículo 2 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto No. 1887, publicado en el Periódico Oficial “Tierra y Libertad” número 6309, de fecha 2024/05/15. Vigencia: 2024/05/16. Antes decía: Las disposiciones de esta Ley, son aplicables en los terrenos forestales, cualquiera que sea su régimen de propiedad o tenencia.*
 
-Los bosques y selvas, independientemente de su titularidad, desempeñan una función social relevante, tanto como fuente de recursos naturales como por ser proveedores de múltiples servicios ambientales, entre ellos, de protección del suelo y del ciclo hidrológico; de fijación del carbono atmosférico; de depósito de la diversidad biológica y como elementos fundamentales del paisaje. El reconocimiento de estos recursos y externalidades, de los que toda la sociedad se beneficia, obliga a las Administraciones públicas estatales y municipales a velar en todos los casos por su conservación, protección, restauración, mejora y ordenado aprovechamiento
+*Los bosques y selvas, independientemente de su titularidad, desempeñan una función social relevante, tanto como fuente de recursos naturales como por ser proveedores de múltiples servicios ambientales, entre ellos, de protección del suelo y del ciclo hidrológico; de fijación del carbono atmosférico; de depósito de la diversidad biológica y como elementos fundamentales del paisaje. El reconocimiento de estos recursos y externalidades, de los que toda la sociedad se beneficia, obliga a las Administraciones públicas estatales y municipales a velar en todos los casos por su conservación, protección, restauración, mejora y ordenado aprovechamiento*
 
 ###### ARTÍCULO 3.
 
@@ -132,13 +144,13 @@ XXIX. Zonificación: Zonificación Estatal Forestal.
 
 *REFORMA VIGENTE.- Se reforman las fracciones XXV, XXVI, XXVII, XXVIII y XXIX del artículo 5 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto No. 1887, publicado en el Periódico Oficial “Tierra y Libertad” número 6309, de fecha 2024/05/15. Vigencia: 2024/05/16. Antes decía: Además de las definiciones contenidas en los artículos 7 de la Ley General de Desarrollo Forestal Sustentable; 2 del Reglamento de la Ley General de Desarrollo Forestal Sustentable, y 4 de la Ley del Equilibrio Ecológico y la Protección al Ambiente del Estado de Morelos, para los efectos de esta Ley se entenderá por:*
 
-I. a la XXIV. …
+*I. a la XXIV. …*
 
-XXV. Sistema: Sistema Estatal de Información Forestal;
+*XXV. Sistema: Sistema Estatal de Información Forestal;*
 
-XXVI. Siniestros forestales: Sucesos que tienen como consecuencia la destrucción de áreas o zonas que implican pérdidas en el sistema forestal, y
+*XXVI. Siniestros forestales: Sucesos que tienen como consecuencia la destrucción de áreas o zonas que implican pérdidas en el sistema forestal, y*
 
-XXVII. Zonificación: Zonificación Estatal Forestal.
+*XXVII. Zonificación: Zonificación Estatal Forestal.*
 
 #### CAPÍTULO III · COORDINACIÓN ENTRE LA FEDERACIÓN, ESTADOS Y GOBIERNOS MUNICIPALES
 
@@ -176,17 +188,17 @@ Asimismo, los convenios y acuerdos deberán ajustarse, en lo conducente, a las b
 
 *REFORMA VIGENTE.- Se reforman las fracciones V, VI y se adiciona la fracción VII al artículo 7 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto No. 1887, publicado en el Periódico Oficial “Tierra y Libertad” número 6309, de fecha 2024/05/15. Vigencia: 2024/05/16. Antes decía: ARTÍCULO 7. …*
 
-…
+*…*
 
-I. a la IV. …
+*I. a la IV. …*
 
-V. La cooperación en la instrumentación de campañas preventivas y de la difusión de la cultura forestal, y
+*V. La cooperación en la instrumentación de campañas preventivas y de la difusión de la cultura forestal, y*
 
-VI. La vigilancia y prevención de catástrofes, calamidades o emergencias forestales cuando se presenten en dos o más municipios de la Entidad.
+*VI. La vigilancia y prevención de catástrofes, calamidades o emergencias forestales cuando se presenten en dos o más municipios de la Entidad.*
 
-…
+*…*
 
-…
+*…*
 
 ###### ARTÍCULO 8.
 
@@ -278,11 +290,11 @@ XXVIII. Las demás que establezca la presente Ley y otras disposiciones aplicabl
 
 *REFORMA VIGENTE.- Se reforman las fracciones XXVI, XXVII y se adiciona la fracción XXVIII al artículo 12 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto No. 1887, publicado en el Periódico Oficial “Tierra y Libertad” número 6309, de fecha 2024/05/15. Vigencia: 2024/05/16. Antes decía: ARTÍCULO 12. …*
 
-I. a la XXV. …
+*I. a la XXV. …*
 
-XXVI. Proponer la protección de zonas de recarga de acuíferos y la construcción de estructuras que permitan la recuperación de suelos y recarga de acuíferos, y
+*XXVI. Proponer la protección de zonas de recarga de acuíferos y la construcción de estructuras que permitan la recuperación de suelos y recarga de acuíferos, y*
 
-XXVII. Las demás que establezca la presente Ley y otras disposiciones aplicables.
+*XXVII. Las demás que establezca la presente Ley y otras disposiciones aplicables.*
 
 ###### ARTÍCULO 13.
 
@@ -324,23 +336,23 @@ El encargo como integrante del Consejo será de carácter honorifico, por lo que
 
 *REFORMA VIGENTE.- Se reforman las fracciones II, IV, V y se adiciona la fracción VI al artículo 13 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto No. 1887, publicado en el Periódico Oficial “Tierra y Libertad” número 6309, de fecha 2024/05/15. Vigencia: 2024/05/16. Antes decía: ARTÍCULO 13. …*
 
-I. …
+*I. …*
 
-II. Un representante del Poder Legislativo del Estado Libre y Soberano de Morelos, recayendo dicha representación en el Diputado Presidente de la Comisión de Medio Ambiente, quien podrá designar a su suplente;
+*II. Un representante del Poder Legislativo del Estado Libre y Soberano de Morelos, recayendo dicha representación en el Diputado Presidente de la Comisión de Medio Ambiente, quien podrá designar a su suplente;*
 
-III. …
+*III. …*
 
-IV. Representante por cada uno de los sectores siguientes:
+*IV. Representante por cada uno de los sectores siguientes:*
 
-a) al i) …
+*a) al i) …*
 
-V. Un representante de los municipios del Estado, con territorio de vocación fundamentalmente forestal
+*V. Un representante de los municipios del Estado, con territorio de vocación fundamentalmente forestal*
 
-El encargo como integrante del Consejo será de carácter honorífico, por lo que no percibirán remuneración alguna por su desempeño.
+*El encargo como integrante del Consejo será de carácter honorífico, por lo que no percibirán remuneración alguna por su desempeño.*
 
 *REFORMA VIGENTE.- Reformadas las fracciones I y II (SIN VIGENCIA) por artículo único del Decreto No. 1678, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5237, de fecha 2014/11/19. Vigencia 2014/11/20. Antes decían: I. El Presidente, quien será el titular de la Comisión, quien podrá designar a su suplente;*
 
-II. Un representante del Poder Legislativo del Estado Libre y Soberano de Morelos, recayendo dicha representación en el Diputado (a) Presidente de la Comisión de Medio Ambiente y Recursos Naturales, quien podrá designar a su suplente;
+*II. Un representante del Poder Legislativo del Estado Libre y Soberano de Morelos, recayendo dicha representación en el Diputado (a) Presidente de la Comisión de Medio Ambiente y Recursos Naturales, quien podrá designar a su suplente;*
 
 ###### ARTÍCULO 14.
 
@@ -464,13 +476,13 @@ Los comités de trabajo serán de carácter permanente y estarán integrados por
 
 *REFORMA VIGENTE.- Se reforman las fracciones VII, VIII, último párrafo y se adiciona la fracción IX al artículo 22 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto No. 1887, publicado en el Periódico Oficial “Tierra y Libertad” número 6309, de fecha 2024/05/15. Vigencia: 2024/05/16. Antes decía: ARTÍCULO 22. …*
 
-I. a la VI. …
+*I. a la VI. …*
 
-VII. Comité de Dictaminación Forestal, y
+*VII. Comité de Dictaminación Forestal, y*
 
-VIII. Comité Técnico de Sanidad Forestal Estatal.
+*VIII. Comité Técnico de Sanidad Forestal Estatal.*
 
-Los Comités de Trabajo serán de carácter permanente y estarán integrados por los miembros que el Consejo determine.
+*Los Comités de Trabajo serán de carácter permanente y estarán integrados por los miembros que el Consejo determine.*
 
 ###### ARTÍCULO 23.
 
@@ -532,11 +544,11 @@ IX. El Consejo Forestal del Estado de Morelos.
 
 *REFORMA VIGENTE.- Reformadas las fracciones II y VI por artículo único del Decreto No. 1678, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5237, de fecha 2014/11/19. Vigencia 2014/11/20. Antes decían: II. La Comisión;*
 
-VI. La Secretaría de Desarrollo Urbano y Obras Públicas;
+*VI. La Secretaría de Desarrollo Urbano y Obras Públicas;*
 
 *REFORMA VIGENTE.- Reformadas las fracciones IV y IX por artículo Noveno del Decreto No. 1310, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5172, de fecha 2014/03/26. Vigencia 2014/03/27. Antes decían: IV. La Secretaría de Seguridad Pública;*
 
-IX. Consejo Forestal del Estado de Morelos.
+*IX. Consejo Forestal del Estado de Morelos.*
 
 ###### ARTÍCULO 25.
 
@@ -638,11 +650,11 @@ VI. Impartir cursos de capacitación a ejidatarios, comuneros, productores agrop
 
 *REFORMA VIGENTE.- Se reforman el primer párrafo, las fracciones IV, V y se adiciona la fracción VI al artículo 29 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto No. 1887, publicado en el Periódico Oficial “Tierra y Libertad” número 6309, de fecha 2024/05/15. Vigencia: 2024/05/16. Antes decía: ARTÍCULO 29. Corresponden a la Secretaría de Desarrollo Agropecuario, las atribuciones siguientes, sin perjuicio de lo previsto en el artículo 13 de la Ley General:*
 
-I. a la III. …
+*I. a la III. …*
 
-IV. Coordinar con las dependencias competentes de la Administración Pública Federal, Estatal, Municipal y de los Estados circunvecinos, todas las acciones y programas forestales que permitan conseguir los objetivos del desarrollo agropecuario del Estado de Morelos, y
+*IV. Coordinar con las dependencias competentes de la Administración Pública Federal, Estatal, Municipal y de los Estados circunvecinos, todas las acciones y programas forestales que permitan conseguir los objetivos del desarrollo agropecuario del Estado de Morelos, y*
 
-V. Coordinar y supervisar la quema de parcelas agrícolas.
+*V. Coordinar y supervisar la quema de parcelas agrícolas.*
 
 ###### ARTÍCULO 30.
 
@@ -710,7 +722,7 @@ XIII. Las demás que les confiera esta ley y otros ordenamientos aplicables.
 
 *REFORMA VIGENTE.- Se reforma el primer párrafo del artículo 32 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto No. 1887, publicado en el Periódico Oficial “Tierra y Libertad” número 6309, de fecha 2024/05/15. Vigencia: 2024/05/16. Antes decía: Corresponden a los Ayuntamientos de la entidad, además de las atribuciones señaladas en el artículo 15 de la Ley General, las siguientes:*
 
-I. a la XIII. …
+*I. a la XIII. …*
 
 *REFORMA VIGENTE.- Reformada la fracción IX por artículo ÚNICO del Decreto No. 1678, publicado en el Periódico Oficial “Tierra y Libertad” No. 5237 de fecha 2014/11/19. Vigencia 2014/11/20. Antes decía: IX. Expedir las autorizaciones de licencias o permisos de uso del suelo, fusiones, divisiones, modificaciones, fraccionamiento de terrenos, régimen en condominio y conjuntos urbanos, de conformidad con las disposiciones contenidas en los Programas de Desarrollo Forestal, el Programa de Ordenamiento Ecológico Territorial, los Programas de Manejo de las Áreas Naturales Protegidas de Conservación y demás disposiciones normativas informando a la Secretaría de Obras Públicas y a la Comisión en su carácter de dependencias normativas;*
 
@@ -790,7 +802,7 @@ La autoridad municipal proporcionará a la Secretaría, en los términos que pre
 
 *REFORMA VIGENTE.- Reformados los párrafos segundo y tercero por artículo único del Decreto No. 1678, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5237, de fecha 2014/11/19. Vigencia 2014/11/20. Antes decían: La Comisión, en coordinación con el Consejo, integrará el Sistema con el carácter público y para su operación se deberá tomar en cuenta las normas, procedimientos y metodologías que se siguieron para la integración del Sistema Nacional de Información Forestal, a fin de hacerlo compatible con éste.*
 
-La autoridad municipal proporcionará a la Comisión, en los términos que prevea el Reglamento de esta Ley, la información que recabe en el cumplimiento de sus atribuciones, para que sea integrada al Sistema.
+*La autoridad municipal proporcionará a la Comisión, en los términos que prevea el Reglamento de esta Ley, la información que recabe en el cumplimiento de sus atribuciones, para que sea integrada al Sistema.*
 
 ###### ARTÍCULO 37.
 
@@ -1048,7 +1060,7 @@ El Consejo contará con diez días hábiles para emitir su opinión. Transcurrid
 
 *REFORMA VIGENTE.- Reformados los párrafo primero y segundo por artículo único del Decreto No. 1678, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5237, de fecha 2014/11/19. Vigencia 2014/11/20. Antes decían: El Estado de Morelos, a través de la Comisión y en su caso, de sus municipios, en el marco institucional previsto en el artículo 24 de la Ley General, podrá asumir las facultades relativas al aprovechamiento de los recursos forestales maderables.*
 
-La Comisión, en su caso, deberá solicitar al Consejo opiniones técnicas respecto de las solicitudes de autorización de aprovechamiento de recursos forestales maderables, previamente a que sean resueltas.
+*La Comisión, en su caso, deberá solicitar al Consejo opiniones técnicas respecto de las solicitudes de autorización de aprovechamiento de recursos forestales maderables, previamente a que sean resueltas.*
 
 ##### SECCIÓN 2 · PLANTACIONES COMERCIALES FORESTALES
 
@@ -1078,7 +1090,7 @@ Cuando se requiera programa de manejo simplificado y sea elaborado por un respon
 
 *REFORMA VIGENTE.- Reformados los párrafos primero y tercero por artículo único del Decreto No. 1678, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5237, de fecha 2014/11/19. Vigencia 2014/11/20. Antes decían: El Gobierno del Estado de Morelos, a través de la Comisión y en su caso, de los Gobiernos de los Municipios, en el marco institucional previsto en el artículo 24 de la Ley General, podrá asumir las facultades relativas al aprovechamiento de los recursos forestales no maderables.*
 
-Cuando en un mismo terreno se pretenda realizar aprovechamientos comerciales de recursos forestales maderables y no maderables, los interesados podrán optar por solicitar las autorizaciones correspondientes en forma conjunta o separada ante la Comisión. Los dos tipos de aprovechamiento deberán integrarse en forma compatible.
+*Cuando en un mismo terreno se pretenda realizar aprovechamientos comerciales de recursos forestales maderables y no maderables, los interesados podrán optar por solicitar las autorizaciones correspondientes en forma conjunta o separada ante la Comisión. Los dos tipos de aprovechamiento deberán integrarse en forma compatible.*
 
 ###### ARTÍCULO 54.
 
@@ -1146,7 +1158,7 @@ Los prestadores de servicios técnicos están obligados a rendir informe semestr
 
 *REFORMA VIGENTE.- Reformados los párrafos segundo y tercero por artículo único del Decreto No. 1678, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5237, de fecha 2014/11/19. Vigencia 2014/11/20. Antes decían: La Comisión, en coordinación con las autoridades competentes, promoverá la organización, planeación y mejoramiento de los servicios técnicos, mediante la promoción de unidades de manejo forestal, acordes a la regionalización forestal, para manejo integrado de recursos naturales en cuencas, subcuencas y micro cuencas hidrológico-forestales.*
 
-Los prestadores de servicios técnicos están obligados a rendir informe semestral a la Comisión sobre el inicio, avance o término de los programas de manejo y proyectos bajo su responsabilidad.
+*Los prestadores de servicios técnicos están obligados a rendir informe semestral a la Comisión sobre el inicio, avance o término de los programas de manejo y proyectos bajo su responsabilidad.*
 
 ###### ARTÍCULO 60.
 
@@ -1160,9 +1172,9 @@ La Secretaría desarrollará un programa dirigido a fomentar un sistema de capac
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 1678, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5237, de fecha 2014/11/19. Vigencia 2014/11/20. Antes decía: La Comisión en coordinación con la CONAFOR, promoverá el fortalecimiento de la capacidad de los prestadores de servicios técnicos forestales, con el fin de incrementar la calidad, diversificar la oferta y mejorar los servicios que prestan, buscando el cumplimiento oportuno y eficiente de los compromisos establecidos en los programas de manejo.*
 
-La Comisión, en coordinación con el Gobierno Federal, capacitará a los titulares de autorizaciones de aprovechamiento forestal, para que puedan realizar el seguimiento, evaluación y cumplimiento de lo establecido en los programas de manejo forestal, que se aplicarán con la asistencia de los prestadores de servicios técnicos forestales.
+*La Comisión, en coordinación con el Gobierno Federal, capacitará a los titulares de autorizaciones de aprovechamiento forestal, para que puedan realizar el seguimiento, evaluación y cumplimiento de lo establecido en los programas de manejo forestal, que se aplicarán con la asistencia de los prestadores de servicios técnicos forestales.*
 
-La Comisión desarrollará un programa dirigido a fomentar un sistema de capacitación, reconocimientos, estímulos y acreditación que permita identificar tanto a titulares de aprovechamiento como a prestadores de servicios técnicos forestales, que cumplan oportuna y eficientemente compromisos adquiridos en los programas de manejo y en las recomendaciones de las auditorías técnicas preventivas.
+*La Comisión desarrollará un programa dirigido a fomentar un sistema de capacitación, reconocimientos, estímulos y acreditación que permita identificar tanto a titulares de aprovechamiento como a prestadores de servicios técnicos forestales, que cumplan oportuna y eficientemente compromisos adquiridos en los programas de manejo y en las recomendaciones de las auditorías técnicas preventivas.*
 
 ##### SECCIÓN 2 · UNIDADES DE MANEJO FORESTAL
 
@@ -1352,7 +1364,7 @@ De igual forma, el interesado deberá dar aviso de la quema a los dueños de los
 
 *REFORMA VIGENTE.- Se reforma y se adicionan los párrafos segundo y tercero al artículo 77 por ARTÍCULO PRIMERO dispositivo del Decreto No. 1887, publicado en el Periódico Oficial “Tierra y Libertad” número 6309, de fecha 2024/05/15. Vigencia: 2024/05/16. Antes decía: Para realizar cualquier tipo de quema en terrenos forestales y preferentemente forestales, los interesados deberán dar aviso a la autoridad municipal para obtener el permiso correspondiente, quien deberá dar respuesta en un plazo no mayor de tres días hábiles, entendiéndose que si no da respuesta será en sentido negativo. La autoridad municipal deberá a su vez informar de la quema autorizada a la Secretaría para que lleve el registro correspondiente.*
 
-De igual forma el interesado deberá dar aviso de la quema a los dueños de los predios colindantes cuando menos con siete días de anticipación con el objeto de que adopten las precauciones necesarias y coadyuven en la aplicación y los trabajos de control de fuego.
+*De igual forma el interesado deberá dar aviso de la quema a los dueños de los predios colindantes cuando menos con siete días de anticipación con el objeto de que adopten las precauciones necesarias y coadyuven en la aplicación y los trabajos de control de fuego.*
 
 *REFORMA VIGENTE.- Reformado el párrafo primero por artículo único del Decreto No. 1678, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5237, de fecha 2014/11/19. Vigencia 2014/11/20. Antes decía: Para realizar cualquier tipo de quema en terrenos forestales y preferentemente forestales, los interesados deberán dar aviso a la autoridad municipal para obtener el permiso correspondiente, quien deberá dar respuesta en un plazo no mayor de tres días hábiles, entendiéndose que si no da respuesta será en sentido negativo. La autoridad municipal deberá a su vez informar de la quema autorizada a la Comisión para que lleve el registro correspondiente.*
 
@@ -1392,11 +1404,11 @@ IX. No se concederá autorización alguna a propietarios, poseedores o usufructu
 
 *REFORMA VIGENTE.- Se reforma el artículo 78, fracción VI, VII y se adicionan las fracciones VIII, IX y X al artículo 78 por ARTÍCULO PRIMERO dispositivo del Decreto No. 1887, publicado en el Periódico Oficial “Tierra y Libertad” número 6309, de fecha 2024/05/15. Vigencia: 2024/05/16. Antes decía: ARTÍCULO 78. En toda quema que se realice en terrenos forestales o preferentemente forestales se considerará lo siguiente:*
 
-I. a la V. …
+*I. a la V. …*
 
-VI. Sólo se autorizarán las quemas en terrenos que se encuentren a un kilómetro de distancia de las poblaciones urbanas o suburbanas, y
+*VI. Sólo se autorizarán las quemas en terrenos que se encuentren a un kilómetro de distancia de las poblaciones urbanas o suburbanas, y*
 
-VII. Las quemas autorizadas por los Ayuntamientos en terrenos colindantes con poblaciones urbanas o suburbanas, deberán ser programadas y supervisadas por el propio Ayuntamiento.
+*VII. Las quemas autorizadas por los Ayuntamientos en terrenos colindantes con poblaciones urbanas o suburbanas, deberán ser programadas y supervisadas por el propio Ayuntamiento.*
 
 ##### SECCIÓN 2 · PREVENCIÓN, COMBATE Y CONTROL DE INCENDIOS FORESTALES
 
@@ -1416,7 +1428,7 @@ En los trabajos de extinción de incendios forestales, el director técnico tend
 
 *REFORMA VIGENTE.- Reformados los párrafos primero y segundo por artículo único del Decreto No. 1678, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5237, de fecha 2014/11/19. Vigencia 2014/11/20. Antes decían: La Comisión, en coordinación con el Consejo, es la institución responsable de coordinar, supervisar y ejecutar acciones para la prevención, combate y control de los incendios forestales en el ámbito estatal; para ello solicitará la participación de dependencias federales, estatales y municipales, además de organizaciones no gubernamentales y sociedad en general.*
 
-La responsabilidad de estas acciones recaerá en un director técnico que será el Secretario Ejecutivo de la Comisión o, en su ausencia o suplencia, la persona que éste designe mediante acuerdo delegatorio, y que estará encargado de proponer y dirigir las operaciones de extinción. El nombramiento de director técnico que se proponga, deberá recaer preferentemente en un profesional que haya recibido formación acreditada específica sobre comportamiento del fuego forestal y técnicas adecuadas para su extinción.
+*La responsabilidad de estas acciones recaerá en un director técnico que será el Secretario Ejecutivo de la Comisión o, en su ausencia o suplencia, la persona que éste designe mediante acuerdo delegatorio, y que estará encargado de proponer y dirigir las operaciones de extinción. El nombramiento de director técnico que se proponga, deberá recaer preferentemente en un profesional que haya recibido formación acreditada específica sobre comportamiento del fuego forestal y técnicas adecuadas para su extinción.*
 
 ###### ARTÍCULO 80.
 
@@ -1536,7 +1548,7 @@ III. Una directriz de política agroforestal que contemple el uso agrario o gana
 
 *REFORMA VIGENTE.- Reformados el párrafo primero, y el párrafo segundo de la fracción II por artículo único del Decreto No. 1678, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5237, de fecha 2014/11/19. Vigencia 2014/11/20. Antes decían: En todas las áreas forestales afectadas por incendios y, en las que resulte arbolado muerto, éste podrá ser susceptible de extracción y comercialización, siempre que el peritaje técnico dictamine que no existió intencionalidad en el siniestro, para lo cual es obligatorio ante la Comisión la solicitud y el permiso de saneamiento, además de la obligatoriedad de restaurar y proteger el área siniestrada.*
 
-Con carácter singular, la Comisión podrá acordar excepciones a estas prohibiciones siempre que, con anterioridad al incendio forestal, el cambio de uso estuviera previsto en:
+*Con carácter singular, la Comisión podrá acordar excepciones a estas prohibiciones siempre que, con anterioridad al incendio forestal, el cambio de uso estuviera previsto en:*
 
 ###### ARTÍCULO 88.
 
@@ -1568,7 +1580,7 @@ Cuando los dueños o poseedores de los predios dañados demuestren su imposibili
 
 *REFORMA VIGENTE.- Se reforma el artículo 90 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto No. 1887, publicado en el Periódico Oficial “Tierra y Libertad” número 6309, de fecha 2024/05/15. Vigencia: 2024/05/16. Antes decía: Los propietarios, poseedores y usufructuarios de terrenos de uso forestal a quienes se les haya probado la culpabilidad en el origen de un incendio forestal, independientemente de las sanciones administrativas o de otra índole que procedan, están obligados a llevar a cabo la restauración de la superficie afectada en el plazo máximo de dos años, debiendo ser restaurada la cubierta vegetal afectada mediante reforestación artificial cuando la regeneración natural no sea posible, poniendo especial atención a la prevención, control y combate de plagas y enfermedades.*
 
-Cuando los dueños o poseedores de los predios dañados demuestren su imposibilidad inmediata para cumplirlo directamente, podrán solicitar fundadamente a las autoridades municipales, estatales o federales, el apoyo para realizar dichos trabajos, con la obligación de resarcir la erogación correspondiente.
+*Cuando los dueños o poseedores de los predios dañados demuestren su imposibilidad inmediata para cumplirlo directamente, podrán solicitar fundadamente a las autoridades municipales, estatales o federales, el apoyo para realizar dichos trabajos, con la obligación de resarcir la erogación correspondiente.*
 
 ###### ARTÍCULO 91.
 
@@ -1624,19 +1636,19 @@ Para atender las emergencias provocadas por la alta incidencia de incendios fore
 
 *REFORMA VIGENTE.- Se reforman las fracciones IV, V y se adiciona la fracción VI al artículo 93 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto No. 1887, publicado en el Periódico Oficial “Tierra y Libertad” número 6309, de fecha 2024/05/15. Vigencia: 2024/05/16. Antes decía: ARTÍCULO 93. …*
 
-I. a la III. …
+*I. a la III. …*
 
-IV. Los representantes que designen las Secretarías de Gobierno, de Salud, de Hacienda y de Obras Públicas, y
+*IV. Los representantes que designen las Secretarías de Gobierno, de Salud, de Hacienda y de Obras Públicas, y*
 
-V. Las demás dependencias del orden estatal, federal y municipal que convoque el presidente.
+*V. Las demás dependencias del orden estatal, federal y municipal que convoque el presidente.*
 
-…
+*…*
 
 *REFORMA VIGENTE.- Reformadas las fracciones I, II y III por artículo único del Decreto No. 1678, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5237, de fecha 2014/11/19. Vigencia 2014/11/20. Antes decían: I. El titular de la Comisión en su calidad de Presidente;*
 
-II. El titular de la Subsecretaría Ejecutiva de Ecología y Medio Ambiente de la Comisión, en su calidad de suplente del Presidente;
+*II. El titular de la Subsecretaría Ejecutiva de Ecología y Medio Ambiente de la Comisión, en su calidad de suplente del Presidente;*
 
-III. El titular de la Dirección de Planeación y Protección Ambiental de la Comisión fungirá como Secretario Técnico;
+*III. El titular de la Dirección de Planeación y Protección Ambiental de la Comisión fungirá como Secretario Técnico;*
 
 *REFORMA VIGENTE.- Reformada la fracción IV por artículo noveno del Decreto No. 1310, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5172, de fecha 2014/03/26. Vigencia 2014/03/27. Antes decía: IV. Los representantes que designen las Secretarios de Gobierno, Seguridad Pública Salud, Planeación y Finanzas, Desarrollo Urbano y Obras Públicas, y*
 
@@ -1714,7 +1726,7 @@ Las acciones de reforestación que se lleven a cabo en los terrenos forestales s
 
 *REFORMA VIGENTE.- Reformados los párrafos primero y segundo por artículo único del Decreto No. 1678, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5237, de fecha 2014/11/19. Vigencia 2014/11/20. Antes decían: En los programas de reforestación que promueva y apoye la Comisión y otras dependencias, se dará énfasis a la producción de plantas de calidad de especies adecuadas al terreno a reforestar, de acuerdo con sus objetivos y al establecimiento de un sistema de incentivos para su plantación y mantenimiento durante los primeros años, sobre bases de evaluación de resultados.*
 
-La Comisión impulsará un programa de producción de plantas y reforestación para la recuperación de terrenos degradados, en observancia a lo dispuesto en las Normas Oficiales Mexicanas.
+*La Comisión impulsará un programa de producción de plantas y reforestación para la recuperación de terrenos degradados, en observancia a lo dispuesto en las Normas Oficiales Mexicanas.*
 
 ###### ARTÍCULO 102.
 
@@ -1740,7 +1752,7 @@ La Secretaría y los municipios, en los términos de los acuerdos y convenios qu
 
 *REFORMA VIGENTE.- Reformados los párrafos primero y segundo por artículo único del Decreto No. 1678, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5237, de fecha 2014/11/19. Vigencia 2014/11/20. Antes decían: La Comisión, con base en los estudios técnicos que se elaboren para justificar la medida, previa opinión técnica del Consejo y respetando la garantía de audiencia de ejidatarios, comuneros, propietarios, poseedores o usufructuarios y titulares de autorizaciones de aprovechamiento de recursos forestales maderables y forestación de los terrenos afectados, podrá proponer como medida de excepción vedas forestales, cuando éstas:*
 
-La Comisión y los municipios, en los términos de los acuerdos y convenios que celebren, prestarán su colaboración para que se cumpla con lo que señalen las vedas forestales.
+*La Comisión y los municipios, en los términos de los acuerdos y convenios que celebren, prestarán su colaboración para que se cumpla con lo que señalen las vedas forestales.*
 
 #### CAPÍTULO VI · Pastoreo en los Terrenos Forestales
 
@@ -1790,7 +1802,7 @@ La Secretaría proveerá lo necesario para evaluar y monitorear los bienes y ser
 
 *REFORMA VIGENTE.- Reformados los párrafos primero y tercero por artículo único del Decreto No. 1678, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5237, de fecha 2014/11/19. Vigencia 2014/11/20. Antes decían: La Comisión promoverá el desarrollo de servicios ambientales, priorizando lo siguiente:*
 
-La Comisión proveerá lo necesario para evaluar y monitorear los bienes y servicios ambientales, así como la capacitación y asesoría técnica a dueños y poseedores de bosques.
+*La Comisión proveerá lo necesario para evaluar y monitorear los bienes y servicios ambientales, así como la capacitación y asesoría técnica a dueños y poseedores de bosques.*
 
 ###### ARTÍCULO 107.
 
@@ -1880,9 +1892,9 @@ Para las acciones de inspección y vigilancia coordinadas, cada dependencia prov
 
 *REFORMA VIGENTE.- Reformados los párrafos primero, segundo y tercero por artículo único del Decreto No. 1678, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5237, de fecha 2014/11/19. Vigencia 2014/11/20. Antes decían: El Ejecutivo del Estado a través de la Comisión y los gobiernos municipales, en el ámbito de su competencia y en el marco de los convenios de coordinación, son los responsables de la inspección y vigilancia forestales y ejecutoras de los actos de autoridad en esta materia.*
 
-Con el objeto de proteger los recursos forestales en la Entidad, la Comisión, y los municipios en su caso, coordinarán la participación de las instancias públicas, privadas y sociales para la coadyuvancia en las acciones de inspección y vigilancia.
+*Con el objeto de proteger los recursos forestales en la Entidad, la Comisión, y los municipios en su caso, coordinarán la participación de las instancias públicas, privadas y sociales para la coadyuvancia en las acciones de inspección y vigilancia.*
 
-La Comisión establecerá los mecanismos y estructuras de vigilancias necesarias, mismas que estarán a cargo del personal que ésta designe.
+*La Comisión establecerá los mecanismos y estructuras de vigilancias necesarias, mismas que estarán a cargo del personal que ésta designe.*
 
 ###### ARTÍCULO 115.
 
@@ -1926,9 +1938,9 @@ La Secretaría llevará a cabo la organización y capacitación de los titulares
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 1678, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5237, de fecha 2014/11/19. Vigencia 2014/11/20. Antes decía: La Comisión supervisará y evaluará las Unidades de Manejo Forestal y los servicios técnicos forestales en coordinación con las instancias competentes, a través de inspecciones a los predios autorizados, con el objeto de llevar el seguimiento de la calidad de su prestación, de conformidad con las Normas Oficiales Mexicanas y las condicionantes establecidas en las autorizaciones de aprovechamiento de recursos forestales, emitidos por la autoridad competente y las establecidas en el programa de manejo.*
 
-La Comisión, en coordinación con el Consejo, el Comité de Inspección y Vigilancia y las autoridades federales, estatales y municipales, establecerá las estrategias de vigilancia forestal en la Entidad.
+*La Comisión, en coordinación con el Consejo, el Comité de Inspección y Vigilancia y las autoridades federales, estatales y municipales, establecerá las estrategias de vigilancia forestal en la Entidad.*
 
-La Comisión llevará a cabo la organización y capacitación de los titulares, dueños y poseedores legales de terrenos forestales, para coadyuvar en la vigilancia y evaluación de sus recursos.
+*La Comisión llevará a cabo la organización y capacitación de los titulares, dueños y poseedores legales de terrenos forestales, para coadyuvar en la vigilancia y evaluación de sus recursos.*
 
 ##### SECCIÓN ÚNICA · COMITÉ DE INSPECCIÓN Y VIGILANCIA FORESTAL
 
@@ -1960,7 +1972,7 @@ V. Las demás dependencias del orden estatal, federal y municipal que convoque e
 
 *REFORMA VIGENTE.- Reformadas las fracciones I y II por artículo único del Decreto No. 1678, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5237, de fecha 2014/11/19. Vigencia 2014/11/20. Antes decían: I. El titular de la Comisión en su calidad de Presidente;*
 
-II. El titular de la Subsecretaría Ejecutiva de Ecología y Medio Ambiente la Comisión en su calidad de Suplente del Presidente;
+*II. El titular de la Subsecretaría Ejecutiva de Ecología y Medio Ambiente la Comisión en su calidad de Suplente del Presidente;*
 
 *REFORMA VIGENTE.- Reformada la fracción IV por artículo noveno del Decreto No. 1310, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5172, de fecha 2014/03/26. Vigencia 2014/03/27. Antes decía: IV. Los representantes que designen las Secretarios de Gobierno, Seguridad Pública y el Procurador General de Justicia del Estado, y*
 
@@ -1982,7 +1994,7 @@ El Comité para la Prevención, Control y Combate de Incendios, evaluará los pr
 
 *REFORMA VIGENTE.- Reformados los párrafos primero y segundo por artículo único del Decreto No. 1678, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5237, de fecha 2014/11/19. Vigencia 2014/11/20. Antes decían: La Comisión a través del Registro, implementará el sistema estatal de prioridades de protección de áreas sujetas a conservación, en donde se inscribirán dueños y poseedores, que por voluntad propia destinen un predio forestal para su protección, y por tanto están obligados a cumplir con las normas respectivas, asumiendo la responsabilidad de la protección del predio, quienes tendrán derecho a los incentivos económicos y fiscales que se establezcan.*
 
-La Comisión, a propuesta del Consejo, promoverá y coordinará, en los tres órdenes de gobierno, el otorgamiento de apoyos institucionales a los dueños o poseedores de los predios inscritos en el sistema estatal de prioridades de protección.
+*La Comisión, a propuesta del Consejo, promoverá y coordinará, en los tres órdenes de gobierno, el otorgamiento de apoyos institucionales a los dueños o poseedores de los predios inscritos en el sistema estatal de prioridades de protección.*
 
 ### TÍTULO SEXTO · FOMENTO AL DESARROLLO FORESTAL
 
@@ -2066,7 +2078,7 @@ Los ejidatarios, comuneros, comunidades indígenas y demás propietarios, poseed
 
 *REFORMA VIGENTE.- Reformados los párrafos primero y tercero por artículo único del Decreto No. 1678, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5237, de fecha 2014/11/19. Vigencia 2014/11/20. Antes decían: La Comisión promoverá e impulsará la empresa social forestal en los ejidos o comunidades con áreas forestales y bajo programa de manejo forestal, atendiendo a lo señalado por la Ley Agraria.*
 
-Los ejidatarios, comuneros, comunidades indígenas y demás propietarios, poseedores de terrenos forestales o preferentemente forestales que por la carencia de recursos económicos no estén en posibilidades de cubrir los costos de elaboración del programa de manejo forestal, podrán recurrir a la Comisión, en los términos del reglamento de esta Ley, para que les proporcione asesoría técnica y/o apoyo financiero para la elaboración de éste, lo cual se hará en la medida de las posibilidades presupuestales de la Comisión, previa comprobación de la carencia de dichos recursos.
+*Los ejidatarios, comuneros, comunidades indígenas y demás propietarios, poseedores de terrenos forestales o preferentemente forestales que por la carencia de recursos económicos no estén en posibilidades de cubrir los costos de elaboración del programa de manejo forestal, podrán recurrir a la Comisión, en los términos del reglamento de esta Ley, para que les proporcione asesoría técnica y/o apoyo financiero para la elaboración de éste, lo cual se hará en la medida de las posibilidades presupuestales de la Comisión, previa comprobación de la carencia de dichos recursos.*
 
 *REFORMA VIGENTE.- Reformado el párrafo segundo por artículo noveno del Decreto No. 1310, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5172, de fecha 2014/03/26. Vigencia 2014/03/27. Antes decía: La Secretaría de Planeación y Finanzas otorgará incentivos económicos-fiscales de acuerdo a las leyes correspondientes, a las personas jurídicas que bajo este esquema impulsen el sector forestal del Estado.*
 
@@ -2122,7 +2134,7 @@ VI. En coordinación con la Secretaría de Economía, con el propósito de coady
 
 *REFORMA VIGENTE.- Reformados el párrafo primero y la fracción VI por artículo único del Decreto No. 1678, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5237, de fecha 2014/11/19. Vigencia 2014/11/20. Antes decían: En materia de desarrollo industrial forestal la Comisión:*
 
-VI. En coordinación con la Secretaría de Desarrollo Económico, con el propósito de coadyuvar en el desarrollo industrial del Estado, promoverá programas de apoyo a los dueños de los terrenos forestales y del sector privado, tendientes a la modernización industrial y a la constitución de asociaciones en participación entre ambos, así como para el otorgamiento de incentivos de carácter económico y fiscal, en coordinación con las dependencias y entidades federales y estatales con ingerencia en la materia.
+*VI. En coordinación con la Secretaría de Desarrollo Económico, con el propósito de coadyuvar en el desarrollo industrial del Estado, promoverá programas de apoyo a los dueños de los terrenos forestales y del sector privado, tendientes a la modernización industrial y a la constitución de asociaciones en participación entre ambos, así como para el otorgamiento de incentivos de carácter económico y fiscal, en coordinación con las dependencias y entidades federales y estatales con ingerencia en la materia.*
 
 ##### SECCIÓN 5 · FONDO FORESTAL ESTATAL
 
@@ -2256,7 +2268,7 @@ La existencia del Fondo no limita la creación de diversos fondos privados o soc
 
 *REFORMA VIGENTE.- Reformadas las fracciones IV y XII por artículo único del Decreto No. 1678, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5237, de fecha 2014/11/19. Vigencia 2014/11/20. Antes decían: IV. Realizar los estudios técnicos o científicos, con apoyo en las unidades administrativas de la Comisión o de otras instituciones públicas o privadas para determinar los sujetos que ofertan y reciben los servicios ambientales;*
 
-XII. Emitir el dictamen correspondiente al Consejo Forestal y a la Comisión, en un término no mayor a treinta días; señalando, en su caso, las causas por las cuales no fue aceptado el proyecto;
+*XII. Emitir el dictamen correspondiente al Consejo Forestal y a la Comisión, en un término no mayor a treinta días; señalando, en su caso, las causas por las cuales no fue aceptado el proyecto;*
 
 #### CAPÍTULO II · INFRAESTRUCTURA PARA EL DESARROLLO FORESTAL ESTATAL
 
@@ -2464,13 +2476,13 @@ Proporcionar información falsa por parte de los prestadores de servicios técni
 
 *REFORMA VIGENTE.- Reformados los numerales 2, 6, 7, 11 y 12 por artículo único del Decreto No. 1678, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5237, de fecha 2014/11/19. Vigencia 2014/11/20. Antes decían: 2. Cambiar el medio de transporte al movilizar materias primas forestales, sin autorización de la Comisión;*
 
-6\. Obstaculizar al personal autorizado de la Comisión en la realización de las funciones de inspección y vigilancia forestal, así como en las visitas y operativos de inspección forestales, que le confiere la presente Ley y su Reglamento;
+*6\. Obstaculizar al personal autorizado de la Comisión en la realización de las funciones de inspección y vigilancia forestal, así como en las visitas y operativos de inspección forestales, que le confiere la presente Ley y su Reglamento;*
 
-7\. Desatender emergencias y/o contingencias ambientales, tales como incendios, plagas y enfermedades forestales, en desacato de mandamiento legítimo de la Comisión, conforme a las atribuciones que le otorga este Ordenamiento legal;
+*7\. Desatender emergencias y/o contingencias ambientales, tales como incendios, plagas y enfermedades forestales, en desacato de mandamiento legítimo de la Comisión, conforme a las atribuciones que le otorga este Ordenamiento legal;*
 
-11\. Cambiar de domicilio o de giro los centros de almacenamiento, transformación o depósitos de productos forestales, modificar o adicionar maquinaria, modificar o cambiar las fuentes de abastecimiento, sin autorización de la Comisión;
+*11\. Cambiar de domicilio o de giro los centros de almacenamiento, transformación o depósitos de productos forestales, modificar o adicionar maquinaria, modificar o cambiar las fuentes de abastecimiento, sin autorización de la Comisión;*
 
-12\. Carecer los centros de almacenamiento o transformación de materias primas forestales del libro de registro de entradas y salidas debidamente validado por la Comisión, con sus respectivas revalidaciones en tiempo y forma, de acuerdo al Reglamento de la presente Ley, así como de las anotaciones de entrada de materia prima y salida de productos forestales;
+*12\. Carecer los centros de almacenamiento o transformación de materias primas forestales del libro de registro de entradas y salidas debidamente validado por la Comisión, con sus respectivas revalidaciones en tiempo y forma, de acuerdo al Reglamento de la presente Ley, así como de las anotaciones de entrada de materia prima y salida de productos forestales;*
 
 #### CAPÍTULO II · SANCIONES
 
@@ -2498,27 +2510,27 @@ Podrá imponerse una o más de las sanciones previstas en el presente artículo.
 
 *REFORMA VIGENTE.- Se reforma la fracción I; sus apartados a, b, c, II, III y IV del artículo 145 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto No. 1887, publicado en el Periódico Oficial “Tierra y Libertad” número 6309, de fecha 2024/05/15. Vigencia: 2024/05/16. Antes decía: ARTÍCULO 145. …*
 
-I. Multa que se determinará en los casos y montos siguientes:
+*I. Multa que se determinará en los casos y montos siguientes:*
 
-a. Con el equivalente de 100 a 3,000 veces el valor diario de la Unidad de Medida y Actualización, al momento de imponer la sanción, a quienes incurran en los supuestos previstos en las fracciones: I, X, XI, XII, XIV, XV, XVIII y XXI;
+*a. Con el equivalente de 100 a 3,000 veces el valor diario de la Unidad de Medida y Actualización, al momento de imponer la sanción, a quienes incurran en los supuestos previstos en las fracciones: I, X, XI, XII, XIV, XV, XVIII y XXI;*
 
-b. Con el equivalente de 250 a 20,000 veces el valor diario de la Unidad de Medida y Actualización, al momento de imponer la sanción, a quienes incurran en los supuestos previstos en las fracciones: II; III, IV, V, VI, XIII, XVII y XIX;
+*b. Con el equivalente de 250 a 20,000 veces el valor diario de la Unidad de Medida y Actualización, al momento de imponer la sanción, a quienes incurran en los supuestos previstos en las fracciones: II; III, IV, V, VI, XIII, XVII y XIX;*
 
-c. Con el equivalente de 500 a 40,000 veces el valor diario de la Unidad de Medida y Actualización, al momento de imponer la sanción, a quienes incurran en los supuestos previstos en las fracciones: VII; VIII; IX, XVI y XX;
+*c. Con el equivalente de 500 a 40,000 veces el valor diario de la Unidad de Medida y Actualización, al momento de imponer la sanción, a quienes incurran en los supuestos previstos en las fracciones: VII; VIII; IX, XVI y XX;*
 
-II. Clausura temporal o definitiva, parcial o total de los establecimientos, a las personas físicas o morales que incurran en los supuestos previstos en las fracciones III, IV, VI, X, XI, XII, XIII, XIX y XX;
+*II. Clausura temporal o definitiva, parcial o total de los establecimientos, a las personas físicas o morales que incurran en los supuestos previstos en las fracciones III, IV, VI, X, XI, XII, XIII, XIX y XX;*
 
-III. Cancelación temporal o definitiva, parcial o total de las autorizaciones de aprovechamiento o uso; de la inscripción registral o de las actividades de que se trate, a las personas físicas o morales señaladas en la fracción anterior, y
+*III. Cancelación temporal o definitiva, parcial o total de las autorizaciones de aprovechamiento o uso; de la inscripción registral o de las actividades de que se trate, a las personas físicas o morales señaladas en la fracción anterior, y*
 
-IV. Además de las sanciones que se establecen en las fracciones anteriores, se harán acreedores, en su caso, al decomiso de las materias primas obtenidas; de los instrumentos, maquinaria, equipos y herramientas o medios de transporte utilizados, las personas físicas o morales que incurran en cualquiera de los supuestos previstos por el artículo 144 de esta Ley.
+*IV. Además de las sanciones que se establecen en las fracciones anteriores, se harán acreedores, en su caso, al decomiso de las materias primas obtenidas; de los instrumentos, maquinaria, equipos y herramientas o medios de transporte utilizados, las personas físicas o morales que incurran en cualquiera de los supuestos previstos por el artículo 144 de esta Ley.*
 
-…
+*…*
 
 *REFORMA VIGENTE.- Reformada la fracción I apartados a), b) y c), por artículo único del Decreto No. 1472, publicado en el Periódico Oficial “Tierra y Libertad” No. 5478 de fecha 2017/03/01. Vigencia 2017/03/02. Antes decía: a) Con el equivalente de 100 a 3,000 días de salario mínimo general vigente en el Estado, al momento de imponer la sanción, a quienes incurran en los supuestos previstos en las fracciones: I, X, XI, XII, XIV, XV, XVIII y XXI;*
 
-b) Con el equivalente de 250 a 20,000 días de salario mínimo general vigente en el Estado, al momento de imponer la sanción, a quienes incurran en los supuestos previstos en las fracciones: II; III, IV, V, VI, XIII, XVII y XIX;
+*b) Con el equivalente de 250 a 20,000 días de salario mínimo general vigente en el Estado, al momento de imponer la sanción, a quienes incurran en los supuestos previstos en las fracciones: II; III, IV, V, VI, XIII, XVII y XIX;*
 
-c) Con el equivalente de 500 a 40,000 días de salario mínimo general vigente en el Estado, al momento de imponer la sanción, a quienes incurran en los supuestos previstos en las fracciones: VII; VIII; IX, XVI y XX;
+*c) Con el equivalente de 500 a 40,000 días de salario mínimo general vigente en el Estado, al momento de imponer la sanción, a quienes incurran en los supuestos previstos en las fracciones: VII; VIII; IX, XVI y XX;*
 
 ###### ARTÍCULO 146.
 
@@ -2546,7 +2558,7 @@ Las sanciones pecuniarias deberán aportarse al Fondo para el Desarrollo Foresta
 
 *REFORMA VIGENTE.- Reformados los párrafos sexto y séptimo por artículo único del Decreto No. 1678, publicado en el Periódico Oficial “Tierra y Libertad”, No. 523,7 de fecha 2014/11/19. Vigencia 2014/11/20. Antes decían: La Comisión o al autoridad municipal competente, fundamentando y motivando plenamente su decisión, podrán otorgar al infractor, cuando no se haya incurrido en delitos, la opción de pagar la multa o realizar trabajos o inversiones equivalentes en materia de conservación, protección o restauración de los recursos forestales, siempre y cuando se garanticen las obligaciones del infractor, que no sea reincidente y no se trate de irregularidades que impliquen la existencia de riesgo inminente de daño o deterioro grave de los ecosistemas forestales.*
 
-En el caso de las sanciones impuestas por infracciones a esta Ley en materia forestal, la Comisión inscribirá de oficio la resolución correspondiente en el Padrón Forestal del Estado.
+*En el caso de las sanciones impuestas por infracciones a esta Ley en materia forestal, la Comisión inscribirá de oficio la resolución correspondiente en el Padrón Forestal del Estado.*
 
 ###### ARTÍCULO 147.
 
@@ -2594,7 +2606,7 @@ La Secretaría podrá dar destino final a los productos maderables o no maderabl
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 1678, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5237, de fecha 2014/11/19. Vigencia 2014/11/20. Antes decía: Cuando la Comisión imponga las medidas de seguridad previstas en esta Ley, se indicarán, en su caso, las acciones que se deberán llevar a cabo para subsanar las irregularidades que las motivaron, así como los plazos para revisarlas, a fin de que una vez satisfechas éstas, se ordene el retiro de las mismas.*
 
-La Comisión podrá dar destino final a los productos maderables o no maderables asegurados de manera precautoria y los recursos económicos obtenidos se depositarán hasta que se resuelva el procedimiento legal y, una vez emitido el fallo y la resolución cause estado, estos recursos se entregarán a quien beneficie el sentido de la resolución. El Reglamento determinará los mecanismos para implementar esta disposición.
+*La Comisión podrá dar destino final a los productos maderables o no maderables asegurados de manera precautoria y los recursos económicos obtenidos se depositarán hasta que se resuelva el procedimiento legal y, una vez emitido el fallo y la resolución cause estado, estos recursos se entregarán a quien beneficie el sentido de la resolución. El Reglamento determinará los mecanismos para implementar esta disposición.*
 
 #### CAPÍTULO IV · INCONFORMIDADES
 
@@ -2712,6 +2724,6 @@ POEM. No. 6309, de fecha 2024/05/15
 
 PRIMERA. Remítase el presente Decreto al Titular del Poder Ejecutivo para su publicación en el Periódico Oficial “Tierra y Libertad”, órgano de difusión del Gobierno del Estado de Morelos.
 
-SEGUNDA. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “Tierra y Libertad”, órgano de difusión del Gobierno del Estado de Morelos.
+SEGUNDA. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “Tierra y Libertad”, órgano de difusión del Gobierno del Estado de Morelos.
 
 TERCERA. El Poder Ejecutivo del Estado, los Ayuntamientos y demás instancias competentes, deberán expedir, reformar o actualizar los reglamentos correspondientes en un plazo de 90 días hábiles a partir de la entrada en vigor del presente Decreto.

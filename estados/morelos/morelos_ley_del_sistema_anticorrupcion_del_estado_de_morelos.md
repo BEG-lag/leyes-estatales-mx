@@ -135,7 +135,7 @@ VII. Conocer el resultado de las evaluaciones que realice la Secretaría Ejecuti
 
 VIII. Requerir información a los Entes públicos respecto del cumplimiento de la política estatal en materia de prevención y combate a la corrupción y las demás políticas integrales implementadas; así como recabar datos, observaciones y propuestas requeridas para su evaluación, revisión o modificación de conformidad con los indicadores generados para tales efectos;
 
-IX. Establecer un Sistema de Información que integre y conecte los diversos sistemas electrónicos que posean datos e información necesaria para que el Comité́ Coordinador pueda establecer políticas integrales, metodologías de medición y aprobar los indicadores necesarios para que se puedan evaluar las mismas; sin detrimento de los lineamientos que para estos efectos emita el Comité Coordinador del Sistema Nacional Anticorrupción;
+IX. Establecer un Sistema de Información que integre y conecte los diversos sistemas electrónicos que posean datos e información necesaria para que el Comité Coordinador pueda establecer políticas integrales, metodologías de medición y aprobar los indicadores necesarios para que se puedan evaluar las mismas; sin detrimento de los lineamientos que para estos efectos emita el Comité Coordinador del Sistema Nacional Anticorrupción;
 
 X. Celebrar convenios de coordinación, colaboración y concertación necesarios para el cumplimiento de los fines del Sistema Estatal;
 
@@ -481,11 +481,11 @@ X. No ser Consejero Jurídico, secretario ni subsecretario de despacho en la Adm
 
 *REFORMA VIGENTE.- Se reforma la fracción IV por ARTÍCULO ÚNICO del Decreto No. 938, publicado en el Periódico Oficial “Tierra y Libertad”, número 6499 Extraordinaria, de fecha 2025/10/11. Vigencia: 2025/12/12. Antes decía: Artículo 36. …*
 
-I. a la III. …
+*I. a la III. …*
 
-IV. Poseer al día de la designación, con antigüedad mínima de diez años, título y cédula profesional de nivel licenciatura y contar con los conocimientos y experiencia relacionadas con la materia de esta Ley que le permitan el desempeño de sus funciones;
+*IV. Poseer al día de la designación, con antigüedad mínima de diez años, título y cédula profesional de nivel licenciatura y contar con los conocimientos y experiencia relacionadas con la materia de esta Ley que le permitan el desempeño de sus funciones;*
 
-V. a la X. …
+*V. a la X. …*
 
 ###### Artículo 37.
 

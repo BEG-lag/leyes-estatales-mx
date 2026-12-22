@@ -199,7 +199,7 @@ VII.- Aprobar el proyecto de necesidades prioritarias para el plantel, como mejo
 
 *REFORMA VIGENTE.- Reformadas las fracciones V y VI por artículo PRIMERO, y adicionada la fracción VII por artículo SEGUNDO del Decreto No. 2016, publicado en el Periódico Oficial “Tierra y Libertad” No. 5264 de fecha 2015/02/18. Vigencia 2015/02/19. Antes decían: V.- Adoptar las disposiciones convenientes para la buena marcha de la cooperativa y sus fines; y*
 
-VI.- Designar a los responsables de operar la cooperativa escolar de acuerdo a lo establecido por la fracción IV del artículo 13 de la presente Ley.
+*VI.- Designar a los responsables de operar la cooperativa escolar de acuerdo a lo establecido por la fracción IV del artículo 13 de la presente Ley.*
 
 ###### Artículo 16.
 
@@ -253,7 +253,7 @@ VIII.- Presentar y entregar al finalizar el ejercicio social correspondiente, el
 
 *REFORMA VIGENTE.- Reformadas las fracciones VI y VII por artículo PRIMERO, y adicionada la fracción VIII por artículo SEGUNDO del Decreto No. 2016, publicado en el Periódico Oficial “Tierra y Libertad” No. 5264 de fecha 2015/02/18. Vigencia 2015/02/19. Antes decían: VI.- Revisar la venta de los productos adquiridos, producidos y alimentos y bebidas que se expendan en la cooperativa de conformidad con la presente Ley; y*
 
-VII.- Presentar a la Asamblea General un informe de todas las actividades de la cooperativa al finalizar el ejercicio social correspondiente.
+*VII.- Presentar a la Asamblea General un informe de todas las actividades de la cooperativa al finalizar el ejercicio social correspondiente.*
 
 ###### Artículo 20.
 
@@ -279,15 +279,15 @@ Los cargos de Presidente y Secretario deberán recaer en un docente y un padre d
 
 *REFORMA VIGENTE.- Reformado por artículo PRIMERO del Decreto No. 2016, publicado en el Periódico Oficial “Tierra y Libertad” No. 5264 de fecha 2015/02/18. Vigencia 2015/02/19. Antes decía: El Comité de Vigilancia se integrará por:*
 
-I.- Un Presidente;
+*I.- Un Presidente;*
 
-II.- Un Secretario;
+*II.- Un Secretario;*
 
-III.- Tres Vocales; y
+*III.- Tres Vocales; y*
 
-IV.- Un miembro del Comité de Padres de Familia.
+*IV.- Un miembro del Comité de Padres de Familia.*
 
-Todos los miembros del Comité de Vigilancia serán electos por la Asamblea General y por lo menos deberán incluir a dos alumnos, un docente o un empleado. Y durarán en su encargo el tiempo que duré el ejercicio social asentado en el acta constitutiva de creación.
+*Todos los miembros del Comité de Vigilancia serán electos por la Asamblea General y por lo menos deberán incluir a dos alumnos, un docente o un empleado. Y durarán en su encargo el tiempo que duré el ejercicio social asentado en el acta constitutiva de creación.*
 
 ###### Artículo 22.
 

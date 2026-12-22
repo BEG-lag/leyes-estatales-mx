@@ -40,9 +40,9 @@ VII. Establecer las bases generales para fomentar el uso racional del agua y pro
 
 *REFORMA VIGENTE.- Reformadas la fracción VI por ARTÍCULO PRIMERO y se adiciona la fracción VII, por el ARTÍCULO SEGUNDO del Decreto No. 709, publicado en el Periódico Oficial “Tierra y Libertad” No. 6170 de fecha 2023/02/15. Vigencia 2023/02/16, Antes decía: VI.- El servicio al público de conducción, suministro, distribución o transporte de agua potable o residual que en su caso presten los particulares por concesión.*
 
-La conservación incluye todo lo relativo a la infiltración, retención y control del agua.
+*La conservación incluye todo lo relativo a la infiltración, retención y control del agua.*
 
-En el saneamiento queda incluido el alcantarillado.
+*En el saneamiento queda incluido el alcantarillado.*
 
 *REFORMA SIN VIGENCIA.- Reformada la fracción IV por artículo único del Decreto No. 2587,*
 
@@ -284,9 +284,9 @@ XII.- Las demás que determine la ley y demás disposiciones en la materia. NOTA
 
 *REFORMA VIGENTE.- Reformadas las fracciones V y VI, por ARTÍCULO PRIMERO y se adicionan las fracciones VII a la XII, por el ARTÍCULO SEGUNDO del Decreto No. 709, publicado en el Periódico Oficial “Tierra y Libertad” No. 6170 de fecha 2023/02/15. Vigencia 2023/02/16, Antes decía: V.- Vigilar y promover la aplicación de las disposiciones y normas sobre equilibrio ecológico y protección al ambiente en materia de prevención y control de la contaminación del agua y de los ecosistemas acuáticos; así como la potabilización del agua principalmente para uso doméstico; e*
 
-VI.- Intervenir en la aplicación de la Ley General del Equilibrio Ecológico y la Protección al Ambiente, en los términos que ésta dispone.
+*VI.- Intervenir en la aplicación de la Ley General del Equilibrio Ecológico y la Protección al Ambiente, en los términos que ésta dispone.*
 
-Los usuarios de los servicios de agua potable y saneamiento a que se refiere la presente Ley, deberán tener el permiso a que se refiere la fracción I, para poder efectuar la descarga de aguas residuales provenientes de actividades productivas, a los sistemas de drenaje o alcantarillado, se exceptúa del permiso al uso doméstico.
+*Los usuarios de los servicios de agua potable y saneamiento a que se refiere la presente Ley, deberán tener el permiso a que se refiere la fracción I, para poder efectuar la descarga de aguas residuales provenientes de actividades productivas, a los sistemas de drenaje o alcantarillado, se exceptúa del permiso al uso doméstico.*
 
 *REFORMA SIN VIGENCIA.- Reformado el párrafo primero por artículo único del Decreto No. 2587,*
 
@@ -444,21 +444,21 @@ Por cada representación de persona propietaria se nombrará a la respectiva per
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por artículo ÚNICO del Decreto No. 619, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/25. Antes decía: ARTÍCULO \*20.- La Junta de Gobierno se integra con:*
+*REFORMA VIGENTE.- Reformado por artículo ÚNICO del Decreto No. 619, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/25. Antes decía: ARTÍCULO 20.- La Junta de Gobierno se integra con:*
 
-I.- El Presidente Municipal, quien lo presidirá;
+*I.- El Presidente Municipal, quien lo presidirá;*
 
-II.- El Síndico y los Regidores que tengan en su encargo la representación de las comisiones de Servicios Públicos Municipales, el Regidor de Protección Ambiental, el Regidor de Bienestar Social, y el Regidor de Hacienda;
+*II.- El Síndico y los Regidores que tengan en su encargo la representación de las comisiones de Servicios Públicos Municipales, el Regidor de Protección Ambiental, el Regidor de Bienestar Social, y el Regidor de Hacienda;*
 
-III.- Un Representante de la Entidad Superior de Auditoria y Fiscalización del Estado de Morelos;
+*III.- Un Representante de la Entidad Superior de Auditoria y Fiscalización del Estado de Morelos;*
 
-IV.- El Presidente del Consejo Consultivo del organismo, nombrado en los términos de este ordenamiento;
+*IV.- El Presidente del Consejo Consultivo del organismo, nombrado en los términos de este ordenamiento;*
 
-V.- Un Representante de la Comisión Nacional del Agua u organismos que desempeñen su función, a quien se invitará a participar en la junta.
+*V.- Un Representante de la Comisión Nacional del Agua u organismos que desempeñen su función, a quien se invitará a participar en la junta.*
 
-Por cada representante propietario se nombrará al respectivo suplente.
+*Por cada representante propietario se nombrará al respectivo suplente.*
 
-Se podrá invitar a asistir a representantes de las dependencias federales o estatales, así como del Municipio cuando se trate de algún asunto de su competencia. También podrá invitarse a otros representantes de los usuarios que formen parte del Consejo Consultivo. Los invitados tendrán derecho de voz, pero no de voto.
+*Se podrá invitar a asistir a representantes de las dependencias federales o estatales, así como del Municipio cuando se trate de algún asunto de su competencia. También podrá invitarse a otros representantes de los usuarios que formen parte del Consejo Consultivo. Los invitados tendrán derecho de voz, pero no de voto.*
 
 *REFORMA VIGENTE.- Reformada la fracción III por artículo único del Decreto No. 2587, publicado en el Periódico Oficial “Tierra y Libertad” No. 5637 de fecha 2018/09/26. Vigencia 2018/09/27. Antes decía: III.- Un Representante de la Contaduría Mayor de Hacienda del Congreso del Estado;*
 
@@ -466,7 +466,7 @@ Se podrá invitar a asistir a representantes de las dependencias federales o est
 
 *REFORMA SIN VIGENCIA.- Reformadas las fracciones Il y III por artículo primero del Decreto número 142 publicado en el POEM No. 4118 de 2001/05/23. Antes decían: II.- El Síndico Procurador, el Regidor a cuyo cargo competa la conservación, agua potable y saneamiento de agua y el Regidor de Hacienda;*
 
-III.- Un Representante de la Contaduría Mayor del Congreso del Estado;
+*III.- Un Representante de la Contaduría Mayor del Congreso del Estado;*
 
 ###### ARTÍCULO 21.
 
@@ -632,7 +632,7 @@ XIX.- Las demás que le señale la Junta de Gobierno, esta Ley y el reglamento i
 
 *REFORMA VIGENTE.- Reformadas las fracciones XIII y XVIII por artículo único del Decreto No. 2587, publicado en el Periódico Oficial “Tierra y Libertad” No. 5637 de fecha 2018/09/26. Vigencia 2018/09/27. Antes decía: XIII.- Ejecutar los acuerdos de la Junta de Gobierno, las disposiciones que en el ámbito de su competencia y en ejercicio de sus atribuciones dicte el Poder Ejecutivo por conducto de la Secretaría de Desarrollo Ambiental, y en general realizar las actividades que se requieran para lograr que el organismo preste a la comunidad, servicios adecuados y eficientes;*
 
-XVIII.- Realizar las acciones necesarias para que el organismo se ajuste al Sistema de Conservación, Agua Potable y Saneamiento del Estado, de acuerdo con la presente Ley y a la coordinación y normatividad que efectúe la dependencia u organismo de la Administración Pública Estatal encargado del ramo de agua potable y medio ambiente, en los términos del sistema; y
+*XVIII.- Realizar las acciones necesarias para que el organismo se ajuste al Sistema de Conservación, Agua Potable y Saneamiento del Estado, de acuerdo con la presente Ley y a la coordinación y normatividad que efectúe la dependencia u organismo de la Administración Pública Estatal encargado del ramo de agua potable y medio ambiente, en los términos del sistema; y*
 
 *REFORMA VIGENTE.- Reformada la fracción IV por artículo único del Decreto No. 885 1999/12/16. POEM No. 4023 de 1999/12/29. Vigencia 1999/12/30.*
 
@@ -828,59 +828,59 @@ XXXVII.- Las demás que señalen esta ley, otras leyes y las que le delegue el E
 
 *REFORMA VIGENTE.- Reformadas las fracciones XXIII y XXIV por ARTÍCULO PRIMERO y se adicionan las fracciones XXV recorriéndose en su orden las subsecuentes hasta llegar a las fracción XXXVII, por el artículo segundo del Decreto No. 709, publicado en el Periódico Oficial “Tierra y Libertad” No. 6170 de fecha 2023/02/15. Vigencia 2023/02/16. Antes decía: XXIII.- En el ejercicio de las atribuciones que en el ámbito estatal y sobre la materia que regula este ordenamiento le son conferidas; emitir la normatividad técnica y administrativa, así como las especificaciones bajo las cuales los concesionarios en general deberán cumplir con el título de concesión y las demás obligaciones que les impone esta Ley, vigilando su cumplimiento;*
 
-XXIV.- Las demás que señalen esta Ley, otras leyes y las que le delegue el Ejecutivo del Estado por mandato expreso.
+*XXIV.- Las demás que señalen esta Ley, otras leyes y las que le delegue el Ejecutivo del Estado por mandato expreso.*
 
 *NOTAS:*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo único del Decreto No. 2587, publicado en el Periódico Oficial “Tierra y Libertad” No. 5637 de fecha 2018/09/26. Vigencia 2018/09/27. Antes decía: Corresponde a la dependencia u organismo de la Administración Pública Estatal encargado del ramo de agua potable y medio ambiente:*
 
-I.- Proponer e instrumentar la política de conservación, agua potable y saneamiento de agua del Gobierno del Estado así como su óptimo aprovechamiento; planear, coordinar, ejecutar y evaluar las acciones necesarias en dicho ámbito;
+*I.- Proponer e instrumentar la política de conservación, agua potable y saneamiento de agua del Gobierno del Estado así como su óptimo aprovechamiento; planear, coordinar, ejecutar y evaluar las acciones necesarias en dicho ámbito;*
 
-II.- Elaborar, derivado del Plan Estatal de Desarrollo, el Programa de Conservación, Agua Potable en el Estado, así como dirigir, coordinar y controlar su instrumentación;
+*II.- Elaborar, derivado del Plan Estatal de Desarrollo, el Programa de Conservación, Agua Potable en el Estado, así como dirigir, coordinar y controlar su instrumentación;*
 
-III.- Promover la participación de los sectores social y privado de la Entidad en la instrumentación del programa a que se refiere la fracción anterior, así como inducir el establecimiento de compromisos en actividades conjuntas o con la participación exclusiva de aquéllos;
+*III.- Promover la participación de los sectores social y privado de la Entidad en la instrumentación del programa a que se refiere la fracción anterior, así como inducir el establecimiento de compromisos en actividades conjuntas o con la participación exclusiva de aquéllos;*
 
-IV.- Ejercer las atribuciones derivadas de los convenios que en materia de conservación, agua potable y saneamiento celebre el Gobierno del Estado con la Federación;
+*IV.- Ejercer las atribuciones derivadas de los convenios que en materia de conservación, agua potable y saneamiento celebre el Gobierno del Estado con la Federación;*
 
-V.- Celebrar convenios con los Ayuntamientos y ejercer las facultades derivadas de dichos convenios;
+*V.- Celebrar convenios con los Ayuntamientos y ejercer las facultades derivadas de dichos convenios;*
 
-VI.- Celebrar convenios de concertación con instituciones y organismos públicos y privados, con agrupaciones organizadas de usuarios del sector social o con los demás particulares, con el objeto de involucrarlos en la realización de acciones en materia de conservación, agua potable y saneamiento;
+*VI.- Celebrar convenios de concertación con instituciones y organismos públicos y privados, con agrupaciones organizadas de usuarios del sector social o con los demás particulares, con el objeto de involucrarlos en la realización de acciones en materia de conservación, agua potable y saneamiento;*
 
-VII.- Coordinar acciones con la Federación para el aprovechamiento de los recursos hidráulicos del Estado;
+*VII.- Coordinar acciones con la Federación para el aprovechamiento de los recursos hidráulicos del Estado;*
 
-VIII.- Expedir concesiones, autorizaciones y permisos conforme a las disposiciones de la Ley y demás aplicables; en el ámbito municipal, la Secretaría expedirá las concesiones de conformidad al supuesto previsto en el artículo 12 de este mismo ordenamiento, una vez que el Ayuntamiento, en sesión de Cabildo, otorgue la autorización respectiva;
+*VIII.- Expedir concesiones, autorizaciones y permisos conforme a las disposiciones de la Ley y demás aplicables; en el ámbito municipal, la Secretaría expedirá las concesiones de conformidad al supuesto previsto en el artículo 12 de este mismo ordenamiento, una vez que el Ayuntamiento, en sesión de Cabildo, otorgue la autorización respectiva;*
 
-IX.- Planear, organizar, coordinar y controlar la operación de los sistemas de conservación, agua potable y saneamiento;
+*IX.- Planear, organizar, coordinar y controlar la operación de los sistemas de conservación, agua potable y saneamiento;*
 
-X.- Asesorar y dar asistencia técnica a las demás áreas administrativas del Poder Ejecutivo, a los Ayuntamientos y grupos sociales que así lo soliciten;
+*X.- Asesorar y dar asistencia técnica a las demás áreas administrativas del Poder Ejecutivo, a los Ayuntamientos y grupos sociales que así lo soliciten;*
 
-XI.- Promover el establecimiento y difusión de normas en lo referente a la realización de obras, y a la construcción, operación, administración, conservación y mantenimiento de los sistemas de captación, conservación, agua potable, conducción, almacenamiento y distribución de agua potable y de saneamiento, incluyendo el alcantarillado;
+*XI.- Promover el establecimiento y difusión de normas en lo referente a la realización de obras, y a la construcción, operación, administración, conservación y mantenimiento de los sistemas de captación, conservación, agua potable, conducción, almacenamiento y distribución de agua potable y de saneamiento, incluyendo el alcantarillado;*
 
-XII.- Promover el desarrollo y autosuficiencia administrativa, técnica y financiera de los organismos operadores a que se refiere la presente Ley, vigilando que los mismos cumplan con las normas técnicas o administrativas y especificaciones que establezca en coordinación con las autoridades competentes;
+*XII.- Promover el desarrollo y autosuficiencia administrativa, técnica y financiera de los organismos operadores a que se refiere la presente Ley, vigilando que los mismos cumplan con las normas técnicas o administrativas y especificaciones que establezca en coordinación con las autoridades competentes;*
 
-XIII.- Desarrollar programas de orientación a los usuarios, con el objeto de preservar la calidad del agua y propiciar su aprovechamiento racional;
+*XIII.- Desarrollar programas de orientación a los usuarios, con el objeto de preservar la calidad del agua y propiciar su aprovechamiento racional;*
 
-XIV.- Dictar las condiciones particulares de descarga o pre-tratamiento de aguas residuales; promover el tratamiento de aguas residuales y el reuso de las mismas, el manejo de lodos, y del agua potable, en el ámbito de su competencia;
+*XIV.- Dictar las condiciones particulares de descarga o pre-tratamiento de aguas residuales; promover el tratamiento de aguas residuales y el reuso de las mismas, el manejo de lodos, y del agua potable, en el ámbito de su competencia;*
 
-XV.- Asesorar, auxiliar y dar asistencia técnica en los aspectos administrativos, operativos y financieros a los organismos operadores así como prestarles los servicios de apoyo que le soliciten;
+*XV.- Asesorar, auxiliar y dar asistencia técnica en los aspectos administrativos, operativos y financieros a los organismos operadores así como prestarles los servicios de apoyo que le soliciten;*
 
-XVI.- DEROGADA;
+*XVI.- DEROGADA;*
 
-XVII.- Coadyuvar con los organismos operadores en las gestiones de financiamiento y planeación de obras para los sistemas de captación, agua potable, conducción, almacenamiento y distribución de agua potable y alcantarillado, así como de tratamientos de aguas residuales y manejo de lodos; y designar a los representantes de las dependencias o entidades que por razón de materia o especialización participen o auxilien a los organismos operadores municipales o intermunicipales. Dichos representantes formarán parte de la junta u órgano de gobierno;
+*XVII.- Coadyuvar con los organismos operadores en las gestiones de financiamiento y planeación de obras para los sistemas de captación, agua potable, conducción, almacenamiento y distribución de agua potable y alcantarillado, así como de tratamientos de aguas residuales y manejo de lodos; y designar a los representantes de las dependencias o entidades que por razón de materia o especialización participen o auxilien a los organismos operadores municipales o intermunicipales. Dichos representantes formarán parte de la junta u órgano de gobierno;*
 
-XVIII.- Elaborar y mantener actualizado el inventario de los bienes y recursos del Sistema de Conservación, Agua Potable y Saneamiento y de las reservas hidrológicas de la entidad;
+*XVIII.- Elaborar y mantener actualizado el inventario de los bienes y recursos del Sistema de Conservación, Agua Potable y Saneamiento y de las reservas hidrológicas de la entidad;*
 
-XIX.- Mantener informada a la sociedad civil sobre el desarrollo de sus funciones;
+*XIX.- Mantener informada a la sociedad civil sobre el desarrollo de sus funciones;*
 
-XX.- Promover convenios de colaboración entre organismos operadores;
+*XX.- Promover convenios de colaboración entre organismos operadores;*
 
-XXI.- Promover la capacitación y adiestramiento del personal de los organismos operadores, a cargo de los Sistemas de Captación, Conservación, Agua Potable, Conducción, Almacenamiento y Distribución de Agua Potable y de Alcantarillado, tratamiento de aguas residuales y manejo de lodos;
+*XXI.- Promover la capacitación y adiestramiento del personal de los organismos operadores, a cargo de los Sistemas de Captación, Conservación, Agua Potable, Conducción, Almacenamiento y Distribución de Agua Potable y de Alcantarillado, tratamiento de aguas residuales y manejo de lodos;*
 
-XXII.- Tramitar y resolver los recursos o medios de impugnación que le competan, de acuerdo a lo establecido en la presente Ley;
+*XXII.- Tramitar y resolver los recursos o medios de impugnación que le competan, de acuerdo a lo establecido en la presente Ley;*
 
-XXIII.- En el ejercicio de las atribuciones que en el ámbito estatal y sobre la materia que regula este ordenamiento le son conferidas; emitir la normatividad técnica y administrativa, así como las especificaciones bajo las cuales los concesionarios en general, deberán cumplir con el título de concesión y las demás obligaciones que les impone esta Ley, vigilando su cumplimiento;
+*XXIII.- En el ejercicio de las atribuciones que en el ámbito estatal y sobre la materia que regula este ordenamiento le son conferidas; emitir la normatividad técnica y administrativa, así como las especificaciones bajo las cuales los concesionarios en general, deberán cumplir con el título de concesión y las demás obligaciones que les impone esta Ley, vigilando su cumplimiento;*
 
-XXIV.- Las demás que señalen esta Ley, otras leyes y las que le delegue el Ejecutivo del Estado por mandato expreso.
+*XXIV.- Las demás que señalen esta Ley, otras leyes y las que le delegue el Ejecutivo del Estado por mandato expreso.*
 
 *REFORMA SIN VIGENCIA.- Derogada la fracción XVI por artículo único del Decreto No. 885 1999/12/16. POEM No. 4023 de 1999/12/29. Vigencia 1999/12/30.*
 
@@ -904,7 +904,7 @@ En estos casos, tomará las medidas administrativas y contables a fin de que tod
 
 *REFORMA VIGENTE.- Reformados el párrafo primero y segundo por artículo único del Decreto No. 2587, publicado en el Periódico Oficial “Tierra y Libertad” No. 5637 de fecha 2018/09/26. Vigencia 2018/09/27. Antes decía: La dependencia u organismo de la Administración Pública Estatal encargado del ramo de agua potable y medio ambiente actuará, a través de las direcciones generales respectivas, con las atribuciones que la presente Ley señala cuando preste por sí o por conducto de terceros los servicios públicos de agua potable y saneamiento en alguno de los municipios de la Entidad, a falta de organismo operador municipal o intermunicipal; o cuando así se convenga con los Ayuntamientos respectivos, en cuyo caso quedará facultada para:*
 
-En estos casos, tomará las medidas administrativas y contables a fin de que todos los ingresos que recaude por los conceptos a que se refiere la fracción I se utilicen exclusivamente en los servicios públicos de agua potable y alcantarillado, incluyendo saneamiento, del o los municipios correspondientes, ya que en ningún caso podrán ser destinados a otro fin.
+*En estos casos, tomará las medidas administrativas y contables a fin de que todos los ingresos que recaude por los conceptos a que se refiere la fracción I se utilicen exclusivamente en los servicios públicos de agua potable y alcantarillado, incluyendo saneamiento, del o los municipios correspondientes, ya que en ningún caso podrán ser destinados a otro fin.*
 
 *REFORMA SIN VIGENCIA.- Reformado el párrafo primero por artículo primero del Decreto número 142 publicado en el POEM No. 4118 de 2001/05/23. Antes decía: La Secretaría de Desarrollo Ambiental actuará, a través de las direcciones generales respectivas, con las atribuciones que la presente Ley señala cuando preste por sí o por conducto de terceros los servicios públicos de agua potable y saneamiento en alguno de los municipios de su Entidad, a falta de organismo operador municipal o intermunicipal; o cuando así se convenga con los Ayuntamientos respectivos, en cuyo caso quedará facultada para:*
 
@@ -956,13 +956,13 @@ Fungirá como Secretario del Consejo el Titular de la Comisión Estatal del Agua
 
 *REFORMA VIGENTE.- Reformadas las fracciones II y IV, así como el segundo párrafo por artículo único del Decreto No. 2587, publicado en el Periódico Oficial “Tierra y Libertad” No. 5637 de fecha 2018/09/26. Vigencia 2018/09/27. Antes decía: II.- Los titulares de las Secretarías de los ramos de Hacienda, Desarrollo Económico, Desarrollo Urbano y Obras Públicas, Salud y Desarrollo Agropecuario, así como del titular de la dependencia u organismo de la Administración Pública Estatal encargado del ramo de agua potable y medio ambiente;*
 
-IV.- Dos representantes, en su caso, de los Ayuntamientos de los municipios en los que preste la Secretaría directamente los servicios de agua potable y alcantarillado;
+*IV.- Dos representantes, en su caso, de los Ayuntamientos de los municipios en los que preste la Secretaría directamente los servicios de agua potable y alcantarillado;*
 
-Fungirá como Secretario del Consejo el Titular de la dependencia u organismo de la Administración Pública Estatal encargado del ramo de agua potable y medio ambiente.
+*Fungirá como Secretario del Consejo el Titular de la dependencia u organismo de la Administración Pública Estatal encargado del ramo de agua potable y medio ambiente.*
 
 *REFORMA SIN VIGENCIA.- Reformada la fracción II y el último párrafo por artículo primero del Decreto número 142 publicado en el POEM No. 4118 de 2001/05/23. Antes decía: II.- Los titulares de las Secretarías de Hacienda, Desarrollo Económico, Desarrollo Urbano y Obras Públicas, Bienestar Social, Desarrollo Ambiental y Desarrollo Agropecuario;*
 
-Fungirá como Secretario del Consejo el Secretario de Desarrollo Ambiental del Estado.
+*Fungirá como Secretario del Consejo el Secretario de Desarrollo Ambiental del Estado.*
 
 *OBSERVACION: Fe de erratas publicada en el POEM No. 3755 de 1995/08/02.*
 
@@ -1044,17 +1044,17 @@ El concesionario podrá solicitar al municipio, al organismo operador o a la Com
 
 *REFORMA VIGENTE.- Reformados los párrafos tercero, quinto, séptimo y noveno por artículo único del Decreto No. 2587, publicado en el Periódico Oficial “Tierra y Libertad” No. 5637 de fecha 2018/09/26. Vigencia 2018/09/27. Antes decía: Las concesiones se otorgarán y revocarán conforme a la presente Ley y de acuerdo con los lineamientos técnicos y políticas que fije el Ejecutivo Estatal por conducto de la dependencia u organismo de la Administración Pública Estatal encargado del ramo de agua potable y medio ambiente.*
 
-En los convenios que se celebren conforme al artículo 12, podrá autorizarse al Ejecutivo del Estado por conducto de la dependencia u organismo de la Administración Pública Estatal encargado del ramo de agua potable y medio ambiente a otorgar, por cuenta del Ayuntamiento dichas concesiones. El Ayuntamiento, por sí mismo o en su caso, por conducto del organismo operador, ejercerá las facultades de normatividad, asistencia técnica, control, inspección, supervisión y evaluación de los servicios, obras y bienes concesionados, así como ejercer las atribuciones que le corresponden en los términos de la presente Ley. En los casos previstos por el artículo 12 de este ordenamiento, dichas facultades las ejercerá el Ejecutivo del Estado por conducto de la dependencia u organismo de la Administración Pública Estatal encargado del ramo de agua potable y medio ambiente. El concesionario podrá solicitar al municipio, al organismo operador o a la Secretaría, el ejercicio de los actos de autoridad que les atribuye esta Ley en apoyo al desarrollo de los servicios de agua potable y alcantarillado.
+*En los convenios que se celebren conforme al artículo 12, podrá autorizarse al Ejecutivo del Estado por conducto de la dependencia u organismo de la Administración Pública Estatal encargado del ramo de agua potable y medio ambiente a otorgar, por cuenta del Ayuntamiento dichas concesiones. El Ayuntamiento, por sí mismo o en su caso, por conducto del organismo operador, ejercerá las facultades de normatividad, asistencia técnica, control, inspección, supervisión y evaluación de los servicios, obras y bienes concesionados, así como ejercer las atribuciones que le corresponden en los términos de la presente Ley. En los casos previstos por el artículo 12 de este ordenamiento, dichas facultades las ejercerá el Ejecutivo del Estado por conducto de la dependencia u organismo de la Administración Pública Estatal encargado del ramo de agua potable y medio ambiente. El concesionario podrá solicitar al municipio, al organismo operador o a la Secretaría, el ejercicio de los actos de autoridad que les atribuye esta Ley en apoyo al desarrollo de los servicios de agua potable y alcantarillado.*
 
 *REFORMA VIGENTE.- Reformado el penúltimo párrafo por artículo único del Decreto No. 885 1999/12/16. POEM No. 4023 de 1999/12/29. Vigencia 1999/12/30.*
 
 *REFORMA VIGENTE.- Reformada la fracción I y los párrafos tercero, quinto y séptimo (SIN VIGENCIA) dela fracción II por artículo primero del Decreto número 142 publicado en el POEM No. 4118 de 2001/05/23. Antes decían: I.- La concesión total o parcial para la realización de las obras, la administración y operación de los servicios públicos a que se refieren las fracciones I a V del artículo anterior.*
 
-II.- Las concesiones se otorgarán y revocarán conforme a la presente Ley y de acuerdo con los lineamientos técnicos y políticas que fije el Ejecutivo Estatal por conducto de la Secretaría de Desarrollo Ambiental.
+*II.- Las concesiones se otorgarán y revocarán conforme a la presente Ley y de acuerdo con los lineamientos técnicos y políticas que fije el Ejecutivo Estatal por conducto de la Secretaría de Desarrollo Ambiental.*
 
-En los convenios que se celebren conforme al artículo 12, podrá autorizarse al Ejecutivo del Estado por conducto de la Secretaría de Desarrollo Ambiental a otorgar, por cuenta del Ayuntamiento dichas concesiones.
+*En los convenios que se celebren conforme al artículo 12, podrá autorizarse al Ejecutivo del Estado por conducto de la Secretaría de Desarrollo Ambiental a otorgar, por cuenta del Ayuntamiento dichas concesiones.*
 
-El Ayuntamiento, por sí mismo o en su caso, por conducto del organismo operador, ejercerá las facultades de normatividad, asistencia técnica, control, inspección, supervisión y evaluación de los servicios, obras y bienes concesionados, así como ejercer las atribuciones que le corresponden en los términos de la presente Ley. En los casos previstos por el artículo 12 de este ordenamiento, dichas facultades las ejercerá el Ejecutivo del Estado por conducto de la Secretaría de Desarrollo Ambiental.
+*El Ayuntamiento, por sí mismo o en su caso, por conducto del organismo operador, ejercerá las facultades de normatividad, asistencia técnica, control, inspección, supervisión y evaluación de los servicios, obras y bienes concesionados, así como ejercer las atribuciones que le corresponden en los términos de la presente Ley. En los casos previstos por el artículo 12 de este ordenamiento, dichas facultades las ejercerá el Ejecutivo del Estado por conducto de la Secretaría de Desarrollo Ambiental.*
 
 *OBSERVACION: Fe de erratas publicada en el POEM No. 3755 de 1995/08/02.*
 
@@ -1482,7 +1482,7 @@ publicado en el Periódico Oficial “Tierra y Libertad” No. 5637 de fecha 201
 
 *REFORMA VIGENTE.- Reformados los párrafos segundo (SIN VIGENCIA) y tercero por artículo primero del Decreto número 142 publicado en el POEM No. 4118 de 2001/05/23. Antes decían: Dentro de los plazos anteriores, los propietarios o poseedores de predios, giros o establecimientos, obligados a hacer uso de los servicios de agua potable y saneamiento, incluyendo alcantarillado, sanitario o pluvial, o sus legítimos representantes, deberán acudir a las oficinas del Municipio, del organismo operador del sistema, o en su caso, a la Secretaría de Desarrollo Ambiental a solicitar la instalación de los servicios.*
 
-Cuando no se cumpla con la obligación que establece el presente artículo, independientemente que se impongan las sanciones que procedan, el Municipio, el organismo operador o la Secretaría podrán instalar la toma de agua y la conexión de descarga de alcantarillado respectiva y su costo será a cargo del propietario o poseedor del predio del que se trata.
+*Cuando no se cumpla con la obligación que establece el presente artículo, independientemente que se impongan las sanciones que procedan, el Municipio, el organismo operador o la Secretaría podrán instalar la toma de agua y la conexión de descarga de alcantarillado respectiva y su costo será a cargo del propietario o poseedor del predio del que se trata.*
 
 *OBSERVACION: Fe de erratas publicada en el POEM No. 3755 de 1995/08/02.*
 
@@ -1512,11 +1512,11 @@ Cuando la solicitud de los servicios de agua potable y saneamiento, incluyendo e
 
 *REFORMA VIGENTE.- Reformados los párrafos primero y segundo por artículo único del Decreto No. 2587, publicado en el Periódico Oficial “Tierra y Libertad” No. 5637 de fecha 2018/09/26. Vigencia 2018/09/27. Antes decía: Los interesados en contratar los servicios de agua potable y saneamiento incluyendo el alcantarillado deberán presentar sus solicitudes cumpliendo con los requisitos señalados por el Municipio, el organismo operador o la dependencia u organismo de la Administración Pública Estatal encargado del ramo de agua potable y medio ambiente, en su caso, en los términos que se indican en esta Ley.*
 
-Deberán demostrar, asimismo, que cumplen con las condiciones particulares de descarga que fije la dependencia u organismo de la Administración Pública Estatal encargado del ramo de agua potable y medio ambiente o, de no hacerlo, con el pretratamiento que dicha dependencia determine.
+*Deberán demostrar, asimismo, que cumplen con las condiciones particulares de descarga que fije la dependencia u organismo de la Administración Pública Estatal encargado del ramo de agua potable y medio ambiente o, de no hacerlo, con el pretratamiento que dicha dependencia determine.*
 
 *REFORMA SIN VIGENCIA.- Reformados los párrafos primero y segundo por artículo primero del Decreto número 142 publicado en el POEM No. 4118 de 2001/05/23. Antes decían: Los interesados en contratar los servicios de agua potable y saneamiento incluyendo el alcantarillado deberán presentar sus solicitudes cumpliendo con los requisitos señalados por el Municipio, el organismo operador o la Secretaría de Desarrollo Ambiental, en su caso, en los términos que se indican en esta Ley.*
 
-Deberán demostrar, asimismo, que cumplen con las condiciones particulares de descarga que fije la Secretaría de Desarrollo Ambiental o, de no hacerlo, con el pre-tratamiento que dicha dependencia determine.
+*Deberán demostrar, asimismo, que cumplen con las condiciones particulares de descarga que fije la Secretaría de Desarrollo Ambiental o, de no hacerlo, con el pre-tratamiento que dicha dependencia determine.*
 
 ###### ARTÍCULO 72.
 
@@ -1562,11 +1562,11 @@ En los casos en que, con motivo de la instalación de la toma o las descargas, s
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 2587, publicado en el Periódico Oficial “Tierra y Libertad” No. 5637 de fecha 2018/09/26. Vigencia 2018/09/27. Antes decía: Instalada la toma y hechas las conexiones respectivas, el Municipio, el organismo operador en su caso la dependencia u organismo de la Administración Pública Estatal encargado del ramo de agua potable y medio ambiente, comunicarán al propietario o poseedor del predio, giro o establecimiento de que se trate, la fecha de la conexión y la apertura de su cuenta para efectos del cobro.*
 
-En los casos en que, con motivo de la instalación de la toma o las descargas, se destruya el pavimento, la guarnición o la banqueta, el Municipio, el organismo operador o en su caso la dependencia u organismo de la Administración Pública Estatal encargado del ramo de agua potable y medio ambiente realizarán de inmediato su reparación, con cargo al usuario, en los términos de la presente Ley; los trabajos deberán efectuarse en un plazo que no exceda de diez días naturales contados a partir de la fecha en que se ordene su reparación.
+*En los casos en que, con motivo de la instalación de la toma o las descargas, se destruya el pavimento, la guarnición o la banqueta, el Municipio, el organismo operador o en su caso la dependencia u organismo de la Administración Pública Estatal encargado del ramo de agua potable y medio ambiente realizarán de inmediato su reparación, con cargo al usuario, en los términos de la presente Ley; los trabajos deberán efectuarse en un plazo que no exceda de diez días naturales contados a partir de la fecha en que se ordene su reparación.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo primero del Decreto número 142 publicado en el POEM No. 4118 de 2001/05/23. Antes decía: Instalada la toma y hechas las conexiones respectivas, el Municipio, el organismo operador en su caso la Secretaría de Desarrollo Ambiental, comunicarán al propietario o poseedor del predio, giro o establecimiento de que se trate, la fecha de la conexión y la apertura de su cuenta para efectos del cobro.*
 
-En los casos en que, con motivo de la instalación de la toma o las descargas, se destruya el pavimento, la guarnición o la banqueta, el Municipio, el organismo operador o en su caso la Secretaría de Desarrollo Ambiental realizarán de inmediato su reparación, con cargo al usuario, en los términos de la presente Ley; los trabajos deberán efectuarse en un plazo que no exceda de diez días naturales contados a partir de la fecha en que se ordene su reparación.
+*En los casos en que, con motivo de la instalación de la toma o las descargas, se destruya el pavimento, la guarnición o la banqueta, el Municipio, el organismo operador o en su caso la Secretaría de Desarrollo Ambiental realizarán de inmediato su reparación, con cargo al usuario, en los términos de la presente Ley; los trabajos deberán efectuarse en un plazo que no exceda de diez días naturales contados a partir de la fecha en que se ordene su reparación.*
 
 ###### ARTÍCULO 76.
 
@@ -1662,7 +1662,7 @@ Cuando se transfiera la propiedad de un inmueble con sus servicios, el nuevo pro
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo primero del Decreto número 142 publicado en el POEM No. 4118 de 2001/05/23. Antes decía: El propietario de un predio responderá ante el Municipio, el organismo operador o en su caso, la Secretaría de Desarrollo Ambiental por los adeudos que ante el mismo se generen en los términos de esta ley.*
 
-Cuando se transfiera la propiedad de un inmueble con sus servicios, el nuevo propietario se subrogará en los derechos y obligaciones derivados de la contratación anterior, debiendo dar aviso al Municipio, al organismo operador municipal o intermunicipal, o en su defecto a la Secretaría de Desarrollo Ambiental del Estado.
+*Cuando se transfiera la propiedad de un inmueble con sus servicios, el nuevo propietario se subrogará en los derechos y obligaciones derivados de la contratación anterior, debiendo dar aviso al Municipio, al organismo operador municipal o intermunicipal, o en su defecto a la Secretaría de Desarrollo Ambiental del Estado.*
 
 ###### ARTÍCULO 87.
 
@@ -2160,239 +2160,239 @@ Los ingresos por las cuotas y tarifas previstas en este artículo, corresponde s
 
 *REFORMA VIGENTE.- Se reforma el párrafo segundo, fracción I incisos b), c), d), e), f), g), h), i), j), k), l), m), n), o), p), q), por artículo único del Decreto No. 1486 publicado en el Periódico Oficial “Tierra y Libertad” No. 5478 de fecha 2017/03/01. Vigencia 2017/03/02. Antes decía: Los pagos que deberán cubrir los usuarios por la prestación de los servicios públicos se calcularán en días de salario mínimo general de la zona económica a la que pertenece el estado, y se clasifican en:*
 
-RURAL 24 DÍAS DE SALARIO MÍNIMO HASTA 6 METROS LINEALES
+*RURAL 24 DÍAS DE SALARIO MÍNIMO HASTA 6 METROS LINEALES*
 
-POPULAR 30 DÍAS DE SALARIO MÍNIMO HASTA 6 METROS LINEALES
+*POPULAR 30 DÍAS DE SALARIO MÍNIMO HASTA 6 METROS LINEALES*
 
-HABITACIONAL 36 DÍAS DE SALARIO MÍNIMO HASTA 6 METROS LINEALES
+*HABITACIONAL 36 DÍAS DE SALARIO MÍNIMO HASTA 6 METROS LINEALES*
 
-RESIDENCIAL 60 DÍAS DE SALARIO MÍNIMO HASTA 6 METROS LINEALES
+*RESIDENCIAL 60 DÍAS DE SALARIO MÍNIMO HASTA 6 METROS LINEALES*
 
-COMERCIAL 105 DÍAS DE SALARIO MÍNIMO HASTA 6 METROS LINEALES
+*COMERCIAL 105 DÍAS DE SALARIO MÍNIMO HASTA 6 METROS LINEALES*
 
-INDUSTRIAL 210 DÍAS DE SALARIO MÍNIMO HASTA 6 METROS LINEALES
+*INDUSTRIAL 210 DÍAS DE SALARIO MÍNIMO HASTA 6 METROS LINEALES*
 
-RURAL 4 DÍAS DE SALARIO MÍNIMO POR M.L. ADICIONAL
+*RURAL 4 DÍAS DE SALARIO MÍNIMO POR M.L. ADICIONAL*
 
-POPULAR 5 DÍAS DE SALARIO MÍNIMO POR M.L. ADICIONAL
+*POPULAR 5 DÍAS DE SALARIO MÍNIMO POR M.L. ADICIONAL*
 
-HABITACIONAL 6 DÍAS DE SALARIO MÍNIMO POR M.L. ADICIONAL
+*HABITACIONAL 6 DÍAS DE SALARIO MÍNIMO POR M.L. ADICIONAL*
 
-RESIDENCIAL 10 DÍAS DE SALARIO MÍNIMO POR M.L. ADICIONAL
+*RESIDENCIAL 10 DÍAS DE SALARIO MÍNIMO POR M.L. ADICIONAL*
 
-COMERCIAL 17.5 DÍAS DE SALARIO MÍNIMO POR M.L. ADICIONAL
+*COMERCIAL 17.5 DÍAS DE SALARIO MÍNIMO POR M.L. ADICIONAL*
 
-INDUSTRIAL 35 DÍAS DE SALARIO MÍNIMO POR M.L. ADICIONAL
+*INDUSTRIAL 35 DÍAS DE SALARIO MÍNIMO POR M.L. ADICIONAL*
 
-Cuando el diámetro de la toma sea de 19 mm o ¾” de pulgada se aumentará al rango base correspondiente 5 días de salario mínimo.
+*Cuando el diámetro de la toma sea de 19 mm o ¾” de pulgada se aumentará al rango base correspondiente 5 días de salario mínimo.*
 
-Cuando el diámetro de la toma sea de 25 mm o 1” pulgada se aumentará al rango base correspondiente 10 días de salario mínimo.
+*Cuando el diámetro de la toma sea de 25 mm o 1” pulgada se aumentará al rango base correspondiente 10 días de salario mínimo.*
 
-Cuando el diámetro de la toma sea de 38 mm o 1 ½” pulgada se aumentará al rango base correspondiente 20 días de salario mínimo.
+*Cuando el diámetro de la toma sea de 38 mm o 1 ½” pulgada se aumentará al rango base correspondiente 20 días de salario mínimo.*
 
-RURAL 10 DÍAS DE SALARIO MÍNIMO
+*RURAL 10 DÍAS DE SALARIO MÍNIMO*
 
-POPULAR 15 DÍAS DE SALARIO MÍNIMO
+*POPULAR 15 DÍAS DE SALARIO MÍNIMO*
 
-HABITACIONAL 20 DÍAS DE SALARIO MÍNIMO
+*HABITACIONAL 20 DÍAS DE SALARIO MÍNIMO*
 
-RESIDENCIAL 30 DÍAS DE SALARIO MÍNIMO
+*RESIDENCIAL 30 DÍAS DE SALARIO MÍNIMO*
 
-COMERCIAL 50 DÍAS DE SALARIO MÍNIMO
+*COMERCIAL 50 DÍAS DE SALARIO MÍNIMO*
 
-INDUSTRIAL 100 DÍAS DE SALARIO MÍNIMO
+*INDUSTRIAL 100 DÍAS DE SALARIO MÍNIMO*
 
-RURAL 15 DÍAS DE SALARIO MÍNIMO
+*RURAL 15 DÍAS DE SALARIO MÍNIMO*
 
-POPULAR 20 DÍAS DE SALARIO MÍNIMO
+*POPULAR 20 DÍAS DE SALARIO MÍNIMO*
 
-HABITACIONAL 25 DÍAS DE SALARIO MÍNIMO
+*HABITACIONAL 25 DÍAS DE SALARIO MÍNIMO*
 
-RESIDENCIAL 30 DÍAS DE SALARIO MÍNIMO
+*RESIDENCIAL 30 DÍAS DE SALARIO MÍNIMO*
 
-COMERCIAL 40 DÍAS DE SALARIO MÍNIMO
+*COMERCIAL 40 DÍAS DE SALARIO MÍNIMO*
 
-INDUSTRIAL 50 DÍAS DE SALARIO MÍNIMO
+*INDUSTRIAL 50 DÍAS DE SALARIO MÍNIMO*
 
-Cuando el diámetro del medidor sea de 19 mm o ¾” de pulgada se aumentará al rango base correspondiente 5 días de salario mínimo.
+*Cuando el diámetro del medidor sea de 19 mm o ¾” de pulgada se aumentará al rango base correspondiente 5 días de salario mínimo.*
 
-Cuando el diámetro del medidor sea de 25 mm o 1” pulgada se aumentará al rango base correspondiente 10 días de salario mínimo.
+*Cuando el diámetro del medidor sea de 25 mm o 1” pulgada se aumentará al rango base correspondiente 10 días de salario mínimo.*
 
-Cuando el diámetro del medidor sea de 38 mm o 1 ½” pulgada se aumentará al rango base correspondiente 20 días de salario mínimo.
+*Cuando el diámetro del medidor sea de 38 mm o 1 ½” pulgada se aumentará al rango base correspondiente 20 días de salario mínimo.*
 
-RURAL 5 DÍAS DE SALARIO MÍNIMO
+*RURAL 5 DÍAS DE SALARIO MÍNIMO*
 
-POPULAR 7.5 DÍAS DE SALARIO MÍNIMO
+*POPULAR 7.5 DÍAS DE SALARIO MÍNIMO*
 
-HABITACIONAL 9 DÍAS DE SALARIO MÍNIMO
+*HABITACIONAL 9 DÍAS DE SALARIO MÍNIMO*
 
-RESIDENCIAL 15 DÍAS DE SALARIO MÍNIMO
+*RESIDENCIAL 15 DÍAS DE SALARIO MÍNIMO*
 
-COMERCIAL 20 DÍAS DE SALARIO MÍNIMO
+*COMERCIAL 20 DÍAS DE SALARIO MÍNIMO*
 
-INDUSTRIAL 30 DÍAS DE SALARIO MÍNIMO
+*INDUSTRIAL 30 DÍAS DE SALARIO MÍNIMO*
 
-RURAL 6 DÍAS DE SALARIO MÍNIMO POR METRO LINEAL
+*RURAL 6 DÍAS DE SALARIO MÍNIMO POR METRO LINEAL*
 
-POPULAR 7 DÍAS DE SALARIO MÍNIMO POR METRO LINEAL
+*POPULAR 7 DÍAS DE SALARIO MÍNIMO POR METRO LINEAL*
 
-HABITACIONAL 8.5 DÍAS DE SALARIO MÍNIMO POR METRO LINEAL
+*HABITACIONAL 8.5 DÍAS DE SALARIO MÍNIMO POR METRO LINEAL*
 
-RESIDENCIAL 14 DÍAS DE SALARIO MÍNIMO POR METRO LINEAL
+*RESIDENCIAL 14 DÍAS DE SALARIO MÍNIMO POR METRO LINEAL*
 
-COMERCIAL 25 DÍAS DE SALARIO MÍNIMO POR METRO LINEAL
+*COMERCIAL 25 DÍAS DE SALARIO MÍNIMO POR METRO LINEAL*
 
-INDUSTRIAL 50 DÍAS DE SALARIO MÍNIMO POR METRO LINEAL
+*INDUSTRIAL 50 DÍAS DE SALARIO MÍNIMO POR METRO LINEAL*
 
-Cuando el diámetro de la conexión sea mayor de 30 cm. y no exceda de 59 cm. se incrementará al rango base correspondiente 5 días de salario mínimo.
+*Cuando el diámetro de la conexión sea mayor de 30 cm. y no exceda de 59 cm. se incrementará al rango base correspondiente 5 días de salario mínimo.*
 
-Cuando el diámetro de la conexión sea mayor de 60 cm. y menor de 1 metro, se incrementará al rango base correspondiente 20 días de salario mínimo.
+*Cuando el diámetro de la conexión sea mayor de 60 cm. y menor de 1 metro, se incrementará al rango base correspondiente 20 días de salario mínimo.*
 
-Cuando el diámetro de la conexión sea mayor de 1 metro se incrementará al rango base correspondiente 50 días de salario mínimo.
+*Cuando el diámetro de la conexión sea mayor de 1 metro se incrementará al rango base correspondiente 50 días de salario mínimo.*
 
-RURAL 6 DÍAS DE SALARIO MÍNIMO
+*RURAL 6 DÍAS DE SALARIO MÍNIMO*
 
-POPULAR 7 DÍAS DE SALARIO MÍNIMO
+*POPULAR 7 DÍAS DE SALARIO MÍNIMO*
 
-HABITACIONAL 8 DÍAS DE SALARIO MÍNIMO
+*HABITACIONAL 8 DÍAS DE SALARIO MÍNIMO*
 
-RESIDENCIAL 10 DÍAS DE SALARIO MÍNIMO
+*RESIDENCIAL 10 DÍAS DE SALARIO MÍNIMO*
 
-COMERCIAL 15 DÍAS DE SALARIO MÍNIMO
+*COMERCIAL 15 DÍAS DE SALARIO MÍNIMO*
 
-INDUSTRIAL 20 DÍAS DE SALARIO MÍNIMO
+*INDUSTRIAL 20 DÍAS DE SALARIO MÍNIMO*
 
-Por cada m3 que exceda, el costo se incrementará al rango base que corresponda 0.5 día de salario mínimo.
+*Por cada m3 que exceda, el costo se incrementará al rango base que corresponda 0.5 día de salario mínimo.*
 
-2.- Propiedad del servicio público o de particulares, 0.5 día de salario mínimo por m3.
+*2.- Propiedad del servicio público o de particulares, 0.5 día de salario mínimo por m3.*
 
-RURAL 4 DÍAS DE SALARIO MÍNIMO
+*RURAL 4 DÍAS DE SALARIO MÍNIMO*
 
-POPULAR 5 DÍAS DE SALARIO MÍNIMO
+*POPULAR 5 DÍAS DE SALARIO MÍNIMO*
 
-HABITACIONAL 3.5 DÍAS DE SALARIO MÍNIMO
+*HABITACIONAL 3.5 DÍAS DE SALARIO MÍNIMO*
 
-RESIDENCIAL 4.5 DÍAS DE SALARIO MÍNIMO
+*RESIDENCIAL 4.5 DÍAS DE SALARIO MÍNIMO*
 
-COMERCIAL 6 DÍAS DE SALARIO MÍNIMO
+*COMERCIAL 6 DÍAS DE SALARIO MÍNIMO*
 
-INDUSTRIAL 8 DÍAS DE SALARIO MÍNIMO
+*INDUSTRIAL 8 DÍAS DE SALARIO MÍNIMO*
 
-Por cada m3 que exceda, el costo se incrementará al rango que corresponda o.30 día de salario mínimo.
+*Por cada m3 que exceda, el costo se incrementará al rango que corresponda o.30 día de salario mínimo.*
 
-2.- Propiedad de servicio público o de particulares, 0.3 día de salario mínimo por m3.
+*2.- Propiedad de servicio público o de particulares, 0.3 día de salario mínimo por m3.*
 
-Por cada m3 de agua potable consumido, se aplicarán las tarifas mensuales del cuadro siguiente, expresadas en dsm:
+*Por cada m3 de agua potable consumido, se aplicarán las tarifas mensuales del cuadro siguiente, expresadas en dsm:*
 
-POR CADA M3 DE AGUA POTABLE CONSUMIDO EN DÍAS DE SALARIO
+*POR CADA M3 DE AGUA POTABLE CONSUMIDO EN DÍAS DE SALARIO*
 
-MÍNIMO CONSUMO-MENSUAL U RANGO N RURAL POPULAR HABITACIONAL RESIDENCIAL COMERCIAL INDUSTRIAL
+*MÍNIMO CONSUMO-MENSUAL U RANGO N RURAL POPULAR HABITACIONAL RESIDENCIAL COMERCIAL INDUSTRIAL*
 
-DE I
+*DE I*
 
-CONSUMO D A D
+*CONSUMO D A D*
 
-S.M.D. S.M.D. S.M.D. S.M.D. S.M.D. S.M.D.
+*S.M.D. S.M.D. S.M.D. S.M.D. S.M.D. S.M.D.*
 
-0-20 M3 0.020 0.025 0.029 0.040 0.050 0.0850
+*0-20 M3 0.020 0.025 0.029 0.040 0.050 0.0850*
 
-21-30 M3 0.025 0.031 0.036 0.050 0.063 0.1060
+*21-30 M3 0.025 0.031 0.036 0.050 0.063 0.1060*
 
-31-50 M3 0.030 0.037 0.043 0.060 0.076 0.1270
+*31-50 M3 0.030 0.037 0.043 0.060 0.076 0.1270*
 
-51-75 M3 0.038 0.047 0.054 0.075 0.095 0.1590
+*51-75 M3 0.038 0.047 0.054 0.075 0.095 0.1590*
 
-76-100 M3 0.043 0.053 0.061 0.085 0.107 0.1800
+*76-100 M3 0.043 0.053 0.061 0.085 0.107 0.1800*
 
-101-150 M3 0.050 0.062 0.072 0.100 0.126 0.2120
+*101-150 M3 0.050 0.062 0.072 0.100 0.126 0.2120*
 
-151-200 M3 0.075 0.093 0.108 0.150 0.189 0.3180
+*151-200 M3 0.075 0.093 0.108 0.150 0.189 0.3180*
 
-201-300 M3 0.100 0.124 0.144 0.200 0.252 0.3600
+*201-300 M3 0.100 0.124 0.144 0.200 0.252 0.3600*
 
-MAS DE 300 M3 0.125 0.155 0.180 0.250 0.315 0.4000
+*MAS DE 300 M3 0.125 0.155 0.180 0.250 0.315 0.4000*
 
-El precio de m3 consumido se obtendrá colocando el volumen total consumido en un mes, en el renglón correspondiente al rango de consumo que lo abarque y multiplicando el factor correspondiente al tipo de usuario por el valor del salario mínimo diario vigente en el estado de Morelos en la fecha de cálculo.
+*El precio de m3 consumido se obtendrá colocando el volumen total consumido en un mes, en el renglón correspondiente al rango de consumo que lo abarque y multiplicando el factor correspondiente al tipo de usuario por el valor del salario mínimo diario vigente en el estado de Morelos en la fecha de cálculo.*
 
-RURAL POPULAR HABITACIONAL RESIDENCIAL COMER INDUSTRIAL
+*RURAL POPULAR HABITACIONAL RESIDENCIAL COMER INDUSTRIAL*
 
-CIAL
+*CIAL*
 
-SMD SMD SMD SMD SMD SMD
+*SMD SMD SMD SMD SMD SMD*
 
-0.444 0.667 1.111 4.444 6.667 37.778
+*0.444 0.667 1.111 4.444 6.667 37.778*
 
-POR CADA M3 DE AGUA RESIDUAL DE DESCARGA EN DÍAS DE SALARIO MÍNIMO DESCARGA-MENSUAL U
+*POR CADA M3 DE AGUA RESIDUAL DE DESCARGA EN DÍAS DE SALARIO MÍNIMO DESCARGA-MENSUAL U*
 
-RANGO N RURAL POPULAR HABITACIONAL RESIDENCIAL COMERCIAL INDUSTRI
+*RANGO N RURAL POPULAR HABITACIONAL RESIDENCIAL COMERCIAL INDUSTRI*
 
-DE I AL
+*DE I AL*
 
-CONSUM D O A D
+*CONSUM D O A D*
 
-S.M.D. S.M.D. S.M.D. S.M.D. S.M.D. S.M.D.
+*S.M.D. S.M.D. S.M.D. S.M.D. S.M.D. S.M.D.*
 
-0-20 M3 0.008 0.010 0.012 0.016 0.020 0.034
+*0-20 M3 0.008 0.010 0.012 0.016 0.020 0.034*
 
-21-30 M3 0.010 0.012 0.014 0.020 0.025 0.042
+*21-30 M3 0.010 0.012 0.014 0.020 0.025 0.042*
 
-31-50 M3 0.012 0.015 0.017 0.024 0.030 0.051
+*31-50 M3 0.012 0.015 0.017 0.024 0.030 0.051*
 
-51-75 M3 0.015 0.019 0.022 0.030 0.038 0.064
+*51-75 M3 0.015 0.019 0.022 0.030 0.038 0.064*
 
-76-100 M3 0.017 0.021 0.024 0.034 0.043 0.072
+*76-100 M3 0.017 0.021 0.024 0.034 0.043 0.072*
 
-101-150 M3 0.020 0.025 0.029 0.040 0.050 0.085
+*101-150 M3 0.020 0.025 0.029 0.040 0.050 0.085*
 
-151-200 M3 0.030 0.037 0.043 0.060 0.076 0.127
+*151-200 M3 0.030 0.037 0.043 0.060 0.076 0.127*
 
-201-300 M3 0.040 0.050 0.058 0.080 0.101 0.170
+*201-300 M3 0.040 0.050 0.058 0.080 0.101 0.170*
 
-MAS DE M3 0.050 0.062 0.072 0.100 0.126 0.212
+*MAS DE M3 0.050 0.062 0.072 0.100 0.126 0.212*
 
-300 El precio del m3 descargado se obtendrá colocando el volumen total descargado en un mes, en el renglón correspondiente al rango de consumo que lo abarque y multiplicando el factor correspondiente al tipo de usuario por el valor del salario mínimo diario vigente en el estado de Morelos en la fecha de cálculo.
+*300 El precio del m3 descargado se obtendrá colocando el volumen total descargado en un mes, en el renglón correspondiente al rango de consumo que lo abarque y multiplicando el factor correspondiente al tipo de usuario por el valor del salario mínimo diario vigente en el estado de Morelos en la fecha de cálculo.*
 
-RURAL POPULAR HABITACIONAL RESIDENCIAL COMERCIAL INDUSTRIAL
+*RURAL POPULAR HABITACIONAL RESIDENCIAL COMERCIAL INDUSTRIAL*
 
-SMD SMD SMD SMD SMD SMD
+*SMD SMD SMD SMD SMD SMD*
 
-0.176 0.264 0.4444 1.7776 2.6668 15.1112
+*0.176 0.264 0.4444 1.7776 2.6668 15.1112*
 
-Por cada m3 de agua residual tratada consumido, se aplicarán las tarifas mensuales del cuadro siguiente, expresadas en dsm:
+*Por cada m3 de agua residual tratada consumido, se aplicarán las tarifas mensuales del cuadro siguiente, expresadas en dsm:*
 
-POR CADA M3 DE AGUA RESIDUAL TRATADA CONSUMIDO EN DÍAS DE SALARIO MÍNIMO CONSUMO-MENSUAL U RANGO N RURAL POPULAR HABITACIONAL RESIDENCIAL COMERCIAL INDUSTRIAL DE I CONSUMO D A D
+*POR CADA M3 DE AGUA RESIDUAL TRATADA CONSUMIDO EN DÍAS DE SALARIO MÍNIMO CONSUMO-MENSUAL U RANGO N RURAL POPULAR HABITACIONAL RESIDENCIAL COMERCIAL INDUSTRIAL DE I CONSUMO D A D*
 
-S.M.D. S.M.D. S.M.D. S.M.D. S.M.D. S.M.D.
+*S.M.D. S.M.D. S.M.D. S.M.D. S.M.D. S.M.D.*
 
-0-20 M3 0.010 0.012 0.014 0.020 0.025 0.042
+*0-20 M3 0.010 0.012 0.014 0.020 0.025 0.042*
 
-21-30 M3 0.012 0.016 0.018 0.025 0.032 0.053
+*21-30 M3 0.012 0.016 0.018 0.025 0.032 0.053*
 
-31-50 M3 0.015 0.018 0.021 0.030 0.038 0.064
+*31-50 M3 0.015 0.018 0.021 0.030 0.038 0.064*
 
-51-75 M3 0.019 0.024 0.027 0.037 0.048 0.080
+*51-75 M3 0.019 0.024 0.027 0.037 0.048 0.080*
 
-76-100 M3 0.021 0.026 0.030 0.042 0.053 0.090
+*76-100 M3 0.021 0.026 0.030 0.042 0.053 0.090*
 
-101-150 M3 0.025 0.031 0.036 0.050 0.063 0.106
+*101-150 M3 0.025 0.031 0.036 0.050 0.063 0.106*
 
-151-200 M3 0.037 0.046 0.054 0.075 0.094 0.159
+*151-200 M3 0.037 0.046 0.054 0.075 0.094 0.159*
 
-201-300 M3 0.050 0.062 0.072 0.100 0.126 0.212
+*201-300 M3 0.050 0.062 0.072 0.100 0.126 0.212*
 
-MAS DE 300 M3 0.062 0.077 0.090 0.125 0.157 0.265
+*MAS DE 300 M3 0.062 0.077 0.090 0.125 0.157 0.265*
 
-El precio del m3 consumido se obtendrá colocando el volumen total consumido en un mes, en el renglón correspondiente al rango de consumo que lo abarque y multiplicando el factor correspondiente al tipo de usuario por el valor del salario mínimo diario vigente en el estado de Morelos en la fecha del cálculo.
+*El precio del m3 consumido se obtendrá colocando el volumen total consumido en un mes, en el renglón correspondiente al rango de consumo que lo abarque y multiplicando el factor correspondiente al tipo de usuario por el valor del salario mínimo diario vigente en el estado de Morelos en la fecha del cálculo.*
 
-A razón de 2 días de salario mínimo por cambio de cada toma, adicional al pago de los materiales y mano de obra que se requiera, de acuerdo a la nueva ubicación con respecto a la infraestructura en operación.
+*A razón de 2 días de salario mínimo por cambio de cada toma, adicional al pago de los materiales y mano de obra que se requiera, de acuerdo a la nueva ubicación con respecto a la infraestructura en operación.*
 
-A razón de 2 días de salario mínimo por cambio de nombre en el contrato, previa presentación de la documentación legal que acredite al nuevo usuario.
+*A razón de 2 días de salario mínimo por cambio de nombre en el contrato, previa presentación de la documentación legal que acredite al nuevo usuario.*
 
-A razón de 2 días de salario mínimo por constancia de cada toma.
+*A razón de 2 días de salario mínimo por constancia de cada toma.*
 
-Se aplicarán a las siguiente cuotas, expresadas en días salario mínimo, por cada litro por segundo que se otorgue como dotación al desarrollo del que se trate, siendo estas las siguientes:
+*Se aplicarán a las siguiente cuotas, expresadas en días salario mínimo, por cada litro por segundo que se otorgue como dotación al desarrollo del que se trate, siendo estas las siguientes:*
 
-Rural: 3,000 dsm por cada litro por segundo Popular: 3,000 dsm por cada litro por segundo Habitacional: 3,000 dsm por cada litro por segundo Residencial: 3,000 dsm por cada litro por segundo Comercial: 4,500 dsm por cada litro por segundo Industrial: 6,000 dsm por cada litro por segundo
+*Rural: 3,000 dsm por cada litro por segundo Popular: 3,000 dsm por cada litro por segundo Habitacional: 3,000 dsm por cada litro por segundo Residencial: 3,000 dsm por cada litro por segundo Comercial: 4,500 dsm por cada litro por segundo Industrial: 6,000 dsm por cada litro por segundo*
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 531 publicada en el Periódico Oficial No. 3961 de 1999/01/20. Vigencia: 1999/02/01.*
 
@@ -2552,13 +2552,13 @@ El propietario, poseedor o detentador del predio, pagará los gastos que origine
 
 *REFORMA VIGENTE.- Reformados los párrafos primero y tercero por artículo único del Decreto No. 2587, publicado en el Periódico Oficial “Tierra y Libertad” No. 5637 de fecha 2018/09/26. Vigencia 2018/09/27. Antes decía: Corresponde en forma exclusiva a los Municipios, organismos operadores o en su caso a la dependencia u organismo de la Administración Pública Estatal encargado del ramo de agua potable y medio ambiente, instalar y operar los aparatos medidores, así como verificar su funcionamiento y su retiro cuando haya sufrido daños.*
 
-Los propietarios, poseedores o detentadores de predios que cuentan con las instalaciones de aparatos medidores, están obligados a informar al Municipio, al organismo operador o, en su caso a la dependencia u organismo de la Administración Pública Estatal encargado del ramo de agua potable y medio ambiente, todo daño o perjuicio causado a los mismos.
+*Los propietarios, poseedores o detentadores de predios que cuentan con las instalaciones de aparatos medidores, están obligados a informar al Municipio, al organismo operador o, en su caso a la dependencia u organismo de la Administración Pública Estatal encargado del ramo de agua potable y medio ambiente, todo daño o perjuicio causado a los mismos.*
 
 *REFORMA VIGENTE.- Reformados los párrafos primero, tercero (SIN VIGENCIA) y quinto por artículo primero del Decreto número 142 publicado en el POEM No. 4118 de 2001/05/23. Antes decían: Corresponde en forma exclusiva a los Municipios, organismos operadores o en su caso a la Secretaría de Desarrollo Ambiental, instalar y operar los aparatos medidores, así como verificar su funcionamiento y su retiro cuando haya sufrido daños.*
 
-Los propietarios, poseedores o detentadores de predios que cuentan con las instalaciones de aparatos medidores, están obligados a informar al Municipio, al organismo operador o, en su caso a la Secretaría de Desarrollo Ambiental, todo daño o perjuicio causado a los mismos.
+*Los propietarios, poseedores o detentadores de predios que cuentan con las instalaciones de aparatos medidores, están obligados a informar al Municipio, al organismo operador o, en su caso a la Secretaría de Desarrollo Ambiental, todo daño o perjuicio causado a los mismos.*
 
-Con el dictamen emitido por el Municipio, el organismo operador o en su caso, la Secretaría de Desarrollo Ambiental se reparará o sustituirá el aparato.
+*Con el dictamen emitido por el Municipio, el organismo operador o en su caso, la Secretaría de Desarrollo Ambiental se reparará o sustituirá el aparato.*
 
 *OBSERVACION: Fe de erratas publicada en el POEM No. 3755 de 1995/08/02.*
 
@@ -2684,11 +2684,11 @@ publicado en el Periódico Oficial “Tierra y Libertad” No. 5637 de fecha 201
 
 *REFORMA VIGENTE.- Se reforman las fracciones I, II, III, y IV, y se suprime el párrafo segundo, por artículo único del Decreto No. 1486 publicado en el Periódico Oficial “Tierra y Libertad” No. 5478 de fecha 2017/03/01. Vigencia 2017/03/02. Antes decía: I.- En el caso de usuarios que cometan las infracciones a que se refieren las fracciones I, II y III del artículo anterior, la sanción será de uno a veinte días de salario mínimo en el caso de los usuarios domésticos y de dos a cuarenta días en el caso de los comerciales;*
 
-II.- En el caso de los usuarios que cometan las infracciones a que se refieren las fracciones IV, V, VI, VII, VIII, IX, X y XI del artículo anterior, la sanción será de cinco a cincuenta días de salario mínimo en el caso de los usuarios domésticos y de diez a cien días en el caso de los usuarios comerciales;
+*II.- En el caso de los usuarios que cometan las infracciones a que se refieren las fracciones IV, V, VI, VII, VIII, IX, X y XI del artículo anterior, la sanción será de cinco a cincuenta días de salario mínimo en el caso de los usuarios domésticos y de diez a cien días en el caso de los usuarios comerciales;*
 
-III.- En el caso de los usuarios que cometan las infracciones a que se refieren las fracciones XII, XIII y XIV del artículo anterior, la sanción será de diez a cien días de salario mínimo en el caso de los usuarios domésticos y de veinte a doscientos días en el caso de los usuarios comerciales;
+*III.- En el caso de los usuarios que cometan las infracciones a que se refieren las fracciones XII, XIII y XIV del artículo anterior, la sanción será de diez a cien días de salario mínimo en el caso de los usuarios domésticos y de veinte a doscientos días en el caso de los usuarios comerciales;*
 
-IV.- En el caso de las personas que cometan las infracciones a que se refieren las fracciones XV y XVI del artículo anterior, la sanción será de quince a ciento cincuenta días de salario mínimo en el caso de los usuarios domésticos y de cuarenta a cuatrocientos días en el caso de los comerciales. Por salario mínimo se entenderá el vigente en la zona económica que corresponde al Estado de Morelos.
+*IV.- En el caso de las personas que cometan las infracciones a que se refieren las fracciones XV y XVI del artículo anterior, la sanción será de quince a ciento cincuenta días de salario mínimo en el caso de los usuarios domésticos y de cuarenta a cuatrocientos días en el caso de los comerciales. Por salario mínimo se entenderá el vigente en la zona económica que corresponde al Estado de Morelos.*
 
 *REFORMA SIN VIGENCIA.- Reformado el párrafo primero por artículo primero del Decreto número 142 publicado en el POEM No. 4118 de 2001/05/23. Antes decía: Las infracciones a que se refiere el artículo anterior serán sancionadas administrativamente a juicio del Municipio, del organismo operador respectivo o de la Secretaría de Desarrollo Ambiental, con multas equivalentes:*
 
@@ -2728,11 +2728,11 @@ El Municipio, el organismo operador o la Comisión Estatal del Agua, en su caso 
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 2587, publicado en el Periódico Oficial “Tierra y Libertad” No. 5637 de fecha 2018/09/26. Vigencia 2018/09/27. Antes decía: Las sanciones que correspondan por las faltas previstas en esta Ley, se impondrán sin menoscabo del pago de los daños y perjuicios causados, que el Municipio, el organismo operador o la dependencia u organismo de la Administración Pública Estatal encargado del ramo de agua potable y medio ambiente, en su caso, notificará al infractor, previa su cuantificación para que los cubra dentro del plazo que determine el propio organismo.*
 
-El Municipio, el organismo operador o la dependencia u organismo de la Administración Pública Estatal, en su caso notificarán los adeudos que tengan las personas físicas o morales, con motivo de las obras o la destrucción de las mismas que por su cuenta tengan que realizar, ante el incumplimiento de las que originalmente les correspondería realizar en los términos de la presente Ley.
+*El Municipio, el organismo operador o la dependencia u organismo de la Administración Pública Estatal, en su caso notificarán los adeudos que tengan las personas físicas o morales, con motivo de las obras o la destrucción de las mismas que por su cuenta tengan que realizar, ante el incumplimiento de las que originalmente les correspondería realizar en los términos de la presente Ley.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo primero del Decreto número 142 publicado en el POEM No. 4118 de 2001/05/23. Antes decía: Las sanciones que correspondan por las faltas previstas en esta Ley, se impondrán sin menoscabo del pago de los daños y perjuicios causados, que el Municipio, el organismo operador o la Secretaría de Desarrollo Ambiental, en su caso, notificará al infractor, previa su cuantificación para que los cubra dentro del plazo que determine el propio organismo.*
 
-El Municipio, el organismo operador o la Secretaría, en su caso notificarán los adeudos que tengan las personas físicas o morales, con motivo de las obras o la destrucción de las mismas que por su cuenta tengan que realizar, ante el incumplimiento de las que originalmente les correspondería realizar en los términos de la presente Ley.
+*El Municipio, el organismo operador o la Secretaría, en su caso notificarán los adeudos que tengan las personas físicas o morales, con motivo de las obras o la destrucción de las mismas que por su cuenta tengan que realizar, ante el incumplimiento de las que originalmente les correspondería realizar en los términos de la presente Ley.*
 
 #### CAPÍTULO SEGUNDO · RECURSOS ADMINISTRATIVOS
 
@@ -2750,15 +2750,15 @@ Derogado NOTAS
 
 *REFORMA VIGENTE.- Derogado por artículo segundo del Decreto número 142 publicado en el POEM No. 4118 de 2001/05/23. Antes decía: El recurso de reconsideración se interpondrá por escrito ante la autoridad que haya emitido la resolución o ejecutado el acto, dentro de los quince días hábiles siguientes a su notificación o de aquel en que se haya tenido conocimiento si no hubo notificación. El Municipio, los organismos o la Secretaría de Desarrollo Ambiental, en su caso proporcionará los formatos correspondientes.*
 
-En dicho escrito se expresará:
+*En dicho escrito se expresará:*
 
-I.- El nombre y domicilio del recurrente, los agravios que le causen la resolución o el acto impugnado y los elementos de prueba que se consideren necesarios. Al escrito se acompañarán las constancias que acrediten la personalidad del recurrente, cuando actúe en nombre de otro o de personas morales. No se podrán ofrecer como elementos de prueba la testimonial ni la confesional;
+*I.- El nombre y domicilio del recurrente, los agravios que le causen la resolución o el acto impugnado y los elementos de prueba que se consideren necesarios. Al escrito se acompañarán las constancias que acrediten la personalidad del recurrente, cuando actúe en nombre de otro o de personas morales. No se podrán ofrecer como elementos de prueba la testimonial ni la confesional;*
 
-II.- La fecha en que tuvo conocimiento de la resolución recurrida, anexando la documentación respectiva;
+*II.- La fecha en que tuvo conocimiento de la resolución recurrida, anexando la documentación respectiva;*
 
-III.- El acto o resolución que se impugne; y
+*III.- El acto o resolución que se impugne; y*
 
-IV.- La mención de la autoridad que haya dictado la resolución u ordenado o ejecutado el acto. OBSERVACION: Fe de erratas publicada en el POEM No. 3755 de 1995/08/02.
+*IV.- La mención de la autoridad que haya dictado la resolución u ordenado o ejecutado el acto. OBSERVACION: Fe de erratas publicada en el POEM No. 3755 de 1995/08/02.*
 
 ###### ARTÍCULO 127.
 
@@ -2766,7 +2766,7 @@ Derogado NOTAS
 
 *REFORMA VIGENTE.- Derogado por artículo segundo del Decreto número 142 publicado en el POEM No. 4118 de 2001/05/23. Antes decía: La autoridad, al recibir el recurso, verificará si éste fue interpuesto en tiempo, admitiéndolo o rechazándolo.*
 
-En caso de admisión, decretará, en su caso, la suspensión del acto, y desahogará las pruebas que procedan en un plazo que no excederá de veinte días hábiles contados a partir de la notificación del proveído de admisión.
+*En caso de admisión, decretará, en su caso, la suspensión del acto, y desahogará las pruebas que procedan en un plazo que no excederá de veinte días hábiles contados a partir de la notificación del proveído de admisión.*
 
 ###### ARTÍCULO 128.
 

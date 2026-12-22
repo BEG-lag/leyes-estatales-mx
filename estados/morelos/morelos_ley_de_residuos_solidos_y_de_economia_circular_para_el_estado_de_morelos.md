@@ -61,15 +61,15 @@ XII. Los propietarios o poseedores de predios de dominio privado y los titulares
 
 *REFORMA VIGENTE.- Se adiciona la fracción XII, por ARTÍCULO PRIMERO dispositivo del Decreto No. 162, publicado en el Periódico Oficial “Tierra y Libertad”, número 6421, de fecha 2025/04/30. Vigencia: 2025/05/01.*
 
-*REFORMA VIGENTE.- Se reforman las fracciones VIII, IX y X, y se adiciona la fracción XI del Artículo 2, por ARTÍCULO ÚNICO del Decreto No. 459, publicado en el Periódico Oficial “Tierra y Libertad” No. 6109, de fecha: 2022/08/31. Vigencia: 2022/09/01. Antes decía: ARTÍCULO \*2. …*
+*REFORMA VIGENTE.- Se reforman las fracciones VIII, IX y X, y se adiciona la fracción XI del Artículo 2, por ARTÍCULO ÚNICO del Decreto No. 459, publicado en el Periódico Oficial “Tierra y Libertad” No. 6109, de fecha: 2022/08/31. Vigencia: 2022/09/01. Antes decía: ARTÍCULO 2. …*
 
-I. a la VII. …
+*I. a la VII. …*
 
-VIII. Establecer indicadores de desempeño para evaluar la adecuada aplicación de la presente ley; y
+*VIII. Establecer indicadores de desempeño para evaluar la adecuada aplicación de la presente ley; y*
 
-IX. Las medidas de seguridad, sanciones, reparación del daño y recursos de inconformidad.
+*IX. Las medidas de seguridad, sanciones, reparación del daño y recursos de inconformidad.*
 
-X. La transición paulatina al uso de materiales reutilizables, y con esto prohibir gradualmente el uso y distribución gratuita u onerosa de los plásticos de un solo uso, en cualquier establecimiento mercantil para prestar sus servicios ubicado en territorio del estado de Morelos;
+*X. La transición paulatina al uso de materiales reutilizables, y con esto prohibir gradualmente el uso y distribución gratuita u onerosa de los plásticos de un solo uso, en cualquier establecimiento mercantil para prestar sus servicios ubicado en territorio del estado de Morelos;*
 
 *REFORMA SIN VIGENCIA.- Adicionada la fracción X por artículo primero del Decreto No. 451, publicado en el Periódico Oficial “Tierra y Libertad” No. 5773 de fecha 2020/01/17. Vigencia: 2020/01/18.*
 
@@ -121,15 +121,15 @@ XXI. Establecer acciones contundentes a evitar la contaminación del agua, elimi
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se Adiciona la fracción XVIII, recorriéndose la subsecuente en su orden al Artículo 3; por ARTÍCULO ÚNICO del Decreto No. 459, publicado en el Periódico Oficial “Tierra y Libertad” No. 6109, de fecha: 2022/08/31. Vigencia: 2022/09/01. Antes decía: ARTÍCULO \*3.- …*
+*REFORMA VIGENTE.- Se Adiciona la fracción XVIII, recorriéndose la subsecuente en su orden al Artículo 3; por ARTÍCULO ÚNICO del Decreto No. 459, publicado en el Periódico Oficial “Tierra y Libertad” No. 6109, de fecha: 2022/08/31. Vigencia: 2022/09/01. Antes decía: ARTÍCULO 3.- …*
 
-I. a la XVII. …
+*I. a la XVII. …*
 
-XVIII. Definir planes, programas, estrategias y acciones para el manejo de residuos sólidos, conjugando las variables económicas, sociales, culturales, técnicas, sanitarias y ambientales;
+*XVIII. Definir planes, programas, estrategias y acciones para el manejo de residuos sólidos, conjugando las variables económicas, sociales, culturales, técnicas, sanitarias y ambientales;*
 
-XIX. Asegurar que las tasas o tarifas que se cobren por la prestación de servicios de residuos sólidos se fijen, en función de su costo real, calidad y eficiencia; y
+*XIX. Asegurar que las tasas o tarifas que se cobren por la prestación de servicios de residuos sólidos se fijen, en función de su costo real, calidad y eficiencia; y*
 
-XX. Establecer acciones contundentes a evitar la contaminación del agua, eliminando el arrojo de residuos sólidos en cuerpos o cursos de este elemento natural.
+*XX. Establecer acciones contundentes a evitar la contaminación del agua, eliminando el arrojo de residuos sólidos en cuerpos o cursos de este elemento natural.*
 
 *REFORMA VIGENTE.- Reformada la fracción IX por artículo primero del Decreto No. 451, publicado en el Periódico Oficial “Tierra y Libertad” No. 5773 de fecha 2020/01/17. Vigencia: 2020/01/18. Antes decía: IX. Establecer un sistema de responsabilidad compartida y de manejo de los residuos sólidos, desde la generación hasta su disposición final, a fin de evitar situaciones de riesgo e impactos negativos a la salud humana y el ambiente, sin perjuicio de las medidas técnicamente necesarias para el mejor manejo de los residuos sólidos;*
 
@@ -287,11 +287,11 @@ XLVIII. Restauración: Es devolver un ecosistema, hábitat, casa o instalación 
 
 *REFORMA VIGENTE.- Se Reforman las fracciones XXVI y XXVII; y se Adicionan las fracciones XXVIII a la fracción XLVII al Artículo 7, por Artículo PRIMERO y SEGUNDO del Decreto No. 734, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6170, de fecha: 2023/02/15. Vigencia: 2023/02/16. Antes decía: Artículo 7.- …*
 
-I. a la XXV. …
+*I. a la XXV. …*
 
-XXVI. Valorización: Principio y conjunto de acciones asociadas cuyo objetivo es recuperar el valor remanente o el poder calorífico de los materiales que componen los residuos, mediante su reincorporación en procesos productivos, bajo criterios de responsabilidad compartida, manejo integral y eficiencia ambiental, tecnológica y económica; y
+*XXVI. Valorización: Principio y conjunto de acciones asociadas cuyo objetivo es recuperar el valor remanente o el poder calorífico de los materiales que componen los residuos, mediante su reincorporación en procesos productivos, bajo criterios de responsabilidad compartida, manejo integral y eficiencia ambiental, tecnológica y económica; y*
 
-XXVII. Vulnerabilidad: Conjunto de condiciones que limitan la capacidad de defensa o de amortiguamiento ante una situación de amenaza y confieren a las poblaciones humanas, ecosistemas y bienes, un alto grado de susceptibilidad a los efectos adversos que puede ocasionar el manejo de los materiales o residuos, que por sus volúmenes y características intrínsecas, sean capaces de provocar daños al ambiente.
+*XXVII. Vulnerabilidad: Conjunto de condiciones que limitan la capacidad de defensa o de amortiguamiento ante una situación de amenaza y confieren a las poblaciones humanas, ecosistemas y bienes, un alto grado de susceptibilidad a los efectos adversos que puede ocasionar el manejo de los materiales o residuos, que por sus volúmenes y características intrínsecas, sean capaces de provocar daños al ambiente.*
 
 *REFORMA VIGENTE.- Adicionadas las fracciones I BIS, inciso a), b), c), V BIS, XII BIS y XXI BIS por artículo primero del Decreto No. 451, publicado en el Periódico Oficial “Tierra y Libertad” No. 5773 de fecha 2020/01/17. Vigencia: 2020/01/18.*
 
@@ -373,41 +373,41 @@ XXXIII. Formular, establecer y evaluar los sistemas de manejo de Economía Circu
 
 *REFORMA VIGENTE.- Se Reforman las fracciones XXVIII y XXIX; y se adicionan las fracciones XXX a la fracción XXXIII al Artículo 8, por ARTÍCULO PRIMERO y SEGUNDO del Decreto No. 734, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6170, de fecha: 2023/02/15. Vigencia: 2023/02/16. Antes decía: Artículo 8.- …*
 
-I a la XXVII. …
+*I a la XXVII. …*
 
-XXVIII. Establecer y fomentar estrategias administrativas y de gestión para la transición paulatina al uso de materiales reutilizables, así como para la prohibición gradual de materiales reutilizables, así como para la prohibición gradual del uso de plásticos de un solo uso en cualquier establecimiento mercantil para prestar sus servicios ubicado en territorio del estado de Morelos;
+*XXVIII. Establecer y fomentar estrategias administrativas y de gestión para la transición paulatina al uso de materiales reutilizables, así como para la prohibición gradual de materiales reutilizables, así como para la prohibición gradual del uso de plásticos de un solo uso en cualquier establecimiento mercantil para prestar sus servicios ubicado en territorio del estado de Morelos;*
 
-XXIX. Fomentar el aprovechamiento de la materia orgánica de los residuos sólidos urbanos en procesos de generación de energía en coordinación con los municipios; y,
+*XXIX. Fomentar el aprovechamiento de la materia orgánica de los residuos sólidos urbanos en procesos de generación de energía en coordinación con los municipios; y,*
 
-XXX. Promover la investigación y el desarrollo de tecnologías y acciones que permitan prevenir, controlar y reducir la contaminación por la utilización de bolsas de plásticos de uso único, que se entreguen a título gratuito, de manera onerosa o con motivo de cualquier acto comercial, para transportación, carga o traslado al consumidor final.
+*XXX. Promover la investigación y el desarrollo de tecnologías y acciones que permitan prevenir, controlar y reducir la contaminación por la utilización de bolsas de plásticos de uso único, que se entreguen a título gratuito, de manera onerosa o con motivo de cualquier acto comercial, para transportación, carga o traslado al consumidor final.*
 
-*REFORMA VIGENTE.- Se Reforman las fracciones XIII y XXVIII (sin vigencia), y se Adiciona la fracción XXIX (sin vigencia), recorriéndose la subsecuente en su orden al Artículo 8; por ARTÍCULO ÚNICO del Decreto No. 459, publicado en el Periódico Oficial “Tierra y Libertad” No. 6109, de fecha: 2022/08/31. Vigencia: 2022/09/01. Antes decía: ARTÍCULO \*8.- …*
+*REFORMA VIGENTE.- Se Reforman las fracciones XIII y XXVIII (sin vigencia), y se Adiciona la fracción XXIX (sin vigencia), recorriéndose la subsecuente en su orden al Artículo 8; por ARTÍCULO ÚNICO del Decreto No. 459, publicado en el Periódico Oficial “Tierra y Libertad” No. 6109, de fecha: 2022/08/31. Vigencia: 2022/09/01. Antes decía: ARTÍCULO 8.- …*
 
-I. a la XII. …
+*I. a la XII. …*
 
-XIII. La vigilancia de las normas oficiales mexicanas expedidas por la Federación a las que deberán sujetarse los sitios, el diseño, la construcción y la operación de las instalaciones destinadas a la disposición final de los residuos sólidos;
+*XIII. La vigilancia de las normas oficiales mexicanas expedidas por la Federación a las que deberán sujetarse los sitios, el diseño, la construcción y la operación de las instalaciones destinadas a la disposición final de los residuos sólidos;*
 
-XIV. a la XXVII. …
+*XIV. a la XXVII. …*
 
-XXVIII. Establecer y fomentar estrategias administrativas y de gestión para la transición paulatina al uso de materiales reutilizables, así como para la prohibición gradual de materiales reutilizables, así como para la prohibición gradual del uso de plásticos de un solo uso en cualquier establecimiento mercantil para prestar sus servicios ubicado en territorio del estado de Morelos;
+*XXVIII. Establecer y fomentar estrategias administrativas y de gestión para la transición paulatina al uso de materiales reutilizables, así como para la prohibición gradual de materiales reutilizables, así como para la prohibición gradual del uso de plásticos de un solo uso en cualquier establecimiento mercantil para prestar sus servicios ubicado en territorio del estado de Morelos;*
 
-XXIX. Promover la investigación y el desarrollo de tecnologías y acciones que permitan prevenir, controlar y reducir la contaminación por la utilización de bolsas de plásticos de uso único, que se entreguen a título gratuito, de manera onerosa o con motivo de cualquier acto comercial, para transportación, carga o traslado al consumidor final;
+*XXIX. Promover la investigación y el desarrollo de tecnologías y acciones que permitan prevenir, controlar y reducir la contaminación por la utilización de bolsas de plásticos de uso único, que se entreguen a título gratuito, de manera onerosa o con motivo de cualquier acto comercial, para transportación, carga o traslado al consumidor final;*
 
-XXX. Impulsar la investigación, desarrollo y aplicación de tecnologías, equipos, materiales, sistemas y procesos que fomenten la Economía Circular;
+*XXX. Impulsar la investigación, desarrollo y aplicación de tecnologías, equipos, materiales, sistemas y procesos que fomenten la Economía Circular;*
 
-XXXI. Promover la participación de los sectores privado y social en el diseño e instrumentación de acciones para fomentar la Economía Circular, conforme a los lineamientos de esta Ley, sus reglamentos y las normas estatales correspondientes;
+*XXXI. Promover la participación de los sectores privado y social en el diseño e instrumentación de acciones para fomentar la Economía Circular, conforme a los lineamientos de esta Ley, sus reglamentos y las normas estatales correspondientes;*
 
-XXXII. Promover la educación y capacitación continua de personas, grupos u organizaciones de todos los sectores de la sociedad, para fomentar entre la población, una cultura de corresponsabilidad ambiental en el ámbito de la producción y consumo de bienes, bajo el concepto de Economía Circular; y
+*XXXII. Promover la educación y capacitación continua de personas, grupos u organizaciones de todos los sectores de la sociedad, para fomentar entre la población, una cultura de corresponsabilidad ambiental en el ámbito de la producción y consumo de bienes, bajo el concepto de Economía Circular; y*
 
-XXXIII. Formular, establecer y evaluar los sistemas de manejo de Economía Circular del Gobierno Estatal.
+*XXXIII. Formular, establecer y evaluar los sistemas de manejo de Economía Circular del Gobierno Estatal.*
 
 *REFORMA VIGENTE.- Reformadas las fracciones XXV y XXVI y adicionadas las fracciones XXVII, XXVIII (sin vigencia) y XXIX (sin vigencia) por artículo primero del Decreto No. 451, publicado en el Periódico Oficial “Tierra y Libertad” No. 5773 de fecha 2020/01/17. Vigencia: 2020/01/18. Antes decía: XXV. Elaborar, difundir y aplicar programas mediante los cuales se dé a conocer a la población del Estado, sobre los efectos que genera la utilización de plásticos no biodegradables, con el fin de reducir el consumo de bolsas, envases, embalajes o empaques no biodegradables;*
 
-XXVI. Vigilar que la producción y el consumo de productos plásticos se sujeten a los criterios de sustentabilidad, que establezca para tal efecto la Secretaría.
+*XXVI. Vigilar que la producción y el consumo de productos plásticos se sujeten a los criterios de sustentabilidad, que establezca para tal efecto la Secretaría.*
 
 *REFORMA VIGENTE.- Reformado el párrafo primero y la fracción XXVI (sin vigencia) por artículo ÚNICO del Decreto No. 1471, publicado en el Periódico Oficial “Tierra y Libertad” No. 5199 de fecha 2014/06/25. Vigencia 2014/06/26. Antes decían: Corresponde al Ejecutivo Estatal, a través de la Comisión Estatal de Agua y Medio Ambiente, las siguientes atribuciones:*
 
-XXVI. Vigilar que la producción y el consumo de productos plásticos se sujeten a los criterios de sustentabilidad, que establezca para tal efecto la Comisión en su reglamento.
+*XXVI. Vigilar que la producción y el consumo de productos plásticos se sujeten a los criterios de sustentabilidad, que establezca para tal efecto la Comisión en su reglamento.*
 
 *REFORMA VIGENTE.- Adicionada la fracción XXV por Artículo Primero del Decreto No. 1035 publicado en el Periódico Oficial “Tierra y Libertad” No. 4884 de fecha 2011/04/06.*
 
@@ -477,25 +477,25 @@ XXVIII. Participar y aplicar, en colaboración con el gobierno estatal, instrume
 
 *REFORMA VIGENTE.- Se Reforman las fracciones XXV y XXVI; y se Adicionan las fracciones XXVII y XXVIII del Artículo 9, por ARTÍCULO PRIMERO y SEGUNDO del Decreto No. 734, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6170, de fecha: 2023/02/15. Valencia: 2023/02/16. Antes decía: Artículo 9.- …*
 
-I a la XXIV. …
+*I a la XXIV. …*
 
-XXV. Controlar los residuos sólidos urbanos y en coordinación con el Ejecutivo Estatal, aprovechar la materia orgánica en procesos de generación de energía.
+*XXV. Controlar los residuos sólidos urbanos y en coordinación con el Ejecutivo Estatal, aprovechar la materia orgánica en procesos de generación de energía.*
 
-XXVI. Llevar un registro y control de empresas y particulares concesionarios dedicados a la prestación del servicio de limpia de su competencia; y,
+*XXVI. Llevar un registro y control de empresas y particulares concesionarios dedicados a la prestación del servicio de limpia de su competencia; y,*
 
-*REFORMA VIGENTE.- Se Reforman las fracciones XXIV y XXVI (sin vigencia), y se Adiciona la fracción XXV, recorriéndose la subsecuente en su orden al Artículo 9; por ARTÍCULO ÚNICO del Decreto No. 459, publicado en el Periódico Oficial “Tierra y Libertad” No. 6109, de fecha: 2022/08/31. Vigencia: 2022/09/01. Antes decía: ARTÍCULO \*9.- …*
+*REFORMA VIGENTE.- Se Reforman las fracciones XXIV y XXVI (sin vigencia), y se Adiciona la fracción XXV, recorriéndose la subsecuente en su orden al Artículo 9; por ARTÍCULO ÚNICO del Decreto No. 459, publicado en el Periódico Oficial “Tierra y Libertad” No. 6109, de fecha: 2022/08/31. Vigencia: 2022/09/01. Antes decía: ARTÍCULO 9.- …*
 
-I. a la XXIII. …
+*I. a la XXIII. …*
 
-XXIV. Organizar e implantar los esquemas administrat0ivos(sic) requeridos para recabar el pago por los servicios de recolección, transporte, tratamiento y disposición final de los residuos sólidos que no estén expresamente atribuidos a la Federación y la aplicación de los recursos resultantes al fortalecimiento de los sistemas de limpia, así como hacerlos del conocimiento público;
+*XXIV. Organizar e implantar los esquemas administrat0ivos(sic) requeridos para recabar el pago por los servicios de recolección, transporte, tratamiento y disposición final de los residuos sólidos que no estén expresamente atribuidos a la Federación y la aplicación de los recursos resultantes al fortalecimiento de los sistemas de limpia, así como hacerlos del conocimiento público;*
 
-XXV. Llevar un registro y control de empresas y particulares concesionarios dedicados a la prestación del servicio de limpia de su competencia;
+*XXV. Llevar un registro y control de empresas y particulares concesionarios dedicados a la prestación del servicio de limpia de su competencia;*
 
-XXVI. Establecer el registro de planes de manejo de residuos sólidos urbanos, así como programas para la instalación de sistemas destinados a su recolección, acopio, almacenamiento, transporte, tratamiento, valorización y disposición final, conforme a los lineamientos establecidos en la presente Ley, las Normas Oficiales Mexicanas y las Normas Técnicas Ambientales que al efecto se emitan, en el ámbito de su competencia.
+*XXVI. Establecer el registro de planes de manejo de residuos sólidos urbanos, así como programas para la instalación de sistemas destinados a su recolección, acopio, almacenamiento, transporte, tratamiento, valorización y disposición final, conforme a los lineamientos establecidos en la presente Ley, las Normas Oficiales Mexicanas y las Normas Técnicas Ambientales que al efecto se emitan, en el ámbito de su competencia.*
 
-XXVII.Capacitar a los sectores de la población sobre la prevención de la generación, economía circular, gestión y manejo integral de los residuos; y,
+*XXVII.Capacitar a los sectores de la población sobre la prevención de la generación, economía circular, gestión y manejo integral de los residuos; y,*
 
-XXVIII. Participar y aplicar, en colaboración con el gobierno estatal, instrumentos económicos que incentiven el desarrollo, adopción y despliegue de tecnología y materiales según los principios de la Economía Circular.
+*XXVIII. Participar y aplicar, en colaboración con el gobierno estatal, instrumentos económicos que incentiven el desarrollo, adopción y despliegue de tecnología y materiales según los principios de la Economía Circular.*
 
 *REFORMA VIGENTE.- Reformada la fracción I por artículo ÚNICO del Decreto No. 1471, publicado en el Periódico Oficial “Tierra y Libertad” No. 5199 de fecha 2014/06/25. Vigencia 2014/06/26. Antes decía: I. La formulación, conducción y evaluación de la política de residuos sólidos en el ámbito Municipal con base en la política que expida el Ejecutivo Estatal, a través de su órgano responsable que en este caso será la Comisión Estatal de Agua y Medio Ambiente*
 
@@ -629,7 +629,7 @@ No se sancionará a aquellas unidades económicas que proporcionen para el acarr
 
 *REFORMA VIGENTE.- Reformados los párrafos primero y segundo por artículo ÚNICO del Decreto No. 1471, publicado en el Periódico Oficial “Tierra y Libertad” No. 5199 de fecha 2014/06/25. Vigencia 2014/06/26. Antes decían: El Ejecutivo del Estado de Morelos, a través de la Comisión, y los Municipios, en la esfera de su competencia, promoverán la participación de todos los sectores de la sociedad en la prevención de la generación, la valorización y gestión integral de residuos, previendo lo establecido en los ordenamientos vigentes aplicables, para lo cual:*
 
-Sólo se podrán utilizar bolsas de plástico que reúnan los estándares tecnológicos para su degradación, que para tal efecto establezca la Comisión en su Reglamento.
+*Sólo se podrán utilizar bolsas de plástico que reúnan los estándares tecnológicos para su degradación, que para tal efecto establezca la Comisión en su Reglamento.*
 
 *REFORMA SIN VIGENCIA.- Adicionada la fracción VI por Artículo Primero del Decreto No. 1035 publicado en el Periódico Oficial “Tierra y Libertad” No. 4884 de fecha 2011/04/06.*
 
@@ -871,9 +871,9 @@ XI. La promoción de la cultura, la educación continua y capacitación en mater
 
 *REFORMA VIGENTE.- Se reforma la fracción I, por ARTÍCULO SEGUNDO dispositivo del Decreto No. 162, publicado en el Periódico Oficial “Tierra y Libertad”, número 6421, de fecha 2025/04/30. Vigencia: 2025/05/01. Antes decía: ARTÍCULO 39. …*
 
-I. Remedición de sitios contaminados con residuos sólidos;
+*I. Remedición de sitios contaminados con residuos sólidos;*
 
-II. a la XI. …
+*II. a la XI. …*
 
 ##### SECCIÓN VI · DE LA INFORMACIÓN SOBRE RESIDUOS SÓLIDOS
 
@@ -961,13 +961,13 @@ b. Inorgánicos
 
 *REFORMA VIGENTE.- Se reforma el inciso m y se adiciona el inciso n, por ARTÍCULO PRIMERO dispositivo del Decreto No. 555, publicado en el Periódico Oficial “Tierra y Libertad”, número 6479, de fecha 2025/10/15. Vigencia: 2026/01/01. Antes decía: ARTÍCULO 45. …*
 
-I. …
+*I. …*
 
-a) a la l) …
+*a) a la l) …*
 
-m) Los demás que se lleguen a determinar por otras disposiciones jurídicas aplicables.
+*m) Los demás que se lleguen a determinar por otras disposiciones jurídicas aplicables.*
 
-II. …
+*II. …*
 
 ###### ARTÍCULO 46.
 
@@ -1385,7 +1385,7 @@ La Procuraduría y los ayuntamientos en el ámbito de su competencia, podrán re
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se Reforma el Artículo 93, por Artículo PRIMERO del Decreto No. 734, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6170, de fecha: 2023/02/15. Vigencia: 2023/02/16. Antes decía: ARTÍCULO \*93. La Secretaría y los Ayuntamientos en el ámbito de su competencia, podrán realizar actos de inspección y vigilancia en materia de residuos sólidos, por conducto del personal autorizado, con el objeto de verificar el cumplimiento de lo dispuesto en esta Ley, en la Ley General de Residuos, las Normas Oficiales Mexicanas aplicables y las demás disposiciones que de ellas se deriven, ajustando su actuación en materia de residuos peligrosos a lo dispuesto en los convenios que para tal efecto suscriba y en su defecto en la Ley General de Residuos.*
+*REFORMA VIGENTE.- Se Reforma el Artículo 93, por Artículo PRIMERO del Decreto No. 734, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6170, de fecha: 2023/02/15. Vigencia: 2023/02/16. Antes decía: ARTÍCULO 93. La Secretaría y los Ayuntamientos en el ámbito de su competencia, podrán realizar actos de inspección y vigilancia en materia de residuos sólidos, por conducto del personal autorizado, con el objeto de verificar el cumplimiento de lo dispuesto en esta Ley, en la Ley General de Residuos, las Normas Oficiales Mexicanas aplicables y las demás disposiciones que de ellas se deriven, ajustando su actuación en materia de residuos peligrosos a lo dispuesto en los convenios que para tal efecto suscriba y en su defecto en la Ley General de Residuos.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo ÚNICO del Decreto No. 1471, publicado en el Periódico Oficial “Tierra y Libertad” No. 5199 de fecha 2014/06/25. Vigencia 2014/06/26. Antes decía: La Comisión y los Ayuntamientos en el ámbito de su competencia, podrán realizar actos de inspección y vigilancia en materia de residuos sólidos, por conducto del personal autorizado, con el objeto de verificar el cumplimiento de lo dispuesto en esta Ley, en la Ley General de Residuos, las Normas Oficiales Mexicanas aplicables y las demás disposiciones que de ellas se deriven, ajustando su actuación en materia de residuos peligrosos a lo dispuesto en los convenios que para tal efecto suscriba y en su defecto en la Ley General de Residuos.*
 
@@ -1413,9 +1413,9 @@ Las demás que establezcan las leyes y reglamentos aplicables
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se Reforma el Artículo 95, por Artículo PRIMERO del Decreto No. 734, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6170, de fecha: 2023/02/15. Vigencia: 2023/02/16. Antes decía: ARTÍCULO \*95. Las violaciones que las personas físicas o morales, Entidades Públicas y Privadas, cometan a las disposiciones de la presente Ley, a su Reglamento y demás ordenamientos que de ella emanen, constituyen infracciones que serán sancionadas administrativamente por la Secretaría o por la autoridad municipal competente, según corresponda, sin perjuicio de las responsabilidades penales que resulten de conformidad con los ordenamientos aplicables, mismas que serán sancionadas con:*
+*REFORMA VIGENTE.- Se Reforma el Artículo 95, por Artículo PRIMERO del Decreto No. 734, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6170, de fecha: 2023/02/15. Vigencia: 2023/02/16. Antes decía: ARTÍCULO 95. Las violaciones que las personas físicas o morales, Entidades Públicas y Privadas, cometan a las disposiciones de la presente Ley, a su Reglamento y demás ordenamientos que de ella emanen, constituyen infracciones que serán sancionadas administrativamente por la Secretaría o por la autoridad municipal competente, según corresponda, sin perjuicio de las responsabilidades penales que resulten de conformidad con los ordenamientos aplicables, mismas que serán sancionadas con:*
 
-…
+*…*
 
 *REFORMA SIN VIGENCIA.- Reformado el párrafo primero por artículo ÚNICO del Decreto No. 1471, publicado en el Periódico Oficial “Tierra y Libertad” No. 5199 de fecha 2014/06/25. Vigencia 2014/06/26. Antes decía: Las violaciones que las personas físicas o morales, entidades públicas y privadas, cometan a las disposiciones de la presente Ley, a su Reglamento y demás ordenamientos que de ella emanen, constituyen infracciones que serán sancionadas administrativamente por la Comisión o por la autoridad municipal competente, según corresponda, sin perjuicio de las responsabilidades penales que resulten de conformidad con los ordenamientos aplicables, mismas que serán sancionadas con:*
 
@@ -1501,37 +1501,37 @@ IV. Es obligación de los infractores la de realizar la remediación del sitio c
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el inciso a) de la fracción I, por ARTÍCULO ÚNICO del Decreto No. 1087, publicado en el Periódico Oficial “Tierra y Libertad”, número 6562, de fecha 2026/05/27. Vigencia: 2026/05/28. Antes decía: ARTÍCULO \*98. …*
+*REFORMA VIGENTE.- Se reforma el inciso a) de la fracción I, por ARTÍCULO ÚNICO del Decreto No. 1087, publicado en el Periódico Oficial “Tierra y Libertad”, número 6562, de fecha 2026/05/27. Vigencia: 2026/05/28. Antes decía: ARTÍCULO 98. …*
 
-I. …
+*I. …*
 
-a) Con el equivalente de 5 a 99 veces el valor diario de la Unidad de Medida y Actualización, al momento de imponer la sanción, a quienes incurran en los supuestos previstos en las fracciones: I, II, XI, XV, XVII y XVIII;
+*a) Con el equivalente de 5 a 99 veces el valor diario de la Unidad de Medida y Actualización, al momento de imponer la sanción, a quienes incurran en los supuestos previstos en las fracciones: I, II, XI, XV, XVII y XVIII;*
 
-b) y c) …
+*b) y c) …*
 
-II. a la IV. …
+*II. a la IV. …*
 
 *REFORMA VIGENTE.- Se adiciona la fracción IV, por ARTÍCULO PRIMERO dispositivo del Decreto No. 162, publicado en el Periódico Oficial “Tierra y Libertad”, número 6421, de fecha 2025/04/30. Vigencia: 2025/05/01.*
 
 *REFORMA VIGENTE.- Reformada la fracción I, incisos a) y c) por artículo primero del Decreto No. 451, publicado en el Periódico Oficial “Tierra y Libertad” No. 5773 de fecha 2020/01/17. Vigencia: 2020/01/18. Antes decía: I. Multa que se determinará en los casos y montos siguientes:*
 
-a) Con el equivalente de 5 a 99 veces el valor diario de la Unidad de Medida y Actualización, al momento de imponer la sanción, a quienes incurran en los supuestos previstos en las fracciones: I, II, XI, XV, XVII;
+*a) Con el equivalente de 5 a 99 veces el valor diario de la Unidad de Medida y Actualización, al momento de imponer la sanción, a quienes incurran en los supuestos previstos en las fracciones: I, II, XI, XV, XVII;*
 
-c) Con el equivalente de 5,000 a 25,000 veces el valor diario de la Unidad de Medida y Actualización, al momento de imponer la sanción, a quienes incurran en el supuesto previsto en la fracciones IV, V, VIII, X, XVI, XVIII;
+*c) Con el equivalente de 5,000 a 25,000 veces el valor diario de la Unidad de Medida y Actualización, al momento de imponer la sanción, a quienes incurran en el supuesto previsto en la fracciones IV, V, VIII, X, XVI, XVIII;*
 
 *REFORMA VIGENTE.- Reformada la fracción I incisos a), b) (único vigente) y c), por artículo único del Decreto No. 1483, publicado en el Periódico Oficial “Tierra y Libertad” No. 5478 de fecha 2017/03/01. Vigencia 2017/03/02. Antes decía: a) Con el equivalente de 5 a 99 días de salario mínimo general vigente en el Estado, al momento de imponer la sanción, a quienes incurran en los supuestos previstos en las fracciones: I, II, XI, XV, XVII;*
 
-b) Con el equivalente de 100 A 1000 días de salario mínimo general vigente en el Estado, al momento de imponer la sanción, a quienes incurran en los supuestos previstos en las fracciones: III, VI, VII, IX, XII, XIII, XIV;
+*b) Con el equivalente de 100 A 1000 días de salario mínimo general vigente en el Estado, al momento de imponer la sanción, a quienes incurran en los supuestos previstos en las fracciones: III, VI, VII, IX, XII, XIII, XIV;*
 
-c) Con el equivalente de 5,000 a 25,000 días de salario mínimo general vigente en el Estado, al momento de imponer la sanción, a quienes incurran en el supuesto previsto en la fracciones IV, V, VIII, X, XVI, XVIII;
+*c) Con el equivalente de 5,000 a 25,000 días de salario mínimo general vigente en el Estado, al momento de imponer la sanción, a quienes incurran en el supuesto previsto en la fracciones IV, V, VIII, X, XVI, XVIII;*
 
 *REFORMA VIGENTE.- Reformado por Artículo Segundo del Decreto No. 1035 publicado en el Periódico Oficial “Tierra y Libertad” No. 4884 de fecha 2011/04/06. Antes decía: I. Multa que se determinará en los casos y montos siguientes:*
 
-a) Con el equivalente de 5 a 99 días de salario mínimo general vigente en el Estado, al momento de imponer la sanción, a quienes incurran en los supuestos previstos en las fracciones: I, X, XIV, XVI;
+*a) Con el equivalente de 5 a 99 días de salario mínimo general vigente en el Estado, al momento de imponer la sanción, a quienes incurran en los supuestos previstos en las fracciones: I, X, XIV, XVI;*
 
-b) Con el equivalente de 100 A 1000 días de salario mínimo general vigente en el Estado, al momento de imponer la sanción, a quienes incurran en los supuestos previstos en las fracciones: II, V, VI, VIII, XI, XII, XIII;
+*b) Con el equivalente de 100 A 1000 días de salario mínimo general vigente en el Estado, al momento de imponer la sanción, a quienes incurran en los supuestos previstos en las fracciones: II, V, VI, VIII, XI, XII, XIII;*
 
-c) Con el equivalente de 5,000 a 25,000 días de salario mínimo general vigente en el Estado, al momento de imponer la sanción, a quienes incurran en el supuesto previsto en la fracciones III, IV, VII, IX, XV;
+*c) Con el equivalente de 5,000 a 25,000 días de salario mínimo general vigente en el Estado, al momento de imponer la sanción, a quienes incurran en el supuesto previsto en la fracciones III, IV, VII, IX, XV;*
 
 ###### ARTÍCULO 99.
 
@@ -1559,7 +1559,7 @@ Lo anterior no exime al infractor para realizar el trámite correspondiente ante
 
 *REFORMA VIGENTE.- Se Reforma el Artículo 101, por ARTÍCULO PRIMERO del Decreto No. 734, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6170, de fecha: 2023/02/15. Vigencia: 2023/02/16. Antes decía: Artículo 101.- La Secretaría o la autoridad municipal competente, fundamentando y motivando plenamente su decisión, podrá otorgar al infractor, cuando no haya comisión de delitos, la opción de pagar la multa o realizar trabajos o inversiones equivalentes en materia de regularización o restauración de sitios contaminados con residuos sólidos, siempre y cuando se garanticen las obligaciones del infractor, que no sea reincidente y no se trate de irregularidades que impliquen la existencia de riesgo inminente de daño o deterioro grave de los ecosistemas.*
 
-…
+*…*
 
 *REFORMA SIN VIGENCIA.- Reformado el párrafo primero por artículo ÚNICO del Decreto No. 1471, publicado en el Periódico Oficial “Tierra y Libertad” No. 5199 de fecha 2014/06/25. Vigencia 2014/06/26. Antes decía: La Comisión o la autoridad municipal competente, fundamentando y motivando plenamente su decisión, podrá otorgar al infractor, cuando no haya comisión de delitos, la opción de pagar la multa o realizar trabajos o inversiones equivalentes en materia de regularización o restauración de sitios contaminados con Residuos sólidos, siempre y cuando se garanticen las obligaciones del infractor, que no sea reincidente y no se trate de irregularidades que impliquen la existencia de riesgo inminente de daño o deterioro grave de los ecosistemas.*
 
