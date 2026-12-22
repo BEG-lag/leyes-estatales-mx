@@ -974,7 +974,7 @@ A P E N D I C E
 
 LEY 251.- B.O. No. 26 Sección II, de fecha 29 de Septiembre de 2025.
 
-Í N D I C E
+ÍNDICE
 
 LEY 1
 

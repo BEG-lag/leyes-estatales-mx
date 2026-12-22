@@ -850,8 +850,6 @@ X. Fomentar en las niñas, niños y adolescentes el ejercicio físico, además d
 
 XI. Vigilar permanentemente que se preserve el goce y ejercicio de los derechos de niñas, niños y adolescentes.
 
-.
-
 ###### Artículo 66.
 
 Quienes ejercen la patria potestad, tutela o guarda y custodia de niñas, niños y adolescentes, además de las obligaciones de crianza tienen las siguientes:
@@ -1734,11 +1732,11 @@ ROBERTO LÓPEZ LARA
 
 (RÚBRICA)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25659/LX/15
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25659/LX/15**
 
 ÚNICO. La presente reforma entrará en vigor conforme a lo previsto en el decreto 25455/LX/15, el día 1 de enero de 2016, previa publicación en el periódico oficial El Estado de Jalisco.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27229/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27229/LXII/19**
 
 PRIMERO. El presente decreto entrará en vigor el día de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -1794,13 +1792,13 @@ Organismo Público Descentralizado “Instituto Jalisciense de Asistencia Social
 
 DÉCIMO SEGUNDO. Las disposiciones reglamentarias vigentes seguirán aplicándose en tanto no se opongan al presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27374/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27374/LXII/19**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
 SEGUNDO. El titular del Poder Ejecutivo del Estado deberá llevar a cabo las adecuaciones reglamentarias necesarias para la debida implementación de los mecanismos de prevención, detección temprana, atención y erradicación del ausentismo, abandono y deserción escolares, dentro de un plazo de ciento ochenta días contados a partir de la entrada en vigor del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27972/LXII/20
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27972/LXII/20**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco".
 
@@ -1810,13 +1808,13 @@ TERCERO. El organismo público descentralizado Hogar Cabañas deberá llevar a c
 
 CUARTO. El organismo público descentralizado Hogar Cabañas deberá llevar a cabo las acciones necesarias para armonizar su normatividad interna, en un plazo no mayor a 60 días hábiles contados a partir de la entrada en vigor del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28847/LXIII/22
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28847/LXIII/22**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. El Titular del Poder Ejecutivo podrá realizar las adecuaciones y modificaciones presupuestales y programáticas necesarias para la ejecución del presente decreto, conforme a la suficiencia presupuestal.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28852/LXIII/22
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28852/LXIII/22**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -1836,7 +1834,7 @@ SEXTO. El Titular del Poder Ejecutivo identificará dentro del Anexo Transversal
 
 SÉPTIMO. Los gobiernos municipales, con base en su autonomía y libertad de administración presupuestal, podrán incluir en sus respectivos presupuestos de egresos, los recursos suficientes para la implementación y ejecución de los Programas y acciones generadas por la Estrategia Estatal para la Atención Integral en Primera Infancia.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28861/LXIII/22
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28861/LXIII/22**
 
 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -1854,19 +1852,19 @@ Séptimo. Los prestadores de servicios de salud en atención directa con pacient
 
 Octavo. Dentro de los trescientos sesenta y cinco días posteriores a la entrada en vigor del presente decreto y sucesivamente de forma anual, las autoridades en materia de salud responsables en la aplicación de la norma, deberán remitir un informe a esta H. Soberanía, que incluya los avances de la aplicación del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29163/LXIII/23
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29163/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. Las dependencias del Poder Ejecutivo y los municipios deberán de realizar los convenios y/o acuerdos de colaboración con las instancias correspondientes para dar cumplimiento al presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29202/LXIII/23
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29202/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO. La Secretaría de Educación, conforme a la suficiencia presupuestal asignada, instrumentará las acciones establecidas en la presente Ley.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 30251/LXIV/26
+**ARTÍCULO TRANSITORIO DEL DECRETO 30251/LXIV/26**
 
 ÚNICO. El presente Decreto entrará en vigor de conformidad con la declaratoria de incorporación del Código Nacional de Procedimientos Civiles y Familiares al orden jurídico del Estado de Jalisco que al efecto emita el Congreso del Estado de Jalisco, previa su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

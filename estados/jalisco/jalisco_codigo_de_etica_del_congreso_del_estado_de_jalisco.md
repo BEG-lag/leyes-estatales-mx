@@ -658,7 +658,7 @@ Segundo. Las unidades administrativas mencionadas en el presente Código, serán
 
 Tercero. Las unidades administrativas mencionadas en el presente Código, deberán emitir sus respectivos Códigos de Conducta en un plazo no mayor a los 90 días naturales posteriores a la publicación del Presente Código.
 
-TRANSITORIOS AL ACUERDO 144/LXIII/21
+**TRANSITORIOS AL ACUERDO 144/LXIII/21**
 
 Primero. Las modificaciones contenidas en el presente acuerdo entrarán en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 

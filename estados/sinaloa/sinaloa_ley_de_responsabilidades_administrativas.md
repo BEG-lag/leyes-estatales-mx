@@ -1888,7 +1888,7 @@ El Secretario General de Gobierno
 
 Gonzalo Gómez Flores
 
-TRANSITORIOS DE LAS REFORMAS
+**TRANSITORIOS DE LAS REFORMAS**
 
 (Decreto No. 455, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 079, Primera Sección del 01 de julio del 2020 NOTA: Las reformas y adiciones inherentes a la presente Ley se encuentran contenidas en el artículo cuarto de contenido).
 

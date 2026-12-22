@@ -426,7 +426,7 @@ Contra actos y resoluciones de la autoridad sanitaria, los interesados podrán i
 
 El ejercicio de la facultad para imponer sanciones administrativas previstas en esta Ley, prescribirá en el término de cinco años, conforme a las disposiciones contenidas en la Ley Estatal de Procedimiento Administrativo.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. La presente Ley entrará en vigor al día hábil siguiente a su publicación en el Periódico Oficial del Estado de Hidalgo.
 

@@ -154,7 +154,7 @@ Es facultad de la Secretaría de Salud del Poder Ejecutivo de Estado, formular l
 
 (Ref. según Decreto 210, de fecha 14 de Julio de 2022, publicado en el P.O. No. 108 del 07 de septiembre de 2022).
 
-ARTÍCUL0 9 Bis. Los titulares y administradores de las dependencias, órganos y entidades de la Administración Pública y de los Órganos Legislativo, Judicial y Autónomos del Estado, serán los responsables de implantar, cumplir y hacer cumplir la presente Ley y su Reglamento, en sus respectivos ámbitos.
+ARTÍCULO 0 9 Bis. Los titulares y administradores de las dependencias, órganos y entidades de la Administración Pública y de los Órganos Legislativo, Judicial y Autónomos del Estado, serán los responsables de implantar, cumplir y hacer cumplir la presente Ley y su Reglamento, en sus respectivos ámbitos.
 
 Todo servidor público del Estado, que ostente un cargo de superior jerárquico, deberá requerir a toda persona que se encuentre fumando, a que se abstenga de hacerlo en la oficina o instalación asignada a su servicio y que apague inmediatamente su cigarro, Dispositivo o cualquier producto de tabaco que haya 'encendido. (Ref. según Decreto 210, de fecha 14 de Julio de 2022, publicado en el P.O. No. 108 del 07 de septiembre de 2022).
 
@@ -328,7 +328,7 @@ Las campañas de educación de la población también deberán ir dirigidas a aq
 
 (Adic. Según Decreto 165, de fecha 30 de julio de 2014 y publicado en el Periódico Oficial “El Estado de Sinaloa”, No. 096 Segunda Sección de fecha 08 de agosto de 2014).
 
-ARTÍCUL0 23 Quáter. Cualquier persona podrá presentar ante la autoridad correspondiente una denuncia en caso de que observe el incumplimiento de cualquiera de las obligaciones establecidas en esta Ley, su reglamento y demás disposiciones aplicables. (Adic. Según Decreto 165, de fecha 30 de julio de 2014 y publicado en el Periódico Oficial “El Estado de Sinaloa”, No. 096 Segunda Sección de fecha 08 de agosto de 2014).
+ARTÍCULO 0 23 Quáter. Cualquier persona podrá presentar ante la autoridad correspondiente una denuncia en caso de que observe el incumplimiento de cualquiera de las obligaciones establecidas en esta Ley, su reglamento y demás disposiciones aplicables. (Adic. Según Decreto 165, de fecha 30 de julio de 2014 y publicado en el Periódico Oficial “El Estado de Sinaloa”, No. 096 Segunda Sección de fecha 08 de agosto de 2014).
 
 ###### ARTÍCULO 23 Quintus.
 
@@ -456,11 +456,9 @@ Dr. Héctor Ponce Ramos
 
 El Secretario de Salud
 
-\- - - - - - - - - - -
-
 REFORMAS
 
-(Del Decreto 165, de fecha 30 de julio de 2014 y publicado en el Periódico Oficial “El Estado de Sinaloa”, No. 096 Segunda Sección de fecha 08 de agosto de 2014).
+**(Del Decreto 165, de fecha 30 de julio de 2014 y publicado en el Periódico Oficial “El Estado de Sinaloa”, No. 096 Segunda Sección de fecha 08 de agosto de 2014).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
 

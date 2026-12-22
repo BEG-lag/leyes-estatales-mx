@@ -226,7 +226,7 @@ B. O. No. 52, Sección I, de fecha 29 de Diciembre de 1989.
 
 *Fe de Erratas, B. O. No. 7 de fecha 22 de Enero de 1990.*
 
-I N D I C E
+INDICE
 
 DECRETO QUE CREA EL INSTITUTO SONORENSE DEL DEPORTE Y LA JUVENTUD
 

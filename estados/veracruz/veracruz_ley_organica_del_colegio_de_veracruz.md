@@ -552,7 +552,7 @@ Rúbrica. Rúbrica.
 
 Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/00001076 de las diputadas presidenta y secretaria de la Sexagésima Tercera Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento.
 
-Residencia del Poder Ejecutivo Estatal, al primer día del mes de agosto del año dos mil dieciséis. A t e n t a m e n t e Dr. Javier Duarte de Ochoa Gobernador del Estado Rúbrica.
+Residencia del Poder Ejecutivo Estatal, al primer día del mes de agosto del año dos mil dieciséis. Atentamente Dr. Javier Duarte de Ochoa Gobernador del Estado Rúbrica.
 
 folio 940 A CONTINUACIÓN SE CITAN EN ORDEN CRONOLÓGICO LOS DIVERSOS DECRETOS DE REFORMAS O MODIFICACIONES A LA LEY NÚMERO 906 ORGÁNICA DEL COLEGIO DE VERACRUZ; PRESENTADOS EN FICHAS DONDE SE INDICA EL NÚMERO DE DECRETO, LA FECHA DE SU PUBLICACIÓN EN LA GACETA OFICIAL, EL SENTIDO DEL DECRETO, LOS ARTÍCULOS TRANSITORIOS DEL MISMO O ANOTACIONES RELATIVAS A SENTENCIAS CONSTITUCIONALES SOBRE ESTE ORDENAMIENTO.
 

@@ -176,6 +176,10 @@ Una vez publicado el Decreto de Expropiación, se notificará al propietario o p
 
 En contra del Decreto Expropiatorio, dentro de los ocho días hábiles siguientes a su notificación, los propietarios afectados, podrán interponer Recurso Administrativo de Revocación ante el Titular del Poder Ejecutivo del Estado.
 
+Párrafo reformado el 19 /marzo/2014.
+
+Párrafo reformado el 19 /marzo/2014.
+
 Artículo reformado el 19 /marzo/2014.
 
 Artículo reformado el 19 /marzo/2014.
@@ -458,7 +462,7 @@ Articulo reformado el 19 /marzo/2014.
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, que expide la Ley de Expropiación para el Estado de Puebla., publicado en el Periódico Oficial del Estado, el día miércoles 3 de diciembre de 2008, número 2 Sexta Sección, Tomo CDIV).
+**(Del DECRETO del Honorable Congreso del Estado, que expide la Ley de Expropiación para el Estado de Puebla., publicado en el Periódico Oficial del Estado, el día miércoles 3 de diciembre de 2008, número 2 Sexta Sección, Tomo CDIV).**
 
 Artículo Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -474,7 +478,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por virtud del cual reforma la fracción XIX y adiciona la fracción XX al artículo 2 de la Ley de Expropiación para el Estado de Puebla, publicado en el Periódico Oficial del Estado de Puebla, el día viernes 14 de agosto de 2009, número 6 tercera sección, Tomo CDXII).
+**(Del DECRETO del Honorable Congreso del Estado, por virtud del cual reforma la fracción XIX y adiciona la fracción XX al artículo 2 de la Ley de Expropiación para el Estado de Puebla, publicado en el Periódico Oficial del Estado de Puebla, el día viernes 14 de agosto de 2009, número 6 tercera sección, Tomo CDXII).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -502,7 +506,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que deroga el artículo 5 Bis de la Ley de Expropiación para el Estado de Puebla; publicado en el Periódico Oficial del Estado el martes 9 de octubre de 2018, Número 7, Sexta Sección, Tomo DXXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que deroga el artículo 5 Bis de la Ley de Expropiación para el Estado de Puebla; publicado en el Periódico Oficial del Estado el martes 9 de octubre de 2018, Número 7, Sexta Sección, Tomo DXXII).**
 
 PRIMERO. El Presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

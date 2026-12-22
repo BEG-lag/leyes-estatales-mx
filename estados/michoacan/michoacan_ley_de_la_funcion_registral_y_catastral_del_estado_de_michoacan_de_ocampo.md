@@ -4,7 +4,7 @@ slug: michoacan_ley_de_la_funcion_registral_y_catastral_del_estado_de_michoacan_
 kind: ley
 jurisdiction: Michoacán
 last_reform: '2021-01-26'
-articles: 143
+articles: 144
 source: http://congresomich.gob.mx/file/LEY-DE-LA-FUNCI%C3%93N-REGISTRAL-Y-CATASTRAL-DEL-ESTADO-DE-MICHOAC%C3%81N-DE-OCAMPO-26-ENERO-DE-2021.pdf
 publisher: H. Congreso del Estado de Michoacán
 captured: '2026-12-19'
@@ -373,7 +373,11 @@ Si transcurrido dicho plazo no se cumple con lo anterior, la Autoridad Registral
 
 ###### Artículo 24.
 
-La documentación emitida por los servidores del Instituto facultados para ello, que haya sido autenticada a través de la Firma Electrónica, tendrá el mismo valor jurídico probatorio que la suscrita en forma autógrafa. Artículo 25. El Instituto o la Autoridad Municipal, en su caso, deberán notificar a los propietarios, poseedores o sus representantes legales u autorizados, toda clase de citatorios, acuerdos, resoluciones, avalúos y cualquier otra acción registral o catastral realizada por personal adscrito a dichas dependencias conforme al Reglamento de esta Ley.
+La documentación emitida por los servidores del Instituto facultados para ello, que haya sido autenticada a través de la Firma Electrónica, tendrá el mismo valor jurídico probatorio que la suscrita en forma autógrafa.
+
+###### Artículo 25.
+
+El Instituto o la Autoridad Municipal, en su caso, deberán notificar a los propietarios, poseedores o sus representantes legales u autorizados, toda clase de citatorios, acuerdos, resoluciones, avalúos y cualquier otra acción registral o catastral realizada por personal adscrito a dichas dependencias conforme al Reglamento de esta Ley.
 
 Cuando en esta Ley o su Reglamento no se señalen plazos para la presentación de declaraciones, avisos, informes, manifestaciones o cumplimiento de requerimientos, se tendrá por establecido el de diez días hábiles, contados a partir de la realización del acto o hecho de que se trate o la notificación del requerimiento.
 

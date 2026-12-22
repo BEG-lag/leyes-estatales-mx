@@ -4,7 +4,7 @@ slug: hidalgo_codigo_electoral_del_estado_de_hidalgo
 kind: codigo
 jurisdiction: Hidalgo
 last_reform: '2026-09-14'
-articles: 492
+articles: 493
 source: https://www.congreso-hidalgo.gob.mx/biblioteca_legislativa/leyes_cintillo/Codigo%20Electoral%20del%20Estado%20de%20Hidalgo.doc
 publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
@@ -4604,7 +4604,9 @@ El Instituto Estatal Electoral calificará y declarará la validez de las elecci
 
 *Artículo declarado invalido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada 7-12-2023 y publicada DOF 12-12-2023.*
 
-Artículo 295 ñ.- Las autoridades que hayan sido electas por sistema normativo interno deberán rendir un informe anual a su Asamblea General Comunitaria, así como cumplir con las disposiciones aplicables en materia de rendición de cuentas y transparencia.
+###### Artículo 295 ñ.
+
+Las autoridades que hayan sido electas por sistema normativo interno deberán rendir un informe anual a su Asamblea General Comunitaria, así como cumplir con las disposiciones aplicables en materia de rendición de cuentas y transparencia.
 
 *Artículo reformado, P.O. Alcance tres del 22 de agosto de 2023.*
 

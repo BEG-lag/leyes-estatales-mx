@@ -369,7 +369,7 @@ A P E N D I C E
 
 Ley 157, B. O. No. 20, sección II, de fecha 10 de marzo de 2011.
 
-I N D I C E
+INDICE
 
 LEY DE PREVENCIÓN Y COMBATE DE LA TRATA DE PERSONAS PARA EL ESTADO
 

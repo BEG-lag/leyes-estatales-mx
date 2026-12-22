@@ -122,7 +122,7 @@ Los Notarios que escrituren terrenos conforme a las disposiciones de esta Ley te
 
 Los jefes de las Oficinas de Hacienda del Estado, serán los encargados de cobrar el precio de los lotes y cualquier otra cantidad autorizada por la Dirección General del Patrimonio del Estado, otorgando el recibo oficial correspondiente.
 
-#### CAPITULO IV · D E L R E G I S T R O
+#### CAPITULO IV · DEL REGISTRO
 
 ###### ARTICULO 19.
 

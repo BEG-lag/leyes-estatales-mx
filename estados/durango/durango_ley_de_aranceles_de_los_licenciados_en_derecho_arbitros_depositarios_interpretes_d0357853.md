@@ -4,7 +4,7 @@ slug: durango_ley_de_aranceles_de_los_licenciados_en_derecho_arbitros_depositari
 kind: ley
 jurisdiction: Durango
 last_reform: '2017-03-05'
-articles: 37
+articles: 38
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20ARANCELES%20DE%20LOS%20LICENCIADOS%20EN%20DERECHO.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
@@ -259,7 +259,9 @@ II.- Por traducción de cualquier documento, la cantidad equivalente a una vez l
 
 #### CAPÍTULO CUARTO · DE LOS PERITOS
 
-ARTÍCULO. Sólo tendrán derecho a cobrar honorarios los profesionistas con título, que actúen como tales y los que careciendo de título, tengan reconocida su capacidad en algún arte u oficio.
+###### ARTÍCULO 34.
+
+Sólo tendrán derecho a cobrar honorarios los profesionistas con título, que actúen como tales y los que careciendo de título, tengan reconocida su capacidad en algún arte u oficio.
 
 ###### ARTÍCULO 35.
 
@@ -303,8 +305,6 @@ El Gobernador Constitucional del Estado, Lic. José Ramírez Gamero.-Rúbrica.- 
 
 DECRETO 146. 57 LEGISLATURA. PERIODICO OFICIAL 50 BIS, FECHA 1988/06/23.
 
-\----------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 131, LEGISLATURA LXIV, PERIODICO OFICIAL NO. 52 BIS, DE FECHA 29/06/2008
 
 SE ADICIONA UN ARTÍCULO TERCERO TRANSITORIO.
@@ -314,8 +314,6 @@ SE ADICIONA UN ARTÍCULO TERCERO TRANSITORIO.
 ARTÍCULO PRIMERO.- EL PRESENTE DECRETO ENTRARÁ EN VIGOR AL DÍA SIGUIENTE DE SU PUBLICACIÓN EN EL PERIÓDICO OFICIAL DEL GOBIERNO CONSTITUCIONAL DEL ESTADO DE DURANGO.
 
 ARTÍCULO SEGUNDO.- SE DEROGAN TODAS LAS DISPOSICIONES LEGALES QUE SE OPONGAN AL PRESENTE DECRETO.
-
-\--------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 66, LXVII LEGISLATURA, PERIODICO OFICIAL No. 19 DE FECHA 5 DE MARZO DE 2017.
 

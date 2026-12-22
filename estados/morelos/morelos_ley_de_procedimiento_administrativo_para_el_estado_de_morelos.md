@@ -926,7 +926,7 @@ S E C R E T A R I O.
 
 DIP. JUAN ANTONIO REYNOSO ABÚNDEZ.
 
-S E C R E T A R I O DIP. RENÉ CORONEL LANDA.
+SECRETARIO DIP. RENÉ CORONEL LANDA.
 
 RÚBRICAS
 
@@ -958,7 +958,7 @@ DECRETO NÚMERO MIL SEISCIENTOS CUARENTA Y DOS POR EL QUE SE REFORMAN LOS ARTÍC
 
 POEM No. 5224 de fecha 2014/10/08
 
-ARTÍCULO TRANSITORIOS
+**ARTÍCULO TRANSITORIOS**
 
 PRIMERO.- Remítase el presente Decreto al Titular del Poder Ejecutivo, para su sanción, promulgación y publicación respectiva de conformidad con los artículos 44, 47 y 70, fracción XVII, inciso a), de la Constitución Política del Estado Libre y Soberano de Morelos.
 

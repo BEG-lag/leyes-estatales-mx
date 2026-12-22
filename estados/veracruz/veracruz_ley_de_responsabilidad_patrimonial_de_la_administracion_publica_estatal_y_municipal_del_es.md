@@ -156,7 +156,7 @@ e) En los casos de concurrencia de administraciones u organismos deudores, el ra
 
 *REFORMADO, ÚLTIMO PÁRRAFO; G.O. 4 DE FEBRERO DE 2020*
 
-Al peticionario que inicie un procedimiento de reclamación y resulte no motivado o motivado en consideraciones frívolas, se le impondrá́ una multa del valor diario de tres a cien Unidades de Medida y Actualización vigente, dependiendo de las circunstancias personales del peticionario.
+Al peticionario que inicie un procedimiento de reclamación y resulte no motivado o motivado en consideraciones frívolas, se le impondrá una multa del valor diario de tres a cien Unidades de Medida y Actualización vigente, dependiendo de las circunstancias personales del peticionario.
 
 ###### Artículo 19.
 

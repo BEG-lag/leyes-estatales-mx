@@ -408,7 +408,7 @@ La Secretaría de Planeación y Finanzas hará efectivas las sanciones administr
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE BIBLIOTECAS DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el martes 16 de julio de 2024, Número 12, Tercera Sección, Tomo DXCI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE BIBLIOTECAS DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el martes 16 de julio de 2024, Número 12, Tercera Sección, Tomo DXCI).**
 
 PRIMERO. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

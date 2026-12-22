@@ -468,7 +468,7 @@ Dicha nulidad deberá ser declarada por medio del recurso a que se refiere este 
 
 ## TRANSITORIOS
 
-(Del Decreto del Honorable Congreso del Estado, que expide la Ley de Protección a los no Fumadores para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 26 de enero de 2005, Número 11, Segunda Sección, Tomo CCCLVII).
+**(Del Decreto del Honorable Congreso del Estado, que expide la Ley de Protección a los no Fumadores para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 26 de enero de 2005, Número 11, Segunda Sección, Tomo CCCLVII).**
 
 Artículo primero. Esta ley entrará en vigor seis meses después de su publicación en el Periódico Oficial del Estado.
 
@@ -482,7 +482,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del Decreto del Honorable Congreso del Estado, por virtud de la cual se reforman y adicionan diversas disposiciones de la Ley de Protección a los No fumadores para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 20 de enero de 2010, Número 8, Cuarta Sección, Tomo CDXVII).
+**(Del Decreto del Honorable Congreso del Estado, por virtud de la cual se reforman y adicionan diversas disposiciones de la Ley de Protección a los No fumadores para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 20 de enero de 2010, Número 8, Cuarta Sección, Tomo CDXVII).**
 
 PRIMERO.- EI presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -492,7 +492,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

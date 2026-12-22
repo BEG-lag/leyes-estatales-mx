@@ -838,8 +838,6 @@ XXIV. Aplicar las medidas preventivas disciplinarias o los correctivos disciplin
 
 XXV. Las demás que le confiera la persona titular de la Subsecretaría de Operación Policial y otras disposiciones legales aplicables
 
-.
-
 ##### SECCIÓN I · DE LAS ATRIBUCIONES DE LA PERSONA TITULAR DE LA DIRECCIÓN DE OPERACIONES
 
 ###### ARTÍCULO 13.

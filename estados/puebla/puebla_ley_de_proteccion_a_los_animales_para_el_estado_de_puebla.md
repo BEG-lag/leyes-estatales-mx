@@ -904,7 +904,7 @@ IV.-Revocar el acto impugnado, en cuyo caso podrá, modificar u ordenar la modif
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, que expide la LEY DE PROTECCIÓN A LOS ANIMALES PARA EL ESTADO DE PUEBLA, publicado en el Periódico Oficial del Estado de Puebla el día miércoles 27 de enero de 2010, número 11 cuarta sección, Tomo CDXVII). ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del DECRETO del Honorable Congreso del Estado, que expide la LEY DE PROTECCIÓN A LOS ANIMALES PARA EL ESTADO DE PUEBLA, publicado en el Periódico Oficial del Estado de Puebla el día miércoles 27 de enero de 2010, número 11 cuarta sección, Tomo CDXVII). ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 ARTÍCULO SEGUNDO.- Se abroga la Ley de Protección a los Animales para el Estado Libre y Soberano de Puebla, publicada con fecha siete de enero de mil novecientos ochenta y tres.
 
@@ -916,7 +916,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley de Protección a los Animales para el Estado de Puebla, publicado en el Periódico Oficial del Estado de Puebla el día lunes 4 de agosto de 2014, número 2 Sexta sección, Tomo CDLXXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley de Protección a los Animales para el Estado de Puebla, publicado en el Periódico Oficial del Estado de Puebla el día lunes 4 de agosto de 2014, número 2 Sexta sección, Tomo CDLXXII).**
 
 PRIMERO.- El presente Decreto entrará en vigor al año de su publicación en el Periódico Oficial del Estado.
 
@@ -930,7 +930,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el acápite del artículo 78, el acápite y las fracciones IV y V del 87, y adiciona la fracción VI al 87, de la Ley de Protección a los Animales para el Estado de Puebla; publicado en el Periódico Oficial del Estado el viernes 30 de diciembre de 2016, Número 22, Novena Sección, Tomo D).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el acápite del artículo 78, el acápite y las fracciones IV y V del 87, y adiciona la fracción VI al 87, de la Ley de Protección a los Animales para el Estado de Puebla; publicado en el Periódico Oficial del Estado el viernes 30 de diciembre de 2016, Número 22, Novena Sección, Tomo D).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

@@ -4,7 +4,7 @@ slug: san_luis_potosi_ley_de_aguas_para_el_estado_de_san_luis_potosi
 kind: ley
 jurisdiction: San Luis Potosí
 last_reform: '2026-11-24'
-articles: 268
+articles: 270
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/11/Ley%20de%20Aguas%20para%20el%20Estado%20de%20San%20Luis%20Potosi%20%28al%2024%20de%20noviembre%20de%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
@@ -2072,7 +2072,9 @@ En lo previsto en el párrafo que antecede, la Junta de Gobierno calificara la s
 
 *ADICIONADO, P.O. 20 DE OCTUBRE DE 2011*
 
-ARTICULO 104. QUINQUE. El Consejo Consultivo sesionará por lo menos una vez cada tres meses en forma ordinaria, y extraordinaria cuantas veces fuere convocada por su Presidente, o a solicitud de la mayoría de sus miembros, o de la Junta de Gobierno. Funcionará válidamente con la concurrencia de la mayoría de sus miembros, entre los cuales deberá estar su Presidente. Los acuerdos y resoluciones de este Consejo se tomarán por mayoría de votos de los asistentes; en caso de empate, la persona que presida tendrá voto de calidad.
+###### ARTICULO 104. QUINQUE.
+
+El Consejo Consultivo sesionará por lo menos una vez cada tres meses en forma ordinaria, y extraordinaria cuantas veces fuere convocada por su Presidente, o a solicitud de la mayoría de sus miembros, o de la Junta de Gobierno. Funcionará válidamente con la concurrencia de la mayoría de sus miembros, entre los cuales deberá estar su Presidente. Los acuerdos y resoluciones de este Consejo se tomarán por mayoría de votos de los asistentes; en caso de empate, la persona que presida tendrá voto de calidad.
 
 Las fechas de celebración de las sesiones del Consejo Consultivo serán notificadas por medio de convocatoria a sus miembros, con tres días hábiles de anticipación, indicando el lugar, fecha y hora donde deberá llevarse a cabo la misma, así como el orden del día.
 
@@ -2156,7 +2158,9 @@ Los cargos de las personas integrantes del consejo serán honoríficos, por lo q
 
 *ADICIONADO P.O. 01 DE JUNIO DE 2023*
 
-ARTÍCULO 107 QUINQUE. El consejo potosino de organismos operadores descentralizados de agua sesionará por lo menos una vez cada tres meses en forma ordinaria, y podrá sesionar de forma extraordinaria mediante convocatoria de su presidente, o a solicitud de la mayoría de sus miembros.
+###### ARTÍCULO 107 QUINQUE.
+
+El consejo potosino de organismos operadores descentralizados de agua sesionará por lo menos una vez cada tres meses en forma ordinaria, y podrá sesionar de forma extraordinaria mediante convocatoria de su presidente, o a solicitud de la mayoría de sus miembros.
 
 *ADICIONADO P.O. 01 DE JUNIO DE 2023*
 
@@ -3336,7 +3340,7 @@ XXI. En el caso de los particulares referidos en la fracción XVIII, no respetar
 
 XXII. Las demás que se deriven de la presente Ley y sus reglamentos.
 
-###### ARTCULO 207.
+###### ARTÍCULO 207.
 
 Por violación a lo dispuesto en las fracciones del artículo 206 de esta Ley, procederá la aplicación de las siguientes sanciones:
 
@@ -4042,7 +4046,7 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 *REFORMADO P.O. 13 DE OCTUBRE DE 2022*
 
-TERCERO. Para la convocatoria y elección del Consejo Hídrico Estatal que se integrará para el periodo que comprende del uno de noviembre del año 2022 al primer periodo ordinario del primer año de ejercicio constitucional de la LXIV Legislatura, por excepción a lo previsto en el párrafo primero del artículo 33 de esta Ley, este proceso se llevará a cabo dentro del mes de octubre de
+TERCERO. Para la convocatoria y elección del Consejo Hídrico Estatal que se integrará para el periodo que comprende del uno de noviembre del año 2022 al primer periodo ordinario del primer año de ejercicio constitucional de la LXIV Legislatura, por excepción a lo previsto en el párrafo primero del artículo 33 de esta Ley, este proceso se llevará a cabo dentro del mes de octubre de 2022.
 
 P.O. 31 DE MARZO DE 2022
 

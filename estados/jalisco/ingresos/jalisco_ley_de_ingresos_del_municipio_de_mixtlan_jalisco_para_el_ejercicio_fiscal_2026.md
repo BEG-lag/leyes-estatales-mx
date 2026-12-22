@@ -76,25 +76,17 @@ Impuesto sobre Negocios Jurídicos
 
 IMPUESTO SOBRE LA PRODUCCION, EL CONSUMO Y LAS TRANSACCIONES
 
-\$ -
-
 1.4
 
 IMPUESTO AL COMERCIO EXTERIOR
-
-\$ -
 
 1.5
 
 IMPUESTO SOBRE NÓMINAS Y ASIMILABLES
 
-\$ -
-
 1.6
 
 IMPUESTOS ECOLÓGICOS
-
-\$ -
 
 1.7
 
@@ -112,8 +104,6 @@ Recargos
 
 Actualizaciones
 
-\$ -
-
 1.7.3
 
 Multas
@@ -130,73 +120,49 @@ Gastos de ejecución y notificación de adeudo
 
 OTROS IMPUESTOS
 
-\$ -
-
 1.8.1
 
 Otros Impuestos
-
-\$ -
 
 1.9
 
 IMPUESTOS NO COMPRENDIDOS EN LA LEY DE INGRESOS VIGENTE, CAUSADOS EN EJERCICIOS FISCALES ANTERIORES PENDIENTES DE LIQUIDACIÓN O PAGO
 
-\$ -
-
 2
 
 CUOTAS Y APORTACIONES
-
-\$ -
 
 2.1
 
 Aportaciones para fondos de vivienda
 
-\$ -
-
 2.2
 
 Cuotas para la seguridad social
-
-\$ -
 
 2.3
 
 Cuotas de ahorro para el retiro
 
-\$ -
-
 2.4
 
 Otras cuotas o aportaciones para seguridad social
-
-\$ -
 
 2.5
 
 Accesorios de cuotas y aportaciones de Seguridad Social
 
-\$ -
-
 3
 
 CONTRIBUCIONES DE MEJORAS
-
-\$ -
 
 3.1
 
 Contribuciones para Obras Públicas
 
-\$ -
-
 3.2
 
 Contribuciones de mejoras no comprendidas en la Ley de Ingresos Vigente, causadas en ejercicios fiscales anteriores pendientes de liquidación o pago
-
-\$ -
 
 4
 
@@ -219,8 +185,6 @@ Derecho de concesiones y demás inmuebles de propiedad Municipal
 4.1.2
 
 Derecho de uso de suelo
-
-\$ -
 
 4.2
 
@@ -255,8 +219,6 @@ Derechos de alineamiento, designación de número oficial e inspección
 4.2.5
 
 Derechos de servicios de sanidad
-
-\$ -
 
 4.2.6
 
@@ -316,8 +278,6 @@ Recargos y otros
 
 Derechos no comprendidos en la Ley de Ingresos Vigente, causadas en ejercicios fiscales anteriores pendientes de liquidación o pago
 
-\$ -
-
 5
 
 PRODUCTOS
@@ -334,8 +294,6 @@ PRODUCTOS
 
 Financiamiento por convenios
 
-\$ -
-
 5.1.2
 
 Intereses y Rendimientos Bancarios
@@ -351,8 +309,6 @@ Productos Diversos
 5.2
 
 Productos no comprendidos en la Ley de Ingresos Vigente, causadas en ejercicios fiscales anteriores pendientes de liquidación o pago
-
-\$ -
 
 6
 
@@ -376,91 +332,61 @@ Aprovechamientos de las sanciones, multas, honorarios y donativos
 
 Aprovechamiento de las indemnizaciones a favor del Municipio
 
-\$ -
-
 6.1.3
 
 Otros aprovechamientos
-
-\$ -
 
 6.2
 
 Aprovechamientos Patrimoniales
 
-\$ -
-
 6.3
 
 Accesorios de Aprovechamientos
-
-\$ -
 
 6.4
 
 Aprovechamientos no comprendidos en la Ley de Ingresos Vigente, causadas en ejercicios fiscales anteriores pendientes de liquidación o pago
 
-\$ -
-
 7
 
 INGRESOS POR VENTA DE BIENES, PRESTACIÓN DE SERVICIOS Y OTROS INGRESOS
-
-\$ -
 
 7.1
 
 Ingresos por venta de bienes y prestación de servicios de Instituciones Públicas de Seguridad social
 
-\$ -
-
 7.2
 
 Ingresos por venta de bienes y prestación de servicios de Empresas Productivas del Estado
-
-\$ -
 
 7.3
 
 Ingresos por venta de bienes y prestación de servicios de Entidades Paraestatales y Fideicomisos no Empresariales y no Financieros
 
-\$ -
-
 7.4
 
 Ingresos por venta de bienes y prestación de servicios de Entidades Paraestatales Empresariales no Financieras con Participación Estatal Mayoritaria
-
-\$ -
 
 7.5
 
 Ingresos por venta de bienes y prestación de servicios de Entidades Paraestatales Empresariales Financieras Monetarias con Participación Estatal Mayoritaria
 
-\$ -
-
 7.6
 
 Ingresos por venta de bienes y prestación de servicios de Entidades Paraestatales Empresariales Financieras no Monetarias con Participación Estatal Mayoritaria
-
-\$ -
 
 7.7
 
 Ingresos por venta de bienes y prestación de servicios de Fideicomisos Financieros Públicos con Participación Estatal Mayoritaria
 
-\$ -
-
 7.8
 
 Ingresos por ventas de bienes y prestación de servicios de los Poderes Legislativo y Judicial, y de los Órganos Autónomos
 
-\$ -
-
 7.9
 
 OTROS INGRESOS
-
-\$ -
 
 8
 
@@ -544,43 +470,29 @@ Fondo de aportaciones fortalecimiento municipal
 
 CONVENIOS
 
-\$ -
-
 8.3.1
 
 Convenio de protección social en salud
-
-\$ -
 
 8.3.2
 
 Convenios descentralizados
 
-\$ -
-
 8.3.3
 
 Convenio de reasignación
-
-\$ -
 
 8.3.4
 
 Otros Convenios y subsidios (Con ingresos de libre disposición)
 
-\$ -
-
 8.3.5
 
 Otros Convenios y subsidios (Con ingresos etiquetados federales)
 
-\$ -
-
 8.3.6
 
 Otros Convenios y subsidios (Con ingresos etiquetados estatales)
-
-\$ -
 
 8.4
 
@@ -614,61 +526,41 @@ FONDOS DISTINTOS DE APORTACIONES
 
 Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones
 
-\$ -
-
 9.1
 
 TRANSFERENCIAS Y ASIGNACIONES
-
-\$ -
 
 9.2
 
 SUBSIDIOS Y SUBVENCIONES
 
-\$ -
-
 9.2.1
 
 Subsidios
-
-\$ -
 
 9.3
 
 PENSIONES Y JUBILACIONES
 
-\$ -
-
 9.4
 
 Transferencias del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo
-
-\$ -
 
 0
 
 INGRESOS DERIVADOS DE FINANCIAMIENTOS
 
-\$ -
-
 0.1
 
 ENDEUDAMIENTO INTERNO
-
-\$ -
 
 0.2
 
 ENDEUDAMIENTO EXTERNO
 
-\$ -
-
 0.3
 
 FINANCIAMIENTO INTERNO
-
-\$ -
 
 TOTAL
 
@@ -3443,5 +3335,3 @@ APROBACIÓN: 28 de noviembre de 2025
 PUBLICACIÓN: 25 de diciembre de 2025 sec. LIII
 
 VIGENCIA: 1 de enero de 2026
-
-PAGE \\\* MERGEFORMAT94

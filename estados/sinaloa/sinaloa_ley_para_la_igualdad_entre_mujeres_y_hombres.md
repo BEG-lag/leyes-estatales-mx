@@ -628,15 +628,15 @@ C. SOCORRO DEL CARMEN ASTORGA C.
 
 DIPUTADA SECRETARIA
 
-TRANSITORIOS DE LAS REFORMAS
+**TRANSITORIOS DE LAS REFORMAS**
 
-(Del Decreto 581 del 29 de junio de 2010, publicado en el P.O. No. 084
+**(Del Decreto 581 del 29 de junio de 2010, publicado en el P.O. No. 084**
 
 del 14 de julio de 2010).
 
 ARTÍCULO ÚNICO. El presente decreto iniciará su vigencia un día después de su publicación en el Periódico Oficial AEl Estado de Sinaloa@.
 
-(Del Decreto 377 del 25 de enero de 2018, publicado en el P.O. No. 019
+**(Del Decreto 377 del 25 de enero de 2018, publicado en el P.O. No. 019**
 
 del 09 de febrero de 2018).
 

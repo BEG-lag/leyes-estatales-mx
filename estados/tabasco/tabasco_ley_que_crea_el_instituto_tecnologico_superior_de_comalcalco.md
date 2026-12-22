@@ -352,8 +352,6 @@ Todos los servidores públicos de base y de confianza gozaran de la seguridad so
 
 Serán considerados servidores públicos de confianza: el Director del Instituto, los directores de área, los subdirectores, jefes de división, jefes de departamento, el asesor jurídico, coordinadores, jefes de sección, investigadores, secretarias particulares y, en general, el personal que desempeñe tareas de inspección, supervisión, fiscalización o vigilancia, manejo de fondos y los que consigne con este carácter la Ley de los Trabajadores al Servicio del Estado de Tabasco y el Catalogo Institucional de Puestos. Los trabajadores que sean necesarios para la ejecución de proyectos específicos cuyo objeto, duración y alcances estén delimitados al cumplimiento de un objetivo particular, serán contratados por obra determinada y su relación laboral concluirá al finalizar el mismo; fijándose su remuneración de acuerdo al tabulador que para cada caso se establezca en atención a la especialidad requerida.
 
-.
-
 #### CAPITULO SEXTO · DEL ALUMNADO
 
 ###### ARTÍCULO 22º.

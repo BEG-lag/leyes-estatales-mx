@@ -4,7 +4,7 @@ slug: tamaulipas_codigo_para_el_desarrollo_sustentable_del_estado_de_tamaulipas
 kind: codigo
 jurisdiction: Tamaulipas
 last_reform: '2026-12-07'
-articles: 332
+articles: 334
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Codigos/73%20Codigo%20para%20el%20Desarrollo%20Sustentable%20del%20Estado%20de%20Tamaulipas%2007-12-2026.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
@@ -797,7 +797,7 @@ La Secretaría deberá elaborar y publicar un informe detallado de la situación
 
 1\. El Estado y los Municipios, en coordinación con los sectores público, social y privado promoverán la incorporación de contenidos que fomenten la cultura ambiental y de desarrollo sustentable, orientados a la adopción de la economía circular, a través del Sistema Educativo Estatal y de la formación cívica.
 
-Las dependencias y entidades del Gobierno del Estado, los Municipios, el Congreso del Estado de Tamaulipas, el Supremo Tribunal de Justicia del Estado y demás órganos autónomos, establecerán en sus oficinas y dependencias sistemas de manejo ambiental, los cuales tendrán por objeto prevenir, minimizar y evitar la generación de residuos y aprovechar su valor. Para tal efecto, se promoverá́ la adquisición y uso de objetos desechables elaborados a partir de materia orgánica, biodegradable o de bajo impacto ecológico, así como la adquisición de bienes y servicios que incorporen criterios de reciclaje, reutilización o sostenibilidad.
+Las dependencias y entidades del Gobierno del Estado, los Municipios, el Congreso del Estado de Tamaulipas, el Supremo Tribunal de Justicia del Estado y demás órganos autónomos, establecerán en sus oficinas y dependencias sistemas de manejo ambiental, los cuales tendrán por objeto prevenir, minimizar y evitar la generación de residuos y aprovechar su valor. Para tal efecto, se promoverá la adquisición y uso de objetos desechables elaborados a partir de materia orgánica, biodegradable o de bajo impacto ecológico, así como la adquisición de bienes y servicios que incorporen criterios de reciclaje, reutilización o sostenibilidad.
 
 *Numeral reformado, P.O. No. 52, del 2 de mayo de 2023*
 
@@ -817,7 +817,7 @@ https://po.tamaulipas.gob.mx/wp-content/uploads/2026/12/cli-Ext-No.49-071226.pdf
 
 4\. La Secretaría, asimismo, promoverá la participación de los medios de comunicación masiva en el fortalecimiento de la conciencia ecológica y las políticas para el desarrollo sustentable en el Estado.
 
-5\. El Estado y los Municipios, en el ámbito de sus respectivas competencias, promoverán la investigación, desarrollo y aplicación de tecnologías, equipos, procesos y sistemas que permitan prevenir, controlar y abatir la contaminación en la producción, uso y disposición de artículos fabricados total o parcialmente de plástico, diseñados para su desecho después de un solo uso, excepto los que sean compostables, incluidas las bolsas de plástico, a fin de contribuir a que en su ciclo de vida se minimicen los impactos negativos al ambiente, así́ como a la reducción en la fuente, separación, reutilización y, en su caso, el reciclaje de las mismas.
+5\. El Estado y los Municipios, en el ámbito de sus respectivas competencias, promoverán la investigación, desarrollo y aplicación de tecnologías, equipos, procesos y sistemas que permitan prevenir, controlar y abatir la contaminación en la producción, uso y disposición de artículos fabricados total o parcialmente de plástico, diseñados para su desecho después de un solo uso, excepto los que sean compostables, incluidas las bolsas de plástico, a fin de contribuir a que en su ciclo de vida se minimicen los impactos negativos al ambiente, así como a la reducción en la fuente, separación, reutilización y, en su caso, el reciclaje de las mismas.
 
 *Numeral reformado, P.O. No. 52, del 2 de mayo de 2023*
 
@@ -2975,7 +2975,7 @@ I. Las zonas núcleo: tendrán como principal objetivo la preservación de los e
 
 II. Las zonas de amortiguamiento: tendrán como principal objetivo la conservación de los ecosistemas a largo plazo, a través de la orientación de las actividades de aprovechamiento que ahí se lleven a cabo.
 
-ARTÍCULO. 183.
+###### ARTÍCULO 183.
 
 Las zonas núcleo podrán estar conformadas por las siguientes subzonas:
 
@@ -4017,7 +4017,7 @@ III. Dictaminar de manera negativa.
 
 2\. En los casos en que la Secretaría tenga conocimiento de actos u omisiones que pudieran constituir delitos, conforme a lo previsto en el Código Penal para el Estado de Tamaulipas, deberá formular y presentar la denuncia ante la autoridad competente de procuración de justicia.
 
-ARTÍCULO.277.
+###### ARTÍCULO 277.
 
 1\. Se considera responsable al que conforme a la legislación aplicable tenga la calidad de propietario, poseedor o análogo, del área en que se desarrollen los supuestos a que se refiere el artículo 270 de este Código, de igual manera, se consideran corresponsables a los propietarios de bienes muebles directamente relacionados, salvo prueba en contrario.
 

@@ -220,7 +220,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO CUADRAGÉSIMO NOVENO.- Se reforman los artículos 12; 15 y 17 de la Ley de Fomento a las Actividades Artesanales del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -278,7 +278,7 @@ Publicado en el Periódico Oficial del Estado No. 26 del 01 de abril de 2017
 
 ARTÍCULO SEGUNDO.- Se reforma la fracción I del artículo 22 de la Ley de Fomento a las Actividades Artesanales del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -318,8 +318,8 @@ CAPITULO VI DEL FINANCIAMIENTO | 20 Y 21
 
 TRANSITORIOS | DEL PRIMERO AL TERCERO
 
-TRANSITORIOS DEL DECRETO 859-2012 VII P.E. | DEL PRIMERO AL SEGUNDO
+**TRANSITORIOS DEL DECRETO 859-2012 VII P.E. | DEL PRIMERO AL SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFDEC/0303/2017 II P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXV/RFDEC/0303/2017 II P.O. | DEL PRIMERO AL TERCERO**

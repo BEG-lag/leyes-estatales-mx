@@ -460,7 +460,7 @@ Publicado en el Periódico Oficial del Estado No. 39 del 14 de mayo de 2014
 
 ARTÍCULO PRIMERO.- Se reforma el Artículo Primero, el nombre de la Ley y del Capítulo Primero; los artículos 1, párrafo segundo; 2, incisos a), d), e) y f); 3; 4, primer párrafo y fracciones I, II, III, IV y VI; 5, primer párrafo; 7, en sus fracciones de III a la XXIV; 10, primer párrafo, y sus fracciones I, III, VII, IX, X, XII, XV, XVII, XX, XXI, XXII y XXV; 11, primer párrafo; 12; 14; 15; 16; 17; 19; 21; 23, primer párrafo y fracciones I y II; 24; 25, primero y segundo párrafos; 26; 27; 28 y 29. De igual manera, se adicionan los artículos 2, con los incisos del h) al q); 7, con una fracción XXV; 17 Bis y 22 Bis; todos ellos de la Ley del Instituto de Entrenamiento en Alta Tecnología.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -492,7 +492,7 @@ ARTÍCULO TRIGÉSIMO OCTAVO.- Se reforman los artículos 7, fracción XVIII; 15;
 
 ARTÍCULO QUINCUAGÉSIMO TERCERO.- Se reforman los artículos 4, fracción I y 5 de la Ley del Instituto de Apoyo al Desarrollo Tecnológica.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -564,7 +564,7 @@ ARTÍCULO SÉPTIMO.- Se autoriza al Poder Ejecutivo del Estado de Chihuahua a su
 
 ARTÍCULO OCTAVO.- Realícense las gestiones, trámites y suscripción de documentos a que hubiera lugar y registros que fueran necesarios, en el ámbito competencial de las instancias respectivas, siguiendo las formalidades necesarias y tendientes al cumplimiento del objeto del presente Decreto.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -602,8 +602,8 @@ CAPÍTULO SEXTO DE LOS TRABAJADORES DEL INSTITUTO | DEL 28 AL 29
 
 TRANSITORIOS | DEL PRIMERO AL CUARTO
 
-TRANSITORIOS DEL DECRETO No. 407-2014 II P.O. | DEL PRIMERO AL SEXTO
+**TRANSITORIOS DEL DECRETO No. 407-2014 II P.O. | DEL PRIMERO AL SEXTO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0988/2021 II P.O. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0988/2021 II P.O. | DEL PRIMERO AL CUARTO**

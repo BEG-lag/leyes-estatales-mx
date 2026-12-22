@@ -4,7 +4,7 @@ slug: jalisco_reglamento_de_la_ley_de_movilidad_seguridad_vial_y_transporte_del_
 kind: reglamento
 jurisdiction: Jalisco
 last_reform: '2024-01-20'
-articles: 315
+articles: 316
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20de%20la%20Ley%20de%20Movilidad,%20Seguridad%20Vial%20y%20Transporte%20del%20Estado%20de%20Jalisco-230224.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
@@ -1884,8 +1884,6 @@ b) Restrictivas: Cuando tienen por objeto regular el tránsito indicando a la pe
 
 c) Informativas: Cuando tienen por objeto guiar a la persona usuaria lo largo de su Itinerario por carreteras y vialidades urbanas, e informarle sobre nombres y ubicación de las poblaciones y de dichas vialidades, lugares de interés, las distancias en kilómetros y ciertas recomendaciones que conviene observar;
 
-﻿
-
 d) Turísticas y de servicios: Cuando tienen por objeto informar a las personas usuarias la existencia de un servicio o de un lugar de interés turístico o recreativo; y
 
 e) Diversas: Cuando tienen por objeto encauzar y prevenir a las personas usuarias de las carreteras y vialidades urbanas, pudiendo ser dispositivos diversos que tienen por propósito indicar la existencia de objetos dentro del derecho de vía y bifurcaciones en la carretera o vialidad urbana, delinear sus características geométricas, así como advertir sobre la existencia de curvas cerradas, entre otras funciones.
@@ -2015,8 +2013,6 @@ XII. A menos de cien metros de una curva o cima sin visibilidad;
 XIII. En las zonas autorizadas de carga y descarga, como en el caso de ascenso y descenso de personas, sin realizar esta actividad o paradas autorizadas para el transporte público de personas pasajeras en su clasificación de colectivo en donde no se realice el ascenso y descenso de personas pasajeras;
 
 XIV. En Sentido Contrario a la circulación;
-
-﻿
 
 XV. Frente a tomas de agua para bomberos;
 
@@ -2449,8 +2445,6 @@ II. Deberán contar y portar debidamente con tarjeta de circulación, placa y ho
 III. En los casos de vehículos de menos de doscientos cincuenta centímetros cúbicos de cilindrada, invariablemente están obligados a portar de manera visible:
 
 a) Chaleco, chamarra o chaqueta de cualquier material que cuando menos tenga el veinte por ciento de material reflejante o vestimenta que permita repartir este porcentaje material reflejante en brazos y piernas; y
-
-﻿
 
 b) En cualquiera de los casos tendrá que portarlo el que viaje en la parte posterior del vehículo; y
 
@@ -3096,7 +3090,7 @@ PARA EL APRENDIZAJE DE MANEJO
 
 4\. Los vehículos deberán colocar en el cofre una calcomanía con la leyenda "Escuela de Manejo", en forma tal que la persona conductora del vehículo de adelante pueda leerla en el espejo retrovisor, en tanto que en los costados y la parte posterior del vehículo deberá agregarse una con el nombre de la escuela o empresa que presta el servicio.
 
-Artículos 194.
+###### Artículo 194.
 
 1\. Durante la enseñanza, los vehículos deberán circular con las luces intermitentes de advertencia en funcionamiento y transitar por el carril de extrema derecha respetando el límite de velocidad señalado.
 
@@ -3725,8 +3719,6 @@ VII. No tener adeudos en el pago de impuestos o derechos, por parte de la empres
 I. La publicidad está prohibida cuando atenta contra los derechos humanos y se sujetará al Dictamen que emita la Secretaría al respecto, la cual deberá analizarla bajo el enfoque de perspectiva de género y derechos humanos;
 
 II. En los casos de la publicidad móvil queda prohibida la explotación animal, en los términos de la legislación estatal y federal en la materia;
-
-﻿
 
 III. Toda la publicidad que contenga señales, materiales o colores que interfieran o provoquen la confusión del Anuncio con las señales de tránsito o unidades de emergencia, así como luces que por sus características o intensidad, puedan representar una molestia a los personas usuarias del sistema de movilidad;
 

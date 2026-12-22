@@ -530,8 +530,6 @@ DIP. NOEL FLORES REYES, PRESIDENTE.- DIP. JUAN MORENO ESPINOZA, SECRETARIO.- DIP
 
 DECRETO N° 179 DE LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 32, DE FECHA 19 DE OCTUBRE DE 2008.
 
-\------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 405, LXVII LEGISLATURA, PERIODICO OFICIAL No. 49 DE FECHA 21 DE JUNIO DE 2018.
 
 ÚNICO. - Se reforma la fracción II del artículo 7 y se adiciona un artículo 38 Bis al Reglamento para la Transparencia y el Acceso a la Información Pública del H. Congreso del Estado de Durango, para quedar como sigue:
@@ -549,8 +547,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo. a los (30) treinta días del mes de Mayo de (2018) dos mil dieciocho.
 
 DIP. JESÚS EVER MEJORADO REYES, PRESIDENTE; DIP. OMAR MATA VALADEZ, SECRETARIO; DIP. marisol peña rodríguez, SECRETARIA. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 077, LXX LEGISLATURA, PERIODICO OFICIAL No. 99 BIS DE FECHA 12 DE DICIEMBRE DE 2024.
 

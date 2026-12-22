@@ -106,8 +106,6 @@ XI. Las demás que le asigne el presente Decreto y otras disposiciones.
 
 La Junta de Gobierno funcionará válidamente con la concurrencia de la mayoría de sus miembros, entre los cuales deberá estar el Presidente o, en su caso, el Vicepresidente
 
-.
-
 Los acuerdos y resoluciones se tomarán por mayoría de votos de los asistentes y el Presidente tendrá voto de calidad
 
 La Junta se reunirá, por lo menos, una vez al año en sesión ordinaria, y en sesión extraordinaria las veces que fuese necesario, siempre a citatorio expreso del Presidente.
@@ -186,8 +184,6 @@ El Instituto de Medio Ambiente y el Desarrollo Sustentable del Estado de Sonora,
 
 Las relaciones de trabajo entre el Instituto y sus trabajadores, se regirán por la Ley del Servicio Civil para el Estado de Sonora
 
-.
-
 Son trabajadores de confianza: El Director General, los directores, subdirectores, administradores, jefes y subjefes de departamento, investigadores, asesores y demás personal que efectúe labores de inspección y vigilancia.
 
 ###### ARTICULO 14.
@@ -224,7 +220,7 @@ DECRETO 120.- B. O. No. 5 SECCIÓN II, de fecha 15 de julio de 1996.
 
 ABROGADO POR LA LEY 162 QUE CREA UN ORGANISMO PÚBLICO DESCENTRALIZADO DENOMINADO COMISIÓN DE ECOLOGÍA Y DESARROLLO SUSTENTABLE DEL ESTADO DE SONORA (CEDES).
 
-I N D I C E
+INDICE
 
 EL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE SONORA, EN NOMBRE DEL PUEBLO, TIENE A BIEN EXPEDIR EL SIGUIENTE DECRETO QUE CREA EL INSTITUTO DEL MEDIO AMBIENTE Y EL DESARROLLO SUSTENTABLE DEL ESTADO DE SONORA. 1
 

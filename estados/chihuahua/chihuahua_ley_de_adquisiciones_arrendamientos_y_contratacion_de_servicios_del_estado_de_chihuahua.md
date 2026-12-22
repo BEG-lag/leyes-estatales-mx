@@ -2594,7 +2594,7 @@ Publicado en el Periódico Oficial del Estado No. 65 del 14 de agosto de 2019
 
 ARTÍCULO ÚNICO.- Se REFORMAN los artículos 3, fracción X; 73, tercer párrafo; y 79, primer párrafo; y se ADICIONAN los artículos 5, primer párrafo, con una fracción VII; y 74, con un sexto párrafo, todos de la Ley de Adquisiciones, Arrendamientos y Contratación de Servicios del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Chihuahua.
 
@@ -2704,6 +2704,6 @@ CAPÍTULO III DEL ARBITRAJE, OTROS MECANISMOS DE SOLUCIÓN DE CONTROVERSIAS Y CO
 
 TRANSITORIOS | DEL PRIMERO AL DÉCIMO
 
-TRANSITORIOS DEL DECRETO LXVI/RFLEY/0372/2019 II P.E. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO LXVI/RFLEY/0372/2019 II P.E. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO LXVII/RFLEY/0484/2022 I P.O. | DEL PRIMERO AL OCTAVO
+**TRANSITORIOS DEL DECRETO LXVII/RFLEY/0484/2022 I P.O. | DEL PRIMERO AL OCTAVO**

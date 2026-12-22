@@ -996,7 +996,7 @@ El Secretario General de Gobierno
 
 C. Gerardo O. Vargas Landeros
 
-ARTÍCULOS TRANSITORIOS DE LAS REFORMAS
+**ARTÍCULOS TRANSITORIOS DE LAS REFORMAS**
 
 (Del Decreto No. 13 publicado en el P.O. No. 156 de fecha 23 de Diciembre de 2016).
 

@@ -4,7 +4,7 @@ slug: san_luis_potosi_ley_para_la_inclusion_de_las_personas_con_discapacidad_en_
 kind: ley
 jurisdiction: San Luis Potosí
 last_reform: '2026-12-03'
-articles: 63
+articles: 64
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/12/Ley%20para%20la%20Inclusion%20de%20las%20Personas%20con%20Discpacidad%20en%20el%20Estado%20y%20Municipios%20%28al%2003%20de%20diciembre%20de%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
@@ -822,7 +822,9 @@ IV. Las demás que refiere la Ley del Centro de Justicia para las Mujeres del Es
 
 *ADICIONADO, P.O. 24 DE JUNIO DE 2021*
 
-ARTICULO 20 QUINQUE. La Comisión Ejecutiva Estatal de Atención a Víctimas, tiene la obligación de atender, asistir y, en su caso, reparar a las víctimas de delitos del fuero común o de violaciones a derechos humanos cometidos por servidores públicos del orden estatal o municipal, atendiendo a lo establecido en la Ley de Atención a Víctimas para el Estado de San Luis Potosí.
+###### ARTICULO 20 QUINQUE.
+
+La Comisión Ejecutiva Estatal de Atención a Víctimas, tiene la obligación de atender, asistir y, en su caso, reparar a las víctimas de delitos del fuero común o de violaciones a derechos humanos cometidos por servidores públicos del orden estatal o municipal, atendiendo a lo establecido en la Ley de Atención a Víctimas para el Estado de San Luis Potosí.
 
 En materia de personas con discapacidad, sin perjuicio a las demás señaladas en la legislación de la materia, corresponde a la Comisión Ejecutiva, las funciones y facultades siguientes:
 
@@ -1536,6 +1538,6 @@ P.O. DEL EDO. EL 21 DE OCTUBRE DE 2026
 
 P.O. DEL EDO. 03 DICIEMBRE 2026
 
-PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan a este Decreto.

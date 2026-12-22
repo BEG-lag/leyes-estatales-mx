@@ -1316,7 +1316,7 @@ En caso de ausencia del Secretario Ejecutivo a la sesión, sus funciones serán 
 
 En caso de que no se reúna la mayoría a la que se refiere el párrafo primero del presente artículo, la sesión tendrá lugar dentro de las 24 horas siguientes, con los consejeros y representantes que asistan.
 
-Los acuerdos y resoluciones se tomarán por mayoría de los integrantes del Consejo General, con excepción de los que requieran mayoría calificada. Los consejeros podrán votar a favor o en contra del proyecto de acuerdo o resolución pudiendo emitir votos particulares o concurrentes pero, en ningún caso, podrán abstenerse, salvo en caso de acreditar excusa o impedimento legal, en términos del artículo 113 de la Ley General. Cuando no exista pronunciamiento se contará como un voto en contra.
+Los acuerdos y resoluciones se tomarán por mayoría de los integrantes del Consejo General, con excepción de los que requieran mayoría calificada. Los consejeros podrán votar a favor o en contra del proyecto de acuerdo o resolución pudiendo emitir votos particulares o concurrentes pero, en ningún caso, podrán abstenerse, salvo en caso de acreditar excusa o impedimento legal, en términos del artículo 113 de la Ley General. Cuando no exista pronunciamiento se contará como un voto en contra.
 
 ###### ARTÍCULO 121.
 
@@ -1850,7 +1850,7 @@ Los consejos distritales son los órganos desconcentrados del Instituto Estatal,
 
 Los consejos distritales contarán con el personal administrativo necesario para el eficaz desarrollo de sus funciones.
 
-En cada uno de los distritos electorales uninominales del estado, funcionará un consejo distrital con residencia en la cabecera distrital correspondiente.
+En cada uno de los distritos electorales uninominales del estado, funcionará un consejo distrital con residencia en la cabecera distrital correspondiente.
 
 ###### ARTÍCULO 149.
 
@@ -1952,7 +1952,7 @@ III.- En los municipios cuya población sea menor a treinta mil habitantes, un c
 
 Los consejos municipales contarán con el personal administrativo necesario para el eficaz desarrollo de sus funciones.
 
-En cada uno de los municipios del estado funcionará un consejo municipal con residencia en la cabecera municipal.
+En cada uno de los municipios del estado funcionará un consejo municipal con residencia en la cabecera municipal.
 
 ###### ARTÍCULO 153.
 
@@ -3532,13 +3532,13 @@ En todo caso, las que se dirijan a una autoridad u órgano partidario se notific
 
 Las notificaciones personales se realizarán en días y horas hábiles al interesado o por conducto de la persona que éste haya autorizado para el efecto.
 
-Las notificaciones serán personales cuando así se determine, pero en todo caso, la primera notificación a alguna de las partes se llevará de forma personal.
+Las notificaciones serán personales cuando así se determine, pero en todo caso, la primera notificación a alguna de las partes se llevará de forma personal.
 
 Cuando deba realizarse una notificación personal, el notificador deberá cerciorarse, por cualquier medio, que la persona que deba ser notificada tiene su domicilio en el inmueble designado y, después de ello, practicará la diligencia entregando copia autorizada del auto, acuerdo o resolución correspondiente, de todo lo cual se asentará razón en autos.
 
-Si el domicilio se encuentra cerrado o la persona con la que se entiende la diligencia se niega a recibir la cédula, el notificador la fijará en un lugar visible del domicilio.
+Si el domicilio se encuentra cerrado o la persona con la que se entiende la diligencia se niega a recibir la cédula, el notificador la fijará en un lugar visible del domicilio.
 
-Si no se encuentra al interesado en su domicilio se le dejará con cualquiera de las personas que allí se encuentren, un citatorio que contendrá:
+Si no se encuentra al interesado en su domicilio se le dejará con cualquiera de las personas que allí se encuentren, un citatorio que contendrá:
 
 I.- Denominación del organismo electoral que dictó el auto, acuerdo o resolución que se pretende notificar;
 
@@ -5272,7 +5272,7 @@ ARTÍCULO DÉCIMO SEGUNDO.- El estado de Sonora, continuará con la división di
 
 ARTÍCULO DÉCIMO TERCERO.- El reglamento a que se refiere el último párrafo del artículo 282 de la presente Ley, deberá ser aprobado por el Consejo General, a más tardar, el 30 de noviembre de 2014.
 
-TRANSITORIOS DEL DECRETO 138
+**TRANSITORIOS DEL DECRETO 138**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -5282,7 +5282,7 @@ ARTÍCULO TERCERO.- El Consejo General del Instituto Estatal Electoral y de Part
 
 ARTÍCULO CUARTO.- Por única ocasión, lo dispuesto en el artículo 121, fracción XV del presente Decreto se realizará a más tardar el 30 de julio del año 2018.
 
-TRANSITORIOS DEL DECRETO 91
+**TRANSITORIOS DEL DECRETO 91**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor en todo el Estado de Sonora a partir del 01 de enero de 2020, previa su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -5290,11 +5290,11 @@ ARTÍCULO SEGUNDO.- Se derogan todas aquellas disposiciones que se opongan al pr
 
 ARTÍCULO TERCERO.- Para que la Secretaría de Hacienda del Estado de Sonora, esté en posibilidades de dar cabal cumplimiento a lo dispuesto en los artículos 17, párrafo segundo de la Ley de Tránsito del Estado de Sonora y 316, párrafos tercero, cuarto y quinto de la Ley de Hacienda del Estado, deberá realizar el proceso de contratación sujetándose a lo previsto en el artículo 25 de la Ley de Adquisiciones, Arrendamientos y Prestación de Servicios Relacionados con Bienes Muebles de la Administración Pública Estatal. Debiendo cubrir el pago de la póliza de seguro de responsabilidad civil en el mes de enero del 2020, para que los ciudadanos obtengan el beneficio planteado en los artículos señalados de las leyes de Tránsito del Estado de Sonora y de Hacienda del Estado, a partir del primer minuto del primer día de dicho año.
 
-TRANSITORIO DEL DECRETO 82
+**TRANSITORIO DEL DECRETO 82**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 120
+**TRANSITORIOS DEL DECRETO 120**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Sonora.
 
@@ -5304,7 +5304,7 @@ Por lo que hace a las autoridades que no se renuevan mediante procesos electoral
 
 ARTÍCULO TERCERO.- La observancia del principio de alternancia en la elección de diputados locales a que se refiere este Decreto, será aplicable a quienes sean electos en el proceso electoral inmediato porterior al proceso electoral 2020-2021.
 
-TRANSITORIOS DEL DECRETO 53
+**TRANSITORIOS DEL DECRETO 53**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -5316,7 +5316,7 @@ Los nuevos contratos que se celebren entre los miembros del Comité de Participa
 
 ARTÍCULO CUARTO.- Las causas de remoción a los miembros del Comité de Participación Ciudadana del Sistema Estatal Anticorrupción, que se reforman mediante el presente decreto, serán aplicables para quienes actualmente desempeñen tal servicio.
 
-TRANSITORIOS DEL DECRETO 26
+**TRANSITORIOS DEL DECRETO 26**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado Sonora.
 
@@ -5368,7 +5368,7 @@ ARTÍCULO VIGÉSIMO CUARTO.- El Pleno del Supremo Tribunal de Justicia del Poder
 
 ARTÍCULO VIGÉSIMO QUINTO.- Se derogan todas aquellas disposiciones que se opongan a lo dispuesto en el presente Decreto.
 
-TRANSITORIO DEL DECRETO 125
+**TRANSITORIO DEL DECRETO 125**
 
 ARTÍCULO ÚNICO.- La presente Ley entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -5390,7 +5390,7 @@ Decreto No. 26; B. O. Edición Especial, de fecha 15 de enero de 2025, que REFOR
 
 Decreto No. 125; B. O. No. 45, sección V, de fecha 04 de junio 2026, que se REFORMAN los artículos 118, párrafo tercero y 159, párrafos primero y tercero.
 
-Í N D I C E
+ÍNDICE
 
 LEY DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES PARA EL ESTADO DE SONORA 36
 

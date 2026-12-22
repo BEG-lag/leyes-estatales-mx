@@ -1372,7 +1372,7 @@ Las licencias de demolición se conferirán previa expedición de las autorizaci
 
 UMA
 
-I. Cuando se trate de casa habitación, cualquiera que sea su tipo por m2
+I. Cuando se trate de casa habitación, cualquiera que sea su 0.4 tipo por m2
 
 II. Tratándose de construcciones determinadas a fines 0.5 distintos a lo señalado en la fracción anterior, se cobrará por m2
 
@@ -1476,7 +1476,7 @@ o fraccionamiento de predios de tipo general: Fracción reformada POE 09-12-2024
 
 a) Cuando resulten 2 lotes 5.8
 
-b) Cuando resulten más de 2 lotes, por cada lote excedente
+b) Cuando resulten más de 2 lotes, por cada lote 5.1 excedente
 
 c) Por cada lote que interviene en la relotificación 10
 
@@ -1718,7 +1718,7 @@ b) En las zonas rústicas y fuera de zonas residenciales determinadas por la aut
 
 2\. Con frente de más de 20 y hasta 40 metros lineales 7.5 a 13.6
 
-*Reformado POE 09-12-2026*
+*Reformado POE 09-12-2026 0.4*
 
 3\. Con frente mayor de 40 metros lineales en adelante
 
@@ -2950,11 +2950,11 @@ La autorización para el funcionamiento de establecimientos comerciales fuera de
 
 UMA
 
-I. Bares y restaurantes bar, en que se expendan bebidas alcohólicas:
+I. Bares y restaurantes bar, en que se expendan bebidas 4 alcohólicas:
 
 *Fracción reformada POE 19-12-2022*
 
-II. Restaurantes, fondas, loncherías, minisúper y demás en que se expendan bebidas alcohólicas:
+II. Restaurantes, fondas, loncherías, minisúper y demás 3 en que se expendan bebidas alcohólicas:
 
 III. Supermercados, tiendas de autoservicio y tiendas
 
@@ -3146,13 +3146,13 @@ b) En el interior del vehículo 1.4
 
 III. Volantes, Encartes Ofertas por mes 1.4
 
-IV. Por difusión fonética de publicidad en la vía pública por unidad de sonido por día
+IV. Por difusión fonética de publicidad en la vía pública por 3.2 unidad de sonido por día
 
 V. Mantas; en la vía pública por mes 0.8 a 2.6
 
 VI. Por anuncios espectaculares con altura mínima de tres metros, por anuncio anualmente:
 
-a) Cuyo contenido se despliegue a través de una sola carátula, vista o pantalla excepto electrónicos
+a) Cuyo contenido se despliegue a través de una sola 82.2 carátula, vista o pantalla excepto electrónicos
 
 1\. Zona habitacional 8.2
 
@@ -5076,9 +5076,9 @@ Diputado Presidente: Diputada Secretaria:
 
 C. Roberto Erales Jiménez. Lic. Kira Iris San.
 
-ARTÍCULO TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULO TRANSITORIOS DE DECRETOS DE REFORMA**
 
-DECRETO 024 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 17 DE DICIEMBRE DE
+DECRETO 024 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 17 DE DICIEMBRE DE 2022.
 
 **ARTÍCULOS TRANSITORIOS**
 
@@ -5106,7 +5106,7 @@ Diputado Presidente: Diputada Secretaria:
 
 Lic. Renán Eduardo Sánchez Tajonar. Profra. Mildred Concepción Avila Vera.
 
-DECRETO 159 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 21 DE DICIEMBRE DE
+DECRETO 159 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 21 DE DICIEMBRE DE 2023.
 
 **TRANSITORIOS**
 
@@ -5134,7 +5134,7 @@ Diputado Presidente: Diputada Secretaria:
 
 C. Issac Janix Alanís. Lic. Guillermina Verdejo Rosas
 
-DECRETO 056 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 09 DE DICIEMBRE DE
+DECRETO 056 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 09 DE DICIEMBRE DE 2024.
 
 **ARTÍCULOS TRANSITORIOS**
 

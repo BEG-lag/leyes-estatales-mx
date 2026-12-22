@@ -411,8 +411,6 @@ CLAUDIA JULIETA DOMINGUEZ ESPINOZA, PRESIDENTE; MARIA ELENA GONZALEZ RIVERA, SEC
 
 DECRETO 120, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 55 DE FECHA 11 DE JULIO DE 2019.
 
-\------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 456, LXX LEGISLATURA, PERIODICO OFICIAL No. 87 BIS DE FECHA 29 DE OCTUBRE DE 2026.
 
 ARTÍCULO ÚNICO. Se reforman los artículos 6 y el tercer párrafo del artículo 36, de la Ley de Responsabilidades de los Servidores Públicos en Materia de Juicio Político, Declaración de Procedencia y el Ejercicio de Facultades Legislativas en Materia de Enjuiciamiento por Responsabilidades Públicas.

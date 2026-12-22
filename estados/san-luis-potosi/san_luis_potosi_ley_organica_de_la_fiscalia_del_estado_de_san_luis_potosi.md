@@ -4,7 +4,7 @@ slug: san_luis_potosi_ley_organica_de_la_fiscalia_del_estado_de_san_luis_potosi
 kind: ley
 jurisdiction: San Luis Potosí
 last_reform: '2026-02-23'
-articles: 68
+articles: 69
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/02/Ley%20Organica%20de%20la%20%E2%81%ABFiscalia%20General%20del%20Estado%20%28al%2023%20de%20febrero%20de%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
@@ -1082,7 +1082,9 @@ XIV. Las demás que dispongan la Ley General para Prevenir, Investigar y Sancion
 
 *ADICIONADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
 
-ARTÍCULO 45 QUINQUES. A la Fiscalía Especializada para la Investigación y Persecución de los Delitos de Desaparición Forzada de Personas, y Desaparición de Personas Cometida por Particulares, corresponde la investigación y persecución de los delitos previstos en la Ley General en Materia de Desaparición Forzada de Personas, Desaparición cometida por Particulares y del Sistema Nacional de Búsqueda de Personas.
+###### ARTÍCULO 45 QUINQUES.
+
+A la Fiscalía Especializada para la Investigación y Persecución de los Delitos de Desaparición Forzada de Personas, y Desaparición de Personas Cometida por Particulares, corresponde la investigación y persecución de los delitos previstos en la Ley General en Materia de Desaparición Forzada de Personas, Desaparición cometida por Particulares y del Sistema Nacional de Búsqueda de Personas.
 
 *ADICIONADO EN EL P.O. DEL EDO. EL 23 DE FEBRERO DE 2026*
 

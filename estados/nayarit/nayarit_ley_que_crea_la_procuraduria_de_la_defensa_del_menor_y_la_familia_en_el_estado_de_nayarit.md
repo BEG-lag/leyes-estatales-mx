@@ -24,7 +24,7 @@ DECRETO NUMERO 5987
 
 El H. Congreso del Estado Libre y Soberano de Nayarit, representado por su XVIII Legislatura,
 
-D E C R E T A :
+DECRETA :
 
 LEY QUE CREA LA PROCURADURIA DE LA DEFENSA DEL MENOR Y LA FAMILIA EN EL ESTADO DE NAYARIT
 

@@ -182,7 +182,7 @@ IV.- Solicitar a las autoridades competentes la expropiación, ocupación tempor
 
 V.- Establecer con la participación de los sectores social, público y privado una nueva cultura del cuidado y uso del agua, en su preservación, reutilización y pago de los servicios públicos, mediante el fomento de la educación en el buen uso del agua como un recurso vital y escaso;
 
-*ADICIONADO UN PÁRRAFO, P.O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE*
+*ADICIONADO UN PÁRRAFO, P.O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
 
 Asimismo, podrá convenir con los tres sectores de Gobierno, su participación en actividades de preservación del medio ambiente, que redunde en beneficio del recurso del agua.
 

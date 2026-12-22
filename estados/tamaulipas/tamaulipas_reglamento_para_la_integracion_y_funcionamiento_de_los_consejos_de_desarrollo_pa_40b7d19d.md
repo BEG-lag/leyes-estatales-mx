@@ -259,5 +259,3 @@ REGLAMENTO PARA LA INTEGRACIÓN Y FUNCIONAMIENTO DE LOS CONSEJOS DE DESARROLLO P
 Acuerdo Gubernamental del 30 de mayo de 1996.
 
 P.O. No. 44, del 1o. de junio de 1996.
-
-.

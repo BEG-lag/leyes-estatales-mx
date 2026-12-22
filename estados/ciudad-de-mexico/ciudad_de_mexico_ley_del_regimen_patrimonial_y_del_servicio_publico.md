@@ -14,6 +14,12 @@ audit_date: '2026-12-19'
 
 # Ley del Régimen Patrimonial y del Servicio Público
 
+## LIBRO PRIMERO · “DEL RÉGIMEN PATRIMONIAL”
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES FACULTADES Y ATRIBUCIONES
+
+#### CAPÍTULO I · Disposiciones Generales
+
 ###### Artículo 1º.
 
 La presente Ley es de orden e interés públicos y de observancia obligatoria en el Distrito Federal.
@@ -102,7 +108,7 @@ XIV. Proveedores Salarialmente Responsables: Los proveedores que hayan comprobad
 
 La Oficialía es la dependencia encargada y facultada para interpretar para efectos administrativos internos las disposiciones de esta Ley.
 
-C A P Í T U L O I I D e L a s F a c u l t a d e s Y A t r i b u c i o n e s
+#### CAPÍTULO II · De Las Facultades Y Atribuciones
 
 ###### Artículo 8º.
 
@@ -250,9 +256,9 @@ IV. Solicitar y recibir informes de las unidades administrativas, órganos desco
 
 V. Las demás funciones que sean necesarias para el cumplimiento de su objeto y las que le encomiende el Jefe de Gobierno del Distrito Federal.
 
-T Í T U L O S E G U N D O D E L P A T R I M O N I O D E L D I S T R I T O F E D E R A L
+### TÍTULO SEGUNDO · DEL PATRIMONIO DEL DISTRITO FEDERAL
 
-C A P Í T U L O I D e L o s B i e n e s D e l D o m i n i o P ú b l i c o
+#### CAPÍTULO I · De Los Bienes Del Dominio Público
 
 ###### Artículo 16.
 
@@ -382,7 +388,7 @@ Asimismo, Oficialía y Contraloría, en el ámbito de sus respectivas atribucion
 
 Las Dependencias y Entidades, tratándose de inmuebles de dominio público, destinarán el uno al millar sobre el monto de los precios por las enajenaciones onerosas que celebren de conformidad con esta Ley, con lo cual se integrará la Bolsa Inmobiliaria, que tendrá por objeto el financiamiento de los programas de Desarrollo Urbano, que al efecto elabore Desarrollo Urbano, con la participación que le corresponda a las Delegaciones, especialmente los relativos a la constitución de reservas territoriales para atender los requerimientos de inmuebles para el servicio directo de las Dependencias y Entidades, así como para la realización de programas de interés social y de vivienda. El uno al millar se enterará a la Tesorería del Distrito Federal, previamente a la adquisición o enajenación respectiva.
 
-C A P Í T U L O I I D e L o s B i e n e s D e l D o m i n i o P r i v a d o
+#### CAPÍTULO II · De Los Bienes Del Dominio Privado
 
 ###### Artículo 33.
 
@@ -444,7 +450,7 @@ La transmisión de dominio a título gratuito u oneroso de los bienes inmuebles 
 
 Los bienes inmuebles de dominio público y privado propiedad del Distrito Federal, que se encuentren fuera de su territorio, se regirán administrativamente por lo dispuesto en esta Ley en cuanto a su posesión, titularidad y demás actos previstos en la misma, sujetándose a las disposiciones administrativas y gubernativas de la entidad federativa en donde se ubiquen.
 
-C A P Í T U L O I I I D e L a V a l u a c i ó n D e L o s B i e n e s D e l D i s t r i t o F e d e r a l
+#### CAPÍTULO III · De La Valuación De Los Bienes Del Distrito Federal
 
 ###### Artículo 40.
 
@@ -466,11 +472,9 @@ VII. En general, practicar los avalúos que le señalen las leyes y reglamentos.
 
 El precio de los inmuebles que se vayan a adquirir, así como el monto de indemnizaciones, no podrá ser superior al señalado en el dictamen respectivo.
 
-T Í T U L O T E R C E R O
+### TÍTULO TERCERO · DE LAS ENAJENACIONES DE LOS BIENES DE DOMINIO PRIVADO DEL DISTRITO FEDERAL
 
-D E L A S E N A J E N A C I O N E S D E L O S B I E N E S D E D O M I N I O P R I V A D O D E L D I S T R I T O F E D E R A L
-
-C A P Í T U L O I D i s p o s i c i o n e s G e n e r a l e s
+#### CAPÍTULO I · Disposiciones Generales
 
 ###### Artículo 41.
 
@@ -498,7 +502,7 @@ Los bienes de dominio privado pueden ser objeto de todos los contratos que regul
 
 La enajenación de bienes inmuebles con el fin de aplicar su importe a la adquisición de inmuebles para los servicios públicos del Distrito Federal, en el caso previsto en la fracción III del artículo 37 de esta Ley, se hará fuera de subasta pública.
 
-C A P Í T U L O I I D e L o s C o n t r a t o s D e D o n a c i ó n
+#### CAPÍTULO II · De Los Contratos De Donación
 
 ###### Artículo 46.
 
@@ -516,9 +520,7 @@ Las donaciones se formalizarán ante el Notario Público que designe la Oficial�
 
 En los casos que así proceda, el donatario cubrirá el costo de los honorarios del Notario Público y los gastos de escrituración y los derechos correspondientes y, en su caso, los impuestos que se causen.
 
-C A P Í T U L O I I I
-
-D e L o s C o n t r a t o s D e P e r m u t a
+#### CAPÍTULO III · De Los Contratos De Permuta
 
 ###### Artículo 49.
 
@@ -536,9 +538,9 @@ La formalización de los contratos de permuta se deberán efectuar ante Notario 
 
 Los honorarios del Notario Público, así como los gastos que se generen con motivo de la permuta estarán a cargo del promovente, salvo pacto en contrario.
 
-C A P Í T U L O I V D e L a D e s i g n a c i ó n D e N o t a r i o s E n L a s E n a j e n a c i o n e s D e
+#### CAPÍTULO IV · De La Designación De Notarios En Las Enajenaciones De
 
-I n m u e b l e s D e B i e n e s D e D o m i n i o P r i v a d o D e l D i s t r i t o F e d e r a l
+Inmuebles De Bienes De Dominio Privado Del Distrito Federal
 
 ###### Artículo 53.
 
@@ -570,9 +572,7 @@ La Oficialía y Finanzas expedirán las normas a que se sujetará la clasificaci
 
 Las adquisiciones y arrendamientos de bienes muebles para el servicio de las distintas Dependencias y Entidades del Distrito Federal, se regirán por las leyes aplicables en esta materia.
 
-C A P Í T U L O V
-
-D e L a E n a j e n a c i ó n D e L o s B i e n e s M u e b l e s D e D o m i n i o P r i v a d o
+#### CAPÍTULO V · De La Enajenación De Los Bienes Muebles De Dominio Privado
 
 ###### Artículo 57.
 
@@ -604,9 +604,9 @@ Con excepción del aviso de baja a que se refiere el penúltimo párrafo del art
 
 Los órganos de gobierno de las Entidades, de conformidad con la legislación aplicable, dictarán las normas o bases generales que deberán observar los Directores Generales o sus equivalentes para la correcta aplicación de lo dispuesto por este artículo.
 
-T Í T U L O C U A R T O D E L A A D Q U I S I C I Ó N D E B I E N E S I N M U E B L E S
+### TÍTULO CUARTO · DE LA ADQUISICIÓN DE BIENES INMUEBLES
 
-C A P Í T U L O I D i s p o s i c i o n e s C o m u n e s
+#### CAPÍTULO I · Disposiciones Comunes
 
 ###### Artículo 60.
 
@@ -628,7 +628,7 @@ IV. Adquirir, en su caso, los inmuebles con cargo a la partida presupuestal auto
 
 Las Dependencias, delegaciones, órganos desconcentrados y Entidades podrán arrendar bienes inmuebles para su servicio cuando no sea posible o conveniente su adquisición, siempre que no exista disponibilidad de inmuebles propiedad del Distrito Federal, acorde a las necesidades del servicio; para ello, deberán obtener la autorización de arrendamiento, ante la Oficialía Mayor por conducto de la Dirección General de Patrimonio Inmobiliario, previa tramitación y obtención del dictamen estructural, emitido por el Instituto de Seguridad para las Construcciones del Distrito Federal, independientemente de la competencia o intervención que les corresponda a otras Dependencias.
 
-C A P Í T U L O I I D e L a C o m p r a v e n t a
+#### CAPÍTULO II · De La Compraventa
 
 ###### Artículo 63.
 
@@ -646,7 +646,7 @@ Cuando el Distrito Federal adquiera inmuebles para cumplir con sus funciones, po
 
 Una vez formalizada la operación de compraventa, deberá darse aviso a la Oficialía a efecto de que realice la inscripción correspondiente en el registro y se procedan a efectuar las anotaciones respectivas en el Registro Público de la Propiedad que corresponda.
 
-C A P Í T U L O I I I D e L a E x p r o p i a c i ó n
+#### CAPÍTULO III · De La Expropiación
 
 ###### Artículo 67.
 
@@ -656,7 +656,7 @@ Las adquisiciones por vía de derecho público requerirán de la declaratoria co
 
 Para los efectos de este Capítulo, será aplicable la Ley de Expropiación.
 
-C A P Í T U L O I V D e L a s D o n a c i o n e s
+#### CAPÍTULO IV · De Las Donaciones
 
 ###### Artículo 69.
 
@@ -670,13 +670,9 @@ Una vez formalizada la donación se deberá dar aviso a la Oficialía a efecto d
 
 Los promotores de desarrollo urbano, estarán obligados a donar al Distrito Federal, las superficies en los porcentajes que se determinen en las disposiciones aplicables.
 
-T Í T U L O Q U I N T O
+### TÍTULO QUINTO · DEL USO, APROVECHAMIENTO Y EXPLOTACIÓN DEL PATRIMONIO INMOBILIARIO DEL DISTRITO FEDERAL
 
-D E L U S O , A P R O V E C H A M I E N T O Y E X P L O T A C I Ó N D E L P A T R I M O N I O I N M O B I L I A R I O D E L D I S T R I T O F E D E R A L
-
-C A P Í T U L O I
-
-D i s p o s i c i o n e s C o m u n e s
+#### CAPÍTULO I · Disposiciones Comunes
 
 ###### Artículo 72.
 
@@ -694,7 +690,7 @@ La Oficialía llevará a cabo el control y administración de los inmuebles prop
 
 Dichos actos jurídicos incluirán, la celebración de convenios y contratos con el sector público, privado y social, con el objeto de generar acciones de eficiencia energética, así como de ahorro y disminución del consumo de energía eléctrica en los inmuebles objeto de la presente ley.
 
-C A P Í T U L O I I D e L a s C o n c e s i o n e s
+#### CAPÍTULO II · De Las Concesiones
 
 ###### Artículo 75.
 
@@ -1090,9 +1086,7 @@ Las obras e instalaciones que deba construir y realizar el concesionario conform
 
 Los concesionarios estarán obligados a prestar el servicio y a conservar las obras, instalaciones y equipo afectos a la explotación de la concesión, de conformidad con las Normas Oficiales Mexicanas y las de referencia que resulten aplicables. El cumplimiento de estas obligaciones estará sometido a la vigilancia de la Dependencia auxiliar.
 
-C A P Í T U L O I I I
-
-D e L o s P e r m i s o s A d m i n i s t r a t i v o s
+#### CAPÍTULO III · De Los Permisos Administrativos
 
 ###### Artículo 105.
 
@@ -1132,7 +1126,7 @@ Para el otorgamiento de los permisos a que se refiere el presente capítulo, la 
 
 En las concesiones o permisos administrativos temporales revocables, que se otorguen para instalar y operar sistemas de control y supervisión de estacionamiento de vehículos automotores en la vía pública de la Ciudad de México, en las zonas de parquímetros, se establecerá que los concesionarios o permisionarios deberán instalar cámaras de vigilancia, las cuales deberán estar vinculadas al Centro de Comando, Control, Cómputo, Comunicaciones y Contacto Ciudadano de la Ciudad de México; y además deberán contratar un seguro para responder los daños y perjuicios, o la pérdida parcial o total, que pudieran sufrir los vehículos automotores de los conductores que hayan pagado el derecho correspondiente, por el uso de la vía pública.
 
-C A P Í T U L O I V D e L a E x t i n c i ó n D e L o s P e r m i s o s
+#### CAPÍTULO IV · De La Extinción De Los Permisos
 
 ###### Artículo 109.
 
@@ -1176,7 +1170,7 @@ II. Autorizar cuando sea procedente y en coordinación con la Dependencia que co
 
 III. Autorizar en coordinación con la Dependencia que corresponda, la imposición de gravámenes sobre los inmuebles de dominio privado permisionados. En este caso los interesados deberán otorgar fianza a favor de la Tesorería del Distrito Federal por una cantidad igual a la del gravamen.
 
-C A P Í T U L O V D e L a s R e c u p e r a c i o n e s A d m i n i s t r a t i v a s Y J u d i c i a l e s
+#### CAPÍTULO V · De Las Recuperaciones Administrativas Y Judiciales
 
 ###### Artículo 112.
 
@@ -1202,19 +1196,15 @@ Cuando se opte por recurrir a la intervención judicial, presentada la demanda, 
 
 Tratándose de bienes del dominio privado, se seguirá el procedimiento judicial previsto en los párrafos segundo del artículo anterior y penúltimo de este artículo.
 
-T Í T U L O S E X T O
+### TÍTULO SEXTO · DEL SISTEMA DE INFORMACIÓN INMOBILIARIA DEL DISTRITO FEDERAL
 
-D E L S I S T E M A D E I N F O R M A C I Ó N I N M O B I L I A R I A D E L D I S T R I T O F E D E R A L
-
-C A P Í T U L O I D i s p o s i c i o n e s C o m u n e s
+#### CAPÍTULO I · Disposiciones Comunes
 
 ###### Artículo 114.
 
 La Administración integrará el Sistema de Información Inmobiliaria, el cual estará constituido por el Registro, el Catálogo e Inventario de los inmuebles de su propiedad.
 
-C A P Í T U L O I I
-
-D e l S i s t e m a D e I n f o r m a c i ó n I n m o b i l i a r i a D e l D i s t r i t o F e d e r a l
+#### CAPÍTULO II · Del Sistema De Información Inmobiliaria Del Distrito Federal
 
 ###### Artículo 115.
 
@@ -1230,7 +1220,7 @@ En el Sistema de Información Inmobiliaria del Distrito Federal, se deberá reco
 
 El Sistema de captación, procesamiento y almacenamiento de datos para el desempeño de la función registral será definido por la Oficialía.
 
-C A P Í T U L O I I I D e l R e g i s t r o D e l P a t r i m o n i o I n m o b i l i a r i o
+#### CAPÍTULO III · Del Registro Del Patrimonio Inmobiliario
 
 ###### Artículo 118.
 
@@ -1280,9 +1270,7 @@ IV. Cuando se declare la nulidad del título por cuya virtud se haya hecho la in
 
 En la cancelación de las inscripciones, se asentarán los datos necesarios a fin de que se conozca con toda exactitud cuál es la inscripción que se cancela y las causas por las que se hace la cancelación.
 
-C A P Í T U L O I V
-
-D e l C a t á l o g o E I n v e n t a r i o D e L o s B i e n e s I n m u e b l e s D e l D o m i n i o P ú b l i c o D e l D i s t r i t o F e d e r a l
+#### CAPÍTULO IV · Del Catálogo E Inventario De Los Bienes Inmuebles Del Dominio Público Del Distrito Federal
 
 ###### Artículo 125.
 
@@ -1292,11 +1280,11 @@ Las normas y procedimientos para integrar el catálogo e inventario de los biene
 
 Las Dependencias, Entidades y las demás instituciones públicas y privadas que por cualquier concepto utilicen, administren o tengan a su cuidado bienes propiedad del Distrito Federal tendrán a su cargo la elaboración y actualización del catálogo e inventario de estos bienes. También estarán obligadas a proporcionar los datos y los informes que le solicite la Oficialía.
 
-L I B R O S E G U N D O “ D E L O S S E R V I C I O S P Ú B L I C O S ”
+## LIBRO SEGUNDO · “DE LOS SERVICIOS PÚBLICOS”
 
-T Í T U L O P R I M E R O D E L O S S E R V I C I O S P Ú B L I C O S
+### TÍTULO PRIMERO · DE LOS SERVICIOS PÚBLICOS
 
-C A P Í T U L O I
+#### CAPÍTULO I
 
 ###### Artículo 127.
 
@@ -1326,15 +1314,15 @@ A fin de que un particular pueda prestar un servicio público, será necesario q
 
 Las Dependencias y Entidades de la Administración Pública del Distrito Federal y las demás instituciones públicas y privadas que por cualquier concepto usen, administren o tengan a su cuidado bienes y recursos propiedad del Distrito Federal, tendrán a su cargo la elaboración y actualización de los catálogos e inventarios de dichos bienes y estarán obligadas también a proporcionar los datos e informes que les solicite la Oficialía Mayor.
 
-C A P Í T U L O I I D e L a P r o t e c c i ó n D e L o s U s u a r i o s
+#### CAPÍTULO II · De La Protección De Los Usuarios
 
 ###### Artículo 132.
 
 Los particulares usuarios afectados por la prestación de servicios públicos concesionados, podrán acudir en queja ante la Contraloría General del Distrito Federal, a efecto de que inicie una investigación y, de ser fundada la queja, formule recomendaciones al concesionario y a la autoridad concedente, para reparar la afectación de los usuarios. También puede determinar el monto de los daños causados a los usuarios y proponer la reparación o el pago al usuario, así como orientarlo para que emplee otros medios de defensa.
 
-T Í T U L O S E G U N D O D E L A S S A N C I O N E S A D M I N I S T R A T I V A S
+### TÍTULO SEGUNDO · DE LAS SANCIONES ADMINISTRATIVAS
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 133.
 
@@ -1378,7 +1366,7 @@ RECINTO DE LA ASAMBLEA DE REPRESENTANTES DEL DISTRITO FEDERAL, a los veintiún d
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los diez días del mes de diciembre del año de mil novecientos noventa y seis.- Ernesto Zedillo Ponce de León.- Rúbrica.- El Jefe del Departamento del Distrito Federal, Óscar Espinosa Villarreal.- Rúbrica.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DEL RÉGIMEN PATRIMONIAL Y DEL SERVICIO PÚBLICO, PUBLICADO EN EL DIARIO OFICIAL DE LA FEDERACIÓN EL 18 DE JUNIO DE 1997.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DEL RÉGIMEN PATRIMONIAL Y DEL SERVICIO PÚBLICO, PUBLICADO EN EL DIARIO OFICIAL DE LA FEDERACIÓN EL 18 DE JUNIO DE 1997.**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -1388,7 +1376,7 @@ RECINTO DE LA ASAMBLEA DE REPRESENTANTES DEL DISTRITO FEDERAL. A los veintitrés
 
 En cumplimiento a lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los diez días del mes de junio de mil novecientos noventa y siete.- Ernesto Zedillo Ponce de León.- Rubrica.- el Jefe del Departamento del Distrito Federal, Oscar Espinosa Villareal.- Rubrica.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA, ADICIONA Y DEROGA LA LEY DE OBRAS PÚBLICAS DEL DISTRITO FEDERAL; SE REFORMA Y ADICIONA LA LEY DEL RÉGIMEN PATRIMONIAL Y DEL SERVICIO PÚBLICO Y SE ADICIONA LA LEY DE ADQUISICIONES PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 15 DE SEPTIEMBRE DE 2008.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA, ADICIONA Y DEROGA LA LEY DE OBRAS PÚBLICAS DEL DISTRITO FEDERAL; SE REFORMA Y ADICIONA LA LEY DEL RÉGIMEN PATRIMONIAL Y DEL SERVICIO PÚBLICO Y SE ADICIONA LA LEY DE ADQUISICIONES PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 15 DE SEPTIEMBRE DE 2008.**
 
 PRIMERO.- Las presentes reformas y adiciones, entrarán en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -1396,7 +1384,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veintinueve días
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, base segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, y para su debida publicación y observancia, expido el presente Decreto Promulgatorio, en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los diez días del mes de septiembre del año dos mil ocho.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ÁNGEL ÁVILA PÉREZ.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, JESÚS ARTURO AISPURO CORONEL.- FIRMA.- LA SECRETARIA DE DESARROLLO ECONÓMICO, LAURA VELÁZQUEZ ALZÚA.- FIRMA.- LA SECRETARIA DE MEDIO AMBIENTE, MARTHA TERESA DELGADO PERALTA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JORGE ARGANIS DÍAZ LEAL.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE SALUD, DR. JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE FINANZAS, MARIO M. DELGADO CARRILLO.- FIRMA.- EL SECRETARIO DE TRANSPORTES Y VIALIDAD, RAÚL ARMANDO QUINTERO MARTÍNEZ.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, MANUEL MONDRAGÓN Y KALB.- FIRMA.- EL SECRETARIO DE TURISMO, ALEJANDRO ROJAS DÍAZ DURÁN.- FIRMA.- LA SECRETARIA DE CULTURA, ELENA CEPEDA DE LEÓN.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO, BENITO MIRÓN LINCE.- FIRMA.- SECRETARIO DE PROTECCIÓN CIVIL, MIGUEL ELÍAS MORENO BRIZUELA.- FIRMA.- SECRETARIO DE EDUCACIÓN, AXEL DIDRIKSSON TAKAYANAGUI.- FIRMA.- SECRETARIA DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, MARÍA ROSA MÁRQUEZ CABRERA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL; DE LA LEY DEL RÉGIMEN PATRIMONIAL Y DEL SERVICIO PÚBLICO DEL DISTRITO FEDERAL Y DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 27 DE DICIEMBRE DE 2010.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL; DE LA LEY DEL RÉGIMEN PATRIMONIAL Y DEL SERVICIO PÚBLICO DEL DISTRITO FEDERAL Y DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 27 DE DICIEMBRE DE 2010.**
 
 PRIMERO. El presente decreto entrará en vigor a partir del día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -1414,7 +1402,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los dieciocho días d
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veintitrés días del mes de diciembre del año dos mil diez.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ÁNGEL ÁVILA PÉREZ.- FIRMA.- EL SECRETARIO DE FINANZAS, ARMANDO LÓPEZ CÁRDENAS.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, MARIO M. DELGADO CARRILLO.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, FELIPE LEAL FERNÁNDEZ.- FIRMA.-LA SECRETARIA DEL MEDIO AMBIENTE, MARTHA DELGADO PERALTA.- FIRMA.- EL SECRETARIO DE TRANSPORTES Y VIALIDAD, RAÚL ARMANDO QUINTERO MARTÍNEZ.- FIRMA.- LA SECRETARIA DE DESARROLLO ECONÓMICO, LAURA VELÁZQUEZ ALZÚA.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, MANUEL MONDRAGÓN Y KALB.- FIRMA.- EL SECRETARIO DE TURISMO, ALEJANDRO ROJAS DÍAZ DURÁN.- FIRMA.- LA SECRETARIA DE CULTURA, ELENA CEPEDA DE LEÓN.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, FERNANDO JOSÉ ABOITIZ SARO.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO, BENITO MIRÓN LINCE.- FIRMA.- LA SECRETARÍA DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, MARÍA ROSA MÁRQUEZ CABRERA.- FIRMA- EL SECRETARIO DE PROTECCIÓN CIVIL, ELÍAS MIGUEL MORENO BRIZUELA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 
@@ -1428,7 +1416,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veinticinco días
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veintiocho días del mes de noviembre del año dos mil catorce.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, DR. MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- EL SECRETARIO DE GOBIERNO, HÉCTOR SERRANO CORTÉS.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, SALOMÓN CHERTORIVSKI WOLDENBERG.- FIRMA.- EL SECRETARIO DE FINANZAS, EDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 62 DE LA LEY DE RÉGIMEN PATRIMONIAL Y DEL SERVICIO PÚBLICO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 27 DE ENERO DE 2015.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 62 DE LA LEY DE RÉGIMEN PATRIMONIAL Y DEL SERVICIO PÚBLICO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 27 DE ENERO DE 2015.**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -1438,7 +1426,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los nueve días del m
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los seis días del mes de octubre del año dos mil catorce.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- EL SECRETARIO DE GOBIERNO, HÉCTOR SERRANO CORTÉS, FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, SIMÓN NEUMANN LADENZON.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, SALOMÓN CHERTORIVSKI WOLDENBERG.- FIRMA.- LA SECRETARIA DE MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, ALFREDO HERNÁNDEZ GARCÍA.- FIRMA.- LA SECRETARIA DE DESARROLLO SOCIAL, ROSA ÍCELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- EL SECRETARIO DE MOVILIDAD, RUFINO H. LEÓN TOVAR.- FIRMA.- EL SECRETARIO DE TURISMO, MIGUEL TORRUCO MÁRQUES.- FIRMA.- EL SECRETARIO DE CULTURA, EDUARDO VÁZQUEZ MARTÍN.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, DR. JESÚS RODRÍGUEZ ALMEIDA.- FIRMA.- EL SECRETARIO DE PROTECCIÓN CIVIL, FAUSTO LUGO GARCÍA.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, MARA NADIEZHDA ROBLES VILLASEÑOR.- FIRMA.- EL SECRETARIO DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, HEGEL CORTÉS MIRANDA.- FIRMA.- EL SECRETARIO DE FINANZAS, ÉDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE CIENCIA, TECNOLOGÍA E INNOVACIÓN, RENÉ RAÚL DRUCKER COLÍN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE ADQUISICIONES PARA EL DISTRITO FEDERAL; DE LA LEY DE OBRAS PÚBLICAS DEL DISTRITO FEDERAL Y DE LA LEY DEL RÉGIMEN PATRIMONIAL Y DEL SERVICIO PÚBLICO, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 17 DE SEPTIEMBRE DE 2015.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE ADQUISICIONES PARA EL DISTRITO FEDERAL; DE LA LEY DE OBRAS PÚBLICAS DEL DISTRITO FEDERAL Y DE LA LEY DEL RÉGIMEN PATRIMONIAL Y DEL SERVICIO PÚBLICO, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 17 DE SEPTIEMBRE DE 2015.**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -1456,7 +1444,7 @@ En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda
 
 *NOTA DEL EDITOR: El párrafo segundo del artículo 105 no fue modificado por no aparecer en el texto original publicado en la Gaceta Oficial del Distrito Federal.*
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DEL RÉGIMEN PATRIMONIAL Y DEL SERVICIO PÚBLICO DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 19 DE FEBRERO DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DEL RÉGIMEN PATRIMONIAL Y DEL SERVICIO PÚBLICO DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 19 DE FEBRERO DE 2019.**
 
 PRIMERO. El presente Decreto entrará en vigor a los 18 meses, contados a partir de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1466,7 +1454,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintiocho días
 
 Con fundamento en lo dispuesto por los artículos 122, Apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7, 10 fracción II, 16 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los cinco días del mes de febrero del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ÍCELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- EL SECRETARIO DE CULTURA, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, JOSÉ LUIS BEATO GONZÁLEZ.- FIRMA.- LA SECRETARIA DE DESARROLLO URBANO Y VIVIENDA, ILEANA AUGUSTA VILLALOBOS ESTRADA.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUÍZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y DE PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, GABRIELA RODRÍGUEZ RAMÍREZ.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JESÚS ANTONIO ESTEVA MEDINA.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LARISA ORTIZ QUINTERO.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, JESÚS ORTA MARTÍNEZ.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, HAYDEÉ SOLEDAD ARAGÓN MARTÍNEZ.- FIRMA.- EL SECRETARIO DE TURISMO, CARLOS MACKINLAY GROHMANN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN ARTÍCULO 108 BIS A LA LEY DEL RÉGIMEN PATRIMONIAL Y DEL SERVICIO PÚBLICO Y SE REFORMA EL ARTÍCULO 209 DE LA LEY DE MOVILIDAD DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL DÍA 20 DE MAYO DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN ARTÍCULO 108 BIS A LA LEY DEL RÉGIMEN PATRIMONIAL Y DEL SERVICIO PÚBLICO Y SE REFORMA EL ARTÍCULO 209 DE LA LEY DE MOVILIDAD DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL DÍA 20 DE MAYO DE 2019.**
 
 PRIMERO. Publíquese el presente Decreto en la Gaceta Oficial de la Ciudad de México y en el Diario Oficial de la Federación para su mayor difusión.
 
@@ -1480,7 +1468,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los 28 días del mes
 
 Con fundamento en lo dispuesto por los artículos 122, Apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7, 10 fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los siete días del mes de marzo del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ÍCELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTICULOS 106, 107 Y 108 LA LEY DEL RÉGIMEN PATRIMONIAL Y DEL SERVICIO PÚBLICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL DÍA 09 DE DICIEMBRE DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTICULOS 106, 107 Y 108 LA LEY DEL RÉGIMEN PATRIMONIAL Y DEL SERVICIO PÚBLICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL DÍA 09 DE DICIEMBRE DE 2019.**
 
 PRIMERO. Publíquese el presente Decreto en la Gaceta Oficial de la Ciudad de México y en el Diario Oficial de la Federación para su mayor difusión.
 

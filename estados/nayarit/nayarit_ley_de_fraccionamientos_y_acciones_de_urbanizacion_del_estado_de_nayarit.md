@@ -60,7 +60,7 @@ Las acciones de urbanización a que se refiere esta ley solo podrán realizarse 
 
 La ubicación de los nuevos fraccionamientos, su zonificación interna, destino de áreas disponibles, soluciones viales, anchura de avenidas, calles colectoras, calles locales y andadores, áreas de donación para destinos, las dimensiones mínimas y máximas de lotes, los espacios libres y su utilización y todas las demás características, estarán sujetas a lo dispuesto por esta ley y su Reglamento.
 
-La autorización específica para cada caso se sujetará a los usos, destinos, reservas y previsiones derivadas de los programas municipales de ordenamiento territorial y desarrollo urbano aplicables.
+La autorización específica para cada caso se sujetará a los usos, destinos, reservas y previsiones derivadas de los programas municipales de ordenamiento territorial y desarrollo urbano aplicables.
 
 *REFORMADO, P.O. 8 DE ABRIL DE 2024*
 
@@ -146,7 +146,7 @@ XXVIII. Mobiliario urbano: conjunto de implementos o accesorios que se ubican en
 
 XXIX. Multa: a la sanción administrativa, impuesta al desarrollador que consisten en el pago de una cantidad económica por infracciones a esta Ley;
 
-XXX. Obras de urbanización: las construcciones de vialidades, redes de agua, drenaje, energía o alumbrado, espacio público, equipamiento urbano y los elementos para la movilidad no motorizada de las personas que un promotor o propietario realiza, al interior de un predio para habilitar, acondicionar y proveer de conexión, servicios e integración urbana a los nuevos desarrollos, teniendo como centralidad la humanización de los espacios y la salvaguarda de la dignidad de sus habitantes, así́ como el respeto al medio ambiente;
+XXX. Obras de urbanización: las construcciones de vialidades, redes de agua, drenaje, energía o alumbrado, espacio público, equipamiento urbano y los elementos para la movilidad no motorizada de las personas que un promotor o propietario realiza, al interior de un predio para habilitar, acondicionar y proveer de conexión, servicios e integración urbana a los nuevos desarrollos, teniendo como centralidad la humanización de los espacios y la salvaguarda de la dignidad de sus habitantes, así como el respeto al medio ambiente;
 
 *ADICIONADA, P.O. 8 DE ABRIL DE 2024*
 
@@ -828,25 +828,25 @@ En el caso de que el fraccionamiento se localice en la jurisdicción de dos o m�
 
 ###### Artículo 66.
 
-Las obras de infraestructura urbana de los fraccionamientos reconocidos en la presente Ley, se sujetarán a los programas municipales de ordenamiento territorial, y desarrollo urbano, privilegiando el bien común y la dignidad del ser humano, así como la promoción de la cultura socio-ambiental que permita a la comunidad insertarse respetuosamente al entorno, propiciando un crecimiento ordenado, con sustentabilidad y una mejor calidad de vida y comprenderán de manera enunciativa:
+Las obras de infraestructura urbana de los fraccionamientos reconocidos en la presente Ley, se sujetarán a los programas municipales de ordenamiento territorial, y desarrollo urbano, privilegiando el bien común y la dignidad del ser humano, así como la promoción de la cultura socio-ambiental que permita a la comunidad insertarse respetuosamente al entorno, propiciando un crecimiento ordenado, con sustentabilidad y una mejor calidad de vida y comprenderán de manera enunciativa:
 
 I. Red vial, integrada y jerarquizada por:
 
 a) Vialidades primarias. Las destinadas a conducir el tránsito de las calles locales hacia otras zonas del fraccionamiento o conjunto o de la ciudad, hacia los nodos de movilidad y, preferentemente, hacia los accesos principales de los nuevos desarrollos.
 
-Las vialidades primarias serán indicadas en los programas de desarrollo urbano y garantizarán la conectividad de la población y de las distintas partes de la ciudad entre sí, por lo que deberán contar con las cualidades suficientes para atender la demanda e inducir los modos de transporte que conlleven su uso equitativo humanizado y eficiente. Sean de uno o dos sentidos, estarán pavimentadas, contarán con dos calzadas separadas por un camellón, la anchura libre entre los límites de los lotes o unidades privativas de ambas aceras se establecerá en el Reglamento, deberán incluir banquetas, camellón central, alumbrado público, cruces peatonales, infraestructura verde y arborización y, en caso de que los programas así́ lo determinen, carriles de ciclovías, que no podrá́ usarse como estacionamiento, zona de espera o para el ascenso y descenso de pasajeros.
+Las vialidades primarias serán indicadas en los programas de desarrollo urbano y garantizarán la conectividad de la población y de las distintas partes de la ciudad entre sí, por lo que deberán contar con las cualidades suficientes para atender la demanda e inducir los modos de transporte que conlleven su uso equitativo humanizado y eficiente. Sean de uno o dos sentidos, estarán pavimentadas, contarán con dos calzadas separadas por un camellón, la anchura libre entre los límites de los lotes o unidades privativas de ambas aceras se establecerá en el Reglamento, deberán incluir banquetas, camellón central, alumbrado público, cruces peatonales, infraestructura verde y arborización y, en caso de que los programas así lo determinen, carriles de ciclovías, que no podrá usarse como estacionamiento, zona de espera o para el ascenso y descenso de pasajeros.
 
-b) Vialidades secundarias. Las destinadas principalmente a dar acceso a los lotes del fraccionamiento que no sean atendidos por una vialidad primaria. Estarán pavimentadas, deberán incluir banquetas, iluminación, cruces peatonales y arborización. La pavimentación será́ de conformidad con lo establecido en el Reglamento, en las normas y especificaciones de construcción del Gobierno del Estado y las normas oficiales mexicanas aplicables, pudiendo utilizarse concreto hidráulico u otras tecnologías, garantizando cuando menos la capacidad de servicio mínimo requerido.
+b) Vialidades secundarias. Las destinadas principalmente a dar acceso a los lotes del fraccionamiento que no sean atendidos por una vialidad primaria. Estarán pavimentadas, deberán incluir banquetas, iluminación, cruces peatonales y arborización. La pavimentación será de conformidad con lo establecido en el Reglamento, en las normas y especificaciones de construcción del Gobierno del Estado y las normas oficiales mexicanas aplicables, pudiendo utilizarse concreto hidráulico u otras tecnologías, garantizando cuando menos la capacidad de servicio mínimo requerido.
 
 c) Vialidades tranquilizadas. Las destinadas principalmente a dar acceso a los lotes del fraccionamiento y a conjuntos urbanos que no sean atendidos por una vialidad primaria. En donde se priorice la escala humana y la movilidad mixta, con velocidad máxima de circulación de treinta kilómetros por hora, en donde convivan el transporte motorizado, el no motorizado y los peatones. Estarán pavimentadas; deberán incluir banquetas, Iluminación, cruces peatonales, infraestructura verde y arborización. La pavimentación será de conformidad con lo establecido en el Reglamento, en las normas y especificaciones de construcción del Gobierno del Estado y las oficiales mexicanas aplicables, pudiendo utilizarse concreto hidráulico u otras tecnologías, garantizando cuando menos la capacidad de servicio mínimo requerido. Las aceras tendrán un ancho mínimo de 3.0 metros incluyendo arborización; este tipo de calles no podrán alojar rutas de transporte público, ni de carga ni de pasajeros;
 
-d) Corredores a escala humana. Los destinados con preeminencia al espacio público peatonal vinculando a escala humana los equipamientos urbanos estratégicos del centro de población, pudiendo convivir en ellos el transporte no motorizado. El ancho de estos corredores, así́ como las disposiciones de imagen urbana, arte urbano, pavimentación, iluminación, señalética, arborización, infraestructura verde, usos de suelo aledaños, mobiliario urbano, accesibilidad universal, ubicación, longitud y trayectoria, estarán a lo dispuesto en los programas de ordenamiento territorial, ecológico y desarrollo urbano, así́ como a las normas y criterios aplicables, pudiendo establecerse adicionalmente en lugares diversos;
+d) Corredores a escala humana. Los destinados con preeminencia al espacio público peatonal vinculando a escala humana los equipamientos urbanos estratégicos del centro de población, pudiendo convivir en ellos el transporte no motorizado. El ancho de estos corredores, así como las disposiciones de imagen urbana, arte urbano, pavimentación, iluminación, señalética, arborización, infraestructura verde, usos de suelo aledaños, mobiliario urbano, accesibilidad universal, ubicación, longitud y trayectoria, estarán a lo dispuesto en los programas de ordenamiento territorial, ecológico y desarrollo urbano, así como a las normas y criterios aplicables, pudiendo establecerse adicionalmente en lugares diversos;
 
-e) Andadores. Los destinados al tránsito de peatones y modos de movilidad no motorizados a baja velocidad, así́ como al acceso de vehículos de emergencia y de servicio que atiendan una necesidad local. Estarán pavimentados, el ancho de los andadores entre los paramentos de los lotes o unidades privativas no será́ menor de 8.00 metros y deberán incluir iluminación, infraestructura verde y arborización. Los andadores cerrados no podrán tener un largo mayor de 30.0 metros lineales a partir del paramento de una vialidad primaria o secundaria;
+e) Andadores. Los destinados al tránsito de peatones y modos de movilidad no motorizados a baja velocidad, así como al acceso de vehículos de emergencia y de servicio que atiendan una necesidad local. Estarán pavimentados, el ancho de los andadores entre los paramentos de los lotes o unidades privativas no será menor de 8.00 metros y deberán incluir iluminación, infraestructura verde y arborización. Los andadores cerrados no podrán tener un largo mayor de 30.0 metros lineales a partir del paramento de una vialidad primaria o secundaria;
 
-f) Estacionamientos. La dotación de espacios de estacionamiento se establecerá́ en base al nivel de ingreso de la población atendida y dependiendo de las necesidades y capacidades de movilidad de la zona en que se inscribe el desarrollo, en su caso los programas de ordenamiento territorial, y desarrollo urbano fijaran los mínimos específicos para cada zona.
+f) Estacionamientos. La dotación de espacios de estacionamiento se establecerá en base al nivel de ingreso de la población atendida y dependiendo de las necesidades y capacidades de movilidad de la zona en que se inscribe el desarrollo, en su caso los programas de ordenamiento territorial, y desarrollo urbano fijaran los mínimos específicos para cada zona.
 
-Con arreglo a las Normas Oficiales Mexicanas aplicables, los municipios establecerán las disposiciones técnico-constructivas a que se sujetarán las diferentes vialidades, tales como materiales permitidos, límites mínimos de servicio y parámetros de pruebas de compactación, granulometría y permeabilidad; así́ como a lo dispuesto en las normas y criterios de accesibilidad universal y de perspectiva de género;
+Con arreglo a las Normas Oficiales Mexicanas aplicables, los municipios establecerán las disposiciones técnico-constructivas a que se sujetarán las diferentes vialidades, tales como materiales permitidos, límites mínimos de servicio y parámetros de pruebas de compactación, granulometría y permeabilidad; así como a lo dispuesto en las normas y criterios de accesibilidad universal y de perspectiva de género;
 
 II. Infraestructura para la movilidad, integrada por:
 
@@ -872,13 +872,13 @@ j) Las demás que señalen las leyes y normas aplicables.
 
 k) Las esquinas, en su diseño y construcción, deberán quedar libres de todo obstáculo que pueda ser causado por posterías o mobiliario urbano, debiendo considerar todo lo dispuesto en las normas y criterios de accesibilidad universal y de perspectiva de género.
 
-Las vialidades deberán considerar la integración de elementos para la movilidad peatonal y no motorizada, la creación de calles tranquilizadas o de baja velocidad y aprovechamiento múltiple, así́ como aquellos que aseguren un buen desempeño ambiental, entre otros, arborización, superficies y materiales permeables;
+Las vialidades deberán considerar la integración de elementos para la movilidad peatonal y no motorizada, la creación de calles tranquilizadas o de baja velocidad y aprovechamiento múltiple, así como aquellos que aseguren un buen desempeño ambiental, entre otros, arborización, superficies y materiales permeables;
 
-III. Red de distribución y almacenamiento de agua potable, de conformidad con las normas y características que señale la Comisión Estatal de Agua Potable y Alcantarillado o el organismo operador correspondiente, que garantice el acceso por toma de agua en cada lote, así́ como en cada unidad de aprovechamiento individual o exclusivo.
+III. Red de distribución y almacenamiento de agua potable, de conformidad con las normas y características que señale la Comisión Estatal de Agua Potable y Alcantarillado o el organismo operador correspondiente, que garantice el acceso por toma de agua en cada lote, así como en cada unidad de aprovechamiento individual o exclusivo.
 
 En el caso de los fraccionamientos campestres o agropecuarios deberá proponerse una solución sustentable al abasto de agua de los desarrollos de que se trate, así como para el manejo de los residuos sólidos, en cuanto a separación y reducción de los mismos, procurando que los residuos en su mayoría sean biodegradables y evitar el consumo en envases no retornables, con base en las Normas Oficiales Mexicanas y las leyes aplicables en la materia;
 
-IV. Red de agua potable y alcantarillado, de conformidad con las normas y características que señale la Comisión Estatal de Agua Potable y Alcantarillado, que garantice la conexión de una descarga sanitaria en cada lote, así́ mismo en cada unidad de aprovechamiento habitacional y una descarga sanitaria para todos los demás tipos de unidad de aprovechamiento exclusivo.
+IV. Red de agua potable y alcantarillado, de conformidad con las normas y características que señale la Comisión Estatal de Agua Potable y Alcantarillado, que garantice la conexión de una descarga sanitaria en cada lote, así mismo en cada unidad de aprovechamiento habitacional y una descarga sanitaria para todos los demás tipos de unidad de aprovechamiento exclusivo.
 
 V. Red de drenaje pluvial o solución a las aguas de lluvia que apruebe el Municipio, de conformidad con las normas y características que señalen los programas de ordenamiento territorial, y desarrollo urbano o los de protección civil;
 
@@ -912,7 +912,7 @@ b) Sistemas de extracción de aire en el tipo de inmuebles y conjuntos urbanos q
 
 c) Chimeneas y respiraderos con las características que la autoridad competente imponga en el tipo de inmuebles y conjuntos urbanos que lo requieran;
 
-X. Espacio público que deberá́ privilegiar el bien común y el fortalecimiento de la dignidad del ser humano, en una cultura socio-ambiental que permita a la comunidad insertarse respetuosamente al medio ambiente, propiciando un crecimiento ordenado, con sustentabilidad y una mejor calidad de vida. Por lo que integrará por lo menos los siguientes elementos, en el diseño urbano a presentar:
+X. Espacio público que deberá privilegiar el bien común y el fortalecimiento de la dignidad del ser humano, en una cultura socio-ambiental que permita a la comunidad insertarse respetuosamente al medio ambiente, propiciando un crecimiento ordenado, con sustentabilidad y una mejor calidad de vida. Por lo que integrará por lo menos los siguientes elementos, en el diseño urbano a presentar:
 
 a) Red de alumbrado público en los términos señalados en este artículo;
 
@@ -930,29 +930,29 @@ g) Juegos infantiles en proporción de por lo menos uno por cada 40 lotes o unid
 
 h) Corredores biológicos y corredores a escala humana, en donde lo señalen los programas de ordenamiento territorial, y desarrollo urbano, conforme a lo dispuesto en la fracción I de este artículo, las leyes y demás normas aplicables;
 
-i) Instalaciones que permitan proveer el servicio de internet en las áreas destinadas para parques públicos e instalaciones deportivas, el cual será́ construido por el promotor de conformidad con los requerimientos técnicos que fije el municipio y entregado a este para su operación y mantenimiento, y
+i) Instalaciones que permitan proveer el servicio de internet en las áreas destinadas para parques públicos e instalaciones deportivas, el cual será construido por el promotor de conformidad con los requerimientos técnicos que fije el municipio y entregado a este para su operación y mantenimiento, y
 
 j) Las demás que señalen los programas de ordenamiento territorial, ecológico y desarrollo urbano, el Reglamento de esta Ley, las leyes y demás normas aplicables.
 
 ###### Artículo 67.
 
-El diseño y localización de la infraestructura y los equipamientos, con relación a los espacios públicos o de uso común, facilitarán recíprocamente su operación y mantenimiento. El diseño de las lotificaciones o de la partición en unidades de aprovechamiento individual o exclusivo no impedirá́ el acceso a estos espacios a quienes tengan derecho a su uso, ni a las redes colectoras o elementos cuyo mantenimiento sea estratégico para el funcionamiento de la infraestructura.
+El diseño y localización de la infraestructura y los equipamientos, con relación a los espacios públicos o de uso común, facilitarán recíprocamente su operación y mantenimiento. El diseño de las lotificaciones o de la partición en unidades de aprovechamiento individual o exclusivo no impedirá el acceso a estos espacios a quienes tengan derecho a su uso, ni a las redes colectoras o elementos cuyo mantenimiento sea estratégico para el funcionamiento de la infraestructura.
 
 En el caso de obras viales contempladas en los programas de ordenamiento territorial, y desarrollo urbano, tales como distribuidores, glorietas, pasos a desnivel u otras semejantes, las áreas correspondientes se deberán dejar libres de construcción, para evitar su posterior demolición e incremento en los costos asociados.
 
 ###### Artículo 68.
 
-Todo nuevo fraccionamiento contará con las características materiales de accesibilidad universal que lo vuelvan accesible y transitable de manera segura para sus distintos usuarios, de acuerdo con la normatividad aplicable.
+Todo nuevo fraccionamiento contará con las características materiales de accesibilidad universal que lo vuelvan accesible y transitable de manera segura para sus distintos usuarios, de acuerdo con la normatividad aplicable.
 
 Ningún fraccionamiento, ni vialidad alguna dentro de él, podrá ser cerrado o aislado del resto de la ciudad por rejas, bardas o servicios de seguridad pública o privada que restrinjan el acceso a su interior, salvo aquellos expresamente autorizados por la autoridad municipal de conformidad con lo establecido en el Reglamento de esta Ley.
 
-Por ningún motivo se negará el paso a las autoridades en el desempeño de sus funciones, ni a los vehículos de emergencia o que brinden servicios públicos municipales.
+Por ningún motivo se negará el paso a las autoridades en el desempeño de sus funciones, ni a los vehículos de emergencia o que brinden servicios públicos municipales.
 
 ###### Artículo 69.
 
 Para el diseño y aprobación de la infraestructura urbana que deba construirse en un fraccionamiento, se deberán observar las disposiciones que al respecto establezca el Reglamento de esta Ley, la Ley de Asentamientos Humanos, los Programas de Ordenamiento Territorial, y Desarrollo Urbano aplicables.
 
-En el caso de que cualquiera de las obras tenga cruzamiento, entronque o requiera obra cuya localización coincida con una arteria de alta velocidad, carretera, vía de ferrocarril, línea de transmisión eléctrica de alta tensión, oleoducto u otro tipo de instalación que represente un riesgo para la población o el personal encargado de su construcción, se requerirá́ un proyecto especial que se deberá́ ser aprobado previamente por las autoridades competentes.
+En el caso de que cualquiera de las obras tenga cruzamiento, entronque o requiera obra cuya localización coincida con una arteria de alta velocidad, carretera, vía de ferrocarril, línea de transmisión eléctrica de alta tensión, oleoducto u otro tipo de instalación que represente un riesgo para la población o el personal encargado de su construcción, se requerirá un proyecto especial que se deberá ser aprobado previamente por las autoridades competentes.
 
 ###### Artículo 70.
 
@@ -1108,7 +1108,7 @@ Tratándose de lo establecido en la fracción IX, de este artículo, podrán rea
 
 En los actos, trámites, servicios, comunicaciones y procedimientos a que se refiere esta ley, podrán aplicarse y hacer uso medios electrónicos, mensajes de datos, la firma electrónica avanzada, el reconocimiento de su eficacia jurídica y la prestación al público de servicios de certificación en los términos establecidos en la Ley de Firma Electrónica Avanzada para el Estado Nayarit.
 
-La certificación de los procedimientos de autorización podrá́ realizarse mediante documento físico o electrónico, expedido por la autoridad que corresponda, en donde se haga constar, de manera fehaciente, los datos asentados de que se trate.
+La certificación de los procedimientos de autorización podrá realizarse mediante documento físico o electrónico, expedido por la autoridad que corresponda, en donde se haga constar, de manera fehaciente, los datos asentados de que se trate.
 
 Las certificaciones serán elaboradas por la persona responsable expresamente para emitir tales certificaciones, garantizando que otorguen plena seguridad jurídica en la expedición de las mismas.
 
@@ -1174,7 +1174,7 @@ XV. Las demás que establezca el Reglamento.
 
 ###### Artículo 85.
 
-Recibida la solicitud y los documentos respectivos, la autoridad municipal competente revisará si han sido entregados todos los documentos correspondientes, requiriendo al promovente, en su caso en un plazo que no será superior a diez días hábiles. El promovente contará con treinta días para proveer la información faltante, durante el cual no se dará trámite a la solicitud. En caso de no presentarla, la solicitud se tendrá́ por no presentada.
+Recibida la solicitud y los documentos respectivos, la autoridad municipal competente revisará si han sido entregados todos los documentos correspondientes, requiriendo al promovente, en su caso en un plazo que no será superior a diez días hábiles. El promovente contará con treinta días para proveer la información faltante, durante el cual no se dará trámite a la solicitud. En caso de no presentarla, la solicitud se tendrá por no presentada.
 
 ###### Artículo 86.
 

@@ -2280,7 +2280,7 @@ En la postulación de candidaturas para regidurías de los ayuntamientos, los pa
 
 3\) En la elección de diputaciones de mayoría relativa se preverán tres bloques, con la finalidad de evitar que a algún género le sean asignados distritos en los que el partido político haya obtenido los porcentajes de votación más bajos, considerando el proceso electoral local anterior, los partidos políticos deberán obtener un factor de competitividad electoral, el cual resultará del siguiente procedimiento:
 
-I. Para definir los porcentajes de votación que determinará el orden de los distritos de mayoría relativa para conformar los tres bloques, cada partido político, coalición o candidatura común, optará por elegir los resultados del último proceso electoral, de los últimos dos o hasta los últimos tres procesos en la elección de diputaciones de mayoría relativa. En el caso de las coaliciones y candidaturas comunes, se considerará la votación del partido que presente el mayor número de candidaturas en la elección que participen con alguna figura de asociación electoral. La votación que se determine utilizar deberá ser del mismo proceso electoral y uniforme para cualquier forma de postulación de candidaturas.
+I. Para definir los porcentajes de votación que determinará el orden de los distritos de mayoría relativa para conformar los tres bloques, cada partido político, coalición o candidatura común, optará por elegir los resultados del último proceso electoral, de los últimos dos o hasta los últimos tres procesos en la elección de diputaciones de mayoría relativa. En el caso de las coaliciones y candidaturas comunes, se considerará la votación del partido que presente el mayor número de candidaturas en la elección que participen con alguna figura de asociación electoral. La votación que se determine utilizar deberá ser del mismo proceso electoral y uniforme para cualquier forma de postulación de candidaturas.
 
 II. Por cada distrito se deberá identificar el resultado de la votación total emitida, restándole los votos nulos y los votos de las candidaturas no registradas.
 
@@ -2310,7 +2310,7 @@ La paridad horizontal en la postulación de candidaturas para los ayuntamientos 
 
 La paridad transversal en la postulación de candidaturas para los ayuntamientos y sindicaturas del Estado consiste en que en ningún caso será admitido que, en la postulación de candidaturas a presidencias municipales, tenga como resultado que a ninguno de los géneros le sean asignados exclusivamente aquellos municipios en los que el partido haya obtenido los porcentajes de votación más bajos.
 
-Los partidos políticos, coaliciones y candidaturas comunes deberán obtener un factor de competitividad electoral, el cual resultará del siguiente procedimiento:
+Los partidos políticos, coaliciones y candidaturas comunes deberán obtener un factor de competitividad electoral, el cual resultará del siguiente procedimiento:
 
 I. Por cada municipio se deberá identificar el resultado de la votación total del proceso electoral ordinario anterior, o de los dos anteriores, o de hasta los tres anteriores, según opte el partido político, coalición o candidatura común. Al resultado anterior, se le restarán los votos nulos y los votos de las candidaturas no registradas, para obtener la votación total emitida del municipio. La votación que se determine utilizar deberá corresponder al mismo o a los mismos procesos electorales y será uniforme para todos los municipios y para cualquier forma de postulación de candidaturas dentro del mismo proceso electoral.
 
@@ -7430,7 +7430,7 @@ La modificación o suspensión de un criterio de jurisprudencia, en ningún caso
 
 *[Artículos del 394 al 403 derogados mediante el Decreto No. LXV/RFLYC/0771/2018 II P.O. publicado en el P.O.E. No. 50 del 23 de junio de 2018]*
 
-###### Artículos 394 al 403.
+###### Artículos 394. al 403.
 
 Se derogan.
 
@@ -7798,7 +7798,7 @@ Publicado en el Periódico Oficial del Estado No. 15 del 22 de febrero de 2017
 
 ARTÍCULO QUINCUAGÉSIMO TERCERO.- Se reforman los artículos 28, número 1, inciso a), número 4, número 6 en sus dos últimos incisos para quedar como d) y e), y se corrige la nomenclatura final para quedar el anterior número 4) ahora como número 7), y el anterior número 5) ahora como número 8) ; 119, número 1, inciso a) fracciones I a IV; 268, número 1, inciso a) fracción II, inciso b) fracción II, inciso c) fracción II, inciso d) fracción II, inciso e) fracciones II, III y IV y el inciso f) fracción III y 346, número 1, inciso b) todos de la Ley Electoral del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de conformidad a lo dispuesto por el último párrafo del artículo 202 de la Constitución Política del Estado de Chihuahua.
 
@@ -7844,7 +7844,7 @@ Publicado en el Periódico Oficial del Estado No. 21 del 13 de marzo de 2019
 
 ARTÍCULO SEXTO.- Se REFORMAN los artículos 272 b, numeral 1, inciso t); del Libro Sexto, Título Segundo, Capítulo Segundo, la denominación de la Sección Tercera; 272 i; 272 j, numeral 1); 272 k; 272 l, numeral 1), los incisos c) y e) y numeral 2); 272 m, numeral 1), y los incisos i), j) y u); 272 n; 272 o, numerales 1) y 3); 272 p; 295, numeral 3), incisos v) y w); 296, numeral 1), incisos a) al f); y del Libro Séptimo, la denominación del Título Tercero; se ADICIONAN a los artículos 295, numeral 3), un inciso x); 296, numeral 1), el inciso g); y el 301 BIS; se DEROGAN del Libro Sexto, Título Segundo, Capítulo Segundo, la Sección Segunda y los artículos 272 c, 272 d, 272 e, 272 f, 272 g y 272 h; y del 272 j, numeral 1), los incisos a) al e); todos de la Ley Electoral del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -7866,7 +7866,7 @@ Publicado en el Periódico Oficial del Estado No. 19 del 4 de marzo de 2020
 
 ARTÍCULO CUARTO.- Se ADICIONA al artículo 272 i, numeral 2, un párrafo segundo, de la Ley Electoral del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -7942,7 +7942,7 @@ Publicado en el Periódico Oficial No. 76 del 23 de septiembre de 2021
 
 ARTÍCULO ÚNICO.- Se REFORMAN los artículos 13, inciso 4), primer párrafo, y 48, inciso K; y se ADICIONA un artículo 405 BIS, todos de la Ley Electoral del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -7962,7 +7962,7 @@ Publicado en el Periódico Oficial del Estado No. 28 del 06 de abril de 2022
 
 ARTÍCULO ÚNICO.- Se REFORMAN los artículos 294, numerales 1 y 2; y 296, numeral 1, inciso a) de la Ley Electoral del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de la publicación en el Periódico Oficial del Estado.
 
@@ -7994,7 +7994,7 @@ ARTÍCULO CUARTO.- Se ADICIONAN a los artículos 11, un tercer párrafo; y 18, u
 
 ARTÍCULO QUINTO.- Se ADICIONA al artículo 272 i, numeral 2), un segundo párrafo de la Ley Electoral del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- Conforme a lo dispuesto por el artículo 202 de la Constitución Política del Estado, envíese copia de la iniciativa, del dictamen y del Diario de los Debates del Congreso, a los Ayuntamientos de los sesenta y siete Municipios que integran la Entidad y, en su oportunidad, hágase por el Congreso del Estado o por la Diputación Permanente, en su caso, el cómputo de los votos de los Ayuntamientos y la declaración de haber sido aprobada la presente reforma constitucional.
 
@@ -8020,7 +8020,7 @@ Publicado en el Periódico Oficial del Estado No. 52 del 01 de julio de 2023
 
 ARTÍCULO PRIMERO. Se REFORMAN los artículos 13, numeral 2); 17, numeral 4); 43, numeral 3), inciso d); 51, numeral 1), fracción II, incisos a), b) y c); 60, numeral 1); 66, inciso d); 68 BIS, inciso e); 104, numeral 3), fracciones I, II, III, IV y V, y numeral 5); 106, numeral 5), párrafo segundo; 111, numeral 1), inciso f); 191, numeral 1), incisos b), f) y g), y numeral 2), inciso a); 263, inciso h); 272 i, numeral 4); la denominación del Título Tercero para quedar como Del Procedimiento Especial Sancionador en Materia Electoral; 274, numeral 1), y los incisos a), b) y c); 277, numeral 3), inciso d), numerales 7) y 10); la denominación del Capítulo Segundo para quedar como Del Procedimiento Especial Sancionador y de las Medidas Cautelares y de Protección por Infracciones que Constituyan Violencia Política Contra las Mujeres en Razón de Género; 280; 287, numeral 3); 287 BIS, numeral 1); 289, numerales 5) y 6); 301 BIS; 310, numeral 1); 330, inciso a); se ADICIONAN a los artículos 21, numeral 5), el párrafo segundo; 51, numeral 1), fracción I, inciso c), las fracciones X y XI, fracción II, el inciso d) y el numeral 2); 61, los numerales 4) y 5); 104, numeral 3), fracciones VI y VII; 106, numeral 5), párrafo segundo, las fracciones I, II, III, IV y V, y el párrafo tercero; 263, inciso i); 277 BIS, 280 BIS; 287, el numeral 4); 287 TER; 289, numeral 7); 290, numeral 3), el inciso e); 297, numeral 1), el inciso n); 301 TER; 303, el inciso g); 332, el numeral 4); 350, el inciso d); 381 BIS; 381 TER; 385, numeral 3), el inciso d); y se DEROGAN los artículos 66, inciso e); 274, numeral 1), el inciso d); 277, los numerales 8) y 9); 281, los numerales del 2) al 9); 281 BIS; 281 TER; 281 QUÁTER; 282, 283, 284, 285, 286; y 290, el numeral 2); todos de la Ley Electoral del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -8100,7 +8100,7 @@ ARTÍCULO SEGUNDO.- Se REFORMA el artículo 17, párrafo segundo, y del párrafo
 
 ARTÍCULO TERCERO.- Se DEROGA el Artículo Cuarto Transitorio del Decreto No. LXVI/RFLEY/0732/2020 VIII P.E.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -8422,23 +8422,23 @@ TÍTULO SEGUNDO DE LAS COMISARÍAS DE POLICÍA | 438
 
 ARTÍCULOS TRANSITORIOS | DEL PRIMERO AL OCTAVO
 
-TRANSITORIOS DEL DECRETO No.1329-2016 XIII P.E. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No.1329-2016 XIII P.E. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO LXV/RFCLC/0266/2017 | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO LXV/RFCLC/0266/2017 | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO LXV/RFLEY/0375/2017 VIII P.E. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO LXV/RFLEY/0375/2017 VIII P.E. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO LXVI/RFLEY/0032/2018 I P.O | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO LXVI/RFLEY/0032/2018 I P.O | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO LXVI/RFLEY/0513/2019 I P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO LXVI/RFLEY/0513/2019 I P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO LXVI/RFLEY/0732/2020 VIII P.E. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO LXVI/RFLEY/0732/2020 VIII P.E. | DEL PRIMERO AL CUARTO**
 
-TRANSITORIOS DEL DECRETO LXVI/RFLEY/0739/2020 VIII P.E. | DEL PRIMERO AL QUINTO
+**TRANSITORIOS DEL DECRETO LXVI/RFLEY/0739/2020 VIII P.E. | DEL PRIMERO AL QUINTO**
 
-TRANSITORIOS DEL DECRETO LXVII/RFLEY/0013/2021 I P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO LXVII/RFLEY/0013/2021 I P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO LXVII/RFLEY/0103/2021 I P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO LXVII/RFLEY/0103/2021 I P.O. | DEL PRIMERO AL TERCERO**
 
 TRANSITORIOS DECRETO LXVII/RFCNT/0509/2023 VI P.E. | DEL PRIMERO AL CUARTO
 
@@ -8447,5 +8447,3 @@ TRANSITORIOS DECRETO LXVII/RFLEY/0583/2023 VIII P.E. | DEL PRIMERO AL CUARTO
 TRANSITORIOS DECRETO LXVII/RFLYC/0650/2023 I P.O. | DEL PRIMERO AL TERCERO
 
 TRANSITORIOS DECRETO LXVIII/RFLYC/058/2026 VIII P.E. | DEL PRIMERO AL SÉPTIMO
-
-<

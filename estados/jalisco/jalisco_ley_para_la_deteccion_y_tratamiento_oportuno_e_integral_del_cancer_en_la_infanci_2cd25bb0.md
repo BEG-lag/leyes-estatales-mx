@@ -622,5 +622,3 @@ APROBACIÓN: 15 de octubre de 2022
 PUBLICACIÓN: 12 de noviembre de 2022 sec. IV
 
 VIGENCIA: 13 de noviembre de 2022
-
-PAGE \\\* MERGEFORMAT 14

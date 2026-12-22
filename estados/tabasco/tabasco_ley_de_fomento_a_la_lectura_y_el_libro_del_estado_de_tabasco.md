@@ -159,7 +159,7 @@ II. Promover el establecimiento de una Feria Estatal del Libro en Tabasco y opin
 
 III. Promover la participación del Estado en ferias o festivales nacionales e internacionales del libro;
 
-IV. Impulsar la permanente actualización y mantenimiento del Fondo Tabasco, a que se refiere la Ley del Libro y Bibliotecas del Estado de
+IV. Impulsar la permanente actualización y mantenimiento del Fondo Tabasco, a que se refiere la Ley del Libro y Bibliotecas del Estado de Tabasco;
 
 V. Promover la elaboración de un catálogo de publicaciones deseables de libros inéditos o agotados, en especial, los escritos por autores tabasqueños o dedicados a temas relacionados con la entidad;
 

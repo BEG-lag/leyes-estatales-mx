@@ -80,7 +80,7 @@ III.—Los Subcomités.
 
 IV.—Los Grupos de Trabajo.
 
-C A P Í T U L O II
+CAPÍTULO II
 
 DE LAS ATRIBUCIONES DEL PRESIDENTE
 
@@ -96,7 +96,7 @@ IV.—Someter a la consideración del Ejecutivo Federal las resoluciones de la A
 
 V.—Formalizar las invitaciones a los representantes de los diversos sectores de la sociedad para que participen en el Comité.
 
-C A P Í T U L O III
+CAPÍTULO III
 
 DE LAS ATRIBUCIONES DEL COORDINADOR GENERAL
 
@@ -118,7 +118,7 @@ VII.—Cuidar que circulen con oportunidad entre los miembros de la Asamblea Ple
 
 VIII.—Difundir las resoluciones y trabajos del Comité.
 
-C A P Í T U L O IV
+CAPÍTULO IV
 
 DE LAS ATRIBUCIONES DEL COORDINADOR ESTATAL.
 
@@ -158,7 +158,7 @@ V.—Asistir a las reuniones de las entidades de la Administración pública fed
 
 VI.—Realizar gestiones ante las entidades de la Administración pública federal, con sede en la ciudad de México, cuyas actividades incidan en el desarrollo socioeconómico del Estado.
 
-C A P Í T U L O VI
+CAPÍTULO VI
 
 DE LAS ATRIBUCIONES DEL SECRETARIO TÉCNICO.
 
@@ -170,7 +170,7 @@ II.—Proponer medidas tendientes al mejor funcionamiento del Comité.
 
 III.—Cumplir con las comisiones y trabajo que le encomienden la Asamblea Plenaria y la Comisión Permanente.
 
-C A P Í T U L O VII
+CAPÍTULO VII
 
 DE LA INTEGRACIÓN, ATRIBUCIONES Y SESIONES DE LA ASAMBLEA PLENARIA.
 
@@ -244,7 +244,7 @@ VIII.—El acta de las sesiones de la Asamblea Plenaria deberá incluir la lista
 
 IX.—El Coordinador General del Comité proveerá los recursos humanos, técnicos y materiales para la adecuada celebración de las sesiones de la Asamblea Plenaria.
 
-C A P Í T U L O VIII
+CAPÍTULO VIII
 
 DE LA INTEGRACIÓN, ATRIBUCIONES Y SESIONES DE LA COMISIÓN PERMANENTE.
 
@@ -304,7 +304,7 @@ VIII.—El acta de las sesiones de la Comisión Permanente contendrá la lista d
 
 IX.—El Coordinador General del Comité, proveerá los recursos humanos, técnicos y materiales para la adecuada celebración de las sesiones de la Comisión Permanente.
 
-C A P Í T U L O IX
+CAPÍTULO IX
 
 DE LA INTEGRACIÓN, ATRIBUCIONES Y SESIONES DE LOS SUBCOMITÉS SECTORIALES, REGIONALES Y ESPECIALES.
 
@@ -434,7 +434,7 @@ X.- Realizar el seguimiento de los acuerdos del Subcomité.
 
 XI.- Cuidar que circulen con oportunidad, entre los miembros del Subcomité, las actas, agendas y programas de trabajo, así como la documentación que se deba conocer en las sesiones correspondientes.
 
-C A P Í T U L O XI
+CAPÍTULO XI
 
 DE LAS ATRIBUCIONES DE LOS ASESORES TÉCNICOS DE LOS SUBCOMITÉS.
 
@@ -446,13 +446,13 @@ II.- Cumplir con las comisiones y trabajos que le encomiende el Subcomité.
 
 III.- Proponer medidas tendientes al mejor funcionamiento del Subcomité
 
-C A P Í T U L O XII
+CAPÍTULO XII
 
 DE LA INTEGRACIÓN Y ATRIBUCIONES DE LOS GRUPOS DE TRABAJO.
 
 ARTÍCULO VIGÉSIMO QUINTO.- Los Grupos de Trabajo serán creados por la asamblea plenaria o por la Comisión Permanente, quienes definirán sus propósitos, objetivos y metas, así como su integración.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente reglamento entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del estado.
 

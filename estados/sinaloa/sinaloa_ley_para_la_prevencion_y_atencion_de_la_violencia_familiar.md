@@ -776,7 +776,7 @@ El Secretario de Seguridad Pública
 
 GENARO ROBLES CASILLAS
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, ADICIONES O DEROGACIONES
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, ADICIONES O DEROGACIONES**
 
 (Decreto No. 3, publicado en el P.O. No. 131, Primera Sección, del 29 de Octubre de 2021) NOTA: Las reformas inherentes a la presente Ley se encuentran contenidas en el Artículo Cuarto de contenido.
 

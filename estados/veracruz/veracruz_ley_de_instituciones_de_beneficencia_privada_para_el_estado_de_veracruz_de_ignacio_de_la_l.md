@@ -862,7 +862,7 @@ GLADYS MERLÍN CASTRO DIPUTADA SECRETARIA RÚBRICA
 
 Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/5185, de los diputados presidente y secretario de la Sexagésima Legislatura del Honorable Congreso del estado, mando se publique y se le de cumplimiento. Residencia del Poder ejecutivo Estatal, a los tres días del mes de agosto del año dos mil seis.
 
-A t e n t a m e n t e
+Atentamente
 
 Sufragio efectivo. No reelección
 

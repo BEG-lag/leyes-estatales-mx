@@ -14,6 +14,8 @@ audit_date: '2026-12-19'
 
 # Ley de Albergues Privados para Personas Mayores de la Ciudad de México
 
+#### CAPÍTULO I · DISPOSICIONES GENERALES
+
 ###### Artículo 1º.
 
 La presente Ley es de orden público e interés social y tiene por objeto proteger y dar certeza jurídica de los servicios que presten los albergues privados para personas mayores en la Ciudad de México.
@@ -88,7 +90,7 @@ VI. A la familia de las personas mayores vinculadas con el parentesco, de confor
 
 Los albergues privados al prestar sus servicios, deberán someterse a lo dispuesto por las leyes aplicables de acuerdo al marco de su actuación, los reglamentos y demás disposiciones que tengan el carácter obligatorio en la materia y otorgarlos sin discriminación de género, etnia, religión o ideología, mediante personal calificado y responsable, cuidando siempre de respetar los derechos humanos, así como la dignidad e integridad personal de los residentes.
 
-C A P Í T U L O I I F A C U L T A D E S Y O B L I G A C I O N E S D E L A S A U T O R I D A D E S
+#### CAPÍTULO II · FACULTADES Y OBLIGACIONES DE LAS AUTORIDADES
 
 ###### Artículo 5º.
 
@@ -168,7 +170,7 @@ IV. Presentar denuncias ante las autoridades competentes de cualquier caso de ma
 
 *Fracción modificada y publicada en la GOCDMX el 04 de marzo de 2024*
 
-C A P Í T U L O I I I D E L A A U T O R I Z A C I Ó N S A N I T A R I A
+#### CAPÍTULO III · DE LA AUTORIZACIÓN SANITARIA
 
 ###### Artículo 10.
 
@@ -190,7 +192,7 @@ La autoridad sanitaria dará servicios de asesoría a solicitud de los albergues
 
 Ninguna persona, física o moral, pública o particular, podrá operar, manejar, conducir o mantener un Albergue Privado, sin contar con la autorización sanitaria correspondiente.
 
-C A P Í T U L O I V D E L A P R E S T A C I Ó N D E L S E R V I C I O
+#### CAPÍTULO IV · DE LA PRESTACIÓN DEL SERVICIO
 
 ###### Artículo 15.
 
@@ -268,7 +270,7 @@ El albergue privado informará a la persona mayor sobre los servicios asistencia
 
 *Artículo modificado y publicado en la GOCDMX el 04 de marzo de 2024*
 
-C A P Í T U L O V S O B R E E L C U I D A D O
+#### CAPÍTULO V · SOBRE EL CUIDADO
 
 ###### Artículo 28.
 
@@ -294,7 +296,7 @@ Ninguna de las causas de no admisión o no retención enumeradas en el Artículo
 
 Para el caso de enfermedad terminal diagnosticada por profesional especializado, que padezca o llegue a padecer un Residente, el Albergue Privado deberá contar con el personal especializado, espacio físico, mobiliario y todo lo que sea necesario para atenderlo. En caso contrario, deberá transferirlo a un lugar especializado para su atención.
 
-C A P Í T U L O V I S O B R E E L P E R S O N A L D E L O S A L B E R G U E S
+#### CAPÍTULO VI · SOBRE EL PERSONAL DE LOS ALBERGUES
 
 ###### Artículo 32.
 
@@ -320,9 +322,7 @@ Dadas las condiciones especiales de cuidado que se brindan en los albergues, los
 
 Los voluntarios no podrán brindar servicios que requieran de conocimientos especializados, ni podrán organizar por sí mismos actividades en las que sea necesaria la participación del personal capacitado y especializado del Albergue Privado.
 
-C A P Í T U L O V I I
-
-D E L O S D E R E C H O S Y O B L I G A C I O N E S D E L O S F A M I L I A R E S D E L O S R E S I D E N T E S
+#### CAPÍTULO VII · DE LOS DERECHOS Y OBLIGACIONES DE LOS FAMILIARES DE LOS RESIDENTES
 
 ###### Artículo 38.
 
@@ -370,7 +370,7 @@ Cuando los familiares del residente, dejen de cumplir con las obligaciones y ate
 
 *Artículo modificado y publicado en la GOCDMX el 04 de marzo de 2024*
 
-C A P Í T U L O V I I I D E L R E G L A M E N T O I N T E R I O R
+#### CAPÍTULO VIII · DEL REGLAMENTO INTERIOR
 
 ###### Artículo 48.
 
@@ -390,7 +390,7 @@ En la formulación del reglamento interno, deberán observarse las disposiciones
 
 *Artículo modificado y publicado en la GOCDMX el 04 de marzo de 2024*
 
-C A P Í T U L O I X D E L A S S A N C I O N E S
+C A P Í T U L O I X DE LAS SANCIONES
 
 ###### Artículo 52.
 
@@ -416,7 +416,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los dieciséis días 
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio, en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los treinta días del mes de octubre del año dos mil nueve.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSE ÁNGEL ÁVILA PEREZ.- FIRMA.- EL SECRETARIO DE SALUD, ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, MARTÍ BATRES GUADARRAMA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y MODIFICAN LOS ARTÍCULOS EL ARTÍCULO 1; LOS INCISOS A), D), E), F), G), H) E I), DEL ARTÍCULO 2; LAS FRACCIONES I, II, IV, Y VI, DEL ARTÍCULO 3; EL PÁRRAFO PRIMERO Y LA FRACCIÓN II, DEL ARTÍCULO 5; EL PÁRRAFO PRIMERO Y LAS FRACCIONES II Y IV, DEL ARTÍCULO 6; EL PÁRRAFO PRIMERO Y LA FRACCIÓN I, DEL ARTÍCULO 7; EL PÁRRAFO PRIMERO, DEL ARTÍCULO 8; EL PÁRRAFO PRIMERO Y LA FRACCIÓN II, III Y IV, DEL ARTÍCULO 9; EL ARTÍCULO 18; EL ARTÍCULO 19; EL PRIMER PÁRRAFO, DEL ARTÍCULO 20; EL ARTÍCULO 22; EL ARTÍCULO 23; EL ARTÍCULO 24; EL ARTÍCULO 25; EL ARTÍCULO 26; EL ARTÍCULO 27; EL ARTÍCULO 38; EL ARTÍCULO 47; EL ARTÍCULO 51 Y EL ARTÍCULO 53, ASÍ COMO SU DENOMINACIÓN, TODOS DE LA LEY DE ALBERGUES PRIVADOS PARA PERSONAS ADULTAS MAYORES DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE MARZO DE 2024.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y MODIFICAN LOS ARTÍCULOS EL ARTÍCULO 1; LOS INCISOS A), D), E), F), G), H) E I), DEL ARTÍCULO 2; LAS FRACCIONES I, II, IV, Y VI, DEL ARTÍCULO 3; EL PÁRRAFO PRIMERO Y LA FRACCIÓN II, DEL ARTÍCULO 5; EL PÁRRAFO PRIMERO Y LAS FRACCIONES II Y IV, DEL ARTÍCULO 6; EL PÁRRAFO PRIMERO Y LA FRACCIÓN I, DEL ARTÍCULO 7; EL PÁRRAFO PRIMERO, DEL ARTÍCULO 8; EL PÁRRAFO PRIMERO Y LA FRACCIÓN II, III Y IV, DEL ARTÍCULO 9; EL ARTÍCULO 18; EL ARTÍCULO 19; EL PRIMER PÁRRAFO, DEL ARTÍCULO 20; EL ARTÍCULO 22; EL ARTÍCULO 23; EL ARTÍCULO 24; EL ARTÍCULO 25; EL ARTÍCULO 26; EL ARTÍCULO 27; EL ARTÍCULO 38; EL ARTÍCULO 47; EL ARTÍCULO 51 Y EL ARTÍCULO 53, ASÍ COMO SU DENOMINACIÓN, TODOS DE LA LEY DE ALBERGUES PRIVADOS PARA PERSONAS ADULTAS MAYORES DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE MARZO DE 2024.**
 
 PRIMERO. - Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

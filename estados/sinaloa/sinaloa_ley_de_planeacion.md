@@ -288,7 +288,7 @@ EL SECRETARIO GENERAL DE GOBIERNO
 
 Lic. Diego Valadés
 
-TRANSITORIOS DE LAS REFORMAS:
+**TRANSITORIOS DE LAS REFORMAS:**
 
 (Del Decreto No. 919, publicado en el P.O. No. 096 del 09 de agosto del 2013).
 

@@ -42,7 +42,7 @@ IV.-Por intervenir en audiencias, juntas o cualesquiera otra diligencia ante cua
 
 ###### ARTICULO 5°.
 
-En los negocios judiciales cuyo interés no exceda de \$5,000.00, por todos los trabajos, desde los preliminares hasta la sentencia definitiva o convenio, cobrarán del 10 al 20% del valor fijado en la demanda, según la importancia técnica del juicio. Los honorarios de la ejecución se regularán conforme a las cuotas generales del presente arancel, reducidas en un
+En los negocios judiciales cuyo interés no exceda de \$5,000.00, por todos los trabajos, desde los preliminares hasta la sentencia definitiva o convenio, cobrarán del 10 al 20% del valor fijado en la demanda, según la importancia técnica del juicio. Los honorarios de la ejecución se regularán conforme a las cuotas generales del presente arancel, reducidas en un 50%.
 
 ###### ARTICULO 6°.
 

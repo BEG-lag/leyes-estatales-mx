@@ -50,6 +50,8 @@ III Bis. Declaratoria de necesidad: Dictamen emitido por la autoridad solicitant
 
 IV. Declaratoria de utilidad pública: Al acto administrativo dictado por la Consejería Jurídica para justificar la existencia de alguna de las causas de utilidad pública a que se refiere el artículo 11 de esta Ley;
 
+*Fracción reformada POE 01-04-2025*
+
 V. Decreto: Al Acto administrativo emitido por la persona Titular del Poder Ejecutivo, mediante el cual se decreta la expropiación, ocupación temporal total o parcial o la limitación de dominio de bienes de propiedad privada;
 
 VI. Estado: Al Estado Libre y Soberano de Quintana Roo;
@@ -90,6 +92,8 @@ Podrán solicitar el inicio del procedimiento de expropiación, ocupación tempo
 
 I. Las Secretarías del Poder Ejecutivo del Estado, y
 
+*Fracción reformada POE 01-04-2025*
+
 II. Los Ayuntamientos.
 
 *Fracción reformada POE 01-04-2025*
@@ -126,6 +130,8 @@ IV. Los beneficios sociales derivados de la expropiación, ocupación temporal o
 
 V. Los datos de la declaratoria de necesidad, que emita la Secretaría correspondiente previo a la solicitud de expropiación, que justifique su solicitud de utilidad pública;
 
+*Fracción reformada POE 01-04-2025*
+
 VI. Los documentos, datos, características del bien afectado, así como las relativas a los planos que muestren ubicación, superficie, medidas y colindancias.
 
 Para tal efecto deberá remitir constancias de búsqueda ante la autoridad catastral que corresponda;
@@ -159,6 +165,8 @@ I Ter. Requerir a las autoridades solicitantes o demás autoridades competentes 
 *Fracción adicionada POE 01-04-2025*
 
 II. Dictar y notificar los acuerdos dictados en el procedimiento de expropiación, ocupación temporal o limitación de dominio, según corresponda, en el recurso de reversión, así como la resolución a que se refiere la fracción IV del artículo 12 de la presente Ley;
+
+*Fracción reformada POE 01-04-2025*
 
 Las notificaciones dentro del procedimiento de expropiación, ocupación temporal o limitación de dominio deberán practicarse de manera personal y por escrito en términos de lo previsto en esta Ley y por el Código de Procedimientos y Justicia Administrativa del Estado de Quintana Roo.
 
@@ -245,6 +253,8 @@ XIX. DEROGADA.
 *Fracción derogada POE 01-04-2025*
 
 XX. La regularización territorial de los asentamientos humanos y en los centros de población, respetando los programas de ordenamiento territorial, ecológico y desarrollo urbano;
+
+*Fracción reformada POE 01-04-2025*
 
 XXI. La ejecución de acciones, obras o servicios tendentes a la seguridad de los asentamientos humanos, la delimitación de zonas de riesgo, la reubicación de población en riesgo y el establecimiento de polígonos de salvaguarda;
 
@@ -544,7 +554,7 @@ Diputado Presidente: Diputado Secretario:
 
 Lic. Saulo Aguilar Bernés. Lic. Jorge Armando Cabrera Tinajero.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 117 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 01 DE ABRIL DE 2025.
 

@@ -290,9 +290,9 @@ Cuando los abogados intervengan personalmente en un negocio propio, tendrán der
 
 ## TRANSITORIOS
 
-Art. 1º. Este Arancel entrará en vigor desde la fecha de su publicación en el Periódico Oficial del Estado.
+Artículo 1º. Este Arancel entrará en vigor desde la fecha de su publicación en el Periódico Oficial del Estado.
 
-Art. 2º. Queda derogado el Arancel, que regía desde el 26 de febrero de 1859, así como las aclaraciones acordadas por el H. Congreso del Estado en 11 de noviembre de 1868.
+Artículo 2º. Queda derogado el Arancel, que regía desde el 26 de febrero de 1859, así como las aclaraciones acordadas por el H. Congreso del Estado en 11 de noviembre de 1868.
 
 Dado en el Palacio del Poder Legislativo del Estado, en Campeche, a los treinta días del mes de noviembre de mil novecientos veintitrés.- José D. Vargas I., D.P.A.-J.A. Acuña R., D.S.A-Carlos Pérez M.,D.S.- Rúbricas.
 

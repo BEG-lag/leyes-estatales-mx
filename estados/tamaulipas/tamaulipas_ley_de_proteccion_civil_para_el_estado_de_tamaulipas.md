@@ -52,7 +52,7 @@ XII. Centro de Operaciones de Emergencias: Es el centro operativo y de monitoreo
 
 XIII. Centros Regionales: Los centros regionales de Prevención de riesgos y Atención de Emergencias y Desastres, es la infraestructura distribuida estratégicamente para responder regionalmente en menor tiempo y mejor calidad, a eventualidades que ponen en riesgo probable o peligro inminente a la población, sus bienes y su entorno;
 
-XIV. Comité Estatal: Al Comité́ Estatal de Emergencias y Desastres de Protección Civil;
+XIV. Comité Estatal: Al Comité Estatal de Emergencias y Desastres de Protección Civil;
 
 XV. Consejo Consultivo: Al Consejo Consultivo Permanente de Protección Civil, como órgano asesor del Consejo Nacional;
 
@@ -266,7 +266,7 @@ II. Establecer las políticas públicas a seguir en materia de Protección Civil
 
 III. Dictar los lineamientos generales para promover, coordinar y conducir las labores de Protección Civil y Gestión Integral de Riesgos en el Estado;
 
-IV. Incluir en el proyecto de Presupuesto de Egresos del Estado los recursos financieros necesarios para las acciones en materia de la presente Ley, así́ como disponer de la utilización y destino de los mismos;
+IV. Incluir en el proyecto de Presupuesto de Egresos del Estado los recursos financieros necesarios para las acciones en materia de la presente Ley, así como disponer de la utilización y destino de los mismos;
 
 V. Constituir los fondos, fideicomisos, instrumentos, contratos y figuras análogas a que se refiere la Ley o los que sean necesarios para su correcta aplicación;
 
@@ -482,13 +482,13 @@ VII. La Diputada o Diputado que presida la Comisión de Gobernación del Congres
 
 El Consejo Estatal, sesionará ordinariamente en pleno por lo menos una vez y extraordinariamente cuando el caso así lo requiera, a convocatoria de su Presidencia.
 
-Para sesionar se requiere el quórum legal de la mitad más uno de las y los integrantes, así́ como la asistencia de la Presidencia del Consejo o de la Secretaría Ejecutiva.
+Para sesionar se requiere el quórum legal de la mitad más uno de las y los integrantes, así como la asistencia de la Presidencia del Consejo o de la Secretaría Ejecutiva.
 
 La Presidencia del Consejo podrá invitar a las sesiones a miembros del Consejo Consultivo, las y los representantes de las dependencias y entidades de la administración pública estatal y los representantes de los sectores público, privado, social, académico y especialistas que determine. Las y los invitados asistirán únicamente con derecho a voz.
 
 Las y los representantes de los medios de comunicación serán convocados por invitación que formule la Presidencia del Consejo Estatal.
 
-Cada Consejero nombrará un suplente; la persona nombrada deberá ser del rango inmediatamente inferior al titular.
+Cada Consejero nombrará un suplente; la persona nombrada deberá ser del rango inmediatamente inferior al titular.
 
 Los cargos de Consejeros serán honoríficos.
 
@@ -848,7 +848,7 @@ En lo conducente, cada uno de los municipios del Estado deberá elaborar y publi
 
 ###### Artículo 43.
 
-Los municipios deberán conformar un Fondo Municipal de Protección Civil, el cual tendrá́ como objeto, dar respuesta a la población, en caso de presentarse en el municipio, alguna calamidad o fenómeno perturbador que vulnere la tranquilidad del municipio, derive o no en emergencia o desastre.
+Los municipios deberán conformar un Fondo Municipal de Protección Civil, el cual tendrá como objeto, dar respuesta a la población, en caso de presentarse en el municipio, alguna calamidad o fenómeno perturbador que vulnere la tranquilidad del municipio, derive o no en emergencia o desastre.
 
 El Fondo Municipal de Protección Civil deberá administrar recursos para cubrir al menos los siguientes rubros: equipamiento de la Coordinación Municipal, acciones emergentes de prevención, así como de atención a emergencias y desastres.
 
@@ -1600,7 +1600,7 @@ A falta de presidente o presidenta municipal, se seguirán las reglas de represe
 
 Se considera que el Sistema Estatal actúa bajo procedimiento especial cuando, a solicitud de la Coordinación Estatal o de alguna de las coordinaciones municipales existe declaratoria de emergencia o declaratoria de desastre por parte de la persona Titular del Ejecutivo del Estado.
 
-En estos casos, la Secretaría dispondrá́ de todos los recursos humanos y materiales disponibles que integren el Sistema Estatal para su atención.
+En estos casos, la Secretaría dispondrá de todos los recursos humanos y materiales disponibles que integren el Sistema Estatal para su atención.
 
 ###### Artículo 128.
 
@@ -1702,9 +1702,7 @@ VI. Las demás que determine el Consejo Estatal.
 
 ### TÍTULO NOVENO · DE OTROS PROCEDIMIENTOS DE PREVENCIÓN Y ATENCIÓN EN MATERIA DE PROTECCIÓN CIVIL
 
-CAPÍTULO I
-
-DE LA IMPLEMENTACIÓN DEL CÓDIGO ADAM
+#### CAPÍTULO I · DE LA IMPLEMENTACIÓN DEL CÓDIGO ADAM
 
 ###### Artículo 138.
 
@@ -1730,11 +1728,11 @@ VII. Remitir a la Coordinación Estatal, un informe anual de los casos de menore
 
 ###### Artículo 140.
 
-Quedan excluidos de la implementación del Protocolo de Seguridad Código Adam los edificios públicos o privados que, por lo pequeño de sus estructuras y por la naturaleza de los servicios que brindan a la ciudadanía, no reciban visitas de niñas, niños y adolescentes, así́ como aquellos donde los menores de edad no acudan o donde no tengan permitido el acceso.
+Quedan excluidos de la implementación del Protocolo de Seguridad Código Adam los edificios públicos o privados que, por lo pequeño de sus estructuras y por la naturaleza de los servicios que brindan a la ciudadanía, no reciban visitas de niñas, niños y adolescentes, así como aquellos donde los menores de edad no acudan o donde no tengan permitido el acceso.
 
 ###### Artículo 141.
 
-El procedimiento del Protocolo de Seguridad Código Adam, se realizará conforme a las siguientes disposiciones:
+El procedimiento del Protocolo de Seguridad Código Adam, se realizará conforme a las siguientes disposiciones:
 
 I. Cuando un padre, madre, tutor o encargado notifique a cualquier persona que labore en el edificio público o privado que un menor de edad bajo su resguardo se ha extraviado, éste último de inmediato obtendrá del padre, madre, tutor o encargado una descripción detallada del mismo incluyendo, pero sin limitarse a:
 
@@ -1744,19 +1742,19 @@ b) Fecha y hora en que fue recibida la información; y
 
 c) Detalles: Nombre completo, apodos por los que se le conoce y responde, sexo, edad, estatura, peso, vestimenta, color y tipo de zapatos, color de piel y ojos, color de pelo y tipo de peinado, o si tiene algún padecimiento o discapacidad y cualquier otra seña particular que permita identificarlo fácilmente, lugar de desaparición, datos completos del o de la querellante y foto reciente;
 
-II. El trabajador o trabajadora alertará mediante altoparlante, u otro sistema de difusión similar, que se ha activado el “Código Adam” y proveerá́ la descripción provista por el padre, madre, tutor o encargado del menor de edad y proporcionará el número de teléfono o extensión de donde se está́ haciendo el anuncio. Será responsabilidad de los patrones, propietarios o administradores de cada edificio que al momento de la implementación de este Protocolo se cuente con este sistema;
+II. El trabajador o trabajadora alertará mediante altoparlante, u otro sistema de difusión similar, que se ha activado el “Código Adam” y proveerá la descripción provista por el padre, madre, tutor o encargado del menor de edad y proporcionará el número de teléfono o extensión de donde se está haciendo el anuncio. Será responsabilidad de los patrones, propietarios o administradores de cada edificio que al momento de la implementación de este Protocolo se cuente con este sistema;
 
-III. El o la empleada escoltará al padre, madre, tutor o encargado del menor de edad hacia la salida principal donde se encontrará con el administrador y simultáneamente, todas las puertas de salida serán vigiladas para evitar la salida del menor sin su padre, madre, tutor o encargado;
+III. El o la empleada escoltará al padre, madre, tutor o encargado del menor de edad hacia la salida principal donde se encontrará con el administrador y simultáneamente, todas las puertas de salida serán vigiladas para evitar la salida del menor sin su padre, madre, tutor o encargado;
 
 IV. El patrón, propietario o administrador del edificio público o privado habrá de coordinar los recursos que estén a su disposición para una búsqueda primaria del menor de edad dentro y en los alrededores de la estructura que administra;
 
-V. En las salidas del edificio, se le pedirá́ a aquellas personas que estén por abandonar el mismo en compañía de algún menor de edad, que pasen por la salida principal previamente designada por el patrón, propietario o administrador, si aún luego de llegar a ésta, insisten en abandonar el edificio, les será́ permitido una vez se determine que ningún menor de edad que salga es el que se está́ buscando y el presunto padre, madre, tutor o encargado presente una identificación oficial con foto;
+V. En las salidas del edificio, se le pedirá a aquellas personas que estén por abandonar el mismo en compañía de algún menor de edad, que pasen por la salida principal previamente designada por el patrón, propietario o administrador, si aún luego de llegar a ésta, insisten en abandonar el edificio, les será permitido una vez se determine que ningún menor de edad que salga es el que se está buscando y el presunto padre, madre, tutor o encargado presente una identificación oficial con foto;
 
 VI. Después de anunciado el “Código Adam” por los altoparlantes, u otro sistema de difusión similar, los empleados buscarán por todo el edificio y se designarán dos o más de ellos, según se estime necesario, por cada área para que verifiquen que el menor de edad no se encuentra en el mismo. Las y los empleados que se encuentren atendiendo al público o aquellos que se excluyan con anterioridad por el patrón, propietario o administrador, no estarán obligados a llevar a cabo la búsqueda;
 
-VII. Si el menor no es hallado en un periodo de diez minutos se llamará al número telefónico de emergencia 911 proporcionando toda la descripción del menor de edad y se le informará la situación para que personal de Seguridad Pública o Emergencias del Estado se apersonen inmediatamente en el lugar;
+VII. Si el menor no es hallado en un periodo de diez minutos se llamará al número telefónico de emergencia 911 proporcionando toda la descripción del menor de edad y se le informará la situación para que personal de Seguridad Pública o Emergencias del Estado se apersonen inmediatamente en el lugar;
 
-VIII. Si el menor de edad es hallado ileso y aparenta haberse extraviado en el edificio, será́ entregado al padre, madre, tutor o encargado del mismo inmediatamente; y
+VIII. Si el menor de edad es hallado ileso y aparenta haberse extraviado en el edificio, será entregado al padre, madre, tutor o encargado del mismo inmediatamente; y
 
 IX. Si fuera hallado acompañado por otra persona que no sea su padre, madre, tutor o encargado se deberán utilizar los medios más razonables para demorar la salida de esta persona del edificio, en lo que se da aviso a las autoridades.
 
@@ -1856,7 +1854,7 @@ La Coordinación Estatal y las coordinaciones municipales, se abstendrán de emi
 
 ###### Artículo 153.
 
-Las inspecciones de Protección Civil tienen el carácter de visitas domiciliarias, por lo que los establecimientos señalados por esta Ley, están obligados a permitirlas, así́ como a proporcionar toda clase de información necesaria para el desahogo de las mismas.
+Las inspecciones de Protección Civil tienen el carácter de visitas domiciliarias, por lo que los establecimientos señalados por esta Ley, están obligados a permitirlas, así como a proporcionar toda clase de información necesaria para el desahogo de las mismas.
 
 Las inspecciones domiciliarias podrán realizarse tanto en establecimientos en operación como en aquellos que se encuentren en fase de construcción. En fase de construcción, los inmuebles deberán de contar con el programa interno fase de construcción previsto en esta Ley.
 
@@ -1866,19 +1864,19 @@ Las inspecciones podrán ser aleatorias o programadas y tendrán como objeto ver
 
 ###### Artículo 155.
 
-La persona o personas designadas para practicar visitas de inspección o ejecutar medidas de seguridad, deberán estar provistas de identificación, orden escrita expedida por la autoridad competente, en la que se deberá́ precisar el lugar o zona en que se efectuará la inspección, el objeto de la visita, y las disposiciones legales que la fundamenten.
+La persona o personas designadas para practicar visitas de inspección o ejecutar medidas de seguridad, deberán estar provistas de identificación, orden escrita expedida por la autoridad competente, en la que se deberá precisar el lugar o zona en que se efectuará la inspección, el objeto de la visita, y las disposiciones legales que la fundamenten.
 
 Las medidas de seguridad determinadas por la coordinación competente, ya sea estatal o municipal, deberán ser acatadas y no estarán sujetas a levantamiento o inobservancia por otras autoridades.
 
 ###### Artículo 156.
 
-Es obligación de los propietarios, responsables, encargados u ocupantes de los inmuebles, obras o establecimientos permitir el acceso y dar facilidades a las personas mencionadas en el artículo anterior, para el desarrollo de la inspección, así́ como proporcionar la información que conduzca a la verificación de las normas de esta Ley y su Reglamento.
+Es obligación de los propietarios, responsables, encargados u ocupantes de los inmuebles, obras o establecimientos permitir el acceso y dar facilidades a las personas mencionadas en el artículo anterior, para el desarrollo de la inspección, así como proporcionar la información que conduzca a la verificación de las normas de esta Ley y su Reglamento.
 
 ###### Artículo 157.
 
 En la diligencia de inspección se deberán observar las siguientes reglas:
 
-I. La persona o personas a quienes se haya encomendado la inspección, deberán exhibir su credencial de identificación como trabajador adscrito a la Coordinación de Protección Civil correspondiente, así́ como el oficio de comisión que los acredite legalmente para desempeñar su función. La anterior circunstancia deberá́ asentarse en el acta correspondiente; y
+I. La persona o personas a quienes se haya encomendado la inspección, deberán exhibir su credencial de identificación como trabajador adscrito a la Coordinación de Protección Civil correspondiente, así como el oficio de comisión que los acredite legalmente para desempeñar su función. La anterior circunstancia deberá asentarse en el acta correspondiente; y
 
 II. En el acta que se levante con motivo de la inspección, se harán constar las circunstancias de la diligencia, las deficiencias o irregularidades observadas y, en su caso, las medidas de seguridad que se ejecuten.
 
@@ -2018,7 +2016,7 @@ A la persona responsable que incurra en la conducta antes descrita, se le impond
 
 Además de las previstas en el artículo anterior, son constitutivas de infracción las conductas que se lleven a cabo para:
 
-I. Ejecutar, ordenar o favorecer actos u omisiones que impidan u obstaculicen las acciones de prevención, auxilio o apoyo a la población en caso de desastre;
+I. Ejecutar, ordenar o favorecer actos u omisiones que impidan u obstaculicen las acciones de prevención, auxilio o apoyo a la población en caso de desastre;
 
 II. Impedir u obstaculizar al personal autorizado al realizar inspecciones o actuaciones en los términos de esta Ley;
 
@@ -2036,9 +2034,9 @@ I. Amonestación;
 
 II. Clausura temporal o definitiva, total o parcial, de los establecimientos;
 
-III. Multa equivalente al monto de veinte a cinco mil veces el valor diario de la Unidad de Medida y Actualización;
+III. Multa equivalente al monto de veinte a cinco mil veces el valor diario de la Unidad de Medida y Actualización;
 
-IV. En caso de reincidencia de cualquiera de las infracciones previstas en la presente Ley, el monto de la multa podrá́ ser incrementado sin exceder de cinco mil veces el valor diario de la Unidad de Medida y Actualización, así́ como la clausura definitiva;
+IV. En caso de reincidencia de cualquiera de las infracciones previstas en la presente Ley, el monto de la multa podrá ser incrementado sin exceder de cinco mil veces el valor diario de la Unidad de Medida y Actualización, así como la clausura definitiva;
 
 V. Suspensión de obras, instalaciones o servicios; y
 
@@ -2050,7 +2048,7 @@ Las autoridades competentes podrán imponer, en un solo acto y a una misma perso
 
 ###### Artículo 166.
 
-La imposición de sanciones se hará́ sin perjuicio de la responsabilidad que conforme a otras leyes corresponda al infractor.
+La imposición de sanciones se hará sin perjuicio de la responsabilidad que conforme a otras leyes corresponda al infractor.
 
 ###### Artículo 167.
 
@@ -2080,15 +2078,15 @@ Para todos los demás casos, las ausencias temporales de la persona titular de l
 
 Cuando en los establecimientos se realicen actos que constituyan riesgo a juicio de la Coordinación Estatal o de las coordinaciones municipales, según corresponda, estas autoridades, en el ámbito de su competencia, procederán como sigue:
 
-I. Se procederá́ a la suspensión de la construcción, servicios, o de las obras o actos relativos;
+I. Se procederá a la suspensión de la construcción, servicios, o de las obras o actos relativos;
 
-II. Se amonestará a la persona propietaria, responsable, encargada u ocupante del establecimiento, para que se apliquen las recomendaciones de las autoridades de Protección Civil, a fin de que se evite o extinga el riesgo;
+II. Se amonestará a la persona propietaria, responsable, encargada u ocupante del establecimiento, para que se apliquen las recomendaciones de las autoridades de Protección Civil, a fin de que se evite o extinga el riesgo;
 
-III. En caso de que el riesgo se hubiera producido por la negligencia o irresponsabilidad del propietario, responsable, encargado u ocupante, en el manejo o uso de materiales, de personas, o por no haber sido atendidas las recomendaciones de la autoridad competente, las autoridades de Protección Civil, sin perjuicio de que se apliquen las medidas de seguridad o sanciones que se establezcan en este u otro ordenamiento, impondrán multa a quien resultase responsable; y
+III. En caso de que el riesgo se hubiera producido por la negligencia o irresponsabilidad del propietario, responsable, encargado u ocupante, en el manejo o uso de materiales, de personas, o por no haber sido atendidas las recomendaciones de la autoridad competente, las autoridades de Protección Civil, sin perjuicio de que se apliquen las medidas de seguridad o sanciones que se establezcan en este u otro ordenamiento, impondrán multa a quien resultase responsable; y
 
-IV. Cuando no obstante la aplicación de las medidas a que se refieren las tres fracciones anteriores, no se hubiera evitado o extinguido el riesgo, las autoridades de Protección Civil, y previa audiencia del interesado, procederán, en su caso, a la clausura de los establecimientos, hasta en tanto no se demuestre que dicho riesgo ha sido definitivamente superado.
+IV. Cuando no obstante la aplicación de las medidas a que se refieren las tres fracciones anteriores, no se hubiera evitado o extinguido el riesgo, las autoridades de Protección Civil, y previa audiencia del interesado, procederán, en su caso, a la clausura de los establecimientos, hasta en tanto no se demuestre que dicho riesgo ha sido definitivamente superado.
 
-En caso de que las autoridades de Protección Civil determinen, que por motivos de su naturaleza resulte imposible la suspensión de la construcción, obra, o actos relativos, o la clausura de los establecimientos, se publicarán avisos, a cuenta del propietario o responsable, en uno de los diarios de mayor circulación en la localidad de que se trate, advirtiendo a la población de los riesgos.
+En caso de que las autoridades de Protección Civil determinen, que por motivos de su naturaleza resulte imposible la suspensión de la construcción, obra, o actos relativos, o la clausura de los establecimientos, se publicarán avisos, a cuenta del propietario o responsable, en uno de los diarios de mayor circulación en la localidad de que se trate, advirtiendo a la población de los riesgos.
 
 ###### Artículo 170.
 
@@ -2096,17 +2094,17 @@ Cuando en los establecimientos se realicen actos o servicios que constituyan alt
 
 ###### Artículo 171.
 
-Cuando en los establecimientos se presenten emergencias o desastres, inherentes a los actos, servicios o funcionamiento de los mismos, las autoridades de protección civil procederán de inmediato a la desocupación del inmueble, a la suspensión de las actividades, y a clausurar los lugares en donde se realicen, imponiendo además cualquier otra medida de seguridad y sanción que resulte aplicable de acuerdo a este ordenamiento. Lo anterior, sin perjuicio de que se apliquen las demás medidas de seguridad y sanciones que establezcan las leyes o reglamentos aplicables.
+Cuando en los establecimientos se presenten emergencias o desastres, inherentes a los actos, servicios o funcionamiento de los mismos, las autoridades de protección civil procederán de inmediato a la desocupación del inmueble, a la suspensión de las actividades, y a clausurar los lugares en donde se realicen, imponiendo además cualquier otra medida de seguridad y sanción que resulte aplicable de acuerdo a este ordenamiento. Lo anterior, sin perjuicio de que se apliquen las demás medidas de seguridad y sanciones que establezcan las leyes o reglamentos aplicables.
 
 ###### Artículo 172.
 
-Las obras que se ordenen por parte de las autoridades de protección civil para evitar, extinguir, disminuir o prevenir riesgos, altos riesgos, emergencias o desastres, así́ como las que se realicen para superarlos, serán a cargo de la persona propietaria, responsable, encargada u ocupante del establecimiento, sin perjuicio de que sea la propia autoridad quien las realice en rebeldía del obligado. En este último caso, además del cobro de las cantidades correspondientes, se aplicarán las sanciones económicas que correspondan.
+Las obras que se ordenen por parte de las autoridades de protección civil para evitar, extinguir, disminuir o prevenir riesgos, altos riesgos, emergencias o desastres, así como las que se realicen para superarlos, serán a cargo de la persona propietaria, responsable, encargada u ocupante del establecimiento, sin perjuicio de que sea la propia autoridad quien las realice en rebeldía del obligado. En este último caso, además del cobro de las cantidades correspondientes, se aplicarán las sanciones económicas que correspondan.
 
 Tanto las sanciones económicas, como en su caso, las cantidades por concepto de cobros por obras realizadas en rebeldía de los obligados, se consideran créditos fiscales, y serán cobrados mediante el procedimiento de ejecución, por la autoridad fiscal competente.
 
 ###### Artículo 173.
 
-Las personas responsables de actos que generen daños en el medio ambiente serán sancionados en los términos de la legislación en materia de salud pública, equilibrio ecológico y protección al ambiente, los reglamentos de policía y buen gobierno y demás disposiciones aplicables.
+Las personas responsables de actos que generen daños en el medio ambiente serán sancionados en los términos de la legislación en materia de salud pública, equilibrio ecológico y protección al ambiente, los reglamentos de policía y buen gobierno y demás disposiciones aplicables.
 
 ### TÍTULO DÉCIMO · RECURSOS Y SUPLETORIEDAD
 
@@ -2120,7 +2118,7 @@ Conforme a lo dispuesto por la Ley de Procedimiento Administrativo para el Estad
 
 ###### Artículo 175.
 
-Las medidas de seguridad y procedimientos de inspección, verificación y vigilancia, así́ como de sanción, aplicados por la autoridad competente, deberán cumplir con la formalidad jurídico-administrativa aplicable.
+Las medidas de seguridad y procedimientos de inspección, verificación y vigilancia, así como de sanción, aplicados por la autoridad competente, deberán cumplir con la formalidad jurídico-administrativa aplicable.
 
 Asimismo, en los actos y procedimientos administrativos derivados de la aplicación de esta Ley, se estará a lo dispuesto por la Ley de Procedimiento Administrativo para el Estado de Tamaulipas.
 

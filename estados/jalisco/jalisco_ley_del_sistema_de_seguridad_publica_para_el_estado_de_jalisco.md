@@ -2428,8 +2428,6 @@ instituciones de seguridad pública
 
 El Consejo Ciudadano de Seguridad es un órgano de apoyo y orientación a la comunidad, de análisis, opinión y consulta, constituido como un ente de gobernanza pública, con autonomía técnica y de gestión, sectorizado administrativamente a la Secretaría General de Gobierno.
 
-.
-
 En los municipios podrá haber Consejo Consultivo Ciudadano de Seguridad Pública, que apoyen a la autoridad municipal en la materia.
 
 ###### Artículo 218.
@@ -2750,25 +2748,25 @@ Víctor Manuel González Romero
 
 (rúbrica)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 24467/LX/13
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24467/LX/13**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. El Ejecutivo del Estado dispondrá del plazo de treinta días naturales para emitir el reglamento a que hace referencia el artículo 64 Bis de la Ley del Sistema de Seguridad Pública para el Estado de Jalisco.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 24988/LX/14
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24988/LX/14**
 
 PRIMERO. El presente decreto entrará en vigor de conformidad con la declaratoria de incorporación del Sistema Procesal Penal Acusatorio y del Código Nacional de Procedimientos Penales al orden Jurídico del Estado de Jalisco, aprobada mediante Decreto 24864/LX/14, publicado en fecha 11 de abril del 2014, previa su publicación en el periódico oficial El Estado de Jalisco.
 
 SEGUNDO. Se faculta a la Secretaría de Planeación, Administración y Finanzas del Gobierno del Estado, para que lleve a cabo las adecuaciones administrativas y presupuestales para el cumplimiento del presente Decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25150/LX/14
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25150/LX/14**
 
 PRIMERO. La presente reforma entrará en vigor tres meses después de su publicación en el periódico oficial El Estado de Jalisco.
 
 SEGUNDO. A partir de su entrada en vigor, las corporaciones y dependencias obligadas tendrán un máximo de seis meses para otorgar su primera capacitación en materia de primeros auxilios a los elementos de seguridad pública y de policía vial correspondientes.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25423/LX/15
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25423/LX/15**
 
 PRIMERO. El presente Decreto entrará en vigor el día en que entre en vigor la reforma al artículo 53 de la Constitución Política del Estado de Jalisco, y previa su publicación en el periódico oficial "El Estado de Jalisco".
 
@@ -2784,7 +2782,7 @@ SEXTO. Hasta en tanto se lleven a cabo las reformas a los reglamentos, protocolo
 
 SÉPTIMO. El Titular del Poder Ejecutivo deberá instrumentar las acciones necesarias para garantizar, a la brevedad posible, la correspondiente aplicación del examen de control de confianza al titular de la Dirección Operativa de la Policía Vial del Estado de Jalisco.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25832/LXI/16
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25832/LXI/16**
 
 ARTICULO PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -2808,17 +2806,17 @@ Recibida la propuesta, el Gobernador del Estado tendrá un plazo de hasta 15 dí
 
 ARTÍCULO NOVENO. El Gobernador del Estado, deberá realizar los ajustes presupuestales necesarios conforme sea procedente para cumplir con lo previsto en el presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 26183/LXI/16
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 26183/LXI/16**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. El titular del Poder Ejecutivo deberá realizar todas las modificaciones presupuestales y administrativas para dar cumplimiento con lo establecido en el presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 26501/LXI/17
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 26501/LXI/17**
 
 ÚNICO. El presente decreto iniciará su vigencia el día primero de enero de dos mil dieciocho, previa su publicación en el periódico oficial “El Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 26835/LXI/18
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 26835/LXI/18**
 
 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -2836,7 +2834,7 @@ Sexto. Se concede un término de 180 días naturales para que el Gobernador del 
 
 Séptimo. Para efectos del artículo Sexto Transitorio del Decreto 26408/LXI/17, hasta en tanto se designa titular del Órgano de Control Interno del organismo público descentralizado que se crea mediante este Decreto, la persona que ocupe la titularidad de la Dirección Jurídica realizará las funciones de dicho Órgano de Control Interno.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27216/LXII/18
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27216/LXII/18**
 
 PRIMERO. El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -2914,7 +2912,7 @@ SEXTO. Quienes hayan desempeñado un cargo de los enunciados en el artículo que
 
 SEPTIMO. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27790/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27790/LXII/19**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -2924,7 +2922,7 @@ TERCERO. Una vez conformado el nuevo Consejo Ciudadano, este deberá proponer, e
 
 CUARTO. Para el ejercicio 2020, se autoriza al titular Poder Ejecutivo del Estado para que, por conducto de la Secretaría de la Hacienda Pública, realice las adecuaciones administrativas y presupuestales necesarias de conformidad a la suficiencia presupuestal, con cargo a la Unidad Presupuestal que corresponda. El titular del Poder Ejecutivo deberá informar al Poder Legislativo dentro de los 15 días hábiles posteriores, las adecuaciones llevadas a cabo en los términos del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29152/LXIII/23
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29152/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación.
 
@@ -2952,13 +2950,13 @@ Un representante de organizaciones de la sociedad civil por el periodo de dos a�
 
 Un representante de organizaciones de la sociedad civil por el periodo de tres años
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29163/LXIII/23
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29163/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. Las dependencias del Poder Ejecutivo y los municipios deberán de realizar los convenios y/o acuerdos de colaboración con las instancias correspondientes para dar cumplimiento al presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29585/LXIII/24
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29585/LXIII/24**
 
 PRIMERO. El presente decreto entrará en vigor el día 1 de enero de 2025, previa publicación en el periódico oficial en “El Estado de Jalisco”.
 
@@ -3226,11 +3224,11 @@ DÉCIMO PRIMERO. El Titular del Poder Ejecutivo, deberá aprobar y publicar las 
 
 En el caso de la Secretaría de Seguridad y de la Fiscalía del Estado, sus reglamentos deberán prever la colaboración con la Secretaría de Inteligencia y Búsqueda, en los términos que disponga la ley.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 30165/LXIV/26
+**ARTÍCULO TRANSITORIO DEL DECRETO 30165/LXIV/26**
 
 ÚNICO. El presente Decreto entrará en vigor de conformidad con la declaratoria de incorporación del Código Nacional de Procedimientos Civiles y Familiares al orden jurídico del Estado de Jalisco que al efecto emita el Congreso del Estado de Jalisco, previa su publicación en el Periódico Oficial "El Estado de Jalisco".
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 30123/LXIV/26
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 30123/LXIV/26**
 
 PRIMERO. El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

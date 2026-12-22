@@ -368,15 +368,13 @@ DIP. JORGE HERRERA DELGADO, PRESIDENTE.- DIP. ADÁN SORIA RAMÍREZ, SECRETARIO.-
 
 DECRETO 257, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 17 BIS, DE FECHA 26 DE FEBRERO DE 2009.
 
-\-----------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 418, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 47, DE FECHA 10 DE DICIEMBRE DE 2009.
 
 ARTÍCULO PRIMERO. Se reforman los artículos 3 fracciones I, II, III, IV, V, VI, VII, VIII, IX y X; 5 segundo párrafo; 19; 20; 22; 24 fracción VIII; 25 fracciones IV, V y VII; 26; 29 fracción IV y se adiciona una fracción para quedar como fracción V, y la anterior fracción V se recorre para quedar como VI; 30; 32 y 33; igualmente se adicionan: al artículo 24 una fracción IX; al artículo 25 una fracción VII.
 
 ARTÍCULO SEGUNDO.- Se reforman los artículos: primero, segundo y tercero, transitorios, del Decreto Nº 257 del 18 de febrero de 2009, publicado en el Periódico Oficial del Gobierno Constitucional del Estado de Durango, Nº 17 bis, de fecha 26 de febrero de 2009.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. El presente decreto entrará en vigor una vez que se publique en el Periódico Oficial del Gobierno Constitucional del Estado de Durango, la Declaratoria que emita el Congreso del Estado o la Comisión Permanente a solicitud expresa del Tribunal Superior de Justicia del Estado.
 
@@ -387,8 +385,6 @@ El Ciudadano Gobernador Constitucional del Estado dispondrá se publique, circul
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (8) ocho días del mes de diciembre del año (2009) dos mil nueve.
 
 DIP. MARCO AURELIO ROSALES SARACCO, PRESIDENTE.- DIP. RENÉ CARREÓN GÓMEZ, SECRETARIO.- DIP. JULIO ALBERTO CASTAÑEDA CASTAÑEDA, SECRETARIO.- RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 156, LXVI LEGISLATURA, PERIODICO OFICIAL 7 EXTRAORDINARIO DE FECHA 6 DE MAYO DE 2014.
 

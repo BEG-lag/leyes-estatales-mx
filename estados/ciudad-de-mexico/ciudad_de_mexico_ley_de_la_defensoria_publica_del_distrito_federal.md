@@ -14,6 +14,10 @@ audit_date: '2026-12-19'
 
 # Ley de la Defensoría Pública del Distrito Federal
 
+### TÍTULO PRIMERO
+
+#### CAPÍTULO I · Disposiciones Generales
+
 ###### ARTÍCULO 1.
 
 Las disposiciones de esta ley son de orden público, interés social y de observancia obligatoria en todo el Distrito Federal, tienen por objeto regular la prestación del servicio de Defensoría Pública con calidad, así como autonomía técnica y operativa, a fin de garantizar el pleno ejercicio de los derechos humanos de los habitantes del Distrito Federal y de quienes transiten por su territorio.
@@ -48,7 +52,7 @@ XII. LGBTTTI: la comunidad lésbico, gay, bisexual, transexual, transgénero, tr
 
 XIII. Reglamento: Reglamento de la Ley de la Defensoría Pública del Distrito Federal.
 
-C A P Í T U L O I I D e l a D e f e n s o r í a P ú b l i c a
+#### CAPÍTULO II · De la Defensoría Pública
 
 ###### ARTÍCULO 3.
 
@@ -218,7 +222,7 @@ VIII. Poseer conocimientos generales de derecho en las materias del área a la q
 
 Las atribuciones de las personas defensoras especializadas y personas jefas de defensores se establecerán en el Reglamento.
 
-C A P Í T U L O I I I D e l a N a t u r a l e z a y E s p e c i f i c a c i o n e s d e l S e r v i c i o
+#### CAPÍTULO III · De la Naturaleza y Especificaciones del Servicio
 
 ###### ARTÍCULO 12.
 
@@ -258,7 +262,7 @@ Las percepciones de las personas defensoras públicas no serán inferiores a las
 
 El personal de apoyo de la Dirección lo integrarán las personas trabajadoras sociales, peritas y auxiliares administrativas, no formarán parte del servicio profesional de carrera, por ese hecho; serán nombradas y removidas conforme a los ordenamientos legales aplicables. Las atribuciones, obligaciones, impedimentos y excusas estarán determinadas en el reglamento.
 
-C A P Í T U L O I V D e l I n g r e s o
+#### CAPÍTULO IV · Del Ingreso
 
 ###### ARTÍCULO 17.
 
@@ -284,7 +288,7 @@ IX. Poseer conocimientos generales en las materias del área a la que será asig
 
 X. Las demás que señale la presente ley, su reglamento y otros ordenamientos jurídicos aplicables.
 
-C A P Í T U L O V D e l o s D e r e c h o s , O b l i g a c i o n e s e I m p e d i m e n t o s
+#### CAPÍTULO V · De los Derechos, Obligaciones e Impedimentos
 
 ###### ARTÍCULO 18.
 
@@ -390,9 +394,9 @@ IX. Actuar como mandatarios judiciales, tutores, curadores o albaceas, depositar
 
 X. Las demás que señale la presente ley, su reglamento y otros ordenamientos jurídicos aplicables.
 
-T Í T U L O S E G U N D O
+### TÍTULO SEGUNDO
 
-C A P Í T U L O I D e l o s S e r v i c i o s
+#### CAPÍTULO I · De los Servicios
 
 ###### ARTÍCULO 21.
 
@@ -516,7 +520,7 @@ El reglamento de esta ley establecerá el número de unidades administrativas de
 
 La Defensoría Pública establecerá una unidad específica, para que cualquier persona interesada pueda presentar quejas por incumplimiento de las obligaciones de las personas defensoras públicas, a efecto de que se inicien las acciones legales correspondientes.
 
-C A P Í T U L O I I D e l a I n f r a e s t r u c t u r a
+#### CAPÍTULO II · De la Infraestructura
 
 ###### ARTÍCULO 32.
 
@@ -534,7 +538,7 @@ Los locales asignados a las personas defensoras públicas para la asistencia de 
 
 La Defensoría Pública deberá contar con un laboratorio para el desempeño de los servicios periciales disponibles.
 
-C A P Í T U L O I I I D e l o s U s u a r i o s d e l S e r v i c i o d e D e f e n s a
+#### CAPÍTULO III · De los Usuarios del Servicio de Defensa
 
 ###### ARTÍCULO 35.
 
@@ -572,9 +576,9 @@ IV. Diligenciar las promociones en la forma y ante las autoridades que les sea i
 
 V. Las demás que señale la presente ley, su reglamento y otros ordenamientos jurídicos aplicables.
 
-T Í T U L O T E R C E R O
+### TÍTULO TERCERO
 
-C A P Í T U L O I D e l S e r v i c i o P r o f e s i o n a l d e C a r r e r a
+#### CAPÍTULO I · Del Servicio Profesional de Carrera
 
 ###### ARTÍCULO 37.
 
@@ -586,7 +590,7 @@ Tendrá carácter obligatorio y permanente para las personas defensoras pública
 
 Para pertenecer al servicio profesional de carrera se debe cumplir con los requisitos, obligaciones y no incurrir en los impedimentos señalados en el Capítulo V del Título Primero.
 
-C A P Í T U L O I I D e l I n g r e s o
+#### CAPÍTULO II · Del Ingreso
 
 ###### ARTÍCULO 38.
 
@@ -628,7 +632,7 @@ La persona titular de la Consejería Jurídica podrá eximir del cumplimiento de
 
 Las personas señaladas en el artículo anterior, no podrán pertenecer al Servicio Profesional de Carrera hasta que cumplan con los requisitos de permanencia.
 
-C A P Í T U L O I I I D e l a P e r m a n e n c i a
+#### CAPÍTULO III · De la Permanencia
 
 ###### ARTÍCULO 42.
 
@@ -658,7 +662,7 @@ El personal de base se regirá por sus condiciones generales de trabajo.
 
 Cuando concluya su encargo la persona Defensora Pública deberá solicitar su reincorporación dentro de los quince días hábiles siguientes, en caso contrario se considerará presentada su renuncia sin responsabilidad ni pago alguno de la Consejería Jurídica.
 
-C A P Í T U L O I V D e l o s P r o g r a m a s T e m p o r a l e s d e D i s p o n i b i l i d a d y P r o f e s i o n a l i z a c i ó n
+#### CAPÍTULO IV · De los Programas Temporales de Disponibilidad y Profesionalización
 
 ###### ARTÍCULO 44.
 
@@ -668,7 +672,7 @@ I. Continúen desarrollando sus labores fuera de los horarios señalados en el p
 
 II. Acrediten los cursos de capacitación anuales o al haber obtenido posgrados en escuelas con reconocimiento oficial.
 
-C A P Í T U L O V D e l I n s t i t u t o d e C a p a c i t a c i ó n
+#### CAPÍTULO V · Del Instituto de Capacitación
 
 ###### ARTÍCULO 45.
 
@@ -686,7 +690,7 @@ El Instituto de Capacitación deberá desarrollar los programas anuales de capac
 
 Los programas anuales y los especiales de capacitación así como los cursos de inducción deberán contener como mínimo las materias concernientes a la mediación, los derechos humanos de las personas involucradas en los procesos orales en materia penal, civil y mercantil; personas indígenas; con preferencia sexual diversa; pertenecientes a la comunidad LGBTTTI; derechos de género; población en situación de vulnerabilidad; niños, niñas y adolescentes, así como prevención de la discriminación y el acoso sexual.
 
-C A P Í T U L O V I D e l a C o n c l u s i ó n
+#### CAPÍTULO VI · De la Conclusión
 
 ###### ARTÍCULO 48.
 
@@ -702,9 +706,9 @@ III. Por renuncia, muerte, incapacidad permanente, jubilación o retiro.
 
 El procedimiento de remoción se llevará a cabo de conformidad en lo previsto en el artículo 51 de esta ley.
 
-T Í T U L O C U A R T O
+### TÍTULO CUARTO
 
-C A P Í T U L O Ú N I C O P r o c e d i m i e n t o d e R e m o c i ó n
+#### CAPÍTULO ÚNICO · Procedimiento de Remoción
 
 ###### ARTÍCULO 50.
 
@@ -732,9 +736,9 @@ En el presente procedimiento, se aplicará supletoriamente la Ley Federal de Res
 
 En el caso del personal de base, la remoción se realizará de conformidad con lo dispuesto en la Ley Federal de los Trabajadores al Servicio del Estado, una vez que se haya sustanciado el procedimiento previsto en el artículo 51 de este ordenamiento.
 
-T Í T U L O Q U I N T O
+### TÍTULO QUINTO
 
-C A P Í T U L O I D e l C o l e g i o d e D e f e n s o r e s
+#### CAPÍTULO I · Del Colegio de Defensores
 
 ###### ARTÍCULO 53.
 
@@ -782,7 +786,7 @@ VI. Promover la realización de foros, talleres, cursos y seminarios para los se
 
 VII. Las demás que señale la presente ley, su reglamento y otros ordenamientos jurídicos aplicables.
 
-C A P Í T U L O I I D e l P r e m i o a l D e f e n s o r P ú b l i c o
+#### CAPÍTULO II · Del Premio al Defensor Público
 
 ###### ARTÍCULO 56.
 
@@ -840,7 +844,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veintiún días d
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veintiún días del mes de febrero del año dos mil catorce.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MIGUEL ÁNGEL MANCERA ESPINOSA.- EL SECRETARIO DE GOBIERNO, HÉCTOR SERRANO CORTÉS.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE REFORMAN, ADICIONAN Y DEROGAN, DIVERSOS ARTÍCULOS DEL CÓDIGO CIVIL PARA EL DISTRITO FEDERAL; CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DEL DISTRITO FEDERAL; CÓDIGO FISCAL DEL DISTRITO FEDERAL; CÓDIGO PENAL PARA EL DISTRITO FEDERAL; LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL; LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL; LEY DE ASISTENCIA Y PREVENCIÓN DE LA VIOLENCIA FAMILIAR; LEY DE CENTROS DE RECLUSIÓN PARA EL DISTRITO FEDERAL; LEY DE CULTURA CÍVICA DEL DISTRITO FEDERAL; LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL; LEY DE EXTINCIÓN DE DOMINIO PARA EL DISTRITO FEDERAL; LEY DE FISCALIZACIÓN SUPERIOR DE LA CIUDAD DE MÉXICO; LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA DEL TRIBUNAL SUPERIOR DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA EN LA PROCURACIÓN DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA PARA ADOLESCENTES PARA EL DISTRITO FEDERAL; LEY DE PARTICIPACIÓN CIUDADANA DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LAS VÍCTIMAS DEL DELITO DE SECUESTRO PARA EL DISTRITO FEDERAL; LEY DE PRESTACIÓN DE SERVICIOS INMOBILIARIOS DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN DE DATOS PERSONALES PARA EL DISTRITO FEDERAL; LEY DE SALUD DEL DISTRITO FEDERAL; LEY DE SALUD MENTAL DEL DISTRITO FEDERAL; LEY DE SEGURIDAD PRIVADA PARA EL DISTRITO FEDERAL; LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA ADMINISTRACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA PROCURACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL; LEY DEL INSTITUTO DE ESTUDIOS CIENTÍFICOS PARA LA PREVENCIÓN DEL DELITO EN EL DISTRITO FEDERAL; LEY DEL INSTITUTO DE VERIFICACIÓN ADMINISTRATIVA DEL DISTRITO FEDERAL; LEY DEL NOTARIADO PARA EL DISTRITO FEDERAL; LEY DE LA COMISIÓN DE DERECHOS HUMANOS DEL DISTRITO FEDERAL; LEY DE LA DEFENSORÍA PÚBLICA DEL DISTRITO FEDERAL; LEY DE LOS DERECHOS DE LAS PERSONAS ADULTAS MAYORES EN EL DISTRITO FEDERAL; LEY ORGÁNICA DEL TRIBUNAL SUPERIOR DE JUSTICIA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL; LEY PARA LA ATENCIÓN INTEGRAL DEL CONSUMO DE SUSTANCIAS PSICOACTIVAS DEL DISTRITO FEDERAL; LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DEL DISTRITO FEDERAL; LEY PARA LA PROMOCIÓN DE LA CONVIVENCIA LIBRE DE VIOLENCIA EN EL ENTORNO ESCOLAR DEL DISTRITO FEDERAL; LEY PARA LA PROTECCIÓN, ATENCIÓN Y ASISTENCIA A LAS VÍCTIMAS DE LOS DELITOS EN MATERIA DE TRATA DE PERSONAS DEL DISTRITO FEDERAL; LEY PARA PREVENIR LA VIOLENCIA EN LOS ESPECTÁCULOS DEPORTIVOS EN EL DISTRITO FEDERAL; LEY QUE ESTABLECE EL PROCEDIMIENTO DE REMOCIÓN DE LOS SERVIDORES PÚBLICOS QUE DESIGNA LA ASAMBLEA LEGISLATIVA DEL DISTRITO FEDERAL Y DE LOS TITULARES DE LOS ÓRGANOS POLÍTICO ADMINISTRATIVOS DEL DISTRITO FEDERAL; Y LEY REGISTRAL PARA EL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 18 DE DICIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE REFORMAN, ADICIONAN Y DEROGAN, DIVERSOS ARTÍCULOS DEL CÓDIGO CIVIL PARA EL DISTRITO FEDERAL; CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DEL DISTRITO FEDERAL; CÓDIGO FISCAL DEL DISTRITO FEDERAL; CÓDIGO PENAL PARA EL DISTRITO FEDERAL; LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL; LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL; LEY DE ASISTENCIA Y PREVENCIÓN DE LA VIOLENCIA FAMILIAR; LEY DE CENTROS DE RECLUSIÓN PARA EL DISTRITO FEDERAL; LEY DE CULTURA CÍVICA DEL DISTRITO FEDERAL; LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL; LEY DE EXTINCIÓN DE DOMINIO PARA EL DISTRITO FEDERAL; LEY DE FISCALIZACIÓN SUPERIOR DE LA CIUDAD DE MÉXICO; LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA DEL TRIBUNAL SUPERIOR DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA EN LA PROCURACIÓN DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA PARA ADOLESCENTES PARA EL DISTRITO FEDERAL; LEY DE PARTICIPACIÓN CIUDADANA DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LAS VÍCTIMAS DEL DELITO DE SECUESTRO PARA EL DISTRITO FEDERAL; LEY DE PRESTACIÓN DE SERVICIOS INMOBILIARIOS DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN DE DATOS PERSONALES PARA EL DISTRITO FEDERAL; LEY DE SALUD DEL DISTRITO FEDERAL; LEY DE SALUD MENTAL DEL DISTRITO FEDERAL; LEY DE SEGURIDAD PRIVADA PARA EL DISTRITO FEDERAL; LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA ADMINISTRACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA PROCURACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL; LEY DEL INSTITUTO DE ESTUDIOS CIENTÍFICOS PARA LA PREVENCIÓN DEL DELITO EN EL DISTRITO FEDERAL; LEY DEL INSTITUTO DE VERIFICACIÓN ADMINISTRATIVA DEL DISTRITO FEDERAL; LEY DEL NOTARIADO PARA EL DISTRITO FEDERAL; LEY DE LA COMISIÓN DE DERECHOS HUMANOS DEL DISTRITO FEDERAL; LEY DE LA DEFENSORÍA PÚBLICA DEL DISTRITO FEDERAL; LEY DE LOS DERECHOS DE LAS PERSONAS ADULTAS MAYORES EN EL DISTRITO FEDERAL; LEY ORGÁNICA DEL TRIBUNAL SUPERIOR DE JUSTICIA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL; LEY PARA LA ATENCIÓN INTEGRAL DEL CONSUMO DE SUSTANCIAS PSICOACTIVAS DEL DISTRITO FEDERAL; LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DEL DISTRITO FEDERAL; LEY PARA LA PROMOCIÓN DE LA CONVIVENCIA LIBRE DE VIOLENCIA EN EL ENTORNO ESCOLAR DEL DISTRITO FEDERAL; LEY PARA LA PROTECCIÓN, ATENCIÓN Y ASISTENCIA A LAS VÍCTIMAS DE LOS DELITOS EN MATERIA DE TRATA DE PERSONAS DEL DISTRITO FEDERAL; LEY PARA PREVENIR LA VIOLENCIA EN LOS ESPECTÁCULOS DEPORTIVOS EN EL DISTRITO FEDERAL; LEY QUE ESTABLECE EL PROCEDIMIENTO DE REMOCIÓN DE LOS SERVIDORES PÚBLICOS QUE DESIGNA LA ASAMBLEA LEGISLATIVA DEL DISTRITO FEDERAL Y DE LOS TITULARES DE LOS ÓRGANOS POLÍTICO ADMINISTRATIVOS DEL DISTRITO FEDERAL; Y LEY REGISTRAL PARA EL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 18 DE DICIEMBRE DE 2014.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 

@@ -912,7 +912,7 @@ Las audiencias de los Órganos del Tribunal serán públicas, salvo los casos qu
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que se expide la Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Puebla; publicado en el Periódico Oficial del Estado, el domingo 15 de marzo de 2026, Número 11, Sexta Sección, Tomo DCXI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que se expide la Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Puebla; publicado en el Periódico Oficial del Estado, el domingo 15 de marzo de 2026, Número 11, Sexta Sección, Tomo DCXI).**
 
 PRIMERO. La presente deberá publicarse en el Periódico Oficial del Estado y entrará en vigor el quince de septiembre de dos mil veintisiete.
 

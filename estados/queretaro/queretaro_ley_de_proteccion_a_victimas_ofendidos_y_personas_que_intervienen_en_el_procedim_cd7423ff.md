@@ -252,7 +252,7 @@ VI. Impugnar las decisiones del Ministerio Público y de los órganos jurisdicci
 
 VII. Contar con un Asesor Jurídico gratuito en cualquier etapa del procedimiento, en términos de lo previsto en el Código Nacional de Procedimientos Penales y demás legislación aplicable en la materia; y (Ref. P. O. No. 71, 29-XI-14)
 
-VIII. Los demás señalados en otras leyes aplicables en la materia. (Ref. P. O. No. 71, 29-XI-
+VIII. Los demás señalados en otras leyes aplicables en la materia. (Ref. P. O. No. 71, 29-XI- 14)
 
 Sección Cuatro Derechos relativos al procedimiento penal
 
@@ -2174,7 +2174,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS VEINTISIETE DÍAS DEL MES DE FEBRERO DEL AÑO DOS MIL CATORCE.
 
-A T E N T A M E N T E QUINCUAGÉSIMA SEPTIMA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE QUINCUAGÉSIMA SEPTIMA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. BRAULIO MARIO GUERRA URBIOLA PRESIDENTE Rúbrica
 

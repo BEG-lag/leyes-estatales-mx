@@ -84,7 +84,7 @@ Las autoridades administrativas y judiciales, no reconocerán las deudas que por
 
 Queda estrictamente prohibida la invasión o allanamiento de las casas de asignación y de las habitaciones o recámaras que ocupen las personas que se dedican a la prostitución, por cualquier funcionario, agente policíaco o empleado público, a pretexto de desahogar diligencias de carácter oficial y sin que previamente se cumpla con los requisitos que determina el artículo 16 Constitucional. Sólo en casos urgentes o a solicitud de las propias personas interesadas, podrán intervenir para restablecer el orden o practicar diligencias de carácter judicial o administrativo, los funcionarios y agentes a que este artículo se refiere.
 
-###### Artículo 12.
+###### ARTICULO 12.
 
 Las disposiciones relativas a las casas de asignación, serán asimismo aplicables, en lo conducente, a los locales o viviendas donde se ejerza la prostitución individualmente.
 

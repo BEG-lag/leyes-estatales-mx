@@ -139,8 +139,6 @@ Se considera ruta accesible horizontal, aquella que comunica espacios permitiend
 
 El trazado que no cumpla con la condición mencionada, deberá ser considerado como ruta accesible vertical, y por lo tanto deberá cumplir con las especificaciones de la misma.
 
-.
-
 El trazado que no cumpla con la condición mencionada, deberá ser considerado como ruta accesible vertical, y por lo tanto deberá cumplir con las especificaciones de la misma.
 
 ###### Artículo 15.
@@ -406,8 +404,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. ROSA MARÍA TRIANA MARTÍNEZ, SECRETARIA; DIP. ELIA ESTRADA MACÍAS, SECRETARIA. RÚBRICAS.
 
 DECRETO 287, LXVII LEGISLATURA, PERIÓDICO OFICIAL No. 98 DE FECHA 7 DE DICIEMBRE DE 2017.
-
-\------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 530, LXVIII LEGISLATURA, PERIÓDICO OFICIAL No. 40 DE FECHA 20 DE MAYO DE 2021.
 

@@ -14,6 +14,10 @@ audit_date: '2026-12-19'
 
 # Ley de Huertos Urbanos de la Ciudad de México
 
+### TÍTULO PRIMERO
+
+#### CAPÍTULO ÚNICO · Disposiciones Generales
+
 ###### Artículo 1.
 
 La presente Ley es de orden público e interés general y social, tiene por objeto establecer los conceptos, principios, procedimientos y facultades para la formulación de políticas públicas orientadas en la mitigación ambiental, seguridad alimentaria, autonomía económica y educación ambiental a través de la creación y mantenimiento y aprovechamiento de huertos urbanos en la Ciudad de México.
@@ -114,7 +118,9 @@ XV. Fomentar la educación ambiental, la autonomía económica y el intercambio 
 
 Las Alcaldías están obligadas a respetar estos principios en toda actividad que realicen y esté relacionada con huertos urbanos.
 
-T Í T U L O S E G U N D O D E L O S D E R E C H O S Y O B L I G A C I O N E S C A P Í T U L O Ú N I C O D e l o s D e r e c h o s y O b l i g a c i o n e s
+### TÍTULO SEGUNDO · DE LOS DERECHOS Y OBLIGACIONES
+
+#### CAPÍTULO ÚNICO · De los Derechos y Obligaciones
 
 ###### Artículo 5.
 
@@ -192,9 +198,9 @@ V. Integrar un Inventario de todos los huertos urbanos situados en espacios púb
 
 Las Alcaldías deben remitir de manera semestral a la Secretaría del Medio Ambiente un informe de las acciones realizadas en materia de instrucción y educación sobre huertos urbanos.
 
-T Í T U L O T E R C E R O D E L O S H U E R T O S U R B A N O S
+### TÍTULO TERCERO · DE LOS HUERTOS URBANOS
 
-C A P Í T U L O I D e l o s H u e r t o s U r b a n o s P ú b l i c o s
+#### CAPÍTULO I · De los Huertos Urbanos Públicos
 
 ###### Artículo 15.
 
@@ -212,7 +218,7 @@ Las Dependencias, Órganos Autónomos, Poderes de Gobierno y Alcaldías de la Ci
 
 La administración del huerto urbano público es responsabilidad de las dependencias, órganos autónomos, poderes de gobierno y Alcaldías a que corresponda.
 
-C A P Í T U L O I I D e l o s H u e r t o s U r b a n o s P ú b l i c o s a l S e r v i c i o d e P a r t i c u l a r e s
+#### CAPÍTULO II · De los Huertos Urbanos Públicos al Servicio de Particulares
 
 ###### Artículo 19.
 
@@ -252,7 +258,7 @@ III. Por falta de alguna de las partes; y
 
 IV. Por incumplimiento de las metas establecidas en la convocatoria.
 
-C A P Í T U L O I I I D e l o s H u e r t o s U r b a n o s P r i v a d o s
+#### CAPÍTULO III · De los Huertos Urbanos Privados
 
 ###### Artículo 24.
 
@@ -306,7 +312,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los diecisiete días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintinueve días del mes diciembre del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, HAYDEÉ SOLEDAD ARAGÓN MARTÍNEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL ARTÍCULO 1, ASI COMO LAS FRACCIONES XIII Y XIV DEL ARTICULO 4; SE ADICIONA LA FRACCIÓN II BIS AL ARTÍCULO 2 Y; UNA FRACCIÓN XV AL ARTÍCULO 4, TODOS DE LA LEY DE HUERTOS URBANOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 23 DE MARZO DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL ARTÍCULO 1, ASI COMO LAS FRACCIONES XIII Y XIV DEL ARTICULO 4; SE ADICIONA LA FRACCIÓN II BIS AL ARTÍCULO 2 Y; UNA FRACCIÓN XV AL ARTÍCULO 4, TODOS DE LA LEY DE HUERTOS URBANOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 23 DE MARZO DE 2022.**
 
 PRIMERO. - Remítase a la Persona Titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

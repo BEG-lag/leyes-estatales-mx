@@ -135,7 +135,7 @@ Publicado en el Periódico Oficial del Estado No. 15 del 22 de febrero de 2017
 
 ARTÍCULO VIGÉSIMO QUINTO.- Se reforma el primer párrafo y se deroga el segundo del artículo 4 de la Ley que Crea el Premio de Prevención a las Adicciones en el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de conformidad a lo dispuesto por el último párrafo del artículo 202 de la Constitución Política del Estado de Chihuahua.
 

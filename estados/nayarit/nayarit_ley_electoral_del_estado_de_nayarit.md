@@ -4,7 +4,7 @@ slug: nayarit_ley_electoral_del_estado_de_nayarit
 kind: ley
 jurisdiction: Nayarit
 last_reform: '2026-09-28'
-articles: 305
+articles: 307
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/electoral_del_estado_de_nayarit_ley.doc
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
@@ -2389,7 +2389,9 @@ Durante el desahogo de los procedimientos administrativos tendientes, en su caso
 
 *REFORMADO, P.O. 5 DE OCTUBRE DE 2016*
 
-Artículos 107.- Los integrantes del Consejo Local Electoral y los Consejos Municipales Electorales, deberán rendir la protesta de guardar y hacer guardar la Constitución Política de los Estados Unidos Mexicanos, la particular del Estado y las leyes que de ellas emanen, cumplir con las normas contenidas en esta ley y desempeñar leal y patrióticamente la función que se les ha encomendado.
+###### Artículo 107.
+
+Los integrantes del Consejo Local Electoral y los Consejos Municipales Electorales, deberán rendir la protesta de guardar y hacer guardar la Constitución Política de los Estados Unidos Mexicanos, la particular del Estado y las leyes que de ellas emanen, cumplir con las normas contenidas en esta ley y desempeñar leal y patrióticamente la función que se les ha encomendado.
 
 El consejero presidente y los consejeros electorales del Consejo Local Electoral, rendirán la protesta en los términos que establezca la normatividad respectiva.
 
@@ -3911,7 +3913,9 @@ Las sesiones de cómputo municipal, al instalarse, darán inicio con la elaborac
 
 de las Elecciones de Gobernador y Diputados
 
-Artículos 209.- El Consejo Local Electoral celebrará sesión ordinaria a los ocho días posteriores al día de la elección, para realizar el cómputo estatal y las declaratorias de validez de las elecciones de Gobernador, Diputados por el sistema de Mayoría Relativa y por el Principio de Representación Proporcional.
+###### Artículo 209.
+
+El Consejo Local Electoral celebrará sesión ordinaria a los ocho días posteriores al día de la elección, para realizar el cómputo estatal y las declaratorias de validez de las elecciones de Gobernador, Diputados por el sistema de Mayoría Relativa y por el Principio de Representación Proporcional.
 
 Al instalarse la sesión, se iniciará la elaboración de un acta circunstanciada en la que se harán constar los resultados y los incidentes que ocurriesen durante su celebración.
 

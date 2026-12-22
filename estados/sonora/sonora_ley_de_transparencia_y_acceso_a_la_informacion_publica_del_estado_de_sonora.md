@@ -2156,7 +2156,7 @@ A P É N D I C E
 
 LEY 81.- B.O. Edición Especial, de fecha 29 de agosto de 2025.
 
-Í N D I C E
+ÍNDICE
 
 LEY 1
 

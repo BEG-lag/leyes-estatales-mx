@@ -598,7 +598,7 @@ IV. Al proporcionarse o inscribirse el reconocimiento judicial de la prescripci�
 
 V. En los casos no previstos en las fracciones anteriores, cuando los actos de que se trate se eleven a escritura pública o se inscriban en el Registro Público para poder surtir efectos en los términos del derecho común; y si no están sujetos a esta formalidad, al adquirirse el dominio conforme a las leyes.
 
-El pago del impuesto se hará́ de conformidad con lo establecido en el artículo 4 Bis de esta ley y se acompañará una copia del avalúo que corresponda al que se refiere el artículo 26 de esta ley.
+El pago del impuesto se hará de conformidad con lo establecido en el artículo 4 Bis de esta ley y se acompañará una copia del avalúo que corresponda al que se refiere el artículo 26 de esta ley.
 
 *Párrafo adicionado POE 16-12-2024*
 
@@ -760,7 +760,7 @@ Tasa/tarifa UMA.
 
 I. Obras de teatro, zarzuelas, comedia y opera: 8%
 
-II. Variedades y similares, aun cuando se realicen en lugares como restaurantes, bares, cabarets, salones de fiesta o baile y centros nocturnos:
+II. Variedades y similares, aun cuando se realicen en lugares como restaurantes, bares, 30% cabarets, salones de fiesta o baile y centros nocturnos:
 
 III. Circos: 8%
 
@@ -1340,9 +1340,7 @@ a) Divorcios voluntarios
 
 4\. Por acta de desistimiento 11.00
 
-b) Por cada acta de divorcio decretada por las autoridades 5.50 judiciales que se inscriba en el Registro Civil
-
-c) Por el registro de la escritura que contenga el divorcio notarial
+b) Por cada acta de divorcio decretada por las autoridades 5.50 judiciales que se inscriba en el Registro Civil 11.00 c) Por el registro de la escritura que contenga el divorcio notarial
 
 d) Divorcio entre extranjeros en las oficinas del Registro Civil 83.00
 
@@ -1450,9 +1448,13 @@ Residencial, se pagará por m2 de
 
 c) construcción:
 
+0.25
+
 1\. Residencial Zona Urbana.
 
-Tarifa reformada POE 10-12-2025 2. Residencial Zona Hotelera.
+Tarifa reformada POE 10-12-2025 0.35
+
+2\. Residencial Zona Hotelera.
 
 Tarifa reformada POE 10-12-2025 Por revisión, validación y aprobación de
 
@@ -1562,7 +1564,7 @@ I. Por la autorización del régimen de propiedad en condominio por tipo de cons
 
 a) Interés social EXENTO
 
-b) Medio por unidad privativa Concepto reformado POE 10-12-2025
+b) Medio por unidad privativa 8.00 Concepto reformado POE 10-12-2025 11
 
 c) Residencial Zona Urbana por unidad privativa Tarifa reformada
 
@@ -1571,6 +1573,8 @@ Concepto reformado POE 10-12-2025 POE 10-12-2025
 d) Comercial Zona Urbana, por unidad privativa Tarifa reformada
 
 Concepto reformado POE 10-12-2025 POE 10-12-2025
+
+15
 
 e) Residencial en Zona Turística, por unidad privativa Inciso adicionado
 
@@ -1664,6 +1668,8 @@ a) sin certificar 0.50
 
 b) certificada 1.00
 
+5
+
 VIII. Constancia de Verificación Sanitaria
 
 *Fracción adicionada POE 16-12-2024 3.00*
@@ -1744,7 +1750,7 @@ f) Autorización de traslado de restos áridos de un Municipio del 7.0 a 13.7 Es
 
 g) Autorización de traslado de restos áridos de un Municipio del 0.8 a 1.2 Estado a otro Estado de la República
 
-h) Permisos para construir dentro del panteón municipal, a cargo de empleados no municipales, previo pago y entrega de la copia del documento que acredite la propiedad
+h) Permisos para construir dentro del panteón municipal, a cargo de empleados no municipales, previo pago y entrega de 0.75 la copia del documento que acredite la propiedad
 
 i) Titulación o reposición de títulos, así como su regularización 3.0
 
@@ -2168,7 +2174,7 @@ cedula catastral, constancia de nomenclatura, constancia de 4.35
 
 desglose de áreas, constancias de construcción o información catastral por escrito.
 
-o) Por la búsqueda y expedición de copias simples de cédulas catastrales o de cualquier otro documento catastral, por cada hoja
+o) Por la búsqueda y expedición de copias simples de cédulas catastrales o de cualquier otro documento catastral, 1.06 por cada hoja
 
 p) Por autorización para escrituración de lote (Carta de
 
@@ -3462,7 +3468,7 @@ b) En el interior del vehículo 1.00
 
 III. Volantes, Encartes Ofertas por mes 2.60
 
-IV. Por difusión fonética de publicidad en la vía pública por unidad de sonido por día
+IV. Por difusión fonética de publicidad en la vía pública por unidad 2.5 de sonido por día
 
 V. Mantas; en la vía pública por mes 0.5 a 2
 
@@ -3662,7 +3668,7 @@ Las personas físicas o morales que requieran del servicio especial lo solicitar
 
 ###### Artículo 123.
 
-El Ayuntamiento tendrá́ la facultad de realizar el cobro de derechos por la prestación de los siguientes servicios:
+El Ayuntamiento tendrá la facultad de realizar el cobro de derechos por la prestación de los siguientes servicios:
 
 I. De recolección de basura o residuos sólidos;
 
@@ -3684,7 +3690,7 @@ El Ayuntamiento, propondrá a la Legislatura del Estado, a más tardar en el mes
 
 Este derecho deberá ser cubierto en la Tesorería Municipal en forma mensual dentro de los primeros cinco días de cada mes.
 
-Cuando el presente derecho sea cubierto en una sola emisión, cubra todo el año dentro del mes de enero, febrero y marzo de cada año fiscal, se le concederá́ al contribuyente un descuento del 10% del total del importe.
+Cuando el presente derecho sea cubierto en una sola emisión, cubra todo el año dentro del mes de enero, febrero y marzo de cada año fiscal, se le concederá al contribuyente un descuento del 10% del total del importe.
 
 *Párrafo reformado POE 24-12-2021*
 
@@ -3708,7 +3714,7 @@ TIENDA 9% 89.62 89.62
 
 1.02 TIENDAS DE AUTOSERVICIO 79.83 79.83 79.83
 
-MINISÚPER (SIN BEBIDAS
+MINISÚPER (SIN BEBIDAS 1.03
 
 ALCOHÓLICAS) 2.99 2.54 2.28
 
@@ -5002,7 +5008,7 @@ Están exentos de la cuota adicional por metro cuadrado excedente prevista en el
 
 Los contribuyentes que en términos de la Ley para la Prevención y la Gestión Integral de Residuos del Estado de Quintana Roo están obligados a la formulación y ejecución de los Planes de Manejo previstos en el ordenamiento jurídico antes citado; para ser sujetos de la exención prevista en el párrafo anterior, deberán acreditar ante la Tesorería Municipal, la aprobación de dichos planes por la Secretaría de Ecología y Medio Ambiente del Estado de Quintana Roo. Las zonas que se describen en el tabulador que se refiere en el primer párrafo de este artículo, corresponden a las ubicaciones siguientes:
 
-ZONA (A). - Se localiza en la ínsula y comprende de la SM 7 MZA 68 a la 76, SM 8 MZA 60, 62, 63 de la 266 a la 278, SM 9 MZA 32 a la 47, 49, 50 de la 52 a la 59, Zona Continental SMZA 01 MZA 04 del lote 037 al 041 SL-02, MZA 06, SMZA 03 MZA 01. ZONA (B). - Se localiza en la ínsula y comprende de la SMZA 1 MZA 1 a la 30, SMZA 2 MZA 7, 84, 85, 88, 112, 113, 116, 164, 204, 206, 215, 216, Zona Continental SMZA 01 MZA 02, 04 del lote 1 al 36, SMZA 02, MZA 01, 03, 05, 07, 09, 10, 11, 12, 13, 14 y
+ZONA (A). - Se localiza en la ínsula y comprende de la SM 7 MZA 68 a la 76, SM 8 MZA 60, 62, 63 de la 266 a la 278, SM 9 MZA 32 a la 47, 49, 50 de la 52 a la 59, Zona Continental SMZA 01 MZA 04 del lote 037 al 041 SL-02, MZA 06, SMZA 03 MZA 01. ZONA (B). - Se localiza en la ínsula y comprende de la SMZA 1 MZA 1 a la 30, SMZA 2 MZA 7, 84, 85, 88, 112, 113, 116, 164, 204, 206, 215, 216, Zona Continental SMZA 01 MZA 02, 04 del lote 1 al 36, SMZA 02, MZA 01, 03, 05, 07, 09, 10, 11, 12, 13, 14 y 15.
 
 ZONA (C). - Se localiza en la ínsula y comprende de la SMZA 3 MZA 79 a la 84, 86, 87, 102, SMZA 4 MZA 89 de la 90 a la 98, 100, 101, 103 a la 106, 108, 109, 110, 118, 205, SMZA 5 MZA 65, 66, 67, 99, 114, 115, 124, 138, 139, 140 a la 146, 151, 152, 153, 154, 165, 174, 175, 176, 177, 199, 201, 208, 209, 210, 211, 212, 213, 214 SMZA 121, 126 a la 131, 133, 134, 135, 136, 137, 147, 148, 149, 150, 155 a la 164, 166, 169, 170, 171, 172, 173, 179, 180, 181, 184 a la 198, 202, 203, 210, 215, 217, 250 a la 264 y 291 zona Continental Parcela 238, 310 a la 347, 461 a la 493.
 
@@ -5688,9 +5694,9 @@ a) Análisis y revisión del Programa Interno de Protección 15.00
 
 Civil y visita de verificación del lugar.
 
-VI. Prórroga para el cumplimiento de observaciones derivadas de una inspección de protección civil, por día solicitado.
+VI. Prórroga para el cumplimiento de observaciones derivadas 2.00 de una inspección de protección civil, por día solicitado.
 
-VII. Evaluación del programa de seguridad acuática, análisis, revisión del programa y visita de verificación del lugar.
+VII. Evaluación del programa de seguridad acuática, análisis, 15.00 revisión del programa y visita de verificación del lugar.
 
 VIII. Por la autorización de programas de análisis de riesgos
 
@@ -5702,7 +5708,7 @@ para construcciones 50.00
 
 IX. Por la autorización de programas de seguridad acuática 75.00
 
-X. Capacitación y registro en materia de protección civil por hora.
+X. Capacitación y registro en materia de protección civil por 6.00 hora.
 
 XI. Por la revalidación anual del registro 20.00
 
@@ -5752,7 +5758,7 @@ I. Constancias UMA.
 
 a) De uso o no de la ZOFEMAT 11.00
 
-b) De no adeudo por derecho de uso y goce o aprovechamiento de la ZOFEMAT
+b) De no adeudo por derecho de uso y goce o 11.00 aprovechamiento de la ZOFEMAT
 
 c) Por otras constancias 6.00
 
@@ -6030,7 +6036,7 @@ Diputado Presidente: Diputado Secretario:
 
 C. Roberto Erales Jiménez C. Luis Fernando Chávez Zepeda
 
-DECRETO 136 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 08 DE DICIEMBRE DE
+DECRETO 136 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 08 DE DICIEMBRE DE 2023.
 
 **ARTÍCULOS TRANSITORIOS**
 
@@ -6084,7 +6090,7 @@ Diputada Presidenta: Diputado Secretario:
 
 Lic. Luz Gabriela Mora Castillo. C. Ricardo Velazco Rodríguez.
 
-DECRETO 100 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 24 DE FEBRERO DE
+DECRETO 100 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 24 DE FEBRERO DE 2025.
 
 **ARTÍCULOS TRANSITORIOS:**
 
@@ -6112,7 +6118,7 @@ Diputada Presidenta: Diputado Secretario:
 
 Lic. Luz Gabriela Mora Castillo. C. Ricardo Velazco Rodríguez.
 
-DECRETO 173 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 10 DE DICIEMBRE DE
+DECRETO 173 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 10 DE DICIEMBRE DE 2025.
 
 **TRANSITORIOS**
 

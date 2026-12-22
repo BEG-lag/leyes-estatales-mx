@@ -4,7 +4,7 @@ slug: coahuila_ley_que_crea_el_organismo_publico_descentralizado_denominado_inst
 kind: ley
 jurisdiction: Coahuila
 last_reform: '2017-12-19'
-articles: 70
+articles: 71
 source: https://congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa260.docx
 publisher: H. Congreso del Estado de Coahuila de Zaragoza
 captured: '2026-12-19'
@@ -507,7 +507,9 @@ En caso de que el impedimento sea definitivo o por un periodo mayor a tres meses
 
 ##### Sección segunda · Del Cuerpo Técnico del Instituto
 
-Artículo. 43. La dirección de Investigación y Proyectos Estratégica cumplirá con los siguientes objetivos:
+###### Artículo 43.
+
+La dirección de Investigación y Proyectos Estratégica cumplirá con los siguientes objetivos:
 
 I. Crear los mecanismos para la operación del sistema municipal de indicadores para la recopilación, procesamiento, resguardo, intercambio y difusión en su caso, de información con todos los sectores del municipio.
 

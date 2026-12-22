@@ -1800,8 +1800,6 @@ Son objeto de derecho, el uso y aprovechamiento de locales o piso en los mercado
 
 El derecho a que se refiere la presente sección se causará y pagará de conformidad con la tarifa establecida en la Ley de Ingresos del Municipio de Hunucmá, Yucatán.
 
-.
-
 ##### Sección Décima cuarta · De los Derechos por la Prestación de Servicios en Materia de Protección Civil
 
 ###### Artículo 116.
@@ -2176,7 +2174,7 @@ Artículo tercero. - En lo no previsto en esta Ley, se aplicará supletoriamente
 
 Artículo cuarto. - El cobro de los derechos, así como las tasas, cuotas y tarifas aplicables a los servicios que, a la fecha de la publicación de la presente Ley, no hayan sido transferidos formalmente al Ayuntamiento por el Gobierno del Estado, entrarán en vigor hasta la celebración del convenio respectivo.
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 

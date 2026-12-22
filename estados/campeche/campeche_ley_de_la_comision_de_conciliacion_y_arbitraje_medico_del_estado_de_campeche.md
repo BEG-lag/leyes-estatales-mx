@@ -230,7 +230,7 @@ La formulación de quejas, así como los procedimientos que se sigan ante la Com
 
 *Nota: Se reformó el segundo párrafo mediante decreto 60 de la LX Legislatura, publicado en el P.O. No. 4636 de fecha 19 de noviembre de 2010.*
 
-*Nota: Se reformó mediante decreto 80 de la LXII Legislatura, publicado en el P.O. del Estado No.0297 de fecha 13 de octubre de*
+*Nota: Se reformó mediante decreto 80 de la LXII Legislatura, publicado en el P.O. del Estado No.0297 de fecha 13 de octubre de 2016.*
 
 ###### ARTÍCULO 14.
 

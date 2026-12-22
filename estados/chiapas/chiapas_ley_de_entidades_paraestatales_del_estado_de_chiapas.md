@@ -554,7 +554,7 @@ Pablo Salazar Mendiguchìa, Gobernador del Estado.- Roger Grajales González, Se
 
 *REFORMADO P.O. NUM. 195 DE FECHA 31 DE OCTUBRE DE 2009*
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo Primero.- El Presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

@@ -350,7 +350,7 @@ Cuando la violación reclamada verse exclusivamente sobre puntos de derecho, no 
 
 ###### Artículo 27.
 
-Cuando se omita alguno de los requisitos previstos en las fracciones IV y V del artículo anterior, el Tribunal, o en su caso, la Secretaría Ejecutiva del Instituto, deberá́ prevenir al promovente para que, en un plazo no mayor a veinticuatro horas, según se señale en el acuerdo respectivo, dé cumplimiento a esos requisitos, con el apercibimiento, en caso de no cumplimentar la prevención, de desechar de plano el medio de impugnación interpuesto.
+Cuando se omita alguno de los requisitos previstos en las fracciones IV y V del artículo anterior, el Tribunal, o en su caso, la Secretaría Ejecutiva del Instituto, deberá prevenir al promovente para que, en un plazo no mayor a veinticuatro horas, según se señale en el acuerdo respectivo, dé cumplimiento a esos requisitos, con el apercibimiento, en caso de no cumplimentar la prevención, de desechar de plano el medio de impugnación interpuesto.
 
 *Párrafo reformado POE 21-09-2017*
 
@@ -466,7 +466,7 @@ Cuando se incumpla con cualquiera de los requisitos previstos en las fracciones 
 
 ###### Artículo 35.
 
-Inmediatamente al vencimiento del plazo de fijación a que se refiere la fracción III del artículo 33 de este ordenamiento, la autoridad o el órgano partidista señalado como responsable del acto o resolución impugnada que reciba un medio de impugnación, deberá́ remitir a la Secretaría Ejecutiva del Instituto o Secretaría General del Tribunal, según corresponda, lo siguiente:
+Inmediatamente al vencimiento del plazo de fijación a que se refiere la fracción III del artículo 33 de este ordenamiento, la autoridad o el órgano partidista señalado como responsable del acto o resolución impugnada que reciba un medio de impugnación, deberá remitir a la Secretaría Ejecutiva del Instituto o Secretaría General del Tribunal, según corresponda, lo siguiente:
 
 *Párrafo reformado POE 30-10-2003, 18-09-2009, 21-09-2017*
 
@@ -812,7 +812,7 @@ El órgano electoral desconcentrado que reciba un recurso de revisión, proceder
 
 ###### Artículo 71.
 
-Si él órgano electoral desconcentrado incumple con alguna de las obligaciones previstas en los artículos señalados en el numeral que antecede, la Secretaría Ejecutiva los requerirá́ de inmediato para que sin dilación alguna remita las constancias y documentos que haya omitido enviar o que en su caso, se consideran fundamentales para la resolución del recurso.
+Si él órgano electoral desconcentrado incumple con alguna de las obligaciones previstas en los artículos señalados en el numeral que antecede, la Secretaría Ejecutiva los requerirá de inmediato para que sin dilación alguna remita las constancias y documentos que haya omitido enviar o que en su caso, se consideran fundamentales para la resolución del recurso.
 
 *Párrafo reformado POE 30-10-2003, 18-09-2009, 21-09-2017*
 
@@ -826,7 +826,7 @@ Una vez que la Secretaría Ejecutiva del Instituto haya integrado el expediente 
 
 ###### Artículo 73.
 
-La Secretaría Ejecutiva del Instituto, por conducto del Consejero Presidente, remitirá́ el proyecto al Consejo General para que lo resuelva dentro de los tres días siguientes a la recepción del proyecto de resolución, pudiendo aprobarse por unanimidad o mayoría de votos de los miembros presentes en el pleno de ese Órgano.
+La Secretaría Ejecutiva del Instituto, por conducto del Consejero Presidente, remitirá el proyecto al Consejo General para que lo resuelva dentro de los tres días siguientes a la recepción del proyecto de resolución, pudiendo aprobarse por unanimidad o mayoría de votos de los miembros presentes en el pleno de ese Órgano.
 
 *Artículo reformado POE 30-10-2003, 21-09-2017*
 
@@ -1142,7 +1142,7 @@ Salón de Sesiones del Honorable Poder Legislativo, en la ciudad de Chetumal, ca
 
 Diputada Presidenta: Diputado Secretario: (En Funciones) Gabriela M. Rodríguez Gálvez. Elizama Be Cituk. DECRETO 076 DE LA X LEGISLATURA DEL ESTADO PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 30 DE OCTUBRE DE 2003.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
@@ -1156,7 +1156,7 @@ Sergio Lopez Villanueva. Pablo De J. Rivero Arceo.
 
 DECRETO 094 DE LA XII LEGISLATURA DEL ESTADO PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 03 DE MARZO DE 2009.
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -1182,7 +1182,7 @@ Lic. María Hadad Castillo. C. Marisol Avila Lagos.
 
 DECRETO 165 DE LA XII LEGISLATURA DEL ESTADO PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 18 DE SEPTIEMBRE DE 2009.
 
-ARTÍCULO TRANSITORIO:
+**ARTÍCULO TRANSITORIO:**
 
 ÚNICO.- El presente Decreto entrará en vigor el mismo día de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -1194,7 +1194,7 @@ Lic. Carlos Mario Villanueva Tenorio. Lic. María Hadad Castillo.
 
 DECRETO 222 DE LA XII LEGISLATURA DEL ESTADO PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 15 DE MARZO DE 2010.
 
-ARTÍCULO TRANSITORIO:
+**ARTÍCULO TRANSITORIO:**
 
 ÚNICO.- Publíquese el presente Decreto en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -1218,7 +1218,7 @@ Profr. Manuel Jesús Tzab Cas Lic. Alondra Maribell Herrera Pavón.
 
 DECRETO 345 DE LA XIV LEGISLATURA DEL ESTADO PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 11 DE NOVIEMBRE DE 2015.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 

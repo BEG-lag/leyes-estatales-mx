@@ -420,6 +420,10 @@ A) Derechos:
 
 *Fracción reformada el 18/may/2018 y el 13/ago/2021.*
 
+*Fracción reformada el 18/may/2018.*
+
+*Fracción reformada el 18/may/2018.*
+
 *Fracción adicionada el 18/may/2018.*
 
 *Articulo adicionado el 18/may/2018.*
@@ -832,6 +836,10 @@ II. Se declare improcedente;
 
 III. Se sobresea, o
 
+*Fracción reformada el 18/may/2018.*
+
+*Fracción reformada el 18/may/2018.*
+
 *Párrafo adicionado el 18/may/2018.*
 
 *Artículo reformado el 21/oct/2022.*
@@ -846,7 +854,7 @@ Al procedimiento establecido en el presente Capítulo se aplicarán supletoriame
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, que expide la LEY DE VIALIDAD PARA EL ESTADO LIBRE Y SOBERANO DE PUEBLA; publicado en el Periódico Oficial del Estado, el lunes 31 de diciembre de 2012, Número 13, Décima Séptima Sección, Tomo CDLII).
+**(Del DECRETO del Honorable Congreso del Estado, que expide la LEY DE VIALIDAD PARA EL ESTADO LIBRE Y SOBERANO DE PUEBLA; publicado en el Periódico Oficial del Estado, el lunes 31 de diciembre de 2012, Número 13, Décima Séptima Sección, Tomo CDLII).**
 
 PRIMERO.- La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -860,7 +868,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Heroica Puebla de Zaragoza, a los doce días del mes de diciembre de dos mil doce.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. FERNANDO LUIS MANZANILLA PRIETO.- Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 27 de la Ley de Vialidad para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el lunes 30 de diciembre de 2013, Número 12, Décima Octava Sección, Tomo CDLXIV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 27 de la Ley de Vialidad para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el lunes 30 de diciembre de 2013, Número 12, Décima Octava Sección, Tomo CDLXIV).**
 
 PRIMERO.- El Presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Puebla.
 
@@ -884,7 +892,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los diez días del mes de julio de dos mil catorce.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. LUIS MALDONADO VENEGAS.- Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona el artículo 29 Bis a la Ley de Vialidad para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el jueves 31 de diciembre de 2015, Número 22, Vigésima Octava Sección, Tomo CDLXXXVIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona el artículo 29 Bis a la Ley de Vialidad para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el jueves 31 de diciembre de 2015, Número 22, Vigésima Octava Sección, Tomo CDLXXXVIII).**
 
 PRIMERO. El presente Decreto, entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -940,7 +948,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintiséis días del mes de abril de dos mil veintiuno. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. La Secretaria de Gobernación. CIUDADANA ANA LUCÍA HILL MAYORAL. Rúbrica. La Secretaria de Movilidad y Transporte. CIUDADANA ELSA MARÍA BRACAMONTES GONZÁLEZ. Rúbrica. El Encargado de Despacho de la Secretaría de Seguridad Pública. CIUDADANO ROGELIO LÓPEZ MAYA. Rúbrica. La Secretaria del Medio Ambiente, Desarrollo Sustentable y Ordenamiento Territorial. CIUDADANA BEATRIZ MANRIQUE GUEVARA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona el artículo 51 Bis a la Ley de Vialidad para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 7 de julio de 2021, Número 5, Cuarta Sección, Tomo DLV. PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado, y entrará en vigor al día hábil siguiente de su publicación.
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona el artículo 51 Bis a la Ley de Vialidad para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 7 de julio de 2021, Número 5, Cuarta Sección, Tomo DLV. PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado, y entrará en vigor al día hábil siguiente de su publicación.**
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 

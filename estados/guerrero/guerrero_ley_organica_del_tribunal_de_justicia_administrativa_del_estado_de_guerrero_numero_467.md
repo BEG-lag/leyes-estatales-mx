@@ -710,7 +710,9 @@ I. Tener doce años o más de servicio efectivo como Magistrado, con un haber de
 
 II. Tener quince años o más de servicio efectivo como Magistrado, con un haber del 75%; y
 
-III. Tener veinte años o más de servicio efectivo como Magistrado, con un haber del El porcentaje del haber se calculará tomando como base el salario integrado que perciba al momento de su retiro, el cual se actualizará de acuerdo con los aumentos otorgados a los Magistrados en ejercicio.
+III. Tener veinte años o más de servicio efectivo como Magistrado, con un haber del 100%.
+
+El porcentaje del haber se calculará tomando como base el salario integrado que perciba al momento de su retiro, el cual se actualizará de acuerdo con los aumentos otorgados a los Magistrados en ejercicio.
 
 Noveno. El Estatuto del Servicio de Carrera Jurisdiccional se aprobará por el Pleno de la Sala Superior en noventa días contados a partir de que entre en vigor el Reglamento Interior del Tribunal de Justicia Administrativa del Estado de Guerrero.
 

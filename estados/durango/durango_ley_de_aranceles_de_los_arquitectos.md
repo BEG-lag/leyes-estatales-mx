@@ -1270,8 +1270,6 @@ El Secretario General de Gobierno.- Lic. Salvador Mendívil Hernández.- Rúbric
 
 DECRETO 236. 57 LEGISLATURA. PERIÓDICO OFICIAL 48, 49, 50. FECHA 1988/12/15; 1988/12/18; 1988/12/22
 
-\-----------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 65, LXVII LEGISLATURA, PERIODICO OFICIAL No. 19 DE FECHA 5 DE MARZO DE 2017.
 
 ARTÍCULO ÚNICO: Se reforma el artículo 23 en sus párrafos séptimo octavo y noveno así como en sus tres tablas de la Ley de Aranceles de los Arquitectos, para quedar como sigue:

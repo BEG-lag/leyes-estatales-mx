@@ -329,7 +329,7 @@ Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la
 
 Residencia del Poder Ejecutivo Estatal, a los veintitrés días del mes de enero del año dos mil diecisiete.
 
-A t e n t a m e n t e
+Atentamente
 
 Miguel Ángel Yunes Linares Gobernador del Estado Rúbrica.
 

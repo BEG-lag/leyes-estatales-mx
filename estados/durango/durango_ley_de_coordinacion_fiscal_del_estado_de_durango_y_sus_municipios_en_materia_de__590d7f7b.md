@@ -390,6 +390,4 @@ DIP. GABRIELA VÁZQUEZ CHACÓN PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ SECRETA
 
 DECRETO 295, LXX LEGISLATURA, PERIODICO OFICIAL No. 100 DE FECHA 14 DE DICIEMBRE DE 2025.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 *FE DE ERRATAS AL DECRETO 295, LXX LEGISLATURA, PERIODICO OFICIAL No. 19 EXT. DE FECHA 26 DE DICIEMBRE DE 2025.*

@@ -1379,7 +1379,7 @@ Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la
 
 Residencia del Poder Ejecutivo Estatal, a los cinco días del mes de abril del año dos mil trece.
 
-A t e n t a m e n t e Sufragio efectivo. No reelección
+Atentamente Sufragio efectivo. No reelección
 
 Dr. Javier Duarte de Ochoa Gobernador del Estado Rúbrica.
 

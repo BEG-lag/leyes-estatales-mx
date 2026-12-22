@@ -606,8 +606,6 @@ III.- Las licencias para instalación de anuncios de toda índole, conforme a la
 
 IV.- Los permisos y autorizaciones de tipo provisional señalados en los reglamentos municipales del Municipio de Teabo, Yucatán
 
-.
-
 ###### Artículo 62.
 
 Son sujetos de los derechos a que se refiere la presente Sección, las personas físicas o morales que soliciten y obtengan las licencias, permisos o autorizaciones a que se refiere el Artículo anterior, o que realicen por cuenta propia o ajena las mismas actividades referidas y que dan motivo al pago de derechos.

@@ -2208,7 +2208,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 49 de la Ley del Agua para el Estado de Puebla, publicado en el Periódico Oficial del Estado el día lunes 04 de agosto de 2014, Número 2, Cuarta sección, Tomo CDLXXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 49 de la Ley del Agua para el Estado de Puebla, publicado en el Periódico Oficial del Estado el día lunes 04 de agosto de 2014, Número 2, Cuarta sección, Tomo CDLXXII).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2236,7 +2236,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones X y XI del artículo 5, la fracción I del artículo 99, y se adiciona la fracción XII del artículo 5 de la Ley del Agua para el Estado de Puebla; publicado en el Periódico Oficial del Estado de Puebla, el día jueves l2 de marzo de 2020, Número 9, Novena Sección, Tomo DXXXIX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones X y XI del artículo 5, la fracción I del artículo 99, y se adiciona la fracción XII del artículo 5 de la Ley del Agua para el Estado de Puebla; publicado en el Periódico Oficial del Estado de Puebla, el día jueves l2 de marzo de 2020, Número 9, Novena Sección, Tomo DXXXIX).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2246,7 +2246,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones I, II, III, IV, V, VI y el último párrafo del artículo 17 de la Ley del Agua para el Estado de Puebla; publicado en el Periódico Oficial del Estado de Puebla, el día jueves 28 de enero de 2021, Número 19, Tercera Sección, Tomo TOMO DXLIX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones I, II, III, IV, V, VI y el último párrafo del artículo 17 de la Ley del Agua para el Estado de Puebla; publicado en el Periódico Oficial del Estado de Puebla, el día jueves 28 de enero de 2021, Número 19, Tercera Sección, Tomo TOMO DXLIX).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2258,7 +2258,7 @@ Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III 
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones III, V y VII del artículo 6 de la Ley del Agua para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 23 de diciembre de 2022, Número 17, Trigésima Quinta Sección, Tomo DLXXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones III, V y VII del artículo 6 de la Ley del Agua para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 23 de diciembre de 2022, Número 17, Trigésima Quinta Sección, Tomo DLXXII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2270,7 +2270,7 @@ Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción II del artículo 145 de la Ley del Agua para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 26 de diciembre de 2022, Número 18, Trigésima Primera, Tomo DLXXII). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción II del artículo 145 de la Ley del Agua para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 26 de diciembre de 2022, Número 18, Trigésima Primera, Tomo DLXXII). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 

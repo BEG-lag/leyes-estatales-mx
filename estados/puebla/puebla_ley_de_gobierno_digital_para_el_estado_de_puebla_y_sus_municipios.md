@@ -650,9 +650,7 @@ V. Elaborar su Programa Anual de Desarrollo Tecnológico.
 
 ## TRANSITORIOS
 
-(del Decreto del Honorable Congreso del Estado, por el que expide la
-
-publicado en el Periódico Oficial del Estado el miércoles 11 de febrero de 2015, Número 7, Segunda Sección, Tomo CDLXXVIII).
+(del Decreto del Honorable Congreso del Estado, por el que expide la Ley de Gobierno Digital para el Estado de Puebla y sus Municipios, publicado en el Periódico Oficial del Estado el miércoles 11 de febrero de 2015, Número 7, Segunda Sección, Tomo CDLXXVIII).
 
 ARTÍCULO PRIMERO. La presente Ley entrará en vigor a los sesenta días hábiles posteriores a la fecha de su publicación en el Periódico Oficial del Estado de Puebla.
 
@@ -684,7 +682,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que deroga la fracción V del artículo 44 de la Ley de Gobierno Digital para el Estado de Puebla y sus Municipios; publicado en el Periódico Oficial del Estado, el martes 4 de noviembre de 2025, Número 2, Quinta Sección, Tomo DCVII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que deroga la fracción V del artículo 44 de la Ley de Gobierno Digital para el Estado de Puebla y sus Municipios; publicado en el Periódico Oficial del Estado, el martes 4 de noviembre de 2025, Número 2, Quinta Sección, Tomo DCVII).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor el día siguiente de su publicación.
 

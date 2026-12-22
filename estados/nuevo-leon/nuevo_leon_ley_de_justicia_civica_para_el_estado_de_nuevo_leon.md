@@ -16,9 +16,7 @@ audit_date: '2026-12-19'
 
 ### TÍTULO PRIMERO · DISPOSICIONES GENERALES Y DERECHOS DE LAS PARTES
 
-CAPÍTULO PRIMERO
-
-DISPOSICIONES GENERALES
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 ###### Artículo 1.
 
@@ -114,7 +112,7 @@ XXIV. Policía. Agente de las instituciones policiales a que se refiere la Ley d
 
 XXV. Policía Orientada a la Solución de Problemas. La actuación proactiva de la policía enfocada en identificar, solucionar, prevenir y reducir los problemas de delito y de la convivencia cotidiana;
 
-XXVI. Prevención Social de la Violencia y la Delincuencia. Conjunto de políticas públicas, programas y acciones orientadas a reducir factores de riesgo que favorezcan la generación de violencia y delincuencia, así́ como a combatir las distintas causas y factores que la generan;
+XXVI. Prevención Social de la Violencia y la Delincuencia. Conjunto de políticas públicas, programas y acciones orientadas a reducir factores de riesgo que favorezcan la generación de violencia y delincuencia, así como a combatir las distintas causas y factores que la generan;
 
 XXVII. Portafolio de Soluciones. Programas y actividades de instituciones basados en evidencia para la prevención social del delito con atención especializada, multidisciplinaria y de seguimiento a los infractores y reincidentes con perfil de riesgo en la Justicia Cívica, cuyo objetivo es abordar y proponer soluciones a las causas subyacentes del conflicto detonadoras de la violencia comunitaria;
 
@@ -240,9 +238,7 @@ IX. Las demás que señalen las disposiciones jurídicas aplicables.
 
 ### TÍTULO SEGUNDO · DE LA ORGANIZACIÓN Y FUNCIONAMIENTO DE JUSTICIA CÍVICA
 
-CAPÍTULO PRIMERO
-
-DE LAS REGLAS GENERALES DE JUSTICIA CÍVICA
+#### CAPÍTULO PRIMERO · DE LAS REGLAS GENERALES DE JUSTICIA CÍVICA
 
 ###### Artículo 9.
 
@@ -258,9 +254,7 @@ La justicia itinerante estará a cargo de los municipios en coordinación con la
 
 El Consejo de Justicia Cívica en coordinación con los Sistemas Municipales de Justicia Cívica establecerá la agenda, preparación y desarrollo de las jornadas de justicia itinerante. Durante las jornadas de justicia itinerante, podrán atenderse conflictos individuales, colectivos o comunales con asistencia judicial o haciendo uso de mecanismos alternativos de solución de conflictos o a través de medios tecnológicos.
 
-CAPÍTULO SEGUNDO
-
-DE LA OPERACIÓN DE LOS JUZGADOS CÍVICOS
+#### CAPÍTULO SEGUNDO · DE LA OPERACIÓN DE LOS JUZGADOS CÍVICOS
 
 ###### Artículo 11.
 
@@ -318,9 +312,7 @@ VIII. Policías de custodia que se estimen necesarios conforme a la capacidad de
 
 IX. El personal auxiliar que sea necesario para el buen funcionamiento de los juzgados cívicos.
 
-CAPÍTULO TERCERO
-
-DE LOS OPERADORES DE JUSTICIA CÍVICA
+#### CAPÍTULO TERCERO · DE LOS OPERADORES DE JUSTICIA CÍVICA
 
 ###### Artículo 14.
 
@@ -530,9 +522,7 @@ Para el caso en el que no se designe al representante social, el policía que ha
 
 AUDIENCIAS Y MEDIOS DE IMPUGNACIÓN
 
-CAPÍTULO PRIMERO
-
-DEL PROCEDIMIENTO DE JUSTICIA CÍVICA
+#### CAPÍTULO PRIMERO · DEL PROCEDIMIENTO DE JUSTICIA CÍVICA
 
 ###### Artículo 26.
 
@@ -670,9 +660,7 @@ En los casos en que el Juez Cívico advierta que los hechos de su conocimiento s
 
 Cualquier autoridad del Estado y de sus municipios, incluido el Ministerio Público que tengan conocimiento de hechos que pudieran constituir infracciones o faltas administrativas que no sean constitutivos de delito deberá dar vista de inmediato al Juez Cívico competente para que inicie el procedimiento de ley.
 
-CAPÍTULO SEGUNDO
-
-DEL PROCEDIMIENTO DE AUDIENCIAS
+#### CAPÍTULO SEGUNDO · DEL PROCEDIMIENTO DE AUDIENCIAS
 
 ###### Artículo 36.
 
@@ -816,7 +804,7 @@ Cuando por motivo de una detención por faltas administrativas, se advierta que 
 
 Del informe policial homologado por faltas administrativas.
 
-El informe policial homologado deberá ser llenado por el policía responsable que tuvo de conocimiento de la probable falta administrativa y quien realizó las actuaciones correspondientes al caso concreto, así como la puesta a disposición ante el Juez Cívico.
+El informe policial homologado deberá ser llenado por el policía responsable que tuvo de conocimiento de la probable falta administrativa y quien realizó las actuaciones correspondientes al caso concreto, así como la puesta a disposición ante el Juez Cívico.
 
 El registro inmediato sobre la detención que realiza la autoridad por faltas administrativas deberá contener, al menos, el área que lo remite, datos generales de registro, el lugar de la comisión de la probable infracción administrativa, narración de los hechos y en su caso motivo del arresto, entrevistas realizadas y la información detallada sobre la detención y su presentación ante el Juez Cívico para que se le practique el dictamen médico de rigor y demás procedimientos aplicables a la Justicia Cívica.
 
@@ -924,7 +912,7 @@ II. Multa. La cantidad en dinero que el infractor debe, en los términos del art
 
 III. Arresto. Hasta por 36 horas y por ningún motivo procederá el arresto a menores de edad o adolescentes; y
 
-IV. Trabajo comunitario o en favor de la comunidad. El número de horas que deberá servir el infractor a la comunidad en los programas preestablecidos al respecto. El cumplimiento de una sanción de trabajo en favor de la comunidad, conmutará el arresto. En caso de incumplimiento del número de horas establecido para el trabajo en favor de la comunidad, se cumplirán las 36 horas de arresto correspondiente.
+IV. Trabajo comunitario o en favor de la comunidad. El número de horas que deberá servir el infractor a la comunidad en los programas preestablecidos al respecto. El cumplimiento de una sanción de trabajo en favor de la comunidad, conmutará el arresto. En caso de incumplimiento del número de horas establecido para el trabajo en favor de la comunidad, se cumplirán las 36 horas de arresto correspondiente.
 
 ###### Artículo 55.
 
@@ -934,9 +922,9 @@ Para la determinación y priorización de las sanciones, el Juez Cívico deberá
 
 I. La gravedad de la infracción o falta administrativa;
 
-II. Si se causó́ daño a algún servicio o edificio público;
+II. Si se causó daño a algún servicio o edificio público;
 
-III. Si hubo oposición o amenazas en contra de la autoridad municipal que ejecutó la detención;
+III. Si hubo oposición o amenazas en contra de la autoridad municipal que ejecutó la detención;
 
 IV. Si se puso en peligro la integridad de alguna persona o los bienes de terceros;
 

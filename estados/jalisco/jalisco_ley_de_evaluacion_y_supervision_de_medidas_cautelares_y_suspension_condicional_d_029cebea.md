@@ -682,7 +682,7 @@ Secretario General de Gobierno
 
 (Rúbrica)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27305/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27305/LXII/19**
 
 PRIMERO. Esta reforma entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

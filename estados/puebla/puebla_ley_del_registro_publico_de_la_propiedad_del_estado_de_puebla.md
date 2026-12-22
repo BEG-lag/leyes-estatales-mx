@@ -1202,7 +1202,9 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Heroica Puebla de Zaragoza, a los veintiocho días del mes de julio de dos mil once.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. FERNANDO LUIS MANZANILLA PRIETO.- Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley del Registro Público de la Propiedad del Estado de Puebla, publicado en el Periódico Oficial del Estado, el día jueves 13 de noviembre de 2014, Número 9, Quinta Sección, Tomo CDLXXV).
+## TRANSITORIOS
+
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley del Registro Público de la Propiedad del Estado de Puebla, publicado en el Periódico Oficial del Estado, el día jueves 13 de noviembre de 2014, Número 9, Quinta Sección, Tomo CDLXXV).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1212,7 +1214,7 @@ TERCERO.- Las disposiciones reglamentarias que deriven de las presentes reformas
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los trece días del mes de noviembre de dos mil catorce.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. LUIS MALDONADO VENEGAS.- Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que deroga diversas disposiciones de la Ley del Registro Público de la Propiedad del Estado de Puebla y de la Ley de Catastro del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 28 de julio de 2015, Número 20, Tercera Sección, Tomo CDLXXXIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que deroga diversas disposiciones de la Ley del Registro Público de la Propiedad del Estado de Puebla y de la Ley de Catastro del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 28 de julio de 2015, Número 20, Tercera Sección, Tomo CDLXXXIII).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.
 
@@ -1224,7 +1226,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintitrés días del mes de julio de dos mil quince. El Gobernador Constitucional del Estado. C. RAFAEL MORENO VALLE ROSAS. Rúbrica. El Encargado de Despacho de la Secretaría General de Gobierno. C. JORGE BENITO CRUZ BERMÚDEZ. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley del Registro Público de la Propiedad del Estado de Puebla, en materia de Gobierno Digital e Incorporación del Uso y Aprovechamiento Estratégico de las Tecnologías de la Información; publicado en el Periódico Oficial del Estado, el lunes 19 de octubre de 2015, Número 13, Quinta Sección, Tomo CDLXXXVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley del Registro Público de la Propiedad del Estado de Puebla, en materia de Gobierno Digital e Incorporación del Uso y Aprovechamiento Estratégico de las Tecnologías de la Información; publicado en el Periódico Oficial del Estado, el lunes 19 de octubre de 2015, Número 13, Quinta Sección, Tomo CDLXXXVI).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1232,7 +1234,7 @@ SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo en la Cuatro Veces Heroica Puebla de Zaragoza, a los tres días del mes de julio de dos mil quince. Diputada Presidenta. PATRICIA LEAL ISLAS. Rúbrica. Diputado Vicepresidente. CARLOS IGNACIO MIER BAÑUELOS. Rúbrica. Diputado Secretario. MANUEL POZOS CRUZ. Rúbrica. Diputada Secretaría. MARÍA SARA CAMELIA CHILACA MARTÍNEZ. Rúbrica. Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los seis días del mes de julio de dos mil quince. El Gobernador Constitucional del Estado. C. RAFAEL MORENO VALLE ROSAS. Rúbrica. El Encargado de Despacho de la Secretaría General de Gobierno. C. JORGE BENITO CRUZ BERMÚDEZ. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma diversas disposiciones de la Ley del Registro Público de la Propiedad del Estado de Puebla y de la Ley de Catastro del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 2 de febrero de 2016, Número 1, Tercera Sección, Tomo CDXC).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma diversas disposiciones de la Ley del Registro Público de la Propiedad del Estado de Puebla y de la Ley de Catastro del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 2 de febrero de 2016, Número 1, Tercera Sección, Tomo CDXC).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1242,7 +1244,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintiocho días del mes de enero de dos mil dieciséis. El Gobernador Constitucional del Estado. C. RAFAEL MORENO VALLE ROSAS. Rúbrica. El Secretario General de Gobierno. C. DIÓDORO HUMBERTO CARRASCO ALTAMIRANO. Rúbrica. El Secretario de Finanzas y Administración. C. GUILLERMO EDMUNDO BERNAL MIRANDA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga diversas disposiciones de la Ley Orgánica de la Administración Pública del Estado de Puebla; de la Ley de Catastro del Estado de Puebla y de la Ley del Registro Público de la Propiedad del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 1 de agosto de 2016, Número 1, Cuarta Sección, Tomo CDXCVI.) PRIMERO. El presente Decreto entrará en vigor a los quince días del mes de febrero del año dos mil diecisiete.
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga diversas disposiciones de la Ley Orgánica de la Administración Pública del Estado de Puebla; de la Ley de Catastro del Estado de Puebla y de la Ley del Registro Público de la Propiedad del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 1 de agosto de 2016, Número 1, Cuarta Sección, Tomo CDXCVI.) PRIMERO. El presente Decreto entrará en vigor a los quince días del mes de febrero del año dos mil diecisiete.**
 
 SEGUNDO. Para el cumplimiento de este Decreto, el Ejecutivo Estatal, a través de las instancias competentes, podrá reorganizar la estructura de las Dependencias, así como crear, fusionar, escindir o disolver las unidades administrativas necesarias, realizando las adecuaciones presupuestales de conformidad con lo estipulado en la Ley de Egresos del Estado de Puebla para el ejercicio fiscal que corresponda.
 
@@ -1264,7 +1266,7 @@ OCTAVO. Se derogan todas aquellas disposiciones que contravengan lo dispuesto po
 
 EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintinueve días del mes de julio de dos mil dieciséis. Diputado Presidente. CARLOS MARTÍNEZ AMADOR. Rúbrica. Diputada Vicepresidenta. MARÍA SARA CAMELIA CHILACA MARTÍNEZ. Rúbrica. Diputado Secretario. FRANCISCO JAVIER JIMÉNEZ HUERTA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo Primero Transitorio de su similar por el que reformó y derogó diversas disposiciones de la Ley Orgánica de la Administración Pública del Estado de Puebla, de la Ley de Catastro del Estado de Puebla y de la Ley del Registro Público de la Propiedad del Estado de Puebla, publicado en el Periódico Oficial del Estado Número 1 Cuarta Sección, de fecha 1 de agosto de 2016, Tomo CDXCVI; publicado en el Periódico Oficial del Estado, el 22 de noviembre de 2016, Número 13, Quinta Sección, Tomo CDXCIX.)
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo Primero Transitorio de su similar por el que reformó y derogó diversas disposiciones de la Ley Orgánica de la Administración Pública del Estado de Puebla, de la Ley de Catastro del Estado de Puebla y de la Ley del Registro Público de la Propiedad del Estado de Puebla, publicado en el Periódico Oficial del Estado Número 1 Cuarta Sección, de fecha 1 de agosto de 2016, Tomo CDXCVI; publicado en el Periódico Oficial del Estado, el 22 de noviembre de 2016, Número 13, Quinta Sección, Tomo CDXCIX.)**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1274,7 +1276,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los dieciséis días del mes de noviembre de dos mil dieciséis. El Gobernador Constitucional del Estado. C. RAFAEL MORENO VALLE ROSAS. Rúbrica. El Secretario General de Gobierno. C. DIÓDORO HUMBERTO CARRASCO ALTAMIRANO. Rúbrica. El Secretario de Finanzas y Administración. C. GUILLERMO EDMUNDO BERNAL MIRANDA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga diversas disposiciones de la Ley Orgánica de la Administración Pública del Estado de Puebla; de la Ley de Catastro del Estado de Puebla, y de la Ley del Registro Público de la Propiedad del Estado; publicado en el Periódico Oficial del Estado; el 22 de febrero de 2017, Segunda Sección, Número 15, Tomo DII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga diversas disposiciones de la Ley Orgánica de la Administración Pública del Estado de Puebla; de la Ley de Catastro del Estado de Puebla, y de la Ley del Registro Público de la Propiedad del Estado; publicado en el Periódico Oficial del Estado; el 22 de febrero de 2017, Segunda Sección, Número 15, Tomo DII).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor el día de su publicación.
 

@@ -328,7 +328,7 @@ SÉPTIMO. La Secretaría de Seguridad Ciudadana deberá establecer y poner en op
 
 OCTAVO. El Gobierno del Estado de Quintana Roo, a través de sus dependencias y organismos auxiliares, y los Ayuntamientos deberán proveer lo necesario para el correcto y eficaz cumplimiento de lo previsto en el presente Decreto.
 
-NOVENO. Las erogaciones que, en su caso, se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo al presupuesto aprobado de los sujetos obligados por este instrumento, lo cual se llevará a cabo de manera progresiva, conforme a la disponibilidad presupuestal, con el objeto de cumplir con las obligaciones que tendrán a su cargo las autoridades competentes, por lo que no incrementarán su presupuesto y no se autorizarán recursos adicionales para el presente ejercicio fiscal.
+NOVENO. Las erogaciones que, en su caso, se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo al presupuesto aprobado de los sujetos obligados por este instrumento, lo cual se llevará a cabo de manera progresiva, conforme a la disponibilidad presupuestal, con el objeto de cumplir con las obligaciones que tendrán a su cargo las autoridades competentes, por lo que no incrementarán su presupuesto y no se autorizarán recursos adicionales para el presente ejercicio fiscal.
 
 Salón de Sesiones del Honorable Poder Legislativo, en la ciudad de Chetumal, capital del Estado de Quintana Roo, a los diez días del mes de diciembre del año dos mil veinticinco.
 

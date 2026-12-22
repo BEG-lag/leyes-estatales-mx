@@ -459,7 +459,7 @@ A P E N D I C E
 
 LEY 174, B. O. No. 50, sección VI, de fecha 21 de diciembre de 2020.
 
-Í N D I C E
+ÍNDICE
 
 LEY QUE CREA EL CENTRO DE VALOR AGREGADO DEL ESTADO DE SONORA 10
 

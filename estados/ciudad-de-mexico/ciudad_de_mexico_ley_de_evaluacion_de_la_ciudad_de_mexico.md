@@ -14,6 +14,8 @@ audit_date: '2026-12-19'
 
 # Ley de Evaluación de la Ciudad de México
 
+### TÍTULO PRIMERO · DISPOSICIONES PRELIMINARES
+
 ###### Artículo 1.
 
 La presente Ley es reglamentaria del artículo 47, de la Constitución Política de la Ciudad de México en materia de evaluación. Sus disposiciones son de orden público, interés social y de observancia general en la Ciudad de México y tienen por objeto establecer:
@@ -116,11 +118,9 @@ IV. Contribuir a mejorar la calidad técnica y la consistencia de los programas,
 
 V. Retroalimentar los procesos de planeación de la Ciudad y el fortalecimiento del Sistema de Planeación, conforme a la legislación en la materia.
 
-T Í T U L O S E G U N D O D E L C O N S E J O D E E V A L U A C I Ó N
+### TÍTULO SEGUNDO · DEL CONSEJO DE EVALUACIÓN
 
-C A P Í T U L O I
-
-D e l a o r g a n i z a c i ó n , d e s i g n a c i ó n y a t r i b u c i o n e s d e l C o n s e j o d e E v a l u a c i ó n
+#### CAPÍTULO I · De la organización, designación y atribuciones del Consejo de Evaluación
 
 ###### Artículo 6.
 
@@ -276,9 +276,7 @@ La organización y estructura de estas Unidades serán establecidas en el Estatu
 
 El Consejo contará con un Órgano Interno de Control, adscrito al Sistema Local Anticorrupción y su personal se sujetará al régimen de Responsabilidades de las Personas Servidoras Públicas en los términos previstos en la Constitución y las Leyes.
 
-C A P Í T U L O I I
-
-D e l a i n t e g r a c i ó n , o r g a n i z a c i ó n , d e s i g n a c i ó n y a t r i b u c i o n e s d e l C o n s e j o C i u d a d a n o
+#### CAPÍTULO II · De la integración, organización, designación y atribuciones del Consejo Ciudadano
 
 ###### Artículo 17.
 
@@ -312,9 +310,7 @@ En el proceso de selección de las personas integrantes del Consejo se establece
 
 Si alguna persona consejera cesa anticipadamente en su encargo por deceso, renuncia o cualquier situación no prevista en esta Ley, el Consejo Ciudadano emitirá convocatoria pública para integrar los encargos y plazos vacantes, de acuerdo con el procedimiento previsto para las designaciones.
 
-C A P Í T U L O I I I
-
-D e l a o r g a n i z a c i ó n , d e s i g n a c i ó n y a t r i b u c i o n e s d e l o s C o m i t é s d e E v a l u a c i ó n
+#### CAPÍTULO III · De la organización, designación y atribuciones de los Comités de Evaluación
 
 ###### Artículo 23.
 
@@ -324,9 +320,7 @@ Los Comités de Evaluación son los encargados de evaluar las políticas, progra
 
 La integración de los Comités será de, por lo menos, dos personas consejeras y una tercera persona experta en la materia, su funcionamiento será regulado por el Estatuto Orgánico que emita el Consejo.
 
-C A P Í T U L O I V
-
-D e l p a t r i m o n i o , p r e s u p u e s t o y r é g i m e n l a b o r a l d e l C o n s e j o
+#### CAPÍTULO IV · Del patrimonio, presupuesto y régimen laboral del Consejo
 
 ###### Artículo 25.
 
@@ -346,11 +340,9 @@ El personal del Consejo deberá sujetarse a lo establecido en la ley que regule 
 
 En ningún caso, el personal del Consejo y las personas consejeras podrán percibir remuneración superior a la del Presidente de la República.
 
-T Í T U L O T E R C E R O
+### TÍTULO TERCERO · DEL PROCESO DE EVALUACIÓN Y DE LAS RECOMENDACIONES
 
-D E L P R O C E S O D E E V A L U A C I Ó N Y D E L A S R E C O M E N D A C I O N E S
-
-C A P Í T U L O I D e l a e v a l u a c i ó n e x t e r n a
+#### CAPÍTULO I · De la evaluación externa
 
 ###### Artículo 27.
 
@@ -366,7 +358,7 @@ IV. Dar seguimiento y analizar el impacto de las políticas, los programas, los 
 
 V. Generar opiniones que serán consideradas en el proceso presupuestario e incidirán en la orientación del gasto público.
 
-C A P Í T U L O I I D e l a s o b s e r v a c i o n e s y r e c o m e n d a c i o n e s
+#### CAPÍTULO II · De las observaciones y recomendaciones
 
 ###### Artículo 28.
 
@@ -400,7 +392,7 @@ El Consejo dará seguimiento a las recomendaciones formuladas, a través de los 
 
 Los resultados de las evaluaciones que realice el Consejo de Evaluación una vez que tengan carácter definitivo, deberán ser publicados en el sitio oficial del Consejo de Evaluación para su difusión.
 
-T Í T U L O C U A R T O D E L A E V A L U A C I Ó N M A C R O S O C I A L D E L I M P A C T O D E L A S P O L Í T I C A S P Ú B L I C A S
+### TÍTULO CUARTO · DE LA EVALUACIÓN MACROSOCIAL DEL IMPACTO DE LAS POLÍTICAS PÚBLICAS
 
 ###### Artículo 36.
 
@@ -464,13 +456,9 @@ Los resultados de la medición de la pobreza y la desigualdad serán considerado
 
 Para la medición en el avance del desarrollo económico, social, urbano y rural, medio ambiente y seguridad ciudadana, el Consejo establecerá mecanismos periódicos de consulta con personas expertas, instituciones académicas, organizaciones de la sociedad civil, ciudadanía en particular, todos especializados en esos campos. con la finalidad mejorar la elaboración de los indicadores, estos darán seguimiento a cada una de las áreas que son materia de evaluación.
 
-T Í T U L O Q U I N T O
+### TÍTULO QUINTO · DE LOS MECANISMOS DE PARTICIPACIÓN Y COORDINACIÓN INTERINSTITUCIONAL
 
-D E L O S M E C A N I S M O S D E P A R T I C I P A C I Ó N Y C O O R D I N A C I Ó N I N T E R I N S T I T U C I O N A L
-
-C A P Í T U L O I
-
-D e l a p a r t i c i p a c i ó n y c a r á c t e r p ú b l i c o d e l a s m e t o d o l o g í a s y p r o d u c t o s
+#### CAPÍTULO I · De la participación y carácter público de las metodologías y productos
 
 ###### Artículo 43.
 
@@ -484,13 +472,13 @@ En la realización de sus funciones, el Consejo fomentará la participación de 
 
 En la realización de sus funciones, el Consejo fomentará la participación de la ciudadanía y personas interesadas en la evaluación de las políticas públicas, en los términos establecidos en la Ley de Participación ciudadana de la Ciudad de México.
 
-C A P Í T U L O I I D e l a s o b l i g a c i o n e s d e c o l a b o r a c i ó n d e l a s a u t o r i d a d e s y p e r s o n a s s e r v i d o r a s p ú b l i c a s
+#### CAPÍTULO II · De las obligaciones de colaboración de las autoridades y personas servidoras públicas
 
 ###### Artículo 46.
 
 Con base en lo establecido en esta Ley, los entes de la Administración Pública y las Alcaldías están obligados a proporcionar la información que en el ámbito de sus atribuciones les solicite el Consejo, en los plazos y términos establecidos.
 
-C A P Í T U L O I I I D e l a s s a n c i o n e s
+#### CAPÍTULO III · De las sanciones
 
 ###### Artículo 47.
 

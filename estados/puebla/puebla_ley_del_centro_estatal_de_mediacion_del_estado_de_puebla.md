@@ -520,7 +520,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en la S
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones IV y V y el último párrafo del artículo 7, y adiciona la fracción VI al 7, todos de la Ley del Centro Estatal de Mediación del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 2 de octubre de 2020, Número 2, Duodécima Sección, Tomo DXLVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones IV y V y el último párrafo del artículo 7, y adiciona la fracción VI al 7, todos de la Ley del Centro Estatal de Mediación del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 2 de octubre de 2020, Número 2, Duodécima Sección, Tomo DXLVI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -532,7 +532,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 4 de Ley del Centro Estatal de Mediación del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 26 de febrero de 2021, Número 19, Novena Sección, Tomo DL.
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 4 de Ley del Centro Estatal de Mediación del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 26 de febrero de 2021, Número 19, Novena Sección, Tomo DL.**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

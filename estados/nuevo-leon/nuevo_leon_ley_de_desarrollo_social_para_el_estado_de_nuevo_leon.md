@@ -4,7 +4,7 @@ slug: nuevo_leon_ley_de_desarrollo_social_para_el_estado_de_nuevo_leon
 kind: ley
 jurisdiction: Nuevo León
 last_reform: '2026-11-13'
-articles: 59
+articles: 60
 source: https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY%20DE%20DESARROLLO%20SOCIAL%20PARA%20EL%20ESTADO%20DE%20NUEVO%20LEON.doc
 publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
@@ -304,7 +304,9 @@ IV. Las reglas de operación y términos de referencia para la implementación, 
 
 *REFORMADO P.O. 04 DE MAYO DE 2026*
 
-Artículo. 19 Bis. El Estado y los Municipios podrán implementar campañas de difusión con el objeto de informar a la población del contenido, reglas de operación y beneficios de los programas de desarrollo social que se apliquen en el Estado, asimismo, dicho contenido, deberá ser publicado en el Periódico Oficial del Estado de Nuevo León o Gaceta Municipal correspondiente.
+###### Artículo 19 Bis.
+
+El Estado y los Municipios podrán implementar campañas de difusión con el objeto de informar a la población del contenido, reglas de operación y beneficios de los programas de desarrollo social que se apliquen en el Estado, asimismo, dicho contenido, deberá ser publicado en el Periódico Oficial del Estado de Nuevo León o Gaceta Municipal correspondiente.
 
 *ADICIONADO, P.O. 08 DE NOVIEMBRE DE 2023*
 

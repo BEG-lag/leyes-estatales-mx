@@ -864,8 +864,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ, PRESIDENTA; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. MAR GRECIA OLIVA GUERRERO, SECRETARIA. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------
-
 DECRETO 105, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 50 DE FECHA 23 DE JUNIO DE 2019.
 
 Artículo Único. Se reforma el artículo 55 de la LEY DE DISCIPLINA FINANCIERA Y DE RESPONSABILIDAD HACENDARIA DEL ESTADO DE DURANGO Y SUS MUNICIPIOS.
@@ -881,8 +879,6 @@ El Ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (31) treinta y un días del mes de mayo del año (2019) dos mil diecinueve.
 
 DIP. CLAUDIA JULIETA DOMÍNGUEZ ESPINOZA, PRESIDENTA; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. FRANCISCO JAVIER IBARRA JAQUEZ, SECRETARIO. RÚBRICAS.
-
-\------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 068, LXX LEGISLATURA, PERIODICO OFICIAL No. 96 DE FECHA 1 DE DICIEMBRE DE 2024.
 
@@ -900,8 +896,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MARÍA DEL ROCIO REBOLLO MENDOZA PRESIDENTA. DIP. OCTAVIO ULISES ADAME DE LA FUENTE SECRETARIO. DIP. VERÓNICA GONZÁLEZ OLGUIN SECRETARIA.
 
-\------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 416, LXX LEGISLATURA, PERIODICO OFICIAL No. 46 BIS DE FECHA 07 DE JUNIO DE 2026.
 
 ÚNICO. Se adiciona la fracción XLV al artículo 2 y se adicionan dos párrafos al artículo 42, recorriéndose en su orden los subsecuentes del CAPÍTULO III, denominado “DEL EJERCICIO DEL PRESUPUESTO”, del TÍTULO SEGUNDO, intitulado “DE LA DISCIPLINA FINANCIERA DEL ESTADO Y DE LOS MUNICIPIOS”, de la Ley de Disciplina Financiera y de Responsabilidad Hacendaria del Estado de Durango y sus Municipios.
@@ -917,8 +911,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (26) veintiséis días del mes de mayo del año (2026) dos mil veintiséis.
 
 DIP. GABRIELA VÁZQUEZ CHACÓN, PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO. SECRETARIO.
-
-\------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 418, LXX LEGISLATURA, PERIODICO OFICIAL No. 46 BIS DE FECHA 07 DE JUNIO DE 2026.
 

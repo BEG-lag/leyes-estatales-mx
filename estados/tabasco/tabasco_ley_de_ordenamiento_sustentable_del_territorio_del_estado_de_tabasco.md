@@ -4,7 +4,7 @@ slug: tabasco_ley_de_ordenamiento_sustentable_del_territorio_del_estado_de_tabas
 kind: ley
 jurisdiction: Tabasco
 last_reform: '2017-07-05'
-articles: 327
+articles: 328
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-de-Ordenamiento-Sustentable-del-Territorio-del-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
@@ -698,8 +698,6 @@ III. Declaratorias de provisiones;
 IV. Declaratorias de usos, destinos o reservas territoriales; y
 
 V. La presente Ley y su Reglamento;
-
-.
 
 ###### Artículo 29.
 
@@ -3205,7 +3203,9 @@ VII. La adecuación a lo establecido en los programas de desarrollo urbano en vi
 
 #### CAPITULO XXIII · DEL PATRIMONIO NATURAL Y CULTURAL
 
-Artículo. 294.- El patrimonio natural y cultural del Estado se integra por:
+###### Artículo 294.
+
+El patrimonio natural y cultural del Estado se integra por:
 
 I. Las obras arquitectónicas relevantes que tengan un valor especial desde el punto de vista histórico o artístico;
 

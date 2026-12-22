@@ -14,6 +14,8 @@ audit_date: '2026-12-19'
 
 # Ley de Bibliotecas de la Ciudad de México
 
+#### CAPÍTULO I · Disposiciones Generales
+
 ###### Artículo 1.
 
 La presente Ley es de orden público e interés social. Tiene como fines la creación de un vínculo entre el individuo y las bibliotecas para contribuir a la formación de una sociedad democrática, a través de la generación de conocimiento; garantizar el acceso de toda persona a las bibliotecas públicas del Gobierno de la Ciudad de México en su libertad de saber.
@@ -56,7 +58,7 @@ XIV. Secretaría: Secretaría de Educación, Ciencia, Tecnología e Innovación 
 
 XV. Usuario: Usuario: Persona beneficiaria que sin distinción de origen, residencia, lengua, capacidades físicas, apariencia, edad, religión, ideología, condición social o preferencia sexual puede acceder de forma gratuita a los servicios que ofrece la Red de Bibliotecas.
 
-C A P Í T U L O I I D e l a s B i b l i o t e c a s
+#### CAPÍTULO II · De las Bibliotecas
 
 ###### Artículo 4.
 
@@ -114,7 +116,7 @@ Como parte de su acervo, las bibliotecas públicas deberán contar con las leyes
 
 La Secretaría en coordinación con el Sistema Transporte Colectivo Metro, impulsará la instalación de extensiones llamadas Bibliometro que contará con la mayor cantidad de servicios adecuándose a los espacios de la estación que se trate, procurando que exista, cuando menos, una extensión bibliotecaria por línea del Sistema de Transporte Colectivo Metro.
 
-C A P Í T U L O I I I D e l a R e d d e B i b l i o t e c a s
+#### CAPÍTULO III · De la Red de Bibliotecas
 
 ###### Artículo 12.
 
@@ -152,7 +154,7 @@ La Secretaría implementará bibliomóviles con el propósito de garantizar el a
 
 La Red de Bibliotecas, deberá contar con una biblioteca digital a efecto de facilitar el acceso remoto los 365 días del año, a fin de vincular al sistema educativo de la Ciudad, la innovación educativa, la investigación científica, tecnológica y humanística en concurrencia con la federación.
 
-C A P Í T U L O I V D e s u o r g a n i z a c i ó n
+#### CAPÍTULO IV · De su organización
 
 ###### Artículo 17.
 
@@ -226,7 +228,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veinticinco día
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los diecisiete días del mes de marzo del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUIZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LAS FRACCIONES III, IV, V Y XV DEL ARTÍCULO 3; VIII, IX, X, XI, XII, XIII, XIV Y XV DEL ARTÍCULO 19; Y SE ADICIONAN LAS FRACCIONES XVI Y XVII AL ARTÍCULO 19; TODOS DE LA LEY DE BIBLIOTECAS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL EL 13 DE ABRIL DE 2022
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LAS FRACCIONES III, IV, V Y XV DEL ARTÍCULO 3; VIII, IX, X, XI, XII, XIII, XIV Y XV DEL ARTÍCULO 19; Y SE ADICIONAN LAS FRACCIONES XVI Y XVII AL ARTÍCULO 19; TODOS DE LA LEY DE BIBLIOTECAS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL EL 13 DE ABRIL DE 2022**
 
 Primero. Remítase a la persona titular de la Jefatura de Gobierno de la Ciudad de México, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

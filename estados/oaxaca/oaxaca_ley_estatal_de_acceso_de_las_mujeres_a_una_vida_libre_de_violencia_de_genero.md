@@ -4,7 +4,7 @@ slug: oaxaca_ley_estatal_de_acceso_de_las_mujeres_a_una_vida_libre_de_violencia_
 kind: ley
 jurisdiction: Oaxaca
 last_reform: '2026-09-05'
-articles: 135
+articles: 136
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_Estatal_de_Acceso_de_las_Mujeres_a_una_vida_libre_de_Violencias_(Ref_Dto_1676_aprob_LXVI_Legis_25_agosto_2026_PO_36_Quinta_secc_5_septiembre_2026).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
@@ -587,7 +587,7 @@ Así como aquellos actos dolosos que causen daño a la intimidad, privacidad y/o
 
 *Artículo adicionado mediante decreto número 647, aprobado por la LXV Legislatura del Estado el 20 de julio del 2022 y publicado en el Periódico Oficial número 34 Cuarta Sección, de fecha 20 de agosto del 2022*
 
-*Artículo reformado mediante decreto número 1676, aprobado por la LXVI Legislatura del Estado el 25 de agosto del 2026 y publicado en el Periódico Oficial número 36 Quinta Sección, de fecha 5 de septiembre del*
+*Artículo reformado mediante decreto número 1676, aprobado por la LXVI Legislatura del Estado el 25 de agosto del 2026 y publicado en el Periódico Oficial número 36 Quinta Sección, de fecha 5 de septiembre del 2026*
 
 ###### Artículo 17 Ter.
 
@@ -611,7 +611,7 @@ La autoridad que ordene las medidas de protección contempladas en este artícul
 
 Las plataformas digitales, medios de comunicación, redes sociales o páginas electrónicas darán aviso de forma inmediata al usuario que compartió el contenido, donde se establezca de forma clara y precisa que el contenido será inhabilitado por cumplimiento de una orden judicial.
 
-*Artículo reformado mediante decreto número 1676, aprobado por la LXVI Legislatura del Estado el 25 de agosto del 2026 y publicado en el Periódico Oficial número 36 Quinta Sección, de fecha 5 de septiembre del*
+*Artículo reformado mediante decreto número 1676, aprobado por la LXVI Legislatura del Estado el 25 de agosto del 2026 y publicado en el Periódico Oficial número 36 Quinta Sección, de fecha 5 de septiembre del 2026*
 
 ###### Artículo 17 Quinquies.
 
@@ -747,7 +747,9 @@ El Estado y los Municipios, impulsarán programas para difundir la cultura de de
 
 *Artículo reformado mediante decreto número 656, aprobado por la LXIV Legislatura del Estado el 19 de junio del 2019 y publicado en el Periódico Oficial número 33 Cuarta Sección del 17 de agosto del 2019*
 
-Artículo. 23. Alerta de violencia de género es el conjunto de acciones gubernamentales de emergencia para enfrentar y erradicar la violencia de género en un Municipio o región determinada, ya sea ejercida por personas o por la propia comunidad. Tendrá como objetivo fundamental garantizar la seguridad de las mismas, el cese de la violencia en su contra y eliminar las desigualdades producidas por una legislación, acciones o política pública, usos o costumbres que agravien sus derechos humanos, se solicitará y estará conforme lo dispuesto en la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia.
+###### Artículo 23.
+
+Alerta de violencia de género es el conjunto de acciones gubernamentales de emergencia para enfrentar y erradicar la violencia de género en un Municipio o región determinada, ya sea ejercida por personas o por la propia comunidad. Tendrá como objetivo fundamental garantizar la seguridad de las mismas, el cese de la violencia en su contra y eliminar las desigualdades producidas por una legislación, acciones o política pública, usos o costumbres que agravien sus derechos humanos, se solicitará y estará conforme lo dispuesto en la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia.
 
 *Artículo reformado mediante decreto número 736, aprobado por la LXIV Legislatura del Estado el 31 de julio del 2019 y publicado en el Periódico Oficial número 36 Cuarta Sección de fecha 7 de septiembre del 2019*
 

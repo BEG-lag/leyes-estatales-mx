@@ -1020,7 +1020,7 @@ El Presupuesto de Egresos considera recursos para la Secretaría de Infraestruct
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE EGRESOS DEL ESTADO DE PUEBLA, para el Ejercicio Fiscal 2026; publicado en el Periódico Oficial del Estado, el jueves 4 de diciembre de 2025, Número 4, Décima Quinta Edición Vespertina, Tomo DCVIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE EGRESOS DEL ESTADO DE PUEBLA, para el Ejercicio Fiscal 2026; publicado en el Periódico Oficial del Estado, el jueves 4 de diciembre de 2025, Número 4, Décima Quinta Edición Vespertina, Tomo DCVIII).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y tendrá vigencia del primero de enero al treinta y uno de diciembre del año dos mil veintiséis, o hasta en tanto entre en vigor el ordenamiento jurídico que regirá para el siguiente ejercicio fiscal.
 
@@ -16527,8 +16527,6 @@ Además,
  Por otra parte, en términos generales la estimación, para los periodos , por cada rubro de ingresos, se encuentra definido por la siguiente ecuación:
 
  Donde:
-
- )
 
  Adicionalmente, de acuerdo con los pronósticos realizados de manera anual, se realizaron una serie de suavizaciones exponenciales, a través del Modelo Holt Winters, utilizando la información histórica disponible.
 

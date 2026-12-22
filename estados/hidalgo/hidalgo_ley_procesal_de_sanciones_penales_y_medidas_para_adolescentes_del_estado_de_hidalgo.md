@@ -4,7 +4,7 @@ slug: hidalgo_ley_procesal_de_sanciones_penales_y_medidas_para_adolescentes_del_
 kind: ley
 jurisdiction: Hidalgo
 last_reform: '2014-11-18'
-articles: 62
+articles: 63
 source: https://www.congreso-hidalgo.gob.mx/biblioteca_legislativa/leyes_cintillo/Ley%20Procesal%20de%20Sanciones%20Penales%20y%20Medidas%20para%20Adolescentes%20del%20Estado%20de%20Hidalgo.doc
 publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
@@ -452,7 +452,9 @@ III. En el escrito de interposición del recurso no exprese agravios.
 
 #### Capítulo III · Recurso de Casación
 
-Artículos 48.- (DEROGADO, P.O. ALCANCE 10 DE NOVIEMBRE DE 2014).
+###### Artículo 48.
+
+(DEROGADO, P.O. ALCANCE 10 DE NOVIEMBRE DE 2014).
 
 ###### Artículo 49.
 

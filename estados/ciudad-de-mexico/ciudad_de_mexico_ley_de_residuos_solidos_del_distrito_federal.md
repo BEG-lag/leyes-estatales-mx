@@ -14,6 +14,10 @@ audit_date: '2026-12-19'
 
 # Ley de Residuos Sólidos del Distrito Federal
 
+### TÍTULO PRIMERO · DE LAS DISPOSICIONES GENERALES
+
+#### CAPÍTULO ÚNICO · DEL OBJETO DE LEY
+
 ###### Artículo 1º.
 
 La presente Ley es de observancia general en la Ciudad de México, sus disposiciones son de orden público e interés social, y tiene por objeto regular la gestión integral de los residuos sólidos considerados como no peligrosos, así como la prestación del servicio público de limpia.
@@ -170,9 +174,9 @@ XLII BIS.- Unidad de inspección: Persona física o moral que realiza actos de v
 
 XLIII. Valorización: El principio y conjunto de acciones asociadas cuyo objetivo es recuperar el valor remanente o el contenido energético de los materiales que componen los residuos, mediante su reincorporación en procesos productivos, bajo criterios de eficiencia ambiental, tecnológica y económica.
 
-T Í T U L O S E G U N D O D E L A C O M P E T E N C I A
+### TÍTULO SEGUNDO · DE LA COMPETENCIA
 
-C A P Í T U L O I D E L A S F A C U L T A D E S
+#### CAPÍTULO I · DE LAS FACULTADES
 
 ###### Artículo 4º.
 
@@ -242,7 +246,7 @@ VIII Bis. Implementar Sistemas de información, que permita conocer el origen, r
 
 IX. Suscribir convenios o acuerdos con cámaras industriales, comerciales y de otras actividades productivas, con grupos sociales, organizaciones no gubernamentales, así como con dependencias públicas u organismos privados, para llevar a cabo acciones tendientes a cumplir con los objetivos de la presente ley y su reglamento;
 
-X. Implementar permanentemente, entre la población, programas de difusión y promoción de la cultura de la separación de los residuos, así́ como su reducción, reutilización y reciclaje, en los que participen los sectores industriales y comerciales.
+X. Implementar permanentemente, entre la población, programas de difusión y promoción de la cultura de la separación de los residuos, así como su reducción, reutilización y reciclaje, en los que participen los sectores industriales y comerciales.
 
 Dichos programas de difusión y promoción deberán incluir, de forma provisional, el manejo de los residuos sólidos o de manejo especial que deriven de un evento, contingencia o emergencia sanitaria.
 
@@ -354,9 +358,7 @@ XV. Integrar a la política delegacional de información y difusión en materia 
 
 XVI. Atender los demás asuntos que en materia de los residuos sólidos le conceda esta Ley y otros ordenamientos jurídicos aplicables.
 
-C A P Í T U L O I B I S
-
-D E L A C O M I S I Ó N P A R A L A G E S T I Ó N I N T E G R A L D E R E S I D U O S S Ó L I D O S D E L A C I U D A D D E M É X I C O
+#### CAPÍTULO I BIS · DE LA COMISIÓN PARA LA GESTIÓN INTEGRAL DE RESIDUOS SÓLIDOS DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 10 Bis.
 
@@ -422,7 +424,7 @@ XIV. Las demás que el Jefe de Gobierno le asigne.
 
 La Comisión se reunirá en sesiones ordinarias bimestrales y en sesiones extraordinarias cuando las circunstancias así lo ameriten. La convocatoria de la sesión respectiva deberá ser notificada a los miembros de la Comisión por su Presidente o Secretario Técnico, a más tardar cinco días hábiles antes de la celebración de la misma.
 
-C A P Í T U L O I I D E L A S D I S P O S I C I O N E S C O M P L E M E N T A R I A S D E L A P O L Í T I C A A M B I E N T A L
+#### CAPÍTULO II · DE LAS DISPOSICIONES COMPLEMENTARIAS DE LA POLÍTICA AMBIENTAL
 
 ###### Artículo 11.
 
@@ -546,11 +548,9 @@ Las autoridades establecidas en el artículo 4º de la presente Ley sistematizar
 
 La Secretaría solicitará periódicamente a la autoridad federal toda la información que considere necesaria sobre el manejo y transporte de residuos peligrosos en el territorio del Distrito Federal. Dicha información la incluirá en el Sistema de Información Ambiental.
 
-T Í T U L O T E R C E R O
+### TÍTULO TERCERO · DE LA PREVENCIÓN Y MINIMIZACIÓN DE LA GENERACIÓN DE LOS RESIDUOS SÓLIDOS
 
-D E L A P R E V E N C I Ó N Y M I N I M I Z A C I Ó N D E L A G E N E R A C I Ó N D E L O S R E S I D U O S S Ó L I D O S
-
-C A P Í T U L O I D E L A S D I S P O S I C I O N E S G E N E R A L E S
+#### CAPÍTULO I · DE LAS DISPOSICIONES GENERALES
 
 ###### Artículo 21.
 
@@ -674,7 +674,7 @@ La Secretaría, implementará Sistemas de información que permitan conocer el o
 
 *Artículo adicionado y publicado en la GOCDMX el 03 de Abril de 2023*
 
-C A P Í T U L O I I D E L I N V E N T A R I O D E L O S R E S I D U O S S Ó L I D O S Y S U S F U E N T E S G E N E R A D O R A S
+#### CAPÍTULO II · DEL INVENTARIO DE LOS RESIDUOS SÓLIDOS Y SUS FUENTES GENERADORAS
 
 ###### Artículo 27.
 
@@ -710,7 +710,7 @@ VIII. Persistentes; y
 
 IX. Bioacumulables.
 
-C A P Í T U L O I I I D E L A C L A S I F I C A C I Ó N D E L O S R E S I D U O S S Ó L I D O S
+#### CAPÍTULO III · DE LA CLASIFICACIÓN DE LOS RESIDUOS SÓLIDOS
 
 ###### Artículo 29.
 
@@ -766,9 +766,7 @@ Asimismo, deberán recolectar y transportar los residuos de la construcción y d
 
 *Artículo adicionado y publicado en la GOCDMX el 03 de Abril de 2023*
 
-C A P Í T U L O I V
-
-D E L A S E P A R A C I Ó N D E L O S R E S I D U O S S Ó L I D O S
+#### CAPÍTULO IV · DE LA SEPARACIÓN DE LOS RESIDUOS SÓLIDOS
 
 ###### Artículo 33.
 
@@ -792,7 +790,7 @@ La Secretaría y la Secretaría de Obras y Servicios, en conjunto con las delega
 
 ###### Artículo 34.
 
-La Secretaría de Obras y Servicios y las Alcaldías, en el marco de sus respectivas competencias, instrumentarán los sistemas de depósito y recolección separada de los residuos sólidos, así́ como de aprovechamiento, tratamiento y disposición final, de conformidad con lo señalado en el Reglamento y el Programa de Gestión Integral de los Residuos Sólidos.
+La Secretaría de Obras y Servicios y las Alcaldías, en el marco de sus respectivas competencias, instrumentarán los sistemas de depósito y recolección separada de los residuos sólidos, así como de aprovechamiento, tratamiento y disposición final, de conformidad con lo señalado en el Reglamento y el Programa de Gestión Integral de los Residuos Sólidos.
 
 Los recipientes y contenedores que las autoridades dispongan en la vía pública deberán ser diferenciados para residuos urbanos en orgánicos e inorgánicos.
 
@@ -804,9 +802,9 @@ Asimismo, dichas autoridades se coordinarán para colocar conforme a las necesid
 
 Los residuos de manejo especial, deberán separarse conforme a la clasificación establecida en el artículo 31 de la presente Ley, dentro de las instalaciones donde se generen, así como en las plantas de selección y tratamiento, con la finalidad de identificar aquellos que sean susceptibles de valorización.
 
-T Í T U L O C U A R T O D E L S E R V I C I O P Ú B L I C O D E L I M P I A
+### TÍTULO CUARTO · DEL SERVICIO PÚBLICO DE LIMPIA
 
-C A P Í T U L O I D E L A S D I S P O S I C I O N E S G E N E R A L E S
+#### CAPÍTULO I · DE LAS DISPOSICIONES GENERALES
 
 ###### Artículo 36.
 
@@ -850,7 +848,7 @@ Cualquier otra problemática o particularidad que se presente de manera emergent
 
 En la prestación del servicio público de limpia se deberán cumplir las disposiciones de esta Ley, su reglamento, los programas correspondientes y demás disposiciones jurídicas aplicables, haciéndolas del conocimiento de su personal de servicio y a quienes se lo presten. Asimismo, se deberán establecer medidas preventivas para atender emergencias en caso de riesgos de acuerdo con las disposiciones jurídicas aplicables.
 
-C A P Í T U L O I I D E L B A R R I D O Y L A R E C O L E C C I Ó N D E R E S I D U O S S Ó L I D O S
+#### CAPÍTULO II · DEL BARRIDO Y LA RECOLECCIÓN DE RESIDUOS SÓLIDOS
 
 ###### Artículo 38.
 
@@ -890,9 +888,7 @@ Para su operación en la Ciudad de México, los prestadores de servicio para el 
 
 Los prestadores de servicio de recolección privada de otros Estados que operen en el Distrito Federal, deberán registrarse ante la Secretaría y deberán presentar su plan de manejo en los formatos que esta autoridad determine.
 
-C A P Í T U L O I I I
-
-D E L A T R A N S F E R E N C I A Y T R A T A M I E N T O D E R E S I D U O S S Ó L I D O S
+#### CAPÍTULO III · DE LA TRANSFERENCIA Y TRATAMIENTO DE RESIDUOS SÓLIDOS
 
 ###### Artículo 43.
 
@@ -936,7 +932,7 @@ La Secretaría emitirá norma ambiental para el Distrito Federal en los término
 
 Cualquier persona puede denunciar ante la autoridad correspondiente cuando se trate de violaciones a las disposiciones del presente artículo en los términos del Capítulo IV del Título Séptimo de esta Ley.
 
-C A P Í T U L O I V D E L A D I S P O S I C I Ó N F I N A L
+#### CAPÍTULO IV · DE LA DISPOSICIÓN FINAL
 
 ###### Artículo 49.
 
@@ -966,11 +962,9 @@ El personal que labore en los sitios de disposición final deberá estar debidam
 
 Los rellenos sanitarios que hayan cumplido su vida útil se destinarán únicamente como parques, jardines, centros de educación ambiental o sitios para el fomento de la recreación y la cultura.
 
-T Í T U L O Q U I N T O
+### TÍTULO QUINTO · DE LA VALORIZACIÓN Y COMPOSTEO DE LOS RESIDUOS SÓLIDOS
 
-D E L A V A L O R I Z A C I Ó N Y C O M P O S T E O D E L O S R E S I D U O S S Ó L I D O S
-
-C A P Í T U L O I D E L R E C I C L A J E
+#### CAPÍTULO I · DEL RECICLAJE
 
 ###### Artículo 55.
 
@@ -1010,7 +1004,7 @@ VI. Contar con garantías financieras para asegurar que, al cierre de las operac
 
 Los residuos sólidos que hayan sido seleccionados y remitidos a los mercados de valorización y que por sus características no puedan ser procesados, deberán enviarse para su disposición final.
 
-C A P Í T U L O I I D E L C O M P O S T E O
+#### CAPÍTULO II · DEL COMPOSTEO
 
 ###### Artículo 61.
 
@@ -1032,11 +1026,9 @@ La composta que no pueda ser aprovechada deberá ser enviada a los rellenos sani
 
 Toda persona que lleve a cabo procesos de tratamiento de residuos urbanos orgánicos para composta debe cumplir con las disposiciones que establecen las normas oficiales mexicanas y las normas ambientales para el Distrito Federal en esta materia.
 
-T Í T U L O S E X T O
+### TÍTULO SEXTO · DE LAS DISPOSICIONES COMPLEMENTARIAS DE LA RESTAURACIÓN, PREVENCIÓN Y CONTROL DE LA CONTAMINACIÓN DEL SUELO
 
-D E L A S D I S P O S I C I O N E S C O M P L E M E N T A R I A S D E L A R E S T A U R A C I Ó N , P R E V E N C I Ó N Y C O N T R O L D E L A C O N T A M I N A C I Ó N D E L S U E L O
-
-C A P Í T U L O Ú N I C O D E L A C O N T A M I N A C I Ó N D E L S U E L O P O R R E S I D U O S S Ó L I D O S
+#### CAPÍTULO ÚNICO · DE LA CONTAMINACIÓN DEL SUELO POR RESIDUOS SÓLIDOS
 
 ###### Artículo 65.
 
@@ -1048,9 +1040,9 @@ I. Llevar a cabo las acciones necesarias para restaurar y recuperar las condicio
 
 II. En caso de que la recuperación o restauración no fueran factibles, a indemnizar por los daños causados a terceros o al ambiente de conformidad con la legislación aplicable.
 
-T Í T U L O S É P T I M O D E L A S M E D I D A S D E S E G U R I D A D , S A N C I O N E S , R E C U R S O D E I N C O N F O R M I D A D Y D E N U N C I A C I U D A D A N A
+### TÍTULO SÉPTIMO · DE LAS MEDIDAS DE SEGURIDAD, SANCIONES, RECURSO DE INCONFORMIDAD Y DENUNCIA CIUDADANA
 
-C A P Í T U L O I D E L A S M E D I D A S D E S E G U R I D A D
+#### CAPÍTULO I · DE LAS MEDIDAS DE SEGURIDAD
 
 ###### Artículo 66.
 
@@ -1070,7 +1062,7 @@ La autoridad correspondiente podrá solicitar el auxilio de la fuerza pública p
 
 Las medidas de seguridad previstas en este capítulo, se sujetarán a lo dispuesto en la Ley del Procedimiento Administrativo del Distrito Federal y demás ordenamientos aplicables.
 
-C A P Í T U L O I I D E L A S S A N C I O N E S
+#### CAPÍTULO II · DE LAS SANCIONES
 
 ###### Artículo 67.
 
@@ -1140,13 +1132,13 @@ En los casos en que se imponga como sanción la clausura temporal, la autoridad 
 
 En caso de que se expidan licencias, permisos, autorizaciones o concesiones contraviniendo esta Ley, serán nulas y no producirán efecto legal alguno, y los servidores públicos responsables serán sancionados conforme a lo dispuesto en la legislación de la materia.
 
-C A P Í T U L O I I I D E L R E C U R S O D E I N C O N F O R M I D A D
+#### CAPÍTULO III · DEL RECURSO DE INCONFORMIDAD
 
 ###### Artículo 74.
 
 Las resoluciones dictadas en los procedimientos administrativos con motivo de la aplicación de esta Ley, su reglamento, y disposiciones que de ella emanen, podrán ser impugnadas, mediante el recurso de inconformidad conforme a las reglas establecidas en la Ley de Procedimiento Administrativo del Distrito Federal.
 
-C A P Í T U L O I V D E L A D E N U N C I A C I U D A D A N A
+#### CAPÍTULO IV · DE LA DENUNCIA CIUDADANA
 
 ###### Artículo 75.
 
@@ -1170,7 +1162,7 @@ Asimismo, podrá formularse la denuncia por vía telefónica, en cuyo supuesto e
 
 La Procuraduría deberá manifestar las consideraciones adoptadas respecto de la información proporcionada por el denunciante, al momento de resolver la denuncia.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO.- Esta Ley entrará en vigor el día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -1204,13 +1196,13 @@ POR LA MESA DIRECTIVA.- DIP. ALEJANDRO DIEZ BARROSO REPIZO, PRESIDENTE.- DIP. RO
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67 fracción II, del Estatuto de Gobierno del Distrito Federal, y para su debida publicación y observancia, expido el presente Decreto Promulgatorio, en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los cinco días del mes de abril del dos mil tres.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, LIC. ANDRÉS MANUEL LÓPEZ OBRADOR.- FIRMA.- EL SECRETARIO DE GOBIERNO, ALEJANDRO ENCINAS RODRÍGUEZ.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, CÉSAR BUENROSTRO HERNÁNDEZ.- FIRMA.- LA SECRETARIA DE SALUD, ASA CRISTINA LAURELL.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS TERCERO, CUARTO, SÉPTIMO Y OCTAVO TRANSITORIOS DE LA LEY DE RESIDUOS SÓLIDOS DEL DISTRITO FEDERAL; PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 10 DE FEBRERO DE 2004.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS TERCERO, CUARTO, SÉPTIMO Y OCTAVO TRANSITORIOS DE LA LEY DE RESIDUOS SÓLIDOS DEL DISTRITO FEDERAL; PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 10 DE FEBRERO DE 2004.**
 
 PRIMERO.- El presente Decreto entrará en vigor el día siguiente de su aprobación por el Pleno de la Asamblea Legislativa del Distrito Federal.
 
 SEGUNDO.- Túrnese al jefe de Gobierno del Distrito Federal única y exclusivamente para su publicación en la Gaceta Oficial del Distrito Federal y publíquese también en el Diario Oficial de la Federación para su mayor difusión.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE RESIDUOS SÓLIDOS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 18 DE AGOSTO DE 2009.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE RESIDUOS SÓLIDOS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 18 DE AGOSTO DE 2009.**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -1228,7 +1220,7 @@ SÉPTIMO. El Jefe de Gobierno del Distrito Federal deberá actualizar las dispos
 
 OCTAVO. El Instituto de Ciencia y Tecnología del Distrito Federal instrumentará un programa de asesoramiento al sector productivo para el desarrollo de materiales sustitutos del plástico a más tardar en 120 días de la entrada en vigor del presente decreto.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE RESIDUOS SÓLIDOS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 26 DE NOVIEMBRE DE 2010.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE RESIDUOS SÓLIDOS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 26 DE NOVIEMBRE DE 2010.**
 
 PRIMERO. El presente Decreto entrará en vigor al siguiente día de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -1238,19 +1230,19 @@ TERCERO. La Secretaria contará con un plazo de seis meses contados a partir de 
 
 CUARTO. Se derogan todas aquellas disposiciones que contravengan el contenido del presente Decreto. QUINTO. Publíquese el presente Decreto en la Gaceta Oficial del Distrito Federal y para su mayor difusión en el Diario Oficial de la Federación.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 46 Y 51 DE LA LEY DE RESIDUOS SÓLIDOS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 23 DE DICIEMBRE DE 2010.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 46 Y 51 DE LA LEY DE RESIDUOS SÓLIDOS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 23 DE DICIEMBRE DE 2010.**
 
 PRIMERO.- El presente decreto entrará en vigor a partir del día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
 SEGUNDO.- Publíquese en la Gaceta Oficial del Distrito Federal y, para su mayor difusión, en el Diario Oficial de la Federación.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA LA FRACCIÓN XIII BIS AL ARTÍCULO 11 Y LA FRACCIÓN XIV AL ARTÍCULO 25 DE LA LEY DE RESIDUOS SÓLIDOS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 24 DE JULIO DE 2012.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA LA FRACCIÓN XIII BIS AL ARTÍCULO 11 Y LA FRACCIÓN XIV AL ARTÍCULO 25 DE LA LEY DE RESIDUOS SÓLIDOS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 24 DE JULIO DE 2012.**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
 SEGUNDO.- Publíquese para su mayor difusión en el Diario Oficial de la Federación.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE RESIDUOS SÓLIDOS DEL DISTRITO FEDERAL Y DE LA LEY DE CULTURA CÍVICA DEL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 8 DE SEPTIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE RESIDUOS SÓLIDOS DEL DISTRITO FEDERAL Y DE LA LEY DE CULTURA CÍVICA DEL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 8 DE SEPTIEMBRE DE 2014.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal, para su debida observancia y aplicación.
 
@@ -1266,7 +1258,7 @@ SEXTO.- El Jefe de Gobierno del Distrito Federal contará con un plazo de 90 dí
 
 SÉPTIMO.- Se derogan todas aquellas disposiciones que contravengan el contenido del presente Decreto.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 
@@ -1276,7 +1268,7 @@ TERCERO.- Las reformas contenidas en el presente decreto no se aplicarán de man
 
 CUARTO.- Las referencias que se hagan del salario mínimo en las normas locales vigentes, incluso en aquellas pendientes de publicar o de entrar en vigor, se entenderán hechas a la Unidad de Cuenta de la Ciudad de México, a partir de la entrada en vigor del presente Decreto.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES A LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA DEL DISTRITO FEDERAL Y A LA LEY DE RESIDUOS SÓLIDOS DEL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 18 DE NOVIEMBRE DE 2015.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES A LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA DEL DISTRITO FEDERAL Y A LA LEY DE RESIDUOS SÓLIDOS DEL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 18 DE NOVIEMBRE DE 2015.**
 
 PRIMERO.- Túrnese el presente Decreto, al Jefe de Gobierno del Distrito Federal para su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -1292,7 +1284,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los diez días del me
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veinticuatro días del mes de agosto del año dos mil quince.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, SALOMÓN CHERTORIVSKI WOLDENBERG.- FIRMA.- EL SECRETARIO DE FINANZAS, ÉDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, EDGAR OSWALDO TUNGÜÍ RODRÍGUEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE RESIDUOS SÓLIDOS DEL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 02 DE NOVIEMBRE DE 2017.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE RESIDUOS SÓLIDOS DEL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 02 DE NOVIEMBRE DE 2017.**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente hábil de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1304,7 +1296,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los treinta días del mes de octubre del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, EDGAR OSWALDO TUNGÜI RODRÍGUEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 57 DE LA LEY DE RESIDUOS SÓLIDOS DEL DISTRITO FEDERAL, PUBLICADA EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 26 DE ABIRL DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 57 DE LA LEY DE RESIDUOS SÓLIDOS DEL DISTRITO FEDERAL, PUBLICADA EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 26 DE ABIRL DE 2019.**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1314,7 +1306,7 @@ TERCERO.- El Gobierno de la Ciudad de México, las Alcaldías, el Congreso de la
 
 Palacio Legislativo del Congreso de la Ciudad de México, a los veintiocho días del mes de marzo del año dos mil diecinueve.- POR LA MESA DIRECTIVA.- DIPUTADO JOSÉ DE JESÚS MARTÍN DEL CAMPO CASTAÑEDA, PRESIDENTE.- DIPUTADA ISABELA ROSALES HERRERA, SECRETARIA.- DIPUTADA ANA PATRICIA BAEZ GUERRERO.- SECRETARIA.- (
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN LAS FRACCIONES IV BIS, VIII BIS, XXIII BIS, XXVI BIS, XXVI TER, XXVI QUATER AL ARTÍCULO 3 Y UNA FRACCIÓN XI BIS AL ARTÍCULO 6; ASIMISMO, SE REFORMAN LAS FRACCIONES VI DEL ARTÍCULO 3, XI DEL ARTÍCULO 6 Y XI BIS DEL ARTÍCULO 25, TODAS EN LA LEY DE RESIDUOS SÓLIDOS DEL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 25 DE JUNIO DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN LAS FRACCIONES IV BIS, VIII BIS, XXIII BIS, XXVI BIS, XXVI TER, XXVI QUATER AL ARTÍCULO 3 Y UNA FRACCIÓN XI BIS AL ARTÍCULO 6; ASIMISMO, SE REFORMAN LAS FRACCIONES VI DEL ARTÍCULO 3, XI DEL ARTÍCULO 6 Y XI BIS DEL ARTÍCULO 25, TODAS EN LA LEY DE RESIDUOS SÓLIDOS DEL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 25 DE JUNIO DE 2019.**
 
 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Gobierno de la Ciudad de México.
 
@@ -1344,7 +1336,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los nueve días del 
 
 Con fundamento en lo dispuesto por los artículos 122, Apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2, 3, fracciones XVII y XVIII, 7, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veinte días del mes de mayo del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN PÁRRAFO A LA FRACCIÓN X DEL ARTÍCULO 6 DE LA LEY DE RESIDUOS SÓLIDOS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 18 DE ABRIL DE 2022
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN PÁRRAFO A LA FRACCIÓN X DEL ARTÍCULO 6 DE LA LEY DE RESIDUOS SÓLIDOS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 18 DE ABRIL DE 2022**
 
 Primero. - Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1354,7 +1346,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los siete días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los dieciocho días del mes de abril del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN VIII BIS AL ARTÍCULO 42 DE LA LEY ORGÁNICA DE ALCALDÍAS DE LA CIUDAD DE MÉXICO SE REFORMA LA FRACCIÓN XIII DEL ARTÍCULO 3º; SE REFORMA EL PRIMER PÁRRAFO Y SE ADICIONA UN TERCER PÁRRAFO AL ARTÍCULO 34, AMBOS DE LA LEY DE RESIDUOS SÓLIDOS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 21 DE OCTUBRE DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN VIII BIS AL ARTÍCULO 42 DE LA LEY ORGÁNICA DE ALCALDÍAS DE LA CIUDAD DE MÉXICO SE REFORMA LA FRACCIÓN XIII DEL ARTÍCULO 3º; SE REFORMA EL PRIMER PÁRRAFO Y SE ADICIONA UN TERCER PÁRRAFO AL ARTÍCULO 34, AMBOS DE LA LEY DE RESIDUOS SÓLIDOS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 21 DE OCTUBRE DE 2022.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1364,7 +1356,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintisiete día
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veinte días del mes octubre del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JESÚS ANTONIO ESTEVA MEDINA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICAN LAS FRACCIONES XVII Y XVIII DEL ARTÍCULO 6; LA FRACCIÓN XIX Y LOS PÁRRAFOS SEGUNDO Y TERCERO DEL ARTÍCULO 11; EL ARTÍCULO 33 BIS; Y SE ADICIONA UNA FRACCIÓN XIX AL ARTÍCULO 6; ASÍ COMO UNA FRACCIÓN XIX BIS AL ARTÍCULO 11, TODOS DE LA LEY DE RESIDUOS SÓLIDOS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 21 DE OCTUBRE DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICAN LAS FRACCIONES XVII Y XVIII DEL ARTÍCULO 6; LA FRACCIÓN XIX Y LOS PÁRRAFOS SEGUNDO Y TERCERO DEL ARTÍCULO 11; EL ARTÍCULO 33 BIS; Y SE ADICIONA UNA FRACCIÓN XIX AL ARTÍCULO 6; ASÍ COMO UNA FRACCIÓN XIX BIS AL ARTÍCULO 11, TODOS DE LA LEY DE RESIDUOS SÓLIDOS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 21 DE OCTUBRE DE 2022.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1376,7 +1368,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintiséis día
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veinte días del mes octubre del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JESÚS ANTONIO ESTEVA MEDINA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL ARTÍCULO 1; SE MODIFICA LA FRACCIÓN IV Y SE ADICIONAN LAS FRACCIONES VII BIS, XXIII BIS, XXIII TER, XXIII QUATER, XXV BIS, XXV TER, XXV QUATER, XXXIII BIS Y XLII BIS DEL ARTÍCULO 3; SE MODIFICA LA FRACCIÓN IV Y SE ADICIONAN LAS FRACCIONES VII BIS, VII TER, VIII BIS DEL ARTÍCULO 6; SE ADICIONA LA FRACCIÓN VIII BIS DEL ARTÍCULO 7; SE MODIFICA EL ARTÍCULO 24 Y SE ADICIONA UNA FRACCIÓN III BIS; SE MODIFICA EL ARTÍCULO 26; SE ADICIONAN LOS ARTÍCULO 26 TER Y 32 BIS; SE MODIFICA EL ARTÍCULO 42 BIS Y SE MODIFICA LA FRACCIÓN IV DEL ARTÍCULO 69; TODOS DE LA LEY DE RESIDUOS SÓLIDOS DEL DISTRITO FEDERAL, EL 03 DE ABRIL DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL ARTÍCULO 1; SE MODIFICA LA FRACCIÓN IV Y SE ADICIONAN LAS FRACCIONES VII BIS, XXIII BIS, XXIII TER, XXIII QUATER, XXV BIS, XXV TER, XXV QUATER, XXXIII BIS Y XLII BIS DEL ARTÍCULO 3; SE MODIFICA LA FRACCIÓN IV Y SE ADICIONAN LAS FRACCIONES VII BIS, VII TER, VIII BIS DEL ARTÍCULO 6; SE ADICIONA LA FRACCIÓN VIII BIS DEL ARTÍCULO 7; SE MODIFICA EL ARTÍCULO 24 Y SE ADICIONA UNA FRACCIÓN III BIS; SE MODIFICA EL ARTÍCULO 26; SE ADICIONAN LOS ARTÍCULO 26 TER Y 32 BIS; SE MODIFICA EL ARTÍCULO 42 BIS Y SE MODIFICA LA FRACCIÓN IV DEL ARTÍCULO 69; TODOS DE LA LEY DE RESIDUOS SÓLIDOS DEL DISTRITO FEDERAL, EL 03 DE ABRIL DE 2023.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

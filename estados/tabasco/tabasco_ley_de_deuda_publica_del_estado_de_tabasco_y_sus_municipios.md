@@ -55,7 +55,7 @@ V. Los Fideicomisos en el que el Fideicomitente sea alguno de los Entes Público
 
 ###### Artículo 3.
 
-Para los efectos de esta Ley además de los conceptos del glosario establecido en los artículos 2 de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios; y 3 de la Ley de Presupuesto y Responsabilidad Hacendaria del Estado de Tabasco y sus Municipios, se entenderá por:
+Para los efectos de esta Ley además de los conceptos del glosario establecido en los artículos 2 de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios; y 3 de la Ley de Presupuesto y Responsabilidad Hacendaria del Estado de Tabasco y sus Municipios, se entenderá por:
 
 I. Aportaciones Federales: las aportaciones que en ingresos federales correspondan al Estado y a los Municipios conforme a lo establecido en la Ley de Coordinación Fiscal y demás ordenamientos aplicables;
 
@@ -137,7 +137,7 @@ XXXV. Registro Público Único: el Registro para la inscripción de Obligaciones
 
 *Reformado P.O. 8065 Spto. C 21-Dic-2019*
 
-XXXVI. Secretaría: La Secretaría de Administración y Finanzas;
+XXXVI. Secretaría: La Secretaría de Administración y Finanzas;
 
 XXXVII. Sistema de Alertas: la publicación hecha por la Secretaría sobre los indicadores de endeudamiento de los Entes Públicos;
 
@@ -194,6 +194,8 @@ Dentro de los 15 días naturales siguientes a la celebración del Refinanciamien
 ###### Artículo 7.
 
 El Ejecutivo del Estado, a través de la Secretaría, la cual será la dependencia encargada de interpretar administrativamente la presente Ley, tendrá las facultades, atribuciones y obligaciones en materia de Deuda Pública Estatal que le confieran la Constitución Política del Estado, la Ley de Disciplina Financiera, la presente Ley y otras disposiciones legales, incluyendo sin limitación las siguientes:
+
+*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
 
 I. Llevar el registro de los Financiamientos y obligaciones que contrate el Estado y los Municipios;
 
@@ -307,7 +309,7 @@ Una vez celebrados los instrumentos jurídicos relativos, a más tardar en los 1
 
 *Reformado P.O. 8692 Spto. D 24-Dic-2025*
 
-*Adicionalmente a lo anterior, el Ejecutivo del Estado deberá presentar la siguiente información y documentación al Congreso del Estado, por conducto de la Comisión Ordinaria de Hacienda y Finanzas, a más tardar en los 10 días posteriores a la inscripción en el Registro Público Único:*
+*Adicionalmente a lo anterior, el Ejecutivo del Estado deberá presentar la siguiente información y documentación al Congreso del Estado, por conducto de la Comisión Ordinaria de Hacienda y Finanzas, a más tardar en los 10 días posteriores a la inscripción en el Registro Público Único:*
 
 I. Importe del Financiamiento u Obligación;
 
@@ -523,7 +525,7 @@ Una vez celebrados los instrumentos jurídicos relativos, a más tardar en los 1
 
 *Reformado P.O. 8692 Spto. D 24-Dic-2025*
 
-*Adicionalmente a lo anterior, el Municipio deberá presentar la siguiente información y documentación al Congreso del Estado, por conducto de la Comisión Ordinaria de Hacienda y Finanzas, a más tardar en los 10 días posteriores a la inscripción en el Registro Público Único:*
+*Adicionalmente a lo anterior, el Municipio deberá presentar la siguiente información y documentación al Congreso del Estado, por conducto de la Comisión Ordinaria de Hacienda y Finanzas, a más tardar en los 10 días posteriores a la inscripción en el Registro Público Único:*
 
 I. Importe del Financiamiento u Obligación;
 
@@ -655,6 +657,8 @@ Todos los Financiamientos y Obligaciones que contraigan los entes públicos, est
 
 El número progresivo y fecha de inscripción en el Registro Estatal darán la prelación y preferencia en el pago a los acreditados para los efectos de exigibilidad en el pago de las obligaciones quirografarias a cargo del Estado y de los Municipios.
 
+*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
+
 De igual manera, el número progresivo y fecha de inscripción en el Registro Estatal darán la prelación y preferencia en el pago a los acreditados para los efectos de exigibilidad en el pago de financiamientos y obligaciones de Deuda Pública Estatal y de Deuda Pública Municipal que cuenten como garantía o fuente de pago ingresos del Estado o de los Municipios que no hayan sido afectados a algún fideicomiso o mecanismo legal a que se refieren el Capítulo III del Título Segundo y el Capítulo III del Título Tercero de la presente Ley, respectivamente.
 
 *Reformado P.O. 7774 Spto. B 8-Marzo-2017*
@@ -717,6 +721,8 @@ II. Se deroga;
 
 III. Copia del decreto del Congreso del Estado en el que se autorice el financiamiento y sus garantías, en su caso;
 
+*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
+
 *Adicionada P.O. Extraordinario No. 61 de fecha 18 de mayo de 2010*
 
 IV. Tratándose de Municipios, adicionalmente se requerirá acta de sesión de Cabildo del Ayuntamiento que haya aprobado la contratación del financiamiento; y
@@ -754,6 +760,8 @@ IV. La fecha de publicación de los decretos de autorización emitidos por el Co
 V. La autorización del Ejecutivo del Estado para la contratación del Financiamiento;
 
 VI. En el caso de los Municipios, la autorización de los cabildos correspondientes para la contratación del Financiamiento u Obligación y, en su caso, la autorización del Ejecutivo del Estado como aval solidario;
+
+*Reformado P.O. 7774 Spto. B 8-Marzo-2017*
 
 VII. La cancelación de las inscripciones cuando se acredite el cumplimiento o el pago de los Financiamientos u obligaciones que las generen;
 
@@ -793,7 +801,7 @@ El Titular de la Unidad responsable del Registro Estatal, expedirá las certific
 
 ###### Artículo 51.
 
-Los actos u omisiones que impliquen el incumplimiento a los preceptos establecidos en la Ley de Disciplina Financiera, la presente Ley y demás disposiciones aplicables en la materia, serán sancionados de conformidad con lo previsto en la legislación en materia de responsabilidades administrativas de los servidores públicos y demás disposiciones aplicables, en términos del Título Cuarto de la Constitución Política de los Estados Unidos Mexicanos y del Título Séptimo de la Constitución Política del Estado.
+Los actos u omisiones que impliquen el incumplimiento a los preceptos establecidos en la Ley de Disciplina Financiera, la presente Ley y demás disposiciones aplicables en la materia, serán sancionados de conformidad con lo previsto en la legislación en materia de responsabilidades administrativas de los servidores públicos y demás disposiciones aplicables, en términos del Título Cuarto de la Constitución Política de los Estados Unidos Mexicanos y del Título Séptimo de la Constitución Política del Estado.
 
 *Adicionado en su totalidad P.O. 7774 Spto. B 8-Marzo-2017*
 

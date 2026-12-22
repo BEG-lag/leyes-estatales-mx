@@ -378,6 +378,8 @@ V. Pago de estímulos, y
 
 VI. Préstamos especiales.
 
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
+
 Las prestaciones a que se refieren las fracciones V y VI de este artículo, se ajustarán conforme a las necesidades financieras de cada grupo cotizador, estipulándose en el Reglamento respectivo.
 
 ### TITULO TERCERO · DE LAS PRESTACIONES
@@ -1160,6 +1162,8 @@ III. Pensión por invalidez: a la que tiene derecho los trabajadores que sean de
 
 Para los efecto de la fracción III del artículo anterior, la declaración de invalidez de un trabajador será hecha por peritos médicos designados por las instituciones de seguridad social correspondientes, y validados por la Junta Directiva de la Dirección de Pensiones; se considerará inválido el derechohabiente que por enfermedad o accidente no profesionales, por agotamiento de las fuerzas físicas o mentales, o por defectos físicos o mentales, padezca una afección o se encuentre en un estado que se pueda estimar de naturaleza permanente, por el cual se encuentre imposibilitado para procurarse mediante un trabajo proporcionado a sus fuerzas, a sus capacidades, a su formación, la remuneración habitual que en la misma región perciba un trabajador sano del mismo sexo, semejante capacidad, igual categoría y formación profesional análoga.
 
+*ADICIONADO, P.O. 13 DE OCTUBRE DE 2011*
+
 ###### ARTICULO 116.
 
 La pensión por invalidez se suspenderá:
@@ -1492,6 +1496,8 @@ Las obligaciones de la administración pública estatal de aportar para el soste
 
 #### CAPITULO I · DE LAS PENSIONES
 
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
+
 ###### ARTICULO 137.
 
 Las disposiciones contenidas en este Título serán aplicables a los trabajadores del Subsistema de Telesecundaria, adscritos a la Secretaría de Educación del Gobierno del Estado, sindicalizados, que inicien a trabajar y a cotizar a la Dirección de Pensiones a la entrada en vigor del presente Decreto.
@@ -1549,6 +1555,8 @@ Los trabajadores adscritos al subsistema de telesecundaria sindicalizados que es
 ###### ARTICULO 142.
 
 Cuando un pensionista por incapacidad física o mental recupere sus facultades, la Secretaría de Educación de Gobierno del Estado, avisada oportunamente por la Dirección de Pensiones, tendrá la obligación de restituirle en su empleo si continua apto para el mismo. En tanto no se restituya al trabajador en su empleo, o se le asigne otro en los términos de este artículo, percibirá salario por parte de la dependencia, sustituyendo la pensión. En la concesión de pensiones por incapacidad física o mental transitoria, no será necesario que el trabajador cause baja en el servicio, pues podrá otorgarse aunque esté disfrutando de la licencia temporal correspondiente.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
 
 ###### ARTICULO 143.
 
@@ -1764,6 +1772,8 @@ En todo caso, para poder ser computables tales licencias, se requerirá que el t
 
 DE LAS OBLIGACIONES
 
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
+
 ###### ARTICULO 153.
 
 El derecho a disfrutar de pensión se pierde por resolución judicial de autoridad competente, que expresamente así lo determine.
@@ -1805,6 +1815,8 @@ I. Se encuentre incapacitado para trabajar;
 II. Dependa económicamente de la pensión, y
 
 III. Cuando tenga más de sesenta y cinco años de edad.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
 
 ###### ARTICULO 156.
 
@@ -1857,6 +1869,8 @@ La Dirección de Pensiones entregará a los familiares del extinto la cuota a qu
 ###### ARTICULO 163.
 
 Si no hubiere parientes, la Dirección de Pensiones se encargará de la inhumación con cargo al fondo del-sector telesecundaria, limitando los gastos correspondientes al importe de la cuota establecida en el artículo 161 de esta Ley.
+
+*ADICIONADO, P.O. 26 DE OCTUBRE DE 2013*
 
 ###### ARTICULO 164.
 

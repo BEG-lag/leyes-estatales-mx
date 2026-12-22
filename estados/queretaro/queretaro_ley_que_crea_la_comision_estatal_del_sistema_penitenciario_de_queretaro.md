@@ -224,7 +224,7 @@ II. Haber desempeñado cargos de alto nivel decisorio, cuyo ejercicio requiera c
 
 III. No encontrarse en alguno de los impedimentos para ser miembro del órgano de gobierno, en términos de la legislación aplicable;
 
-IV. Contar con título de Licenciatura en Derecho, Ciencias de la Seguridad o materia afín a la naturaleza de las funciones que habrá́ de desempeñar y tener por lo menos cinco años de ejercicio profesional;
+IV. Contar con título de Licenciatura en Derecho, Ciencias de la Seguridad o materia afín a la naturaleza de las funciones que habrá de desempeñar y tener por lo menos cinco años de ejercicio profesional;
 
 V. Acreditar cuando menos tres años de experiencia en el sistema penitenciario o amplio conocimiento en las materias de Derecho Penal y Reinserción Social;
 
@@ -370,7 +370,7 @@ REFORMA Y ADICIONA
 
 • Ley que reforma, adiciona y deroga diversas disposiciones de la Administración Pública del Estado de Querétaro: publicada el 30 de septiembre de 2021 (P. O. No. 87)
 
-• Fe de erratas de la Ley que reforma, adiciona y deroga diversas disposiciones de la Administración Pública del Estado de Querétaro: publicada el 08 de octubre de 2021 (P.O No.
+• Fe de erratas de la Ley que reforma, adiciona y deroga diversas disposiciones de la Administración Pública del Estado de Querétaro: publicada el 08 de octubre de 2021 (P.O No. 91)
 
 TRANSITORIOS 30 de septiembre de 2021 (P. O. No. 87)
 

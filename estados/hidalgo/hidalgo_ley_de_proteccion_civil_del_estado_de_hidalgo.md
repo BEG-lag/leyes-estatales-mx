@@ -1144,7 +1144,7 @@ VIII Bis.- La suspensión parcial o total de actividades que provoquen Riesgo In
 
 IX.- Las demás que en materia de protección civil determinen las disposiciones reglamentarias y la legislación aplicable, tendientes a evitar que se generen o sigan causándose daños.
 
-Cuando se apliquen las medidas de seguridad previstas anteriormente, se precisará su temporalidad y, en su caso, las acciones para su suspensión.
+Cuando se apliquen las medidas de seguridad previstas anteriormente, se precisará su temporalidad y, en su caso, las acciones para su suspensión.
 
 ###### Artículo 78.
 

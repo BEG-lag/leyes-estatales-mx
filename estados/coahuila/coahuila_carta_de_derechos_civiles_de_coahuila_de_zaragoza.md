@@ -528,7 +528,7 @@ Toda persona tiene derecho, individual o colectivamente, a participar en activid
 
 ###### Artículo 100.
 
-El Estado garantizará la protección por las autoridades competentes de toda persona, individual o colectivamente, frente a toda violencia, amenaza, represalia, discriminación, negativa de hecho o de derecho, presión o cualquier otra acción arbitraria resultante del ejercicio legítimo de los derechos mencionados en la presente Carta.
+El Estado garantizará la protección por las autoridades competentes de toda persona, individual o colectivamente, frente a toda violencia, amenaza, represalia, discriminación, negativa de hecho o de derecho, presión o cualquier otra acción arbitraria resultante del ejercicio legítimo de los derechos mencionados en la presente Carta.
 
 #### CAPÍTULO V · LIBERTAD DE PENSAMIENTO Y CONCIENCIA
 

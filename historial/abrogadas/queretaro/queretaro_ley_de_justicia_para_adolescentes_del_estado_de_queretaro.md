@@ -592,7 +592,7 @@ Cuando se trate de conductas que no estén previstas en el catálogo anterior, p
 
 ###### Artículo 35.
 
-Remitido el caso, el Juez de Preparación de Juicio hará la radicación de inmediato a efecto de citar, en su caso, a la audiencia inicial, a la que deberán concurrir el Ministerio Público, el adolescente imputado asistido de su defensor, los coadyuvantes y, en su caso, quienes ejerzan patria potestad, tutela o custodia del adolescente, cuando así se solicite. (Ref. P. O. No. 71, 29-XI-
+Remitido el caso, el Juez de Preparación de Juicio hará la radicación de inmediato a efecto de citar, en su caso, a la audiencia inicial, a la que deberán concurrir el Ministerio Público, el adolescente imputado asistido de su defensor, los coadyuvantes y, en su caso, quienes ejerzan patria potestad, tutela o custodia del adolescente, cuando así se solicite. (Ref. P. O. No. 71, 29-XI- 14)
 
 ###### Artículo 36.
 
@@ -1622,7 +1622,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES DE 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS TREINTA DÍAS DEL MES DE JULIO DEL AÑO DOS MIL NUEVE.
 
-A T E N T A M E N T E LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. RICARDO MARTÍNEZ ROJAS RUSTRIÁN PRESIDENTE Rúbrica
 

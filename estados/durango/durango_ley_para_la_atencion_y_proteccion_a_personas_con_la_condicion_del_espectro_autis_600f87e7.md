@@ -290,8 +290,6 @@ DIP. MARCO AURELIO ROSALES SARACCO, PRESIDENTE; DIP. BEATRIZ BARRAGÁN GONZÁLEZ
 
 DECRETO 549, LXVI LEGISLATURA, PERIODICO OFICIAL No. 42 DE FECHA 26 DE MAYO DE 2016.
 
-\------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 114, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 55 DE FECHA 11 DE JULIO DE 2019.
 
 ÚNICO.- Se reforma el artículo 1, se reforma el artículo 3, se agrega la fracción VII al artículo 7, se agrega una fracción VII y se recorre la fracción VI a la fracción VII al artículo 12 todos de la Ley para la Atención y Protección de Personas con la Condición de Espectro Autista del Estado de Durango.
@@ -308,8 +306,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. CLAUDIA JULIETA DOMÍNGUEZ ESPINOZA, PRESIDENTE; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. SONIA CATALINA MERCADO GALLEGOS, SECRETARIA. RÚBRICAS.
 
-\------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 548, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 48 BIS DE FECHA 17 DE JUNIO DE 2021.
 
 ARTÍCULO ÚNICO. - Se reforma el artículo 11 de la Ley para la Atención y Protección a Personas con la Condición del Espectro Autista del Estado de Durango.
@@ -325,8 +321,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los 3 días del mes de mayo del año 2021.
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTE; DIP. NANCI CAROLINA VÁSQUEZ LUNA, SECRETARIA; DIP. RAMÓN ROMÁN VÁZQUEZ, SECRETARIO. RÚBRICAS.
-
-\--------------------------------------------------------------------------------------------------------------------------------------------
 
 ARTÍCULO ÚNICO. - Se reforma la fracción XII, recorriéndose la subsecuente de la Ley para la Atención y Protección a Personas con la Condición del Espectro Autista del Estado de Durango.
 

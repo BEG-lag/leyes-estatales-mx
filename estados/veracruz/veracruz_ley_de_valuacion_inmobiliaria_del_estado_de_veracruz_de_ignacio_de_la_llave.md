@@ -4,7 +4,7 @@ slug: veracruz_ley_de_valuacion_inmobiliaria_del_estado_de_veracruz_de_ignacio_d
 kind: ley
 jurisdiction: Veracruz
 last_reform: '2007-08-16'
-articles: 40
+articles: 41
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/VALUACIONT.O..pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
@@ -83,7 +83,11 @@ I. La valuación de bienes nacionales, y
 
 II. Los casos en que la legislación federal o la estatal faculten a persona distinta de las autorizadas por esta Ley, para determinar el valor de los bienes inmuebles.
 
-CAPÍTULO III DEL REGISTRO ESTATAL DE PERITOS VALUADORES DE BIENES INMUEBLES Artículo 9. Se establece el Registro de Peritos Valuadores de bienes inmuebles del Estado de Veracruz, como instrumento de consulta y control del ejercicio profesional de la valuación comercial, y estará a cargo de la Secretaría de Finanzas y Planeación, a través de la Subsecretaría de Ingresos.
+#### CAPÍTULO III · DEL REGISTRO ESTATAL DE PERITOS VALUADORES DE BIENES INMUEBLES
+
+###### Artículo 9.
+
+Se establece el Registro de Peritos Valuadores de bienes inmuebles del Estado de Veracruz, como instrumento de consulta y control del ejercicio profesional de la valuación comercial, y estará a cargo de la Secretaría de Finanzas y Planeación, a través de la Subsecretaría de Ingresos.
 
 ###### Artículo 10.
 
@@ -397,6 +401,6 @@ Dada en el salón de sesiones de la LX Legislatura del Honorable Congreso del Es
 
 Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/001486 de los diputados presidente y secretario de la Sexagésima Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo estatal, a los treinta días del mes de julio del año dos mil siete.
 
-A t e n t a m e n t e Sufragio efectivo. No reelección.
+Atentamente Sufragio efectivo. No reelección.
 
 Licenciado Fidel Herrera Beltrán, Gobernador del Estado.- Rúbrica.

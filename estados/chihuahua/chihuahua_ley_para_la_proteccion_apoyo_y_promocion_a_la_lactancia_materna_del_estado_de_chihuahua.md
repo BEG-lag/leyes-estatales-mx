@@ -28,11 +28,11 @@ La madre, de forma directa o indirecta, tendrá en todo momento el derecho a una
 
 ###### Artículo 3.
 
-La protección, apoyo y promoción de la lactancia materna, será ejercida en corresponsabilidad por madres, padres, quienes ejerzan la patria potestad, tutela, guarda o custodia del lactante. El Estado garantizará el cumplimiento del objeto de la presente Ley en coadyuvancia con el sector público, privado, social, o bien, con quienes se relacionen de manera directa o indirecta en la educación, protección y promoción de la lactancia materna.
+La protección, apoyo y promoción de la lactancia materna, será ejercida en corresponsabilidad por madres, padres, quienes ejerzan la patria potestad, tutela, guarda o custodia del lactante. El Estado garantizará el cumplimiento del objeto de la presente Ley en coadyuvancia con el sector público, privado, social, o bien, con quienes se relacionen de manera directa o indirecta en la educación, protección y promoción de la lactancia materna.
 
 ###### Artículo 4.
 
-La presente Ley se aplicará a las personas en todos los ámbitos, particularmente profesionales, laborales y de servicios, relacionados directa o indirectamente con la lactancia materna y la alimentación óptima de bebés en los que se ejerza la lactancia exclusiva, así como de aquellas niñas y niños cuya lactancia se realice de manera complementaria.
+La presente Ley se aplicará a las personas en todos los ámbitos, particularmente profesionales, laborales y de servicios, relacionados directa o indirectamente con la lactancia materna y la alimentación óptima de bebés en los que se ejerza la lactancia exclusiva, así como de aquellas niñas y niños cuya lactancia se realice de manera complementaria.
 
 ###### Artículo 5.
 
@@ -368,7 +368,7 @@ La persona que incumpla las disposiciones de la presente Ley, será sancionada p
 
 ## TRANSITORIOS
 
-PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Chihuahua.
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Chihuahua.
 
 SEGUNDO.- El Poder Ejecutivo del Estado de Chihuahua, preverá los recursos necesarios para dar cumplimiento a lo previsto por la presente Ley; así como los incentivos y estímulos fiscales necesarios para su operación, en su Presupuesto de Egresos, a partir del Ejercicio Fiscal del año 2024, debiendo guardar los tiempos del proceso legislativo oportunamente en su presentación.
 

@@ -4,7 +4,7 @@ slug: guerrero_ley_organica_del_poder_legislativo_del_estado_de_guerrero_numero_
 kind: ley
 jurisdiction: Guerrero
 last_reform: '2026-05-12'
-articles: 380
+articles: 382
 source: https://congresogro.gob.mx/legislacion/organicas/ARCHI/ley-organica-del-poder-legislativo-del-estado-de-guerrero-231.pdf
 publisher: H. Congreso del Estado de Guerrero
 captured: '2026-12-19'
@@ -256,6 +256,8 @@ En la sesión de instalación de la Comisión Permanente del último periodo de 
 
 Lo anterior, sin perjuicio de que siga realizando, paralelamente, sus funciones Constitucionales como Comisión Permanente.
 
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
+
 ###### ARTÍCULO 15.
 
 El Congreso del Estado para los efectos de notificaciones y comunicados respecto a los procedimientos en trámite, de Diputadas y Diputados electos comunicará al Instituto Electoral y de Participación Ciudadana y al Tribunal Electoral del Estado la declaratoria de la instalación de la Comisión Permanente en funciones de Comisión de Instalación.
@@ -287,6 +289,8 @@ VI. Entregar a la Mesa Directiva electa, mediante acta circunstanciada, la total
 Para los efectos de la presente fracción, la Comisión de Instalación cuidará que los órganos técnicos y administrativos del Congreso del Estado, se ajusten en lo conducente a lo dispuesto en la normatividad en materia de Entrega-Recepción, Fiscalización y Rendición de Cuentas, vigente en el Estado; y,
 
 VII. Dar cumplimiento, en lo que corresponda, al procedimiento de instalación.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 ###### ARTÍCULO 17.
 
@@ -592,6 +596,8 @@ El incumplimiento de lo dispuesto en la fracción X del artículo 26 de la prese
 
 La licencia es la anuencia que otorga el Congreso, o en su caso la Comisión Permanente, a la decisión de las Diputadas y Diputados de separarse temporalmente del ejercicio de su cargo.
 
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
+
 ###### ARTÍCULO 37.
 
 Para obtener licencia, las Diputadas y Diputados presentarán ante el Presidente solicitud por escrito, con firma autógrafa y con señalamiento de la causa. Dicha solicitud será resuelta por el Pleno en la sesión inmediata.
@@ -734,6 +740,8 @@ Las personas asistentes al Recinto Oficial observarán el mayor respeto, silenci
 
 La infracción a lo dispuesto en el párrafo anterior, será sancionada por la Presidenta o Presidente de la Mesa, ordenando abandonar el salón a o las personas responsables; si la conducta observada pudiera constituir la comisión de algún delito, mandará detener a quien o quienes la cometan y, bajo la custodia correspondiente, se pondrán a disposición de la autoridad competente.
 
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
+
 ###### ARTÍCULO 50.
 
 Si las disposiciones ordenadas por la Presidenta o Presidente de la Mesa no bastaran para contener el desorden en el Recinto Oficial, de inmediato levantará la sesión y podrá continuarla en secreto en espacio alterno.
@@ -836,6 +844,8 @@ Abierta la sesión, se someterá a consideración la propuesta de Orden del Día
 
 Si por falta de quórum no pudiera iniciarse una sesión una hora después de la señalada, la Presidenta o Presidente de la Mesa Directiva ordenará se pase lista a las Diputadas y Diputados presentes y se giren comunicaciones a los ausentes, previniéndoles para que acudan a la sesión. Si realizado nuevamente el pase de lista no hubiere quórum se disolverá la reunión y la Presidenta o Presidente de la Mesa Directiva convocará para otra fecha. Lo anterior, sin perjuicio de la sanción a que se hagan acreedores los ausentes
 
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
+
 ###### ARTÍCULO 57.
 
 Mientras la Secretaria o Secretario de la Mesa Directiva esté dando cuenta de los asuntos, la otra o el otro anotarán en los expedientes los trámites que sobre los mismos recaigan.
@@ -843,6 +853,8 @@ Mientras la Secretaria o Secretario de la Mesa Directiva esté dando cuenta de l
 ###### ARTÍCULO 58.
 
 Cuando el Congreso del Estado se reúna en períodos de Sesiones extraordinarias, se ocupará exclusivamente del asunto o asuntos contenidos en la convocatoria y orden del día aprobadas para tal efecto.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 ###### ARTÍCULO 59.
 
@@ -939,6 +951,8 @@ I. La relación de Diputadas y Diputados asistentes, conforme a lo dispuesto en 
 II. Los nombres de las Diputadas y Diputados que se encuentran en los supuestos a que se refieren las fracciones I, II y IV del artículo 34 de esta Ley Orgánica, y,
 
 III. Los nombres de quienes previamente justificaron su inasistencia u obtuvieron permiso de la Presidenta o Presidente de la Mesa Directiva.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 ###### ARTÍCULO 68.
 
@@ -1522,6 +1536,8 @@ III.- Se formará una lista hasta con dos oradoras u oradores a favor y dos en c
 
 IV.- Concluidas las intervenciones se consultará al Pleno si es de aprobarse o no la moción, a fin de proceder en consecuencia.
 
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
+
 ###### ARTÍCULO 115.
 
 La moción para solicitar la remoción de una o un integrante de la Mesa se desahogará en los términos previstos en esta Ley Orgánica y su Reglamento.
@@ -1828,6 +1844,8 @@ La conformación de la Mesa Directiva se comunicará a las personas Titulares de
 
 Las faltas de la Presidenta o Presidente a la sesión, serán suplidas por la Primera o Primer Vicepresidente y las de éste por la Segunda o Segundo Vicepresidente, con todas las facultades y obligaciones correspondientes
 
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
+
 ###### ARTÍCULO 127.
 
 Las faltas de las Secretarias y Secretarios propietarios serán cubiertas por sus suplentes, en caso de ausencia de éstos, se cubrirán por quienes designe el Pleno o la Comisión Permanente.
@@ -1984,6 +2002,8 @@ Conforme a la declaración de la Gobernadora o Gobernador Electo del Estado Libr
 
 La Presidenta o Presidente de la Mesa Directiva permanecerá sentado en su lugar, cuando haga uso de la palabra en el ejercicio de sus atribuciones, no será así cuando en el uso de sus derechos de Diputada o Diputado, presente iniciativas o proposiciones o participe en el debate; en tales casos, hará uso de la Tribuna en el turno que le corresponda, en los términos que prevea esta Ley Orgánica y su Reglamento.
 
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
+
 ###### ARTÍCULO 135.
 
 Las resoluciones de la Presidenta o Presidente de la Mesa Directiva podrán ser impugnadas por cualquiera de las Diputadas y Diputados, debiéndose tomar el acuerdo respectivo por mayoría de votos.
@@ -2109,6 +2129,8 @@ En el último día de su ejercicio, la Comisión Permanente deberá tener formad
 La Junta de Coordinación Política es la expresión de la diversidad política y pluralidad ideológica que compone la Legislatura al Congreso del Estado. Se constituye como el órgano colegiado facultado para ejercer el gobierno y en el que se impulsan entendimientos y convergencias, a fin de alcanzar y facilitar los consensos que coadyuven a la gobernabilidad democrática del Congreso del Estado, para que el Pleno y la Comisión Permanente estén en condiciones de pronunciar las decisiones que constitucional y legalmente le corresponden.
 
 La Junta de Coordinación Política fungirá como órgano de coordinación a fin de optimizar el ejercicio de las funciones legislativas, políticas, administrativas y en general de todas aquellas que se estimen necesarias para la buena marcha del Congreso del Estado.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 ###### ARTÍCULO 146.
 
@@ -2490,6 +2512,8 @@ La Coordinadora o Coordinador del Grupo Parlamentario o de la Representación a 
 
 A las sesiones de las Comisiones o Comités asistirán sus integrantes con derecho a voz y voto; las Diputadas y Diputados podrán asistir a las sesiones de las Comisiones o Comités de las que no son integrantes, solo con derecho a voz. En las sesiones de las Comisiones de Examen Previo e Instructora solo asistirán sus integrantes y aquellas personas que sean parte en los asuntos en desahogo, de acuerdo al procedimiento instaurado en la Ley de Responsabilidades de los Servidores Públicos del Estado y de los Municipios de Guerrero.
 
+*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
+
 ###### ARTÍCULO 168.
 
 Las Presidentas y Presidentes de las Comisiones y de los Comités, previo acuerdo de la mayoría de sus integrantes, podrán invitar a reunión de trabajo, solicitar información y/o documentación a las personas titulares de las Dependencias, Entidades y Órganos con Autonomía Técnica de los Poderes Ejecutivo, Legislativo y Judicial; de los Órganos Autónomos; así como, de los Ayuntamientos del Estado, cuando se trate de un asunto sobre su ramo o área de trabajo y sus atribuciones.
@@ -2519,6 +2543,8 @@ Para el desempeño de sus funciones cada Comisión y Comité, podrá contar con 
 La persona que asuma la titularidad de la Secretaría Técnica de cada Comisión o Comité, tendrá que ser la idónea para ese cargo, contando con la capacidad, la aptitud, la disposición, la eficacia, la eficiencia y el conocimiento profesional en la materia que corresponda, de conformidad con los requisitos establecidos en el Reglamento de esta Ley Orgánica.
 
 Derivado de lo anterior y en razón a las características del cargo, la Secretaria o Secretario Técnico será contratado, durante el periodo de la Legislatura respectiva, preferentemente mediante la prestación de servicios profesionales.
+
+*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 ###### ARTÍCULO 172.
 
@@ -2694,6 +2720,8 @@ III. El catálogo de los recursos materiales asignados a la Comisión, y,
 
 IV. La memoria de labores de la Comisión, que se publicará en la Gaceta. Un ejemplar de la misma se entregará al Archivo Histórico y Memoria Legislativa y otro a la Biblioteca.
 
+*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
+
 ###### ARTÍCULO 181.
 
 Las Secretarias y Secretarios de las Comisiones cumplirán las funciones siguientes:
@@ -2753,6 +2781,8 @@ IV. El Proyecto de Orden del Día: y,
 V. Rúbrica de la Presidenta o Presidente o, en su caso, de quien convoque. Junto con la convocatoria se enviarán a las y los integrantes de cada Comisión los documentos que sustenten el desahogo del Orden del Día..
 
 Junto con la convocatoria se enviarán a los integrantes de cada Comisión los documentos que sustenten el desahogo del Orden del Día.
+
+*REFORMADO P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 ###### ARTÍCULO 185.
 
@@ -2997,6 +3027,8 @@ Para la creación, integración y funcionamiento de los Comités, serán aplicab
 #### CAPÍTULO NOVENO · DE LOS ÓRGANOS ADMINISTRATIVOS Y TÉCNICOS
 
 ##### SECCIÓN I · DISPOSICIONES GENERALES
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 ###### ARTÍCULO 200.
 
@@ -3262,7 +3294,11 @@ El Órgano Interno de Control propondrá a la Junta de Coordinación, las polít
 
 En el desempeño de sus funciones, el Órgano Interno de Control contará con el apoyo y la colaboración de las personas Titulares de los Órganos Técnico-Administrativos y de la Auditoría Superior del Estado.
 
-*REFORMADO, P.O. EDICIÓN No. 33 ALCANCE III, VIERNES 23 DE ABRIL DE 2021) DECRETO No. 706 ARTÍCULO 218. El Órgano Interno de Control, tendrá las siguientes atribuciones:*
+*REFORMADO, P.O. EDICIÓN No. 33 ALCANCE III, VIERNES 23 DE ABRIL DE 2021) DECRETO No. 706*
+
+###### ARTÍCULO 218.
+
+El Órgano Interno de Control, tendrá las siguientes atribuciones:
 
 I. Las que contempla la Ley Número 465 de Responsabilidades Administrativas para el Estado de Guerrero;
 
@@ -3572,6 +3608,8 @@ Las Iniciativas suscritas por la persona Titular del Poder Ejecutivo del Estado,
 
 El derecho de iniciar leyes o decretos compete a las Ciudadanas y/o ciudadanos en un número equivalente a cuando menos al 0.2 % de la lista nominal de electores vigente en el Estado de Guerrero.
 
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
+
 ###### ARTÍCULO 237.
 
 La iniciativa popular, además de los requisitos que establece la Ley número 684 de Participación Ciudadana del Estado Libre y Soberano de Guerrero, deberá:
@@ -3633,6 +3671,8 @@ El turno es la resolución de trámite dictada por la Presidencia de la Mesa Dir
 Toda iniciativa o Proyecto de Ley o Decreto se turnará a Comisiones, para su análisis, discusión y dictamen.
 
 Los Proyectos que formule la Comisión de Estudios Constitucionales y Jurídicos, que se refieran al régimen interior del Congreso, se someterán directamente al Pleno como dictamen y se sujetará a las reglas establecidas en esta Ley Orgánica, para su discusión y votación.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 ###### ARTÍCULO 242.
 
@@ -3702,6 +3742,8 @@ Los dictámenes legislativos son los documentos formulados en Comisiones, por lo
 
 Al emitir dictamen las Comisiones propondrán aprobar, modificar o desechar, parcial o totalmente, Iniciativas o Proyectos.
 
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
+
 ###### ARTÍCULO 249.
 
 Inmediatamente después de que se reciba una iniciativa o Proyecto, la o el, las o los Presidentes de la o las Comisiones respectivas lo harán del conocimiento de sus integrantes para recabar sus comentarios y propuestas, con la finalidad de proceder a dictaminar.
@@ -3738,7 +3780,11 @@ La opinión será analizada en el dictamen, independientemente de su carácter n
 
 Para su publicación conjunta, las Comisiones anexarán al dictamen copia de la opinión recibida.
 
-*REFORMADO, P.O. EDICIÓN No. 33 ALCANCE III VIERNES 23 DE ABRIL DE 2021) DECRETO No. 706 ARTÍCULO 252. Cuando un asunto se turne a dos o más Comisiones, el Proyecto de dictamen formulado por la Comisión coordinadora se someterá a la consideración de las otras dictaminadoras, a fin de incorporar sus observaciones y propuestas.*
+*REFORMADO, P.O. EDICIÓN No. 33 ALCANCE III VIERNES 23 DE ABRIL DE 2021) DECRETO No. 706*
+
+###### ARTÍCULO 252.
+
+Cuando un asunto se turne a dos o más Comisiones, el Proyecto de dictamen formulado por la Comisión coordinadora se someterá a la consideración de las otras dictaminadoras, a fin de incorporar sus observaciones y propuestas.
 
 Una vez puestos de acuerdo los responsables de su formulación en las Comisiones Unidas, el Proyecto de dictamen se distribuirá a todas las y los integrantes de las mismas, por lo menos, veinticuatro horas antes de la reunión en que deba discutirse y votarse.
 
@@ -3759,6 +3805,8 @@ Todo Dictamen deberá ser firmado por las y los integrantes de las Comisiones; l
 De no presentar voto particular, las Diiputadas (SIC) y Diputados que voten en contra o en abstención, lo podrán hacer constar con esos términos junto a su firma en el dictamen.
 
 Si una, uno o más integrantes de las Comisiones disienten de la mayoría a favor del dictamen, podrán presentar voto particular en los términos de esta Ley.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 ###### ARTÍCULO 255.
 
@@ -3843,6 +3891,8 @@ Durante la lectura de un dictamen a cargo de una Secretaria o ecretario (SIC) de
 ###### ARTÍCULO 262.
 
 Previo al inicio del debate sobre un dictamen, las Comisiones involucradas podrán designar a una o uno de sus integrantes para presentarlo al Pleno, en el tiempo disponible en la presente Ley Orgánica. Dicha presentación no surtirá efectos de primera ni segunda lecturas. En la presentación de un dictamen no procederán interrupciones a la o el orador.
+
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
 
 ###### ARTÍCULO 263.
 
@@ -4430,6 +4480,8 @@ De ser el caso, con el citatorio se enviarán a las y los comparecientes las pre
 
 En el caso de que la Junta de Coordinación o las Comisiones enfrenten alguna dificultad u obstrucción debida a la persona servidora pública compareciente, la Junta de Coordinación se dirigirá en queja a la persona Titular del Poder Ejecutivo del Estado o del órgano autónomo de que se trate, para los efectos procedentes.
 
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
+
 ###### ARTÍCULO 309.
 
 Las Diputadas y Diputados podrán formular preguntas e interpelaciones a las personas servidoras públicas referidas en el Artículo 89 constitucional, sin mediar comparecencia, para ello se presentarán por escrito y firmadas por las Diputadas y Diputados que las formulen en lo individual o en grupo.
@@ -4756,6 +4808,8 @@ II. . La suspensión, es la sanción que consiste en la privación temporal del 
 
 III. . La revocación, consiste en la anulación del mandato de uno o más de las y los integrantes del Ayuntamiento; implica a su vez, su destitución
 
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
+
 ###### ARTÍCULO 339.
 
 Los procedimientos para la suspensión o desaparición de un Ayuntamiento; la suspensión o revocación del cargo o mandato de una, uno o más de sus integrantes, se seguirán conforme a las causales y trámite que señala la Ley Orgánica del Municipio Libre del Estado e invariablemente deberán dar lugar a la presentación de las pruebas idóneas; y las y los implicados, tendrán derecho a ofrecer y desahogar pruebas y alegar lo que a su derecho convenga.
@@ -4882,6 +4936,8 @@ III. A quienes así lo determine la Presidenta o Presidente de la Mesa Directiva
 
 Tratándose de sesiones solemnes, las Secretarias y Secretarios de la Mesa Directiva deberán dejar vacantes los lugares que les correspondan y ocuparán los que al efecto se les habiliten para cumplir con sus funciones.
 
+*REFORMADO, P.O. EDICIÓN No. 47 ALCANCE I, VIERNES 13 DE JUNIO DE 2025*
+
 ###### ARTÍCULO 352.
 
 En las sesiones a las que acudan gobernadoras y gobernadores de otras Entidades, personas funcionarias de alto nivel de la Federación, del Estado o de otras Entidades Federativas, de los Municipios, integrantes del cuerpo diplomático y consular, o quien así lo determine la Presidenta o Presidente de la Mesa Directiva, se destinarán lugares preferentes para dichas personas.
@@ -4950,7 +5006,7 @@ Toda infracción a esta norma será castigada en términos de las Leyes de respo
 
 ###### ARTÍCULO 359.
 
-La Dirección de Comunicación será́ la responsable de difundir la información oficial sobre las actividades desarrolladas por el Pleno, los Órganos Directivos, las Comisiones y los Comités del Congreso, así́ como por las Diputadas y los Diputados, en los términos de esta Ley Orgánica, su Reglamento y demás disposiciones aplicables.
+La Dirección de Comunicación será la responsable de difundir la información oficial sobre las actividades desarrolladas por el Pleno, los Órganos Directivos, las Comisiones y los Comités del Congreso, así como por las Diputadas y los Diputados, en los términos de esta Ley Orgánica, su Reglamento y demás disposiciones aplicables.
 
 La Dirección de Comunicación garantizará el respeto a los derechos a la libertad de expresión, de información y a la libertad de prensa, en tanto que brindará las facilidades necesarias y las condiciones suficientes a las personas representantes de los medios de información, para el desempeño de sus tareas.
 
@@ -5210,7 +5266,7 @@ SEGUNDO. Se abroga la Ley Orgánica del Poder Legislativo del Estado de Guerrero
 
 TERCERO. Conforme a lo establecido en el Artículo Octavo del Decreto número 453 por el que se reforman y adicionan diversas disposiciones de la Constitución Política del Estado Libre y Soberano de Guerrero, publicada en el Periódico Oficial del Gobierno del Estado el 29 de abril de 2014, la Sexagésima Primera Legislatura, llevará a cabo los periodos de Sesiones en los términos siguientes:
 
-El Congreso del Estado se reunirá́ en tres periodos de Sesiones ordinarias por año de ejercicio.
+El Congreso del Estado se reunirá en tres periodos de Sesiones ordinarias por año de ejercicio.
 
 El primero se iniciará el 13 de septiembre y se clausurará el 15 de enero;
 

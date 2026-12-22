@@ -345,7 +345,7 @@ A P É N D I C E
 
 LEY 85; B. O. No. 51 SECCIÓN IV; de fecha 23 de diciembre de 2019.
 
-Í N D I C E
+ÍNDICE
 
 LEY 10
 

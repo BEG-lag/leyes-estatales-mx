@@ -992,7 +992,7 @@ Asimismo, podrá condenar al responsable a pagar a la Convocante y en su caso, a
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE PROYECTOS PARA PRESTACIÓN DE SERVICIOS DEL ESTADO LIBRE Y SOBERANO DE PUEBLA; publicada en el Periódico Oficial del Estado, el viernes 11 de febrero de 2011, Número 4, Séptima Sección, Tomo CDXXX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE PROYECTOS PARA PRESTACIÓN DE SERVICIOS DEL ESTADO LIBRE Y SOBERANO DE PUEBLA; publicada en el Periódico Oficial del Estado, el viernes 11 de febrero de 2011, Número 4, Séptima Sección, Tomo CDXXX).**
 
 ARTÍCULO PRIMERO.- Esta Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1006,7 +1006,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del Decreto del Honorable Congreso del Estado, por el que se reforma el artículo 18 de la Ley de Proyectos para Prestación de Servicios del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el lunes 12 de diciembre de 2011, Número 5, Segunda Sección, Tomo CDXL).
+**(Del Decreto del Honorable Congreso del Estado, por el que se reforma el artículo 18 de la Ley de Proyectos para Prestación de Servicios del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el lunes 12 de diciembre de 2011, Número 5, Segunda Sección, Tomo CDXL).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1020,7 +1020,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del Decreto del Honorable Congreso del Estado, por el que se adicionan un tercer y un cuarto párrafos al artículo 18 de la Ley de Proyectos para Prestación de Servicios del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el viernes 31 de agosto de 2012, Número 14, Quinta Sección, Tomo CDXLVIII).
+**(Del Decreto del Honorable Congreso del Estado, por el que se adicionan un tercer y un cuarto párrafos al artículo 18 de la Ley de Proyectos para Prestación de Servicios del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el viernes 31 de agosto de 2012, Número 14, Quinta Sección, Tomo CDXLVIII).**
 
 PRIMERO.- El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.
 
@@ -1032,7 +1032,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del Decreto del Honorable Congreso del Estado, por el que se REFORMA el primer párrafo del artículo 18, el 19, el 54 y el 61; y se ADICIONA el último párrafo del artículo 18 y el 52 Bis; todos de la Ley de Proyectos para la Prestación de Servicios del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 19 de septiembre de 2012, Número 8, Cuarta Sección, Tomo CDXLIX).
+**(Del Decreto del Honorable Congreso del Estado, por el que se REFORMA el primer párrafo del artículo 18, el 19, el 54 y el 61; y se ADICIONA el último párrafo del artículo 18 y el 52 Bis; todos de la Ley de Proyectos para la Prestación de Servicios del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 19 de septiembre de 2012, Número 8, Cuarta Sección, Tomo CDXLIX).**
 
 PRIMERO.- El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.
 
@@ -1044,7 +1044,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

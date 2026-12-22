@@ -194,7 +194,7 @@ Los recursos se destinarán para la ejecución y operación de las Medidas y la 
 
 ###### Artículo 20.
 
-El beneficiario podrá́ en todo momento acudir ante la Coordinación Estatal para solicitar una revisión de las Medidas Preventivas, Medidas de Protección, Medidas Urgentes de Protección, Estudio de Evaluación de Riesgo o Estudio de Evaluación de Acción Inmediata, determinadas por el Mecanismo.
+El beneficiario podrá en todo momento acudir ante la Coordinación Estatal para solicitar una revisión de las Medidas Preventivas, Medidas de Protección, Medidas Urgentes de Protección, Estudio de Evaluación de Riesgo o Estudio de Evaluación de Acción Inmediata, determinadas por el Mecanismo.
 
 ###### Artículo 21.
 
@@ -296,7 +296,7 @@ Dado en la residencia del Poder Ejecutivo, en Victoria, Capital del Estado de Ta
 
 ATENTAMENTE.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- FRANCISCO JAVIER GARCÍA CABEZA DE VACA.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.- CÉSAR AUGUSTO VERÁSTEGUI OSTOS.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. LXIV-554, DEL 30 DE JUNIO DE 2021 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 83, DEL 14 DE JULIO DE 2021.
 

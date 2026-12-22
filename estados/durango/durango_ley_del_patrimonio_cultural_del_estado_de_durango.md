@@ -1279,8 +1279,6 @@ DIP. CLAUDIA ERNESTINA HERNÁNDEZ ESPINO, PRESIDENTA.- DIP. RENE CARREÓN GÓMEZ
 
 DECRETO 4, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 39, DE FECHA 11/11/2007
 
-\------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 481, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 39, DE FECHA 16 DE MAYO DE 2010.
 
 ARTÍCULO PRIMERO.- SE REFORMAN LOS ARTÍCULOS 10, 15 FRACCIÓN VIII, 59, 66, 68 Y 69 TODOS DE LA LEY DEL PATRIMONIO CULTURAL DEL ESTADO DE DURANGO
@@ -1299,13 +1297,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. NOEL FLORES REYES, PRESIDENTE.- DIP. FRANCISCO VILLA MACIEL, SECRETARIO.- DIP. MA. ASENCIÓN I. MARTÍNEZ ZABALA, SECRETARIA.- RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 183, LXVI LEGISLATURA, PERIÓDICO OFICIAL No. 92, DE FECHA 16 DE NOVIEMBRE DE 2014.
 
 ARTÍCULO ÚNICO.- Se reforman las fracciones lll y lV del artículo 12 y se le adicionan las fracciones V, Vl y Vll; se adiciona un segundo párrafo al artículo 76 y se adiciona al Capítulo X una sección tercera denominada de la “Coordinación y Colaboración con la Federación”, misma que comprende los artículos 112 BIS y 112 BIS1, todos de la Ley del Patrimonio Cultural del Estado de Durango para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -1317,13 +1313,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. ISRAEL SOTO PEÑA, SECRETARIO; DIP. JOSÉ ALFREDO MARTÍNEZ NÚÑEZ, SECRETARIO; DIP. RICARDO DEL RIVERO MARTÍNEZ, SECRETARIO. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 401, LXVI LEGISLATURA, PERIÓDICO OFICIAL No. 72, DE FECHA 6 DE SEPTIEMBRE DE 2015.
 
 ARTÍCULO ÚNICO.- Se reforma el artículo 4 fracciones XXXVI y XXXVII y se adiciona la fracción XXXVIII; se adicionan un segundo párrafo al artículo 31; y el artículo 35 BIS todos de la Ley de Patrimonio Cultural del Estado de Durango, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -1334,8 +1328,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (18) dieciocho días del mes de Agosto del año (2015) dos mil quince
 
 DIP. LUIS IVÁN GURROLA VEGA, PRESIDENTE; DIP. AGUSTÍN BERNARDO BONILLA SAUCEDO, SECRETARIO; DIP. ARTURO KAMPFNER DÍAZ, SECRETARIO.
-
-\-------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 224, LXVII LEGISLATURA, PERIODICO OFICIAL No. 92 DE FECHA 16 DE NOVIEMBRE DE 2017.
 

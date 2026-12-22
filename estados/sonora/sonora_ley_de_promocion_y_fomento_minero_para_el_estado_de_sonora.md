@@ -374,7 +374,7 @@ ARTÍCULO SEGUNDO.- El Titular del Poder Ejecutivo deberá integrar el Consejo d
 
 ARTÍCULO TERCERO.- El Titular del Poder Ejecutivo deberá emitir el Reglamento de la presente Ley, dentro de los sesenta días siguientes a la entrada en vigor de la misma.
 
-TRANSITORIO DEL DECRETO 140
+**TRANSITORIO DEL DECRETO 140**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -384,7 +384,7 @@ LEY 83; B. O. No. 42, sección II, de fecha 22 de noviembre de 2007.
 
 Decreto No. 140; B. O. 29, sección V; de fecha 08 de octubre de 2020, que reforma el artículo 18.
 
-I N D I C E
+INDICE
 
 TITULO PRIMERO……………………………………………………………………………………………5
 

@@ -1093,8 +1093,6 @@ De acuerdo a las costumbres y tradiciones del Municipio, la administración del 
 
 Serán las cuotas que apruebe su órgano de gobierno, las que deberán ser fijadas en UMA y debidamente publicadas en el Periódico Oficial del Gobierno del Estado.
 
-.
-
 ###### Artículo 50.
 
 Las cuotas de recuperación que fije el sistema DIF municipal, por la prestación de servicios de acuerdo con la Ley de Asistencia Pública, se fijarán por su propio Consejo, debiendo el Ayuntamiento ratificarlas o modificarlas.

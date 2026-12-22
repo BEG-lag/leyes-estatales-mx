@@ -232,9 +232,9 @@ Todas las acciones que se emprendan para la investigación y búsqueda de person
 
 Las autoridades de búsqueda e investigación en el ámbito de sus competencias se coordinarán con la Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado para efectos de salvaguardar sus derechos, de conformidad con la Ley para la Protección y Defensa de los Derechos de Niñas, Niños y Adolescentes del Estado de Baja California y las demás disposiciones aplicables, en la que la referida autoridad realizará las siguientes acciones:
 
-I. La Procuraduría para Niñas, Niños y Adolescentes prestará servicios de asesoría a las personas familiares de niñas, niños y adolescentes desaparecidos, sin perjuicio de los servicios que presten la Comisión Local de Búsqueda y la Comisión Ejecutiva Estatal;
+I. La Procuraduría para Niñas, Niños y Adolescentes prestará servicios de asesoría a las personas familiares de niñas, niños y adolescentes desaparecidos, sin perjuicio de los servicios que presten la Comisión Local de Búsqueda y la Comisión Ejecutiva Estatal;
 
-II. La Procuraduría para Niñas, Niños y Adolescentes podrá́ llevar la representación en suplencia de niñas, niños y adolescentes desaparecidos, sin perjuicio de las atribuciones que le correspondan al Ministerio Público; y,
+II. La Procuraduría para Niñas, Niños y Adolescentes podrá llevar la representación en suplencia de niñas, niños y adolescentes desaparecidos, sin perjuicio de las atribuciones que le correspondan al Ministerio Público; y,
 
 III. Asimismo, podrá intervenir oficiosamente, con representación coadyuvante, en las acciones de búsqueda y localización que realice la Comisión Local de Búsqueda o en las investigaciones que conduzca la Fiscalía Especializada.
 
@@ -266,7 +266,7 @@ VII. Se adoptarán medidas para brindar la máxima seguridad y protección de la
 
 VIII. Las autoridades de búsqueda e investigación a cargo de la coordinación con la Procuraduría para Niñas, Niños y Adolescentes, también establecerán la comunicación con las familias, para efecto de salvaguardar sus derechos;
 
-IX. Al respecto de las medidas de la reparación integral, la Comisión Ejecutiva Estatal, sin detrimento de la reparación integral del daño, adoptará de forma prioritaria y preferente todas las medidas idóneas de ayuda, asistencia y atención que permitan la pronta recuperación física, mental o emocional de las víctimas niñas, niños y adolescentes, así como, aquellas que permitan la realización de su proyecto de vida, garantizando en todo momento su participación; y,
+IX. Al respecto de las medidas de la reparación integral, la Comisión Ejecutiva Estatal, sin detrimento de la reparación integral del daño, adoptará de forma prioritaria y preferente todas las medidas idóneas de ayuda, asistencia y atención que permitan la pronta recuperación física, mental o emocional de las víctimas niñas, niños y adolescentes, así como, aquellas que permitan la realización de su proyecto de vida, garantizando en todo momento su participación; y,
 
 X. La Comisión Ejecutiva Estatal deberá tomar en cuenta y considerar las causas, efectos y consecuencias del hecho victimizante, los aspectos culturales, éticos, afectivos, educativos y de salud de niñas, niños y adolescentes, de acuerdo con su edad, desarrollo evolutivo, cognoscitivo y madurez.
 
@@ -1082,7 +1082,7 @@ II. Cuando se sospeche que la víctima ha sido privada de la vida, realizar las 
 
 ###### Artículo 51.
 
-En el supuesto previsto en el artículo 47, fracción II de esta Ley, la Fiscalía Especializada deberá iniciar la investigación de oficio, sin dilación, de forma exhaustiva e imparcial, y contará con la facultad de atracción respecto de toda investigación llevada a cabo por cualquier Agente del Ministerio Público, que hubiese tenido conocimiento primero de hechos que pudiesen ser constitutivos de una Desaparición Forzada de Personas, desaparición de persona cometido por particulares o delitos vinculados en términos de la Ley General y lo que establezca el Protocolo Homologado de Investigación y el Código Nacional de Procedimientos Penales.
+En el supuesto previsto en el artículo 47, fracción II de esta Ley, la Fiscalía Especializada deberá iniciar la investigación de oficio, sin dilación, de forma exhaustiva e imparcial, y contará con la facultad de atracción respecto de toda investigación llevada a cabo por cualquier Agente del Ministerio Público, que hubiese tenido conocimiento primero de hechos que pudiesen ser constitutivos de una Desaparición Forzada de Personas, desaparición de persona cometido por particulares o delitos vinculados en términos de la Ley General y lo que establezca el Protocolo Homologado de Investigación y el Código Nacional de Procedimientos Penales.
 
 ###### Artículo 52.
 
@@ -1126,7 +1126,7 @@ I. Noticia: Cuando se trate de una Noticia, las autoridades que no pertenezcan a
 
 II. Reporte: El Reporte puede realizarse las veinticuatro horas del día, todos los días del año, por cualquiera de los siguientes medios: Telefónico, a través de la línea telefónica habilitada para tal efecto; medios digitales; o presencial, ante la Comisión de Búsqueda y el Ministerio Público. En el caso de reportes realizados en términos de las fracciones I y II de este artículo, la autoridad que tome conocimiento de la imposibilidad de localizar a una persona debe recabar, en el menor tiempo posible, la información necesaria para iniciar la búsqueda de la persona, subir dicha información al registro nacional y entregar a los deportantes el Folio Único de Búsqueda, apegándose a lo establecido en el artículo 87 de la Ley General; y,
 
-III. Denuncia: La presentación de denuncias se sujetará a lo dispuesto en el Código Nacional de Procedimientos Penales. Cualquier Agente del Ministerio Público tiene la obligación de recibir, sin dilación, las denuncias relacionadas con la probable comisión de hechos constitutivos de los delitos en materia de la Ley General y remitir de manera inmediata a la Fiscalía Especializada. En caso de que al momento de presentarse la denuncia, se debe otorgar al denunciante el documento que acredite el reconocimiento de la calidad de víctima, conforme a lo establecido en la Ley General de Víctimas y Ley Estatal de Víctimas para el Estado de Baja California.
+III. Denuncia: La presentación de denuncias se sujetará a lo dispuesto en el Código Nacional de Procedimientos Penales. Cualquier Agente del Ministerio Público tiene la obligación de recibir, sin dilación, las denuncias relacionadas con la probable comisión de hechos constitutivos de los delitos en materia de la Ley General y remitir de manera inmediata a la Fiscalía Especializada. En caso de que al momento de presentarse la denuncia, se debe otorgar al denunciante el documento que acredite el reconocimiento de la calidad de víctima, conforme a lo establecido en la Ley General de Víctimas y Ley Estatal de Víctimas para el Estado de Baja California.
 
 La Noticia, el Reporte o la denuncia pueden realizarse en forma anónima, sin que sea necesaria la ratificación de la denuncia. La autoridad que reciba una Noticia, Reporte o denuncia deberá informar inmediatamente a la Fiscalía Especializada, la que iniciará sin dilación alguna la investigación y asignará el número de carpeta correspondiente.
 

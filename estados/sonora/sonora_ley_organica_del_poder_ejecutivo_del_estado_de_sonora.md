@@ -838,7 +838,7 @@ V. Designar mediante procedimientos simplificados de licitación o de manera dir
 
 VI. Realizar, para el ejercicio de sus atribuciones, visitas, inspecciones, auditorías, revisiones, fiscalizaciones, verificaciones y demás actos sustantivos inherentes a su competencia, así como determinar las observaciones que se generen y promover en las dependencias y entidades la realización de acciones preventivas y correctivas que se requieran, y evaluar el cumplimiento de las medidas requeridas;
 
-VII. Fiscalizar y evaluar el cumplimiento normativo, en su caso, de las dependencias y entidades, en lo relativo a: sistemas de registro y contabilidad, contratación y pago de personal, contratación de servicios de cualquier naturaleza, obra pública, adquisiciones, arrendamientos, conservación, uso, destino, afectación, enajenación y bajo de bienes muebles e inmuebles, concesiones, almacenes y demás activos y recursos de la Administración Pública Estatal; así́ como de las obligaciones derivadas en materia de planeación, programación, presupuestación, ingresos, egresos, financiamientos, inversión, deuda, patrimonio, fondos y valores de la propiedad o al cuidado del Poder Ejecutivo;
+VII. Fiscalizar y evaluar el cumplimiento normativo, en su caso, de las dependencias y entidades, en lo relativo a: sistemas de registro y contabilidad, contratación y pago de personal, contratación de servicios de cualquier naturaleza, obra pública, adquisiciones, arrendamientos, conservación, uso, destino, afectación, enajenación y bajo de bienes muebles e inmuebles, concesiones, almacenes y demás activos y recursos de la Administración Pública Estatal; así como de las obligaciones derivadas en materia de planeación, programación, presupuestación, ingresos, egresos, financiamientos, inversión, deuda, patrimonio, fondos y valores de la propiedad o al cuidado del Poder Ejecutivo;
 
 VIII. Tramitar el procedimiento de mediación, conciliación y Recursos de Inconformidad y en materia de Adquisiciones y Obra Pública, así como los de carácter sancionatorio por presunto incumplimiento de los convenios, contratos o pedidos que celebren los particulares con las dependencias y entidades de la Administración Pública Estatal o sobre actos ocurridos en el desarrollo del procedimiento de contratación, salvo los casos en que otras leyes establezcan procedimientos de impugnación diferentes;
 
@@ -1816,7 +1816,7 @@ ARTICULO TERCERO.- Las entidades paraestatales existentes tendrán un plazo de t
 
 ARTICULO CUARTO.- La presente Ley entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-ARTICULOS TRANSITORIOS DE LAS LEYES QUE MODIFICAN LA LEY NUMERO 26, ORGANICA DEL PODER EJECUTIVO.
+**ARTICULOS TRANSITORIOS DE LAS LEYES QUE MODIFICAN LA LEY NUMERO 26, ORGANICA DEL PODER EJECUTIVO.**
 
 LEY NUMERO 37
 
@@ -1900,7 +1900,7 @@ ARTICULO TERCERO.- Se derogan en los diversos ordenamientos, las disposiciones q
 
 ARTICULO CUARTO.- Se derogan todas las disposiciones que se opongan a lo dispuesto en esta Ley.
 
-TRANSITORIOS DEL DECRETO No 52
+**TRANSITORIOS DEL DECRETO No 52**
 
 ARTICULO PRIMERO.- El presente Decreto entrará en vigor el primero de enero de 2004.
 
@@ -1918,7 +1918,7 @@ ARTICULO SÉPTIMO.- El Ejecutivo del Estado deberá expedir el Reglamento Interi
 
 ARTICULO OCTAVO.- Las atribuciones que la Ley de Bienes y Concesiones del Estado de Sonora le otorga a la Secretaría de Finanzas, serán asumidas por la Secretaría de Hacienda que se crea en virtud de este Decreto.
 
-TRANSITORIOS DEL DECRETO 63
+**TRANSITORIOS DEL DECRETO 63**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -1932,7 +1932,7 @@ ARTÍCULO QUINTO.- En los fideicomisos, mandatos o contratos análogos constitui
 
 ARTÍCULO SEXTO.- En un plazo no mayor a 60 días, contados a partir de la entrada en vigor del presente Decreto, el Ejecutivo del Estado deberá realizar las adecuaciones necesarias a las disposiciones reglamentarias correspondientes.
 
-TRANSITORIOS DEL DECRETO 87
+**TRANSITORIOS DEL DECRETO 87**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor a los diez días siguientes a partir de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -1952,7 +1952,7 @@ ARTÍCULO SÉPTIMO.- El Ejecutivo del Estado deberá expedir el Reglamento Inter
 
 ARTÍCULO OCTAVO.- Se derogan las disposiciones que se opongan a las del presente Decreto.
 
-TRANSITORIOS DEL DECRETO 111
+**TRANSITORIOS DEL DECRETO 111**
 
 ARTICULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -1970,7 +1970,7 @@ ARTICULO SÉPTIMO.- El Ejecutivo del Estado, por conducto de la Secretaría de H
 
 ARTÍCULO OCTAVO.- A partir de la entrada en vigor del presente Decreto, el Instituto Superior de Seguridad Pública del Estado de Sonora y el Centro Estatal de Evaluación y Control de Confianza estarán agrupados en el sector administrativo que corresponda coordinar a la Secretaría de Seguridad Pública.
 
-TRANSITORIOS DEL DECRETO 78
+**TRANSITORIOS DEL DECRETO 78**
 
 ARTICULO PRIMERO.- La presente Ley entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -1982,13 +1982,13 @@ Los derechos de los trabajadores que se transfieren a la Oficialía Mayor se res
 
 ARTICULO CUARTO.- Las atribuciones que en otras leyes y en reglamentos se otorgan a la Secretaría de Hacienda, se tendrán por conferidas a la Oficialía Mayor que de conformidad con esta Ley asume dichas atribuciones.
 
-TRANSITORIOS DEL DECRETO 105
+**TRANSITORIOS DEL DECRETO 105**
 
 ARTÍCULO PRIMERO.-El presente decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
 ARTÍCULO SEGUNDO.- La Secretaría deberá expedir elaborar el Programa de Seguro del Desempleo y las disposiciones reglamentarias derivadas del presente Decreto en los siguientes 30 días siguientes a la entrada en vigor del mismo.
 
-TRANSITORIOS DEL DECRETO 37
+**TRANSITORIOS DEL DECRETO 37**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -2014,7 +2014,7 @@ ARTÍCULO SÉPTIMO.- Cuando en otras leyes se otorgue denominación distinta a a
 
 ARTÍCULO OCTAVO.- Se tendrán por conferidas a la Secretaría de Hacienda las atribuciones que en otras Leyes y Reglamentos se otorgan a Oficialía Mayor.
 
-TRANSITORIOS DEL DECRETO 77
+**TRANSITORIOS DEL DECRETO 77**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -2026,7 +2026,7 @@ Los artículos 3o, párrafo segundo, 7, párrafo primero y 21, que se reforman m
 
 ARTÍCULO CUARTO.- Se deroga cualquier disposición que contravenga lo emitido en el presente Decreto.
 
-TRANSITORIOS DEL DECRETO 112
+**TRANSITORIOS DEL DECRETO 112**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor a partir del día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -2038,13 +2038,13 @@ ARTÍCULO CUARTO.- La Secretaría Técnica y de Atención Ciudadana tendrá un p
 
 ARTÍCULO QUINTO.- Toda disposición jurídica que faculte o atribuya funciones a la Secretaría Técnica del Ejecutivo se entenderá conferida a la Secretaría Técnica y de Atención Ciudadana.
 
-TRANSITORIOS DEL DECRETO 222
+**TRANSITORIOS DEL DECRETO 222**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
 ARTÍCULO SEGUNDO.- Las atribuciones que se le confieran a los órganos de control y desarrollo administrativo se entenderán conferidas a los órganos internos de control.
 
-TRANSITORIOS DEL DECRETO 237
+**TRANSITORIOS DEL DECRETO 237**
 
 ARTÍCULO PRIMERO. - El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -2052,7 +2052,7 @@ ARTÍCULO SEGUNDO. - La Secretaría de la Consejería Jurídica deberá proponer
 
 ARTÍCULO TERCERO. - Cualquier trámite, diligencia, gestión, procedimiento o proceso que se encuentre vigente respecto a la derogación de la fracción XX, del artículo 23 bis y modificación del párrafo primero del artículo 23 bis 1 de la presente Ley, atenderá la previsión contenida en los puntos de acuerdo números Tercero, Cuarto y Quinto del Acuerdo por el que el Estado de Sonora, a través de sus tres poderes y la Fiscalía General de Justicia se adhiere al Acuerdo entre los tres Poderes de la Unión para la Consolidación del Sistema de Justicia Penal, por tanto las obligaciones a cargo de los servidores públicos que hubieren estado adscritos a la Secretaría Ejecutiva de la Comisión Implementadora del Nuevo Sistema de Justicia Penal, será responsabilidad exclusiva de dichos servidores públicos y éstos tendrán además el deber legal de atenderlas hasta su legal extinción.
 
-TRANSITORIOS DEL DECRETO 91
+**TRANSITORIOS DEL DECRETO 91**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor en todo el Estado de Sonora a partir del 01 de enero de 2020, previa su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -2060,11 +2060,11 @@ ARTÍCULO SEGUNDO.- Se derogan todas aquellas disposiciones que se opongan al pr
 
 ARTÍCULO TERCERO.- Para que la Secretaría de Hacienda del Estado de Sonora, esté en posibilidades de dar cabal cumplimiento a lo dispuesto en los artículos 17, párrafo segundo de la Ley de Tránsito del Estado de Sonora y 316, párrafos tercero, cuarto y quinto de la Ley de Hacienda del Estado, deberá realizar el proceso de contratación sujetándose a lo previsto en el artículo 25 de la Ley de Adquisiciones, Arrendamientos y Prestación de Servicios Relacionados con Bienes Muebles de la Administración Pública Estatal. Debiendo cubrir el pago de la póliza de seguro de responsabilidad civil en el mes de enero del 2020, para que los ciudadanos obtengan el beneficio planteado en los artículos señalados de las leyes de Tránsito del Estado de Sonora y de Hacienda del Estado, a partir del primer minuto del primer día de dicho año.
 
-TRANSITORIO DEL DECRETO 109
+**TRANSITORIO DEL DECRETO 109**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 120
+**TRANSITORIOS DEL DECRETO 120**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Sonora.
 
@@ -2074,15 +2074,15 @@ Por lo que hace a las autoridades que no se renuevan mediante procesos electoral
 
 ARTÍCULO TERCERO.- La observancia del principio de alternancia en la elección de diputados locales a que se refiere este Decreto, será aplicable a quienes sean electos en el proceso electoral inmediato porterior al proceso electoral 2020-2021.
 
-TRANSITORIO DEL DECRETO 119
+**TRANSITORIO DEL DECRETO 119**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIO DEL DECRETO 128
+**TRANSITORIO DEL DECRETO 128**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 183
+**TRANSITORIO DEL DECRETO 183**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día 01 de enero de 2022, previa su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -2092,15 +2092,15 @@ ARTÍCULO TERCERO.- Para el cumplimiento de las atribuciones de la Secretaría d
 
 ARTÍCULO CUARTO.- El Ejecutivo del Estado deberá expedir el reglamento interior de la Secretaría de Turismo, dentro de los 90 días siguientes a la conformación y funcionamiento de la nueva dependencia.
 
-TRANSITORIO DEL DECRETO 191
+**TRANSITORIO DEL DECRETO 191**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 13
+**TRANSITORIO DEL DECRETO 13**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 31
+**TRANSITORIO DEL DECRETO 31**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -2122,13 +2122,13 @@ ARTÍCULO OCTAVO.- El Titular del Ejecutivo Estatal, deberá emitir el Reglament
 
 ARTÍCULO NOVENO.- El apartado H del artículo 24 del presente Decreto entrará en vigor una vez que el Congreso del Estado de Sonora, en un plazo de 180 días naturales, expida la legislación necesaria para adecuar el marco normativo para la aplicación de lo dispuesto en dicho apartado.
 
-TRANSITORIO DEL DECRETO 175
+**TRANSITORIO DEL DECRETO 175**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
 ARTÍCULO SEGUNDO.- El titular del Ejecutivo Estatal cuenta con un plazo de 60 días hábiles a partir de la entrada en vigor del presente Decreto, para hacer las adecuaciones reglamentarias y administrativas conforme a lo establecido en el mismo.
 
-TRANSITORIO DEL DECRETO 08
+**TRANSITORIO DEL DECRETO 08**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -2188,7 +2188,7 @@ ARTÍCULO DÉCIMO SEGUNDO.- Las erogaciones que se generen con motivo de la entr
 
 ARTÍCULO DÉCIMO TERCERO.- Los juicios promovidos ante las diversas instancias del poder judicial y procedimientos administrativos, según sea el caso, en que sean parte las dependencias establecidas en el presente Decreto, pendientes de alguna resolución, se continuarán de conformidad con las atribuciones y normas aplicables.
 
-TRANSITORIO DEL DECRETO 18
+**TRANSITORIO DEL DECRETO 18**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -2202,7 +2202,7 @@ El o la Titular de la Secretaría Anticorrupción y Buen Gobierno, en el ámbito
 
 ARTÍCULO CUARTO. Los asuntos en trámite que son atendidos por las dependencias que modifican su denominación o atribuciones en virtud de la entrada en vigor al presente ordenamiento, serán atendidos y resueltos por las unidades administrativas a las que se les otorga la competencia y atribución correspondiente, de conformidad con las disposiciones aplicables.
 
-TRANSITORIOS DEL DECRETO 80
+**TRANSITORIOS DEL DECRETO 80**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -2224,7 +2224,7 @@ ARTÍCULO OCTAVO. A partir de la entrada en vigor del presente Decreto, la Unive
 
 ARTÍCULO NOVENO. Se derogan todas aquellas disposiciones que se opongan al presente Decreto.
 
-TRANSITORIOS DEL DECRETO 76
+**TRANSITORIOS DEL DECRETO 76**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor en todo el Estado de Sonora a partir del 01 de enero de 2026, previa su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -2350,7 +2350,7 @@ DECRETO 80; B. O. Edición Especial; de fecha 09 de diciembre de 2025, que se re
 
 DECRETO 76; B. O. Edición Especial; de fecha 12 de diciembre de 2025, que reforma el artículo 25.
 
-I N D I C E
+INDICE
 
 LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE SONORA 1
 
@@ -2402,4 +2402,4 @@ CAPITULO II 45
 
 SE DEROGA 29
 
-T R A N S I T O R I O S 45
+TRANSITORIOS 45

@@ -60,6 +60,8 @@ VIII. Comisión de Transición Municipal: Conjunto de personas designadas formal
 
 IX. Entes Públicos: Los Poderes Legislativo y Judicial del Estado; el Poder Ejecutivo del Estado a través de sus dependencias y entidades paraestatales; los Órganos Constitucionalmente Autónomos; los Ayuntamientos y sus dependencias y entidades paramunicipales; los órganos jurisdiccionales que no formen parte del Poder Judicial; así como cualquier otro ente sobre los que los anteriores tengan control; IX BIS. Gestión Entrante: Los miembros o titulares de un Poder Público, Órgano Constitucionalmente Autónomo o de otra autoridad del Estado que, por disposición constitucional, legal, por decreto o acuerdo, son electas, nombradas o designadas para un periodo determinado y que, al inicio de su gestión, tienen la obligación legal
 
+*Fracción reformada el 15/feb/2024.*
+
 *Fracción reformada el 03/may/2023.*
 
 *Fracción reformada el 03/may/2023.*
@@ -474,7 +476,7 @@ La entrega que realiza la o el servidor público saliente en cumplimiento a la p
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY QUE ESTABLECE LOS PROCEDIMIENTOS DE ENTREGA- RECEPCIÓN EN LOS PODERES PÚBLICOS, AYUNTAMIENTOS, ÓRGANOS CONSTITUCIONALMENTE AUTÓNOMOS Y PÚBLICOS PARAESTATALES DE LA ADMINISTRACIÓN PÚBLICA DEL ESTADO DE PUEBLA, y se deroga la Sección III del Capítulo V y los artículos 65, 66, 67, 68 y 69 de la Ley Orgánica Municipal; publicado en el Periódico Oficial del Estado, el viernes 2 de octubre de 2020, Número 2, Tercera Sección, Tomo DXLVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY QUE ESTABLECE LOS PROCEDIMIENTOS DE ENTREGA- RECEPCIÓN EN LOS PODERES PÚBLICOS, AYUNTAMIENTOS, ÓRGANOS CONSTITUCIONALMENTE AUTÓNOMOS Y PÚBLICOS PARAESTATALES DE LA ADMINISTRACIÓN PÚBLICA DEL ESTADO DE PUEBLA, y se deroga la Sección III del Capítulo V y los artículos 65, 66, 67, 68 y 69 de la Ley Orgánica Municipal; publicado en el Periódico Oficial del Estado, el viernes 2 de octubre de 2020, Número 2, Tercera Sección, Tomo DXLVI).**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Puebla.
 
@@ -490,7 +492,7 @@ Por lo tanto, mando se imprima, publique y circule para sus efectos. Dado en la 
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones VI, VII, VIII, IX, X, XI, XII, XIII y XIV del artículo 2, y adiciona las fracciones XV, XVI, XVII, XVIII y XIX al artículo 2, el segundo párrafo al 5, 6 Bis, 16 Bis, 16 Ter y 20 Bis, todos de la Ley que Establece los Procedimientos de Entrega-Recepción en los Poderes Públicos, Ayuntamientos, Órganos Constitucionalmente Autónomos y Públicos Paraestatales de la Administración Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 3 de mayo de 2023, Número 2, Edición Vespertina, Tomo DLXXVII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones VI, VII, VIII, IX, X, XI, XII, XIII y XIV del artículo 2, y adiciona las fracciones XV, XVI, XVII, XVIII y XIX al artículo 2, el segundo párrafo al 5, 6 Bis, 16 Bis, 16 Ter y 20 Bis, todos de la Ley que Establece los Procedimientos de Entrega-Recepción en los Poderes Públicos, Ayuntamientos, Órganos Constitucionalmente Autónomos y Públicos Paraestatales de la Administración Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 3 de mayo de 2023, Número 2, Edición Vespertina, Tomo DLXXVII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

@@ -380,7 +380,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO DÉCIMO OCTAVO.- Se reforman los artículos 6; 7; 8; 9, primer párrafo y 26, fracción II, segundo párrafo de la Ley de la Universidad Tecnológica de Ciudad Juárez.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -438,7 +438,7 @@ Publicada en el Periódico Oficial del Estado No. 08 del 25 de enero de 2020
 
 ARTÍCULO ÚNICO.- Se reforma el artículo 3, de la Ley de la Universidad Tecnológica de Ciudad Juárez.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -470,8 +470,8 @@ CAPÍTULO QUINTO DE LA EXTINCIÓN Y LIQUIDACIÓN DE LA UNIVERSIDAD | DEL 25 AL 2
 
 ARTÍCULOS TRANSITORIOS | DEL PRIMERO AL CUARTO
 
-TRANSITORIOS DEL DECRETO 979-09 l P.O. | DEL PRIMERO AL SEGUNDO
+**TRANSITORIOS DEL DECRETO 979-09 l P.O. | DEL PRIMERO AL SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0438/2019 I P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0438/2019 I P.O. | PRIMERO Y SEGUNDO**

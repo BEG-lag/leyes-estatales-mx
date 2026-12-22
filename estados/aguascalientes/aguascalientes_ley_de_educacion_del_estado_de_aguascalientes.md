@@ -18,7 +18,7 @@ audit_date: '2026-12-19'
 
 #### Capítulo IV · Del recurso administrativo
 
-T R A N S I T O R I O S
+TRANSITORIOS
 
 LEY DE EDUCACIÓN DEL ESTADO DE AGUASCALIENTES
 

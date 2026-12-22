@@ -498,7 +498,7 @@ Los requisitos señalados en el artículo anterior se justificarán de conformid
 
 Ninguno de los requisitos que se fijan en los artículos anteriores es dispensable.
 
-CAPÍTULO SEXTO BIS DE LA CONVOCATORIA AL EXAMEN DE OPOSICIÓN
+#### CAPÍTULO SEXTO BIS · DE LA CONVOCATORIA AL EXAMEN DE OPOSICIÓN
 
 *Capítulo adicionado POE 20-11-2021*
 
@@ -2144,7 +2144,7 @@ Tratándose de la suspensión temporal o revocación del ejercicio de la funció
 
 ###### Artículo 206.
 
-En el caso de la suspensión temporal o revocación del ejercicio de la función notarial, se estará a lo señalado en el artículo 157 de esta Ley respecto de quien quedará encargado del despacho de la Notaría; únicamente para tramitar el cierre de los instrumentos ya iniciados, expedir los testimonios, copias certificadas o certificaciones que correspondan, a solicitud de la parte interesada, y durará en estas funciones por el término estrictamente necesario para cumplir con su encomienda, que no excederá de sesenta días hábiles a partir de la fecha en que asuma el encargo; vencido éste, se entregará a la Dirección General de Notarias el protocolo, los folios útiles y el archivo.
+En el caso de la suspensión temporal o revocación del ejercicio de la función notarial, se estará a lo señalado en el artículo 157 de esta Ley respecto de quien quedará encargado del despacho de la Notaría; únicamente para tramitar el cierre de los instrumentos ya iniciados, expedir los testimonios, copias certificadas o certificaciones que correspondan, a solicitud de la parte interesada, y durará en estas funciones por el término estrictamente necesario para cumplir con su encomienda, que no excederá de sesenta días hábiles a partir de la fecha en que asuma el encargo; vencido éste, se entregará a la Dirección General de Notarias el protocolo, los folios útiles y el archivo.
 
 *Artículo reformado POE 20-11-2021*
 
@@ -2420,7 +2420,7 @@ DÉCIMO. Todos los Notarios sin perjuicio de las obligaciones que tiene de estab
 
 DÉCIMO PRIMERO.- Las convocatorias en proceso para obtener las patentes de las Notarías Públicas acéfalas, le serán aplicables las reglas de la ley que se abroga, con excepción de la integración del jurado, que se hará conforme a la presente ley.
 
-DÉCIMO SEGUNDO. Los Notarios Públicos que a la entrada en vigor del presente Decreto tengan cubierta su garantía notarial a través de depósito o hipoteca a favor del Gobierno del Estado, deberán mantenerla y actualizarla de la misma forma.
+DÉCIMO SEGUNDO. Los Notarios Públicos que a la entrada en vigor del presente Decreto tengan cubierta su garantía notarial a través de depósito o hipoteca a favor del Gobierno del Estado, deberán mantenerla y actualizarla de la misma forma.
 
 En el caso de la garantía en depósito, la actualización deberá ser anualmente por la cantidad equivalente a mil veces el Valor Diario de la Unidad de Medida y Actualización UMA.
 
@@ -2490,7 +2490,7 @@ Diputada Presidenta: Diputado Secretario:
 
 Lic. Luz Gabriela Mora Castillo. Lic. Saulo Aguilar Bernés.
 
-DECRETO 113 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 26 DE MARZO DE
+DECRETO 113 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 26 DE MARZO DE 2025.
 
 **ARTÍCULOS TRANSITORIOS**
 
@@ -2520,7 +2520,7 @@ Diputada Presidenta: Diputado Secretario:
 
 Lic. Alexa Murguía Trujillo. Lic. Saulo Aguilar Bernés.
 
-DECRETO 269 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 01 DE DICIEMBRE DE
+DECRETO 269 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 01 DE DICIEMBRE DE 2026.
 
 **TRANSITORIOS**
 

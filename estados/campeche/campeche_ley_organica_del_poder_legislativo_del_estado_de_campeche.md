@@ -1496,7 +1496,7 @@ En la sesión en que se adopte la resolución de prorrogar un periodo ordinario 
 
 La apertura, prórroga y clausura de los períodos de sesiones se harán de conocimiento general mediante la publicación del respectivo decreto en el Periódico Oficial del Estado. Al Gobernador y al H. Tribunal Superior de Justicia del Estado, así como a los Poderes de la Unión y a las Legislaturas de los demás Estados de la República se les notificará el evento a través de oficio.
 
-*Nota: Se reformó mediante decreto 409 de la LXIV Legislatura, publicado en el P.O. del Estado No. 2268 Tercera Sección de fecha 9 de octubre de*
+*Nota: Se reformó mediante decreto 409 de la LXIV Legislatura, publicado en el P.O. del Estado No. 2268 Tercera Sección de fecha 9 de octubre de 2024.*
 
 ###### ARTÍCULO 113.
 

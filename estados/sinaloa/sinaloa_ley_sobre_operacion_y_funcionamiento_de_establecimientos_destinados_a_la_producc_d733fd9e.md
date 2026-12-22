@@ -830,7 +830,7 @@ El Secretario General de Gobierno
 
 FRANCISCO C. FRÍAS CASTRO
 
-ARTÍCULOS TRANSITORIOS DE LAS REFORMAS
+**ARTÍCULOS TRANSITORIOS DE LAS REFORMAS**
 
 (Decreto No. 58, publicado en el P.O. No. 158 del 28 de diciembre de 2016).
 

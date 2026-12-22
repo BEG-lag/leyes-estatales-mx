@@ -4,7 +4,7 @@ slug: campeche_ley_de_educacion_del_estado_de_campeche
 kind: ley
 jurisdiction: Campeche
 last_reform: '2026-02-27'
-articles: 88
+articles: 94
 source: https://legislacion.congresocam.gob.mx/~documents/leyes/ley-de-educacion-del-estado-de-campeche-1/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
@@ -186,7 +186,7 @@ XXXV. Contribuir a la construcción de una cultura de la salud física y mental.
 
 XXXVI. Impulsar programas e implementar acciones que favorezcan la prevención de enfermedades mentales, o bien que éstas sean detectadas para su atención oportuna en coordinación con las autoridades del sector salud y con el núcleo familiar de los educandos.
 
-XXXVII. Impulsar y propiciar esquemas de revalorización de residuos, reciclaje, eco – técnicas, permacultura y huertos urbanos, con el fin de inculcar una cultura de economía circular la cual generará herramientas para incentivar el acceso al bienestar y medio ambiente sano de los alumnos.
+XXXVII. Impulsar y propiciar esquemas de revalorización de residuos, reciclaje, eco – técnicas, permacultura y huertos urbanos, con el fin de inculcar una cultura de economía circular la cual generará herramientas para incentivar el acceso al bienestar y medio ambiente sano de los alumnos.
 
 XXXVIII. Lograr con perspectiva de género, que se identifique y elimine la discriminación como resultado de las diferencias sexuales y las ideas y representaciones que se construyen con referencia a esa diferencia sexual y a los géneros.
 
@@ -422,7 +422,9 @@ Además de lo establecido en el Artículo 13 de esta Ley, corresponden de manera
 
 *Nota: Se adicionó mediante decreto 121 de la LXI Legislatura, publicado en el P.O. del Estado No.5441 Segunda Sección de fecha 10 de marzo de 2014.*
 
-Artículo 13-II.- El ayuntamiento de cada municipio podrá, sin perjuicio de la concurrencia de las autoridades educativas federal y estatal, promover y prestar servicios educativos de cualquier tipo o modalidad; asimismo podrá realizar actividades de las enumeradas en las fracciones V a VIII del artículo 14 de la Ley General de Educación de conformidad con lo establecido en el artículo 15 de la Ley General de Educación.
+###### Artículo 13-II.
+
+El ayuntamiento de cada municipio podrá, sin perjuicio de la concurrencia de las autoridades educativas federal y estatal, promover y prestar servicios educativos de cualquier tipo o modalidad; asimismo podrá realizar actividades de las enumeradas en las fracciones V a VIII del artículo 14 de la Ley General de Educación de conformidad con lo establecido en el artículo 15 de la Ley General de Educación.
 
 *Nota: Se adicionó mediante decreto 121 de la LXI Legislatura, publicado en el P.O. del Estado No.5441 Segunda Sección de fecha 10 de marzo de 2014.*
 
@@ -478,7 +480,9 @@ Las Autoridades Educativas y los Organismos Descentralizados del Estado se sujet
 
 *Nota: Se adicionó mediante decreto 121 de la LXI Legislatura, publicado en el P.O. del Estado No.5441 Segunda Sección de fecha 10 de marzo de 2014.*
 
-Artículo 15-II.- El Estado deberá proveer lo necesario para que el personal docente y el personal con funciones de dirección y de supervisión en servicio tengan opciones de formación continua, actualización, desarrollo profesional y avance cultural.
+###### Artículo 15-II.
+
+El Estado deberá proveer lo necesario para que el personal docente y el personal con funciones de dirección y de supervisión en servicio tengan opciones de formación continua, actualización, desarrollo profesional y avance cultural.
 
 Para los efectos del párrafo anterior, las Autoridades Educativas y los Organismos Descentralizados ofrecerán programas y cursos. En el caso del personal docente y el personal con funciones de dirección los programas combinarán el Servicio de Asistencia Técnica en la Escuela con cursos, investigaciones aplicadas y estudios de posgrado.
 
@@ -492,7 +496,9 @@ El Instituto Nacional para la Evaluación de la Educación emitirá los lineamie
 
 *Nota: Se adicionó mediante decreto 121 de la LXI Legislatura, publicado en el P.O. del Estado No.5441 Segunda Sección de fecha 10 de marzo de 2014.*
 
-Artículo 15-III.- Los cambios de adscripción, licencias, derechos, obligaciones y sanciones del personal docente y con funciones de dirección y de supervisión de la educación básica y media superior se llevarán a cabo conforme a lo establecido en el Capítulo II del Título IV y en el Título V de la Ley General del Servicio Profesional Docente, conforme corresponda.
+###### Artículo 15-III.
+
+Los cambios de adscripción, licencias, derechos, obligaciones y sanciones del personal docente y con funciones de dirección y de supervisión de la educación básica y media superior se llevarán a cabo conforme a lo establecido en el Capítulo II del Título IV y en el Título V de la Ley General del Servicio Profesional Docente, conforme corresponda.
 
 *Nota: Se adicionó mediante decreto 121 de la LXI Legislatura, publicado en el P.O. del Estado No.5441 Segunda Sección de fecha 10 de marzo de 2014.*
 
@@ -1082,7 +1088,9 @@ Las autoridades educativas estatales promoverán, de conformidad con los lineami
 
 *Nota: Se adicionó mediante decreto 299 de la LIV Legislatura, publicado en el P.O. del Estado No.768 de fecha 27 de septiembre de 1994.*
 
-Artículo 52-II.- Será responsabilidad de la autoridad de cada escuela pública, de educación básica, vincular a ésta, activa y constantemente, con la comunidad. El ayuntamiento y la autoridad educativa local darán toda su colaboración para tales efectos.
+###### Artículo 52-II.
+
+Será responsabilidad de la autoridad de cada escuela pública, de educación básica, vincular a ésta, activa y constantemente, con la comunidad. El ayuntamiento y la autoridad educativa local darán toda su colaboración para tales efectos.
 
 La autoridad escolar hará lo conducente para que en cada escuela pública de educación básica opere un consejo escolar de participación social, integrado con padres de familia y representantes de sus asociaciones, maestros y representantes de su organización sindical, quienes acudirán como representantes de los intereses laborales de los trabajadores, directivos de la escuela, exalumnos, así como con los demás miembros de la comunidad interesados en el desarrollo de la propia escuela.
 
@@ -1128,7 +1136,9 @@ Consejos análogos podrán operar en las escuelas particulares de educación bá
 
 *Nota: se reformo el párrafo cuarto y adiciono un párrafo quinto mediante decreto No. 178 de la LX Legislatura, publicado en el P.O. No. 4884 de fecha 25 de noviembre de 2011.*
 
-Artículo 52-III.- En cada municipio operará un consejo municipal de participación social en la educación integrado por las autoridades municipales, padres de familia y representantes de sus asociaciones, maestros distinguidos y directivos de escuelas, representantes de la organización sindical de los maestros, quienes acudirán como representantes de los intereses laborales de los trabajadores, así como representantes de organizaciones de la sociedad civil cuyo objeto social sea la educación y demás interesados en el mejoramiento de la educación.
+###### Artículo 52-III.
+
+En cada municipio operará un consejo municipal de participación social en la educación integrado por las autoridades municipales, padres de familia y representantes de sus asociaciones, maestros distinguidos y directivos de escuelas, representantes de la organización sindical de los maestros, quienes acudirán como representantes de los intereses laborales de los trabajadores, así como representantes de organizaciones de la sociedad civil cuyo objeto social sea la educación y demás interesados en el mejoramiento de la educación.
 
 Este consejo gestionará ante el ayuntamiento y ante la autoridad educativa local:
 
@@ -1162,7 +1172,9 @@ m) En general, podrá realizar actividades para apoyar y fortalecer la educació
 
 *Nota: Se reformó mediante decreto 121 de la LXI Legislatura, publicado en el P.O. del Estado No.5441 Segunda Sección de fecha 10 de marzo de 2014.*
 
-Artículo 52-IV.- En el Estado funcionará un consejo estatal de participación social en la educación, como órgano de consulta, orientación y apoyo. En dicho Consejo se asegurará la participación de padres de familia y representantes de sus asociaciones, maestros y representantes de su organización sindical, quienes acudirán como representantes de los intereses laborales de los trabajadores, instituciones formadoras de maestros, autoridades educativas estatales y municipales, organizaciones de la sociedad civil cuyo objeto social sea la educación, así como los sectores social y productivo de la entidad federativa especialmente interesados en la educación.
+###### Artículo 52-IV.
+
+En el Estado funcionará un consejo estatal de participación social en la educación, como órgano de consulta, orientación y apoyo. En dicho Consejo se asegurará la participación de padres de familia y representantes de sus asociaciones, maestros y representantes de su organización sindical, quienes acudirán como representantes de los intereses laborales de los trabajadores, instituciones formadoras de maestros, autoridades educativas estatales y municipales, organizaciones de la sociedad civil cuyo objeto social sea la educación, así como los sectores social y productivo de la entidad federativa especialmente interesados en la educación.
 
 Este Consejo promoverá y apoyará entidades extraescolares de carácter cultural, cívico, deportivo y de bienestar social; coadyuvará a nivel estatal en actividades de protección civil y emergencia escolar; sistematizará los elementos y aportaciones relativos a las particularidades del Estado que contribuyan a la formulación de planes y programas de estudio; podrá opinar en asuntos pedagógicos; conocerá las demandas y necesidades que emanen de la participación social en la educación a través de los Consejos Escolares y Municipales, conformando los requerimientos a nivel estatal para gestionar ante las instancias competentes su resolución y apoyo; conocerá los resultados de las evaluaciones que efectúen las autoridades educativas y colaborará con ellas en actividades que influyan en el mejoramiento de la calidad y la cobertura de la educación.
 
@@ -1518,7 +1530,7 @@ C. María Violeta Bolaños Rodríguez, Diputada Presidenta.- C. Liliana Idalí S
 
 DECRETO 196, QUE ADICIONÓ LAS FRACCIONES XXXV Y XXXVI AL ARTÍCULO 11, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No.1879 SEGUNDA SECCIÓN DE FECHA 6 DE MARZO DE 2023.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
@@ -1716,7 +1728,7 @@ C. Gladys Sofia Rivera López, Diputada Presidenta. Rúbrica.- C. Mayda Aracely 
 
 DECRETO 199, QUE ADICIONÓ LA FRACCIÓN XIII BIS AL ARTÍCULO 22-4 Y EL ARTÍCULO 49-I, TODOS A LA LEY DE EDUCACIÓN DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 2604 SEXTA SECCIÓN DE FECHA 27 DE FEBRERO DE 2026.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Primero.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 

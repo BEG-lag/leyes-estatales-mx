@@ -90,7 +90,7 @@ X. La coordinación entre las diferentes entidades y dependencias de la Administ
 
 ###### Artículo 4.
 
-Cualquier persona que tenga conocimiento de algún joven que se encuentre en condiciones de vulnerabilidad o bajo algún factor de riesgo, podrá solicitar la intervención de las autoridades competentes en materia de juventud, con el objeto de que se preste la debida atención y dar el seguimiento que corresponda, conforme a las leyes aplicables. (Ref. P. O. No. 71, 21-XII-
+Cualquier persona que tenga conocimiento de algún joven que se encuentre en condiciones de vulnerabilidad o bajo algún factor de riesgo, podrá solicitar la intervención de las autoridades competentes en materia de juventud, con el objeto de que se preste la debida atención y dar el seguimiento que corresponda, conforme a las leyes aplicables. (Ref. P. O. No. 71, 21-XII- 16)
 
 ###### Artículo 5.
 
@@ -740,7 +740,7 @@ III. Estudiantes con promedios de excelencia; (Ref. P. O. No. 89, 19-XII-17)
 
 IV. Estudiantes en situación de vulnerabilidad; (Ref. P. O. No. 89, 19-XII-17)
 
-V. Desarrollen proyectos y programas de apoyo a la juventud; (Ref. P. O. No. 89, 19-XII-
+V. Desarrollen proyectos y programas de apoyo a la juventud; (Ref. P. O. No. 89, 19-XII- 17)
 
 VI. Fomenten las actividades de las asociaciones y organizaciones de jóvenes; (Ref. P. O. No. 89, 19-XII-17)
 
@@ -906,7 +906,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS DIECISIETE DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL ONCE.
 
-A T E N T A M E N T E QUINCUAGÉSIMA SEXTA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE QUINCUAGÉSIMA SEXTA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. ABEL ESPINOZA SUÁREZ PRESIDENTE Rúbrica
 

@@ -334,8 +334,6 @@ DIP. MIGUEL ÁNGEL OLVERA ESCALERA.-PRESIDENTE, DIP. SERGIO URIBE RODRÍGUEZ.-SE
 
 DECRETO No. 245, LXV LEGISLATURA, PERIÓDICO OFICIAL No. 52 BIS, DE FECHA 29 DE DICIEMBRE DE 2011.
 
-\----------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 558, LXVI LEGISLATURA, PERIÓDICO OFICIAL No. 54 BIS, DE FECHA 7 DE JULIO DE 2016.
 
 ÚNICO. Se reforma la fracción V del artículo 3 y el artículo 25 de la Ley del Periódico Oficial del Gobierno del Estado de Durango, para quedar como sigue:

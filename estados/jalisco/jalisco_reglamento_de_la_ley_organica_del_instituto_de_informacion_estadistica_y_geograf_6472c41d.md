@@ -667,7 +667,7 @@ PRIMERO. El presente acuerdo entrará en vigor el día siguiente de su publicaci
 
 SEGUNDO. Se abroga el Reglamento del Instituto de Información Estadística y Geográfica de Jalisco expedido mediante Acuerdo Gubernamental DIGELAG ACU 009/2014, publicado en el periódico oficial “El Estado de Jalisco”, con fecha 8 de marzo del 2014, así como sus posteriores reformas y demás disposiciones internas que se opongan al presente Acuerdo.
 
-TRANSITORIO DEL ACUERDO DIELAG ACU 40/2021
+**TRANSITORIO DEL ACUERDO DIELAG ACU 40/2021**
 
 Único. El presente acuerdo entra en vigor a día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”
 

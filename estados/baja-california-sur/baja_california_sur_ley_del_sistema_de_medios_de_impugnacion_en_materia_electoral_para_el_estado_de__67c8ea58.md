@@ -762,7 +762,7 @@ CUARTO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, LA PAZ, BAJA CALIFORNIA SUR, A LOS VEINTIÚN DÍAS DEL MES DE ENERO DEL AÑO DOS MIL CUATRO. PRESIDENTE.- DIP. JORGE ANTONIO BARAJAS SALGADO.- Rúbrica. SECRETARIO.- DIP. JUAN CARLOS PETRIDES BALVANERA.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 1839
 
@@ -853,8 +853,6 @@ Artículo 148.- El Consejo General, dentro de los primeros quince días del mes 
 ARTÍCULO 154.- …
 
 El Consejo General del Instituto Estatal Electoral, a más tardar el dos de agosto del año anterior al de la elección, sesionará a efecto de aprobar y publicar la división del territorio del Estado en los Distritos Electorales Uninominales que resulten necesarios de acuerdo a las condiciones geográficas, económicas, sociales y culturales de la entidad y el número de Secciones Electorales que resulten convenientes para el apropiado desarrollo del proceso electoral, con apego a las disposiciones contempladas en el artículo 41 Fracción I de la Constitución Política del Estado.
-
-. . .
 
 ARTÍCULO 156.- El Instituto Estatal Electoral, publicará a más tardar el día 20 de agosto del año anterior al de la elección, en el Boletín Oficial del Gobierno del Estado, la convocatoria y avisos para las elecciones de Diputados; y en su caso Gobernador del Estado e integrantes de Ayuntamientos de la entidad.
 

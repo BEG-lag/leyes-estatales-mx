@@ -955,8 +955,6 @@ Cuando se agote esta parte se pondrá razón de que las anotaciones se continúa
 
 Además, se dejará siempre en blanco una faja de un centímetro y medio de ancho por el lado del doblez del Libro y otra igual a la orilla, para proteger lo escrito
 
-.
-
 ###### ARTÍCULO 94.
 
 Para asentar las escrituras y actas en los Libros de los Notarios, podrá utilizarse cualquier procedimiento de impresión firme e indeleble.
@@ -1667,8 +1665,6 @@ Cuando el sustituto sea un Aspirante tendrá las mismas facultades del Notario T
 
 El Notario sustituto podrá trasladar el protocolo del sustituido a su propia Notaría
 
-.
-
 En los casos de licencia referidos en el artículo 173, el Notario sustituido pondrá en todos los Libros del Protocolo que tenga en uso, y a continuación de la última escritura que aparezca asentada en cada volumen una constancia de que suspende sus funciones, hará mención de la causa de la sustitución y anotará la hora y la fecha en que suspende sus funciones.
 
 El Notario sustituto, igualmente asentará una anotación inmediatamente después de la mencionada en el párrafo que antecede, en la que hará constar que se hace cargo del protocolo; expresará la causa de la sustitución y el tiempo que durará.
@@ -2048,8 +2044,6 @@ NOVENO. A juicio del Ejecutivo del Estado, el Reglamento respectivo podrá conte
 Recinto Legislativo, en Sesión de Extraordinaria a los veintinueve días del mes de agosto del año dos mil dieciocho.
 
 Atentamente. Los CC. Diputados Integrantes de la Mesa Directiva del Congreso del Estado. Dip. Hortencia Figueroa Peralta. Vicepresidenta en funciones de Presidenta. Dip. Silvia Irra Marín. Secretaria Dip. Edith Beltrán Carrillo. Secretaria. Rúbricas
-
-.
 
 Por tanto, mando se imprima, publique, circule y se le dé el debido cumplimiento.
 

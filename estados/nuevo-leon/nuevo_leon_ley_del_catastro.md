@@ -330,8 +330,6 @@ En caso de que la confusión sea parcial, sólo podrá ser objeto de trámites c
 
 La cancelación de una inscripción catastral por falta de título de propiedad revocará todos los efectos anteriores del registro.
 
-.
-
 #### CAPITULO CUARTO · De las Infracciones y de las Sanciones.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 1993*

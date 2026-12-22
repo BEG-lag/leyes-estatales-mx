@@ -4,7 +4,7 @@ slug: baja_california_ley_de_preservacion_del_patrimonio_cultural_del_estado_de_
 kind: ley
 jurisdiction: Baja California
 last_reform: '2025-06-20'
-articles: 111
+articles: 112
 source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_VI/20250620_LEYPATCU.DOC
 publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
@@ -944,7 +944,9 @@ El Gobierno del Estado y los Ayuntamientos incluirán en sus planes de desarroll
 
 *Artículo Reformado*
 
-ARTICULO 72 QUARTER.- La Secretaría promoverá la adquisición, por medio de comodato, donación expropiación o transferencia de derechos, de edificios, estructuras y zonas de valor histórico y natural para su preservación, de acuerdo a lo dispuesto en la presente ley.
+###### ARTICULO 72 QUARTER.
+
+La Secretaría promoverá la adquisición, por medio de comodato, donación expropiación o transferencia de derechos, de edificios, estructuras y zonas de valor histórico y natural para su preservación, de acuerdo a lo dispuesto en la presente ley.
 
 *Artículo Reformado*
 
@@ -1640,7 +1642,7 @@ ARTICULO 105.- Fue reformado por Decreto No. 233, publicado en el Periódico Ofi
 
 ARTICULO 106.- Fue reformado mediante Decreto 435, publicado en el Periódico Oficial No. 28, Índice, de fecha 31 de mayo de 2024, Tomo CXXXI, expedido por la H. XXIV Legislatura, siendo Gobernadora Constitucional la C. Marina del Pilar Ávila Olmeda 2021-2027;
 
-ARTICULOS TRANSITORIOS DEL DECRETO No. 233, POR EL QUE SE REFORMAN LOS ARTICULOS 1, 3, 4, 5, 6, 7, 9, 11, 13, 15, 17, 18, 20, 21, 22, 23, 24, 25, 27, 28, 29, 34, 35, 36, 37, 40, 41, 45, 47, 50, 51, 52, 53, 54, 55, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 69, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 84, 86, 87, 93, 97, 99, 101, 102, 103 Y 105; SE ADICIONAN LOS ARTICULOS 72-A AL 72-D Y 84-BIS; SE DEROGAN LOS ARTICULOS 2, 16, 26, 44, Y 98; SE MODIFICA LA DENOMINACION DE LA LEY DE PATRIMONIO CULTURAL DEL ESTADO DE BAJA CALIFORNIA; EL CAPITULO II, SECCION SEPTIMA Y CAPITULO V Y VII, Y SE MODIFICAN LOS CAPITULOS VIII A XV PARA REDUCIRSE DE VIII A XIII; Publicado en el Periódico Oficial No. 45, de fecha 6 de Noviembre de 1998, Tomo CV, expedido por la Honorable XV Legislatura Constitucional , siendo Gobernador del Estado el C. Lic. Alejandro González Alcocer; 7 de octubre de 1998-2001.
+**ARTICULOS TRANSITORIOS DEL DECRETO No. 233, POR EL QUE SE REFORMAN LOS ARTICULOS 1, 3, 4, 5, 6, 7, 9, 11, 13, 15, 17, 18, 20, 21, 22, 23, 24, 25, 27, 28, 29, 34, 35, 36, 37, 40, 41, 45, 47, 50, 51, 52, 53, 54, 55, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 69, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 84, 86, 87, 93, 97, 99, 101, 102, 103 Y 105; SE ADICIONAN LOS ARTICULOS 72-A AL 72-D Y 84-BIS; SE DEROGAN LOS ARTICULOS 2, 16, 26, 44, Y 98; SE MODIFICA LA DENOMINACION DE LA LEY DE PATRIMONIO CULTURAL DEL ESTADO DE BAJA CALIFORNIA; EL CAPITULO II, SECCION SEPTIMA Y CAPITULO V Y VII, Y SE MODIFICAN LOS CAPITULOS VIII A XV PARA REDUCIRSE DE VIII A XIII; Publicado en el Periódico Oficial No. 45, de fecha 6 de Noviembre de 1998, Tomo CV, expedido por la Honorable XV Legislatura Constitucional , siendo Gobernador del Estado el C. Lic. Alejandro González Alcocer; 7 de octubre de 1998-2001.**
 
 ARTICULO PRIMERO.- Las presentes reformas a la Ley del Patrimonio Cultural del Estado de Baja California, entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1682,7 +1684,7 @@ RUBRICA
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 261, POR EL QUE SE REFORMAN LOS ARTÍCULOS 15, 18 fracciones IX, XIV Y XVII, artÍculo 22 fracciÓn XII Y se adiciona la fracción XIII, artículos 30, 31, 49, 56, 57, se modifican los artículos 72A, 72B, 72C, Y 72D, se derogan los artículos 80, 81, 82 Y 83; se modifica el nombre de la sección segunda; se reforma el artículo 84 Y se modifica el nombre de la sección tercera, PUBLICADO EN EL PERIÓDICO OFICIAL NO. 42, TOMO CXIX, SECCION I, DE FECHA 21 DE SEPTIEMBRE DE 2012, EXPEDIDO POR LA H. XX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSÉ GUADALUPE OSUNA MILLÁN 2007-2013.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO: Las presentes reformas entraran en vigor al día siguiente de su publicación en el periódico oficial, órgano de difusión del Gobierno Constitucional del Estado Baja California.
 
@@ -1718,7 +1720,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 529, POR EL QUE SE REFORMAN LOS ARTÍCULOS 9 FRACCIÓN III, LA DENOMINACIÓN DE LA SECCIÓN TERCERA DEL CAPÍTULO II, ARTÍCULO 13, ARTÍCULO 18 FRACCIÓN IX, A LA QUE ADEMÁS SE ADICIONA UN SEGUNDO PÁRRAFO, ARTÍCULO 22 FRACCIÓN III A LA VI Y XII A LA XIII, ARTÍCULO 40 Y A LA FRACCIÓN V DEL MISMO, ARTÍCULO 56 PÁRRAFOS PRIMERO Y SEGUNDO, ARTÍCULO 62 AL QUE SE ADICIONA UN SEGUNDO PÁRRAFO, ARTÍCULO 72 QUARTER Y 72 QUINQUIES PÁRRAFO SEGUNDO, ARTÍCULO 77, ARTÍCULO 79 FRACCIÓN III Y ARTÍCULO 101 CUARTO PÁRRAFO; PUBLICADO EN EL PERIÓDICO OFICIAL No. 32, SECCIÓN IV, TOMO CXXIII, DE FECHA 15 DE JULIO DE 2016, EXPEDIDO POR LA H. XXI LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 

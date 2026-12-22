@@ -14,6 +14,8 @@ audit_date: '2026-12-19'
 
 # Ley para la Protección Integral de Personas Defensoras de Derechos Humanos y Periodistas del Distrito Federal
 
+#### CAPÍTULO I · Objeto de la Ley
+
 ###### Artículo 1.
 
 Las disposiciones de esta ley son de orden público, interés social y observancia general en el territorio del Distrito Federal y serán aplicadas de conformidad con el artículo 1 de la Constitución Política de los Estados Unidos Mexicanos, los tratados internacionales sobre derechos humanos, ratificados y de los que el Estado Mexicano sea parte, y los criterios establecidos en la Ley para la Protección de Personas Defensoras de Derechos Humanos y Periodistas y servirá para promover y facilitar la cooperación entre el Gobierno Federal, los gobiernos de las entidades federativas, los organismos públicos de derechos humanos, la sociedad civil, la ciudadanía, las instituciones académicas, así como con las representaciones diplomáticas y con organismos internacionales, así como para establecer los mecanismos e instancias para la protección de los mismos en la Ciudad de México para alcanzar los objetivos de la ley.
@@ -136,7 +138,7 @@ IV. Los fondos que se obtengan por el financiamiento de programas específicos; 
 
 V. Las aportaciones, donaciones, legados y demás liberalidades que reciba de personas físicas y morales.
 
-C A P Í T U L O I I L a J u n t a d e G o b i e r n o
+#### CAPÍTULO II · La Junta de Gobierno
 
 ###### Artículo 9.
 
@@ -220,7 +222,7 @@ II. Comunicación de manera segura y confidencial en todos sus casos presentados
 
 III. Las decisiones se tomarán por mayoría simple de los miembros presentes, procurando lograr el consenso de las y los integrantes del mismo.
 
-C A P Í T U L O I I I D i r e c c i ó n
+#### CAPÍTULO III · Dirección
 
 ###### Artículo 15.
 
@@ -308,7 +310,7 @@ Dicho Estudio deberá ser compartido con la persona beneficiaria, 48 horas previ
 
 La Dirección debe considerar que para la elaboración del Plan de Protección, además del personal especializado en materia de evaluación de riesgo y protección adscrito al Mecanismo, deberán participar una persona representante de la Secretaría de Gobierno, una persona representante de la Procuraduría General de Justicia del Distrito Federal, una persona representante de la Secretaría de Seguridad Pública y una persona representante de la Comisión de Derechos Humanos del Distrito Federal como invitado con voz.
 
-C A P Í T U L O I V C o n s e j o d e E v a l u a c i ó n d e M e d i d a s
+#### CAPÍTULO IV · Consejo de Evaluación de Medidas
 
 ###### Artículo 21.
 
@@ -382,7 +384,7 @@ Los procedimientos para dichas sesiones serán establecidos en el reglamento de 
 
 Las Medidas acordadas deberán comunicarse por escrito a la, el o los beneficiarios de las mismas en un plazo no mayor a 72 horas posteriores a la sesión.
 
-C A P Í T U L O V C o n s e j o C o n s u l t i v o
+#### CAPÍTULO V · Consejo Consultivo
 
 ###### Artículo 26.
 
@@ -440,7 +442,7 @@ VII. Realizar labores de difusión acerca de la operación del Mecanismo y de c�
 
 VIII. Presentar ante la Junta de Gobierno su informe semestral de las actividades.
 
-C A P Í T U L O V I D e l a M e s a d e T r a b a j o M u l t i s e c t o r i a l
+#### CAPÍTULO VI · De la Mesa de Trabajo Multisectorial
 
 ###### Artículo 35.
 
@@ -470,9 +472,7 @@ Las sesiones de la Mesa de Trabajo Multisectorial son públicas y podrá partici
 
 Los documentos y propuestas elaboradas en este órgano serán enviados a la Junta de Gobierno a través de la Dirección para la promoción de su adopción o consideración por parte de las autoridades competentes.
 
-C A P Í T U L O V I I
-
-S o l i c i t u d d e P r o t e c c i ó n , E v a l u a c i ó n y D e t e r m i n a c i ó n d e l R i e s g o
+#### CAPÍTULO VII · Solicitud de Protección, Evaluación y Determinación del Riesgo
 
 ###### Artículo 39.
 
@@ -518,9 +518,7 @@ III. Proponer las Medidas que integrarán el Plan de Protección y que serán pr
 
 El Estudio de Evaluación de Riesgo y el Estudio de Evaluación de Acción Inmediata se realizarán de conformidad con las mejores metodologías, estándares internacionales y buenas prácticas, incluyendo la perspectiva de género.
 
-C A P Í T U L O V I I I
-
-M e d i d a s P r e v e n t i v a s , M e d i d a s d e P r o t e c c i ó n , M e d i d a s d e P r o t e c c i ó n U r g e n t e y M e d i d a s d e C a r á c t e r S o c i a l
+#### CAPÍTULO VIII · Medidas Preventivas, Medidas de Protección, Medidas de Protección Urgente y Medidas de Carácter Social
 
 ###### Artículo 44.
 
@@ -654,7 +652,7 @@ Las Medidas Preventivas, Medidas de Protección, Medidas de Protección Urgente 
 
 La persona beneficiaria se podrá separar del Mecanismo en cualquier momento, para lo cual deberá externarlo por escrito a la Junta de Gobierno.
 
-C A P Í T U L O I X A c c i o n e s d e P r e v e n c i ó n
+C A P Í T U L O I X Acciones de Prevención
 
 ###### Artículo 57.
 
@@ -676,7 +674,7 @@ Los Entes Públicos del Gobierno del Distrito Federal, en el ámbito de sus resp
 
 El Gobierno del Distrito Federal promoverá políticas públicas, reformas y adiciones necesarias en la legislación, con perspectiva de género, para garantizar que las personas defensoras de los derechos humanos, periodistas y colaboradoras periodísticas puedan ejercer su labor en el Distrito Federal en condiciones de seguridad y libertad.
 
-C A P Í T U L O X M e d i d a s d e C a r á c t e r S o c i a l
+C A P Í T U L O X Medidas de Carácter Social
 
 ###### Artículo 62.
 
@@ -686,7 +684,7 @@ Los Entes Públicos del Gobierno del Distrito Federal, en el ámbito de sus resp
 
 Las Medidas de Carácter Social estarán encaminadas a dotar de condiciones de vida digna a las personas defensoras de derechos humanos, periodistas y colaboradoras periodísticas que se encuentran fuera de su lugar habitual de residencia a consecuencia de la violencia de la que fueron víctimas o son víctimas potenciales, con motivo de su labor.
 
-C A P Í T U L O X I C o n v e n i o s d e C o o p e r a c i ó n
+C A P Í T U L O X I Convenios de Cooperación
 
 ###### Artículo 64.
 
@@ -704,9 +702,7 @@ III. La promoción del estudio, análisis, investigación y desarrollo de estrat
 
 IV. Las demás que las partes convengan.
 
-C A P Í T U L O X I I
-
-F o n d o p a r a l a P r o t e c c i ó n I n t e g r a l d e P e r s o n a s D e f e n s o r a s d e D e r e c h o s H u m a n o s y P e r i o d i s t a s
+#### CAPÍTULO XII · Fondo para la Protección Integral de Personas Defensoras de Derechos Humanos y Periodistas
 
 ###### Artículo 66.
 
@@ -720,9 +716,7 @@ Los recursos del Fondo se destinarán para la capacitación de periodistas y def
 
 Los recursos del Fondo serán administrados y operados de acuerdo a la normatividad vigente en el Distrito Federal en la materia.
 
-C A P Í T U L O X I I I
-
-Q u e j a s
+#### CAPÍTULO XIII · Quejas
 
 ###### Artículo 69.
 
@@ -796,7 +790,7 @@ En el caso de que los integrantes civiles del Consejo de Evaluación de Medidas 
 
 C A P Í T U L O X V
 
-D e l a R e s p o n s a b i l i d a d d e l a s P e r s o n a s S e r v i d o r a s P ú b l i c a s
+De la Responsabilidad de las Personas Servidoras Públicas
 
 ###### Artículo 81.
 

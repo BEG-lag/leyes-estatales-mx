@@ -4,7 +4,7 @@ slug: guerrero_ley_de_proteccion_y_fomento_a_las_artesanias
 kind: ley
 jurisdiction: Guerrero
 last_reform: '2024-05-14'
-articles: 38
+articles: 39
 source: https://congresogro.gob.mx/legislacion/ordinarias/ARCHI/LEY-DE-PROTECCION-Y-FOMENTO-A-LAS-ARTESANIAS-0.pdf
 publisher: H. Congreso del Estado de Guerrero
 captured: '2026-12-19'
@@ -380,7 +380,9 @@ Los Integrantes del Consejo de Vigilancia, no tendrán el carácter de servidore
 
 *ADICIONADO, P. O. No. 16, DE FECHA MARTES 24 DE FEBRERO DE 2009*
 
-Artículos 18bis 3.- El consejo de Vigilancia tendrá las siguientes funciones y atribuciones:
+###### Artículo 18bis 3.
+
+El consejo de Vigilancia tendrá las siguientes funciones y atribuciones:
 
 I.- Supervisar que realicen el programa anual de actividades que llevará a cabo el Centro Guerrerense de Artesanías;
 

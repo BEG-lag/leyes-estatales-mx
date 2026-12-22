@@ -114,7 +114,7 @@ La persona Titular del Poder Ejecutivo del Estado, a través de la Secretaría d
 
 En el caso de las Entidades no apoyadas por el presupuesto público estatal, los traspasos correspondientes deberán ser aprobados por los respectivos órganos de gobierno, o en su caso, las instancias facultadas para ello.
 
-Los Municipios en el ámbito de su competencia, aplicarán las acciones correspondientes para dar cumplimiento al presente
+Los Municipios en el ámbito de su competencia, aplicarán las acciones correspondientes para dar cumplimiento al presente artículo.
 
 ###### ARTÍCULO 11.
 
@@ -386,7 +386,7 @@ A falta de disposición expresa de forma general, así como para el procedimient
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE RESPONSABILIDAD PATRIMONIAL PARA EL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el martes 19 de septiembre de 2023, Número 13, Edición Vespertina, Tomo DLXXXI). PRIMERO. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE RESPONSABILIDAD PATRIMONIAL PARA EL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el martes 19 de septiembre de 2023, Número 13, Edición Vespertina, Tomo DLXXXI). PRIMERO. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan a la presente Ley.
 

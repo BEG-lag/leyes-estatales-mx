@@ -4,7 +4,7 @@ slug: guerrero_ley_numero_076_de_ciencia_tecnologia_e_innovacion_del_estado_de_g
 kind: ley
 jurisdiction: Guerrero
 last_reform: '2026-05-12'
-articles: 74
+articles: 75
 source: https://congresogro.gob.mx/legislacion/ordinarias/ARCHI/ley-numero-076-de-ciencia-tecnologia-e-innovacion-del-estado-de-guerrero.pdf
 publisher: H. Congreso del Estado de Guerrero
 captured: '2026-12-19'
@@ -437,7 +437,11 @@ III. Facilitar a las investigadoras y a los investigadores la obtención de los 
 
 IV. Apoyar la integración de grupos de investigadores en la entidad, que participen en el proceso de generación de conocimientos científicos y tecnológicos, hasta su aplicación en la planta productiva de bienes y servicios de las instituciones de los sectores público, social y privado.
 
-(REFORMADO, P.O. EDICIÓN No.38 ALCANCE I, FECHA MARTES 12 DE MAYO DE 2026 ARTÍCULO 29.- Podrán formar parte del Sistema Estatal de Investigadoras e Investigadores todas aquellas personas investigadoras reconocidas por el Consejo, cuya labor científica y/o tecnológica cumpla con lo estipulado en el Reglamento del Sistema Estatal de Investigadoras e Investigadores y las bases que para el otorgamiento de los reconocimientos se emitan.
+*REFORMADO, P.O. EDICIÓN No.38 ALCANCE I, FECHA MARTES 12 DE MAYO DE 2026*
+
+###### ARTÍCULO 29.
+
+Podrán formar parte del Sistema Estatal de Investigadoras e Investigadores todas aquellas personas investigadoras reconocidas por el Consejo, cuya labor científica y/o tecnológica cumpla con lo estipulado en el Reglamento del Sistema Estatal de Investigadoras e Investigadores y las bases que para el otorgamiento de los reconocimientos se emitan.
 
 *REFORMADO, P.O. EDICIÓN No.38 ALCANCE I, FECHA MARTES 12 DE MAYO DE 2026*
 

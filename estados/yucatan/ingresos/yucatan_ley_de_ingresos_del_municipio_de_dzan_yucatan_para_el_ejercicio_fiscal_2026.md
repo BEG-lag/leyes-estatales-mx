@@ -4,7 +4,7 @@ slug: yucatan_ley_de_ingresos_del_municipio_de_dzan_yucatan_para_el_ejercicio_fi
 kind: ley
 jurisdiction: Yucatán
 last_reform: '2025-12-31'
-articles: 51
+articles: 52
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/e6dd4d_DZAN%C2%B0.docx
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
@@ -747,9 +747,17 @@ II.- Tipo habitacional | \$ | 100.00 por departamento
 
 #### CAPÍTULO III · Derechos por Servicios de Vigilancia
 
-II.- Hora por agente II.- Hora por agente I.- Día por agente I.- Día por agente Artículo 32.- Por servicios de vigilancia que preste el Ayuntamiento se pagará por cada elemento de vigilancia asignado, una cuota de acuerdo a la siguiente tarifa:
+###### Artículo 32.
 
-\$ 250.00\$ 250.00\$ 40.00\$ 40.00
+Por servicios de vigilancia que preste el Ayuntamiento se pagará por cada elemento de vigilancia asignado, una cuota de acuerdo a la siguiente tarifa:
+
+II.- Hora por agente
+
+I.- Día por agente
+
+\$ 250.00
+
+\$ 40.00
 
 #### CAPÍTULO IV · Derechos por Servicios de Limpia
 
@@ -1017,7 +1025,7 @@ Son ingresos extraordinarios los empréstitos, los subsidios o aquellos que el M
 
 Artículo Único. - Para poder percibir aprovechamientos vía infracciones por faltas administrativas, el Ayuntamiento deberá contar con los reglamentos municipales respectivos, los que establecerán los montos de las sanciones correspondientes.
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero. Este decreto y las leyes contenidas en él, entrarán en vigor el día primero de enero del año dos mil veintiseis, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán, y tendrán vigencia hasta el treinta y uno de diciembre del mismo año.
 

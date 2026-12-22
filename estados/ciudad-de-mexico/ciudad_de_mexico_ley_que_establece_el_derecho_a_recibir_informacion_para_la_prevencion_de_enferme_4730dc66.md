@@ -14,6 +14,10 @@ audit_date: '2026-12-19'
 
 # Ley que Establece el Derecho a Recibir Información para la Prevención de Enfermedades Bucodentales, Además de un Paquete de Salud Bucodental por Ciclo Escolar para Todos los Alumnos Residentes e Inscritos en Escuelas Públicas de los Niveles Preescolar y Primaria, en la Ciudad de México
 
+### TÍTULO ÚNICO
+
+#### CAPÍTULO ÚNICO
+
 ###### Artículo 1.
 
 La presente ley es de orden público, interés social y observancia general y tiene por objeto dotar gratuitamente de un Paquete de Salud Bucodental, a las alumnas y alumnos inscritos en escuelas públicas de niveles preescolar y primaria ubicadas en la Ciudad de México, por cada ciclo escolar anual, conforme al calendario autorizado por la Secretaría de Educación Pública.
@@ -60,7 +64,7 @@ La Secretaría de Desarrollo Social de la Ciudad de México, será la dependenci
 
 En el ámbito de sus facultades, el Jefe de Gobierno elaborara la reglamentación del programa en la que se establezcan los requisitos y procedimientos necesarios para hacer efectivo el derecho que establece esta ley, así como los mecanismos para la evaluación y fiscalización del programa.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. - Publíquese en la Gaceta Oficial de la Ciudad de México y para su mayor difusión en el Diario Oficial de la Federación.
 

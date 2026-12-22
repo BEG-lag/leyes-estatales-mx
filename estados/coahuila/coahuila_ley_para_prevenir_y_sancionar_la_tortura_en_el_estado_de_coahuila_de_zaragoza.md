@@ -56,7 +56,7 @@ III. Cuando el autor intelectual del delito de tortura sea el superior jerárqui
 
 *REFORMADA, P.O. 27 DE NOVIEMBRE DE 2020*
 
-IV. Si la tortura es cometida en contra de niños, niñas, adolescentes, mujeres, personas mayores de setenta años, miembros de pueblos indígenas o comunidades afromexicanas, personas que no tengan la capacidad para comprender el significado del hecho, o que por sus circunstancias especiales se encuentren en estado de vulnerabilidad, se aumentará la pena en una mitad.
+IV. Si la tortura es cometida en contra de niños, niñas, adolescentes, mujeres, personas mayores de setenta años, miembros de pueblos indígenas o comunidades afromexicanas, personas que no tengan la capacidad para comprender el significado del hecho, o que por sus circunstancias especiales se encuentren en estado de vulnerabilidad, se aumentará la pena en una mitad.
 
 Cuando con motivo de la comisión del delito de tortura concurra cualquier otro delito, se aplicarán las reglas del concurso en términos del Código Penal del Estado de Coahuila de Zaragoza.
 

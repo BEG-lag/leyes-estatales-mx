@@ -4,7 +4,7 @@ slug: san_luis_potosi_ley_de_entrega_recepcion_de_los_recursos_publicos_del_esta
 kind: ley
 jurisdiction: San Luis Potosí
 last_reform: '2025-07-09'
-articles: 89
+articles: 92
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2025/08/Ley%20de%20Entrega%20Recepcion%20de%20los%20Recursos%20Publicos%20%28al%2009%20julio%2025%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
@@ -986,7 +986,9 @@ VI. Una persona servidora pública adscrita al órgano jurisdiccional o unidad a
 
 Las comisiones de entrega se integrarán a más tardar, el veinticinco de agosto del último año de ejercicio constitucional.
 
-ARTÍCULO 51 QUINQUE. Se integrará una comisión de recepción por cada nivel según corresponda e intervendrán:
+###### ARTÍCULO 51 QUINQUE.
+
+Se integrará una comisión de recepción por cada nivel según corresponda e intervendrán:
 
 I. La persona Magistrada del Supremo Tribunal de Justicia, entrante.
 
@@ -1048,9 +1050,13 @@ En cada órgano jurisdiccional o unidad administrativa se formulará un acta adm
 
 Mediante la firma del acta administrativa de entrega recepción, los formatos y sus anexos se otorga la posesión de las oficinas, bienes, recursos y fondos a la persona servidora pública electa, quien conocerá del estado que guarda el órgano jurisdiccional o unidad administrativa, mediante el contenido del expediente de entrega- recepción y la verificación física final de los datos contenidos en los anexos del acta administrativa, que será realizada con posterioridad al acto protocolario por las personas servidoras públicas entrantes. La firma del acta de entrega-recepción por parte de las personas servidoras públicas entrantes, no implica la aceptación de irregularidades u omisiones que pudieran existir respecto de los datos e información contenidos en el expediente de entrega-recepción. Asimismo, no libera de responsabilidades administrativas, civiles o penales a que hubiera lugar, a las personas servidoras públicas salientes.
 
-ARTÍCULO 51 SEXDECIES. En caso que la persona servidora pública saliente o la entrante se niegue a firmar el acta administrativa de entrega-recepción o la firme bajo protesta, se asentará en la misma, los hechos y razones de la negativa o en su caso de la protesta lo que en ninguno de los casos invalidará el acto protocolario de entrega-recepción.
+###### ARTÍCULO 51 SEXDECIES.
 
-ARTÍCULO 51 SEPTDECIES. La recepción del expediente de entrega recepción, se realizará con las reservas de ley, por lo que cualquier manifestación en contrario se tendrán por no interpuesta, por lo tanto, la suscripción de los documentos por parte de la comisión de recepción y del Instituto de Fiscalización Superior del Estado, no implica el aval del contenido de tal expediente. En el caso de requerirse aclaraciones, información, documentación o se presente cualquier irregularidad, se aplicará lo dispuesto en esta Ley.
+En caso que la persona servidora pública saliente o la entrante se niegue a firmar el acta administrativa de entrega-recepción o la firme bajo protesta, se asentará en la misma, los hechos y razones de la negativa o en su caso de la protesta lo que en ninguno de los casos invalidará el acto protocolario de entrega-recepción.
+
+###### ARTÍCULO 51 SEPTDECIES.
+
+La recepción del expediente de entrega recepción, se realizará con las reservas de ley, por lo que cualquier manifestación en contrario se tendrán por no interpuesta, por lo tanto, la suscripción de los documentos por parte de la comisión de recepción y del Instituto de Fiscalización Superior del Estado, no implica el aval del contenido de tal expediente. En el caso de requerirse aclaraciones, información, documentación o se presente cualquier irregularidad, se aplicará lo dispuesto en esta Ley.
 
 ###### ARTÍCULO 52.
 

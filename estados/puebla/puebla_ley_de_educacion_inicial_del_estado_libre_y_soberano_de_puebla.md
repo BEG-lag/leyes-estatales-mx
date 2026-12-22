@@ -118,11 +118,11 @@ V.- Señalar los objetivos y temas de cada actividad;
 
 VI.- Procurar el desarrollo de habilidades y capacidades;
 
-VII.- Promover estrategias que prioricen el juego, el arte, la comunicación, así como el conocimiento, respeto y cuidado del medio ambiente, articulados en procesos de interacción afectiva que dinamicen el apego y el vínculo como condición de un autoconcepto sano y realista en las niñas y niños;
+VII.- Promover estrategias que prioricen el juego, el arte, la comunicación, así como el conocimiento, respeto y cuidado del medio ambiente, articulados en procesos de interacción afectiva que dinamicen el apego y el vínculo como condición de un autoconcepto sano y realista en las niñas y niños;
 
 VIII.- Destacar los aspectos de vinculación entre las diversas actividades del Programa de Educación Inicial; y
 
-IX.- Evitar y sancionar toda forma de maltrato y violencia en los procesos de atención a los niños y niñas, en términos de las disposiciones aplicables.
+IX.- Evitar y sancionar toda forma de maltrato y violencia en los procesos de atención a los niños y niñas, en términos de las disposiciones aplicables.
 
 ###### ARTÍCULO 14.
 
@@ -174,7 +174,7 @@ X.- Diseñar y promover contenidos, estrategias y acciones que privilegien la ed
 
 ## TRANSITORIOS
 
-(del DECRETO del Honorable Congreso del Estado, por el que se expide la Ley de Educación Inicial del Estado Libre y Soberano de Puebla publicado en el Periódico Oficial del Estado de Puebla el día lunes 25 de noviembre de 2013, número 9, Cuarta sección, Tomo CDLXIII). PRIMERO.- La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+(del DECRETO del Honorable Congreso del Estado, por el que se expide la Ley de Educación Inicial del Estado Libre y Soberano de Puebla publicado en el Periódico Oficial del Estado de Puebla el día lunes 25 de noviembre de 2013, número 9, Cuarta sección, Tomo CDLXIII). PRIMERO.- La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 SEGUNDO.- La Secretaría de Educación Pública del Estado, tendrá un plazo de ciento ochenta días para establecer la normatividad administrativa que resulte necesaria para la aplicación de esta Ley. TERCERO.- Se derogan todas las disposiciones que se opongan a la presente Ley.
 

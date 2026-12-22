@@ -324,8 +324,6 @@ Para el caso de la inscripción de proveedores extranjeros en el RUPC, la Secret
 
 Además de la información señalada en este capítulo, el RUPC contendrá un catálogo de artículos, productos y servicios cuya administración y actualización estará a cargo de la a Dirección de Desarrollo de Proveedores
 
-.
-
 ##### Sección Única · Del Registro de Servicios de Consultoría, Asesoría,
 
 Estudios e Investigaciones

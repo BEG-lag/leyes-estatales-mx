@@ -28,7 +28,7 @@ Prevención social de la violencia y la delincuencia
 
 La prevención social de la violencia y la delincuencia es el conjunto de políticas públicas, programas, estrategias y acciones orientadas a reducir factores de riesgo que favorezcan la generación de violencia y delincuencia, así como a combatir las diversas causas y factores que la generan. En la realización de las acciones mencionadas anteriormente, se fomentará la participación ciudadana.
 
-La persona titular del Poder Ejecutivo estatal, en coordinación con los municipios y la sociedad, desarrollará políticas y acciones de intervención integral a través de medidas permanentes de cooperación, estructuradas y concretas, las cuales se vincularán con las estrategias locales para el desarrollo social, económico, político, turístico y cultural.
+La persona titular del Poder Ejecutivo estatal, en coordinación con los municipios y la sociedad, desarrollará políticas y acciones de intervención integral a través de medidas permanentes de cooperación, estructuradas y concretas, las cuales se vincularán con las estrategias locales para el desarrollo social, económico, político, turístico y cultural.
 
 ###### Artículo 3.
 

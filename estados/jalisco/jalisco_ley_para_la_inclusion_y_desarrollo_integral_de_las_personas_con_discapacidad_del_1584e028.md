@@ -860,7 +860,7 @@ Cada unidad del servicio colectivo de pasajeros deberá contar con un mínimo de
 
 ###### Artículo 71.
 
-El Ejecutivo del Estado, mediante estudios técnicos, determinará en la norma técnica correspondiente, que el transporte público, en particular las unidades del servicio colectivo de pasajeros, cuenten con aditamentos especiales, necesarios y suficientes, tales como escalones, rampas y elevadores o mecanismos especiales que permitan el abordaje y descenso a personas con discapacidad. La Secretaría del Transporte y los municipios vigilarán el cumplimiento de dicha norma técnica.
+El Ejecutivo del Estado, mediante estudios técnicos, determinará en la norma técnica correspondiente, que el transporte público, en particular las unidades del servicio colectivo de pasajeros, cuenten con aditamentos especiales, necesarios y suficientes, tales como escalones, rampas y elevadores o mecanismos especiales que permitan el abordaje y descenso a personas con discapacidad. La Secretaría del Transporte y los municipios vigilarán el cumplimiento de dicha norma técnica.
 
 Invariablemente los estudios y normas técnicas incluirán la instalación de aditamentos específicos, necesarios y suficientes para el abordaje y descenso de las unidades del servicio colectivo de pasajeros para las personas con discapacidad de acondroplasia esquelética de talla baja.
 
@@ -990,7 +990,7 @@ Lic. Fernando Antonio Guzmán Pérez Peláez
 
 (rúbrica)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25558/LX/15
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25558/LX/15**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -1004,7 +1004,7 @@ QUINTO. Dentro de los ciento ochenta días siguientes a la entrada en vigor de e
 
 SEXTO. Hasta en tanto se expide la Clasificación Nacional de Discapacidades, la evaluación de las personas con discapacidad se realizará conforme a la Clasificación Internacional del Funcionamiento de la Discapacidad y de la Salud.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27210/LXII/18
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27210/LXII/18**
 
 PRIMERO. El presente decreto entrará en vigor el 6 de diciembre de 2018, previa su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -1024,13 +1024,13 @@ SEXTO. El Congreso del Estado realizará las reformas que, en su caso, resulten 
 
 SÉPTIMO. Las disposiciones reglamentarias vigentes seguirán aplicándose en tanto no se opongan al presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27815/LXII/20
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27815/LXII/20**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. El Titular del Poder Ejecutivo deberá realizar las adecuaciones presupuestales necesarias para el debido cumplimiento del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27983/LXII/20
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27983/LXII/20**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

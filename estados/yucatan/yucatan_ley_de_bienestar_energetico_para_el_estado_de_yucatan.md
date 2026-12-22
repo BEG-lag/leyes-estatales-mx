@@ -792,7 +792,7 @@ Artículo décimo. Se reforma la fracción XX del artículo 25 de la Ley Orgáni
 
 Artículo décimo primero. Se reforma el párrafo segundo del artículo 22 de la Ley de Bienestar Energético para el Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 

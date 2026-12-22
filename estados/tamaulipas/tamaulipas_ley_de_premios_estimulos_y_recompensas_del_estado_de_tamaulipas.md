@@ -4,7 +4,7 @@ slug: tamaulipas_ley_de_premios_estimulos_y_recompensas_del_estado_de_tamaulipas
 kind: ley
 jurisdiction: Tamaulipas
 last_reform: '2026-04-14'
-articles: 100
+articles: 101
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20Premios%20Estimulos%20y%20Recompensas%2014-04-2026.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
@@ -407,7 +407,9 @@ Corresponde al premio una placa. El Consejo de Premiación podrá proponer al Go
 
 #### CAPÍTULO XI · PREMIO ESTATAL DE LA JUVENTUD
 
-ARTIÍCULO 66.- Serán merecedores de este premio, los jóvenes menores de 29 años, cuya conducta o dedicación al estudio o al trabajo se considere ejemplo para la sociedad.
+###### ARTÍCULO 66.
+
+Serán merecedores de este premio, los jóvenes menores de 29 años, cuya conducta o dedicación al estudio o al trabajo se considere ejemplo para la sociedad.
 
 ###### ARTÍCULO 67.
 

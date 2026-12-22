@@ -1900,7 +1900,7 @@ ARTÍCULO DECIMOCTAVO.- Cuando en alguna ley o decreto no comprendidos en el pre
 
 Tratándose de fideicomisos, las referencias mencionadas se entenderán hechas a la Secretaría de Finanzas y Administración, facultándose a esta Dependencia para convenir las modificaciones contractuales que, en su caso, se requieran al efecto.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2008,7 +2008,7 @@ Decreto publicado en el Periódico Oficial del Estado No. 77 del 25 de septiembr
 
 ARTÍCULO PRIMERO.- Se reforman los artículos 2, fracción II; 5; 13, párrafos primero, segundo y sus fracciones I, II, III, IV y V; tercero, cuarto y quinto párrafos; 24, fracciones XIV y XV, y 35; así mismo, se derogan los artículos 13 en su fracción VI; 24, fracción XVI, y 35 bis; todos de la Ley Orgánica del Poder Ejecutivo del Estado de Chihuahua
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- La reforma prevista en el presente Decreto, entrará en vigor el día cinco de octubre de dos mil diez, previa su publicación en el Periódico Oficial del Estado.
 
@@ -2044,7 +2044,7 @@ Decreto publicado en el Periódico Oficial del Estado No. 77 del 25 de septiembr
 
 ARTÍCULO PRIMERO.- Se adicionan las fracciones XXII a la XXVII al artículo 25; la fracción XVIII al artículo 29; las fracciones XV y XVI al artículo 31; las fracciones XIX a la XXII al artículo 34. Se reforman los artículos 5; 12; 18; las fracciones II, III, VI, VII y XIV del artículo 24; las fracciones XVIII y XXI del artículo 25; 26; la fracción IX del artículo 27, 28; 29, fracciones VII, VIII, X, XVI y XVII; 30, fracción I; 31, fracción XIV; 33; la fracción XVIII del artículo 34; y 36. Se derogan las fracciones VIII, XII, XV y XVI del artículo 24; los artículos 26 Bis y 28 Bis, todos de la Ley Orgánica del Poder Ejecutivo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- Una vez que el presente Decreto se publique en el Periódico Oficial del Estado, el mismo entrará en vigor el día 4 de octubre de 2010.
 
@@ -2208,7 +2208,7 @@ Publicado en el Periódico Oficial del Estado No. 38 del 10 de mayo de 2014
 
 ARTÍCULO PRIMERO.- Se reforman los artículos 27, fracción XIV, y 35, Apartado B, fracción XI; y se adicionan los numerales 27, fracción XV, y 35, fracción XII, ambos de la Ley Orgánica del Poder Ejecutivo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2280,7 +2280,7 @@ Publicado en el Periódico Oficial del Estado No. 49 del 18 de junio de 2016
 
 ARTÍCULO PRIMERO.- Se REFORMA el artículo 35, apartado B, segundo párrafo, fracción X, de la Ley Orgánica del Poder Ejecutivo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2318,7 +2318,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO PRIMERO.- Se REFORMAN las fracciones VI, VIII y XII del artículo 24; III, V y XX del artículo 25; VII, VIII, X del artículo 29; I, IV, V, IX, X, XI, XII, XIII, XIV, XV, XVII, XXII y XXIII del artículo 34 y artículo 36; se ADICIONAN el artículo 24 Bis, el artículo 27 Ter, el artículo 35 Bis, artículo 35 Ter y Artículo 35 Quater; los incisos A, B y C, al artículo 36 y se DEROGAN las fracciones XI, XXI, XXII y XXIII del artículo 25, y VI, XII y XIII del artículo 29, todos de la Ley Orgánica del Poder Ejecutivo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -2376,7 +2376,7 @@ Publicado en el Periódico Oficial del Estado No. 45 del 07 de junio de 2017
 
 ARTÍCULO PRIMERO.- Se reforman los artículos 13, y 35, párrafo primero, apartado A, fracciones IV y VIII; apartado B, primer párrafo, las fracciones VIII, IX, X y XII y el penúltimo párrafo; el apartado C; apartado D, fracciones I, II, III, IV y V; y se adicionan el artículo 13 Bis; al artículo 35, apartado D, las fracciones VI y VII, y los apartados E, F y G; y se derogan del artículo 35, apartado C, las fracciones I, II, III y IV, todos ellos de la Ley Orgánica del Poder Ejecutivo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2510,7 +2510,7 @@ ARTÍCULO PRIMERO.- Se reforma el artículo 25, fracción IX; y se deroga del ar
 
 ARTÍCULO CUARTO.- Se adiciona un Artículo Decimoquinto Transitorio al Decreto No. LXV/RFLEY/0340/2017 II P.O.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- Este Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2570,7 +2570,7 @@ Publicado en el Periódico Oficial del Estado No. 47 del 13 de junio de 2018
 
 ARTÍCULO PRIMERO.- Se REFORMAN los artículos 4; 25, fracciones XI y XII; 26, fracciones XXXIV y XXXVII; 34, fracciones I a la III, VII a la XIII y XV a la XXIV; 35, Apartado G, fracción I; 36, Apartado B, y las fracciones II a VIII; 38, segundo párrafo; 38 Bis; 40, segundo párrafo; y 43, segundo párrafo; se ADICIONAN los artículos 13 Ter; 34, fracciones XXV a la XXX; 35, Apartado G, fracción I, un segundo párrafo; 36 Bis; 39, un segundo párrafo; y se DEROGA del artículo 34, fracción IV, el segundo párrafo y la fracción XIV; del artículo 36, Apartado B, las fracciones IX y X; todos de la Ley Orgánica del Poder Ejecutivo del Estado de Chihuahua.
 
-A R T Í C U L O S T R A N S I T O R I O S
+**ARTÍCULOS TRANSITORIOS**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2592,7 +2592,7 @@ Publicado en el Periódico Oficial del Estado No. 66 del 18 de agosto de 2018
 
 ARTÍCULO PRIMERO.- Se reforma el artículo 35 Bis, segunda fracción VII para ser la fracción VIII; y se le adiciona a la fracción IX, un tercer párrafo, de la Ley Orgánica del Poder Ejecutivo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Chihuahua.
 
@@ -2644,7 +2644,7 @@ Publicado en Periódico Oficial del Estado No. 01 del 01 de enero de 2020
 
 ARTÍCULO PRIMERO.- Se REFORMAN los artículos 25, fracción XIII; 35, primer párrafo, el apartado A y sus fracciones I, IV, V, VI, VII y IX, y el apartado B, fracción X; se ADICIONAN al artículo 24, la fracción XVII; y el artículo 35 Quinquies; y se DEROGA del artículo 13, la fracción V; y del artículo 35, del apartado A, las fracciones II y III, y el apartado D; todos de la Ley Orgánica del Poder Ejecutivo del Estado.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2688,7 +2688,7 @@ Publicado en el Periódico Oficial del Estado No. 19 del 4 de marzo de 2020
 
 ARTÍCULO PRIMERO.- Se REFORMA el artículo 35 Quater, fracción XI; y se ADICIONA al artículo 35, un segundo párrafo, ambos de la Ley Orgánica del Poder Ejecutivo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2768,7 +2768,7 @@ ARTÍCULO PRIMERO.- Se ADICIONA al artículo 13, la fracción VIII de la Ley Org
 
 ARTÍCULO SEGUNDO.- Se REFORMAN los artículos 3, fracciones VIII y IX, y segundo párrafo; y 6, fracción XV; se ADICIONA a los artículos 2, un apartado I; 3, la fracción X; 6, la fracción XVI; y 11 Quáter; todos de la Ley Orgánica de la Fiscalía General del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3004,7 +3004,7 @@ Publicado en el Periódico Oficial del Estado No. 96 del 30 de noviembre de 2022
 
 ARTÍCULO ÚNICO.- Se REFORMAN los artículos 24, fracción XVI; 35 Quater, primer párrafo, y las fracciones IV, V, VI, VII, VIII, IX, X, XIII, XIV, XV y XIX; y se ADICIONAN al artículo 35 Quater, las fracciones XX y XXI, todos de la Ley Orgánica del Poder Ejecutivo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3144,7 +3144,7 @@ ARTÍCULO CUARTO.- Se ADICIONAN a los artículos 11, un tercer párrafo; y 18, u
 
 ARTÍCULO QUINTO.- Se ADICIONA al artículo 272 i, numeral 2), un segundo párrafo de la Ley Electoral del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- Conforme a lo dispuesto por el artículo 202 de la Constitución Política del Estado, envíese copia de la iniciativa, del dictamen y del Diario de los Debates del Congreso, a los Ayuntamientos de los sesenta y siete Municipios que integran la Entidad y, en su oportunidad, hágase por el Congreso del Estado o por la Diputación Permanente, en su caso, el cómputo de los votos de los Ayuntamientos y la declaración de haber sido aprobada la presente reforma constitucional.
 
@@ -3198,7 +3198,7 @@ ARTÍCULO PRIMERO.- Se REFORMA el artículo 29, primer párrafo, y se ADICIONA a
 
 ARTÍCULO SEGUNDO.- Se ADICIONA al artículo 24, un segundo párrafo, de la Ley Orgánica del Poder Ejecutivo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto que reforma el artículo 24 de la Ley Orgánica de Poder Ejecutivo del Estado de Chihuahua, entrará en vigor el 8 de septiembre de 2027, siendo aplicable para los nombramientos que se realicen con posterioridad a su entrada en vigor, respetando los derechos laborales de las personas servidoras públicas nombradas previamente a esta.
 
@@ -3314,7 +3314,7 @@ ARTÍCULO PRIMERO.- Se REFORMAN los artículos 9, primer párrafo; y 10, fraccio
 
 ARTÍCULO SEGUNDO.- Se REFORMAN los artículos 29, fracción XIX; y 35 Quinquies, fracción XXXV; y se ADICIONAN a los artículos 29, la fracción XX; y 35 Quinquies, la fracción XXXVI, ambos de la Ley Orgánica del Poder Ejecutivo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3340,7 +3340,7 @@ ARTÍCULO PRIMERO.- Se REFORMA el artículo 35, párrafo primero; y se ADICIONAN
 
 ARTÍCULO SEGUNDO.- Se REFORMAN los artículos 1, párrafo primero; 3, párrafo primero, fracciones IX y X; 11 Bis, párrafo primero, fracción IV; se ADICIONAN a los artículos 2, párrafo primero, el apartado K; 3, párrafo primero, la fracción XI; y 11 Quinquies; 11 Sexties; y 11 Septies; se DEROGA del artículo 11, párrafo primero, fracción I, el inciso a); todos de la Ley Orgánica de la Fiscalía General del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -3378,7 +3378,7 @@ ARTÍCULO SEGUNDO.- Se ADICIONA al artículo 11 Bis 3, un tercer párrafo, de la
 
 ARTÍCULO TERCERO.- Se ADICIONAN a los artículos 35, segundo párrafo, apartado A, fracción I, un segundo párrafo; y 35 Quinquies, segundo párrafo, fracción V, un segundo párrafo; de la Ley Orgánica del Poder Ejecutivo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -3422,90 +3422,90 @@ TÍTULO TERCERO DE LA ADMINISTRACION PÚBLICA PARAESTATAL CAPÍTULO UNICO | DEL 
 
 TRANSITORIOS | DEL PRIMERO AL SEPTIMO
 
-TRANSITORIOS DEL DECRETO No. 1201-98 XII P.E. | DEL PRIMERO AL SEXTO
+**TRANSITORIOS DEL DECRETO No. 1201-98 XII P.E. | DEL PRIMERO AL SEXTO**
 
-TRANSITORIOS DEL DECRETO No. 1186-04 XVI P.E. | DEL PRIMERO AL QUINTO
+**TRANSITORIOS DEL DECRETO No. 1186-04 XVI P.E. | DEL PRIMERO AL QUINTO**
 
-TRANSITORIOS DEL DECRETO No. 1231-04 XVII P.E. | DEL PRIMERO AL OCTAVO
+**TRANSITORIOS DEL DECRETO No. 1231-04 XVII P.E. | DEL PRIMERO AL OCTAVO**
 
-TRANSITORIOS DEL DECRETO No. 188-05 II P.O. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO No. 188-05 II P.O. | DEL PRIMERO AL CUARTO**
 
-TRANSITORIOS DEL DECRETO No. 618-06 VI P.E. | DEL PRIMERO AL SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 618-06 VI P.E. | DEL PRIMERO AL SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. 965-07 II P.O. | DEL PRIMERO AL SEXTO
+**TRANSITORIOS DEL DECRETO No. 965-07 II P.O. | DEL PRIMERO AL SEXTO**
 
-TRANSITORIOS DEL DECRETO No. 312-08 III P.E. | DEL PRIMERO AL NOVENO
+**TRANSITORIOS DEL DECRETO No. 312-08 III P.E. | DEL PRIMERO AL NOVENO**
 
-TRANSITORIOS DEL DECRETO No. 786-09 l P.O. | DEL PRIMERO AL DÉCIMO
+**TRANSITORIOS DEL DECRETO No. 786-09 l P.O. | DEL PRIMERO AL DÉCIMO**
 
-TRANSITORIOS DEL DECRETO No. 1142-2010 XII P.E. | DEL PRMERO AL OCTAVO
+**TRANSITORIOS DEL DECRETO No. 1142-2010 XII P.E. | DEL PRMERO AL OCTAVO**
 
-TRANSITORIOS DEL DECRETO No. 1143-2010 XII P.E. | DEL PRIMERO AL VIGÉSIMO QUINTO
+**TRANSITORIOS DEL DECRETO No. 1143-2010 XII P.E. | DEL PRIMERO AL VIGÉSIMO QUINTO**
 
-TRANSITORIOS DEL DECRETO No. 386-2011 II P.O. | DEL PRIMERO ALSEGUNDO
+**TRANSITORIOS DEL DECRETO No. 386-2011 II P.O. | DEL PRIMERO ALSEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. 492-2011 I P.O. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO No. 492-2011 I P.O. | DEL PRIMERO AL CUARTO**
 
-TRANSITORIOS DEL DECRETO No. 859-2012 VII P.E. | DEL PRIMERO AL SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 859-2012 VII P.E. | DEL PRIMERO AL SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. 863-2012 VII P.E. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO No. 863-2012 VII P.E. | DEL PRIMERO AL CUARTO**
 
-TRANSITORIOS DEL DECRETO No. 1201-2013 X P.E. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO No. 1201-2013 X P.E. | DEL PRIMERO AL CUARTO**
 
-TRANSITORIOS DEL DECRETO No. 722-2014 I P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. 722-2014 I P.O. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO No. 1364-2013 XIII P.E. | ÚNICO
+**TRANSITORIOS DEL DECRETO No. 1364-2013 XIII P.E. | ÚNICO**
 
-TRANSITORIOS DEL DECRETO No. 1393-2016 XIV P.E. | DEL PRIMERO AL DÉCIMO
+**TRANSITORIOS DEL DECRETO No. 1393-2016 XIV P.E. | DEL PRIMERO AL DÉCIMO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0340/2017 II P.O. | DEL PRIMERO AL DÉCIMO CUARTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0340/2017 II P.O. | DEL PRIMERO AL DÉCIMO CUARTO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY0646/2017 I P.O | DEL PRIMERO AL SÉTIMO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY0646/2017 I P.O | DEL PRIMERO AL SÉTIMO**
 
-TRANSITORIOS DEL DECRETO No. LXV/EXLEY/0721/2018 II P.O. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO No. LXV/EXLEY/0721/2018 II P.O. | DEL PRIMERO AL CUARTO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0793/2018 XII P.E. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0793/2018 XII P.E. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLYC/0844/2018 XV P.E. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLYC/0844/2018 XV P.E. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0399/2019 I P.O. | DEL PRIMERO AL QUINTO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0399/2019 I P.O. | DEL PRIMERO AL QUINTO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0641/2019 I P.O. | DEL PRIMERO AL ÚNDÉCIMO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0641/2019 I P.O. | DEL PRIMERO AL ÚNDÉCIMO**
 
 TANSITORIOS DEL DECRETO No. LXVI/RFLEY/0513/2019 I P.O. | PRIMERO Y SEGUNDO
 
-TRANSITORIO DEL DECRETO No. LXVI/EXLEY/0708/2020 II P.O. | DEL PRIMERO AL DECIMOQUINTO
+**TRANSITORIO DEL DECRETO No. LXVI/EXLEY/0708/2020 II P.O. | DEL PRIMERO AL DECIMOQUINTO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0799/2020 I P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0799/2020 I P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO LXVI/RFLEY/1057/2021 XIV P.E. | DEL PRIMERO AL DÉCIMO
+**TRANSITORIOS DEL DECRETO LXVI/RFLEY/1057/2021 XIV P.E. | DEL PRIMERO AL DÉCIMO**
 
-TRANSITORIOS DEL DECRETO LXVII/RFLYC/0104/2021 I P.O. | DEL PRIMERO AL UNDÉCIMO
+**TRANSITORIOS DEL DECRETO LXVII/RFLYC/0104/2021 I P.O. | DEL PRIMERO AL UNDÉCIMO**
 
-TRANSITORIOS DEL DECRETO LXVII/RFLEY/0250/2022 II P.O. | DEL PRIMERO AL OCTAVO
+**TRANSITORIOS DEL DECRETO LXVII/RFLEY/0250/2022 II P.O. | DEL PRIMERO AL OCTAVO**
 
-TRANSITORIOS DEL DECRETO LXVII/RFLEY/0286/2022 III P.E. | DEL PRIMERO AL NOVENO
+**TRANSITORIOS DEL DECRETO LXVII/RFLEY/0286/2022 III P.E. | DEL PRIMERO AL NOVENO**
 
-TRANSITORIOS DEL DECRETO LXVII/RFLEY/0330/2022 I P.O. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO LXVII/RFLEY/0330/2022 I P.O. | DEL PRIMERO AL CUARTO**
 
-TRANSITORIOS DEL DECRETO LXVII/EXLEY/0390/2022 I P.O. | DEL PRIMERO AL VIGÉSIMO
+**TRANSITORIOS DEL DECRETO LXVII/EXLEY/0390/2022 I P.O. | DEL PRIMERO AL VIGÉSIMO**
 
-TRANSITORIOS DEL DECRETO LXVII/RFLEY/0503/2023 V P.E. | DEL PRIMERO AL DÉCIMO PRIMERO
+**TRANSITORIOS DEL DECRETO LXVII/RFLEY/0503/2023 V P.E. | DEL PRIMERO AL DÉCIMO PRIMERO**
 
-TRANSITORIOS DEL DECRETO LXVII/RFCNT/0509/2023 VI P.E. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO LXVII/RFCNT/0509/2023 VI P.E. | DEL PRIMERO AL CUARTO**
 
-TRANSITORIOS DEL DECRETO LXVII/RFLEY/0545/2023 II P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO LXVII/RFLEY/0545/2023 II P.O. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO LXVII/RFLYC/0543/2023 II P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO LXVII/RFLYC/0543/2023 II P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO LXVII/RFLEY/0658/2023 I P.O. | DEL PRIMERO AL OCTAVO
+**TRANSITORIOS DEL DECRETO LXVII/RFLEY/0658/2023 I P.O. | DEL PRIMERO AL OCTAVO**
 
-TRANSITORIOS DEL DECRETO LXVII/RFLYC/0650/2023 I P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO LXVII/RFLYC/0650/2023 I P.O. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO LXVII/RFLEY/0849/2024 II P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO LXVII/RFLEY/0849/2024 II P.O. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO LXVIII/RFLEY/0204/2025 II P.O. | DEL PRIMERO AL SEXTO
+**TRANSITORIOS DEL DECRETO LXVIII/RFLEY/0204/2025 II P.O. | DEL PRIMERO AL SEXTO**
 
-TRANSITORIOS DEL DECRETO LXVIII/RFLEY/0206/2025 II P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO LXVIII/RFLEY/0206/2025 II P.O. | PRIMERO Y SEGUNDO**

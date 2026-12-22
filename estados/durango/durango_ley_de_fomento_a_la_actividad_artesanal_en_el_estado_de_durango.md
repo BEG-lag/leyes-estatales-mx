@@ -334,8 +334,6 @@ DIP, JORGE HERRERA DELGADO, PRESIDENTE., DIP. ADÁN SORIA RAMÍREZ, SECRETARIO.,
 
 DECRETO 337, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 19, DE FECHA 3/09/2009.
 
-\---------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 393, LXVI LEGISLATURA, PERIODICO OFICIAL 72 DE FECHA 6 DE SEPTIEMBRE DE 2015.
 
 ARTICULO ÚNICO. Se reforma la fracción II del artículo 4 y el artículo 17; se adicionan: la fracción VI al artículo 3, la fracción XVIII al artículo 9; el artículo 23 bis y la fracción VII al artículo 25 de la Ley de Fomento a la Actividad Artesanal en el Estado de Durango, para quedar como sigue:

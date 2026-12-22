@@ -2506,7 +2506,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO TRIGÉSIMO PRIMERO.- Se reforma el artículo 12, fracción III, inciso f) de la Ley del Agua del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -2564,7 +2564,7 @@ Publicado en el Periódico Oficial del Estado No. 15 del 22 de febrero de 2017
 
 ARTÍCULO TRIGÉSIMO NOVENO.- Se reforman los artículos 19, fracción III, y 89, primer párrafo de la Ley del Agua del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de conformidad a lo dispuesto por el último párrafo del artículo 202 de la Constitución Política del Estado de Chihuahua.
 
@@ -2588,7 +2588,7 @@ Publicado en el Periódico Oficial del Estado No. 104 del 30 de diciembre de 201
 
 ARTÍCULO PRIMERO.- Se REFORMAN los artículos 1; 2, fracciones I, IV, V, VI, VII y VIII; 3; 4, primer párrafo y fracción I; 6, fracciones I y III; 7, fracciones II y IX; 9; 10, apartado A), fracciones I y VI; apartado B), primer párrafo y fracciones I, II, V, VII, VIII, IX, XI y XII; 11, párrafo primero, la fracción III, en sus párrafos primero y tercero, y los párrafos segundo y tercero; 12, 13, 15; 16, párrafo primero y las fracciones I, III, IV, V, VI y VII; 17, párrafo primero y las fracciones I, II, III, IV, V y VI; y del Título Primero la denominación del Capítulo IV; 18, 19, 20, 21; 22, párrafo primero, y las fracciones I, II, IV, V, VII, VIII, IX, XI, XII y XIII; 24, 25; 26, tercer párrafo; 27, 28, 29, 30, 31; 33, segundo y tercer párrafos; 34, primer párrafo; 36; 37, fracción IV; 39, primer párrafo; 40; 45, primer y segundo párrafos; 93, primer y segundo párrafos; se ADICIONAN los artículos 1, con un tercer párrafo; 2, con la fracción XI; 4 BIS; 6, con una fracción XII; 9, con un segundo y tercer párrafos; 11, párrafo primero, fracción III con un cuarto párrafo, y un párrafo cuarto; 12 BIS, 12 TER, 13 BIS, 14 BIS, 15 BIS; 16, con las fracciones VIII, IX y X; 20 BIS, 20 TER, 20 CUÁTER; 20 QUINQUIES; 21 BIS, 23 BIS, 23 TER, 24 BIS, 25 BIS, 27 BIS; al Título Primero, el Capítulo IV BIS denominado “De las Autoridades Municipales” y los artículos 27 TER, 27 CUÁTER y 27 QUINQUIES; 28, con un segundo, tercer y cuarto párrafos; 31 BIS, 31 TER, 31 CUÁTER, 31 QUINQUIES, 31 SEXIES, 31 SEPTIES, 31 OCTIES, 31 NONIES, 31 DECIES, 31 UNDECIES, 31 DUODECIES; 37, con las fracciones V y VI; 75 BIS; 93, párrafos tercero y cuarto; el Título Quinto denominado De las Reformas a la Ley; y el artículo 94; y se DEROGAN del artículo 22, las fracciones III y VI; todos de la Ley del Agua del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2632,7 +2632,7 @@ ARTÍCULO SEGUNDO.- Se REFORMAN los artículos 209 y 211, fracción IX; y se ADI
 
 ARTÍCULO TERCERO.- Se ADICIONA al artículo 7, fracción I, un inciso a) TER, de la Ley de Planeación del Estado de Chihuahua.
 
-A R T Í C U L O S T R A N S I T O R I O S
+**ARTÍCULOS TRANSITORIOS**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2656,7 +2656,7 @@ Publicado en el Periódico Oficial del Estado No. 55 del 12 de julio de 2023
 
 ARTÍCULO ÚNICO.- Se REFORMAN los artículos 12, fracción III, y sus incisos g) y k); 12 BIS, fracciones II y V; 12 Ter, párrafos primero, segundo y quinto; 13, párrafo cuarto; 20, párrafo primero, fracciones I, III, y sus incisos b) y e); 20 TER, fracciones I y IV; 21 BIS, fracciones I y XIX; 24 BIS, fracción XVII; Se ADICIONAN a los artículos 12, fracción III, los incisos m) y n); 12 TER, el párrafo sexto; 20, fracción III, inciso b), el numeral 5, así como los párrafos cuarto, quinto y sexto; 20 CUÁTER, párrafo sexto; 21 BIS, fracción XX; 24 BIS, fracción XVIII; Se DEROGA del artículo 20, los párrafos segundo y tercero; todos de la Ley del Agua del Estado de Chihuahua.
 
-**T R A N S I T O R I O**
+**TRANSITORIO**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2678,7 +2678,7 @@ ARTÍCULO PRIMERO.- Se reforman los artículos 7, fracciones I y X; 60, fracció
 
 ARTÍCULO SEGUNDO.- Se adiciona al artículo 87, la fracción VIII, de la Ley de Desarrollo Rural Integral Sustentable para el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2752,14 +2752,14 @@ ARTÍCULO QUINTO | REFORMA AL CÓDIGO ADMINISTRATIVO DEL ESTADO
 
 TRANSITORIOS | DEL PRIMERO AL CUARTO
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLYC/0644/2017 I P.O. | DEL PRIMERO AL OCTAVO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLYC/0644/2017 I P.O. | DEL PRIMERO AL OCTAVO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLEYC/0982/2021 II P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLEYC/0982/2021 II P.O. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO No. LXVII/RFLEY/0556/2023 II P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. LXVII/RFLEY/0556/2023 II P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. LXVIII/RFLEY/0310/2025 I P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. LXVIII/RFLEY/0310/2025 I P.O. | PRIMERO Y SEGUNDO**

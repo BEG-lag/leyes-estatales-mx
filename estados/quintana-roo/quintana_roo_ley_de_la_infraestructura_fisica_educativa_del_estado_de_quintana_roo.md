@@ -324,7 +324,7 @@ ARTÍCULO TERCERO.- El Reglamento del Instituto de Infraestructura Física Educa
 
 ARTÍCULO CUARTO.- El Instituto dará a conocer los formatos, requisitos y criterios de calificación a que se refiere el artículo 26 de la presente ley, en términos de lo dispuesto en el Reglamento del Instituto de Infraestructura Física Educativa del Estado de Quintana Roo, que al efecto se emita.
 
-ARTÍCULO TRANSITORIO:
+**ARTÍCULO TRANSITORIO:**
 
 ÚNICO.- Publíquese el presente Decreto en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -334,11 +334,11 @@ Diputado Presidente: Diputada Secretaria:
 
 Ing. Eduardo Manuel Ic Sandy. Lic. María Hadad Castillo.
 
-ARTICULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTICULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 341 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUINTANA ROO EL 09 DE AGOSTO DE 2019.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ÚNICO. El presente Decreto entrará en vigor el mismo día de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 

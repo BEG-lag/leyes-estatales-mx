@@ -168,6 +168,8 @@ morada conyugal
 
 De los Permisos para rutas de autobuses de pasajeros,
 
+15 1
+
 urbanos y suburbanos
 
 16 Limpieza de solares baldíos 300,000

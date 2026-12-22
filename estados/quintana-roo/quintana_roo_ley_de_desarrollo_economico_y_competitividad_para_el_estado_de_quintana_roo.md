@@ -4,7 +4,7 @@ slug: quintana_roo_ley_de_desarrollo_economico_y_competitividad_para_el_estado_d
 kind: ley
 jurisdiction: Quintana Roo
 last_reform: '2026-12-07'
-articles: 111
+articles: 116
 source: https://documentos.congresoqroo.gob.mx/leyes/L19-XVIII-20261207-L1820261208203-Ley-Desarrollo-Econ%C3%B3mico.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
@@ -1600,23 +1600,33 @@ Las especificaciones referentes a la estructura, colores y tipografía que deber
 
 *Artículo adicionado POE 09-09-2022*
 
-Artículo 76 Sexdecies. El uso y las aplicaciones del distintivo deberán ajustarse a los lineamientos que para tal efecto establezca la Secretaría.
+###### Artículo 76 Sexdecies.
+
+El uso y las aplicaciones del distintivo deberán ajustarse a los lineamientos que para tal efecto establezca la Secretaría.
 
 *Artículo adicionado POE 09-09-2022*
 
-Artículo 76 Septendecies. La vigencia de uso del distintivo será de tres años contados a partir de la fecha de autorización de la Secretaría.
+###### Artículo 76 Septendecies.
+
+La vigencia de uso del distintivo será de tres años contados a partir de la fecha de autorización de la Secretaría.
 
 *Artículo adicionado POE 09-09-2022*
 
-Artículo 76 Octodecies. La Secretaría, otorgará la autorización de uso del distintivo, en un plazo de cinco días hábiles contados a partir del día siguiente en que se haya presentado la solicitud y los documentos anexos, siempre que se hayan presentado sin omisiones o errores.
+###### Artículo 76 Octodecies.
+
+La Secretaría, otorgará la autorización de uso del distintivo, en un plazo de cinco días hábiles contados a partir del día siguiente en que se haya presentado la solicitud y los documentos anexos, siempre que se hayan presentado sin omisiones o errores.
 
 *Artículo adicionado POE 09-09-2022*
 
-Artículo 76 Novodecies. La Secretaría publicará en su sitio electrónico oficial de internet el Catálogo Digital de Productos “Hecho en Quintana Roo”.
+###### Artículo 76 Novodecies.
+
+La Secretaría publicará en su sitio electrónico oficial de internet el Catálogo Digital de Productos “Hecho en Quintana Roo”.
 
 *Artículo adicionado POE 09-09-2022*
 
-Artículo 76 Vicies. Se revocará la autorización de uso del distintivo antes del término de su vigencia, en cualquiera de los siguientes casos:
+###### Artículo 76 Vicies.
+
+Se revocará la autorización de uso del distintivo antes del término de su vigencia, en cualquiera de los siguientes casos:
 
 I.- Cuando el producto esté sujeto al cumplimiento de una Norma Oficial Mexicana o Norma Mexicana y no cuente con los certificados, dictámenes o informes que sustenten dicho cumplimento;
 
@@ -1866,7 +1876,7 @@ Diputado Presidente: Diputado Secretario:
 
 Dr. Juan M. Chang Medina. Lic. Juan C. Pallares Bueno. ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
 
-DECRETO 081 DE LA XI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 17 DE DICIEMBRE DE
+DECRETO 081 DE LA XI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 17 DE DICIEMBRE DE 2007.
 
 **ARTÍCULOS TRANSITORIOS:**
 
@@ -1896,7 +1906,7 @@ Lic. Carlos M. Villanueva Tenorio. Lic. María Hadad Castillo.
 
 DECRETO 113 DE LA XIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 04 DE MAYO DE 2012.
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el mismo día de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -1910,7 +1920,7 @@ Diputado Presidente: Diputado Secretario:
 
 Profr. Luciano Sima Cab. Lic. José de la Peña Ruíz de Chávez. DECRETO 114 DE LA XIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 04 DE MAYO DE 2012.
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el mismo día de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -1938,7 +1948,7 @@ Salón de Sesiones del Honorable Poder Legislativo, en la ciudad de Chetumal, ca
 
 Diputado Presidente: Diputada Secretaria:
 
-Lic. Leslie Berenice Baeza Soto Lic. Alondra Maribell Herrera Pavón DECRETO 306 DE LA XIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 19 DE AGOSTO DE
+Lic. Leslie Berenice Baeza Soto Lic. Alondra Maribell Herrera Pavón DECRETO 306 DE LA XIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 19 DE AGOSTO DE 2013.
 
 **TRANSITORIOS**
 
@@ -2012,9 +2022,9 @@ Salón de Sesiones del Honorable Poder Legislativo, en la ciudad de Chetumal, ca
 
 Diputada Presidenta: Diputada Secretaria:
 
-Lic. Marilyn Rodríguez Marrufo Lic. Alondra Maribell Herrera Pavón DECRETO 139 DE LA XIV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 08 DE OCTUBRE DE
+Lic. Marilyn Rodríguez Marrufo Lic. Alondra Maribell Herrera Pavón DECRETO 139 DE LA XIV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 08 DE OCTUBRE DE 2014.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2028,7 +2038,7 @@ Salón de Sesiones del Honorable Poder Legislativo, en la ciudad de Chetumal, ca
 
 Diputada Presidenta: Diputado Secretario:
 
-M. en Ad. Arlet Mólgora Glover. Profr. Emilio Jiménez Ancona. DECRETO 248 DE LA XIV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 23 DE DICIEMBRE DE
+M. en Ad. Arlet Mólgora Glover. Profr. Emilio Jiménez Ancona. DECRETO 248 DE LA XIV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 23 DE DICIEMBRE DE 2014.
 
 **TRANSITORIOS**
 
@@ -2054,7 +2064,7 @@ Salón de Sesiones del Honorable Poder Legislativo, en la ciudad de Chetumal, ca
 
 Diputado Presidente: Diputada Secretaria:
 
-C. José Esquivel Vargas. C. Eugenia Guadalupe Solís Salazar. DECRETO 060 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO DE QUINTANA ROO, EL 18 DE DICIEMBRE DE
+C. José Esquivel Vargas. C. Eugenia Guadalupe Solís Salazar. DECRETO 060 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO DE QUINTANA ROO, EL 18 DE DICIEMBRE DE 2020.
 
 **TRANSITORIOS**
 
@@ -2094,7 +2104,7 @@ Diputado Presidente: Diputada Secretaria:
 
 Profr. Hernán Villatoro Barrios Lic. Kira Iris San
 
-DECRETO 273 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 09 DE SEPTIEMBRE DE
+DECRETO 273 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 09 DE SEPTIEMBRE DE 2022.
 
 **TRANSITORIOS**
 
@@ -2126,7 +2136,7 @@ Diputado Presidente: Diputada Secretaria:
 
 C. Issac Janix Alanís. Lic. Guillermina Verdejo Rosas.
 
-DECRETO 186 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 16 DE DICIEMBRE DE
+DECRETO 186 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 16 DE DICIEMBRE DE 2025.
 
 **TRANSITORIOS**
 

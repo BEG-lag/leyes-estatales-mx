@@ -789,5 +789,3 @@ GONZALO GÓMEZ FLORES
 El Secretario de Educación Pública y Cultura
 
 JUAN ALFONSO MEJÍA LÓPEZ
-
-\---------------------------------------------------

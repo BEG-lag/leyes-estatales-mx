@@ -2240,15 +2240,13 @@ https://po.tamaulipas.gob.mx/wp-content/uploads/2025/06/cl-72-170625.pdf
 
 En todo programa o acción sanitaria que emprenda la Secretaría, tomará en consideración la opinión y la participación de los organismos auxiliares y los productores pecuarios, por conducto de sus organizaciones.
 
-### TÍTULO SÉPTIMO · DE LA CONSERVACIÓN, MANEJO Y APROVECHAMIENTO SUSTENTABLE DE LA FLORA Y FAUNA
+### TÍTULO SÉPTIMO · DE LA CONSERVACIÓN, MANEJO Y APROVECHAMIENTO SUSTENTABLE DE LA FLORA Y FAUNA
 
-CAPÍTULO ÚNICO
-
-DE LA CONSERVACIÓN, MANEJO Y APROVECHAMIENTO SUSTENTABLE DE LOS PASTIZALES
+#### CAPÍTULO ÚNICO · DE LA CONSERVACIÓN, MANEJO Y APROVECHAMIENTO SUSTENTABLE DE LOS PASTIZALES
 
 ###### Artículo 192.
 
-El Ejecutivo del Estado promoverá la utilización adecuada y la conservación de los pastizales relacionados con la actividad ganadera.
+El Ejecutivo del Estado promoverá la utilización adecuada y la conservación de los pastizales relacionados con la actividad ganadera.
 
 ###### Artículo 193.
 
@@ -2260,23 +2258,23 @@ Los ganaderos propietarios o poseedores de terrenos de agostadero, procurarán c
 
 ###### Artículo 194.
 
-La Secretaría, por sí o por conducto de sus auxiliares, llevará control y registro de las unidades de producción porcícolas instaladas en el Estado, de conformidad con lo previsto por la presente Ley.
+La Secretaría, por sí o por conducto de sus auxiliares, llevará control y registro de las unidades de producción porcícolas instaladas en el Estado, de conformidad con lo previsto por la presente Ley.
 
 ###### Artículo 195.
 
-Todo porcicultor deberá dar aviso del inicio de operaciones de sus unidades de producción a la Secretaría, proporcionándole toda la información correspondiente a la infraestructura y número de porcinos en aprovechamiento, con las especificaciones respectivas.
+Todo porcicultor deberá dar aviso del inicio de operaciones de sus unidades de producción a la Secretaría, proporcionándole toda la información correspondiente a la infraestructura y número de porcinos en aprovechamiento, con las especificaciones respectivas.
 
-Las unidades de producción deberán contar con instalaciones, equipos higiénicos y planes de manejo, de conformidad con las Normas Oficiales Mexicanas y las normas técnicas aplicables en la materia.
+Las unidades de producción deberán contar con instalaciones, equipos higiénicos y planes de manejo, de conformidad con las Normas Oficiales Mexicanas y las normas técnicas aplicables en la materia.
 
-Queda prohibida la instalación de unidades porcícolas en los centros de población urbanos, o en lugares contiguos a ellos, en un radio que delimitarán las autoridades municipales competentes.
+Queda prohibida la instalación de unidades porcícolas en los centros de población urbanos, o en lugares contiguos a ellos, en un radio que delimitarán las autoridades municipales competentes.
 
 ###### Artículo 196.
 
-Solo podrán internarse al Estado, ganado porcino, sus productos y subproductos, que procedan directamente de entidades federativas, unidades o piaras reconocidas por la SADER como libres de la enfermedad de fiebre porcina clásica y la enfermedad de aujezky, así como de otras enfermedades que puedan afectar a la salud humana o a la porcicultura del Estado.
+Solo podrán internarse al Estado, ganado porcino, sus productos y subproductos, que procedan directamente de entidades federativas, unidades o piaras reconocidas por la SADER como libres de la enfermedad de fiebre porcina clásica y la enfermedad de aujezky, así como de otras enfermedades que puedan afectar a la salud humana o a la porcicultura del Estado.
 
 ###### Artículo 197.
 
-La introducción o salida del ganado porcino, sus productos o subproductos, deberá realizarse con autorización de la Secretaría, mediante los requisitos de movilización previstos por la presente Ley, sin perjuicio de los requisitos federales dispuestos, para tal efecto.
+La introducción o salida del ganado porcino, sus productos o subproductos, deberá realizarse con autorización de la Secretaría, mediante los requisitos de movilización previstos por la presente Ley, sin perjuicio de los requisitos federales dispuestos, para tal efecto.
 
 ###### Artículo 198.
 
@@ -2288,47 +2286,47 @@ https://po.tamaulipas.gob.mx/wp-content/uploads/2025/06/cl-72-170625.pdf
 
 ###### Artículo 199.
 
-La Secretaría coadyuvará con la SADER en las campañas y acciones sanitarias, a fin de mejorar de manera permanente la condición y el estatus zoosanitario en relación con la porcicultura.
+La Secretaría coadyuvará con la SADER en las campañas y acciones sanitarias, a fin de mejorar de manera permanente la condición y el estatus zoosanitario en relación con la porcicultura.
 
 ###### Artículo 200.
 
-Los porcicultores organizados y en lo individual, tendrán la obligación de participar en todas las acciones sanitarias que implemente la Secretaría en colaboración con la SADER y deberán informar a una o a otra, de cualquier práctica que atente contra la sanidad pecuaria.
+Los porcicultores organizados y en lo individual, tendrán la obligación de participar en todas las acciones sanitarias que implemente la Secretaría en colaboración con la SADER y deberán informar a una o a otra, de cualquier práctica que atente contra la sanidad pecuaria.
 
 ###### Artículo 201.
 
-En caso de que en una o más entidades federativas se comprobara algún brote de enfermedades, la Secretaría podrá acordar la prohibición del ganado porcino en pie, productos y/o subproductos de origen porcícola, provenientes de unidades o piaras de dichas entidades, hasta en tanto sea resuelto y controlado en definitiva el problema sanitario, por parte de las autoridades competentes.
+En caso de que en una o más entidades federativas se comprobara algún brote de enfermedades, la Secretaría podrá acordar la prohibición del ganado porcino en pie, productos y/o subproductos de origen porcícola, provenientes de unidades o piaras de dichas entidades, hasta en tanto sea resuelto y controlado en definitiva el problema sanitario, por parte de las autoridades competentes.
 
 ###### Artículo 202.
 
-Cuando se trate del ganado porcino que se presuma introducido de manera irregular o que ponga en riesgo la sanidad de la actividad porcícola de la región y del Estado, o bien, que atente contra la salud pública, la Secretaría deberá notificar a la SADER, para los efectos que corresponda.
+Cuando se trate del ganado porcino que se presuma introducido de manera irregular o que ponga en riesgo la sanidad de la actividad porcícola de la región y del Estado, o bien, que atente contra la salud pública, la Secretaría deberá notificar a la SADER, para los efectos que corresponda.
 
 ###### Artículo 203.
 
-En caso de que, en las unidades o en cualquier otro establecimiento de aprovechamiento porcícola, aparezca alguna enfermedad que afecte a la salud pública o la sanidad animal de la porcicultura, la Secretaría de manera coordinada con la SADER y las instancias auxiliares, implementará las acciones que contemplan ésta Ley y demás ordenamientos aplicables.
+En caso de que, en las unidades o en cualquier otro establecimiento de aprovechamiento porcícola, aparezca alguna enfermedad que afecte a la salud pública o la sanidad animal de la porcicultura, la Secretaría de manera coordinada con la SADER y las instancias auxiliares, implementará las acciones que contemplan ésta Ley y demás ordenamientos aplicables.
 
 ###### Artículo 204.
 
-Para el control sanitario, la movilización del ganado porcino, sus productos y subproductos, las sanciones y cualquier otra disposición, se observará lo dispuesto en los capítulos relativos de la presente Ley, en cuanto les fuere aplicable.
+Para el control sanitario, la movilización del ganado porcino, sus productos y subproductos, las sanciones y cualquier otra disposición, se observará lo dispuesto en los capítulos relativos de la presente Ley, en cuanto les fuere aplicable.
 
 #### CAPÍTULO SEGUNDO · DE LA AVICULTURA
 
 ###### Artículo 205.
 
-La Secretaría, llevará registro y control de las unidades avícolas, a fin de vigilar que toda unidad se encuentre debidamente registrada y autorizada, conforme a lo previsto por la presente Ley.
+La Secretaría, llevará registro y control de las unidades avícolas, a fin de vigilar que toda unidad se encuentre debidamente registrada y autorizada, conforme a lo previsto por la presente Ley.
 
 ###### Artículo 206.
 
-Todo avicultor deberá dar aviso del inicio de operaciones de sus unidades de producción a la Secretaría, proporcionándole toda la información correspondiente a la infraestructura y número de aves en aprovechamiento, con las especificaciones respectivas.
+Todo avicultor deberá dar aviso del inicio de operaciones de sus unidades de producción a la Secretaría, proporcionándole toda la información correspondiente a la infraestructura y número de aves en aprovechamiento, con las especificaciones respectivas.
 
-Las unidades de producción deberán contar con instalaciones, equipos higiénicos y planes de manejo, de conformidad con las Normas Oficiales Mexicanas y las normas técnicas aplicables en la materia.
+Las unidades de producción deberán contar con instalaciones, equipos higiénicos y planes de manejo, de conformidad con las Normas Oficiales Mexicanas y las normas técnicas aplicables en la materia.
 
-Queda prohibida la instalación de unidades avícolas en los centros de población urbanos, o en lugares contiguos a ellos, en un radio que delimitarán las autoridades municipales competentes
+Queda prohibida la instalación de unidades avícolas en los centros de población urbanos, o en lugares contiguos a ellos, en un radio que delimitarán las autoridades municipales competentes
 
 ###### Artículo 207.
 
-La Secretaría expedirá las autorizaciones que procedan para la internación o salida del Estado, de aves, sus productos y subproductos, para lo cual los interesados deberán presentar las solicitudes correspondientes.
+La Secretaría expedirá las autorizaciones que procedan para la internación o salida del Estado, de aves, sus productos y subproductos, para lo cual los interesados deberán presentar las solicitudes correspondientes.
 
-En las autorizaciones de referencia, la Secretaría informará sobre los requisitos necesarios que deban cumplirse, a efecto de no poner en riesgo la condición y estatus sanitario de la avicultura del Estado. Además, conforme a lo dispuesto por los títulos tercero y cuarto de la presente Ley, en lo que les resulte aplicable.
+En las autorizaciones de referencia, la Secretaría informará sobre los requisitos necesarios que deban cumplirse, a efecto de no poner en riesgo la condición y estatus sanitario de la avicultura del Estado. Además, conforme a lo dispuesto por los títulos tercero y cuarto de la presente Ley, en lo que les resulte aplicable.
 
 ###### Artículo 208.
 
@@ -2340,33 +2338,33 @@ https://po.tamaulipas.gob.mx/wp-content/uploads/2025/06/cl-72-170625.pdf
 
 ###### Artículo 209.
 
-Para el ingreso de esquilmos al Estado, deberá acreditarse que estén libres de sustancias y microorganismos nocivos, de conformidad con lo establecido en las Normas Oficiales Mexicanas correspondientes.
+Para el ingreso de esquilmos al Estado, deberá acreditarse que estén libres de sustancias y microorganismos nocivos, de conformidad con lo establecido en las Normas Oficiales Mexicanas correspondientes.
 
 ###### Artículo 210.
 
-En caso de que se confirmara algún brote de enfermedades, quedará automáticamente prohibido y no se permitirá la internación al Estado, de aves, sus productos y subproductos, así como cualquier implemento utilizado en la avicultura, provenientes de otra entidad, unidades o parvadas, hasta que el problema sanitario haya quedado debidamente resuelto por las autoridades correspondientes.
+En caso de que se confirmara algún brote de enfermedades, quedará automáticamente prohibido y no se permitirá la internación al Estado, de aves, sus productos y subproductos, así como cualquier implemento utilizado en la avicultura, provenientes de otra entidad, unidades o parvadas, hasta que el problema sanitario haya quedado debidamente resuelto por las autoridades correspondientes.
 
 ###### Artículo 211.
 
-La Secretaría, en coordinación con la SADER y las instancias auxiliares, coadyuvará en la realización de campañas y acciones sanitarias a fin de preservar el estatus sanitario y alcanzar constantemente mayores niveles de sanidad en la avicultura.
+La Secretaría, en coordinación con la SADER y las instancias auxiliares, coadyuvará en la realización de campañas y acciones sanitarias a fin de preservar el estatus sanitario y alcanzar constantemente mayores niveles de sanidad en la avicultura.
 
 ###### Artículo 212.
 
-En caso de contingencias, la Secretaría podrá ejecutar, coordinadamente con las autoridades federales, municipales e instancias auxiliares, las medidas que considere necesarias para preservar la sanidad animal de la avicultura.
+En caso de contingencias, la Secretaría podrá ejecutar, coordinadamente con las autoridades federales, municipales e instancias auxiliares, las medidas que considere necesarias para preservar la sanidad animal de la avicultura.
 
 ###### Artículo 213.
 
-Cuando se trate de aves, sus productos y subproductos, introducidos al Estado de manera ilegal, o que pongan en riesgo la sanidad de la actividad avícola de la región y la Entidad, que atente a la salud pública, la Secretaría procederá a dar aviso a la SADER y demás autoridades correspondientes a efecto de que tomen las medidas pertinentes.
+Cuando se trate de aves, sus productos y subproductos, introducidos al Estado de manera ilegal, o que pongan en riesgo la sanidad de la actividad avícola de la región y la Entidad, que atente a la salud pública, la Secretaría procederá a dar aviso a la SADER y demás autoridades correspondientes a efecto de que tomen las medidas pertinentes.
 
 ###### Artículo 214.
 
-Los avicultores organizados o en lo individual, tendrán la obligación de participar en todas las acciones sanitarias que implemente la SADER y la Secretaría, debiendo informar a esta última de toda práctica que atente contra la sanidad de esta actividad.
+Los avicultores organizados o en lo individual, tendrán la obligación de participar en todas las acciones sanitarias que implemente la SADER y la Secretaría, debiendo informar a esta última de toda práctica que atente contra la sanidad de esta actividad.
 
 #### CAPÍTULO TERCERO · DE LA OVINOCULTURA Y LA CAPRINOCULTURA
 
 ###### Artículo 215.
 
-La Secretaría, llevará registro y control de las unidades ovinas y/o caprinas, a fin de vigilar que toda unidad se encuentre registrada y autorizada como lo dispone la presente Ley.
+La Secretaría, llevará registro y control de las unidades ovinas y/o caprinas, a fin de vigilar que toda unidad se encuentre registrada y autorizada como lo dispone la presente Ley.
 
 ###### Artículo 216.
 
@@ -2376,33 +2374,33 @@ Todo ovinocultor y caprinocultor deberá dar aviso del inicio de operaciones de 
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2025/06/cl-72-170625.pdf
 
-Las unidades de producción deberán contar con instalaciones, equipos higiénicos y planes de manejo, de conformidad con las Normas Oficiales Mexicanas y las normas técnicas aplicables en la materia.
+Las unidades de producción deberán contar con instalaciones, equipos higiénicos y planes de manejo, de conformidad con las Normas Oficiales Mexicanas y las normas técnicas aplicables en la materia.
 
-Queda prohibida la instalación de unidades de producción ovina o caprina en los centros de población urbanos, o en lugares contiguos a ellos, en un radio que delimitarán las autoridades municipales competentes.
+Queda prohibida la instalación de unidades de producción ovina o caprina en los centros de población urbanos, o en lugares contiguos a ellos, en un radio que delimitarán las autoridades municipales competentes.
 
 ###### Artículo 217.
 
-La introducción o salida del Estado, del ganado ovino o caprino, sus productos o subproductos, deberá realizarse conforme lo dispuesto en los títulos tercero y cuarto de esta Ley, en lo que le resulte aplicable.
+La introducción o salida del Estado, del ganado ovino o caprino, sus productos o subproductos, deberá realizarse conforme lo dispuesto en los títulos tercero y cuarto de esta Ley, en lo que le resulte aplicable.
 
 ###### Artículo 218.
 
-En los casos de introducción ilegal al Estado, del ganado ovino o caprino, sus productos o subproductos, o cuando con esta actividad se ponga en riesgo la salud pública o la sanidad animal, se sancionará al responsable en los términos que disponga la presente Ley y las demás normas jurídicas aplicables.
+En los casos de introducción ilegal al Estado, del ganado ovino o caprino, sus productos o subproductos, o cuando con esta actividad se ponga en riesgo la salud pública o la sanidad animal, se sancionará al responsable en los términos que disponga la presente Ley y las demás normas jurídicas aplicables.
 
 ###### Artículo 219.
 
-Los productores o comercializadores organizados o en lo individual, tendrán la obligación de participar en todas las acciones sanitarias que implemente la SADER y la Secretaría, debiendo informar a esta última de toda práctica que atente contra la sanidad de esta actividad.
+Los productores o comercializadores organizados o en lo individual, tendrán la obligación de participar en todas las acciones sanitarias que implemente la SADER y la Secretaría, debiendo informar a esta última de toda práctica que atente contra la sanidad de esta actividad.
 
 ###### Artículo 220.
 
-En caso de que se confirme una enfermedad que afecte a la ovinocultura, caprinocultura o a la salud pública, la Secretaría, en coordinación con la SADER, las autoridades municipales y las instancias auxiliares, implementarán las acciones necesarias para aplicar las medidas correspondientes a fin de controlar el problema presentado.
+En caso de que se confirme una enfermedad que afecte a la ovinocultura, caprinocultura o a la salud pública, la Secretaría, en coordinación con la SADER, las autoridades municipales y las instancias auxiliares, implementarán las acciones necesarias para aplicar las medidas correspondientes a fin de controlar el problema presentado.
 
 ###### Artículo 221.
 
-Cuando se pretenda trasladar la propiedad o movilizar ganado ovino o caprino, así como productos y subproductos, se deberá realizar con el dictamen negativo y vigente, a fin de acreditar que el ganado se encuentra libre de brucelosis.
+Cuando se pretenda trasladar la propiedad o movilizar ganado ovino o caprino, así como productos y subproductos, se deberá realizar con el dictamen negativo y vigente, a fin de acreditar que el ganado se encuentra libre de brucelosis.
 
 ###### Artículo 222.
 
-En caso de que se confirme una enfermedad que afecte a la ovinocultura, caprinocultura o a la salud pública, la Secretaría, en coordinación con las SADER, las autoridades municipales y las instancias auxiliares, implementará las acciones necesarias para aplicar las medidas correspondientes a fin de controlar el problema presentado.
+En caso de que se confirme una enfermedad que afecte a la ovinocultura, caprinocultura o a la salud pública, la Secretaría, en coordinación con las SADER, las autoridades municipales y las instancias auxiliares, implementará las acciones necesarias para aplicar las medidas correspondientes a fin de controlar el problema presentado.
 
 *Artículo reformado, P.O. No. 72, del 17 de junio de 2025*
 
@@ -2410,7 +2408,7 @@ https://po.tamaulipas.gob.mx/wp-content/uploads/2025/06/cl-72-170625.pdf
 
 ###### Artículo 223.
 
-El sacrificio del ganado ovino o caprino se hará en los rastros, considerando únicamente los casos de excepción permitidos por la presente Ley y el Código Municipal para el Estado de Tamaulipas.
+El sacrificio del ganado ovino o caprino se hará en los rastros, considerando únicamente los casos de excepción permitidos por la presente Ley y el Código Municipal para el Estado de Tamaulipas.
 
 #### CAPÍTULO CUARTO · DE LA APICULTURA
 
@@ -2420,31 +2418,31 @@ La actividad apícola en el Estado se regirá por lo que resulte aplicable de la
 
 ###### Artículo 225.
 
-Todo apicultor deberá dar aviso del inicio de operaciones de sus unidades de producción a la Secretaría, proporcionándole toda la información correspondiente a la infraestructura y número de colmenas en aprovechamiento, con las especificaciones respectivas.
+Todo apicultor deberá dar aviso del inicio de operaciones de sus unidades de producción a la Secretaría, proporcionándole toda la información correspondiente a la infraestructura y número de colmenas en aprovechamiento, con las especificaciones respectivas.
 
-Las unidades de producción deberán contar con instalaciones, equipos higiénicos y planes de manejo, de conformidad con las Normas Oficiales Mexicanas y las normas técnicas aplicables en la materia.
+Las unidades de producción deberán contar con instalaciones, equipos higiénicos y planes de manejo, de conformidad con las Normas Oficiales Mexicanas y las normas técnicas aplicables en la materia.
 
-La Secretaría ordenará la reubicación de aquellos apiarios que se encuentren instalados en contravención a las disposiciones de esta Ley, la Ley para el Fomento de la Apicultura en el Estado de Tamaulipas y demás normas jurídicas aplicables.
+La Secretaría ordenará la reubicación de aquellos apiarios que se encuentren instalados en contravención a las disposiciones de esta Ley, la Ley para el Fomento de la Apicultura en el Estado de Tamaulipas y demás normas jurídicas aplicables.
 
 ###### Artículo 226.
 
-La Secretaría, llevará registro y control de las unidades apícolas, a fin de vigilar que toda unidad se encuentre registrada y autorizada como lo dispone la presente Ley y la Ley para el Fomento de la Apicultura en el Estado de Tamaulipas.
+La Secretaría, llevará registro y control de las unidades apícolas, a fin de vigilar que toda unidad se encuentre registrada y autorizada como lo dispone la presente Ley y la Ley para el Fomento de la Apicultura en el Estado de Tamaulipas.
 
 ###### Artículo 227.
 
-La Secretaría coadyuvará con la SADER, las autoridades competentes y las instancias auxiliares, en la prevención, control y coordinación de las medidas que se tomen contra la abeja africana y africanizada, las enfermedades, tratamientos y aquellas actividades del hombre que dañen a las abejas, conforme a las normas oficiales, lineamientos y procedimientos que se establezcan.
+La Secretaría coadyuvará con la SADER, las autoridades competentes y las instancias auxiliares, en la prevención, control y coordinación de las medidas que se tomen contra la abeja africana y africanizada, las enfermedades, tratamientos y aquellas actividades del hombre que dañen a las abejas, conforme a las normas oficiales, lineamientos y procedimientos que se establezcan.
 
 ###### Artículo 228.
 
-La Secretaría coadyuvará en la protección de las zonas y plantas nectarpoliníferas en el Estado.
+La Secretaría coadyuvará en la protección de las zonas y plantas nectarpoliníferas en el Estado.
 
 ###### Artículo 229.
 
-La Secretaría, de manera coordinada con la SADER y las instancias auxiliares, en apego a la normatividad aplicable vigente, proveerá y fomentará la introducción y cría de reinas de razas puras europeas como medida para controlar la africanización.
+La Secretaría, de manera coordinada con la SADER y las instancias auxiliares, en apego a la normatividad aplicable vigente, proveerá y fomentará la introducción y cría de reinas de razas puras europeas como medida para controlar la africanización.
 
 ###### Artículo 230.
 
-En la movilización de colmenas o núcleos, deberá llevarse a cabo con la documentación sanitaria correspondiente y en vehículos perfectamente protegidos con malla, la cual deberá evitar la salida de las abejas, con el fin de proteger a la población civil y de conformidad con las disposiciones relativas a la movilización, previstas en la presente Ley y la Ley para el Fomento de la Apicultura en el Estado de Tamaulipas.
+En la movilización de colmenas o núcleos, deberá llevarse a cabo con la documentación sanitaria correspondiente y en vehículos perfectamente protegidos con malla, la cual deberá evitar la salida de las abejas, con el fin de proteger a la población civil y de conformidad con las disposiciones relativas a la movilización, previstas en la presente Ley y la Ley para el Fomento de la Apicultura en el Estado de Tamaulipas.
 
 *Artículo reformado, P.O. No. 72, del 17 de junio de 2025*
 
@@ -2502,11 +2500,11 @@ Se impondrá una multa por el equivalente de 5 a 250 veces el valor diario de la
 
 ###### Artículo 240.
 
-Se impondrá una multa por el equivalente de 250 a 500 veces el valor diario de la Unidad de Medida y Actualización, independientemente de las penas que correspondan por los delitos o las responsabilidades civiles en que hubieren incurrido, a quienes transgredan o incumplan con lo previsto por los artículos 21; 23; 25; 57; 60; 87; 98; 108; 110; 112; 113; 114; 115; 118; 125; 127; 128; 131; 134; 136; 140; 145; 146; 162; 163; 174; 182; 184; 185; 186; 196 y 197, de esta Ley.
+Se impondrá una multa por el equivalente de 250 a 500 veces el valor diario de la Unidad de Medida y Actualización, independientemente de las penas que correspondan por los delitos o las responsabilidades civiles en que hubieren incurrido, a quienes transgredan o incumplan con lo previsto por los artículos 21; 23; 25; 57; 60; 87; 98; 108; 110; 112; 113; 114; 115; 118; 125; 127; 128; 131; 134; 136; 140; 145; 146; 162; 163; 174; 182; 184; 185; 186; 196 y 197, de esta Ley.
 
 ###### Artículo 241.
 
-Se impondrá una multa por el equivalente de 500 a 750 veces el valor diario de la Unidad de Medida y Actualización, independientemente de las penas que correspondan por los delitos o las responsabilidades civiles en que hubieren incurrido, a quienes transgredan o incumplan con lo previsto por los artículos 18; 19; 22; 29; 43; 88; 89; 90; 107; 111; 124; 126; 130; 132; 133; 135; 139; 141; 143; 144; 157; 164; 187; 202; 213 y 218, de la presente Ley.
+Se impondrá una multa por el equivalente de 500 a 750 veces el valor diario de la Unidad de Medida y Actualización, independientemente de las penas que correspondan por los delitos o las responsabilidades civiles en que hubieren incurrido, a quienes transgredan o incumplan con lo previsto por los artículos 18; 19; 22; 29; 43; 88; 89; 90; 107; 111; 124; 126; 130; 132; 133; 135; 139; 141; 143; 144; 157; 164; 187; 202; 213 y 218, de la presente Ley.
 
 *Artículo reformado, P.O. No. 72, del 17 de junio de 2025*
 
@@ -2530,9 +2528,9 @@ https://po.tamaulipas.gob.mx/wp-content/uploads/2025/06/cl-72-170625.pdf
 
 I. Introduzcan ganado al Estado, sin cumplir con las disposiciones sanitarias vigentes;
 
-II. Hagan parecer por cualquier acto, omisión o medio como nacido en el Estado, ganado proveniente o con origen en cualquier otra entidad del país o de otro país;
+II. Hagan parecer por cualquier acto, omisión o medio como nacido en el Estado, ganado proveniente o con origen en cualquier otra entidad del país o de otro país;
 
-III. Hagan parecer por cualquier acto, omisión o medio, como nacido en una zona de baja prevalencia de tuberculosis de cualquier parte del país ganado nacido en una zona de alta prevalencia de tuberculosis, de cualquier parte del país de conformidad con la zonificación establecida por las autoridades federales competentes;
+III. Hagan parecer por cualquier acto, omisión o medio, como nacido en una zona de baja prevalencia de tuberculosis de cualquier parte del país ganado nacido en una zona de alta prevalencia de tuberculosis, de cualquier parte del país de conformidad con la zonificación establecida por las autoridades federales competentes;
 
 IV. Acopien, movilicen y/o comercialicen, con fines de exportación, el ganado en pie clasificado o marcado para consumo nacional y del ganado de razas consideradas como especializadas para producción lechera y sus cruzas;
 
@@ -2542,35 +2540,35 @@ https://po.tamaulipas.gob.mx/wp-content/uploads/2025/06/cl-72-170625.pdf
 
 V. Acopien, movilicen y/o comercialicen ganado sin identificar su origen mediante el identificador SINIDA y sin fierro;
 
-VI. Acopien, movilicen y/o comercialicen ganado de zonas sanitarias de un estatus inferior a otra de mayor, sin la documentación sanitaria y las medidas de tránsito requeridas, o de hatos en cuarentena;
+VI. Acopien, movilicen y/o comercialicen ganado de zonas sanitarias de un estatus inferior a otra de mayor, sin la documentación sanitaria y las medidas de tránsito requeridas, o de hatos en cuarentena;
 
 VII. Ordenen o realicen el acopio, movilización o comercialización de animales afectados por enfermedades infectocontagiosas, que hayan resultado en pruebas de tuberculina que hayan sido cuarentenados por la SADER o que adquieran animales de hatos cuarentenados y les den, en todos los casos, un destino distinto al de su sacrificio en un rastro autorizado;
 
 VIII. Comercialicen con los productos de animales cuya muerte haya sido originada por enfermedades infecto- contagiosas;
 
-IX. Permitan el consumo de animales que hayan sido tratados con sustancias o medicamentos, que en sus instrucciones de uso se exprese que los productos provenientes del animal tratado no son aptos para consumo humano antes de su periodo de eliminación natural; o
+IX. Permitan el consumo de animales que hayan sido tratados con sustancias o medicamentos, que en sus instrucciones de uso se exprese que los productos provenientes del animal tratado no son aptos para consumo humano antes de su periodo de eliminación natural; o
 
-X. Pongan en riesgo o afecten directamente la condición o el estatus zoosanitario de la entidad, en virtud de su transgresión e incumplimiento a lo previsto por esta Ley.
+X. Pongan en riesgo o afecten directamente la condición o el estatus zoosanitario de la entidad, en virtud de su transgresión e incumplimiento a lo previsto por esta Ley.
 
 En los casos señalados en las fracciones III, IV, V y VI, del presente artículo podrá ordenarse el sacrificio inmediato de los animales.
 
 ###### Artículo 243.
 
-Sin perjuicio, de las demás sanciones previstas en la presente Ley, se impondrá a los auxiliares, profesionistas o cualquier otra persona, facultadas o habilitadas directa o indirectamente por alguna autoridad, para realizar actividades relacionadas con la ganadería en la entidad, una multa por el equivalente de 2,000 a 3,000 veces el valor diario de la Unidad de Medida y Actualización, al momento de cometerse la infracción, independientemente de las penas que correspondan por los delitos en que hubieren incurrido o la responsabilidad civil a que se hagan acreedores, por realizar cualquiera de las siguientes conductas:
+Sin perjuicio, de las demás sanciones previstas en la presente Ley, se impondrá a los auxiliares, profesionistas o cualquier otra persona, facultadas o habilitadas directa o indirectamente por alguna autoridad, para realizar actividades relacionadas con la ganadería en la entidad, una multa por el equivalente de 2,000 a 3,000 veces el valor diario de la Unidad de Medida y Actualización, al momento de cometerse la infracción, independientemente de las penas que correspondan por los delitos en que hubieren incurrido o la responsabilidad civil a que se hagan acreedores, por realizar cualquiera de las siguientes conductas:
 
-I. Realizar pruebas para el diagnóstico de tuberculosis y/o brucelosis en ganado orejano, trasherrado o de todo aquél sobre el cual no se tenga certeza sobre su origen sin autorización de la Secretaría;
+I. Realizar pruebas para el diagnóstico de tuberculosis y/o brucelosis en ganado orejano, trasherrado o de todo aquél sobre el cual no se tenga certeza sobre su origen sin autorización de la Secretaría;
 
-II. Colocar identificadores SINIDA en ganado orejano, trasherrado o de todo aquél sobre el cual no se tenga certeza sobre su origen;
+II. Colocar identificadores SINIDA en ganado orejano, trasherrado o de todo aquél sobre el cual no se tenga certeza sobre su origen;
 
-III. Reasignar, aplicar, vender, entregar, ceder y/o reutilizar identificadores SINIDA en ganado o ganaderos distintos a los de la unidad de producción o de prestación de servicios de ganadería que corresponda o que sean de una de estatus sanitario inferior a otra de mayor estatus; o
+III. Reasignar, aplicar, vender, entregar, ceder y/o reutilizar identificadores SINIDA en ganado o ganaderos distintos a los de la unidad de producción o de prestación de servicios de ganadería que corresponda o que sean de una de estatus sanitario inferior a otra de mayor estatus; o
 
-IV. Asignar identificadores SINIDA a unidades de producción o de prestación de servicios de ganadería simulando la existencia o la cantidad del ganado en las mismas, o lo hagan para un número mayor de crías en relación a los vientres que existen en el hato;
+IV. Asignar identificadores SINIDA a unidades de producción o de prestación de servicios de ganadería simulando la existencia o la cantidad del ganado en las mismas, o lo hagan para un número mayor de crías en relación a los vientres que existen en el hato;
 
-Además, por transgresiones a lo dispuesto por esta Ley y una vez concluido el procedimiento administrativo respectivo, la Secretaría cancelará la autorización como auxiliar que hubiere emitido al infractor, o en su caso, ordenará se informe a la dependencia, entidad, organismo del que dependa o que le haya otorgado la autorización o certificación para realizar las funciones que desempeñaba, para los mismos efectos.
+Además, por transgresiones a lo dispuesto por esta Ley y una vez concluido el procedimiento administrativo respectivo, la Secretaría cancelará la autorización como auxiliar que hubiere emitido al infractor, o en su caso, ordenará se informe a la dependencia, entidad, organismo del que dependa o que le haya otorgado la autorización o certificación para realizar las funciones que desempeñaba, para los mismos efectos.
 
 ###### Artículo 244.
 
-En los demás casos de incumplimiento de obligaciones a cargo de particulares no considerados en los artículos 239; 240; 241; 242 y 243, de esta Ley, la Secretaría podrá imponer sanciones económicas de entre 250 y 2,000 veces el valor diario de la Unidad de Medida y Actualización.
+En los demás casos de incumplimiento de obligaciones a cargo de particulares no considerados en los artículos 239; 240; 241; 242 y 243, de esta Ley, la Secretaría podrá imponer sanciones económicas de entre 250 y 2,000 veces el valor diario de la Unidad de Medida y Actualización.
 
 ###### Artículo 245.
 
@@ -2612,7 +2610,7 @@ Dado en la residencia del Poder Ejecutivo, en Victoria, Capital del Estado de Ta
 
 ATENTAMENTE.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE TAMAULIPAS.- AMÉRICO VILLARREAL ANAYA.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.- HÉCTOR JOEL VILLEGAS GONZÁLEZ.- Rúbrica.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 1\. ARTÍCULO TRANSITORIO DEL DECRETO No. 66-325, DEL 20 DE MAYO DEL 2025 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 72, DEL 17 DE JUNIO DE 2025.
 

@@ -4,7 +4,7 @@ slug: quintana_roo_ley_de_acceso_de_las_mujeres_a_una_vida_libre_de_violencia_de
 kind: ley
 jurisdiction: Quintana Roo
 last_reform: '2026-12-08'
-articles: 100
+articles: 103
 source: https://documentos.congresoqroo.gob.mx/leyes/L122-XVIII-20261208-L1820261208246-Ley-de-Acceso-a-las-Mujeres-a-una-Vida.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
@@ -183,6 +183,8 @@ V. La violencia sexual.- Es cualquier acto que degrada o daña el cuerpo y/o la 
 *Fracción reformada POE 04-07-2017*
 
 VI. La violencia moral.- Se reputa como tal todo acto u omisión encaminados a la vejación, escarnio y mofa de la víctima que se sienta afectada en su calidad humana y en su moral como persona, cuya finalidad esencial sea exponerla al desprecio de los demás y le impida el buen desarrollo a la integración social;
+
+*Fracción reformada POE 04-07-2017*
 
 VII. La violencia obstétrica.- Es toda acción u omisión intencional por parte del personal de salud, que dañe, lastime o denigre a la mujer durante el embarazo y parto, así como la negligencia en su atención médica que se exprese en un trato deshumanizado, en un abuso de medicalización y patologización de los procesos naturales, trayendo consigo pérdida de autonomía y capacidad de decidir libremente sobre sus cuerpos y sexualidad; considerando como tales, la omisión de la atención oportuna y eficaz de las emergencias obstétricas y practicar el parto por vía de cesárea, existiendo condiciones para el parto natural, sin obtener el consentimiento voluntario, expreso e informado de la mujer;
 
@@ -600,6 +602,8 @@ III. Reingreso de la víctima al domicilio, una vez que se salvaguarde de su seg
 
 IV. Prohibir al agresor de hostigar, intimidar, amenazar, dañar o poner en peligro la vida de la víctima, así como la de algún integrante de su familia, de cualquier forma, que atente contra su vida, integridad física o bienes.
 
+*Fracción reformada POE 04-07-2017*
+
 ###### ARTÍCULO 28.
 
 Son órdenes de protección preventivas las siguientes:
@@ -850,11 +854,15 @@ A ninguna mujer o niña y sus hijas e hijos en situación de violencia, que soli
 
 *Artículo adicionado POE 02-06-2023*
 
-ARTÍCULO 30 UNDECÍES. La Procuraduría de Protección de los Derechos de Niñas, Niños, Adolescentes y la Familia del Estado de Quintana Roo, deberá solicitar las órdenes de protección a las autoridades correspondientes de manera oficiosa de conformidad con las disposiciones normativas aplicables.
+###### ARTÍCULO 30 UNDECÍES.
+
+La Procuraduría de Protección de los Derechos de Niñas, Niños, Adolescentes y la Familia del Estado de Quintana Roo, deberá solicitar las órdenes de protección a las autoridades correspondientes de manera oficiosa de conformidad con las disposiciones normativas aplicables.
 
 *Artículo adicionado POE 02-06-2023*
 
-ARTÍCULO 30 DUODECÍES. Bajo ninguna circunstancia las autoridades administrativas, el Ministerio Público o el órgano jurisdiccional, notificará de sus actuaciones a la persona agresora a través de la víctima. Cualquier notificación es responsabilidad exclusiva de la autoridad.
+###### ARTÍCULO 30 DUODECÍES.
+
+Bajo ninguna circunstancia las autoridades administrativas, el Ministerio Público o el órgano jurisdiccional, notificará de sus actuaciones a la persona agresora a través de la víctima. Cualquier notificación es responsabilidad exclusiva de la autoridad.
 
 *Artículo adicionado POE 02-06-2023*
 
@@ -1044,7 +1052,11 @@ VII. La Secretaría de Salud;
 
 VIII. El Sistema para el Desarrollo Integral de la Familia del Estado y los sistemas municipales;
 
+*Fracción reformada POE 08-09-2020*
+
 IX. Los organismos instituidos en el ámbito municipal para la atención y protección de los derechos de la mujer;
+
+*Fracción reformada POE 04-07-2017*
 
 X. La Secretaría del Trabajo y Previsión Social;
 
@@ -1095,6 +1107,8 @@ El Programa Estatal contendrá las acciones con perspectiva de género para:
 l. Impulsar y fomentar el conocimiento y el respeto a los derechos humanos de las mujeres;
 
 II. Fomentar la transformación de los modelos socioculturales de conducta de mujeres y hombres, con la finalidad de prevenir, atender y erradicar las conductas estereotipadas que permiten, fomentan y toleran la violencia contra las mujeres;
+
+*Fracción reformada POE 04-07-2017*
 
 III. Educar y capacitar en materia de derechos humanos al personal encargado de la procuración de justicia, policías y demás funcionarios encargados de las políticas de prevención, atención, sanción y eliminación de la violencia contra las mujeres;
 
@@ -1342,6 +1356,8 @@ VIII. Implementar programas dirigidos a las mujeres en mayores condiciones de vu
 
 IX. Facilitar el acceso preferencial a los diversos programas sociales a efecto de que se incorporen las mujeres en mayores condiciones de vulnerabilidad;
 
+*Fracción reformada POE 07-12-2026*
+
 X. Celebrar convenios de cooperación, coordinación y concertación en la materia, y
 
 *Fracción adicionada POE 07-12-2026*
@@ -1391,6 +1407,8 @@ V. Establecer protocolos, acciones, medidas y dar seguimiento a los tratamientos
 VI. Ejecutar y dar seguimiento a las acciones del Programa que le correspondan;
 
 VII. Formular acciones y programas orientados a fomentar la cultura del respeto a los derechos humanos de las mujeres, especialmente de las reclusas, indígenas y migrantes;
+
+*Fracción reformada POE 04-07-2017*
 
 VIII. Diseñar, con una visión transversal, la política integral con perspectiva de género orientada a la prevención, atención, sanción y erradicación de los delitos violentos contra las mujeres;
 
@@ -1506,6 +1524,8 @@ IV. Establecer programas y servicios profesionales y eficaces, con horario de ve
 
 V. Brindar tratamientos psicoterapéuticos reeducativos con perspectiva de género a las víctimas y a los agresores, a fin de que logren estar en condiciones de participar plenamente en la vida pública, social y privada;
 
+*Fracción reformada POE 04-07-2017*
+
 VI. Difundir en las instituciones del sector salud, así como a las personas físicas y morales del sector social y privado, que presten servicios de salud, previa celebración del Acuerdo o Convenio respectivo, el cumplimiento de las Normas Oficiales Mexicanas en materia de salud, derechos reproductivos y violencia contra las mujeres, y material referente a la prevención y atención de la violencia contra las mujeres;
 
 *Fracción reformada POE 28-05-2014, 04-07-2017*
@@ -1542,6 +1562,8 @@ XIII. Celebrar convenios de cooperación, coordinación y concertación en la ma
 
 XIV. Capacitar y sensibilizar a través de programas a los prestadores de servicios de salud, de los sectores público, social y privado, así como a sus trabajadores, respecto de la violencia obstétrica;
 
+*Fracción reformada POE 28-05-2014*
+
 XV. Implementar programas para proporcionar a las mujeres, adolescentes, indígenas, migrantes y reclusas, información y formación en salud sexual, derechos sexuales y reproductivos;
 
 *Fracción adicionada POE 28-05-2014. Reformada POE 04-07-2017*
@@ -1575,6 +1597,8 @@ Corresponde a la Fiscalía General del Estado:
 l. Promover la formación y especialización de Agentes de la Policía Judicial del Estado, Agentes del Ministerio Público y de todo el personal encargado de la procuración de justicia en materia de derechos humanos de las mujeres;
 
 II. Proporcionar a las víctimas orientación y asesoría para su eficaz atención, y otorgar las medidas y órdenes de protección de emergencia y preventiva, de conformidad con esta Ley, la Ley Orgánica de la Fiscalía General del Estado, su Reglamento y los demás ordenamientos aplicable;
+
+*Fracción reformada POE 04-07-2017, 08-09-2020*
 
 III. Dictar las medidas necesarias para que la víctima reciba atención médica de emergencia;
 
@@ -1698,6 +1722,8 @@ VIII. Participar y coadyuvar en la prevención, atención y erradicación de la 
 
 X. Celebrar convenios de cooperación, coordinación y concertación en la materia;
 
+*Fracción reformada POE 10-12-2025*
+
 XI. La atención de los demás asuntos que en materia de violencia contra las mujeres les conceda esta Ley, la Ley General u otros ordenamientos jurídicos, y
 
 *Fracción reformada POE 10-12-2025*
@@ -1735,6 +1761,8 @@ VIII. Elaborar, utilizar, supervisar y mantener todos los instrumentos y accione
 IX. Tomar medidas y realizar las acciones necesarias, en coordinación con las demás autoridades, para alcanzar los objetivos previstos en la presente Ley;
 
 X. Incorporar en la supervisión de las condiciones laborales de los centros de trabajo la vigilancia en el cumplimiento de las normas en materia de igualdad de oportunidades, de trato y no discriminación en el acceso al empleo, la capacitación, el ascenso y la permanencia de las mujeres;
+
+*Fracción reformada POE 10-12-2025, 07-12-2026*
 
 XI. Realizar estudios estadísticos e investigaciones sobre la situación de las mujeres en el trabajo que permitan la formulación de políticas públicas para el ejercicio pleno de sus derechos laborales y su empoderamiento económico;
 
@@ -1862,7 +1890,9 @@ III. Fomentar una cultura de respeto a los derechos humanos de las mujeres y el 
 
 *Sección adicionada POE 08-09-2020*
 
-ARTÍCULO 48 SÉPTIES. Corresponde al Tribunal Electoral de Quintana Roo:
+###### ARTÍCULO 48 SÉPTIES.
+
+Corresponde al Tribunal Electoral de Quintana Roo:
 
 I. Proponer a las autoridades encargadas de la aplicación de la presente ley, los programas, medidas y las acciones que considere pertinentes, con la finalidad de erradicar la violencia política en contra de las mujeres;
 
@@ -1953,6 +1983,8 @@ VII. Ser valoradas y educadas libres de estereotipos de comportamiento y prácti
 *Fracción reformada POE 10-07-2024*
 
 VIII. En los casos de violencia familiar, las mujeres que tengan hijas, hijos, o ambos, podrán acudir a los refugios con éstos, y
+
+*Fracción reformada POE 10-07-2024*
 
 IX.- A la reparación integral del daño.
 
@@ -2184,7 +2216,7 @@ Diputado Presidente: Diputado Secretario:
 
 C. Mario Machuca Sánchez. Q.F.B. Filiberto Martínez Méndez. DECRETO 075 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 04 DE JULIO DE 2017.
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -2212,7 +2244,7 @@ Diputado Presidente: Diputada Secretaria:
 
 Lic. Eduardo Lorenzo Martínez Arcila. Lic. Iris Adriana Mora Vallejo.
 
-DECRETO 043 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 08 DE SEPTIEMBRE DE
+DECRETO 043 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 08 DE SEPTIEMBRE DE 2020.
 
 **TRANSITORIOS**
 
@@ -2240,7 +2272,7 @@ Salón de Sesiones del Honorable Poder Legislativo, en la ciudad de Chetumal, ca
 
 Diputado Presidente: Diputada Secretaria:
 
-Lic. Eduardo Lorenzo Martínez Arcila. Lic. Iris Adriana Mora Vallejo DECRETO 136 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 21 DE OCTUBRE DE
+Lic. Eduardo Lorenzo Martínez Arcila. Lic. Iris Adriana Mora Vallejo DECRETO 136 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 21 DE OCTUBRE DE 2021.
 
 **TRANSITORIOS**
 
@@ -2272,7 +2304,7 @@ Diputada Presidenta: Diputada Secretaria:
 
 L.A.E. Euterpe Alicia Gutiérrez Valasis. Lic. Kira Iris San.
 
-DECRETO 264 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 07 DE SEPTIEMBRE DE
+DECRETO 264 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 07 DE SEPTIEMBRE DE 2022.
 
 **TRANSITORIOS**
 
@@ -2302,7 +2334,7 @@ Diputada Presidenta: Diputada Secretaria:
 
 Lic. María Cristina Torres Gómez. C. Aurora Concepción Pool Cauich.
 
-DECRETO 027 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 23 DE DICIEMBRE DE
+DECRETO 027 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 23 DE DICIEMBRE DE 2022.
 
 **ARTÍCULOS TRANSITORIOS**
 
@@ -2358,7 +2390,7 @@ Salón de Sesiones del Honorable Poder Legislativo, en la ciudad de Chetumal, ca
 
 Diputado Presidente: Diputada Secretaria:
 
-Lic. Renán Eduardo Sánchez Tajonar. Profa. Mildred Concepción Avila Vera. DECRETO 099 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 05 DE OCTUBRE DE
+Lic. Renán Eduardo Sánchez Tajonar. Profa. Mildred Concepción Avila Vera. DECRETO 099 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 05 DE OCTUBRE DE 2023.
 
 **ARTÍCULOS TRANSITORIOS**
 
@@ -2456,7 +2488,7 @@ Diputada Presidenta: Diputado Secretario:
 
 Lic. Silvia Dzul Sánchez. Lic. Jorge Armando Cabrera Tinajero.
 
-DECRETO 203 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO DE QUINTANA ROO, EL 07 DE DICIEMBRE DE
+DECRETO 203 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO DE QUINTANA ROO, EL 07 DE DICIEMBRE DE 2026.
 
 **TRANSITORIOS**
 
@@ -2476,7 +2508,7 @@ Diputada Presidenta: Diputado Secretario:
 
 Lic. Silvia Dzul Sánchez. Lic. Jorge Armando Cabrera Tinajero
 
-DECRETO 229 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO DE QUINTANA ROO, EL 08 DE DICIEMBRE DE
+DECRETO 229 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO DE QUINTANA ROO, EL 08 DE DICIEMBRE DE 2026.
 
 **ARTÍCULOS TRANSITORIOS**
 

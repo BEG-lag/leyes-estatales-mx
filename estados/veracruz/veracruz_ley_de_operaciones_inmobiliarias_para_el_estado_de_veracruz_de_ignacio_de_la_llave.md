@@ -644,7 +644,7 @@ JUAN CARLOS CASTRO PÉREZ DIPUTADO SECRETARIO RÚBRICA.
 
 Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/000692 de los diputados presidente y secretario de la Sexagésima Segunda Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los cinco días del mes de abril del año dos mil trece.
 
-A t e n t a m e n t e
+Atentamente
 
 Sufragio efectivo. No reelección
 
@@ -668,7 +668,7 @@ LEYES DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE
 
 1
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor a partir del día siguiente a su publicación en la Gaceta Oficial del Estado de Veracruz de Ignacio de la Llave.
 
@@ -684,7 +684,7 @@ DECRETO 569 G.O. 10 DE DICIEMBRE DE 2026
 
 REFORMA POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE OPERACIONES INMOBILIARIAS PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE 2 ARTÍCULO ÚNICO. Se reforman los artículos 1; 2; el inciso a) del artículo 8; las fracciones III, V, VI, VII, VIII, IX y X del artículo 9; 11; el primer párrafo del artículo 12; 13; el primer párrafo y las fracciones IV, VI, VII, VIII y IX del artículo 14; los incisos b), c), d), e), f) y g) de la fracción I, los incisos a), b), c), d), e), f), g) y h) de la fracción II, y los incisos a), b), c) y d) de la fracción III, todos del artículo 16; 26; 27; 28; así como la denominación del Capítulo IV del Título Primero; y se adicionan las fracciones XI, XII, XIII y XIV al artículo 9; la fracción X al artículo 14; y los artículos 27 Bis y 27 Ter, todos de la Ley Número 826 de Operaciones Inmobiliarias para el Estado de Veracruz de Ignacio de la Llave, para quedar como sigue: …
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
 

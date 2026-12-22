@@ -1322,7 +1322,7 @@ La Secretaría determinará en la Ley de Egresos, del Ejercicio Fiscal respectiv
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE PRESUPUESTO Y GASTO PÚBLICO RESPONSABLE DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el jueves 20 de noviembre de 2025, Número 12, Tercera Edición Vespertina, Tomo DCVII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE PRESUPUESTO Y GASTO PÚBLICO RESPONSABLE DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el jueves 20 de noviembre de 2025, Número 12, Tercera Edición Vespertina, Tomo DCVII).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor el 01 de enero de 2026.
 

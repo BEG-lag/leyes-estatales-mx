@@ -14,6 +14,10 @@ audit_date: '2026-12-19'
 
 # Ley de Vivienda para la Ciudad de México
 
+### TÍTULO I · DE LAS DISPOSICIONES GENERALES, DE LAS AUTORIDADES, SU COMPETENCIA Y SU COORDINACIÓN
+
+#### CAPÍTULO I · DISPOSICIONES GENERALES
+
 ###### Artículo 1.
 
 La presente Ley es aplicable en el territorio de la Ciudad de México, sus disposiciones son de orden público e interés social y tiene por objeto:
@@ -220,7 +224,7 @@ LIX. VIVIENDA RURAL: Edificaciones construidas en localidades que tengan menos d
 
 LX. VIVIENDA SUSTENTABLE: vivienda cuyo precio de venta al público es superior a 10,800 veces el valor diario de la Unidad de Medida y Actualización vigente y no exceda de 17,314 veces el valor diario de dicha Unidad.
 
-C A P Í T U L O I I D E L A S A U T O R I D A D E S Y S U C O M P E T E N C I A
+#### CAPÍTULO II · DE LAS AUTORIDADES Y SU COMPETENCIA
 
 ###### Artículo 6.
 
@@ -252,7 +256,7 @@ Las dependencias y entidades de la Administración Pública de la Ciudad de Méx
 
 El Fideicomiso de Recuperación Crediticia (FIDERE) es el organismo encargado de la recuperación de los créditos del Instituto.
 
-S e c c i ó n I T i t u l a r D e L a J e f a t u r a D e G o b i e r n o
+##### Sección I · Titular De La Jefatura De Gobierno
 
 ###### Artículo 11.
 
@@ -276,7 +280,9 @@ VIII. Fomentar la creación de instrumentos fiscales y financieros que estimulen
 
 IX. Proponer al Órgano Legislativo los mecanismos que permitan incrementar la densidad habitacional en aquellas zonas que se consideren adecuadas para la construcción de vivienda social, popular y para los Trabajadores Derechohabientes de los Organismos Nacionales de Vivienda; y
 
-X. Las demás que, conforme a esta Ley y demás disposiciones legales, le correspondan. S e c c i ó n I I D e L a S e c r e t a r í a
+X. Las demás que, conforme a esta Ley y demás disposiciones legales, le correspondan.
+
+##### Sección II · De La Secretaría
 
 ###### Artículo 12.
 
@@ -304,7 +310,7 @@ X. Diseñar estrategias que permitan atender, integrar y desincentivar los asent
 
 XI. Vigilar que los programas de construcción de vivienda para la venta, promovidos por el sector privado, cumplan con los requisitos establecidos para el otorgamiento de facilidades administrativas.
 
-S e c c i ó n I I I D e l I n s t i t u t o
+##### Sección III · Del Instituto
 
 ###### Artículo 13.
 
@@ -360,7 +366,7 @@ Las y los servidores públicos se apegarán a los principios de legalidad, honra
 
 El Instituto, anualmente, a través de su Órgano de Gobierno, emitirá y publicará los criterios de inversión, evaluación y asignación de recursos, adquisición de inmuebles y reglas de operación y funcionamiento, a efecto de asegurar la eficiencia, transparencia, rentabilidad y el cumplimiento de sus fines, para lo cual ordenará su publicación en la Gaceta Oficial de la Ciudad de México.
 
-S e c c i ó n I V D e L o s Ó r g a n o s P o l í t i c o s A d m i n i s t r a t i v o s
+##### Sección IV · De Los Órganos Políticos Administrativos
 
 ###### Artículo 18.
 
@@ -370,7 +376,7 @@ I. Formular diagnósticos a través de la participación ciudadana, sobre los re
 
 II. Velar, en coordinación con la Secretaría y las autoridades competentes, por el mantenimiento y mejora del entorno de la vivienda, de tal manera que el espacio público sea equitativo, accesible, seguro y de calidad.
 
-S e c c i ó n V D e l Ó r g a n o L e g i s l a t i v o D e L a C i u d a d D e M é x i c o
+##### Sección V · Del Órgano Legislativo De La Ciudad De México
 
 ###### Artículo 19.
 
@@ -392,7 +398,7 @@ VII. Analizar, dictaminar y, en su caso, aprobar los cambios de zonificación pr
 
 VIII. Las demás que otorga la Constitución Política de los Estados Unidos Mexicanos, el Estatuto de Gobierno del Distrito Federal, la Ley Orgánica del Órgano Legislativo de la Ciudad de México, y demás ordenamientos aplicables en la materia.
 
-S e c c i ó n V I D e L a C o o r d i n a c i ó n
+##### Sección VI · De La Coordinación
 
 ###### Artículo 20.
 
@@ -440,7 +446,7 @@ XVI. Realizar las demás acciones tendientes a cumplir con los fines previstos e
 
 Los Órganos Políticos Administrativos, junto con las diversas instituciones de la Administración Pública de la Ciudad de México en materia de vivienda, trabajarán de manera conjunta y coordinada para hacer un uso racional de los recursos públicos.
 
-S e c c i ó n V I I D e L a C o n c e r t a c i ó n C o n L o s S e c t o r e s S o c i a l Y P r i v a d o
+##### Sección VII · De La Concertación Con Los Sectores Social Y Privado
 
 ###### Artículo 23.
 
@@ -470,9 +476,9 @@ VIII. Las demás acciones que acuerden las partes para el cumplimiento de esta.
 
 Todos los acuerdos y convenios que se celebren con el sector privado, se considerarán un bien común de dominio público, accesible a cualquier persona en los términos y condiciones conforme a los ordenamientos aplicables a la materia.
 
-T Í T U L O I I D E L A P O L Í T I C A Y D E L O S P R O G R A M A S D E V I V I E N D A
+### TÍTULO II · DE LA POLÍTICA Y DE LOS PROGRAMAS DE VIVIENDA
 
-C A P I T U L O I D E L A P O L Í T I C A D E V I V I E N D A
+#### CAPITULO I · DE LA POLÍTICA DE VIVIENDA
 
 ###### Artículo 26.
 
@@ -534,7 +540,7 @@ XXI. Difundir de forma permanente, clara y sencilla los programas públicos de v
 
 XXII. Las demás que establezcan las disposiciones legales en la materia.
 
-C A P Í T U L O I I D E L O S P R O G R A M A S D E V I V I E N D A
+#### CAPÍTULO II · DE LOS PROGRAMAS DE VIVIENDA
 
 ###### Artículo 27.
 
@@ -632,7 +638,7 @@ III. Se garantice el equipamiento urbano básico.
 
 Los Programas de Vivienda deberán apegarse a lo establecido en los ordenamientos jurídicos aplicables en la materia.
 
-C A P Í T U L O I I I D E L C O N S E J O D E V I V I E N D A
+#### CAPÍTULO III · DEL CONSEJO DE VIVIENDA
 
 ###### Artículo 37.
 
@@ -696,9 +702,9 @@ La participación y desempeño del cargo como miembro en el Consejo, será a tí
 
 Para su funcionamiento, el Consejo de Vivienda deberá emitir su reglamento, el cual determinará su forma de organización, integración y de trabajo, observando siempre los principios de pluralidad, equidad y autonomía del Gobierno de la Ciudad de México en su toma de decisiones.
 
-T Í T U L O I I I D E L A S U S T E N T A B I L I D A D D E L M E D I O A M B I E N T E , D E L H Á B I T A T Y D E L E S P A C I O P Ú B L I C O D E L A C I U D A D D E M É X I C O
+### TÍTULO III · DE LA SUSTENTABILIDAD DEL MEDIO AMBIENTE, DEL HÁBITAT Y DEL ESPACIO PÚBLICO DE LA CIUDAD DE MÉXICO
 
-C A P Í T U L O I D E L A S U S T E N T A B I L I D A D D E L M E D I O A M B I E N T E
+#### CAPÍTULO I · DE LA SUSTENTABILIDAD DEL MEDIO AMBIENTE
 
 ###### Artículo 43.
 
@@ -738,7 +744,7 @@ Con el objeto de que las ecotecnologías cumplan con los ahorros esperados y la 
 
 El Gobierno de la Ciudad, a través de la Secretaría del Medio Ambiente, promoverá la utilización, educación y capacitación para el uso de las ecotecnias y el cuidado y respeto del medio ambiente.
 
-C A P Í T U L O I I P R O D U C C I Ó N S O C I A L D E L H Á B I T A T Y E L E S P A C I O P Ú B L I C O
+#### CAPÍTULO II · PRODUCCIÓN SOCIAL DEL HÁBITAT Y EL ESPACIO PÚBLICO
 
 ###### Artículo 50.
 
@@ -754,9 +760,9 @@ La Secretaría, en coordinación con las autoridades competentes, deberá foment
 
 En todas las acciones que se realicen, se deberá garantizar la seguridad a toda la población y en especial a las mujeres, niñas, niños, adultos mayores y personas con discapacidad, en el espacio público.
 
-T Í T U L O I V V I V I E N D A A D E C U A D A E I N C L U Y E N T E
+### TÍTULO IV · VIVIENDA ADECUADA E INCLUYENTE
 
-C A P Í T U L O Ú N I C O D E L A V I V I E N D A A C C E S I B L E Y A S E Q U I B L E
+#### CAPÍTULO ÚNICO · DE LA VIVIENDA ACCESIBLE Y ASEQUIBLE
 
 ###### Artículo 53.
 
@@ -802,9 +808,9 @@ El Gobierno de la Ciudad de México, a través de la Secretaría y el Instituto,
 
 Se garantizará la aplicación de programas de vivienda para las y los trabajadores de la Ciudad de México, derechohabientes de los organismos nacionales de vivienda con los mismos objetivos señalados en el párrafo anterior.
 
-T Í T U L O V D E L A V I V I E N D A E N A R R E N D A M I E N T O , D E L A V I V I E N D A U S A D A Y D E L M E J O R A M I E N T O D E L A V I V I E N D A
+### TÍTULO V · DE LA VIVIENDA EN ARRENDAMIENTO, DE LA VIVIENDA USADA Y DEL MEJORAMIENTO DE LA VIVIENDA
 
-C A P Í T U L O I V I V I E N D A E N A R R E N D A M I E N T O
+#### CAPÍTULO I · VIVIENDA EN ARRENDAMIENTO
 
 ###### Artículo 59.
 
@@ -842,7 +848,7 @@ III. Que las viviendas edificadas estén construidas con materiales irregulares,
 
 Las acciones en vivienda en arrendamiento, no tendrán vicios ocultos o defectos que impidan el uso de ellas. Su regulación, será conforme a los ordenamientos jurídicos aplicables en la materia.
 
-C A P Í T U L O I I D E L A V I V I E N D A U S A D A
+#### CAPÍTULO II · DE LA VIVIENDA USADA
 
 ###### Artículo 64.
 
@@ -852,7 +858,7 @@ El Gobierno de la Ciudad de México, en coordinación, con la Secretaría y el I
 
 El Instituto, a través de su Programa de Adquisición a Terceros, deberá diseñar esquemas de susidios para fomentar la adquisición de vivienda usada.
 
-C A P Í T U L O I I I D E L M E J O R A M I E N T O D E L A V I V I E N D A
+#### CAPÍTULO III · DEL MEJORAMIENTO DE LA VIVIENDA
 
 ###### Artículo 66.
 
@@ -868,7 +874,9 @@ III. Vivienda progresiva.
 
 La Secretaría de Finanzas analizará un programa anual de estímulos para que los propietarios de las viviendas que se encuentren declarados afectos al Patrimonio Arquitectónico Urbanístico del Distrito Federal, y requieran de acciones de mejoramiento, puedan realizar mejoras en su vivienda previo dictamen de las autoridades facultadas.
 
-T Í T U L O V I D E L A P R O D U C C I Ó N S O C I A L D E V I V I E N D A C A P Í T U L O Ú N I C O
+### TÍTULO VI · DE LA PRODUCCIÓN SOCIAL DE VIVIENDA
+
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 68.
 
@@ -904,9 +912,9 @@ II. Se reconocerá y apoyará con recursos la educación cooperativa; y
 
 III. Se impulsaran los principios y valores cooperativistas.
 
-T Í T U L O V I I D E L F I N A N C I A M I E N T O
+### TÍTULO VII · DEL FINANCIAMIENTO
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 72.
 
@@ -974,9 +982,9 @@ Cuando se trate de construcción o mejoramiento de vivienda, la reducción en lo
 
 En ningún caso, las facilidades administrativas que se establezcan podrán implicar la exención de las autorizaciones o permisos en materia de impacto urbano, ambiental, riesgo, derribo de árboles o de cualquier otra acción que pueda implicar afectaciones al medio ambiente, al ordenamiento del territorio o al patrimonio histórico, cultural, artístico y urbano de la Ciudad de México.
 
-T Í T U L O V I I I D E L O S E S T Í M U L O S Y D E L S U E L O P A R A L A V I V I E N D A
+### TÍTULO VIII · DE LOS ESTÍMULOS Y DEL SUELO PARA LA VIVIENDA
 
-C A P Í T U L O I D E L O S E S T Í M U L O S P A R A L A V I V I E N D A
+#### CAPÍTULO I · DE LOS ESTÍMULOS PARA LA VIVIENDA
 
 ###### Artículo 84.
 
@@ -1014,7 +1022,7 @@ Los contratos, las operaciones y actos relacionados con los inmuebles a que se r
 
 Para efectos de titulación, registrales o catastrales, los datos del inmueble relativos a ubicación, superficie, medidas y linderos serán los que aparezcan en el Registro Público de la Propiedad.
 
-C A P Í T U L O I I D E L S U E L O P A R A V I V I E N D A
+#### CAPÍTULO II · DEL SUELO PARA VIVIENDA
 
 ###### Artículo 91.
 
@@ -1082,9 +1090,9 @@ Cuando la Secretaría o el Instituto tengan conocimiento de la existencia de bie
 
 El Gobierno de la Ciudad de México, en coordinación, con la Secretaría y el Instituto, de acuerdo a sus atribuciones, buscaran que los bienes inmuebles adjudicados bajo el procedimiento de Extinción de Dominio, se destinen a la bolsa de suelo, conforme a los estipulados con la Ley de Extinción de Dominio para el Distrito Federal.
 
-T Í T U L O I X S I S T E M A D E I N F O R M A C I Ó N D E L A V I V I E N D A
+T Í T U L O I X SISTEMA DE INFORMACIÓN DE LA VIVIENDA
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 101.
 
@@ -1134,9 +1142,9 @@ V. Evaluación de los precios de suelo, medidas de control que se aplican para e
 
 Para garantizar el derecho a la información sobre el ejercicio de los recursos públicos, las autoridades de vivienda o cualquier otra entidad, dependencia u organismo público, relacionados con la producción de vivienda, comunicarán y difundirán con claridad y oportunidad, sobre los programas y ejercicio de dichos recursos, conforme a los ordenamientos jurídicos aplicables en la materia.
 
-T Í T U L O X D E L A S S A N C I O N E S
+T Í T U L O X DE LAS SANCIONES
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 107.
 
@@ -1216,7 +1224,7 @@ VI. Hacer efectiva la fianza de modo inmediato de los terceros afectados.
 
 Para el debido cumplimiento de las obligaciones de las empresas desarrolladoras de vivienda, el Instituto y la Secretaría, podrán someter cualquier tipo de controversia, ante los Tribunales de la Ciudad de México.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 ARTÍCULO PRIMERO. - Remítase al Titular de la Jefatura de Gobierno de la Ciudad de México para su respectiva promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1240,7 +1248,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los veintiocho días del mes de febrero del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, FELIPE DE JESÚS GUTIÉRREZ GUTIÉRREZ.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, SALOMÓN CHERTORIVSKI WOLDENBERG.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.- FIRMA.- LA SECRETARIA DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, ROSA ÍCELA RODRÍGUEZ VELÁZQUEZ, FIRMA.- EL SECRETARIO DE MOVILIDAD, HÉCTOR SERRANO CORTES.- FIRMA.- EL SECRETARIO DE FINANZAS, EDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE VIVIENDA PARA LA CIUDAD DE MEXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 11 DE OCTUBRE DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE VIVIENDA PARA LA CIUDAD DE MEXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 11 DE OCTUBRE DE 2019.**
 
 PRIMERO. – Túrnese a la Jefa de Gobierno de la Ciudad de México, para los efectos de su publicación en la Gaceta Oficial de la Ciudad de México.
 

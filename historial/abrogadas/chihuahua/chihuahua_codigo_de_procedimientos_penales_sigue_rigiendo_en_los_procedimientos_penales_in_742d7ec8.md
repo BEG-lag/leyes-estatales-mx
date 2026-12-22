@@ -3552,8 +3552,6 @@ A los menores de dieciocho años sólo se les exhortará para que se conduzcan c
 
 Si el testigo teme por su integridad física o la de alguien con quien habite, podrá autorizársele para no indicar públicamente su domicilio y se tomará nota reservada de éste, quedando prohibida su divulgación, pero la identidad del testigo no podrá ocultársele al acusado ni se le eximirá de comparecer en juicio.
 
-.
-
 ###### Artículo 340.
 
 Excepciones a la obligación de comparecencia.
@@ -4788,7 +4786,7 @@ Decreto publicado el 25 de septiembre de 2010 en el P.O.E. No. 77
 
 ARTÍCULO VIGÉSIMO CUARTO.- Se reforman los artículos 41, segundo párrafo; 66, tercer párrafo; 83, tercer párrafo; 85, primer párrafo; 111, segundo párrafo; 112, segundo párrafo; 113, primero, segundo y tercer párrafos; 114, primer párrafo y sus fracciones III y IX; 118; 121, primer párrafo en sus fracciones I y VI, y tercer párrafo; 210, segundo párrafo; 224, segundo párrafo; 226; 229; 285, segundo párrafo; 319, tercer párrafo; 338, primer párrafo; 340, primer párrafo en su fracción II; 378, quinto párrafo, todos del Código de Procedimientos Penales del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- La reforma prevista en el presente Decreto, entrará en vigor el día cinco de octubre de dos mil diez, previa su publicación en el Periódico Oficial del Estado.
 
@@ -4846,7 +4844,7 @@ Publicado en el Periódico Oficial del Estado el 22 de octubre de 2011
 
 ARTÍCULO SEGUNDO.-Se adiciona un párrafo segundo a la fracción XI, del artículo 169 del Código de Procedimientos Penales del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -4928,7 +4926,7 @@ Publicado en el Periódico Oficial del Estado No. 38 del 10 de mayo de 2014
 
 ARTÍCULO SEXTO.- Se adicionan los artículos 106, con un cuarto párrafo y siete fracciones, y 114, con un tercer párrafo y cinco fracciones, del Código de Procedimientos Penales del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -5084,22 +5082,22 @@ CAPÍTULO V RECURSO DE REVISIÓN | DEL 430 AL 437
 
 TRANSITORIOS | DEL PRIMERO AL SÉPTIMO
 
-TRANSITORIO DEL DECRETO No. 691-06 I P.O. | ARTÍCULO ÚNICO
+**TRANSITORIO DEL DECRETO No. 691-06 I P.O. | ARTÍCULO ÚNICO**
 
-TRANSITORIO DEL DECRETO No. 209-08 II P.O. | DEL PRIMERO AL SEGUNDO
+**TRANSITORIO DEL DECRETO No. 209-08 II P.O. | DEL PRIMERO AL SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. 697-09 II P.O. | DEL PRIMERO AL SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 697-09 II P.O. | DEL PRIMERO AL SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. 1016-10 VII P.E. | DEL PRIMERO AL SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 1016-10 VII P.E. | DEL PRIMERO AL SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. 1142-2010 XII P.E. | DEL PRIMERO AL NOVENO
+**TRANSITORIOS DEL DECRETO No. 1142-2010 XII P.E. | DEL PRIMERO AL NOVENO**
 
-TRANSITORIOS DEL DECRETO No. 15-2010 I P.O. | DEL PRIMERO AL SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 15-2010 I P.O. | DEL PRIMERO AL SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. 412-2011 II P.E. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO No. 412-2011 II P.E. | DEL PRIMERO AL CUARTO**
 
-TRANSITORIOS DEL DECRETO No. 436-2011 IV P.E. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 436-2011 IV P.E. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. 1047-2010 II P.O. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO No. 1047-2010 II P.O. | DEL PRIMERO AL CUARTO**
 
-TRANSITORIOS DEL DECRETO No. 1201-2013 X P.E. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO No. 1201-2013 X P.E. | DEL PRIMERO AL CUARTO**

@@ -2018,7 +2018,7 @@ Las autoridades garantes deberán denunciar el incumplimiento de las determinaci
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la Ley de Transparencia y Acceso a la Información Pública del Estado de Puebla; la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Puebla, así mismo se reforman las fracciones XLIV y XLV, y se adiciona la fracción XLVI, del artículo 34 de la Ley Orgánica de la Administración Pública del Estado de Puebla; publicado en el Periódico Oficial del estado, el jueves 31 de julio de 2025, Número 23, Segunda Sección, Tomo DCIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la Ley de Transparencia y Acceso a la Información Pública del Estado de Puebla; la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Puebla, así mismo se reforman las fracciones XLIV y XLV, y se adiciona la fracción XLVI, del artículo 34 de la Ley Orgánica de la Administración Pública del Estado de Puebla; publicado en el Periódico Oficial del estado, el jueves 31 de julio de 2025, Número 23, Segunda Sección, Tomo DCIII).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación. SEGUNDO. Se abroga la Ley de Transparencia y Acceso a la Información Pública del Estado de Puebla, publicada en el Periódico Oficial del Estado de Puebla, el cuatro de mayo de dos mil dieciséis y la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Puebla, publicada en el Periódico Oficial del Estado el veintiséis de julio de dos mil diecisiete.
 

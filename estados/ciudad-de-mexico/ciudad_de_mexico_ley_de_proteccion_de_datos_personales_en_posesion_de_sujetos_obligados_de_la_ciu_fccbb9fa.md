@@ -14,6 +14,10 @@ audit_date: '2026-12-19'
 
 # Ley de Protección de Datos Personales en Posesión de Sujetos Obligados de la Ciudad de México
 
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO I · Del Objeto de la Ley
+
 ###### Artículo 1.
 
 La presente Ley es de orden público y de observancia general en la Ciudad de México, en materia de protección de datos personales en posesión de sujetos obligados.
@@ -154,9 +158,9 @@ La aplicación e interpretación de la presente Ley se realizará conforme a lo 
 
 A falta de disposición expresa en la presente Ley, se aplicarán de manera supletoria las disposiciones de la Ley de Transparencia, Acceso a la Información Pública y Rendición de Cuentas de la Ciudad de México, la Ley de Procedimiento Administrativo local, el Código de Procedimientos Civiles local y demás normatividad aplicable.
 
-T Í T U L O S E G U N D O P R I N C I P I O S Y D E B E R E S
+### TÍTULO SEGUNDO · PRINCIPIOS Y DEBERES
 
-C A P Í T U L O I D e l o s P r i n c i p i o s
+#### CAPÍTULO I · De los Principios
 
 ###### Artículo 9.
 
@@ -334,9 +338,7 @@ VII. Los medios a través de los cuales el responsable comunicará a los titular
 
 El responsable deberá implementar los mecanismos previstos en la presente Ley para acreditar el cumplimiento de los principios, deberes y obligaciones, así como rendir cuentas sobre el tratamiento de datos personales y de los sistemas de datos personales en su posesión, tanto al titular como al Instituto, según corresponda, para lo cual deberá observar la Constitución y los Tratados Internacionales en los que el Estado mexicano sea parte; en lo que no se contraponga con la normativa mexicana podrá valerse de estándares o mejores prácticas nacionales o internacionales para tales fines.
 
-C A P Í T U L O I I
-
-D e l o s D e b e r e s
+#### CAPÍTULO II · De los Deberes
 
 ###### Artículo 23.
 
@@ -516,7 +518,7 @@ Lo anterior sin demérito de que el Instituto pueda realizar una inspección o v
 
 El responsable deberá establecer controles o mecanismos que tengan por objeto que todas aquellas personas que intervengan en cualquier fase del tratamiento de los datos personales, guarden confidencialidad respecto de éstos, obligación que subsistirá aún después de finalizar sus relaciones con el mismo.
 
-C A P Í T U L O I I I D e l o s S i s t e m a s d e D a t o s P e r s o n a l e s
+#### CAPÍTULO III · De los Sistemas de Datos Personales
 
 ###### Artículo 36.
 
@@ -588,9 +590,9 @@ Tratándose de estudios científicos o de salud pública el procedimiento de dis
 
 Los sistemas de datos personales o archivos creados con fines administrativos por las dependencias, instituciones o cuerpos de seguridad y administración y procuración de justicia que traten datos personales, quedan sujetos al régimen de protección previstos en la presente Ley.
 
-T Í T U L O T E R C E R O D E R E C H O S D E L O S T I T U L A R E S Y S U E J E R C I C I O
+### TÍTULO TERCERO · DERECHOS DE LOS TITULARES Y SU EJERCICIO
 
-C A P Í T U L O I D e l o s D e r e c h o s d e A c c e s o , R e c t i f i c a c i ó n , C a n c e l a c i ó n y O p o s i c i ó n
+#### CAPÍTULO I · De los Derechos de Acceso, Rectificación, Cancelación y Oposición
 
 ###### Artículo 41.
 
@@ -620,7 +622,7 @@ I. Aun siendo lícito el tratamiento, el mismo debe cesar para evitar que su per
 
 II. Sus datos personales sean objeto de un tratamiento automatizado, el cual le produzca efectos jurídicos no deseados o afecte de manera significativa sus intereses, derechos o libertades, y estén destinados a evaluar, sin intervención humana, determinados aspectos personales del mismo o analizar o predecir, en particular, su rendimiento profesional, situación económica, estado de salud, preferencias sexuales, fiabilidad o comportamiento.
 
-C A P Í T U L O I I D e l E j e r c i c i o d e l o s D e r e c h o s d e A c c e s o , R e c t i f i c a c i ó n , C a n c e l a c i ó n y O p o s i c i ó n
+#### CAPÍTULO II · Del Ejercicio de los Derechos de Acceso, Rectificación, Cancelación y Oposición
 
 ###### Artículo 46.
 
@@ -710,7 +712,7 @@ Cuando las disposiciones aplicables a determinados tratamientos de datos persona
 
 El titular que se considere agraviado por la resolución a su solicitud de ejercicio de Derechos ARCO, podrá interponer un recurso de revisión ante el Instituto.
 
-C A P Í T U L O I I I D e l a P o r t a b i l i d a d d e l o s D a t o s
+#### CAPÍTULO III · De la Portabilidad de los Datos
 
 ###### Artículo 54.
 
@@ -718,9 +720,9 @@ Cuando se traten datos personales por vía electrónica en un formato estructura
 
 Cuando el titular haya facilitado los datos personales y el tratamiento se base en el consentimiento o en un contrato, tendrá derecho a transferir dichos datos personales y cualquier otra información que haya facilitado y que se conserve en un sistema de tratamiento automatizado a otro sistema en un formato electrónico comúnmente utilizado, sin impedimentos por parte del responsable del tratamiento de quien se retiren los datos personales.
 
-T Í T U L O C U A R T O R E L A C I Ó N D E L R E S P O N S A B L E Y E N C A R G A D O
+### TÍTULO CUARTO · RELACIÓN DEL RESPONSABLE Y ENCARGADO
 
-C A P Í T U L O Ú N I C O R e s p o n s a b l e y E n c a r g a d o
+#### CAPÍTULO ÚNICO · Responsable y Encargado
 
 ###### Artículo 55.
 
@@ -780,9 +782,9 @@ e) Impida el acceso a los datos personales a personas ajenas, o bien, en caso de
 
 En cualquier caso, el responsable no podrá adherirse a servicios que no garanticen la debida protección de los datos personales, conforme a la presente Ley y demás disposiciones que resulten aplicables en la materia.
 
-T Í T U L O Q U I N T O C O M U N I C A C I O N E S D E D A T O S P E R S O N A L E S
+### TÍTULO QUINTO · COMUNICACIONES DE DATOS PERSONALES
 
-C A P Í T U L O Ú N I C O D e l a s T r a n s f e r e n c i a s y R e m i s i o n e s d e D a t o s P e r s o n a l e s
+#### CAPÍTULO ÚNICO · De las Transferencias y Remisiones de Datos Personales
 
 ###### Artículo 59.
 
@@ -830,11 +832,9 @@ VII. Cuando la transferencia sea necesaria por virtud de un contrato celebrado o
 
 VIII. Cuando se trate de los casos en los que el responsable no esté obligado a recabar el consentimiento del titular para el tratamiento y transmisión de sus datos personales, conforme a lo dispuesto en el artículo 16 de la presente Ley.
 
-T Í T U L O S E X T O
+### TÍTULO SEXTO · ACCIONES PREVENTIVAS EN MATERIA DE PROTECCIÓN DE DATOS PERSONALES
 
-A C C I O N E S P R E V E N T I V A S E N M A T E R I A D E P R O T E C C I Ó N D E D A T O S P E R S O N A L E S
-
-C A P Í T U L O I D e l a s M e j o r e s P r á c t i c a s
+#### CAPÍTULO I · De las Mejores Prácticas
 
 ###### Artículo 65.
 
@@ -898,9 +898,7 @@ El Instituto deberá emitir un dictamen sobre la evaluación de impacto a la pro
 
 Cuando a juicio del responsable se puedan comprometer los efectos que se pretenden lograr con la posible puesta en operación o modificación de políticas públicas, sistemas o plataformas informáticas, aplicaciones electrónicas o cualquier otra tecnología que implique el tratamiento intensivo o relevante de datos personales o se trate de situaciones de emergencia o urgencia, la Evaluación de Impacto en la protección de datos personales se deberá presentar veinte días después de su puesta en operación.
 
-C A P Í T U L O I I
-
-D e l a s B a s e s d e D a t o s e n P o s e s i ó n d e I n s t a n c i a s d e S e g u r i d a d , P r o c u r a c i ó n y A d m i n i s t r a c i ó n d e J u s t i c i a
+#### CAPÍTULO II · De las Bases de Datos en Posesión de Instancias de Seguridad, Procuración y Administración de Justicia
 
 ###### Artículo 72.
 
@@ -916,9 +914,9 @@ Las comunicaciones privadas son inviolables. Exclusivamente la autoridad judicia
 
 Los responsables de los sistemas de datos personales específicos en seguridad y administración y procuración de justicia, deberán establecer medidas de seguridad de nivel alto que permitan proteger los datos personales contra daño, pérdida, alteración, destrucción o el uso, acceso o tratamiento no autorizado y para garantizar la integridad, disponibilidad y confidencialidad de los mismos.
 
-T Í T U L O S É P T I M O R E S P O N S A B L E S E N M A T E R I A D E P R O T E C C I Ó N D E D A T O S P E R S O N A L E S E N P O S E S I Ó N D E L O S S U J E T O S O B L I G A D O S
+### TÍTULO SÉPTIMO · RESPONSABLES EN MATERIA DE PROTECCIÓN DE DATOS PERSONALES EN POSESIÓN DE LOS SUJETOS OBLIGADOS
 
-C A P Í T U L O I C o m i t é d e T r a n s p a r e n c i a
+#### CAPÍTULO I · Comité de Transparencia
 
 ###### Artículo 75.
 
@@ -938,7 +936,7 @@ VI. Establecer programas de capacitación y actualización para los servidores p
 
 VII. Dar vista al órgano interno de control o instancia equivalente en aquellos casos en que tenga conocimiento, en el ejercicio de sus atribuciones, de una presunta irregularidad respecto de determinado tratamiento de datos personales; particularmente en casos relacionados con la declaración de inexistencia que realicen los responsables.
 
-C A P Í T U L O I I D e l a s a t r i b u c i o n e s d e l a U n i d a d d e T r a n s p a r e n c i a
+#### CAPÍTULO II · De las atribuciones de la Unidad de Transparencia
 
 ###### Artículo 76.
 
@@ -970,11 +968,11 @@ Los sujetos obligados promoverán acuerdos con instituciones públicas especiali
 
 El responsable garantizará que las personas con algún tipo de discapacidad o grupos vulnerables, puedan ejercer, en igualdad de circunstancias su derecho a la protección de datos personales.
 
-T Í T U L O O C T A V O
+### TÍTULO OCTAVO
 
-C A P Í T U L O I D e l I n s t i t u t o d e T r a n s p a r e n c i a , A c c e s o a l a I n f o r m a c i ó n
+#### CAPÍTULO I · Del Instituto de Transparencia, Acceso a la Información
 
-P ú b l i c a , P r o t e c c i ó n d e D a t o s P e r s o n a l e s y R e n d i c i ó n d e C u e n t a s d e l a C i u d a d d e M é x i c o
+Pública, Protección de Datos Personales y Rendición de Cuentas de la Ciudad de México
 
 ###### Artículo 78.
 
@@ -1044,9 +1042,7 @@ XXII. Interponer acciones de inconstitucionalidad en contra de leyes expedidas p
 
 XXIII. Las demás que le confiera la presente Ley y demás ordenamientos aplicables.
 
-C A P Í T U L O I I I
-
-D e l a C o o r d i n a c i ó n y P r o m o c i ó n d e l D e r e c h o a l a P r o t e c c i ó n d e D a t o s P e r s o n a l e s
+#### CAPÍTULO III · De la Coordinación y Promoción del Derecho a la Protección de Datos Personales
 
 ###### Artículo 80.
 
@@ -1062,11 +1058,9 @@ II. Impulsar en conjunto con instituciones de educación superior, la integraci�
 
 III. Fomentar la creación de espacios de participación social y ciudadana que estimulen el intercambio de ideas entre la sociedad, los órganos de representación ciudadana y los responsables.
 
-T Í T U L O N O V E N O
+### TÍTULO NOVENO · DE LOS PROCEDIMIENTOS DE IMPUGNACIÓN EN MATERIA DE PROTECCIÓN DE DATOS PERSONALES EN POSESIÓN DE SUJETOS OBLIGADOS
 
-D E L O S P R O C E D I M I E N T O S D E I M P U G N A C I Ó N E N M A T E R I A D E P R O T E C C I Ó N D E D A T O S P E R S O N A L E S E N P O S E S I Ó N D E S U J E T O S O B L I G A D O S
-
-C A P Í T U L O I D e l R e c u r s o d e R e v i s i ó n
+#### CAPÍTULO I · Del Recurso de Revisión
 
 ###### Artículo 82.
 
@@ -1328,7 +1322,7 @@ Las resoluciones del Instituto son vinculantes, definitivas e inatacables para l
 
 Los particulares podrán impugnar las determinaciones o resoluciones del Instituto ante el Instituto Nacional o ante el Poder Judicial de la Federación; pero no podrán agotar simultáneamente ambas vías.
 
-C A P Í T U L O I I D e l C u m p l i m i e n t o d e l a s R e s o l u c i o n e s
+#### CAPÍTULO II · Del Cumplimiento de las Resoluciones
 
 ###### Artículo 106.
 
@@ -1358,7 +1352,7 @@ II. Notificará al superior jerárquico del responsable de dar cumplimiento, par
 
 III. Determinará las medidas de apremio o sanciones, según corresponda, que deberán imponerse o las acciones procedentes que deberán aplicarse.
 
-C A P Í T U L O I I I D e l R e c u r s o d e I n c o n f o r m i d a d a n t e e l I n s t i t u t o N a c i o n a l
+#### CAPÍTULO III · Del Recurso de Inconformidad ante el Instituto Nacional
 
 ###### Artículo 109.
 
@@ -1386,9 +1380,9 @@ f) Se oriente a un trámite específico que contravenga lo dispuesto por el art�
 
 El recurso de inconformidad se sustanciará atendiendo a lo dispuesto por la Ley General.
 
-T Í T U L O D É C I M O D E L A V E R I F I C A C I Ó N
+### TÍTULO DÉCIMO · DE LA VERIFICACIÓN
 
-C A P Í T U L O Ú N I C O D e l P r o c e d i m i e n t o d e V e r i f i c a c i ó n
+#### CAPÍTULO ÚNICO · Del Procedimiento de Verificación
 
 ###### Artículo 111.
 
@@ -1456,9 +1450,9 @@ Los responsables podrán voluntariamente someterse a la realización de auditor�
 
 El informe de auditoría deberá dictaminar sobre la adecuación de las medidas y controles implementados por el responsable, identificar sus deficiencias, así como proponer acciones correctivas complementarias, o bien, recomendaciones que en su caso correspondan.
 
-T Í T U L O D É C I M O P R I M E R O M E D I D A S D E A P R E M I O Y R E S P O N S A B I L I D A D E S
+### TÍTULO DÉCIMO PRIMERO · MEDIDAS DE APREMIO Y RESPONSABILIDADES
 
-C A P Í T U L O I D e l a s M e d i d a s d e A p r e m i o
+#### CAPÍTULO I · De las Medidas de Apremio
 
 ###### Artículo 117.
 
@@ -1520,7 +1514,7 @@ El Instituto podrá requerir al infractor la información necesaria para determi
 
 En contra de la imposición de medidas de apremio, procede el recurso correspondiente ante el Poder Judicial de la Ciudad de México.
 
-C A P Í T U L O I I D e l a s S a n c i o n e s
+#### CAPÍTULO II · De las Sanciones
 
 ###### Artículo 127.
 
@@ -1582,7 +1576,7 @@ Asimismo, deberá elaborar un expediente que contenga todos aquellos elementos d
 
 La denuncia y el Expediente deberán remitirse a la contraloría, órgano interno de control o equivalente dentro de los quince días siguientes a partir de que el Instituto o el organismo garante correspondiente tenga conocimiento de los hechos.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en la Gaceta Oficial de la Ciudad de México. Para su mayor difusión publíquese en el Diario Oficial de la Federación.
 
@@ -1596,7 +1590,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los veintidós días del mes de febrero del año dos mil dieciocho.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, FELIPE DE JESÚS GUTIÉRREZ GUTIÉRREZ.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, JOSÉ FRANCISCO CABALLERO GARCÍA.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, EDGAR OSWALDO TUNGÜI RODRÍGUEZ.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.- EL SECRETARIO DE MOVILIDAD, CARLOS AUGUSTO MENESES FLORES.- FIRMA.- EL SECRETARIO DE TURISMO, ARMANDO LÓPEZ CÁRDENAS.- FIRMA.- EL SECRETARIO DE CULTURA, EDUARDO VÁZQUEZ MARTÍN.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, HIRAM ALMEIDA ESTRADA.- FIRMA.- EL SECRETARIO DE PROTECCIÓN CIVIL, FAUSTO LUGO GARCÍA.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, AMALIA DOLORES GARCÍA MEDINA.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, MAURICIO RODRÍGUEZ ALONSO.- FIRMA.- LA SECRETARIA DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, EVANGELINA HERNÁNDEZ DUARTE.- FIRMA.- EL SECRETARIO DE FINANZAS, ÉDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.- EL SECRETARIO DE SALUD, ROMÁN ROSALES AVILÉS.- FIRMA.- EL SECRETARIO DE CIENCIA, TECNOLOGÍA E INNOVACIÓN, DAVID GARCÍA JUNCO MACHADO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTICULOS 21,44, 79 FRACCIÓN V Y 95; SE ADICIONA LOS ARTÍCULOS 21 BIS Y 21 TER; SE DEROGA EL ARTICULO 15 DE LA LEY DE PROTECCIÓN DE DATOS PERSONALES EN POSESIÓN DE SUJETOS OBLIGADOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFCIAL DE LA CIUDAD DE MÉXICO EL 24 DE DICIEMBRE DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTICULOS 21,44, 79 FRACCIÓN V Y 95; SE ADICIONA LOS ARTÍCULOS 21 BIS Y 21 TER; SE DEROGA EL ARTICULO 15 DE LA LEY DE PROTECCIÓN DE DATOS PERSONALES EN POSESIÓN DE SUJETOS OBLIGADOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFCIAL DE LA CIUDAD DE MÉXICO EL 24 DE DICIEMBRE DE 2019.**
 
 PRIMERO.- Publíquese el presente Decreto en la Gaceta Oficial de la Ciudad de México, y para su mayor difusión publíquese en el Diario Oficial de la Federación.
 
@@ -1618,7 +1612,7 @@ Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III
 
 LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- LA ENCARGADA DEL DESPACHO DE LA SECRETARÍA DE CULTURA, MARÍA GUADALUPE LOZADA LEÓN.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- LA SECRETARIA DE DESARROLLO URBANO Y VIVIENDA, ILEANA AUGUSTA VILLALOBOS ESTRADA.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUIZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID AURORA GÓMEZ SARACÍBAR.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JESÚS ANTONIO ESTEVA MEDINA.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LARISA ORTIZ QUINTERO.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, HAYDEÉ SOLEDAD ARAGÓN MARTÍNEZ.- FIRMA.- EL SECRETARIO DE TURISMO, CARLOS MACKINLAY GROHMANN.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL SE QUE APRUEBAN EN SU TOTALIDAD LAS OBSERVACIONES REALIZADAS POR LA JEFATURA DE GOBIERNO DE LA CIUDAD DE MÉXICO AL PROYECTO DE DECRETO POR EL QUE SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 21 TER, 77 Y 95 EN SUS FRACCIONES I, II, V, VI Y ÚLTIMO PÁRRAFO, TODOS DE LA LEY DE PROTECCIÓN DE DATOS PERSONALES EN POSESIÓN DE SUJETOS OBLIGADOS DE LA CIUDAD DE MÉXICO, PUBLICADA EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 11 DE FEBRERO DE 2021.
+**TRANSITORIO DEL DECRETO POR EL SE QUE APRUEBAN EN SU TOTALIDAD LAS OBSERVACIONES REALIZADAS POR LA JEFATURA DE GOBIERNO DE LA CIUDAD DE MÉXICO AL PROYECTO DE DECRETO POR EL QUE SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 21 TER, 77 Y 95 EN SUS FRACCIONES I, II, V, VI Y ÚLTIMO PÁRRAFO, TODOS DE LA LEY DE PROTECCIÓN DE DATOS PERSONALES EN POSESIÓN DE SUJETOS OBLIGADOS DE LA CIUDAD DE MÉXICO, PUBLICADA EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 11 DE FEBRERO DE 2021.**
 
 PRIMERO.- Remítase a la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

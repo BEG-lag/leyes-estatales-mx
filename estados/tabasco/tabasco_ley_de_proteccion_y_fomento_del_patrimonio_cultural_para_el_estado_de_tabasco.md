@@ -234,8 +234,6 @@ XIV.- Los de valor cultural para el estado contenidos en cualquier medio, incluy
 
 Son bienes intangibles, las manifestaciones artísticas y culturales, como la historia oral, leyendas, dichos, consejos, ritos, danzas, cocina, fiestas populares, medicina tradicional y herbolaria, juegos, lenguas maternas, léxico, creaciones musicales y toda expresión literaria que constituyan elementos de identidad para los habitantes del estado.
 
-.
-
 ### TÍTULO TERCERO · DE LAS AUTORIDADES Y DE SUS COMPETENCIAS
 
 #### CAPÍTULO I
@@ -360,6 +358,8 @@ XIX. Las demás que señale esta Ley, su Reglamento y otras disposiciones legale
 
 #### CAPÍTULO IV · La Secretaría de Cultura
 
+*Reformado P.O. 8671 de fecha 11-Oct-2025*
+
 ###### ARTÍCULO 18.
 
 La Secretaría será la autoridad competente en materia de investigación, rescate, protección, estímulo y difusión del patrimonio cultural del Estado.
@@ -470,7 +470,7 @@ IX. Editar anualmente, de manera conjunta con la autoridad de cultura, el Libro 
 
 X. Establecer los planes y programas de enseñanza necesarios para preservar y difundir los valores culturales propios de la entidad;
 
-XI. Gestionar becas para destinarlas a educandos en materia cultural que cumplan con la normatividad aplicable para la asignación de las mismas, así́ como para aquellas personas reconocidas como miembros activos en la promoción, difusión y preservación de nuestra riqueza cultural y artística; y
+XI. Gestionar becas para destinarlas a educandos en materia cultural que cumplan con la normatividad aplicable para la asignación de las mismas, así como para aquellas personas reconocidas como miembros activos en la promoción, difusión y preservación de nuestra riqueza cultural y artística; y
 
 *Adicionado P.O. 8671 de fecha 11-Oct-2025*
 
@@ -516,7 +516,11 @@ a) Secretaría de Ordenamiento Territorial y Obras Públicas;
 
 b) Secretaría de Educación del Estado;
 
+*Reformado P.O. 8671 de fecha 11-Oct-2025*
+
 c) Secretaría de Turismo y Desarrollo Económico; y
+
+*Reformado P.O. 8671 de fecha 11-Oct-2025*
 
 d) Secretaría de Gobierno, por conducto de la Coordinación General del Archivo Histórico del Estado de Tabasco.
 
@@ -601,6 +605,8 @@ X. Proponer cuando un centro de población, calle, edificio, construcción o cua
 XI. Emitir opinión sobre las solicitudes que se efectúen a la Secretaría de Cultura para la emisión de autorizaciones o de permisos para el establecimiento de comercios, industrias y talleres en zonas típicas, históricas y en lugares de valor cultural;
 
 XII. Proponer a los Municipios el retiro de anuncios, rótulos y letreros; así como de postes, transformadores construcciones e instalaciones de cualquier otra índole que afecten la imagen del bien inventariado como patrimonio cultural;
+
+*Reformado P.O. 8671 de fecha 11-Oct-2025*
 
 XIII. Proponer a la Secretaría de Cultura la clausura de la industria o taller que se establezca en zonas del patrimonio cultural, y que no cuenten con autorización respectiva;
 
@@ -770,6 +776,8 @@ Durante ese período, el propietario que considere que su bien no cumple con los
 
 El Consejo Consultivo Estatal analizará la información presentada y dictaminará la procedencia de la declaratoria; dicho dictamen será remitido al titular del Poder Ejecutivo para su publicación en el Periódico Oficial del Estado y en por lo menos uno de los diarios locales de mayor circulación.
 
+*Reformado P.O. 8671 de fecha 11-Oct-2025*
+
 Asimismo, se dará a conocer por escrito el dictamen del Consejo Consultivo Estatal, a la Secretaría de Cultura y a los interesados, para los efectos correspondientes.
 
 ###### ARTÍCULO 38.
@@ -813,6 +821,8 @@ Si a través de esta información se demostrase que la zona o bien de que se tra
 La adscripción al patrimonio cultural de una zona o bien tendrá los siguientes efectos:
 
 I. En los casos en que se grave el bien o sea sujeto de actos de traslación de dominio, se deberá dar aviso por escrito a la Secretaría de Cultura por parte del propietario o del Notario Público que realice la operación;
+
+*Reformado P.O. 8671 de fecha 11-Oct-2025*
 
 II. Sólo podrá ser restaurado o demolido parcialmente, previa autorización de la Secretaría de Cultura, de la autoridad municipal competente y con opinión del Consejo Consultivo Estatal; y
 
@@ -1040,6 +1050,8 @@ La validación a que se refiere el párrafo anterior, está condicionada a las c
 
 El procedimiento a que se refiere el presente artículo no podrá exceder de un plazo no mayor de cuarenta y cinco días naturales.
 
+*Reformado P.O. 8671 de fecha 11-Oct-2025*
+
 ###### ARTÍCULO 78.
 
 Cuando un taller o industria, se establezca sin la autorización correspondiente en una zona declarada del Patrimonio Cultural o no cumpla con las condiciones que le hayan sido impuestas, el Ayuntamiento o la Secretaría de Cultura, sea el caso, podrán proceder a la clausura del mismo.
@@ -1211,6 +1223,8 @@ La Secretaría de Ordenamiento Territorial y Obras Públicas del Estado de Tabas
 ###### ARTÍCULO 98.
 
 La SOTOP recibirá por escrito o vía electrónica, las propuestas de ciudadanos o representantes de los sectores social y privado para la nomenclatura de los bienes del estado, mismas que deberán motivarse de acuerdo al tipo, ubicación, representatividad y uso del bien.
+
+*Reformado P.O. 8671 de fecha 11-Oct-2025*
 
 ###### ARTÍCULO 99.
 

@@ -313,5 +313,3 @@ GONZALO GÓMEZ FLORES
 El Secretario de Administración y Finanzas
 
 CARLOS GERARDO ORTEGA CARRICARTE
-
-\---------------------------------------------------

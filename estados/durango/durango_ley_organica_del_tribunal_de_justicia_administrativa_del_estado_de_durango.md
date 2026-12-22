@@ -972,8 +972,6 @@ DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. LUIS ENRIQUE BENITEZ OJEDA, Secre
 
 DECRETO 184, LXVII LEGISLATURA, PERIODICO OFICIAL No. 90 DE FECHA 9 DE NOVIEMBRE DE 2017.
 
-\-------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 161, LXIX LEGISLATURA, PERIODICO OFICIAL No. 72 DE FECHA 8 DE SEPTIEMBRE DE 2022.
 
 ARTÍCULO ÚNICO. - Se reforma el artículo 57 de la Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Durango.
@@ -987,8 +985,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (18) dieciocho días del mes de agosto del año (2022) dos mil veintidós.
 
 DIP. ALEJANDRO MOJICA NARVAEZ PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. ALEJANDRA DEL VALLE RAMÍREZ SECRETARIA.
-
-\--------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 432, LXIX LEGISLATURA, PERIODICO OFICIAL No. 88 DE FECHA 2 DE noviembre DE 2023.
 

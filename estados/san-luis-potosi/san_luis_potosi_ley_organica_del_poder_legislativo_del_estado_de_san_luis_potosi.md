@@ -4,7 +4,7 @@ slug: san_luis_potosi_ley_organica_del_poder_legislativo_del_estado_de_san_luis_
 kind: ley
 jurisdiction: San Luis Potosí
 last_reform: '2026-12-08'
-articles: 146
+articles: 147
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/12/Ley%20Organica%20del%20Poder%20Legislativo%20%28al%20%2008%20de%20diciembre%20de%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
@@ -1085,7 +1085,7 @@ Si en razón de su competencia es necesario turnar un mismo asunto a dos o más 
 
 *REFORMADO P.O. 08 DICIEMBRE 2026*
 
-En caso de que el asunto no haya sido resuelto en la forma prevista en el párrafo que antecede dentro del plazo de seis meses, cualquiera de las comisiones podrá́ elaborar el dictamen respectivo y presentarlo ante el Pleno; en este caso, la persona que presida la Directiva lo hará́ del conocimiento del resto de las comisiones, quienes al no manifestarse en el término de diez días hábiles contados a partir de su conocimiento, se entenderá́ que están conformes con el sentido del dictamen que se haya presentado. De no ser coincidentes con el sentido del dictamen, podrán presentar uno diverso, en tal caso, estos se someterán a la consideración del Pleno en el orden en que hayan sido enviados.
+En caso de que el asunto no haya sido resuelto en la forma prevista en el párrafo que antecede dentro del plazo de seis meses, cualquiera de las comisiones podrá elaborar el dictamen respectivo y presentarlo ante el Pleno; en este caso, la persona que presida la Directiva lo hará del conocimiento del resto de las comisiones, quienes al no manifestarse en el término de diez días hábiles contados a partir de su conocimiento, se entenderá que están conformes con el sentido del dictamen que se haya presentado. De no ser coincidentes con el sentido del dictamen, podrán presentar uno diverso, en tal caso, estos se someterán a la consideración del Pleno en el orden en que hayan sido enviados.
 
 ###### ARTÍCULO 90.
 
@@ -1097,7 +1097,9 @@ Es competencia de las comisiones permanentes conocer, atender, dictaminar u opin
 
 *REFORMADO EN EL P.O DEL EDO. EL 07 DE FEBRERO DE 2025*
 
-ARTÍCULO 92. En caso de que las iniciativas no hayan sido dictaminadas en el término de seis meses, con excepción de aquellas que requiera para su dictamen consulta pública, la Directiva por sí o a solicitud de una o un legislador o del promovente de la iniciativa, emitirá́ excitativa a quien presida las comisiones de dictamen, solicitando que se proceda a su inmediata resolución. Las excitativas serán publicadas en la página del Congreso del Estado.
+###### ARTÍCULO 92.
+
+En caso de que las iniciativas no hayan sido dictaminadas en el término de seis meses, con excepción de aquellas que requiera para su dictamen consulta pública, la Directiva por sí o a solicitud de una o un legislador o del promovente de la iniciativa, emitirá excitativa a quien presida las comisiones de dictamen, solicitando que se proceda a su inmediata resolución. Las excitativas serán publicadas en la página del Congreso del Estado.
 
 ###### ARTÍCULO 93.
 
@@ -1969,7 +1971,7 @@ TERCERO. La persona titular de la Coordinación de Asesoría y Secretariado Téc
 
 CUARTO. El personal de base y sindicalizado adscrito a las coordinaciones cuya denominación se modifica, continuarán adscritos a las correspondientes coordinaciones cuyos nombres se reforman con el presente Decreto.
 
-QUINTO. Los trabajadores de base nivel 13 que ostentaban previamente el cargo de “Asesor” y/o “Asesor de Comisiones” adscritos a la “Coordinación de Asesoría y Secretariado Técnico de Comisiones” del Congreso del Estado, a la entrada en vigor de la nueva Ley contenida en el presente Decreto pasarán a ocupar el cargo de “Secretario de Estudio Legislativo”, conservando de manera íntegra todos sus derechos laborales previamente adquiridos.
+QUINTO. Los trabajadores de base nivel 13 que ostentaban previamente el cargo de “Asesor” y/o “Asesor de Comisiones” adscritos a la “Coordinación de Asesoría y Secretariado Técnico de Comisiones” del Congreso del Estado, a la entrada en vigor de la nueva Ley contenida en el presente Decreto pasarán a ocupar el cargo de “Secretario de Estudio Legislativo”, conservando de manera íntegra todos sus derechos laborales previamente adquiridos.
 
 SEXTO. Las iniciativas que se encuentren pendientes de resolver a la entrada en vigor del presente Decreto, deberán atenderse en observancia con la legislación vigente al momento de su presentación.
 
@@ -1991,25 +1993,25 @@ JOSÉ RICARDO GALLARDO CARDONA El Gobernador Constitucional del Estado (Rúbrica
 
 J. GUADALUPE TORRES SÁNCHEZ El Secretario General de Gobierno (Rúbrica)
 
-TRANSITORIOS A LAS MODIFICACIONES OCURRIDAS AL PRESENTE ORDENAMIENTO
+**TRANSITORIOS A LAS MODIFICACIONES OCURRIDAS AL PRESENTE ORDENAMIENTO**
 
 P.O. DEL 14 NOVIEMBRE DE 2024
 
-Único. El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
+Único. El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
 
 P.O. DEL EDO. DEL 07 DE FEBRERO DE 2025
 
-Único. El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
+Único. El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
 
 P.O. DEL EDO. DEL 11 DE ABRIL DE 2025
 
-PRIMERO. Este Decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial del Estado "Plan de San Luis".
+PRIMERO. Este Decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial del Estado "Plan de San Luis".
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 P.O. DEL EDO. DEL 13 DE MAYO 2025
 
-ÚNICO. El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
+ÚNICO. El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
 
 P.O. DEL EDO. DEL 16 DE OCTUBRE DE 2025
 

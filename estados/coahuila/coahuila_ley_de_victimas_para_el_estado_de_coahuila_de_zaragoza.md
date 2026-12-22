@@ -4,7 +4,7 @@ slug: coahuila_ley_de_victimas_para_el_estado_de_coahuila_de_zaragoza
 kind: ley
 jurisdiction: Coahuila
 last_reform: '2024-11-12'
-articles: 167
+articles: 168
 source: https://congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa201.docx
 publisher: H. Congreso del Estado de Coahuila de Zaragoza
 captured: '2026-12-19'
@@ -112,7 +112,7 @@ Debida diligencia.- Las autoridades realizarán todas las actuaciones necesarias
 
 *REFORMADO, P.O. 27 DE NOVIEMBRE DE 2020*
 
-Enfoque diferencial y especializado.- Las autoridades que deban aplicar esta Ley ofrecerán, en el ámbito de sus respectivas competencias, atención, garantías y medidas de protección especiales, a los grupos expuestos a un mayor riesgo de violación de sus derechos, como lo son niñas y niños, jóvenes, mujeres, adultos mayores, personas con discapacidad, migrantes, miembros de pueblos indígenas o comunidades afromexicanas, personas defensoras de derechos humanos, periodistas, personas en situación de desplazamiento interno, entre otros. En todo momento se reconocerá́ el interés superior de la niñez.
+Enfoque diferencial y especializado.- Las autoridades que deban aplicar esta Ley ofrecerán, en el ámbito de sus respectivas competencias, atención, garantías y medidas de protección especiales, a los grupos expuestos a un mayor riesgo de violación de sus derechos, como lo son niñas y niños, jóvenes, mujeres, adultos mayores, personas con discapacidad, migrantes, miembros de pueblos indígenas o comunidades afromexicanas, personas defensoras de derechos humanos, periodistas, personas en situación de desplazamiento interno, entre otros. En todo momento se reconocerá el interés superior de la niñez.
 
 Este principio incluye la adopción de medidas que respondan a la atención de las circunstancias particularidades y grado de vulnerabilidad de la víctima, reconociendo igualmente que ciertos daños sufridos, por su gravedad, requieren de un tratamiento especializado para dar respuesta a su rehabilitación y reintegración a la sociedad.
 
@@ -1080,7 +1080,9 @@ De la Comisión Ejecutiva depende el Fondo, el área de Asesoría Jurídica Esta
 
 *REFORMADO, P.O.29 DE AGOSTO DE 2017*
 
-Artículo. 72. La Comisión Ejecutiva tendrá un titular de la Presidencia, quién será elegido y designado por el Congreso del Estado de entre una terna de candidatos propuestos por el titular del Ejecutivo Local.
+###### Artículo 72.
+
+La Comisión Ejecutiva tendrá un titular de la Presidencia, quién será elegido y designado por el Congreso del Estado de entre una terna de candidatos propuestos por el titular del Ejecutivo Local.
 
 Para la conformación de la terna señalada en el párrafo anterior, el Ejecutivo realizará una consulta entre las diferentes personas interesadas en ocupar el cargo, con la opinión de grupos representativos de derechos humanos y de la academia. El Ejecutivo integrará la terna para presentarla al Congreso del Estado. El titular de la Presidencia de la Comisión Ejecutiva será elegido con el voto de cuando menos las dos terceras partes de los presentes en la sesión.
 

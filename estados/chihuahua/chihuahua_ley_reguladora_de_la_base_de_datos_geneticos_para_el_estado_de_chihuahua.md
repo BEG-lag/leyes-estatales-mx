@@ -316,7 +316,7 @@ Publicado el 25 de septiembre de 2010 en el P.O.E. No. 77
 
 ARTÍCULO DECIMONOVENO.- Se reforman los artículos 1º, segundo párrafo; 2º, 3º, párrafo primero; 5º, fracción IV; 10, párrafo segundo; 16, primer y segundo párrafos; 17, párrafos primero y segundo; y 18, párrafos segundo y tercero, todos de la Ley Reguladora de la Base de Datos Genéticos para el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- La reforma prevista en el presente Decreto, entrará en vigor el día cinco de octubre de dos mil diez, previa su publicación en el Periódico Oficial del Estado.
 
@@ -392,8 +392,8 @@ CAPÍTULO V DE LAS RESPONSABILIDADES Y SANCIONES | 22 Y 23
 
 TRANSITORIOS | DEL PRIMERO AL CUARTO
 
-TRANSITORIOS DEL DECRETO No. 667-09 II P.O. | ÚNICO
+**TRANSITORIOS DEL DECRETO No. 667-09 II P.O. | ÚNICO**
 
-TRANSITORIOS DEL DECRETO No. 1142-2010 XII P.E. | DEL PRIMERO AL NOVENO
+**TRANSITORIOS DEL DECRETO No. 1142-2010 XII P.E. | DEL PRIMERO AL NOVENO**
 
-TRANSITORIOS DEL DECRETO No. 714-2014 I P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. 714-2014 I P.O. | DEL PRIMERO AL TERCERO**

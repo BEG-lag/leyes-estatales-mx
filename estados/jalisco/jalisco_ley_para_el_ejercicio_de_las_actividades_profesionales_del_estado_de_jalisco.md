@@ -1257,7 +1257,7 @@ ROBERTO LÓPEZ LARA
 
 (Rúbrica)
 
-TRANSITORIOS DEL DECRETO 29182/LXIII/23
+**TRANSITORIOS DEL DECRETO 29182/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

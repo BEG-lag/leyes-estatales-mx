@@ -14,6 +14,8 @@ audit_date: '2026-12-19'
 
 # Ley de Fomento de Procesos Productivos Eficientes para el Distrito Federal
 
+#### CAPÍTULO I · Disposiciones Generales
+
 ###### Artículo 1.
 
 Las disposiciones contenidas en la presente Ley son de orden público e interés social y tienen por objeto promover procesos productivos eficientes, incrementar la eficiencia del índice de utilización de recursos, reducir y evitar la generación de contaminantes, proteger y mejorar el medio ambiente, asegurar la salud de los seres humanos y promover el desarrollo sustentable de la economía y la sociedad.
@@ -128,7 +130,7 @@ Asimismo, deberán participar en las medidas de publicidad, educación o capacit
 
 La Secretaría del Medio Ambiente, deberá fomentar la supervisión del proceso de implementación de procesos productivos eficientes, de acuerdo con la necesidad de los mismos, en tanto, el Gobierno y las Delegaciones deberán publicar una lista con los nombres de empresas locales altamente contaminantes con base en las condiciones de descarga de contaminantes de tales empresas, cuando las descargas de contaminación excedan los estándares o cuando el volumen total de contaminantes exceda los límites regulatorios, además, deberá de darlo a conocer al público en base a la implementación empresarial de procesos de producción eficientes.
 
-C A P Í T U L O I I I D e l a I m p l e m e n t a c i ó n d e P r o c e s o s P r o d u c t i v o s E f i c i e n t e s
+#### CAPÍTULO III · De la Implementación de Procesos Productivos Eficientes
 
 ###### Artículo 20.
 
@@ -212,7 +214,7 @@ Las empresas voluntariamente deben enviar su solicitud de certificación a organ
 
 De acuerdo con lo establecido en el artículo 19 de esta Ley, las empresas que aparezcan en la lista de empresas generadoras de niveles de contaminación significativos, de acuerdo con las regulaciones promulgadas por la Secretaría del Medio Ambiente, debe publicar periódicamente el estado de sus descargas de sus contaminantes principales, y presentarlas para su supervisión.
 
-C A P Í T U L O I V D e l o s E s t í m u l o s
+#### CAPÍTULO IV · De los Estímulos
 
 ###### Artículo 35.
 
@@ -230,7 +232,7 @@ Con respecto a los productos elaborados de desperdicios y materiales proveniente
 
 Los gastos derivados de la revisión de una producción no contaminante y la capacitación deberán estar registrados como costos de operación de la empresa.
 
-C A P Í T U L O V D e l a R e s p o n s a b i l i d a d L e g a l
+#### CAPÍTULO V · De la Responsabilidad Legal
 
 ###### Artículo 39.
 
@@ -274,13 +276,13 @@ QUINTO.- Publíquese en la Gaceta Oficial del Distrito Federal y en el Diario Of
 
 Recinto de la Asamblea Legislativa del Distrito Federal, a los diecinueve días del mes de marzo del año dos mil nueve.- POR LA MESA DIRECTIVA.- DIP. CARLA ALEJANDRA SÁNCHEZARMAS GARCÍA, PRESIDENTA.- DIP. REBECA PARADA ORTEGA, SECRETARIA.- DIP. LAURA PIÑA OLMEDO, SECRETARIA.- FIRMAS En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida aplicación y observancia, expido el presente decreto promulgatorio en la residencia oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veintidós días del mes de abril del año dos mil nueve.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ÁNGEL ÁVILA PÉREZ.- FIRMA.- LA SECRETARIA DE DESARROLLO ECONÓMICO, LAURA VELÁZQUEZ ALZUA.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARTHA DELGADO PERALTA.- FIRMA.- EL SECRETARIO DE SALUD, ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, AXEL DIDRIKSSON TAKAYANAGUI.- FIRMA.- LA SECRETARIA DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, MARÍA ROSA MÁRQUEZ CABRERA.- FIRMA.- EL SECRETARIO DE FINANZAS, MARIO MARTÍN DELGADO CARRILLO.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JORGE ARGANIS DÍAZ LEAL.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 44 DE LA LEY DE FOMENTO DE PROCESOS PRODUCTIVOS EFICIENTES PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 22 DE DICIEMBRE DE 2010.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 44 DE LA LEY DE FOMENTO DE PROCESOS PRODUCTIVOS EFICIENTES PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 22 DE DICIEMBRE DE 2010.**
 
 PRIMERO.- Túrnese el presente Decreto al Jefe de Gobierno del Distrito Federal, para su promulgación y debido cumplimiento.
 
 SEGUNDO.- El presente Decreto entrará en vigor al día siguiente de su publicación.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 
@@ -290,7 +292,7 @@ TERCERO.- Las reformas contenidas en el presente decreto no se aplicarán de man
 
 CUARTO.- Las referencias que se hagan del salario mínimo en las normas locales vigentes, incluso en aquellas pendientes de publicar o de entrar en vigor, se entenderán hechas a la Unidad de Cuenta de la Ciudad de México, a partir de la entrada en vigor del presente Decreto.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN Y REFORMAN DIVERSAS DISPOSICIONES DE LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL; DE LA LEY DE MITIGACIÓN Y ADAPTACIÓN AL CAMBIO CLIMÁTICO Y DESARROLLO SUSTENTABLE PARA EL DISTRITO FEDERAL; DE LA LEY DE FOMENTO DE PROCESOS PRODUCTIVOS EFICIENTES PARA EL DISTRITO FEDERAL; DE LA LEY DE ADQUISICIONES PARA EL DISTRITO FEDERAL Y DE LA LEY DE GOBIERNO ELECTRÓNICO DEL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 15 DE SEPTIEMBRE DE 2016.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN Y REFORMAN DIVERSAS DISPOSICIONES DE LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL; DE LA LEY DE MITIGACIÓN Y ADAPTACIÓN AL CAMBIO CLIMÁTICO Y DESARROLLO SUSTENTABLE PARA EL DISTRITO FEDERAL; DE LA LEY DE FOMENTO DE PROCESOS PRODUCTIVOS EFICIENTES PARA EL DISTRITO FEDERAL; DE LA LEY DE ADQUISICIONES PARA EL DISTRITO FEDERAL Y DE LA LEY DE GOBIERNO ELECTRÓNICO DEL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 15 DE SEPTIEMBRE DE 2016.**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 

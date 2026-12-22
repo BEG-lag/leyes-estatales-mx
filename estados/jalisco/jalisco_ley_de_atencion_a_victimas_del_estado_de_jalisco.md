@@ -1626,7 +1626,7 @@ ARTURO ZAMORA JIMÉNEZ
 
 (RÚBRICA)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25334/LX/15
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25334/LX/15**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco” en los municipios a que se refieren las fracciones I y II del Decreto número 24864/LX/14.
 

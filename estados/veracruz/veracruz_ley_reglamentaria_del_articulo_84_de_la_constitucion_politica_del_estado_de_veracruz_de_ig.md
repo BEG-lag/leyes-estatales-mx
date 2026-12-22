@@ -202,7 +202,7 @@ Loth Melchisedec Segura Juárez Diputado secretario Rúbrica.
 
 Por lo tanto, en atención a lo dispuesto por el articulo 49 fracción II de la constitución política del Estado, y en cumplimiento el oficio SG/000084 de los diputados presidente y secretario de la Sexagésima Segunda Legislatura del Honorable Congreso del Estado, mando se publique y se le de cumplimiento. Residencia del Poder Ejecutivo Estatal, a los veintiún días del mes de diciembre del año dos mil diez.
 
-A t e n t a m e n t e Sufragio efectivo. No reelección Doctor Javier Duarte de Ochoa Gobernador del Estado Rúbrica
+Atentamente Sufragio efectivo. No reelección Doctor Javier Duarte de Ochoa Gobernador del Estado Rúbrica
 
 Folio 2132
 

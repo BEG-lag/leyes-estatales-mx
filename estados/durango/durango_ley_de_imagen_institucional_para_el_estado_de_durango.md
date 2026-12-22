@@ -226,8 +226,6 @@ DIP. CLAUDIA JULIETA DOMINGUEZ ESPINOZA, PRESIDENTE; DIP. MA. ELENA GONZÁLEZ RI
 
 DECRETO 101, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 45 DE FECHA 6 DE JUNIO DE 2019.
 
-\--------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 301, LXIX LEGISLATURA, PERIODICO OFICIAL No. 102 DE FECHA 22 DE DICIEMBRE DE 2022.
 
 ARTÍCULO ÚNICO. Se reforman los artículos 2, 4 fracciones II en sus incisos c) y d), V, VI y VII, 6, 9, 12, 15 y el artículo segundo transitorio y se adiciona los incisos e), f), g) y h) de la fracción II, así como la fracción VIII del artículo 4, el artículo 23 BIS y el artículo 25, de la Ley de Imagen Institucional para el Estado de Durango.

@@ -4,7 +4,7 @@ slug: tabasco_ley_organica_del_poder_ejecutivo_del_estado_de_tabasco
 kind: ley
 jurisdiction: Tabasco
 last_reform: '2026-10-22'
-articles: 47
+articles: 49
 source: https://congresotabasco.gob.mx/wp-content/uploads/2026/10/Ley-Organica-del-Poder-Ejecutivo-del-Estado-de-Tabasco-Nueva.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
@@ -288,7 +288,11 @@ Se deroga.
 
 *DEROGADO P.O. 8779 “J” 24-OCT-2026*
 
-*REFORMADO EN SU TOTALIDAD P.O. EXTRAORDINARIO NO. 259 16-DIC-2024 Artículo 20. Se deroga.*
+*REFORMADO EN SU TOTALIDAD P.O. EXTRAORDINARIO NO. 259 16-DIC-2024*
+
+###### Artículo 20.
+
+Se deroga.
 
 *REFORMADO P.O. EXTRAORDINARIO NO. 259 16-DIC-2024*
 
@@ -1110,7 +1114,7 @@ II. Formular, conducir y evaluar las políticas, planes y programas de la entida
 
 III. Participar en el desarrollo de obras, políticas y planes que promuevan el aprovechamiento sostenible y sustentable de los recursos, la protección al ambiente, elevar la productividad y mejorar los niveles de bienestar de la población rural;
 
-IV. Conducir y promover el desarrollo armónico, sustentable, sostenible y equilibrado de las regiones de la Entidad y del trópico húmedo, así́ como la adecuada integración de sus productores al desarrollo estatal y de la región;
+IV. Conducir y promover el desarrollo armónico, sustentable, sostenible y equilibrado de las regiones de la Entidad y del trópico húmedo, así como la adecuada integración de sus productores al desarrollo estatal y de la región;
 
 V. Contribuir al fortalecimiento de la seguridad y soberanía alimentarias;
 
@@ -1162,7 +1166,7 @@ XXVIII. Contribuir e impulsar el desarrollo de investigaciones y de transferenci
 
 XXIX. Regular, instrumentar, conducir y evaluar las políticas y programas de promoción y fomento económico de la pesca y acuacultura, con base en la legislación y normatividad estatal y federal aplicable;
 
-XXX. Intervenir, en coordinación con las autoridades competentes, en la regulación, fomento y conservación de la formación y organización de la flota pesquera, así́ como colaborar con las autoridades en la instrumentación de las medidas de protección social vinculadas con la materia;
+XXX. Intervenir, en coordinación con las autoridades competentes, en la regulación, fomento y conservación de la formación y organización de la flota pesquera, así como colaborar con las autoridades en la instrumentación de las medidas de protección social vinculadas con la materia;
 
 XXXI. Colaborar con las autoridades competentes, en la titulación de derechos ejidales y en la tramitación de asuntos agrarios para la atención y desarrollo de la población rural del Estado;
 
@@ -1292,7 +1296,11 @@ XXXVI. En coordinación con la Secretaría de Administración y Finanzas, defini
 
 XXXVII. Las demás que se prevean en otras disposiciones y las que le sean encomendadas por la persona titular del Poder Ejecutivo del Estado.
 
-*REFORMADO EN SU TOTALIDAD P.O. EXTRAORDINARIO NO. 259 16-DIC-2024 Artículo 30. A la Secretaría Anticorrupción y Buen Gobierno le corresponde el despacho de las siguientes atribuciones:*
+*REFORMADO EN SU TOTALIDAD P.O. EXTRAORDINARIO NO. 259 16-DIC-2024*
+
+###### Artículo 30.
+
+A la Secretaría Anticorrupción y Buen Gobierno le corresponde el despacho de las siguientes atribuciones:
 
 I. Elaborar y conducir la política pública en materia de integridad pública, evaluación de la gestión gubernamental, mejora continua, modernización, transparencia en la gestión pública, rendición de cuentas, fiscalización y anticorrupción de la Administración Pública Estatal;
 
@@ -1512,7 +1520,7 @@ VI. Elaborar información estadística local y proporcionarla a las autoridades 
 
 VII. Vigilar, en la esfera de su competencia, el cumplimiento de los instrumentos jurídicos celebrados por el Estado;
 
-VIII. Promover, interrelacionar, asistir técnicamente, organizar y supervisar a los servicios de salud, seguridad y asistencia social en la Entidad, a cargo de los sectores público, social y privado, conforme a la legislación aplicable; así́ como difundir técnicas, sistemas y procedimientos eficaces que permitan brindar mejores servicios a la población en esos rubros. Asimismo, proponer a la persona titular del Poder Ejecutivo, los mecanismos de coordinación interinstitucional que permitan incentivar el desarrollo de la salud pública;
+VIII. Promover, interrelacionar, asistir técnicamente, organizar y supervisar a los servicios de salud, seguridad y asistencia social en la Entidad, a cargo de los sectores público, social y privado, conforme a la legislación aplicable; así como difundir técnicas, sistemas y procedimientos eficaces que permitan brindar mejores servicios a la población en esos rubros. Asimismo, proponer a la persona titular del Poder Ejecutivo, los mecanismos de coordinación interinstitucional que permitan incentivar el desarrollo de la salud pública;
 
 IX. Participar en la instrumentación y evaluación de los programas, acciones y recursos que se emprendan en el Estado para elevar las condiciones de salud, salubridad, asistencia y seguridad social de su población, así como, coadyuvar con el Gobierno Federal en los términos señalados en la legislación aplicable;
 
@@ -1532,7 +1540,7 @@ XVI. Programar los recursos necesarios para el mantenimiento, desarrollo de infr
 
 XVII. Recabar, custodiar y conservar la documentación justificante y comprobatoria original de las erogaciones de los recursos en numerario que le sean transferidos, en términos de Ley General de Contabilidad Gubernamental y demás disposiciones aplicables, y proporcionar a la Secretaría de Salud, a Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar (IMSS-BIENESTAR) según corresponda, y a los órganos de fiscalización competentes, la información que les sea solicitada, incluyendo los montos y conceptos de gasto;
 
-XVIII. Proponer el desarrollo de la red de laboratorios sanitarios en la Entidad, así́ como la infraestructura científica y tecnológica que resulte indispensable para el adecuado desarrollo de las funciones sanitarias; así como procurar que estos servicios puedan colaborar con otros sectores de la Administración Pública Estatal, cuando precisen de la realización de estudios especializados para respaldar técnicamente sus resoluciones; al efecto, coordinarse con las dependencias de la Administración Pública competentes para promover y propiciar la mejora en los establecimientos dedicados al sacrificio y transformación de los productos agropecuarios, en apego a la política de inocuidad alimentaria;
+XVIII. Proponer el desarrollo de la red de laboratorios sanitarios en la Entidad, así como la infraestructura científica y tecnológica que resulte indispensable para el adecuado desarrollo de las funciones sanitarias; así como procurar que estos servicios puedan colaborar con otros sectores de la Administración Pública Estatal, cuando precisen de la realización de estudios especializados para respaldar técnicamente sus resoluciones; al efecto, coordinarse con las dependencias de la Administración Pública competentes para promover y propiciar la mejora en los establecimientos dedicados al sacrificio y transformación de los productos agropecuarios, en apego a la política de inocuidad alimentaria;
 
 XIX. Concertar, fomentar y ejecutar, con los sectores Público, Privado y Social, acciones tendientes a mejorar el estado nutricional de la población; así como realizar los estudios sobre la situación alimentaria de los habitantes del Estado y de los nutrientes que puedan complementar su alimentación, en atención a las nuevas condiciones nutricias, hábitos alimenticios, transición epidemiológica y evolución demográfica;
 
@@ -1634,7 +1642,7 @@ XVII. Realizar los estudios para la fundación de nuevos centros de población y
 
 XVIII. Diseñar y ejecutar el Programa de Obra Pública del Estado;
 
-XIX. Intervenir en los procedimientos de planeación, programación, presupuestación, adjudicación y contratación de obras públicas y servicios relacionados con las mismas, en coordinación con las Dependencias y Entidades que participen en dichos procedimientos;
+XIX. Intervenir en los procedimientos de planeación, programación, presupuestación, adjudicación y contratación de obras públicas y servicios relacionados con las mismas, en coordinación con las Dependencias y Entidades que participen en dichos procedimientos;
 
 XX. Establecer y expedir las bases y normas a las que deben sujetarse las adjudicaciones y concursos para la ejecución de obras públicas y servicios que realice la dependencia, vigilando y evaluando su contratación, ejecución y liquidación, conforme a las leyes aplicables;
 
@@ -1648,7 +1656,7 @@ XXIII. Conservar y mantener actualizados los sistemas de ordenamiento territoria
 
 XXIV. Vigilar el cumplimiento y aplicación de las normas técnicas aplicables al uso del suelo para obras públicas y apoyar a los municipios que lo requieran en el establecimiento y supervisión de la zonificación urbana de sus centros de población, observando lo dispuesto en el atlas de riesgos y demás disposiciones preventivas en la materia;
 
-XXV. Dictar las normas generales y ejecutar las obras de reparación, adaptación, restauración y demolición que le sean asignadas, de inmuebles propiedad del Gobierno del Estado, así́ como impulsar y promover los trabajos de conservación de las obras públicas y supervisar los proyectos correspondientes;
+XXV. Dictar las normas generales y ejecutar las obras de reparación, adaptación, restauración y demolición que le sean asignadas, de inmuebles propiedad del Gobierno del Estado, así como impulsar y promover los trabajos de conservación de las obras públicas y supervisar los proyectos correspondientes;
 
 XXVI. Convocar, en los términos de la ley en la materia, a la celebración de concursos para la ejecución de obras públicas en el Estado, de conformidad con los lineamientos que para tal efecto emita la Secretaría de Administración y Finanzas. Además, supervisar e integrar los estudios y proyectos ejecutivos para la construcción y mantenimiento de las obras públicas, así como los procesos de licitación de obras públicas y de estudios de infraestructura, en coordinación con las autoridades competentes;
 
@@ -1816,7 +1824,7 @@ XIX. Tramitar y substanciar debidamente los expedientes de expropiación, de ocu
 
 XX. Revisar y, en su caso, validar todos los contratos, convenios, acuerdos, decretos, iniciativas de ley, reglamentos y toda clase de documentos que requieran la firma de la persona titular del Poder Ejecutivo, así como todos aquellos que procedan del mismo;
 
-XXI. Tramitar, substanciar y dejar en estado de resolución los recursos administrativos que competan a la persona titular del Poder Ejecutivo, así́ como los del área de su competencia;
+XXI. Tramitar, substanciar y dejar en estado de resolución los recursos administrativos que competan a la persona titular del Poder Ejecutivo, así como los del área de su competencia;
 
 *REFORMADO P.O. 8666 SPTO “F” 24-SEP-2025*
 
@@ -1844,7 +1852,7 @@ XXVIII. Atender las consultas que formulen las Dependencias, Órganos, Entidades
 
 XXIX. Participar en la disolución, fusión, liquidación y extinción de las Dependencias, Órganos y Entidades, en razón de haber cumplido su cometido, o por la incorporación de sus funciones o atribuciones a otras instancias del Gobierno del Estado, en coordinación con las autoridades competentes;
 
-XXX. Realizar los estudios necesarios que permitan conducir los aspectos técnicos, financieros de los recursos y servicios comprendidos en el programa de transferencia de servicios públicos a los municipios, así́ como los aspectos legales correspondientes;
+XXX. Realizar los estudios necesarios que permitan conducir los aspectos técnicos, financieros de los recursos y servicios comprendidos en el programa de transferencia de servicios públicos a los municipios, así como los aspectos legales correspondientes;
 
 XXXI. Someter a consideración y aprobación de la persona titular del Poder Ejecutivo, el programa y el convenio de transferencia de los servicios públicos a los ayuntamientos, apegándose a la normatividad aplicable;
 

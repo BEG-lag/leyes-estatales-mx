@@ -4,7 +4,7 @@ slug: tlaxcala_ley_organica_del_poder_judicial_del_estado_de_tlaxcala
 kind: ley
 jurisdiction: Tlaxcala
 last_reform: '2026-12-02'
-articles: 343
+articles: 345
 source: https://congresodetlaxcala.gob.mx/archivo/leyes2020/doc/105_Ley_organica_de.docx
 publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
@@ -3547,7 +3547,9 @@ Las y los visitadores deberán informar con la debida oportunidad a las y los ti
 
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
-Artículo 105 Sexdecies. Cuando la evaluación de desempeño resulte insatisfactoria, o bien se impongan medidas correctivas o sancionadoras, la determinación del Órgano de Evaluación o de la Comisión del Tribunal de Disciplina Judicial podrá ser impugnada mediante el procedimiento que determine el Pleno del Tribunal de Disciplina Judicial para tal efecto mediante acuerdos generales.
+###### Artículo 105 Sexdecies.
+
+Cuando la evaluación de desempeño resulte insatisfactoria, o bien se impongan medidas correctivas o sancionadoras, la determinación del Órgano de Evaluación o de la Comisión del Tribunal de Disciplina Judicial podrá ser impugnada mediante el procedimiento que determine el Pleno del Tribunal de Disciplina Judicial para tal efecto mediante acuerdos generales.
 
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 
@@ -4271,7 +4273,11 @@ XVI. Haber sido Juez, Jueza, Magistrada o Magistrado en el mismo asunto, en otra
 
 XVII. Haber sido persona agente del Ministerio Público, perita, perito, testigo, apoderada, apoderado, patrona, patrono, defensora o defensor en el asunto de que se trata, o haber gestionado o recomendado anteriormente el asunto en favor o en contra de alguna de las personas interesadas, y
 
-XVIII. Cualquier otra análoga a las anteriores. Artículo 136. Para los efectos del artículo anterior, en los asuntos del orden penal se considerarán como interesadas a la persona imputada, la víctima, ofendida u ofendido.
+XVIII. Cualquier otra análoga a las anteriores.
+
+###### Artículo 136.
+
+Para los efectos del artículo anterior, en los asuntos del orden penal se considerarán como interesadas a la persona imputada, la víctima, ofendida u ofendido.
 
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2025*
 

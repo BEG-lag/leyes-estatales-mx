@@ -3454,7 +3454,7 @@ El Secretario General de Gobierno,
 
 Lic. Alejandro Borrego Acuña.
 
-ARTICULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE CÓDIGO.
+**ARTICULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE CÓDIGO.**
 
 PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (19 DE JULIO DE 1967). PUBLICACIÓN ORIGINAL.
 
@@ -3662,7 +3662,7 @@ I. A las cero horas del día cinco de enero de dos mil quince, para los Distrito
 
 II. A las cero horas del día cuatro de enero de dos mil dieciséis, para los Distritos Judiciales de Pinos, Loreto, Sombrerete y Fresnillo.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo primero.- Publíquese la presente Declaratoria en el Periódico Oficial, Órgano del Gobierno del Estado, sesenta días naturales anteriores a la entrada en vigor en esta entidad federativa, del Código Nacional de Procedimientos Penales.
 

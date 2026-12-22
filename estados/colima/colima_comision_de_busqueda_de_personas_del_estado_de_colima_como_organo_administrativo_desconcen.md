@@ -375,7 +375,7 @@ Por lo tanto mando se imprima, publique, circule y observe.
 
 Dado en Palacio de Gobierno, el día 11 once del mes de Marzo del año 2019 dos mil diecinueve.
 
-A t e n t a m e n t e "SUFRAGIO EFECTIVO. NO REELECCIÓN"
+Atentamente "SUFRAGIO EFECTIVO. NO REELECCIÓN"
 
 EL GOBERNADOR CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE COLIMA JOSÉ IGNACIO PERALTA SÁNCHEZ Rúbrica.
 

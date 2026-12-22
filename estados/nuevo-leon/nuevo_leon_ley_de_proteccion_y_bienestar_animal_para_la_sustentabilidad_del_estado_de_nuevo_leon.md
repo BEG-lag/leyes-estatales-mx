@@ -2298,7 +2298,7 @@ Cuarto.- Las Autoridades Municipales promoverán, en un plazo no mayor a nueve m
 
 Quinto.- La Secretaría promoverá, en un plazo no mayor a 180 días contados a partir de la entrada en vigor del presente Decreto, la emisión de un Reglamento que permita la exacta observancia del presente Decreto.”
 
-**T R A N S I T O R I O**
+**TRANSITORIO**
 
 Único.- el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2386,7 +2386,7 @@ P.O. 30 DE DICIEMBRE DE 2020. DEC. 421. ART. SEXTO TRANSITORIO.
 
 P.O. 01 DE FEBRERO DE 2021. DEC. 437. ARTS. 11, 83 y 85
 
-PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Nuevo León.
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Nuevo León.
 
 SEGUNDO.- En un plazo no mayor a 90- noventa días hábiles, contados a partir de la entrada en vigor del presente Decreto, la Secretaría de Desarrollo Sustentable del Estado de Nuevo León procederá a realizar los ajustes o adecuaciones necesarias para la expedición de la constancia de no existencia de sanción por ejercer algún tipo de maltrato o crueldad animal.
 

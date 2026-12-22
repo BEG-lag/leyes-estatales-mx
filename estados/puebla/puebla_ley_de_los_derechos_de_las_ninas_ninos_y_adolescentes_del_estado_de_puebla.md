@@ -1442,7 +1442,7 @@ ARTÍCULO 96 Bis 1 El Estado garantizará a las niñas, niños y adolescentes su
 
 ARTÍCULO 96 Bis 2 Niñas, niños y adolescentes tienen derecho al acceso y uso seguro del internet como medio efectivo para ejercer los derechos a la información, comunicación, educación, salud, esparcimiento, no discriminación, entre otros, de conformidad con el principio de interdependencia, en términos de las disposiciones aplicables y sin el riesgo de ser víctima de violencia digital.
 
-ARTÍCULO 96 Bis 3 El Estado garantizará el acceso y uso seguro del internet promoviendo políticas de prevención, protección, atención y sanción del ciberacoso, ciberasedio y de todas las formas de violencia que causen daño a su intimidad, privacidad, seguridad y/o dignidad realizada mediante el uso de tecnologías de la información y la comunicación, sin afectar los derechos previstos en esta Ley.
+ARTÍCULO 96 Bis 3 El Estado garantizará el acceso y uso seguro del internet promoviendo políticas de prevención, protección, atención y sanción del ciberacoso, ciberasedio y de todas las formas de violencia que causen daño a su intimidad, privacidad, seguridad y/o dignidad realizada mediante el uso de tecnologías de la información y la comunicación, sin afectar los derechos previstos en esta Ley.
 
 Asimismo, las autoridades estatales y municipales, dentro de su ámbito de competencia, fomentarán el conocimiento de los riesgos que representa la tecnología, así como su uso responsable, para una adecuada convivencia en plataformas virtuales y/o con contenido informático.
 
@@ -2358,7 +2358,9 @@ de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil del Estad
 
 Para los efectos de este Título, a falta de disposición expresa y en lo que no contravenga a esta Ley, se aplicarán en lo conducente, los ordenamientos legales aplicables.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE LOS DERECHOS DE LAS NIÑAS, NIÑOS Y ADOLESCENTES DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el miércoles 3 de junio de 2015, Número 3, Segunda Sección, Tomo CDLXXXII).
+## TRANSITORIOS
+
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE LOS DERECHOS DE LAS NIÑAS, NIÑOS Y ADOLESCENTES DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el miércoles 3 de junio de 2015, Número 3, Segunda Sección, Tomo CDLXXXII).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor a partir del ejercicio fiscal siguiente.
 
@@ -2392,7 +2394,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los dieciséis días del mes de noviembre de dos mil dieciséis. El Gobernador Constitucional del Estado. C. RAFAEL MORENO VALLE ROSAS. Rúbrica. El Secretario General de Gobierno. C. DIÓDORO HUMBERTO CARRASCO ALTAMIRANO. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma los artículos 98 fracción IX, 104 párrafo tercero y 142 fracción II, y adiciona un segundo párrafo al artículo 61, todos de la Ley de Derechos de las Niñas, Niños y Adolescentes del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 30 de diciembre de 2016, Número 22, Novena Sección, Tomo D.) PRIMERO. El presente Decreto, entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma los artículos 98 fracción IX, 104 párrafo tercero y 142 fracción II, y adiciona un segundo párrafo al artículo 61, todos de la Ley de Derechos de las Niñas, Niños y Adolescentes del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 30 de diciembre de 2016, Número 22, Novena Sección, Tomo D.) PRIMERO. El presente Decreto, entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
@@ -2648,7 +2650,7 @@ EL GOBERNADOR SUBSTITUTO hará publicar y cumplir la presente disposición. Dada
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los siete días del mes de julio de dos mil veintitrés. El Gobernador Substituto del Estado Libre y Soberano de Puebla. LICENCIADO SERGIO SALOMÓN CÉSPEDES PEREGRINA. Rúbrica. El Secretario de Gobernación. CIUDADANO JAVIER AQUINO LIMÓN. Rúbrica. El Secretario de Salud. CIUDADANO JOSÉ ANTONIO MARTÍNEZ GARCÍA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona al Título Segundo el Capítulo XXI denominado “Derecho de Acceso a las Tecnologías de la Información y Comunicación” y los artículos 96 Bis, 96 Bis 1 y 96 Bis 2 de la Ley de los Derechos de las Niñas, Niños y Adolescentes del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 29 de noviembre de 2023, Número 18, Quinta Sección, Tomo DLXXXIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona al Título Segundo el Capítulo XXI denominado “Derecho de Acceso a las Tecnologías de la Información y Comunicación” y los artículos 96 Bis, 96 Bis 1 y 96 Bis 2 de la Ley de los Derechos de las Niñas, Niños y Adolescentes del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 29 de noviembre de 2023, Número 18, Quinta Sección, Tomo DLXXXIII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2670,7 +2672,7 @@ EL GOBERNADOR SUBSTITUTO hará publicar y cumplir la presente disposición. Dada
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintiún días del mes de noviembre de dos mil veintitrés. El Gobernador Substituto del Estado Libre y Soberano de Puebla. LICENCIADO SERGIO SALOMÓN CÉSPEDES PEREGRINA. Rúbrica. El Secretario de Gobernación. CIUDADANO JAVIER AQUINO LIMÓN. Rúbrica. La Secretaria de Salud. CIUDADANA ARACELI SORIA CÓRDOBA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona el artículo 60 Bis a la Ley de los Derechos de las Niñas, Niños y Adolescentes del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 27 de febrero de 2024, Número 18, Tercera Sección, Tomo DLXXXVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona el artículo 60 Bis a la Ley de los Derechos de las Niñas, Niños y Adolescentes del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 27 de febrero de 2024, Número 18, Tercera Sección, Tomo DLXXXVI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2732,13 +2734,13 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los dos días del mes de octubre de dos mil veinticinco. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. CIUDADANO ALEJANDRO ARMENTA MIER. Rúbrica. El Secretario de Gobernación. CIUDADANO JOSÉ SAMUEL AGUILAR PALA. Rúbrica. El Secretario de Salud. CIUDADANO CARLOS ALBERTO OLIVIER PACHECO. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que se reforma el segundo párrafo del artículo 64, y se adicionan un tercer y cuarto párrafos al artículo 64 de la Ley de los Derechos de las Niñas, Niños y Adolescentes del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 26 de junio de 2026, Número 20, Undécima Sección, Tomo DCXIV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que se reforma el segundo párrafo del artículo 64, y se adicionan un tercer y cuarto párrafos al artículo 64 de la Ley de los Derechos de las Niñas, Niños y Adolescentes del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 26 de junio de 2026, Número 20, Undécima Sección, Tomo DCXIV).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor el día siguiente de su publicación. SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los quince días del mes de mayo de dos mil veintiséis. Diputado Presidente. MARCOS CASTRO MARTÍNEZ. Rúbrica. Diputada Vicepresidenta. ELISA LIMON BALDERRABANO. Rúbrica. Diputada Vicepresidenta. KATHYA SÁNCHEZ RODRÍGUEZ. Rúbrica. Diputada Secretaria. XEL ARIANNA HERNÁNDEZ GARCÍA. Rúbrica. Diputado Secretario. ROBERTO ZATARÁIN LEAL. Rúbrica. Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los quince días del mes de mayo de dos mil veintiséis. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. CIUDADANO ALEJANDRO ARMENTA MIER. Rúbrica. El Secretario de Gobernación. CIUDADANO JOSÉ SAMUEL AGUILAR PALA. Rúbrica. El Secretario de Seguridad Pública. CIUDADANO FRANCISCO SÁNCHEZ GONZALEZ. Rúbrica. La Secretaria de las Mujeres. CIUDADANA YADIRA LIRA NAVARRO. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que se reforma el tercer párrafo del artículo 11 Bis, el primer párrafo del 55, el acápite del 68, el 69 y la fracción VII del 122; y se adiciona un tercer párrafo al 55; todos de la Ley de los Derechos de las Niñas, Niños y Adolescentes del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 02 de julio de 2026, Número 2, Tercera Sección, Tomo DCXV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que se reforma el tercer párrafo del artículo 11 Bis, el primer párrafo del 55, el acápite del 68, el 69 y la fracción VII del 122; y se adiciona un tercer párrafo al 55; todos de la Ley de los Derechos de las Niñas, Niños y Adolescentes del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 02 de julio de 2026, Número 2, Tercera Sección, Tomo DCXV).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor el día siguiente de su publicación.
 

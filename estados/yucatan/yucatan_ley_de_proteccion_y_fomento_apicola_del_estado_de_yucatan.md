@@ -902,7 +902,7 @@ EL SECRETARIO GENERAL DE GOBIERNO
 
 ABOG. PEDRO FRANCISCO RIVAS GUTIÉRREZ.
 
-D E C R E T O 7 1 7
+DECRETO 7 1 7
 
 Publicado en el Diario Oficial el 5 de diciembre de 2006
 
@@ -1166,7 +1166,7 @@ Artículo cuadragésimo tercero. Se reforma el inciso d) y se adiciona el inciso
 
 Artículo cuadragésimo cuarto. Se deroga el inciso c) de la fracción IV del artículo 25 de la Ley de Salud Mental del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s:**
+**Transitorio s:**
 
 Artículo primero. Entrada en vigor
 
@@ -1204,7 +1204,7 @@ Por el que se modifica la Ley de Protección y Fomento Apícola del Estado de Yu
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 2 y 4; se reforman las fracciones I, III, IV, V ,VI, X, XI, XII, XIII, XV y XVI, se deroga la fracción XIV, y se adicionan las fracciones XVII, XVIII, XIX y XX del artículo 6; se reforman las fracciones I, II, III, V, VI, XI, XIII, XVI, XVII, XVIII, XXVI y XXVII, y se adicionan las fracciones XXVIII, XXIX, XXX, XXXI, XXXII, XXXIII, XXXIV, XXXV y XXXIV del artículo 7; se reforma la denominación del Capítulo IV para quedar como “Del Comité Sistema Producto Apícola del Estado de Yucatán”; se reforma el artículo 9; se adiciona el artículo 9 Bis; se reforman el primer párrafo, se reforma las fracciones I y IV, se adicionan las fracción V y el último párrafo del artículo 10; se reforman las fracciones III, V y VII del artículo 12; se reforman las fracciones II, IV, X y XIII, y se adicionan las fracciones XIV, XV, XVI y XVII del artículo 13; se reforma el primer párrafo y el inciso b de la fracción I del artículo 14; se reforma el artículo 16; se reforma el artículo 26; se reforma el artículo 33; se adiciona al artículo 33 Bis; se reforma el artículo 41; se adiciona el Capítulo XIII Bis denominado “Del Retiro de Enjambres” conteniendo los artículos del 62 Bis al 62 Quater; y se reforma el artículo 63, todos de la Ley de Protección y Fomento Apícola del Estado de Yucatán, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo Primero.- Entrada en vigor.
 

@@ -736,7 +736,7 @@ El Secretario General de Gobierno
 
 C. Gerardo O. Vargas Landeros
 
-ARTICULOS TRANSITORIOS DE LAS REFORMAS:
+**ARTICULOS TRANSITORIOS DE LAS REFORMAS:**
 
 (Decreto 563, publicado en el Periódico Oficial “El Estado de Sinaloa”, No. 097, de fecha 11 de agosto de 2023).
 

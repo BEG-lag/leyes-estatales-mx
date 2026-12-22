@@ -472,7 +472,7 @@ III. Número de colmenas y apiarios, y
 
 IV. Los demás que se consideren necesarios.
 
-###### ARTCULO 28.
+###### ARTÍCULO 28.
 
 Todo apicultor tiene la obligación al registro de las colmenas conforme lo dispuesto por esta Ley.
 

@@ -156,7 +156,7 @@ XXXV.- La aplicación de políticas públicas, programas u otras acciones de gob
 
 XXXVI.- Efectuar actos de maltrato y acoso escolar;
 
-XXXVII.- Negar o limitar el otorgamiento de intérpretes en Lengua de Señas Mexicana (LSM) a personas con sordera o con alguna incapacidad auditiva, que impida su derecho a educación;
+XXXVII.- Negar o limitar el otorgamiento de intérpretes en Lengua de Señas Mexicana (LSM) a personas con sordera o con alguna incapacidad auditiva, que impida su derecho a educación;
 
 XXXVIII.- Prohibir, limitar o restringir el acto de amamantar en espacios públicos; o
 
@@ -378,19 +378,19 @@ Artículo Primero.- La presente Ley entrará en vigor al día siguiente de su pu
 
 Artículo Segundo.- El Consejo deberá de instalarse a más tardar dentro de los 120 días siguientes a partir de la entrada en vigor de la presente Ley.
 
-TRANSITORIOS DEL DECRETO 14
+**TRANSITORIOS DEL DECRETO 14**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 193
+**TRANSITORIO DEL DECRETO 193**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 97
+**TRANSITORIO DEL DECRETO 97**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 96
+**TRANSITORIO DEL DECRETO 96**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -406,7 +406,7 @@ DECRETO No. 97; B. O. 5, Sección I; de fecha 16 de enero de 2023, que reforman 
 
 DECRETO No. 96; B. O. 19, Sección III; de fecha 06 de marzo de 2023, que reforman los artículos 18, fracciones XIV y XV, 31 y 33 y se adiciona una fracción XVI al artículo 18.
 
-I N D I C E
+INDICE
 
 LEY PARA PREVENIR COMBATIR Y ELIMINAR ACTOS DE DISCRIMINACIÓN EN EL ESTADO DE SONORA ………………………....………………………………………………………………………….…………6
 

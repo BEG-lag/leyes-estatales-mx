@@ -1542,7 +1542,7 @@ Dada en el salón de sesiones de la LXI Legislatura del Honorable Congreso del E
 
 Por o tanto en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/001258 de los diputados presidente y secretario de la Sexagésima Primera Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los treinta días del mes de julio del año dos mil diez.
 
-A t e n t a m e n t e
+Atentamente
 
 Sufragio efectivo. No reelección Licenciado Fidel Herrera Beltrán Gobernador del Estado Rúbrica.
 

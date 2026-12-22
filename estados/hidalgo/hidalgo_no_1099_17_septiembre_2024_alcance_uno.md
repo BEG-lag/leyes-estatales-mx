@@ -4,7 +4,7 @@ slug: hidalgo_no_1099_17_septiembre_2024_alcance_uno
 kind: ley
 jurisdiction: Hidalgo
 last_reform: '2024-09-17'
-articles: 87
+articles: 88
 source: https://www.congreso-hidalgo.gob.mx/biblioteca_legislativa/leyes_cintillo/Ley%20de%20Vivienda%20del%20Estado%20de%20Hidalgo.doc
 publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
@@ -981,7 +981,9 @@ En concordancia con el artículo 10 fracción XI de esta Ley y las disposiciones
 
 *Artículo reformado, .P.O. Alcance tres del 15 de junio de 2023.*
 
-Arículo 46.- El Estado en coordinación con los Municipios, realizará la delimitación anual de las zonas para fines habitacionales, especialmente las referidas a las regiones consideradas como parte de la zona Metropolitana del Valle de México.
+###### Artículo 46.
+
+El Estado en coordinación con los Municipios, realizará la delimitación anual de las zonas para fines habitacionales, especialmente las referidas a las regiones consideradas como parte de la zona Metropolitana del Valle de México.
 
 Al efecto se estimará por cada región una superficie suficiente para la atención de la demanda de vivienda prevista para los siguientes 10 años.
 

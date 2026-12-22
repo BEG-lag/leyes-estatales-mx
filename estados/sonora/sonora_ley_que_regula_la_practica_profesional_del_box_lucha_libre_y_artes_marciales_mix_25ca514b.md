@@ -529,7 +529,7 @@ ARTÍCULO CUARTO.- El reglamento de la presente Ley se deberá expedir dentro de
 
 ARTÍCULO QUINTO.- La Comisión deberá integrarse dentro de los sesenta días siguientes a la entrada en vigor de esta Ley.
 
-TRANSITORIO DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -539,7 +539,7 @@ LEY No. 89, B. O. No. 44, sección III, de fecha 28 de noviembre de 2013.
 
 DECRETO No. 148; B. O. No. 10, sección III, de fecha 03 de agosto de 2017, que reforman el inciso c) del artículo 54.
 
-I N D I C E
+INDICE
 
 LEY QUE REGULA LA PRÁCTICA PROFESIONAL DEL BOX, LUCHA LIBRE Y ARTES
 

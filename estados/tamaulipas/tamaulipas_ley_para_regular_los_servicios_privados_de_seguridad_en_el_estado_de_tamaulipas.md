@@ -4,7 +4,7 @@ slug: tamaulipas_ley_para_regular_los_servicios_privados_de_seguridad_en_el_esta
 kind: ley
 jurisdiction: Tamaulipas
 last_reform: '2024-09-12'
-articles: 93
+articles: 94
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20para%20regular%20los%20Servicios%20Privados%20de%20Seguridad%20120924.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
@@ -591,7 +591,7 @@ Los prestadores y el personal de servicios privados de seguridad, deberán obser
 
 Los prestadores y su personal están obligados a poner a disposición de la autoridad competente, sin demora alguna, a quien detengan en flagrancia.
 
-ARTUCULO 42.
+###### ARTÍCULO 42.
 
 Los prestadores y el personal de servicios privados de seguridad, solicitarán la intervención de la autoridad cuando tengan conocimiento de hechos que constituyan la comisión de un delito, o cuando cuenten con pruebas que acrediten la probable responsabilidad penal de un individuo.
 

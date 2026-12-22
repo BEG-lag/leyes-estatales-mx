@@ -1074,13 +1074,13 @@ e. Solicitar información sobre los ingresos ordinarios, extraordinarios y todos
 
 *Artículo reformado mediante decreto número 2078, aprobado por la LXV Legislatura del Estado el 26 de marzo del 2024 y publicado en el Periódico Oficial número 16 Trigésima cuarta Sección, de fecha 20 de abril del 2024*
 
-*Artículo reformado mediante decreto número 2502, aprobado por la LXV Legislatura del Estado el 30 octubre del*
+*Artículo reformado mediante decreto número 2502, aprobado por la LXV Legislatura del Estado el 30 octubre del 2024*
 
 *Artículo reformado mediante decreto número 3, aprobado por la LXVI Legislatura del Estado el 19 de noviembre del 2024, publicado en el Periódico Oficial Extra de fecha 22 de noviembre del 2024*
 
-*Artículo reformado mediante decreto número 736, aprobado por la LXVI Legislatura del estado el 5 de agosto del*
+*Artículo reformado mediante decreto número 736, aprobado por la LXVI Legislatura del estado el 5 de agosto del 2025*
 
-*Artículo reformado mediante decreto número 1539, aprobado por la LXVI Legislatura del estado el 7 de abril del*
+*Artículo reformado mediante decreto número 1539, aprobado por la LXVI Legislatura del estado el 7 de abril del 2026*
 
 *Artículo reformado mediante decreto número 1206, aprobado por la LXVI Legislatura del Estado el 27 de enero del 2026 y publicado en el Periódico Oficial número 11 novena sección, de fecha 14 de marzo del 2026*
 
@@ -2582,13 +2582,13 @@ Las sesiones del Congreso serán transmitidas en vivo o diferidas, en la medida 
 
 DEROGADO.
 
-*Artículo derogado mediante decreto número 1539, aprobado por la LXVI Legislatura del estado el 7 de abril del*
+*Artículo derogado mediante decreto número 1539, aprobado por la LXVI Legislatura del estado el 7 de abril del 2026*
 
 ###### ARTÍCULO 205.
 
 Las Comisiones Permanentes y Especiales, así como las áreas administrativas del H. Congreso del Estado, deberán remitir a la Unidad de Transparencia, la información pública validada y actualizada que les corresponda, para su debida publicación por la Unidad de Transparencia, de acuerdo con lo establecido en la Ley de Transparencia.
 
-*Artículo reformado mediante decreto número 1539, aprobado por la LXVI Legislatura del estado el 7 de abril del*
+*Artículo reformado mediante decreto número 1539, aprobado por la LXVI Legislatura del estado el 7 de abril del 2026*
 
 ###### ARTÍCULO 206.
 
@@ -2688,7 +2688,7 @@ XIV. Promover la realización de capacitaciones y certificaciones en la materia,
 
 XV. Las demás que le sean atribuidas por la legislación en la materia, la Presidencia de la JUCOPO o el Comité de Transparencia.
 
-*Artículo reformado mediante decreto número 1539, aprobado por la LXVI Legislatura del estado el 7 de abril del*
+*Artículo reformado mediante decreto número 1539, aprobado por la LXVI Legislatura del estado el 7 de abril del 2026*
 
 ##### SECCIÓN SEGUNDA · DEL COMITÉ DE TRANSPARENCIA
 
@@ -2738,7 +2738,7 @@ VI. Las demás que le encomiende el Comité de Transparencia.
 
 La clasificación de información como reservada o confidencial, se sujetará a lo previsto en la Ley General de Transparencia y Acceso a la Información Pública y la Ley de Transparencia, Acceso a la Información Pública con Sentido Social y Buen Gobierno del Estado de Oaxaca.
 
-*Artículo reformado mediante decreto número 1539, aprobado por la LXVI Legislatura del estado el 7 de abril del*
+*Artículo reformado mediante decreto número 1539, aprobado por la LXVI Legislatura del estado el 7 de abril del 2026*
 
 ###### ARTÍCULO 215.
 
@@ -2810,7 +2810,7 @@ IV. La respuesta en términos de la Ley de Transparencia, Acceso a la Informaci�
 
 V. Datos de contacto del titular de la Unidad de Transparencia.
 
-*Artículo reformado mediante decreto número 1539, aprobado por la LXVI Legislatura del estado el 7 de abril del*
+*Artículo reformado mediante decreto número 1539, aprobado por la LXVI Legislatura del estado el 7 de abril del 2026*
 
 ###### ARTÍCULO 227.
 
@@ -3396,7 +3396,7 @@ ARTÍCULO PRIMERO. Se REFORMA el artículo 65 de la Ley Orgánica del Poder Legi
 
 ARTÍCULO SEGUNDO. Se REFORMA el artículo 42 y la fracción I del artículo 100 del Reglamento Interior del Congreso del Estado Libre y Soberano de Oaxaca.
 
-**T R A N S I T O R I O S:**
+**TRANSITORIOS:**
 
 PRIMERO. El presente Decreto entrará en vigor el día de su aprobación, en términos de lo dispuesto por el artículo 7 de la Ley Orgánica del Poder Legislativo del Estado Libre y Soberano de Oaxaca.
 

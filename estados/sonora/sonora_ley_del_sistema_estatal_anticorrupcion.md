@@ -872,11 +872,11 @@ e. Un integrante que durará en su encargo cinco años.
 
 Los integrantes del Comité de Participación Ciudadana a que se refieren los incisos anteriores se rotarán la representación ante el Comité Coordinador en el mismo orden.
 
-TRANSITORIO DEL DECRETO 156
+**TRANSITORIO DEL DECRETO 156**
 
 ARTÍCULO ÚNICO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIOS DEL DECRETO 163
+**TRANSITORIOS DEL DECRETO 163**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -884,7 +884,7 @@ ARTÍCULO SEGUNDO.- Se derogan todas las disposiciones que se opongan al present
 
 ARTÍCULO TERCERO.- Los Ayuntamientos del estado, contarán con un plazo no mayor a 120 días naturales contados a partir de la entrada en vigor del presente decreto para expedir el Reglamento Municipal Anticorrupción.
 
-TRANSITORIOS DEL DECRETO 53
+**TRANSITORIOS DEL DECRETO 53**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -906,7 +906,7 @@ Decreto 163; B. O. Número 8, sección II, de fecha 28 de enero de 2021, que ref
 
 Decreto 53; B. O. Número 33, sección I, de fecha 24 de octubre de 2022, que REFORMAN los artículos 3º, fracciones XII y XV; 7º, fracción III; 9º, fracción IX; 11; 12, fracción IX; 13; 16; 17; 18; 21, fracciones XV, XVII y XVIII; 29; la denominación del Título Quinto y la numeración de su Capítulo Único; y los artículos del 56 al 61, recorriéndose el Título Sexto; se DEROGAN la fracción VI del artículo 12 y la fracción VII del artículo 31; y se ADICIONAN las fracciones XVI, XVII y XVIII al artículo 3º, un artículo 11 Bis, una fracción XIX al artículo 21, los artículos 62 al 70 y un Capítulo Segundo al Título Quinto.
 
-I N D I C E
+INDICE
 
 LEY DEL SISTEMA ESTATAL ANTICORRUPCIÓN 12
 

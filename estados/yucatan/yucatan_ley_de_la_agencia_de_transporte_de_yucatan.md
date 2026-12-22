@@ -4,7 +4,7 @@ slug: yucatan_ley_de_la_agencia_de_transporte_de_yucatan
 kind: ley
 jurisdiction: Yucatán
 last_reform: '2026-05-25'
-articles: 262
+articles: 263
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/7820ff_Ley%20de%20la%20Agencia%20de%20Transporte%20de%20Yucat%C3%A1n%20(%C3%BAltima%20reforma%2025-mayo-2026).doc
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
@@ -718,7 +718,9 @@ X. Las demás que les confiera el presente ordenamiento.
 
 *Artículo adicionado DO 25-05-2026*
 
-Artículo 8 Sexdecies. Creación
+###### Artículo 8 Sexdecies.
+
+Creación
 
 La Junta Directiva, a propuesta de la persona titular de la agencia, podrá determinar la creación, integración y funcionamiento de los comités, tanto de carácter permanente como transitorio, que considere necesarios para el cumplimiento del objeto de la agencia.
 
@@ -5152,7 +5154,7 @@ Artículo décimo. Se reforma la fracción XX del artículo 25 de la Ley Orgáni
 
 Artículo décimo primero. Se reforma el párrafo segundo del artículo 22 de la Ley de Bienestar Energético para el Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 
@@ -5232,7 +5234,7 @@ Artículo primero. Se deroga la fracción VI del artículo 110 de la Ley de la A
 
 Artículo segundo. Se deroga la fracción VI del artículo 141 de la Ley de Movilidad y Seguridad Vial del Estado de Yucatán, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Entrada en vigor
 
@@ -5270,7 +5272,7 @@ Que modifica la Ley de la Agencia de Transporte de Yucatán, en materia de forta
 
 Artículo único. Se reforma el párrafo primero y se adiciona el tercero al artículo 1; se adicionan las fracciones VI bis, VI ter, VI quater, se reforman las fracciones VIII, XIV y se deroga la XV del artículo 2; se adiciona el artículo 2 Bis; se reforma la fracción I, se adiciona la IV Bis, se reforma la V, se adiciona la V Bis, se reforman la VII, IX, XVI, XXVII, XXXVI, XLI, se adiciona la XLII bis, se reforma la XLIII, se adiciona la XLIII bis, se reforma la XLIV, XLV, y se adicionan de la XLVII a la LII, recorriéndose la XLVII vigente para quedar como LIII, del artículo 4; se reforma el párrafo segundo y se adiciona el tercero al artículo 5; se reforman las fracciones IV y VI del artículo 6; se reforma el párrafo primero y se adiciona el quinto al artículo 7; se reforma el artículo 8; se adiciona del artículo 8 Bis al artículo 8 Sexdecies; se reforman la fracción II, VI, VII, VIII, IX, se deroga la X, se reforma la XIV, XVII, XVIII, XXI, XXII, XXV, XXVI, se adicionan de la XXVII a la XXXIV, recorriéndose la XXVII vigente para quedar como XXXV, al artículo 10; se reforma el artículo 11; se adiciona el artículo 13 Bis; se reforman las fracciones IX, XII, XIV, XIX y XXI del artículo 14; se reforman las fracciones II, V, IX, se deroga la XII, XIII, XV, XVIII, se reforma la XXX, y se adicionan de la XXXI a la XXXIV del artículo 15; se reforman las fracciones I, II, IV, V, IX, se deroga la XVIII, se reforman de la XX a la XXIII y la XXXIV, del artículo 16; se reforma la fracción XI y se adiciona la XII al artículo 17; se reforma la fracción XX del artículo 18; se reforma la fracción XIX y se adiciona la XX al artículo 19; se reforman las fracciones VII, XXII y se adiciona la XXIII y XXIV del artículo 20; se reforma la fracción XVII del artículo 21; se reforma el párrafo primero, la fracción XV y se adiciona la XVI y XVII al artículo 22; se adiciona el párrafo tercero al artículo 31; se reforman las fracciones V y VII del artículo 32, el artículo 35; se reforman las fracciones IV y V, se adiciona la VI, recorriéndose la vigente para quedar como VII, y el párrafo segundo, recorriéndose los actuales de forma subsecuente al artículo 37; se reforma el artículo 38; se adiciona la fracción IV al artículo 40; se reforma el párrafo primero y se deroga el segundo del artículo 43; se adiciona el artículo 43 Bis y 43 Ter; se reforman los párrafos primero y segundo del artículo 44; se reforman los párrafos primero y cuarto, y se adiciona el quinto al artículo 45; se adicionan los párrafos tercero y cuarto al artículo 46; se reforman las fracciones III y IV, se adiciona la IX, recorriéndose la vigente para quedar como X del artículo 47; se reforman las fracciones II, VIII y XIV, y se adicionan de la XV a la XXI al artículo 48; se reforman los párrafos primero y segundo del artículo 49; se adicionan las fracciones IV y V, recorriéndose la IV vigente para quedar como VI del artículo 50; se reforma el párrafo primero y se adicionan los párrafos sexto y séptimo al artículo 52; se reforma el párrafo primero, se adiciona el párrafo tercero, recorriéndose el vigente para quedar como cuarto, reformando su contenido, al artículo 54; se reforma la fracción II del artículo 55; se adicionan las fracciones IX, X y XI, y se reforma el último párrafo del artículo 60; se reforma la fracción I del artículo 62, el artículo 76; se adiciona el párrafo tercero al artículo 80; se reforma el artículo 83; se adiciona el 83 Bis; se reforma el artículo 90; se reforma el párrafo primero, se adicionan los párrafos segundo y tercero, recorriéndose el segundo vigente para quedar como cuarto, reformando su contenido, y se reforma la fracción I del artículo 91; se reforma el artículo 92; se adiciona el 92 Bis; se reforma el párrafo segundo del artículo 94; se reforma el párrafo tercero y se adiciona el cuarto al artículo 114; se reforma el 115; se adiciona un tercer párrafo al artículo 121, y las fracciones VI y VII al artículo 122; se reforma el último párrafo del artículo 123; se reforma la fracción VII y se adiciona la VIII, recorriéndose la vigente para quedar como IX del artículo 124; se reforma la fracción V del artículo 125; se reforma la fracción VI y se adiciona la VII, VIII y IX del artículo 138; se reforma el último párrafo del artículo 139; se adicionan las fracciones VII y VIII, recorriéndose la VII vigente para quedar como IX del artículo 140; se reforma el artículo 141, y el párrafo segundo de la fracción II del artículo 142; se adiciona el 142 Bis; se reforma la fracción II y se adiciona la IV del artículo 143; se reforma la fracción I del artículo 144; se adiciona el párrafo segundo, recorriéndose los vigentes de manera subsecuente, y el último párrafo al artículo 145; se reforma el artículo 146; se reforma el párrafo primero y se adiciona la fracción III, recorriéndose la vigente para quedar como IV, del artículo 147; se adicionan las fracciones VII, VIII y el párrafo último al artículo 148; se reforma el párrafo primero y las fracciones V, VI, VII y IX del artículo 149, el artículo 150; se adiciona un último párrafo al artículo 151; se reforman los artículos 153 con su epígrafe, 154, las fracciones I, II, III y V del artículo 155, los artículos 157, 158, 159 con su epígrafe; se derogan los artículos del 160 al 163; se reforma el primer párrafo y se adiciona la fracción V al artículo 164; se reforma la fracción I del artículo 165, los artículos 166 con su epígrafe y 170; se adiciona al Título Cuarto, el Capítulo VI Bis denominado “Intervención” con su artículo 179 Bis; se reforma el artículo 180; se reforma la fracción III y se adicionan las fracciones de la XII a la XX y un último párrafo al artículo 181; se adicionan los artículos 181 Bis, 181 Ter y 181 Quater; se reforma el artículo 182 con su epígrafe; se adiciona el artículo 183 Bis, el último párrafo al artículo 184, los artículo 185 Bis, 185 Ter, 185 Quater, las fracciones VII y VIII, recorriéndose la VII vigente para quedar como IX, al artículo 189, y un último párrafo al artículo 194; se reforma el último párrafo al artículo 195; se adiciona la fracción V al artículo 196; se reforma el artículo 198; se adicionan los artículos 198 Bis, 198 Ter, la fracción V, recorriéndose la vigente para quedar como VI, al artículo 199; se reforma el artículo 200; se deroga el artículo 202; se adiciona al Capítulo I, del Título Sexto, la Sección cuarta denominada “Visitas de verificación” con sus artículos del 205 Bis al 205 Quinquies, y la Sección quinta denominada “ Medios de apremio” con sus artículos 205 Sexies y 205 Septies; se reforma la fracción II del artículo 207, la fracción III del artículo 208, el párrafo segundo del artículo 210, el artículo 211, el párrafo primero del artículo 214, el artículo 215; se adicionan los artículos 215 Bis y 215 Ter; se reforma el párrafo primero, las fracciones III, V y el último párrafo del artículo 216, el artículo 217 con su epígrafe; se adiciona el 217 Bis, y se reforma la fracción II del artículo 221, todos de la Ley de la Agencia de Transporte de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero. Entrada en vigor
 

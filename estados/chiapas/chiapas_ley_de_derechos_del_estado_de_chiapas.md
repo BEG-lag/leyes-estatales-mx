@@ -232,11 +232,11 @@ m) Por la certificación de resoluciones de registros
 
 extemporáneos del estado civil. \$200.00
 
-(SE ADICIONA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL
+\$200.00 (SE ADICIONA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025)
 
 n) Certificación de la reposición de actas del estado civil por extravío.
 
-(SE ADICIONA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL
+(SE ADICIONA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025)
 
 ñ) Inscripción del registro de Defunción. \$130.00
 
@@ -822,6 +822,8 @@ b) Inspección Rústico. \$310.00
 
 Los gastos de traslado y estancia del personal corren a cargo del solicitante de la inspección catastral, el personal que ejecuta el trabajo no realiza las labores de limpia de callejones o linderos, por lo que el predio debe estar sin maleza y con libre acceso.
 
+\$242.00
+
 XXVII. Expedición de constancia de no prestación de servicios.
 
 XXVIII. Por Registro y asignación de clave catastral, por
@@ -987,6 +989,8 @@ Por los servicios que presta la Dirección de Ingresos, se causarán y pagarán,
 Servicio Tarifa
 
 I. Por la certificación de pagos de contribuciones realizadas en las áreas de recaudación o vía internet, por cada recibo oficial o comprobante de pago.
+
+\$504.00
 
 II. Por la cancelación de:
 
@@ -1412,7 +1416,9 @@ Por los servicios que presta el Área de Programas Especiales y Evaluación Oper
 
 Servicios Tarifa
 
-*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL*
+*REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025*
+
+\$525.00
 
 I. Por la expedición de constancias de antigüedad de licencia de conducir, incluyendo su búsqueda, se cobrará.
 
@@ -2126,7 +2132,7 @@ DICIEMBRE DEL 2025) \$4,150.00
 
 XXI. Por renovación anual de la Constancia de Registro a personas morales, para el uso de plataformas tecnológicas en el servicio de transporte de pasajeros privado especializado con chofer.
 
-(SE ADICIONA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL
+(SE ADICIONA MEDIANTE EL P.O. NUM. 076, DE FECHA 10 DE DICIEMBRE DEL 2025)
 
 XXII. Por expedición de la validación vehicular anual para prestar el Servicio de transporte de pasajeros privado especializado con
 
@@ -2693,6 +2699,8 @@ determinación de E.Coli. (número más probable). \$179.00
 VI. Análisis de productos de la pesca para determinación de E.
 
 Coli (número más probable).
+
+\$179.00
 
 VII. Análisis de lácteos, cárnicos crudo para determinación de
 
@@ -3680,7 +3688,7 @@ Estado de Chiapas. \$578.00
 
 IX. Por reposición de certificado de registro de peritos. \$158.00
 
-X. Por cada DVD de reproducción en medio digital de audiencias celebradas ante los Juzgados de Control y Tribunales de Enjuiciamiento.
+X. Por cada DVD de reproducción en medio digital de audiencias celebradas ante los Juzgados de Control y \$105.00 Tribunales de Enjuiciamiento.
 
 XI. Por cambio de estatus en los registros de ficha
 
@@ -3750,7 +3758,9 @@ De conformidad con la fracción I del artículo 59 de la Constitución Política
 
 *REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 012 DE FECHA 22 DE ENERO DE 2025*
 
-TRANSITORIOS Artículo Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial.
+**TRANSITORIOS**
+
+Artículo Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial.
 
 Artículo Segundo. Se derogan todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
 

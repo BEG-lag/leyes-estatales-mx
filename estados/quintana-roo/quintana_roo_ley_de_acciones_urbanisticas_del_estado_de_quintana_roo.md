@@ -4,7 +4,7 @@ slug: quintana_roo_ley_de_acciones_urbanisticas_del_estado_de_quintana_roo
 kind: ley
 jurisdiction: Quintana Roo
 last_reform: '2026-05-28'
-articles: 86
+articles: 87
 source: https://documentos.congresoqroo.gob.mx/leyes/L190-XVIII-20260528-L1820260525236-Ley-de-Acciones-Urbanisticas.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
@@ -39,7 +39,7 @@ Las disposiciones de esta ley son obligatorias para las personas físicas o mora
 
 Las acciones urbanísticas a que se refiere esta ley sólo podrán realizarse mediante autorización expresa otorgada por las autoridades competentes de conformidad con los requisitos y procedimientos establecidos en este ordenamiento.
 
-La ubicación de los nuevos desarrollos, su zonificación interna, destino de áreas disponibles, soluciones viales, anchura de avenidas, calles colectoras, calles locales y andadores, áreas de cesión para destinos, las dimensiones mínimas y máximas de lotes, los espacios libres y su utilización y todas las demás características, estarán sujetas a lo dispuesto por esta ley, de conformidad al tipo de acción urbanística de que se trata. La autorización específica para cada caso se sujetará a los usos, destinos, reservas y previsiones derivadas de los programas municipales de desarrollo urbano aplicables.
+La ubicación de los nuevos desarrollos, su zonificación interna, destino de áreas disponibles, soluciones viales, anchura de avenidas, calles colectoras, calles locales y andadores, áreas de cesión para destinos, las dimensiones mínimas y máximas de lotes, los espacios libres y su utilización y todas las demás características, estarán sujetas a lo dispuesto por esta ley, de conformidad al tipo de acción urbanística de que se trata. La autorización específica para cada caso se sujetará a los usos, destinos, reservas y previsiones derivadas de los programas municipales de desarrollo urbano aplicables.
 
 *Párrafo reformado POE 24-08-2023*
 
@@ -395,7 +395,7 @@ En caso de que se solicite una fusión de lotes o una subdivisión de un lote de
 
 ###### Artículo 28.
 
-Las obras de infraestructura urbana de los fraccionamientos y conjuntos urbanos se sujetarán a los programas municipales de desarrollo urbano, privilegiando el bien común y la dignidad del ser humano, así como la promoción de la cultura socio- ambiental que permita a la comunidad insertarse respetuosamente al entorno, propiciando un crecimiento ordenado, con sustentabilidad y una mejor calidad de vida y comprenderán:
+Las obras de infraestructura urbana de los fraccionamientos y conjuntos urbanos se sujetarán a los programas municipales de desarrollo urbano, privilegiando el bien común y la dignidad del ser humano, así como la promoción de la cultura socio- ambiental que permita a la comunidad insertarse respetuosamente al entorno, propiciando un crecimiento ordenado, con sustentabilidad y una mejor calidad de vida y comprenderán:
 
 *Párrafo reformado POE 24-08-2023*
 
@@ -423,11 +423,11 @@ c) Vialidades tranquilizadas. Las destinadas principalmente a dar acceso a los l
 
 *Inciso reformado POE 24-08-2023*
 
-d) Corredores a escala humana. Los destinados con preeminencia al espacio público peatonal vinculando a escala humana los equipamientos urbanos estratégicos del centro de población, pudiendo convivir en ellos el transporte no motorizado. El ancho de estos corredores, así como las disposiciones de imagen urbana, arte urbano, pavimentación, iluminación, señalética, arborización, infraestructura verde, usos de suelo aledaños, mobiliario urbano, accesibilidad universal, ubicación, longitud y trayectoria, estarán a lo dispuesto en los programas de desarrollo urbano, así como a las normas y criterios aplicables, pudiendo establecerse adicionalmente en lugares diversos;
+d) Corredores a escala humana. Los destinados con preeminencia al espacio público peatonal vinculando a escala humana los equipamientos urbanos estratégicos del centro de población, pudiendo convivir en ellos el transporte no motorizado. El ancho de estos corredores, así como las disposiciones de imagen urbana, arte urbano, pavimentación, iluminación, señalética, arborización, infraestructura verde, usos de suelo aledaños, mobiliario urbano, accesibilidad universal, ubicación, longitud y trayectoria, estarán a lo dispuesto en los programas de desarrollo urbano, así como a las normas y criterios aplicables, pudiendo establecerse adicionalmente en lugares diversos;
 
 *Inciso reformado POE 24-08-2023*
 
-e) Corredores biológicos. Los destinados con preeminencia al espacio público de infraestructura verde, para construir redes de elementos bióticos que vinculen ambientalmente el asentamiento humano con su entorno y contribuyan a la organización y distribución de servicios ambientales, y a la preservación y restauración del medio ambiente y el microclima en los centros de población, propiciando de manera particular la permanencia de la fauna nativa dentro de ellos. Puede convivir el transporte no motorizado, en ciclovías y los peatones. El ancho de estos corredores, así como las disposiciones ambientales específicas, de imagen urbana, pavimentación, iluminación, señalética, arborización, usos de suelo aledaños, mobiliario urbano, accesibilidad universal, ubicación, longitud y trayectoria, estarán a lo dispuesto en los programas de desarrollo urbano, así como a las normas y criterios aplicables, pudiendo establecerse adicionalmente en lugares diversos;
+e) Corredores biológicos. Los destinados con preeminencia al espacio público de infraestructura verde, para construir redes de elementos bióticos que vinculen ambientalmente el asentamiento humano con su entorno y contribuyan a la organización y distribución de servicios ambientales, y a la preservación y restauración del medio ambiente y el microclima en los centros de población, propiciando de manera particular la permanencia de la fauna nativa dentro de ellos. Puede convivir el transporte no motorizado, en ciclovías y los peatones. El ancho de estos corredores, así como las disposiciones ambientales específicas, de imagen urbana, pavimentación, iluminación, señalética, arborización, usos de suelo aledaños, mobiliario urbano, accesibilidad universal, ubicación, longitud y trayectoria, estarán a lo dispuesto en los programas de desarrollo urbano, así como a las normas y criterios aplicables, pudiendo establecerse adicionalmente en lugares diversos;
 
 *Inciso reformado POE 24-08-2023*
 
@@ -607,7 +607,7 @@ Aquellas acciones que se relacionen por parte de los propietarios, habitantes o 
 
 ###### Artículo 39.
 
-Los nuevos desarrollos que construyan y utilicen la infraestructura verde para reducir su impacto al medio ambiente podrán ser beneficiados con incrementos en su potencial de zonificación, de conformidad con lo que dispongan los programas de desarrollo urbano aplicables, así como de los acuerdos de facilidades fiscales y administrativas que expidan las autoridades al efecto.
+Los nuevos desarrollos que construyan y utilicen la infraestructura verde para reducir su impacto al medio ambiente podrán ser beneficiados con incrementos en su potencial de zonificación, de conformidad con lo que dispongan los programas de desarrollo urbano aplicables, así como de los acuerdos de facilidades fiscales y administrativas que expidan las autoridades al efecto.
 
 *Artículo reformado POE 24-08-2023*
 
@@ -673,7 +673,7 @@ b) Por pantallas acústicas: serán preferentemente de madera de origen sustenta
 
 ###### Artículo 41.
 
-Todo desarrollo deberá contar con un reglamento interno de uso, mantenimiento e imagen urbana que se apegue a los programas de desarrollo urbano aplicables, así como a las normas contenidas en su autorización. El reglamento se consignará en la escritura pública de constitución del fraccionamiento, conjunto urbano o condominio de que se trate. La adquisición de lotes o unidades por terceros supondrá su conformidad con tales disposiciones.
+Todo desarrollo deberá contar con un reglamento interno de uso, mantenimiento e imagen urbana que se apegue a los programas de desarrollo urbano aplicables, así como a las normas contenidas en su autorización. El reglamento se consignará en la escritura pública de constitución del fraccionamiento, conjunto urbano o condominio de que se trate. La adquisición de lotes o unidades por terceros supondrá su conformidad con tales disposiciones.
 
 *Artículo reformado POE 24-08-2023*
 
@@ -811,7 +811,9 @@ Las subdivisiones mayores a doce lotes tendrán las mismas obligaciones y alcanc
 
 *Artículo reformado POE 24-08-2023, 20-08-2025*
 
-Artículo. 47. Las áreas de cesión deben ser:
+###### Artículo 47.
+
+Las áreas de cesión deben ser:
 
 I.- Geométricamente regulares;
 
@@ -1105,7 +1107,7 @@ Ninguna garantía, ni durante su resguardo por parte de la Autoridad ni al momen
 
 ###### Artículo 74.
 
-La resolución de las solicitudes se realizará conforme a los principios y normas provenientes de la legislación en materia de asentamientos humanos, desarrollo urbano y ordenamiento territorial, así como del Código de Justicia Administrativa del Estado de Quintana Roo. Toda resolución emitida por una Autoridad deberá estar fundada y motivada haciendo referencia a tales disposiciones.
+La resolución de las solicitudes se realizará conforme a los principios y normas provenientes de la legislación en materia de asentamientos humanos, desarrollo urbano y ordenamiento territorial, así como del Código de Justicia Administrativa del Estado de Quintana Roo. Toda resolución emitida por una Autoridad deberá estar fundada y motivada haciendo referencia a tales disposiciones.
 
 *Artículo reformado POE 24-08-2023*
 
@@ -1387,7 +1389,7 @@ TERCERO. Los programas de desarrollo urbano, así como las autorizaciones de acc
 
 Las solicitudes que fueron presentadas previo a la entrada en vigor del presente Decreto culminarán su trámite con el marco jurídico con las que fueron ingresadas.
 
-CUARTO. Las obligaciones previstas en el artículo 46, párrafo primero de la Ley de Acciones Urbanísticas del Estado de Quintana Roo, en su porción normativa “con excepción a conjuntos urbanos tipo condominio” derivado de la sentencia de la controversia constitucional 471/2023, entrarán en vigor una vez que los Municipios emitan las disposiciones generales para su aplicación.
+CUARTO. Las obligaciones previstas en el artículo 46, párrafo primero de la Ley de Acciones Urbanísticas del Estado de Quintana Roo, en su porción normativa “con excepción a conjuntos urbanos tipo condominio” derivado de la sentencia de la controversia constitucional 471/2023, entrarán en vigor una vez que los Municipios emitan las disposiciones generales para su aplicación.
 
 QUINTO. Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
 

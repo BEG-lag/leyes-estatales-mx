@@ -2566,7 +2566,9 @@ La Comisión de Transparencia y Acceso a la Información Pública del Honorable 
 
 *Artículo reformado el 29/jul/2016.*
 
-(Del DECRETO del Honorable Congreso del Estado, que expide la LEY ORGÁNICA DEL PODER LEGISLATIVO DEL ESTADO LIBRE Y SOBERANO DE PUEBLA, publicado en el Periódico Oficial del Estado de Puebla el día viernes 30 de diciembre de 2011, número 13, Décima Novena Sección, Tomo CDXL).
+## TRANSITORIOS
+
+**(Del DECRETO del Honorable Congreso del Estado, que expide la LEY ORGÁNICA DEL PODER LEGISLATIVO DEL ESTADO LIBRE Y SOBERANO DE PUEBLA, publicado en el Periódico Oficial del Estado de Puebla el día viernes 30 de diciembre de 2011, número 13, Décima Novena Sección, Tomo CDXL).**
 
 ARTÍCULO PRIMERO. - La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2620,7 +2622,7 @@ ARTÍCULO DÉCIMO CUARTO. - La Comisión Permanente, antes de la apertura del pr
 
 EL GOBERNADOR, hará publicar la presente disposición. Dada en el Palacio del Poder Legislativo, en la Heroica Ciudad de Puebla de Zaragoza, a los quince días del mes de diciembre de dos mil once.- Diputado Presidente.- JOSÉ LAURO SÁNCHEZ LÓPEZ.- Rúbrica.- Diputada Vicepresidenta.- JOSEFINA BUXADÉ CASTELÁN.- Rúbrica.-Diputado Secretario.- ENRIQUE NACER HERNÁNDEZ.- Rúbrica.-Diputado Secretario.-ZEFERINO MARTÍNEZ RODRÍGUEZ.- Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, que REFORMA la fracción XVI del artículo 2, el artículo 7, la fracción X del 100, la fracción XV del 123, la denominación del Capítulo II, los párrafos primero, segundo y tercero del 199, el 200, el acápite y la fracción II del 217, todos de la Ley Orgánica del Poder Legislativo del Estado Libre y Soberano de Puebla, publicado en el Periódico Oficial del Estado de Puebla el día lunes 15 de abril de 2013, Número 7 Segunda Sección, Tomo CDLVI).
+**(Del DECRETO del Honorable Congreso del Estado, que REFORMA la fracción XVI del artículo 2, el artículo 7, la fracción X del 100, la fracción XV del 123, la denominación del Capítulo II, los párrafos primero, segundo y tercero del 199, el 200, el acápite y la fracción II del 217, todos de la Ley Orgánica del Poder Legislativo del Estado Libre y Soberano de Puebla, publicado en el Periódico Oficial del Estado de Puebla el día lunes 15 de abril de 2013, Número 7 Segunda Sección, Tomo CDLVI).**
 
 ARTÍCULO PRIMERO. - La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2632,7 +2634,7 @@ ARTÍCULO CUARTO. - Se derogan todas las disposiciones que se opongan al present
 
 Dada en el palacio del Poder Legislativo en la Heroica Ciudad de Puebla a los quince días del mes de marzo de dos mil trece. -- Diputado Presidente. - JOSÉ ANTONIO GALI LÓPEZ- Rúbrica. - Diputado Vicepresidente. - ZEFERINO MARTÍNEZ RODRÍGUEZ. - Rúbrica. -Diputado Secretario. - EGERARDO MEJIA RAMIREZ- Rúbrica. -Diputada Secretaria. -JOSEFINA BUXADE CASTELAN.- Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, que REFORMA la fracción I del artículo 43 de la Ley Orgánica del Poder Legislativo del Estado Libre y Soberano de Puebla, publicado en el Periódico Oficial del Estado de Puebla el día viernes 31 de mayo de 2013, Número 13, Segunda Sección, Tomo CDLVII).
+**(Del DECRETO del Honorable Congreso del Estado, que REFORMA la fracción I del artículo 43 de la Ley Orgánica del Poder Legislativo del Estado Libre y Soberano de Puebla, publicado en el Periódico Oficial del Estado de Puebla el día viernes 31 de mayo de 2013, Número 13, Segunda Sección, Tomo CDLVII).**
 
 ARTÍCULO PRIMERO. - La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2640,7 +2642,7 @@ ARTÍCULO SEGUNDO. - Se derogan todas las disposiciones que se opongan a la pres
 
 EL GOBERNADOR, hará publicar la presente disposición. Dada en el Palacio del Poder Legislativo, en la Heroica Ciudad de Puebla de Zaragoza, a los veintiséis días del mes de abril de dos mil trece. - Diputado Presidente. - JOSÉ ANTONIO GALI LOPEZ- Rúbrica. - Diputada Vicepresidenta. - JOSEFINA BUXADE CASTELÁN. - Rúbrica. -Diputado Secretario. - HUGO ALEJO DOMINGUEZ- Rúbrica. -Diputada Secretaria. - GERARDO MEJIA RAMÍREZ. - Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, que REFORMA la fracción XIII del artículo 123 de la Ley Orgánica del Poder Legislativo del Estado Libre y Soberano de Puebla, publicado en el Periódico Oficial del Estado de Puebla el día lunes 26 de agosto de 2013, Número 11, Segunda Sección, Tomo CDLX).
+**(Del DECRETO del Honorable Congreso del Estado, que REFORMA la fracción XIII del artículo 123 de la Ley Orgánica del Poder Legislativo del Estado Libre y Soberano de Puebla, publicado en el Periódico Oficial del Estado de Puebla el día lunes 26 de agosto de 2013, Número 11, Segunda Sección, Tomo CDLX).**
 
 ARTÍCULO PRIMERO. - El Presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2840,9 +2842,9 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 EL GOBERNADOR hará publicar la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los treinta y un días del mes de julio de dos mil dieciocho. Diputado Presidente. FRANCISCO RODRÍGUEZ ÁLVAREZ. Rúbrica. Diputado Vicepresidente. PABLO FERNÁNDEZ DEL CAMPO ESPINOSA. Rúbrica. Diputada Secretaria. MARÍA SARA CAMELIA CHILACA MARTÍNEZ. Rúbrica. Diputado Secretario. CIRILO SALAS HERNÁNDEZ. Rúbrica.
 
-## TRANSITORIOS
+**ARTÍCULOS TRANSITORIOS**
 
-(Del DECRETO de Honorable Congreso del Estado, por el que reforma el artículo 97 de la Ley Orgánica del Poder Legislativo del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado el lunes 4 de marzo de 2019, Número 2, Tercera Sección, Tomo DXXVII). PRIMERO. El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
+**(Del DECRETO de Honorable Congreso del Estado, por el que reforma el artículo 97 de la Ley Orgánica del Poder Legislativo del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado el lunes 4 de marzo de 2019, Número 2, Tercera Sección, Tomo DXXVII). PRIMERO. El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.**
 
 SEGUNDO. El Diputado que a la fecha de la publicación del presente Decreto presida la Junta de Gobierno y Coordinación Política del Honorable Congreso del Estado Libre y Soberano de Puebla, lo hará en los términos y condiciones que del presente se desprendan, extendiéndose su encargo a la duración del ejercicio de la Sexagésima Legislatura Local.
 
@@ -2900,7 +2902,7 @@ QUINTO. Todo instrumento jurídico, que a la entrada en vigor del presente Decre
 
 EL GOBERNADOR INTERINO hará publicar la presente disposición. Dada en el Palacio del Poder Legislativo en la Cuatro Veces Heroica Puebla de Zaragoza, a los trece días del mes de marzo de dos mil diecinueve. Diputado Presidente. JOSÉ JUAN ESPINOSA TORRES. Rúbrica. Diputado Vicepresidente. HÉCTOR EDUARDO ALONSO GRANADOS. Rúbrica. Diputada Secretaria. NORA YESSICA MERINO ESCAMILLA. Rúbrica. Diputada Secretaria. JOSEFINA GARCÍA HERNÁNDEZ. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona un tercer párrafo al artículo 159 de la Ley Orgánica del Poder Legislativo del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el jueves 23 de mayo de 2019, Número 16, Cuarta Sección, Tomo DXXIX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona un tercer párrafo al artículo 159 de la Ley Orgánica del Poder Legislativo del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el jueves 23 de mayo de 2019, Número 16, Cuarta Sección, Tomo DXXIX).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor hasta los noventa días siguientes de su publicación.
 
@@ -3008,7 +3010,7 @@ SEXTO. Las referencias que cualquier ordenamiento haga a la Comisión de Pueblos
 
 EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los quince días del mes de marzo de dos mil veintidós. Diputada Presidenta. NORA YESSICA MERINO ESCAMILLA. Rúbrica. Diputada Vicepresidenta. NANCY JIMÉNEZ MORALES. Rúbrica. Diputada Vicepresidenta. KARLA VICTORIA MARTÍNEZ GALLEGOS. Rúbrica. Diputada Secretaria. LAURA IVONNE ZAPATA MARTÍNEZ. Rúbrica. Diputada Secretaria. MARÍA YOLANDA GÁMEZ MENDOZA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones XV y XVI del artículo 44, y adiciona la fracción XVII al artículo 44 de la Ley Orgánica del Poder Legislativo del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el viernes 24 de marzo de 2023, Número 17, Sexta Sección, Tomo DLXXV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones XV y XVI del artículo 44, y adiciona la fracción XVII al artículo 44 de la Ley Orgánica del Poder Legislativo del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el viernes 24 de marzo de 2023, Número 17, Sexta Sección, Tomo DLXXV).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3026,7 +3028,7 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 EL GOBERNADOR hará publicar la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintidós días del mes de mayo de dos mil veinticinco. Diputada Presidenta. LAURA GUADALUPE VARGAS VARGAS. Rúbrica. Diputado Vicepresidente. JULIO MIGUEL HUERTA GÓMEZ. Rúbrica. Diputado Vicepresidente. RAFAEL ALEJANDRO MICALCO MÉNDEZ. Rúbrica. Diputada Secretaria. MARÍA SOLEDAD AMIEVA ZAMORA. Rúbrica. Diputada Secretaria. ANGÉLICA PATRICIA ALVARADO JUÁREZ. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que se adicionan la fracción II Bis., al artículo 44, la fracción XVI Bis., del 74 y el 149 Bis.; todos de la Ley Orgánica del Poder Legislativo; asimismo, se adiciona el artículo 120 Bis., al Reglamento Interior del Honorable Congreso del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del estado, el martes 28 de julio de 2026, Número 20, Segunda Sección, Tomo DCXV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que se adicionan la fracción II Bis., al artículo 44, la fracción XVI Bis., del 74 y el 149 Bis.; todos de la Ley Orgánica del Poder Legislativo; asimismo, se adiciona el artículo 120 Bis., al Reglamento Interior del Honorable Congreso del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del estado, el martes 28 de julio de 2026, Número 20, Segunda Sección, Tomo DCXV).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

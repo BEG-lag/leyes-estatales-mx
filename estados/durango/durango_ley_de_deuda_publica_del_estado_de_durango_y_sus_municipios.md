@@ -394,25 +394,21 @@ DIP. LORENZO MARTÍNEZ DELGADILLO, PRESIDENTE.- DIP. JOSÉ TEODORO ORTÍZ PARRA,
 
 DECRETO 74, LEGISLATURA LXIII, PERIÓDICO OFICIAL No. 40, DE FECHA 19/05/2005
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 15, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 50, DE FECHA 20/12/2007
 
 SE REFORMAN EL ÚLTIMO PÁRRAFO DEL ARTÍCULO 1; LA FRACCIÓN X DEL ARTÍCULO 2; LAS FRACCIONES II Y V DEL ARTÍCULO 5; EL ARTÍCULO 6; LAS FRACCIONES II, VII Y VIII DEL ARTÍCULO 8; LAS FRACCIONES IV, VI, X Y XI DEL ARTÍCULO 9, EL ARTÍCULO 15 Y SE ADICIONAN LAS FRACCIONES XVI, XVII, XVIII Y XIX AL ARTÍCULO 2, UN ÚLTIMO PÁRRAFO AL ARTÍCULO 3, UNA FRACCIÓN VI AL ARTÍCULO 5; LOS ARTÍCULOS 5-A, 5-B Y 6-A.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
 
 SEGUNDO.- Se derogan las disposiciones que se opongan al presente.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 122, LXVI LEGISLATURA, PERIODICO OFICIAL 14 BIS DE FECHA DOMINGO 16 DE FEBRERO DE 2014.
 
 ÚNICO.- Se reforman las fracciones V y VI y se adiciona una fracción VII al artículo 5; se reforman los artículos 6, párrafo tercero y 8, fracción III; y se adiciona un párrafo segundo al artículo 12, todos de la Ley de Deuda Pública del Estado de Durango y sus Municipios, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -423,8 +419,6 @@ El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará y di
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (12) doce días del mes de febrero del año (2014) dos mil catorce.
 
 DIP. CARLOS MATUK LÓPEZ DE NAVA, PRESIDENTE; DIP. JUAN QUIÑONEZ RUIZ, SECRETARIO; DIP. JULIO RAMÍREZ FERNÁNDEZ, SECRETARIO. RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 479, LXVI LEGISLATURA, PERIODICO OFICIAL No. 19, DE FECHA 6 DE MARZO DE 2016.
 
@@ -441,8 +435,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (25) veinticinco días del mes de Noviembre del año (2015) dos mil quince.
 
 DIP. OCTAVIO CARRETE CARRETE, PRESIDENTE; DIP. BEATRIZ BARRAGÁN GONZÁLEZ, SECRETARIA; DIP. JOSÉ ENCARNACIÓN LUJÁN SOTO, SECRETARIO.
-
-\----------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 067, LXX LEGISLATURA, PERIODICO OFICIAL No. 96, DE FECHA 1 DE DICIEMBRE DE 2024.
 

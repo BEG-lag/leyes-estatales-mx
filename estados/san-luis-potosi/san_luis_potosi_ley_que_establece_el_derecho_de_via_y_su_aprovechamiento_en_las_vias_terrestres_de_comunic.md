@@ -232,7 +232,7 @@ El otorgamiento de un permiso no libera o exime al particular al cumplimiento de
 
 Los permisos que se otorguen, la Junta Estatal de Caminos estará obligada a preferir, en igualdad de circunstancias, a los potosinos; tratándose de sociedades mercantiles extranjeras será indispensable que estén constituidas conforme a las leyes mexicanas; dichos permisos no serán transferibles.
 
-###### ARTCULO 28.
+###### ARTÍCULO 28.
 
 Son causas de terminación del permiso otorgado:
 

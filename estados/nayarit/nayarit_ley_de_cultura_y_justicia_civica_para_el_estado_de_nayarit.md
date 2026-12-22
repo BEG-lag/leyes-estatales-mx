@@ -310,7 +310,7 @@ XIV. Causar daño a un bien mueble o inmueble ajeno, en forma culposa y con moti
 
 XV. Impedir o estorbar de cualquier forma el uso de la vía y el espacio público, la libertad de tránsito o de acción de las personas, siempre que no exista permiso ni causa justificada para ello.
 
-Para estos efectos, se entenderá́ que existe causa justificada siempre que la obstrucción del uso de la vía pública, de la libertad de tránsito o de acción de las personas sea inevitable y necesaria y no constituya en sí misma un fin, sino un medio razonable de manifestación de las ideas, de expresión artística o cultural de asociación o de reunión pacífica;
+Para estos efectos, se entenderá que existe causa justificada siempre que la obstrucción del uso de la vía pública, de la libertad de tránsito o de acción de las personas sea inevitable y necesaria y no constituya en sí misma un fin, sino un medio razonable de manifestación de las ideas, de expresión artística o cultural de asociación o de reunión pacífica;
 
 *ADICIONADA, P.O. 2 DE JUNIO DE 2021) NOTA DE EDITOR: SE DECLARA LA INVALIDEZ DE LA PRESENTE FRACCIÓN, LA CUAL SURTIRÁ SUS EFECTOS APARTIR DEL DÍA 6 DE OCTUBRE DE 2022, FECHA EN LA CUAL SE NOTIFICÓ LOS PUNTOS RESOLUTIVOS AL CONGRESO DEL ESTADO DE NAYARIT DE LA ACCIÓN DE INCONSTITUCIONALIDAD 103/2021.*
 
@@ -402,7 +402,7 @@ VII. Abandonar muebles en áreas o vías públicas;
 
 *REFORMADA, P.O. 2 JUNIO DE 2021*
 
-VIII. Desperdiciar el agua o impedir el uso a quienes deben tener acceso a ella en tuberías, tanques o tinacos almacenadores, así́ como utilizar indebidamente los hidrantes públicos, obstruirlos o impedir su uso;
+VIII. Desperdiciar el agua o impedir el uso a quienes deben tener acceso a ella en tuberías, tanques o tinacos almacenadores, así como utilizar indebidamente los hidrantes públicos, obstruirlos o impedir su uso;
 
 *REFORMADA, P.O. 2 JUNIO DE 2021*
 

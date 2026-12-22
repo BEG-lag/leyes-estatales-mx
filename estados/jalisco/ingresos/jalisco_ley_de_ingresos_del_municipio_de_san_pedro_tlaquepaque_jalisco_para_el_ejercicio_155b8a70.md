@@ -544,8 +544,6 @@ Derivados del Gobierno Estatal
 
 9,982,395
 
-\-
-
 TOTAL
 
 3,174,213,181

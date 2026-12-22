@@ -1860,7 +1860,7 @@ Publicado en el Periódico Oficial del Estado No. 15 del 22 de febrero de 2017
 
 ARTÍCULO QUINCUAGÉSIMO SEXTO.- Se reforman los artículos 220, 221, 222, 223 y 224, en sus primeros párrafos; y 225, párrafo primero, fracción I, todos de la Ley de Ganadería del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de conformidad a lo dispuesto por el último párrafo del artículo 202 de la Constitución Política del Estado de Chihuahua.
 
@@ -1886,7 +1886,7 @@ ARTÍCULO PRIMERO.- Se reforma el artículo 361 del Código Penal del Estado de 
 
 ARTÍCULO SEGUNDO.- Se reforman los artículos 20; 144, fracción I; 150, 179, 189, 191 y 230, todos de la Ley de Ganadería del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1962,6 +1962,6 @@ CAPÍTULO II DEL RECURSO DE RECONSIDERACIÓN | DEL 231 AL 237
 
 TRANSITORIOS | DEL PRIMERO AL NOVENO
 
-TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO No. LXVIII/RFLYC/0277/2025 I P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXVIII/RFLYC/0277/2025 I P.O. | DEL PRIMERO AL TERCERO**

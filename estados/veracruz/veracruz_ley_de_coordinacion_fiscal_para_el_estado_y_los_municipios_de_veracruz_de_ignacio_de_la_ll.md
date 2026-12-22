@@ -754,10 +754,6 @@ II. Se estimará el impacto relativo del daño ecológico de cada municipio en p
 
 En tal caso, los factores para tal fin serían:
 
-( ) ( )
-
-\+
-
 \= Factor de distribución al Municipio i-ésimo
 
 \= Número de habitantes del municipio i-ésimo

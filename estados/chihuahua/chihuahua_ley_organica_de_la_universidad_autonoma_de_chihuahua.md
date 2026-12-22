@@ -1102,7 +1102,7 @@ Publicado en el Periódico Oficial del Estado No. 57 del 16 de julio de 2022
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 4, fracciones VII y VIII; 9, fracciones XVII y XVIII; 20, fracciones V y VI; 37, fracciones V y VI; 45, fracción V y 48. Se adicionan a los artículos 4, las fracciones IX y X; 7, el segundo párrafo; 9, la fracción XIX ; 20, el párrafo segundo; 27, el párrafo tercero; 86, el párrafo segundo; 91, el párrafo segundo; y el Título VIII denominado “Del Órgano Interno de Control”, con los Capítulos I que lleva por nombre “Requisitos para ocupar la titularidad del Órgano Interno de Control” y II titulado “Del Procedimiento de Designación”, que contienen los artículos 102 y 103, todos de la Ley Orgánica de la Universidad Autónoma de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

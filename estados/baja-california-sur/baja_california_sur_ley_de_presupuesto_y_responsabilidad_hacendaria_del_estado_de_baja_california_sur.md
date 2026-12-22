@@ -4,7 +4,7 @@ slug: baja_california_sur_ley_de_presupuesto_y_responsabilidad_hacendaria_del_es
 kind: ley
 jurisdiction: Baja California Sur
 last_reform: '2023-11-30'
-articles: 108
+articles: 109
 source: https://www.cbcs.gob.mx/LEYES-BCS/LPresupuestoRespHacendariaBCS.doc
 publisher: H. Congreso del Estado de Baja California Sur
 captured: '2026-12-19'
@@ -409,7 +409,11 @@ Los subejercicios de los presupuestos de las Dependencias y Entidades que result
 
 #### CAPÍTULO III · DEL BALANCE PRESUPUESTARIO SOSTENIBLE Y LA RESPONSABILIDAD HACENDARIA DE LOS MUNICIPIOS DEL ESTADO DE BAJA CALIFORNIA SUR
 
-I. ARTÍCULO 23. Las iniciativas de las Leyes de Ingresos de los Municipios y los proyectos de Presupuestos de Egresos de los Municipios del Estado de Baja California Sur, se deberán elaborar conforme a lo establecido en la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, en esta Ley, en la Ley General de Contabilidad Gubernamental y en las normas que emita el Consejo Nacional de Armonización Contable, con base en objetivos, parámetros cuantificables e indicadores de desempeño. Dichas iniciativas deberán ser congruentes con el Plan Estatal de Desarrollo y el Plan Municipal de Desarrollo que corresponda, así como con los programas derivados de los mismos; e incluirán cuando menos objetivos anuales, estrategias y metas.
+I.
+
+###### ARTÍCULO 23.
+
+Las iniciativas de las Leyes de Ingresos de los Municipios y los proyectos de Presupuestos de Egresos de los Municipios del Estado de Baja California Sur, se deberán elaborar conforme a lo establecido en la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, en esta Ley, en la Ley General de Contabilidad Gubernamental y en las normas que emita el Consejo Nacional de Armonización Contable, con base en objetivos, parámetros cuantificables e indicadores de desempeño. Dichas iniciativas deberán ser congruentes con el Plan Estatal de Desarrollo y el Plan Municipal de Desarrollo que corresponda, así como con los programas derivados de los mismos; e incluirán cuando menos objetivos anuales, estrategias y metas.
 
 II. Las Leyes de Ingresos de los Municipios y los Presupuestos de Egresos de los Municipios deberán ser congruentes con los Criterios Generales de Política Económica y las estimaciones de las participaciones y transferencias federales etiquetadas que se incluyan no podrán exceder a las previstas en la iniciativa de la Ley de Ingresos de la Federación y en el proyecto de Presupuesto de Egresos de la Federación, así como de las transferencias que correspondan al Estado de Baja California Sur.
 
@@ -1343,7 +1347,7 @@ Son atribuciones del Consejo Estatal Hacendario:
 
 I. Proponer las medidas que estime convenientes para mejorar el Sistema de Coordinación Hacendaria entre el Gobierno del Estado y sus municipios;
 
-II. Designar comisiones para el estudio y desahogo de asuntos específicos que así́ lo requieran;
+II. Designar comisiones para el estudio y desahogo de asuntos específicos que así lo requieran;
 
 III. Emitir recomendaciones en política hacendaria municipal a petición de los Ayuntamientos;
 
@@ -1351,7 +1355,7 @@ IV. Opinar, a solicitud de los Ayuntamientos, de la Legislatura del Estado, o de
 
 V. Promover y alentar la observancia del balance presupuestario sostenible en cada municipio conforme a lo dispuesto en la Ley de Disciplina Financiera de las entidades Federativas y Municipios y de la Ley de Presupuesto y Responsabilidad Hacendaria del Estado de Baja California Sur;
 
-VI. Someter a la consideración de los Ayuntamientos de la entidad un proyecto armonizado para las leyes de ingresos de los Municipios, el cual considerará las propuestas que formulen los propios ayuntamientos;
+VI. Someter a la consideración de los Ayuntamientos de la entidad un proyecto armonizado para las leyes de ingresos de los Municipios, el cual considerará las propuestas que formulen los propios ayuntamientos;
 
 VII. Fomentar el cumplimiento de la Ley general de Contabilidad Gubernamental y los acuerdos del Consejo Nacional de Armonización Contable en materia presupuestal;
 
@@ -1523,7 +1527,7 @@ TERCERO.- Los Poderes del Estado de Baja California Sur, las Dependencias y Enti
 
 DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 05 DÍAS DEL MES DE DICIEMBRE DE 2019. PRESIDENTA.- DIP. DANIELA VIVIANA RUBIO AVILÉS.- Rúbrica. SECRETARIA.- DIP. LORENIA LINETH MONTAÑO RUÍZ.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 2999
 

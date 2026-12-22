@@ -3620,7 +3620,7 @@ Artículo primero.- Se abroga la Ley de Hacienda del Municipio de Kanasín, Yuca
 
 Artículo segundo. - En lo no previsto en esta Ley, se aplicará supletoriamente, lo establecido por el Código Fiscal del Estado de Yucatán.
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 

@@ -946,8 +946,6 @@ a) Si efectúan el pago durante los meses de enero y febrero del año 2026, se l
 
 b) Cuando el pago se efectúe durante los meses de marzo y abril del año 2026, se les concederá un beneficio del 5%
 
-.
-
 A los contribuyentes que efectúen su pago en los términos del inciso anterior no causarán los recargos que se hubieren generado en ese periodo.
 
 ###### Artículo 22.
@@ -4071,5 +4069,3 @@ APROBACIÓN: 28 de noviembre de 2025
 PUBLICACIÓN: 25 de diciembre de 2025 sec. LII
 
 VIGENCIA: 1 de enero de 2026
-
-PAGE \\\* MERGEFORMAT86

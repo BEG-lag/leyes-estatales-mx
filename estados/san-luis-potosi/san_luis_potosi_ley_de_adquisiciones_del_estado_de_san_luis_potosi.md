@@ -4,7 +4,7 @@ slug: san_luis_potosi_ley_de_adquisiciones_del_estado_de_san_luis_potosi
 kind: ley
 jurisdiction: San Luis Potosí
 last_reform: '2026-04-30'
-articles: 71
+articles: 72
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/05/Ley%20de%20Adquisiciones%20del%20Estado%20de%20San%20Luis%20Potosi%20%2830%20Abril%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
@@ -156,7 +156,9 @@ Los integrantes del Comité podrán nombrar por escrito o bajo su responsabilida
 
 *ADICIONADO, P.O. 03 DE JULIO DE 2018*
 
-ARTÍCULO 5° Quinque. El Comité tendrá las atribuciones siguientes:
+###### ARTÍCULO 5° Quinque.
+
+El Comité tendrá las atribuciones siguientes:
 
 I. Coadyuvar al cumplimiento de las disposiciones de esta Ley y demás ordenamientos legales aplicables;
 
@@ -552,7 +554,7 @@ Invariablemente, el dictamen o fallo beneficiará al licitante que haya cumplido
 
 ###### ARTÍCULO 36.
 
-En los casos en que resultare que dos o más proposiciones cumplen en igualdad de circunstancias con todos los requisitos, el pedido o contrato se ofrecerá́ adjudicar de manera preferente a un proveedor local, para el caso que se trate de una licitación pública nacional o internacional, o bien de invitación restringida, en la que participen proveedores nacionales o internacionales. Si todos fueren proveedores locales o, si ninguno lo fuera, el pedido o contrato se ofrecerá adjudicar a los licitantes en partes proporcionales; de no aceptarlo éstos, el Comité lo podrá adjudicar a quien éste determine.
+En los casos en que resultare que dos o más proposiciones cumplen en igualdad de circunstancias con todos los requisitos, el pedido o contrato se ofrecerá adjudicar de manera preferente a un proveedor local, para el caso que se trate de una licitación pública nacional o internacional, o bien de invitación restringida, en la que participen proveedores nacionales o internacionales. Si todos fueren proveedores locales o, si ninguno lo fuera, el pedido o contrato se ofrecerá adjudicar a los licitantes en partes proporcionales; de no aceptarlo éstos, el Comité lo podrá adjudicar a quien éste determine.
 
 ###### ARTICULO 37.
 

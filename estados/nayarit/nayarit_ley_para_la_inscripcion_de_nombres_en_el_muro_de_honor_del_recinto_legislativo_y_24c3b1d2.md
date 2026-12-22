@@ -77,7 +77,7 @@ IV. El Tribunal Superior de Justicia.
 
 En todos los casos las propuestas se presentarán al Pleno del Congreso del Estado en la forma de iniciativa de decreto.
 
-Para el estudio y dictaminación de la iniciativa, el Presidente de la Mesa Directiva la remitirá a las Comisiones de Educación y Cultura y de Régimen Interno y Prácticas Parlamentarias.
+Para el estudio y dictaminación de la iniciativa, el Presidente de la Mesa Directiva la remitirá a las Comisiones de Educación y Cultura y de Régimen Interno y Prácticas Parlamentarias.
 
 ###### Artículo 8.
 
@@ -161,7 +161,7 @@ III. Toque de silencio, en caso de tratarse de un homenaje de cuerpo presente, e
 
 Las Diputadas y los Diputados asistirán a los homenajes luctuosos o póstumos observando la solemnidad que el acto requiera, preferentemente portando vestimenta oscura o formal, como muestra de respeto y dignidad institucional.
 
-Artículo Transitorio
+## TRANSITORIOS
 
 Único.- El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
 
@@ -183,12 +183,18 @@ LEY PARA LA INSCRIPCIÓN DE NOMBRES EN EL 1
 
 MURO DE HONOR DEL RECINTO LEGISLATIVO Y CONSERVACIÓN DE MEMORIA INSTITUCIONAL, HOMENAJES LUCTUOSOS O PÓSTUMOS Y PROTOCOLO CEREMONIAL 1
 
-#### CAPÍTULO I 1 · DE LA INSCRIPCIÓN DE NOMBRES EN EL MURO 1
+CAPÍTULO I 1
+
+DE LA INSCRIPCIÓN DE NOMBRES EN EL MURO 1
 
 DE HONOR DEL RECINTO LEGISLATIVO 1
 
-#### CAPÍTULO II 4 · SALA DE PRESIDENCIAS 4
+CAPÍTULO II 4
 
-#### CAPÍTULO III 5 · HOMENAJES LUCTUOSOS O PÓSTUMOS 5
+SALA DE PRESIDENCIAS 4
+
+CAPÍTULO III 5
+
+HOMENAJES LUCTUOSOS O PÓSTUMOS 5
 
 Artículo Transitorio 6

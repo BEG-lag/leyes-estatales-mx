@@ -4,7 +4,7 @@ slug: quintana_roo_ley_de_proteccion_y_bienestar_animal_del_estado_de_quintana_r
 kind: ley
 jurisdiction: Quintana Roo
 last_reform: '2026-12-08'
-articles: 134
+articles: 135
 source: https://documentos.congresoqroo.gob.mx/leyes/L206-XVIII-20261208-L1820261208226-Ley-de-Bienestar-Animal.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
@@ -287,7 +287,11 @@ IV. Promover la participación ciudadana a través de sus órganos de representa
 
 V. Las demás que le confiera esta Ley, su reglamento y ordenamientos jurídicos aplicables.
 
-*Fracción recorrida (antes fracción IV) POE 21-12-2023 Artículo 13. Corresponde a la Secretaría, el ejercicio de las siguientes facultades:*
+*Fracción recorrida (antes fracción IV) POE 21-12-2023*
+
+###### Artículo 13.
+
+Corresponde a la Secretaría, el ejercicio de las siguientes facultades:
 
 I. La difusión de información que genere una cultura de protección, responsabilidad, trato digno y respetuoso a los animales;
 
@@ -1595,7 +1599,7 @@ Lic. Eduardo Lorenzo Martínez Arcila. C. Elda Candelaria Ayuso Achach. ARTÍCUL
 
 DECRETO 231 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO DE QUINTANA ROO, EL 28 DE ABRIL DE 2022.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente decreto entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 

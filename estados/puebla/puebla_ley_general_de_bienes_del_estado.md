@@ -530,6 +530,8 @@ III.- Que existan circunstancias especiales que, con base en estudios realizados
 
 IV.- Que se hubiere revocado alguna concesión previa, por causas imputables al concesionario que hubiere resultado ganador en una licitación. En estos casos, el Titular del Ejecutivo, o la Secretaría de Finanzas y Administración, podrá otorgar la concesión al licitante que haya presentado la propuesta de máxima calificación inmediata inferior
 
+*Artículo adicionado el 06/ago/2012*
+
 *Sección adicionada el 06/ago/2012*
 
 Acápite reformado el 19/mar/2014.
@@ -668,7 +670,9 @@ La extinción de la concesión no exime a su titular de las obligaciones contra�
 
 *Fracción reformada el 19/mar/2014.*
 
-(Del Decreto del H. XLV Congreso Constitucional del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el martes 25 de diciembre de 1973, Numero 51, Tomo CCXI).
+## TRANSITORIOS
+
+**(Del Decreto del H. XLV Congreso Constitucional del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el martes 25 de diciembre de 1973, Numero 51, Tomo CCXI).**
 
 PRIMERO.- La presente Ley entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -676,15 +680,15 @@ SEGUNDO.- Se derogan todas las disposiciones que se opongan a la presente Ley.
 
 EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Departamento Legislativo, en la Heroica Ciudad de Puebla de Zaragoza, a los 21 días del mes de Diciembre de 1973. ANTONIO MONTES GARCIA. D.P. Rúbrica FELIPE ARROYO SOSA D.S. Rúbrica JOSE ESQUITIN LABORADOR D.S. Rúbrica Por tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Departamento Ejecutivo en la Heroica Puebla de Zaragoza, a los veintiún días del mes de diciembre de mil novecientos setenta y tres. El Gobernador del Estado.- GUILLERMO MORALES BLUMENKRON.- Rúbrica. El Secretario General de Gobierno.- LIC. EDUARDO LANGLE MARTINEZ.- Rúbrica.
 
-## TRANSITORIOS
+**TRANSITORIO**
 
-(Del Decreto que reforma el artículo 40 de la Ley General de Bienes del Estado; publicado en el Periódico Oficial del Estado, el lunes 17 de diciembre de 1991, Número 49, Segunda Sección, Tomo CCXLV). El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del Decreto que reforma el artículo 40 de la Ley General de Bienes del Estado; publicado en el Periódico Oficial del Estado, el lunes 17 de diciembre de 1991, Número 49, Segunda Sección, Tomo CCXLV). El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 El GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Heroica ciudad de Puebla de Zaragoza a los diez días del mes de diciembre de mil novecientos noventa y uno. Diputado Presidente. Lic. Federico López Huerta. Rúbrica. Diputada Secretaria. Rosa María Rumilla Fayad. Rúbrica. Diputado Secretario. Leopoldo Sánchez Navarro. Rúbrica.
 
 Por tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo en la Heroica Puebla de Z., a 10 de diciembre de 1991. El Gobernador del Estado.- Lic. Mariano Piña Olaya.- Rúbrica.- El Secretario de Gobernación.- Lic. Héctor Jiménez y Meneses.- Rúbrica.
 
-(Del Decreto por virtud del cual reforma y adiciona diversas disposiciones de la Ley General de Bienes del Estado; publicado en el Periódico Oficial del Estado, el lunes 31 de diciembre de 2007, Número 13, Octava Sección, Tomo CCCXCLL).
+**(Del Decreto por virtud del cual reforma y adiciona diversas disposiciones de la Ley General de Bienes del Estado; publicado en el Periódico Oficial del Estado, el lunes 31 de diciembre de 2007, Número 13, Octava Sección, Tomo CCCXCLL).**
 
 PRIMERO.- El presente Decreto entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -700,7 +704,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Heroica Puebla de Zaragoza, a los seis días del mes de agosto de dos mil doce.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. FERNANDO LUIS MANZANILLA PRIETO.- Rúbrica.
 
-(Del Decreto del Honorable Congreso del Estado, por el que se adiciona un segundo párrafo al artículo 35 de la Ley General de Bienes del Estado; publicado en el Periódico Oficial del Estado, el miércoles 19 de septiembre de 2012, Número 8, Tercera Sección, Tomo CDXLIX). ARTÍCULO PRIMERO.- Esta reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del Decreto del Honorable Congreso del Estado, por el que se adiciona un segundo párrafo al artículo 35 de la Ley General de Bienes del Estado; publicado en el Periódico Oficial del Estado, el miércoles 19 de septiembre de 2012, Número 8, Tercera Sección, Tomo CDXLIX). ARTÍCULO PRIMERO.- Esta reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 ARTÍCULO SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
@@ -708,7 +712,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Heroica Puebla de Zaragoza, a los diecinueve días del mes de septiembre de dos mil doce. El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. FERNANDO LUIS MANZANILLA PRIETO.- Rúbrica.
 
-(Del Decreto del Honorable Congreso del Estado, por el que Se REFORMAN el segundo párrafo del artículo 6 Bis; el último párrafo del 9; el acápite y la fracción III del 11; los artículos 18, 22, 27, el segundo párrafo del 28; los artículos 30, 34, 35; el primer párrafo del 37; el artículo 38; el segundo párrafo del 43; los artículos 44, 46, 50; el primer párrafo del 52; el acápite y la fracción IV del 60; la fracción VII del 68, todos de la Ley General de Bienes del Estado; publicado en el Periódico Oficial del Estado, el miércoles 19 de marzo de 2014, Número 7, Décima Sección, Tomo CDLXVII).
+**(Del Decreto del Honorable Congreso del Estado, por el que Se REFORMAN el segundo párrafo del artículo 6 Bis; el último párrafo del 9; el acápite y la fracción III del 11; los artículos 18, 22, 27, el segundo párrafo del 28; los artículos 30, 34, 35; el primer párrafo del 37; el artículo 38; el segundo párrafo del 43; los artículos 44, 46, 50; el primer párrafo del 52; el acápite y la fracción IV del 60; la fracción VII del 68, todos de la Ley General de Bienes del Estado; publicado en el Periódico Oficial del Estado, el miércoles 19 de marzo de 2014, Número 7, Décima Sección, Tomo CDLXVII).**
 
 PRIMERO.- El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor el día de su publicación.
 
@@ -718,7 +722,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los catorce días del mes de marzo de dos mil catorce.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. LUIS MALDONADO VENEGAS.- Rúbrica.
 
-(Del Decreto del Honorable Congreso del Estado, por el que reforma el artículo 34 y el primer párrafo del 35, ambos de la Ley General de Bienes del Estado; publicado en el Periódico Oficial del Estado, el lunes 4 de agosto de 2014, Número 2, Sexta Sección, Tomo CDLXXII). PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del Decreto del Honorable Congreso del Estado, por el que reforma el artículo 34 y el primer párrafo del 35, ambos de la Ley General de Bienes del Estado; publicado en el Periódico Oficial del Estado, el lunes 4 de agosto de 2014, Número 2, Sexta Sección, Tomo CDLXXII). PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 

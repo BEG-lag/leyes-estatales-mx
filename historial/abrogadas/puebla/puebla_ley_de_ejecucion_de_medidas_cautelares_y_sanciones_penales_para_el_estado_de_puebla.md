@@ -120,6 +120,8 @@ La ejecución de las sanciones penales en el Estado de Puebla, se organizará so
 
 Para todos los efectos normativos, la naturaleza del trabajo penitenciario que contempla el artículo 18 Constitucional, es
 
+8 Artículo reformado el 14 de septiembre de 2012.
+
 9 Denominación reformada el 14 de septiembre de 2012.
 
 10 Artículo adicionado el 14 de septiembre de 2012.

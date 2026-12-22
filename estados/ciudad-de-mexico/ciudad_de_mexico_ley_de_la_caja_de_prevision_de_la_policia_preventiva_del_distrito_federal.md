@@ -4,7 +4,7 @@ slug: ciudad_de_mexico_ley_de_la_caja_de_prevision_de_la_policia_preventiva_del_
 kind: ley
 jurisdiction: Ciudad de México
 last_reform: '1986-01-14'
-articles: 62
+articles: 63
 source: https://www.congresocdmx.gob.mx/archivo-9daa829e5881a553fee168e0eacd83e582e1cdc3.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
@@ -16,6 +16,8 @@ numbering_gaps:
 ---
 
 # Ley de la Caja de Previsión de la Policía Preventiva del Distrito Federal
+
+### TÍTULO PRIMERO · DE LAS DISPOSICIONES GENERALES
 
 ###### Artículo 1o.
 
@@ -151,9 +153,9 @@ Las controversias que surjan por resoluciones de la Caja, derivadas de las prest
 
 Los trabajadores de la Caja continuarán incorporados al régimen de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado. Las relaciones de trabajo entre la propia Caja y los mismos trabajadores se regirán por la Ley Federal de los Trabajadores al Servicio del Estado, reglamentaria del Apartado B) del Artículo 123 Constitucional.
 
-T Í T U L O S E G U N D O P R E S T A C I O N E S Y S E R V I C I O S
+### TÍTULO SEGUNDO · PRESTACIONES Y SERVICIOS
 
-C A P Í T U L O I S u e l d o s y a p o r t a c i o n e s d e s e g u r i d a d s o c i a l
+#### CAPÍTULO I · Sueldos y aportaciones de seguridad social
 
 ###### Artículo 15.
 
@@ -173,7 +175,9 @@ I.- El 7% para cubrir las prestaciones y servicios señalados en esta Ley, y
 
 II.- El 5% para constituir y operar el fondo de la vivienda.
 
-Artículo.- El Departamento está obligado a:
+###### Artículo 18.
+
+El Departamento está obligado a:
 
 I.- Efectuar el descuento de las aportaciones de los elementos y los que la Caja ordene con motivo de la aplicación de esta Ley,
 
@@ -201,9 +205,9 @@ En los casos señalados el elemento deberá pagar la totalidad de las aportacion
 
 Cuando no se hubieren hecho a los elementos los descuentos procedentes conforme a esta Ley, la Caja solicitará al Departamento que descuente hasta un 27% del sueldo mientras el adeudo no esté cubierto, a menos que el propio elemento solicite y obtenga prórroga para el pago.
 
-C A P Í T U L O I I P r e s t a c i o n e s y s e r v i c i o s
+#### CAPÍTULO II · Prestaciones y servicios
 
-S e c c i ó n P r i m e r a G e n e r a l i d a d e s
+##### Sección Primera · Generalidades
 
 ###### Artículo 21.
 
@@ -241,7 +245,7 @@ II.- Porque el familiar derechohabiente contraiga nupcias o llegase a vivir en c
 
 III.- Por fallecimiento del familiar derechohabiente.
 
-S e c c i ó n S e g u n d a P e n s i ó n p o r j u b i l a c i ó n
+##### Sección Segunda · Pensión por jubilación
 
 ###### Artículo 26.
 
@@ -249,7 +253,7 @@ El derecho a la pensión por jubilación se adquiere cuando el elemento ha prest
 
 Si el elemento falleciere después de cubrir los requisitos a que se refiere este artículo, sin haber disfrutado de su jubilación, sus familiares derechohabientes se beneficiarán de la misma pensión.
 
-S e c c i ó n T e r c e r a P e n s i ó n d e r e t i r o p o r e d a d y t i e m p o d e s e r v i c i o s
+##### Sección Tercera · Pensión de retiro por edad y tiempo de servicios
 
 ###### Artículo 27.
 
@@ -289,7 +293,7 @@ El monto de esta pensión se fijará según los años de servicio y los porcenta
 
 29 95%
 
-S e c c i ó n C u a r t a P e n s i ó n p o r i n v a l i d e z o m u e r t e p o r r i e s g o d e l t r a b a j o
+##### Sección Cuarta · Pensión por invalidez o muerte por riesgo del trabajo
 
 ###### Artículo 28.
 
@@ -343,13 +347,13 @@ Cuando el elemento fallezca a consecuencia de un riesgo del trabajo, por actos d
 
 La misma pensión será otorgada a los elementos que sufran un accidente o incapacidad como consecuencia de un riesgo de trabajo, de acuerdo a los porcentajes que para ese efecto se establecen en la Ley Federal del Trabajo.
 
-S e c c i ó n Q u i n t a P e n s i ó n p o r c a u s a d e m u e r t e
+##### Sección Quinta · Pensión por causa de muerte
 
 ###### Artículo 31.
 
 Los familiares derechohabientes del elemento o del pensionista que falleciere tendrán derecho a la pensión que le hubiere correspondido a éste por jubilación, edad y tiempo de servicios o de cesantía en edad avanzada a la fecha de su fallecimiento, en el orden señalado en el Artículo 4o. Fracción Vll de esta Ley.
 
-S e c c i ó n S e x t a P e n s i ó n p o r c e s a n t í a e n e d a d a v a n z a d a
+##### Sección Sexta · Pensión por cesantía en edad avanzada
 
 ###### Artículo 32.
 
@@ -375,7 +379,7 @@ edad Servicio
 
 El otorgamiento de esta prestación excluye la posibilidad de disfrutar posteriormente las pensiones por jubilación, y por edad y tiempo de servicios.
 
-S e c c i ó n S é p t i m a I n d e m n i z a c i ó n p o r r e t i r o
+##### Sección Séptima · Indemnización por retiro
 
 ###### Artículo 33.
 
@@ -387,7 +391,7 @@ II.- 45 días del sueldo básico que viniese percibiendo y cotizando si tuviese 
 
 III.- 90 días del último sueldo básico que viniese percibiendo y cotizando, si sus aportaciones fueron de 10 a 14 años
 
-S e c c i ó n O c t a v a P a g a d e d e f u n c i ó n
+##### Sección Octava · Paga de defunción
 
 ###### Artículo 34.
 
@@ -401,7 +405,7 @@ I.- El 50% de la paga de defunción una vez que se acrediten los derechohabiente
 
 II.- El 50% complementario, después de sesenta días del primer pago para dar oportunidad a la reclamación del beneficio por otras personas con derecho si los hubiere, previo dictamen de la Caja.
 
-S e c c i ó n N o v e n a A y u d a p a r a g a s t o s f u n e r a r i o s
+##### Sección Novena · Ayuda para gastos funerarios
 
 ###### Artículo 35.
 
@@ -415,7 +419,7 @@ El importe de la ayuda para gastos funerarios será determinada por el Consejo D
 
 En caso de defunción de algún elemento o pensionista, la Caja proporcionará a sus deudos los gastos de inhumación, de acuerdo a la cantidad que el Consejo Directivo apruebe, de conformidad con lo que determinen los reglamentos.
 
-S e c c i ó n D é c i m a D e l f o n d o d e v i v i e n d a
+##### Sección Décima · Del fondo de vivienda
 
 ###### Artículo 37.
 
@@ -443,7 +447,7 @@ Los créditos para vivienda, se darán anticipadamente por vencidos si los deudo
 
 Los montos máximos de los créditos para vivienda, sus condiciones y los descuentos a los deudores, serán fijados por el Consejo Directivo, pero en ningún caso el interés será mayor al que se asigne a los préstamos a corto plazo.
 
-S e c c i ó n D é c i m a P r i m e r a P r é s t a m o s a c o r t o y m e d i a n o p l a z o s
+##### Sección Décima Primera · Préstamos a corto y mediano plazos
 
 ###### Artículo 40.
 
@@ -481,13 +485,13 @@ Para el otorgamiento de estos préstamos regirán las reglas generales de los pr
 
 Los préstamos a corto plazo para la adquisición de productos de consumo básico serán pagaderos hasta en 4 quincenas, siendo efectivos por vales en contra de las tiendas que para tal efecto contrate la Caja.
 
-C A P Í T U L O I I I S e r v i c i o s s o c i a l e s , c u l t u r a l e s y d e p o r t i v o s
+#### CAPÍTULO III · Servicios sociales, culturales y deportivos
 
 ###### Artículo 45.
 
 La Caja de conformidad con sus posibilidades presupuestales otorgará prestaciones a los elementos y pensionistas tendientes a elevar su nivel de vida y el de su familia, proporcionándoles actividades de sano esparcimiento, deportivas, sociales y culturales; así como ayuda asistencial en su caso.
 
-C A P Í T U L O I V S e r v i c i o s m é d i c o s
+#### CAPÍTULO IV · Servicios médicos
 
 ###### Artículo 46.
 
@@ -495,9 +499,9 @@ Los servicios médicos que reciban los elementos, pensionistas y familiares dere
 
 En cuanto a los requisitos y condiciones relativos a la conservación de derechos de servicios médicos, se observará lo que para ese efecto dispone la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
 
-T Í T U L O T E R C E R O D E L A S F U N C I O N E S Y O R G A N I Z A C I Ó N D E L A C A J A
+### TÍTULO TERCERO · DE LAS FUNCIONES Y ORGANIZACIÓN DE LA CAJA
 
-C A P Í T U L O I D e l a s f u n c i o n e s
+#### CAPÍTULO I · De las funciones
 
 ###### Artículo 47.
 
@@ -519,7 +523,7 @@ VII.- Realizar toda clase de actos jurídicos y celebrar los contratos necesario
 
 VIII.- Las demás que le confieran esta Ley y sus reglamentos.
 
-C A P Í T U L O I I Ó r g a n o d e G o b i e r n o
+#### CAPÍTULO II · Órgano de Gobierno
 
 ###### Artículo 48.
 
@@ -613,7 +617,7 @@ Los miembros del Consejo Directivo durarán en sus cargos el tiempo que subsista
 
 Las funciones de los miembros del Consejo que no han sido señaladas en la presente Ley, serán establecidas en los reglamentos de la misma.
 
-C A P Í T U L O I I I D e l P a t r i m o n i o
+#### CAPÍTULO III · Del Patrimonio
 
 ###### Artículo 53.
 
@@ -645,13 +649,13 @@ Los bienes muebles e inmuebles pertenecientes a la Caja gozarán de las franquic
 
 La Caja se considera de acreditada solvencia y no estará obligada, por tanto, a constituir depósitos o fianzas legales.
 
-C A P Í T U L O I V R e s e r v a s e i n v e r s i o n e s
+#### CAPÍTULO IV R e s e r v a s e i n v e r s i o n e s
 
 ###### Artículo 57.
 
 La constitución, inversión y manejo de las reservas financieras y actuariales de la Caja serán presentadas en el Programa presupuestal anual, para aprobación del Consejo Directivo.
 
-T Í T U L O C U A R T O R E S P O N S A B I L I D A D E S , S A N C I O N E S Y P R E S C R I P C I Ó N
+### TÍTULO CUARTO · RESPONSABILIDADES, SANCIONES Y PRESCRIPCIÓN
 
 ###### Artículo 58.
 

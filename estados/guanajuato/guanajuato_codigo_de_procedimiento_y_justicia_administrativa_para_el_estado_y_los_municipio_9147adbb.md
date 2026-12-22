@@ -4,7 +4,7 @@ slug: guanajuato_codigo_de_procedimiento_y_justicia_administrativa_para_el_estad
 kind: codigo
 jurisdiction: Guanajuato
 last_reform: '2025-11-05'
-articles: 368
+articles: 369
 source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3660/CPJAEG_FDE_05Nov2025.doc
 publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
@@ -2872,7 +2872,9 @@ Las promociones se considerarán, salvo prueba en contrario, presentadas el día
 
 *ADICIONADO, P.O. 15 DE MAYO DE 2015*
 
-Artículo 307 O. Para la presentación y trámite de los juicios de amparo que se promuevan contra las actuaciones y resoluciones derivadas del juicio en línea, no será aplicable lo dispuesto en el presente capítulo.
+###### Artículo 307 O.
+
+Para la presentación y trámite de los juicios de amparo que se promuevan contra las actuaciones y resoluciones derivadas del juicio en línea, no será aplicable lo dispuesto en el presente capítulo.
 
 El Secretario de Estudio y Cuenta y el Secretario General de Acuerdos deberán imprimir el archivo del Expediente Electrónico y certificar las constancias del juicio que deban ser remitidos al tribunal federal que corresponda.
 

@@ -746,35 +746,35 @@ CUARTO. El Consejo deberá quedar instalado dentro de los treinta días siguient
 
 QUINTO. El Consejo al que se refiere esta Ley, tendrá noventa días contados a partir de su instalación para elaborar un diagnóstico sobre el estado que guardan los Centros de Atención Infantil en la entidad.
 
-TRANSITORIO DEL DECRETO 25347/LX/15
+**TRANSITORIO DEL DECRETO 25347/LX/15**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-TRANSITORIO DEL DECRETO 25840/LXI/16
+**TRANSITORIO DEL DECRETO 25840/LXI/16**
 
 ARTÍCULO ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
-TRANSITORIO DEL DECRETO 26279/LXI/17
+**TRANSITORIO DEL DECRETO 26279/LXI/17**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
-TRANSITORIO DEL DECRETO 27274/LXII/19
+**TRANSITORIO DEL DECRETO 27274/LXII/19**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”
 
-TRANSITORIO DEL DECRETO 27351/LXII/19
+**TRANSITORIO DEL DECRETO 27351/LXII/19**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-TRANSITORIO DEL DECRETO 28395/LXII/21
+**TRANSITORIO DEL DECRETO 28395/LXII/21**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-TRANSITORIO DEL DECRETO 28431/LXII/21
+**TRANSITORIO DEL DECRETO 28431/LXII/21**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-TRANSITORIO DEL DECRETO 28740/LXIII/22
+**TRANSITORIO DEL DECRETO 28740/LXIII/22**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

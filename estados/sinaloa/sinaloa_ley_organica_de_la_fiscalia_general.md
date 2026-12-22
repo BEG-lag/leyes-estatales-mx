@@ -1748,9 +1748,7 @@ El Secretario General de Gobierno
 
 GONZALO GÓMEZ FLORES
 
-\-------------------------------------------------
-
-TRANSITORIOS DE LAS REFORMAS
+**TRANSITORIOS DE LAS REFORMAS**
 
 (Del Decreto No. 260, publicado en el P.O. No. 089 del 22 de julio de 2019)
 

@@ -1514,13 +1514,13 @@ ARTÍCULO SEGUNDO.- El Congreso del Estado tendrá 90 días, contados a partir d
 
 ARTÍCULO TERCERO.- El Gobernador del Estado deberá instalar el Consejo de los Adultos Mayores del Estado de Sonora dentro de los ciento veinte días siguientes a la entrada en vigor de la presente ley.
 
-TRANSITORIOS DEL DECRETO 169
+**TRANSITORIOS DEL DECRETO 169**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora, con excepción de lo previsto en el artículo transitorio siguiente.
 
 ARTÍCULO SEGUNDO.- El titular del Poder Ejecutivo Estatal y los Ayuntamientos deberán implementar las acciones necesarias para que a partir del año 2013 se cumpla con la integración del padrón y bolsa de trabajo a que se refiere el presente Decreto.
 
-TRANSITORIOS DEL DECRETO 88
+**TRANSITORIOS DEL DECRETO 88**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor a los sesenta días siguientes al de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -1528,19 +1528,19 @@ ARTÍCULO SEGUNDO.- El Órgano de Gobierno del Sistema para el Desarrollo Integr
 
 ARTÍCULO TERCERO.- El Sistema para el Desarrollo Integral de la Familia del Estado de Sonora, conforme a su presupuesto y con cargo a él, ejercerá las acciones que resulten necesarias para la asignación del personal y presupuesto para el funcionamiento de la Procuraduría de la Defensa del Adulto Mayor.
 
-TRANSITORIOS DEL DECRETO 106
+**TRANSITORIOS DEL DECRETO 106**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIOS DEL DECRETO 99
+**TRANSITORIOS DEL DECRETO 99**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIOS DEL DECRETO 113
+**TRANSITORIOS DEL DECRETO 113**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIOS DEL DECRETO 167
+**TRANSITORIOS DEL DECRETO 167**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigencia al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -1548,15 +1548,15 @@ ARTÍCULO SEGUNDO.- La Secretaría de Salud Pública, dentro de los noventa día
 
 ARTÍCULO TERCERO.- La Secretaría de Desarrollo Social velará por la inclusión en el Presupuesto de Egresos 2018 de una partida específica para otorgar el apoyo a que se refiere el adicionado artículo 38 BIS.
 
-TRANSITORIO DEL DECRETO 102
+**TRANSITORIO DEL DECRETO 102**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 43
+**TRANSITORIO DEL DECRETO 43**
 
 ARTÍCULO ÚNICO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 98
+**TRANSITORIOS DEL DECRETO 98**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -1588,7 +1588,7 @@ Decreto 43, B. O. No. 2 Sección I, de fecha 7 de julio de 2022, que adiciona la
 
 Decreto 98, B. O. No. 38 Sección III, de fecha 11 de mayo de 2026, que reforma el artículo 1; las fracciones V y VI del artículo 5 BIS; los incisos a), b), c), d), e) y f) de la fracción II; los incisos e) y f) de la fracción IV; primer párrafo, incisos b) y c) de la fracción VI todos del artículo 7; las fracciones IX y X del artículo 13; las fracciones II y III del artículo 14; las fracciones VI, XI y XII del artículo 24; el párrafo primero del artículo 53; las fracciones VII y VIII del artículo 53 BIS 10; las fracciones X y XI del artículo 53 BIS 13; las fracciones X y XI del artículo 63 y la fracción III del artículo 65; se adicionan las fracciones VII y VIII al artículo 5 BIS; los incisos g y h), a la fracción II; el inciso g) a la fracción IV; el inciso d) a la fracción VI; y la fracción VIII al artículo 7; las fracciones XI, XII, XIII, XIV, XV, XVI, XVII y XVIII al artículo 13; la fracción IV al artículo 14; las fracciones XIII, XIV, XV. XVI, XVII, XVIII y XIX al artículo 24; las fracciones de la IX a la XXXI al artículo 53 BIS 10; las fracciones de la XII a la XXXIX, así como un último párrafo al artículo 53 BIS 13; el artículo 53 BIS 22-A; el artículo 53 BIS 22-B; la fracción XII al artículo 63; y la fracción IV al artículo 65.
 
-I N D I C E
+INDICE
 
 LEY DE LOS DERECHOS DE LAS PERSONAS ADULTAS MAYORES DEL ESTADO DE SONORA 10
 

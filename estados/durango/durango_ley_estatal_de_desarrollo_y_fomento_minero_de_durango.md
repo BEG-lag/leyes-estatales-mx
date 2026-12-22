@@ -458,8 +458,6 @@ DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. ROSA MARÍA TRIANA MARTÍNEZ, SEC
 
 DECRETO 341, LXVII LEGISLATURA, PERIODICO OFICIAL No. 105 BIS DE FECHA 31 DE DICIEMBRE DE 2017.
 
-\-----------------------------------------------------------------------------------------------------------------------
-
 DEC. 266, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 20 DE FECHA 8 DE MARZO DE 2020.
 
 ARTÍCULO ÚNICO.- Se adiciona una fracción XII, recorriendo las subsecuentes, al artículo 5 de la Ley Estatal de Desarrollo y Fomento Minero de Durango.

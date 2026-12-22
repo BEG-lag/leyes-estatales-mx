@@ -1478,7 +1478,7 @@ Juan Sabines, Gobernador del Estado.-Noé Castañón León, Secretario de Genera
 
 (ULTIMA REFORMA MEDIANTE DECRETO 186, PUBLICADA EN EL PERIÓDICO OFICIAL No. 028 DE FECHA 17 DE ABRIL 2013)
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo Primero.- El presente Decreto, entrará en vigor al día siguiente de su publicación en el Periódico Oficial.
 

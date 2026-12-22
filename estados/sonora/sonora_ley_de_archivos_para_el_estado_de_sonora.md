@@ -1284,7 +1284,7 @@ Aquellos sujetos obligados que cuenten con Archivos Históricos deberán prever 
 
 Los avances de estos trabajos deberán ser publicados al final de cada año mediante instrumentos de consulta en el portal electrónico del sujeto obligado.
 
-TRANSITORIO DEL DECRETO 52
+**TRANSITORIO DEL DECRETO 52**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -1294,7 +1294,7 @@ LEY 166; B. O. No. 23 SECCIÓN II; de fecha 17 de septiembre de 2020.
 
 DECRETO No. 52, B. O. Edición Especial, de fecha 28 de octubre de 2022, que reforman los artículos 4, fracción VII; 11, fracción IV; 96; cuarto transitorio; y sexto transitorio. Se derogan los artículos 4, fracción XLVIII; 33; 72; 73; 74; 75; 101, fracciones IV y VII; 103, fracción II; y décimo tercero transitorio.
 
-Í N D I C E
+ÍNDICE
 
 LEY DE ARCHIVOS PARA EL ESTADO DE SONORA 41
 

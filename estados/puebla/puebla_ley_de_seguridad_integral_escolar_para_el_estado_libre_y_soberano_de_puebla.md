@@ -568,6 +568,8 @@ La Secretaría diseñará los lineamientos necesarios para prevenir la violencia
 
 Los lineamientos deberán estar contenidos en el Manual de Convivencia Escolar, que será difundido por la Secretaría en sitios electrónicos y en lugares visibles de las Instituciones Educativas.
 
+*Artículo adicionado el 12/dic/2012.*
+
 Fracción reformada el 8/nov72021.
 
 *Capítulo adicionado el 12/dic/2012.*
@@ -756,7 +758,9 @@ Estos apoyos también estarán disponibles para aquéllos que se consideran como
 
 Cuando la víctima o agresor solicite dicho apoyo, la institución educativa lo canalizará oportunamente a la instancia correspondiente, según lo estipulado en los procedimientos o protocolos.
 
-(Del DECRETO del Honorable Congreso del Estado, que expide la LEY DE SEGURIDAD INTEGRAL ESCOLAR PARA EL ESTADO LIBRE Y SOBERANO DE PUEBLA; publicado en el Periódico Oficial del Estado, el viernes 4 de febrero de 2011, Número 2, Cuarta Sección, Tomo CDXXX).
+## TRANSITORIOS
+
+**(Del DECRETO del Honorable Congreso del Estado, que expide la LEY DE SEGURIDAD INTEGRAL ESCOLAR PARA EL ESTADO LIBRE Y SOBERANO DE PUEBLA; publicado en el Periódico Oficial del Estado, el viernes 4 de febrero de 2011, Número 2, Cuarta Sección, Tomo CDXXX).**
 
 ARTÍCULO PRIMERO.- La presente Ley entrará en vigor a los treinta días siguientes a su publicación en el Periódico Oficial del Estado. ARTÍCULO SEGUNDO.-Dentro de los 180 días siguientes a la entrada en vigor de la presente Ley, deberán celebrar sesión de instalación el Consejo Estatal de Seguridad Escolar y los Consejos Municipales de Seguridad Escolar. Las Brigadas se conformarán dentro del mismo plazo.
 
@@ -778,7 +782,7 @@ ARTÍCULO TERCERO.- La Secretaría de Educación Pública del Estado, deberá el
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Heroica Puebla de Zaragoza, a los tres días del mes de octubre de dos mil once.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. FERNANDO LUIS MANZANILLA PRIETO.- Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma los incisos f) y g) de la fracción III del artículo 14, las fracciones V y VI del artículo 14, y adiciona el inciso h) a la fracción III al artículo 14, y la fracción VII al artículo 14 de la Ley de Seguridad Integral Escolar para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el jueves 21 de enero de 2021, Número 14, Quinta Sección, Tomo DXLIX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma los incisos f) y g) de la fracción III del artículo 14, las fracciones V y VI del artículo 14, y adiciona el inciso h) a la fracción III al artículo 14, y la fracción VII al artículo 14 de la Ley de Seguridad Integral Escolar para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el jueves 21 de enero de 2021, Número 14, Quinta Sección, Tomo DXLIX).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -788,7 +792,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla; artículo 26 segundo párrafo de la Ley Orgánica de la Administración Pública del Estado, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintitrés días del mes de noviembre de dos mil veinte. El Secretario de Gobernación. CIUDADANO DAVID MÉNDEZ MÁRQUEZ. Rúbrica. El Secretario de Educación. CIUDADANO MELITÓN LOZANO PÉREZ. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones IV a VIII del artículo 2, las fracciones I a VI del 4, la fracción III del 6, el 18, las fracciones I a VIII y X del 20, y adiciona la fracción IX al artículo 2, todos de la Ley de Seguridad Integral Escolar para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el lunes 1 de marzo de 2021, Número 1, Séptima Sección, Tomo DLI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones IV a VIII del artículo 2, las fracciones I a VI del 4, la fracción III del 6, el 18, las fracciones I a VIII y X del 20, y adiciona la fracción IX al artículo 2, todos de la Ley de Seguridad Integral Escolar para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el lunes 1 de marzo de 2021, Número 1, Séptima Sección, Tomo DLI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -800,7 +804,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla; artículo 26 segundo párrafo de la Ley Orgánica de la Administración Pública del Estado, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los nueve días del mes de febrero de dos mil veintiuno. El Secretario de Gobernación. CIUDADANO DAVID MÉNDEZ MÁRQUEZ. Rúbrica. El Secretario de Educación. CIUDADANO MELITÓN LOZANO PÉREZ. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción IV del artículo 1, la fracción I del 33, el primer párrafo del 34, y adiciona la fracción I Bis al artículo 2, todos de la Ley de Seguridad Integral Escolar para el Estado Libre y Soberano de Puebla, en materia de clases en la modalidad a distancia y acoso escolar cibernético; publicado en el Periódico Oficial del Estado, el lunes 8 de noviembre de 2021, Número 5, Cuarta Sección, Tomo DLIX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción IV del artículo 1, la fracción I del 33, el primer párrafo del 34, y adiciona la fracción I Bis al artículo 2, todos de la Ley de Seguridad Integral Escolar para el Estado Libre y Soberano de Puebla, en materia de clases en la modalidad a distancia y acoso escolar cibernético; publicado en el Periódico Oficial del Estado, el lunes 8 de noviembre de 2021, Número 5, Cuarta Sección, Tomo DLIX).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

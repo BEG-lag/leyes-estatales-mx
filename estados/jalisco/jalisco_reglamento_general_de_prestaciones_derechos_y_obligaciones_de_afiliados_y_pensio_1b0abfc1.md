@@ -3549,7 +3549,7 @@ SECRETARIO DEL CONSEJO DIRECTIVO DE LA
 
 DIRECCIÓN DE PENSIONES DEL ESTADO
 
-TRANSITORIOS DEL ACUERDO DEL 26 DE ABRIL DE 2006
+**TRANSITORIOS DEL ACUERDO DEL 26 DE ABRIL DE 2006**
 
 PRIMERO. El presente Título deroga todas las disposiciones reglamentarias o acuerdos administrativos expedidos con anterioridad por el Consejo Directivo en lo que se opongan a las disposiciones de este ordenamiento.
 

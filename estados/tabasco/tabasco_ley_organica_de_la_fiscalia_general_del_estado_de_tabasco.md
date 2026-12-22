@@ -962,7 +962,9 @@ Las sanciones por incurrir en las causas de responsabilidad a que se refiere est
 
 Para la aplicación de las sanciones deberá seguirse, en lo conducente, el procedimiento previsto en la Ley General de Responsabilidades Administrativas y demás ordenamientos aplicables, según corresponda.
 
-ARTÍCULOS TRANSITORIOS DE LA
+## TRANSITORIOS
+
+**ARTÍCULOS TRANSITORIOS DE LA**
 
 LEY ORGÁNICA DE LA FISCALÍA GENERAL DEL ESTADO DE TABASCO
 
@@ -1004,7 +1006,7 @@ DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA CIUDAD DE 
 
 P.O, DECRETO 112 DE FECHA 16 DE AGOSTO DE 2017
 
-## TRANSITORIOS
+**TRANSITORIOS**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado de Tabasco.
 

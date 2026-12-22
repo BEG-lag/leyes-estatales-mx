@@ -1610,7 +1610,7 @@ ARTÍCULO ÚNICO.- Este decreto entrará en vigor al día siguiente de su public
 
 DADO EN LA SEDE DEL RECINTO DEL PODER LEGISLATIVO EN LA CIUDAD DE MÉRIDA, YUCATÁN, ESTADOS UNIDOS MEXICANOS A LOS QUINCE DIAS DEL MES DE ABRIL DEL AÑO DOS MIL QUINCE.- PRESIDENTA DIPUTADA FLOR ISABEL DÍAZ CASTILLO.- SECRETARIO DIPUTADO GONZALO JOSÉ ESCALANTE ALCOCER.- SECRETARIO DIPUTADO BAYARDO OJEDA MARRUFO. RÚBRICA.
 
-D E C R E T O 429
+DECRETO 429
 
 Publicado en el Diario Oficial del Estado el 28 de Diciembre de 2016
 
@@ -1640,7 +1640,7 @@ Roberto Antonio Rodríguez Asaf
 
 Secretario general de Gobierno
 
-D E C R E T O 152
+DECRETO 152
 
 Publicado en el Diario Oficial del Estado el 27 de Diciembre de 2019
 

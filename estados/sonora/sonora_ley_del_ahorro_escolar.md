@@ -119,7 +119,7 @@ A P E N D I C E
 
 LEY 117.- B. O. No. 12, de fecha 9 de febrero de 1952.
 
-I N D I C E
+INDICE
 
 LEY DEL AHORRO ESCOLAR 1
 
@@ -135,4 +135,4 @@ CAPITULO III 3
 
 SANCIONES 3
 
-T R A N S I T O R I O S 3
+TRANSITORIOS 3

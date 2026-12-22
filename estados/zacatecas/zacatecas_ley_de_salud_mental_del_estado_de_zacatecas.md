@@ -180,8 +180,6 @@ XII. Recibir un trato digno y apropiado a su condición en procedimientos admini
 
 Además de los derechos otorgados por esta Ley, los usuarios de los servicios de salud mental, tendrán los siguientes:
 
-\|
-
 I. Acceso oportuno y adecuado a los servicios de salud mental, los cuales tendrán un enfoque comunitario, de reinserción psicosocial y estricto apego a los derechos humanos;
 
 II. Tomar las decisiones relacionadas con la atención que se le brinda y el tratamiento que recibe;

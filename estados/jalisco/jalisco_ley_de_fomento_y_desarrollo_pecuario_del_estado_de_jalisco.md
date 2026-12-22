@@ -828,7 +828,7 @@ Cualquier persona que movilice animales de las especies domésticas productivas,
 
 ###### Artículo 52.
 
-Todo animal, productos o subproductos que vengan de otra entidad federativa o del extranjero, deberá́ acompañarse con la documentación de origen que acredite la propiedad, de acuerdo a los requisitos que para acreditar ésta se establezca en el lugar de procedencia, así́ como la evidencia del cumplimiento con disposiciones zoosanitarias, de clasificación e información comercial establecidas por la autoridad en la materia, los bovinos, ovinos y caprinos deberán venir acompañados del permiso de internación con base en el protocolo que para tal efecto emita la Agencia.
+Todo animal, productos o subproductos que vengan de otra entidad federativa o del extranjero, deberá acompañarse con la documentación de origen que acredite la propiedad, de acuerdo a los requisitos que para acreditar ésta se establezca en el lugar de procedencia, así como la evidencia del cumplimiento con disposiciones zoosanitarias, de clasificación e información comercial establecidas por la autoridad en la materia, los bovinos, ovinos y caprinos deberán venir acompañados del permiso de internación con base en el protocolo que para tal efecto emita la Agencia.
 
 ###### Artículo 53.
 
@@ -1112,7 +1112,7 @@ V. Comprar, vender, trasladar o realizar cualquier operación con animales o sus
 
 ###### Artículo 88.
 
-La Secretaría y la Agencia en coordinación con las organizaciones pecuarias y los organismos auxiliares de cooperación, promoverá́ la implementación de sistemas de desnaturalización y procesamiento de despojos de animales, productos y subproductos que representen un riesgo sanitario e implementará acciones para fomentar la sanidad e inocuidad de las especies domésticas productivas, apegándose a lo establecido por las normas mexicanas y normas oficiales mexicanas en esta materia.
+La Secretaría y la Agencia en coordinación con las organizaciones pecuarias y los organismos auxiliares de cooperación, promoverá la implementación de sistemas de desnaturalización y procesamiento de despojos de animales, productos y subproductos que representen un riesgo sanitario e implementará acciones para fomentar la sanidad e inocuidad de las especies domésticas productivas, apegándose a lo establecido por las normas mexicanas y normas oficiales mexicanas en esta materia.
 
 ###### Artículo 89.
 
@@ -1126,7 +1126,7 @@ Se declara obligatoria la aplicación de las medidas contempladas en las normas 
 
 ###### Artículo 91.
 
-El Gobierno del Estado, a través de la Secretaría y la Agencia en coordinación con la Secretaría Federal del ramo, implementará las estrategias que requieran las campañas zoosanitarias en el territorio del Estado, en caso de un diagnostico o bajo sospecha de la presencia de alguna enfermedad que ponga en riesgo la salud animal o pública, lo anterior en apoyo de la normatividad federal aplicable.
+El Gobierno del Estado, a través de la Secretaría y la Agencia en coordinación con la Secretaría Federal del ramo, implementará las estrategias que requieran las campañas zoosanitarias en el territorio del Estado, en caso de un diagnostico o bajo sospecha de la presencia de alguna enfermedad que ponga en riesgo la salud animal o pública, lo anterior en apoyo de la normatividad federal aplicable.
 
 ###### Artículo 92.
 
@@ -1488,13 +1488,13 @@ Lic. Héctor Pérez Plazota
 
 (Rúbrica)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 20887
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 20887**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO. La Secretaría de Desarrollo Rural deberá promover la actualización de los datos en los registros ganaderos para incluir la designación de los beneficiarios de la patente.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 23484/LIX/11
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 23484/LIX/11**
 
 PRIMERO. El presente decreto entrará en vigor a los noventa días siguientes a partir de su publicación en el periódico oficial El Estado de Jalisco.
 
@@ -1502,7 +1502,7 @@ SEGUNDO. El Poder Ejecutivo del Estado deberá actualizar sus reglamentos y efec
 
 TERCERO. Se autoriza a la Secretaría de Finanzas a realizar todas las adecuaciones presupuestales necesarias para el debido cumplimiento del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25538/LX/15
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25538/LX/15**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial El Estado de Jalisco.
 
@@ -1514,13 +1514,13 @@ CUARTO. La Ley de Ingresos del Gobierno del Estado para el ejercicio fiscal de 2
 
 QUINTO. Para efectos de este decreto, las credenciales únicas agroalimentarias que se expidan durante el año 2015 tendrán vigencia por tres años.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29541/LXIII/24
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29541/LXIII/24**
 
 PRIMERO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO. - El Titular del Poder Ejecutivo del Estado deberá realizar las adecuaciones reglamentarias correspondientes para el debido cumplimiento del presente Decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29527/LXIII/24
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29527/LXIII/24**
 
 PRIMERO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -1528,7 +1528,7 @@ SEGUNDO. - El Titular del Poder Ejecutivo del Estado deberá realizar las adecua
 
 TERCERO. - La Secretaría de Agricultura y Desarrollo Rural, dentro de un plazo que no excederán de 60 días, contados a partir de la entrada en vigor de la presente reforma, realizara las adecuaciones administrativas y/o reglamentarias pertinentes a efecto de implementar la presente reforma.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 30176/LXIV/26
+**ARTÍCULO TRANSITORIO DEL DECRETO 30176/LXIV/26**
 
 ÚNICO. El presente Decreto entrará en vigor de conformidad con la declaratoria de incorporación del Código Nacional de Procedimientos Civiles y Familiares al orden jurídico del Estado de Jalisco que al efecto emita el Congreso del Estado de Jalisco, previa su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

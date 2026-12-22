@@ -268,9 +268,9 @@ I. Derecho a la Ciudad: garantizar a todos los habitantes de un asentamiento hum
 
 II. Equidad e Inclusión: garantizar el ejercicio pleno de derechos en condiciones de igualdad, promoviendo la cohesión social a través de medidas que impidan la discriminación, segregación o marginación de individuos o grupos. Promover el respeto de los derechos de los grupos vulnerables, la perspectiva de género y que todos los habitantes puedan decidir entre una oferta diversa de suelo, viviendas, servicios, equipamientos, infraestructura y actividades económicas de acuerdo a sus preferencias, necesidades y capacidades;
 
-III. Derecho a la Propiedad Urbana: garantizar los derechos de propiedad inmobiliaria con la intención de que los propietarios tengan protegidos sus derechos, pero también asuman responsabilidades especificas con el Estado y con la sociedad, respetando los derechos y límites previstos en la Constitución Política de los Estados Unidos Mexicanos y esta Ley. El interés público prevalecerá́ en la ocupación y aprovechamiento del territorio;
+III. Derecho a la Propiedad Urbana: garantizar los derechos de propiedad inmobiliaria con la intención de que los propietarios tengan protegidos sus derechos, pero también asuman responsabilidades especificas con el Estado y con la sociedad, respetando los derechos y límites previstos en la Constitución Política de los Estados Unidos Mexicanos y esta Ley. El interés público prevalecerá en la ocupación y aprovechamiento del territorio;
 
-IV. Coherencia y Racionalidad: adoptar perspectivas que promuevan el ordenamiento territorial y el Desarrollo Urbano de manera equilibrada, armónica, racional y congruente, acorde a los planes y políticas nacionales; así́ como procurar la eficiencia y transparencia en el uso de los recursos públicos;
+IV. Coherencia y Racionalidad: adoptar perspectivas que promuevan el ordenamiento territorial y el Desarrollo Urbano de manera equilibrada, armónica, racional y congruente, acorde a los planes y políticas nacionales; así como procurar la eficiencia y transparencia en el uso de los recursos públicos;
 
 V. Participación Democrática y Transparencia: proteger el derecho de todas las personas a participar en la formulación, seguimiento y evaluación de las políticas, planes y programas, que determinan el desarrollo de las ciudades y territorio. Para lograrlo se garantizará la transparencia y el acceso a la información pública de conformidad con lo dispuesto en la presente Ley y demás legislación aplicable en la materia.
 
@@ -280,7 +280,7 @@ VII. Protección y Progresividad del Espacio Público: crear condiciones de habi
 
 VIII. Resiliencia: seguridad urbana y riesgos: propiciar y fortalecer todas las instituciones y medidas de prevención, mitigación, atención, adaptación y resiliencia que tengan por objetivo proteger a las personas y su patrimonio, frente a los riesgos naturales y antropogénicos; así como evitar la ocupación de zonas de alto riesgo;
 
-IX. Sustentabilidad Ambiental: promover prioritariamente, el uso racional de recursos naturales renovables y no renovables, para evitar comprometer la capacidad de futuras generaciones. Así́ como evitar rebasar la capacidad de carga de los ecosistemas y que el crecimiento urbano ocurra sobre suelos agropecuarios de alta calidad, áreas naturales protegidas o bosques;
+IX. Sustentabilidad Ambiental: promover prioritariamente, el uso racional de recursos naturales renovables y no renovables, para evitar comprometer la capacidad de futuras generaciones. Así como evitar rebasar la capacidad de carga de los ecosistemas y que el crecimiento urbano ocurra sobre suelos agropecuarios de alta calidad, áreas naturales protegidas o bosques;
 
 X. Accesibilidad y Movilidad Urbana: consiste en promover una adecuada accesibilidad universal que genere cercanía y favorezca la relación entre diferentes actividades urbanas, a través de medidas como la flexibilidad de usos del suelo compatibles y densidades sustentables, una red vial operativa y funcional, la distribución jerarquizada de los equipamientos, una efectiva movilidad urbana que privilegie las calles completas, el transporte público, peatonal y no motorizado, estableciendo incentivos a quienes generen cercanía entre las viviendas y fuentes de empleo. Consiste además en garantizar la accesibilidad a todas las personas sin importar su edad, género, discapacidad, condición social, creencias, opiniones y cualquier otra que de no tomar en cuenta atente contra la dignidad humana;
 
@@ -308,7 +308,7 @@ III. La constitución de reservas territoriales para el desarrollo urbano;
 
 IV. La regularización de la tenencia de la tierra en los Centros de Población;
 
-V. La ejecución de obras de infraestructura, de equipamiento y de servicios urbanos públicos municipales y metropolitanos, así́ como el impulso de aquellas destinadas para la movilidad urbana;
+V. La ejecución de obras de infraestructura, de equipamiento y de servicios urbanos públicos municipales y metropolitanos, así como el impulso de aquellas destinadas para la movilidad urbana;
 
 VI. La protección del patrimonio, histórico natural y cultural de las ciudades, la preservación y restauración del equilibrio ecológico y la protección del ambiente en centros de población;
 
@@ -586,7 +586,7 @@ Las atribuciones en materia de ordenamiento territorial, asentamientos humanos, 
 
 ###### Artículo 14.
 
-La Secretaría con la participación, en su caso, de otras dependencias y entidades de la Administración Pública Estatal, promoverá la celebración de convenios y acuerdos de coordinación con otras entidades federativas y con los municipios y, así́ como de convenios de concertación con los sectores social y privado.
+La Secretaría con la participación, en su caso, de otras dependencias y entidades de la Administración Pública Estatal, promoverá la celebración de convenios y acuerdos de coordinación con otras entidades federativas y con los municipios y, así como de convenios de concertación con los sectores social y privado.
 
 ###### Artículo 15.
 
@@ -3726,7 +3726,7 @@ Dado en la residencia del Poder Ejecutivo, en Victoria, Capital del Estado de Ta
 
 ATENTAMENTE.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- FRANCISCO JAVIER GARCÍA CABEZA DE VACA.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.- CÉSAR AUGUSTO VERÁSTEGUI OSTOS.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. LXIII-1039, DEL 29 DE SEPTIEMBRE DE 2019 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 125, DEL 16 DE OCTUBRE DE 2019.
 
@@ -3788,7 +3788,7 @@ ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día siguiente al de 
 
 14\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. 66-1454, DEL 03 DE NOVIEMBRE DEL 2026 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 136, DEL 12 NOVIEMBRE DEL 2026.
 
-ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
 ARTÍCULO SEGUNDO. Los Municipios deberán ajustar sus reglamentos municipales respectivos a partir de la publicación del presente Decreto.
 

@@ -4,7 +4,7 @@ slug: jalisco_reglamento_estatal_de_zonificacion
 kind: reglamento
 jurisdiction: Jalisco
 last_reform: '2003-05-29'
-articles: 425
+articles: 426
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20Estatal%20de%20Zonificaci%C3%B3n.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
@@ -3805,7 +3805,9 @@ En lo referente a anuncios para áreas y edificios patrimoniales, se aplicará, 
 
 #### CAPÍTULO XI · Normas de Diseño Arquitectónico en Espacios Habitables
 
-Artículos 213. Requerimientos mínimos de habitabilidad y funcionamiento se señalan a continuación las dimensiones de diferentes espacios.
+###### Artículo 213.
+
+Requerimientos mínimos de habitabilidad y funcionamiento se señalan a continuación las dimensiones de diferentes espacios.
 
 Cuadro 36 DIMENSIONES MÍNIMAS EN ESPACIOS HABITABLES
 

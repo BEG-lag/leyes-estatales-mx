@@ -164,6 +164,8 @@ X. Discutir y aprobar en su caso, los proyectos de inversión que se sometan a s
 
 XI. Nombrar a los integrantes del Patronato;
 
+*REFORMADO P.O. 8623 DE FECHA 26 DE ABRIL DE 2025*
+
 XII. Aprobar en su caso, los programas de trabajo que presente la Directora o Director General;
 
 XIII. Aprobar los intercambios, préstamos reproductivos o de exhibición, donación o enajenación de especímenes de flora y fauna propiedad del “YUMKA´”; y
@@ -264,6 +266,8 @@ X.- Celebrar los convenios, acuerdos, contratos, así como ejecutar los actos ad
 
 XI.- Realizar intercambios, préstamos reproductivos o de exhibición, donación o enajenación de especímenes de flora y fauna propiedad del “YUMKA´”, previo acuerdo de la Junta de Gobierno, vigilando que se realice con estricto apego a la normatividad aplicable;
 
+*REFORMADO P.O. 8623 DE FECHA 26 DE ABRIL DE 2025*
+
 *REFORMADO P.O. EXTRAORDINARIO 248 24 DE NOV DE 2022*
 
 XII.- Representar legalmente al organismo y delegar o sustituir por escrito de forma conjunta y mancomunada con la persona titular de la Consejería Jurídica del Poder Ejecutivo del Estado, la representación jurídica del “YUMKA'” para los asuntos en materia penal, civil, laboral, administrativa, fiscal y autoral de acuerdo con la legislación aplicable;
@@ -359,6 +363,8 @@ IV. Los demás bienes y recursos que reciba por cualquier otro título.
 ###### ARTÍCULO 13.
 
 El "YUMKA"" contará con un órgano interno de control, cuyo titular será designado y removido por la Secretaría Anticorrupción y Buen Gobierno y dependerá jerárquica y funcionalmente de la misma, de conformidad con lo establecido en la fracción XLI del artículo 30 de la Ley Orgánica del Poder Ejecutivo del Estado de Tabasco.
+
+*REFORMADO P.O. 8623 DE FECHA 26 DE ABRIL DE 2025*
 
 Tendrá las funciones y responsabilidades que establece la Ley General de Responsabilidades Administrativas, las que señalen otros ordenamientos y lo que disponga la Secretaría Anticorrupción y Buen Gobierno, y contará con la estructura orgánica necesaria para realizar las funciones correspondientes a las autoridades investigadoras y substanciadoras con la finalidad de garantizar la independencia entre ambas en el ejercicio de dichas funciones.
 

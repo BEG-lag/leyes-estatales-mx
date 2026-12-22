@@ -522,9 +522,9 @@ Para potenciar los resultados de las acciones afirmativas y programas de la Secr
 
 *ARTICULO REFORMADO POR DEC. 95, P.O. 22 DE 17 DE MARZO DE 2022.*
 
-###### ARTÍCULO 19 BIS.
+###### ARTÍCULO 19 BIS II.
 
-II. La Secretaría, emitirá las disposiciones reglamentarias correspondientes, para la revisión periódica de ejecución del Programa Sectorial y sus Programas.
+La Secretaría, emitirá las disposiciones reglamentarias correspondientes, para la revisión periódica de ejecución del Programa Sectorial y sus Programas.
 
 Para la instrumentación de los programas señalados en el presente capítulo, en los términos de normatividad legal aplicable, la Secretaría propondrá la participación que corresponda, a las dependencias y entidades de la Administración Pública, y la debida coordinación o colaboración, cuando así se requiera con los Gobiernos Federal y Municipales, así como las acciones que se consideren convenientes con los sectores social y privado, para la ejecución de los programas.
 
@@ -639,8 +639,6 @@ La sociedad cooperativa es una forma de organización social integrada por perso
 ###### ARTÍCULO 32.
 
 Se establecen las siguientes categorías de sociedades cooperativas
-
-:
 
 I. Ordinarias.
 
@@ -1928,8 +1926,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DECRETO No. 465, LXVI LEGISLATURA, PERIÓDICO OFICIAL No. 24 EXT., DE FECHA 1 DE DICIEMBRE DE 2015.
 
-\----------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 96, LXVI LEGISLATURA, PERIODICO OFICIAL No. 23 DE FECHA 19 DE MARZO DE 2017.
 
 ÚNICO.- Se reforma la fracción I del artículo 59 de la Ley de Fomento Económico para el Estado de Durango, para quedar como sigue:
@@ -1945,8 +1941,6 @@ El ciudadano Gobernador del Estado de Durango, sancionará, promulgará y dispon
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo. a los (31) treinta y un días del mes de enero de (2017) dos mil diecisiete.
 
 DIP. JORGE ALEJANDRO SALUM DEL PALACIO, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. SILVIA PATRICIA JIMÉNEZ DELGADO, SECRETARIA. RÚBRICAS.
-
-\--------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 153, LXVII LEGISLATURA, PERIODICO OFICIAL No. 51 DE FECHA 25 DE JUNIO DE 2017.
 
@@ -1968,8 +1962,6 @@ Durango, Dgo. a los (25) veintitrés días del mes de mayo de (2017) dos mil die
 
 DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ, PRESIDENTA; DIP. MARISOL PEÑA RODRIGUEZ, SECRETARIA; DIP. MAR GRECIA OLIVA GUERRERO, SECRETARIA. RÚBRICAS.
 
-\------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 155, LXVI LEGISLATURA, PERIODICO OFICIAL No. 51 DE FECHA 25 DE JUNIO DE 2017.
 
 ARTÍCULO ÚNICO.- Se adiciona un artículo sexto transitorio y se recorre en lo subsecuente el siguiente artículo, de la Ley de Fomento Económico para el Estado de Durango, para quedar en los siguientes términos:
@@ -1977,8 +1969,6 @@ ARTÍCULO ÚNICO.- Se adiciona un artículo sexto transitorio y se recorre en lo
 El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se publique, circule y observe.
 
 DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ, PRESIDENTA; DIP. MARISOL PEÑA RODRIGUEZ, SECRETARIA; DIP. MAR GRECIA OLIVA GUERRERO, SECRETARIA. RÚBRICAS.
-
-\-------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 204, LXVII LEGISLATURA, PERIODICO OFICIAL No. 81 DE FECHA 8 DE OCTUBRE DE 2017.
 
@@ -2000,8 +1990,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. Rosa maría Triana martínez, SECRETARIa; DIP. Elia estrada macias, SECRETARIA. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 205, LXVII LEGISLATURA, PERIODICO OFICIAL No. 89 DE FECHA 5 DE NOVIEMBRE DE 2017.
 
 ARTÍCULO ÚNICO. Se adiciona una sección única con los artículos 47 bis, 47 bis 1 y 47 bis 2 al capítulo V del título II de la Ley de Fomento Económico para el Estado de Durango, para quedar en los siguientes términos:
@@ -2018,13 +2006,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. Rosa maría Triana martínez, SECRETARIa; DIP. Elia estrada macias, SECRETARIA. rúbricas.
 
-\--------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 340, LXVII LEGISLATURA, PERIODICO OFICIAL No. 104 DE FECHA 28 DE DICIEMBRE DE 2017.
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 4, 6, 7, 9, 10, 11, 12, 13, 14, 19, 73, 84, 89 y se adicionan los artículos 14 BIS, 14 BIS 1 y 14 BIS 2 de la Ley de Fomento Económico para el Estado de Durango, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -2050,13 +2036,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en victoria de 
 
 DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. ROSA MARÍA TRIANA MARTÍNEZ, SECRETARIA; DIP. ROSA ISELA DE LA ROCHA NEVÁREZ, SECRETARIA. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 360, LXVII LEGISLATURA, PERIODICO OFICIAL No. 29 DE FECHA 12 DE ABRIL DE 2018.
 
 ARTÍCULO ÚNICO.- Se reforman las fracciones I y VI del artículo 4, 6 fracción XXI, 53 segundo párrafo, 56 fracción IV, 62, 69 fracción VIII, 78 fracción II, 79 y 80, 96, 97, 98, 99, 100, y el Título Sexto; se adicionan la fracción III BIS al artículo 4, un último párrafo al artículo 56, la fracción VI al artículo 78, los artículos 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111 y el Título Séptimo que comprende los artículos 112, 113, 114, 115, 116; y se derogan los artículos 90 y 92 de la Ley de Fomento Económico para el Estado de Durango, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -2069,8 +2053,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo. a los (14) catorce días del mes de Marzo de (2018) dos mil dieciocho.
 
 DIP. JESÚS EVER MEJORADO REYES, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIa; DIP. RODOLFO DORADOR PÉREZ GAVILÁN, SECRETARIO. RÚBRICAS.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 371, LXVII LEGISLATURA, PERIODICO OFICIAL No. 38 DE FECHA 13 DE MAYO DE 2018.
 
@@ -2088,8 +2070,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. JESÚS EVER MEJORADO REYES, PRESIDENTE; DIP. rodolfo dorador pérez gavilán, SECRETARIo; DIP. rosa maría triana martínez, SECRETARIa. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 208, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 98 DE FECHA 8 DE DICIEMBRE DE 2019.
 
 ARTÍCULO ÚNICO. Se reforma la fracción XVIII y se adiciona un último párrafo al artículo 6 de la Ley de Fomento Económico para el Estado de Durango.
@@ -2105,8 +2085,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (13) trece días del mes de noviembre del año (2019) dos mil diecinueve.
 
 DIP. GABRIELA HERNÁNDEZ LÓPEZ, PRESIDENTA; DIP. ELIA DEL CARMEN TOVAR VALERO, SECRETARIA; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA. RÚBRICAS.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 209, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 98 DE FECHA 8 DE DICIEMBRE DE 2019.
 
@@ -2124,8 +2102,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GABRIELA HERNÁNDEZ LÓPEZ, PRESIDENTA; DIP. ELIA DEL CARMEN TOVAR VALERO, SECRETARIA; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 210, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 98 DE FECHA 8 DE DICEMBRE DE 2019.
 
 ARTÍCULO ÚNICO. Se reforma y adiciona el artículo 6, fracción X, de la Ley de Fomento Económico para el Estado de Durango.
@@ -2141,8 +2117,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (13) trece días del mes de noviembre del año (2019) dos mil diecinueve.
 
 DIP. GABRIELA HERNÁNDEZ LÓPEZ, PRESIDENTA; DIP. ELIA DEL CARMEN TOVAR VALERO, SECRETARIA; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA. RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 354, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 79 DE FECHA 1 DE OCTUBRE DE 2020.
 
@@ -2160,8 +2134,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. RIGOBERTO QUIÑONEZ SAMANIEGO, PRESIDENTE; DIP. CLAUDIA JULIETA DOMÍNGUEZ ESPINOZA, SECRETARIA; DIP. JOSÉ LUIS ROCHA MEDINA, SECRETARIO. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 484, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 105 BIS DE FECHA 24 DE DICIEMBRE DE 2020.
 
 ÚNICO. – SE REFORMA LA FRACCIÓN PRIMERA DEL ARTÍCULO 14 BIS DOS; DE LA LEY DE FOMENTO ECONOMICO PARA EL ESTADO DE DURANGO.
@@ -2177,8 +2149,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los 15 (quince) días del mes de diciembre del año 2020 (dos mil veinte).
 
 DIP. RIGOBERTO QUIÑONEZ SAMANIEGO, PRESIDENTE; DIP. CLAUDIA JULIETA DOMINGUEZ ESPINOZA, SECRETARIA; DIP. RAMÓN ROMÁN VÁZQUEZ, SECRETARIO. RÚBRICAS.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 575, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 53 DE FECHA 4 DE JULIO DE 2021.
 
@@ -2196,8 +2166,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTA; DIP. NANCI CAROLINA VÁSQUEZ LUNA, SECRETARIA; DIP. MARIA ELENA GONZÁLEZ RIVERA, SECRETARIA. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 576, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 53 DE FECHA 4 DE JULIO DE 2021.
 
 ARTÍCULO ÚNICO: Se adiciona un Capítulo II bis que contiene el artículo 78 bis y se reforma la fracción VII del artículo 89 a la LEY DE FOMENTO ECONÓMICO PARA EL ESTADO DE DURANGO.
@@ -2213,8 +2181,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (27) veintisiete días del mes de mayo del año (2021) dos mil veintiuno.
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTA; DIP. NANCI CAROLINA VÁSQUEZ LUNA, SECRETARIA; DIP. MARIA ELENA GONZÁLEZ RIVERA, SECRETARIA. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 577, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 53 DE FECHA 4 DE JULIO DE 2021.
 
@@ -2235,8 +2201,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (27) veintisiete días del mes de mayo del año (2021) dos mil veintiuno.
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTA; DIP. NANCI CAROLINA VÁSQUEZ LUNA, SECRETARIA; DIP. MARIA ELENA GONZÁLEZ RIVERA, SECRETARIA. RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 621, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 77 DE FECHA 26 DE SEPTIEMBRE DE 2021.
 
@@ -2262,8 +2226,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. PABLO CESAR AGUILAR PALACIO, PRESIDENTE; DIP. MARÍA ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. Cinthya leticia Martell nevárez, SECRETARIA. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 95, LXIX LEGISLATURA, PERIODICO OFICIAL No. 22 DE FECHA DEL 17 DE MARZO DE 2022.
 
 ÚNICO. – SE REFORMA EL PRIMER PÁRRAFO Y SE ADICIONA UN TERCER PÁRRAFO AL ARTÍCULO 19 BIS I; SE ADICIONA UN SEGUNDO PÁRRAFO A LA FRACCIÓN VI DEL ARTÍCULO 48; Y SE ADICIONA LA FRACCIÓN OCTAVA AL ARTÍCULO 57 DE LA LEY DE FOMENTO ECONOMICO PARA EL ESTADO DE DURANGO.
@@ -2277,8 +2239,6 @@ SEGUNDO. -Se derogan todas aquellas disposiciones que se opongan al presente dec
 El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se publique, circule y observe
 
 DIP. GERARDO GALAVIZ MARTÍNEZ, PRESIDENTE; DIP. SUGHEY ADRIANA RODRÍGUEZ, SECRETARIA; DIP. ALEJANDRA DEL VALLE RODRÍGUEZ, SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 96, LXIX LEGISLATURA, PERIODICO OFICIAL No. 22 DE FECHA DEL 17 DE MARZO DE 2022.
 
@@ -2296,13 +2256,11 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 
 DIP. GERARDO GALAVIZ MARTÍNEZ, PRESIDENTE; DIP. SUGHEY ADRIANA RODRÍGUEZ, SECRETARIA; DIP. ALEJANDRA DEL VALLE RODRÍGUEZ, SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 242, LXIX LEGISLATURA, PERIODICO OFICIAL No. 93 DE FECHA DEL 20 DE NOVIEMBRE DE 2022.
 
 ÚNICO. – Se reforma la fracción XXVIII del artículo 6, se adiciona la fracción XXIX, recorriéndose la anterior, de manera subsecuente, para pasar a ser la fracción XXX; y se reforma el inciso a. de la fracción I, del apartado B. del artículo 56 , todas de la LEY DE FOMENTO ECONOMICO PARA EL ESTADO DE DURANGO.
 
-A R T Í C U L O S T R A N S I T O R I O S
+**ARTÍCULOS TRANSITORIOS**
 
 PRIMERO. - El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango
 
@@ -2314,13 +2272,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 244, LXIX LEGISLATURA, PERIODICO OFICIAL No. 93 DE FECHA DEL 20 DE NOVIEMBRE DE 2022.
 
 ÚNICO. – Se adicionan la fracción V al artículo 43, y la fracción XIII al artículo 69, de la LEY DE FOMENTO ECONÓMICO PARA EL ESTADO DE DURANGO.
 
-A R T Í C U L O S T R A N S I T O R I O S
+**ARTÍCULOS TRANSITORIOS**
 
 PRIMERO. - El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -2332,13 +2288,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 362, LXIX LEGISLATURA, PERIODICO OFICIAL No. 37 DE FECHA DEL 7 DE MAYO DE 2023.
 
 ÚNICO. – SE ADICIONAN UN TERCERO Y CUARTO PÁRRAFOS AL ARTÍCULO 47, DE LA LEY DE FOMENTO ECONÓMICO PARA EL ESTADO DE DURANGO.
 
-A R T Í C U L O S T R A N S I T O R I O S
+**ARTÍCULOS TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -2349,8 +2303,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (25.) veinticinco días del mes de abril del año (2023) dos mil veintitrés.
 
 DIP. BERNABÉ AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 208, LXX LEGISLATURA, PERIODICO OFICIAL No. 87 DE FECHA DEL 30 DE OCTUBRE DE 2025.
 
@@ -2368,13 +2320,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GABRIELA VÁZQUEZ CHACÓN PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO SECRETARIO.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 209, LXX LEGISLATURA, PERIODICO OFICIAL No. 87 DE FECHA DEL 30 DE OCTUBRE DE 2025.
 
 Único. - Se adicionan los artículos 50 Bis, 50 Ter, 50 Quáter y 50 Quinquies de la Ley de Fomento Económico para el Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -2387,8 +2337,6 @@ El ciudadano Gobernador del Estado sancionará, promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (08) ocho días del mes de octubre del año (2025) dos mil veinticinco.
 
 DIP. GABRIELA VÁZQUEZ CHACÓN PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO SECRETARIO.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 210, LXX LEGISLATURA, PERIODICO OFICIAL No. 87 DE FECHA DEL 30 DE OCTUBRE DE 2025.
 

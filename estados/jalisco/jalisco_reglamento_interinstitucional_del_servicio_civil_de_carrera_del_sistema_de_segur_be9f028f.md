@@ -135,8 +135,6 @@ V. El presidente de la Comisión.
 
 El Comité sesionará de forma ordinaria bimestralmente, y extraordinaria, previa convocatoria del Presidente, cuantas veces sea necesario
 
-.
-
 Para que la Comisión sesiones válidamente, se requiere la presencia de por lo menos, la mitad más uno de sus miembros.
 
 ###### Artículo 11.

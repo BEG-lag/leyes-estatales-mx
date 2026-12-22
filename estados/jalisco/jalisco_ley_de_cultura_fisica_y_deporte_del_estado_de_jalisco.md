@@ -986,13 +986,13 @@ VÍCTOR MANUEL GONZÁLEZ ROMERO
 
 (RÚBRICA)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25421/LX/15
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25421/LX/15**
 
 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 Segundo. Los gobiernos municipales y los organizadores deportivos disponen de un plazo de sesenta días para adecuar sus disposiciones reglamentarias para el cumplimiento del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28443/LXII/21
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28443/LXII/21**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

@@ -1052,9 +1052,7 @@ I. Tener ciudadanía chiapaneca, en pleno goce de sus derechos civiles y políti
 
 II. Poseer título de nivel licenciatura en las áreas de informática, con la experiencia comprobada de al menos cinco años en el ámbito profesional.
 
-L I B R O S E G U N D O
-
-DE LOS PROCEDIMIENTOS PARLAMENTARIOS
+## LIBRO SEGUNDO · DE LOS PROCEDIMIENTOS PARLAMENTARIOS
 
 ### Título Primero · De la Cámara de Diputados
 

@@ -14,6 +14,10 @@ audit_date: '2026-12-19'
 
 # Ley para la Atención Integral del Cáncer de Mama del Distrito Federal
 
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### Capítulo Único · Disposiciones Generales
+
 ###### Artículo 1°.
 
 La presente Ley es de orden público e interés general, y tiene por objeto establecer los lineamientos para la promoción de la salud, prevención, diagnóstico, atención, tratamiento, rehabilitación, control y vigilancia epidemiológica del cáncer de mama en el Distrito Federal.
@@ -66,13 +70,9 @@ La prestación de servicios de atención médica que ofrezca el Gobierno del Dis
 
 Para garantizar el control de calidad de los servicios de salud relacionados con la prevención, diagnóstico, atención y tratamiento del cáncer de mama, la Secretaría de Salud, a través de la Agencia de Protección Sanitaria, dispondrá de las medidas y acciones necesarias para que cumplan con las disposiciones jurídicas en la materia.
 
-T Í T U L O S E G U N D O
+### TÍTULO SEGUNDO · DE LA COORDINACIÓN PARA LA ATENCIÓN INTEGRAL DEL CÁNCER DE MAMA EN EL DISTRITO FEDERAL
 
-D E L A C O O R D I N A C I Ó N P A R A L A A T E N C I Ó N I N T E G R A L D E L C Á N C E R D E M A M A E N E L D I S T R I T O F E D E R A L
-
-C A P Í T U L O Ú N I C O
-
-D e l a C o o r d i n a c i ó n p a r a l a A t e n c i ó n I n t e g r a l d e l C á n c e r d e M a m a e n e l D i s t r i t o F e d e r a l
+#### CAPÍTULO ÚNICO · De la Coordinación para la Atención Integral del Cáncer de Mama en el Distrito Federal
 
 ###### Artículo 6°.
 
@@ -118,11 +118,9 @@ El Instituto de la Mujeres del Distrito Federal coadyuvará con la Secretaría d
 
 Como instancia rectora en la institucionalización de la perspectiva de género, formulará los lineamientos necesarios para que la aplicación de las disposiciones de la presente Ley se realice atendiendo las necesidades diferenciadas en función del género, dando seguimiento al cumplimiento de las mismas.
 
-T Í T U L O T E R C E R O
+### TÍTULO TERCERO · DEL PROGRAMA DE ATENCIÓN INTEGRAL DEL CÁNCER DE MAMA D E L D I S T R I T O F E D E R A L
 
-D E L P R O G R A M A D E A T E N C I Ó N I N T E G R A L D E L C Á N C E R D E M A M A D E L D I S T R I T O F E D E R A L
-
-C A P Í T U L O P R I M E R O D i s p o s i c i o n e s G e n e r a l e s
+#### CAPÍTULO PRIMERO · Disposiciones Generales
 
 ###### Artículo 10°.
 
@@ -162,7 +160,7 @@ X. Campañas de información sobre prevención y detección oportuna de cáncer 
 
 Las acciones de diagnóstico, tratamiento y rehabilitación integral serán las que determinen la Secretaría de Salud, de conformidad a lo establecido en la presente Ley, los lineamientos de operación del Programa de Atención Integral del Cáncer de Mama del Distrito Federal y la Norma Oficial Mexicana en materia de cáncer de mama.
 
-C A P Í T U L O S E G U N D O D e l a P r e v e n c i ó n
+#### CAPÍTULO SEGUNDO · De la Prevención
 
 ###### Artículo 14.
 
@@ -184,7 +182,7 @@ IV. De estilos de vida.
 
 Las autoridades respectivas enfocarán la política de prevención para promover conductas favorables a la salud que disminuyan el riesgo de desarrollar cáncer de mama, atendiendo a las especificaciones de cada factor de riesgo de acuerdo a los lineamientos de operación del Programa de Atención Integral del Cáncer de Mama del Distrito Federal y la Norma Oficial Mexicana en materia de cáncer de mama.
 
-C A P Í T U L O T E R C E R O D e l a C o n s e j e r í a
+#### CAPÍTULO TERCERO · De la Consejería
 
 ###### Artículo 16.
 
@@ -202,7 +200,7 @@ Deberá preservarse en todo momento el carácter privado y la absoluta confidenc
 
 Las autoridades deberán disponer las medidas a efecto de contar con personal de salud que brinde consejería a la que se refiere el presente Capítulo, el cual debe haber recibido capacitación específica y estar ampliamente informado sobre los factores de riesgo, la detección, el diagnóstico, tratamiento y rehabilitación integral del cáncer de mama.
 
-C A P Í T U L O C U A R T O D e l a D e t e c c i ó n
+#### CAPÍTULO CUARTO · De la Detección
 
 ###### Artículo 19.
 
@@ -256,7 +254,7 @@ Se deberá notificar en el momento de la entrega de resultados de la mastografí
 
 En todos los casos, la entrega de resultados a los que se refiere el presente artículo será de carácter privado.
 
-C A P Í T U L O Q U I N T O D e l D i a g n ó s t i c o
+#### CAPÍTULO QUINTO · Del Diagnóstico
 
 ###### Artículo 26.
 
@@ -268,7 +266,7 @@ Las valoraciones clínicas, estudios de imagen y, en su caso, histopatológicos 
 
 La Secretaría de Salud del Distrito Federal verificará que cumplan dichos lineamientos las unidades médicas que disponga tanto en equipo, insumos y personal, garantizando de manera suficiente de esos recursos para la prestación de los servicios a los que se refiere el presente Capítulo.
 
-C A P Í T U L O S E X T O D e l T r a t a m i e n t o
+#### CAPÍTULO SEXTO · Del Tratamiento
 
 ###### Artículo 28.
 
@@ -286,7 +284,7 @@ La Secretaría de Salud del Distrito Federal dispondrá de unidades médicas, pe
 
 Para dar cumplimiento a esta disposición, podrá suscribir convenios con instituciones de salud a nivel federal, en los términos a los que se refiere el artículo 8° de la presente Ley.
 
-C A P Í T U L O S É P T I M O D e l a R e h a b i l i t a c i ó n I n t e g r a l
+#### CAPÍTULO SÉPTIMO · De la Rehabilitación Integral
 
 ###### Artículo 31.
 
@@ -296,11 +294,9 @@ La rehabilitación incluirá la reconstrucción mamaria para las personas de baj
 
 La Secretaría de Salud del Distrito Federal, para dar cumplimiento a esta disposición, podrá suscribir convenios con instituciones de salud a nivel federal, en los términos a los que se refiere el artículo 8° de la presente Ley.
 
-T Í T U L O C U A R T O
+### TÍTULO CUARTO · DEL CONTROL Y VIGILANCIA EPIDEMIOLÓGICA DEL CÁNCER DE MAMA EN EL DISTRITO FEDERAL
 
-D E L C O N T R O L Y V I G I L A N C I A E P I D E M I O L Ó G I C A D E L C Á N C E R D E M A M A E N E L D I S T R I T O F E D E R A L
-
-C A P Í T U L O Ú N I C O D e l o s S i s t e m a s d e C o n t r o l y V i g i l a n c i a E p i d e m i o l ó g i c a
+#### CAPÍTULO ÚNICO · De los Sistemas de Control y Vigilancia Epidemiológica
 
 ###### Artículo 32.
 
@@ -322,11 +318,9 @@ La Secretaría de Salud integrará un sistema de información que contenga los d
 
 La información sobre el control y vigilancia epidemiológica del cáncer de mama en el Distrito Federal será remitida a la Secretaría de Salud del Gobierno Federal de manera trimestral o cuando así sea requerida, a efecto de que se integre al Sistema Nacional de Vigilancia Epidemiológica, dando cuenta de dicha situación a la Asamblea Legislativa del Distrito Federal.
 
-T Í T U L O Q U I N T O
+### TÍTULO QUINTO · DE LOS RECURSOS PARA LA APLICACIÓN DEL PROGRAMA DE ATENCIÓN INTEGRAL DEL CÁNCER DE MAMA DEL DISTRITO FEDERAL
 
-D E L O S R E C U R S O S P A R A L A A P L I C A C I Ó N D E L P R O G R A M A D E A T E N C I Ó N I N T E G R A L D E L C Á N C E R D E M A M A D E L D I S T R I T O F E D E R A L
-
-C A P Í T U L O P R I M E R O D e l P r e s u p u e s t o
+#### CAPÍTULO PRIMERO · Del Presupuesto
 
 ###### Artículo 36.
 
@@ -354,7 +348,7 @@ Las Dependencias, Órganos Desconcentrados, Delegaciones y Entidades que integra
 
 El Instituto de las Mujeres del Distrito Federal auxiliará a la Secretaría de Salud en las gestiones necesarias para que el presupuesto del Programa de Atención Integral del Cáncer de Mama se conforme con recursos que provengan de cualquier otro programa, fondo federal, del sector privado o de organismos internacionales.
 
-C A P Í T U L O S E G U N D O D e l a I n f r a e s t r u c t u r a , e q u i p o e i n s u m o s
+#### CAPÍTULO SEGUNDO · De la Infraestructura, equipo e insumos
 
 ###### Artículo 39.
 
@@ -380,7 +374,7 @@ La Asamblea Legislativa del Distrito Federal está obligada a la asignación de 
 
 La Secretaría de Salud emitirá un programa de verificación y mantenimiento a las unidades médicas y equipo que presten los servicios del Programa de Atención Integral del Cáncer de Mama, para su adecuado funcionamiento.
 
-C A P Í T U L O T E R C E R O D e l P e r s o n a l
+#### CAPÍTULO TERCERO · Del Personal
 
 ###### Artículo 43.
 
@@ -392,13 +386,9 @@ Para dar cumplimiento a esta disposición, podrá suscribir convenios de colabor
 
 El Instituto de las Mujeres del Distrito Federal capacitará, en materia de perspectiva de género, al personal al que se refiere el artículo anterior, con la finalidad de que las bases para la prestación de los servicios del Programa de Atención Integral del Cáncer de Mama, sean el respeto de los derechos de las mujeres y las necesidades diferenciadas en función del género, además de los conocimientos que se requieren en materia de cáncer de mama.
 
-T Í T U L O S E X T O
+### TÍTULO SEXTO · DEL COMITÉ TÉCNICO DE EVALUACIÓN Y SEGUIMIENTO DEL PROGRAMA DE ATENCIÓN INTEGRAL DEL CÁNCER DE MAMA DEL DISTRITO FEDERAL
 
-D E L C O M I T É T É C N I C O D E E V A L U A C I Ó N Y S E G U I M I E N T O D E L P R O G R A M A D E A T E N C I Ó N I N T E G R A L D E L C Á N C E R D E M A M A D E L D I S T R I T O F E D E R A L
-
-C A P Í T U L O Ú N I C O
-
-D e l C o m i t é T é c n i c o d e E v a l u a c i ó n y S e g u i m i e n t o d e l P r o g r a m a d e A t e n c i ó n I n t e g r a l d e l C á n c e r d e M a m a d e l D i s t r i t o F e d e r a l
+#### CAPÍTULO ÚNICO · Del Comité Técnico de Evaluación y Seguimiento del Programa de Atención Integral del Cáncer de Mama del Distrito Federal
 
 ###### Artículo 45.
 
@@ -454,7 +444,7 @@ El Instituto de las Mujeres formulará recomendaciones a la Secretaría de Salud
 
 Las recomendaciones y sus respectivos informes a los que se refiere el presente artículo, se harán del conocimiento de las sesiones del Comité Técnico de Evaluación y Seguimiento del Programa de Atención Integral del Cáncer de Mama del Distrito Federal.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO.- El presente Decreto entrará en vigor el 1° de enero de 2011, salvo las disposiciones contenidas en el TÍTULO QUINTO que entrarán en vigor el 1°de julio de 2011 a efecto de que se realicen las previsiones y asignaciones de gasto a las que se refiere la presente Ley para el Ejercicio Fiscal de 2012.
 
@@ -472,7 +462,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los diecinueve días 
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veinte días del mes de enero del año dos mil once.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ÁNGEL ÁVILA PÉREZ.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE FINANZAS, ARMANDO LOPEZ CARDENAS.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, MARTI BATRES GUADARRAMA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA ATENCIÓN INTEGRAL DEL CÁNCER DE MAMA EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 7 DE AGOSTO DE 2013.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA ATENCIÓN INTEGRAL DEL CÁNCER DE MAMA EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 7 DE AGOSTO DE 2013.**
 
 PRIMERO.- decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial El presente del Distrito Federal.
 
@@ -486,7 +476,7 @@ PRIMERO: El presente decreto entrará en vigor al día siguiente de su publicaci
 
 SEGUNDO: Remítase al Jefe de Gobierno para su publicación en la Gaceta Oficial del Distrito Federal y en el Diario Oficial de la Federación para su mayor difusión.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES A LA LEY PARA LA ATENCIÓN INTEGRAL DEL CÁNCER DE MAMA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 15 DE SEPTIEMBRE DE 2016.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES A LA LEY PARA LA ATENCIÓN INTEGRAL DEL CÁNCER DE MAMA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 15 DE SEPTIEMBRE DE 2016.**
 
 PRIMERO. Publíquese en la Gaceta Oficial del Distrito Federal.
 

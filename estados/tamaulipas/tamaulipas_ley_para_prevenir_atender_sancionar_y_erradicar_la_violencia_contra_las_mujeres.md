@@ -4,7 +4,7 @@ slug: tamaulipas_ley_para_prevenir_atender_sancionar_y_erradicar_la_violencia_co
 kind: ley
 jurisdiction: Tamaulipas
 last_reform: '2026-09-29'
-articles: 57
+articles: 65
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20para%20Prevenir_Atender_Sancionar%20y%20Erradicar%20la%20Violencia%20contra%20las%2029-09-2026-1.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
@@ -590,7 +590,7 @@ https://po.tamaulipas.gob.mx/wp-content/uploads/2022/01/cxlvii-09-200122F.pdf
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2022/01/cxlvii-09-200122F.pdf
 
-Artículo 9 Qinquies.
+###### Artículo 9 Qinquies.
 
 1\. Las órdenes de protección se deberán dictar e implementar con base en los siguientes principios:
 
@@ -830,7 +830,7 @@ https://po.tamaulipas.gob.mx/wp-content/uploads/2022/01/cxlvii-09-200122F.pdf
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2022/01/cxlvii-09-200122F.pdf
 
-Artículo 9 Sexdecies.
+###### Artículo 9 Sexdecies.
 
 En los casos donde la persona agresora pertenezca a los cuerpos policiacos, militares o de seguridad, ya sea de corporaciones públicas o privadas, la autoridad deberá retirar el arma de cargo o de cualquier otra que tenga registrada.
 
@@ -838,7 +838,7 @@ En los casos donde la persona agresora pertenezca a los cuerpos policiacos, mili
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2022/01/cxlvii-09-200122F.pdf
 
-Artículo 9 Septendecies.
+###### Artículo 9 Septendecies.
 
 1\. Al momento de dictarse sentencia las autoridades judiciales competentes determinarán las órdenes de protección y medidas similares que deban dictarse de manera temporal o durante el tiempo que dure la sentencia.
 
@@ -848,7 +848,7 @@ Artículo 9 Septendecies.
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2022/01/cxlvii-09-200122F.pdf
 
-Artículo 9 Octodecies.
+###### Artículo 9 Octodecies.
 
 1\. Por ninguna circunstancia las autoridades administrativas, el Ministerio Público o el órgano jurisdiccional notificará de sus actuaciones a la persona agresora a través de la víctima. Cualquier notificación es responsabilidad exclusiva de la autoridad.
 
@@ -860,7 +860,7 @@ Artículo 9 Octodecies.
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2022/01/cxlvii-09-200122F.pdf
 
-Artículo 9 Novodecies.
+###### Artículo 9 Novodecies.
 
 A ninguna mujer o niña y sus hijas e hijos en situación de violencia, que solicite orden de protección se le podrá requerir que acredite su situación migratoria, ni cualquier otro elemento que impida su derecho al acceso a la justicia y la protección.
 
@@ -868,7 +868,7 @@ A ninguna mujer o niña y sus hijas e hijos en situación de violencia, que soli
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2022/01/cxlvii-09-200122F.pdf
 
-Artículo 9 Vicies
+###### Artículo 9 Vicies.
 
 Las órdenes de protección deberán ser registradas en el Banco Nacional de Datos e Información sobre Casos de Violencia contra las Mujeres.
 
@@ -876,7 +876,7 @@ Las órdenes de protección deberán ser registradas en el Banco Nacional de Dat
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2022/01/cxlvii-09-200122F.pdf
 
-Artículo 9 Unvicies.
+###### Artículo 9 Unvicies.
 
 La Procuraduría de Protección a Niñas, Niños y Adolescentes, deberán solicitar las órdenes de protección a las autoridades correspondientes de manera oficiosa de conformidad con las disposiciones normativas aplicables.
 
@@ -884,7 +884,7 @@ La Procuraduría de Protección a Niñas, Niños y Adolescentes, deberán solici
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2022/01/cxlvii-09-200122F.pdf
 
-Artículo 9 Duovicies.
+###### Artículo 9 Duovicies.
 
 Se entenderá en los términos de esta ley por mujer también, a niñas y adolescentes; en el caso de mujeres mayores de 12 años de edad, éstas podrán solicitar por sí mismas a las autoridades competentes que las representen en sus solicitudes y acciones, a efecto de que las autoridades correspondientes puedan de manera oficiosa dar el otorgamiento de las órdenes. Cuando se trate de personas menores de 12 años de edad, cualquier persona que tenga conocimiento de un hecho violento en su contra o la niña, a través de sus representantes, podrá informar a las autoridades competentes para que éstas de manera oficiosa otorguen las órdenes correspondientes.
 
@@ -1446,7 +1446,7 @@ Dado en la residencia del Poder Ejecutivo, en Ciudad Victoria, Capital del Estad
 
 ATENTAMENTE.- “SUFRAGIO EFECTIVO. NO REELECCIÓN”.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- EUGENIO HERNÁNDEZ FLORES.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.- ANTONIO MARTÍNEZ TORRES.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. LXI-36, DEL 18 DE MAYO DE 2011 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 63, DEL 26 DE MAYO DE 2011.
 
@@ -1626,7 +1626,7 @@ ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día siguiente al de 
 
 38\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. 66-264, DEL 18 de MARZO DEL 2025 Y PUBLICADO EN EL PERIÓDICO OFICIAL EXTRAORDINARIO No. 19, DEL 28 DE MARZO DEL 2025.
 
-ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
 39\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. 66-528, DEL 30 DE OCTUBRE DEL 2025 Y PUBLICADO EN EL PERIÓDICO OFICIAL EXTRAORDINARIO No. 48, DEL 07 DE NOVIEMBRE DEL 2025.
 

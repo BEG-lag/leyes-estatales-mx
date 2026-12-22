@@ -720,7 +720,7 @@ Artículo Segundo.- Dentro del plazo de treinta días siguientes al de inicio de
 
 Dado en la Sala de Comisiones del Poder Legislativo, a los catorce días del mes de Diciembre del dos mil seis en la Ciudad de La Paz, Baja California Sur. PRESIDENTE.- DIP. ARMANDO NARANJO RIVERA.- Rúbrica. SECRETARIO.- DIP. ARTURO PEÑA VALLES.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 2134
 

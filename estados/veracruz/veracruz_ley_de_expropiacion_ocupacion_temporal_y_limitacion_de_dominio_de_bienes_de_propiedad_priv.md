@@ -303,7 +303,7 @@ Juan Carlos Castro Pérez Diputado Secretario
 
 Por lo tanto en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/001143 de los diputados presidente y secretario de la Sexagésima Segunda Legislatura del Honorable Congreso del Estado, mando se publique y se le de cumplimiento. Residencia del Poder Ejecutivo Estatal, a los trece días del mes de julio del año dos mil doce.
 
-A t e n t a m e n t e
+Atentamente
 
 Sufragio efectivo. No reelección
 

@@ -4,7 +4,7 @@ slug: jalisco_ley_organica_de_la_universidad_de_guadalajara
 kind: ley
 jurisdiction: Jalisco
 last_reform: '2021-09-09'
-articles: 101
+articles: 102
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20Org%C3%A1nica%20de%20la%20Universidad%20de%20Guadalajara-111126.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
@@ -830,37 +830,39 @@ El Contralor General dependerá del Consejo General Universitario, quien lo desi
 
 Para ser designado deberá cumplir con los requisitos que establece la fracción VII del Artículo 35 Bis de la Constitución Política del Estado de Jalisco.
 
-Artículo 49-A.- El procedimiento para la elección del Contralor General deberá ser el siguiente:
+###### Artículo 49-A.
+
+El procedimiento para la elección del Contralor General deberá ser el siguiente:
 
 I. El Consejo Social de la Universidad debe publicar la convocatoria, preferentemente dentro del tercer mes anterior a que fenezca el nombramiento del Contralor que termina su encargo;
 
-II. La convocatoria pública debe contener cuando menos lo siguiente:
+II. La convocatoria pública debe contener cuando menos lo siguiente:
 
-a) Cargo vacante, periodo de duración y fecha determinada o determinable de inicio del periodo;
+a) Cargo vacante, periodo de duración y fecha determinada o determinable de inicio del periodo;
 
 b) Requisitos de elegibilidad y documentos para acreditarlos;
 
 c) Lugar, fechas y horarios para el registro de aspirantes;
 
-d) El procedimiento de elección establecido en la norma interna de la Universidad de Guadalajara, respetando su autonomía;
+d) El procedimiento de elección establecido en la norma interna de la Universidad de Guadalajara, respetando su autonomía;
 
-e) Determinar una fecha límite para que el Consejo General elija al titular;
+e) Determinar una fecha límite para que el Consejo General elija al titular;
 
-f) Establecer un procedimiento en caso de que el Consejo General no resuelva la elección en el plazo establecido o de que ningún candidato alcance la votación requerida;
+f) Establecer un procedimiento en caso de que el Consejo General no resuelva la elección en el plazo establecido o de que ningún candidato alcance la votación requerida;
 
-III. El periodo de registro de aspirantes no debe ser inferior a dos días;
+III. El periodo de registro de aspirantes no debe ser inferior a dos días;
 
-IV. Una vez que se cierre el registro de aspirantes, el Consejo Social debe realizar entrevistas públicas a cada uno de los aspirantes, para ampliar la información sobre su trayectoria profesional y conocer su plan de trabajo;
+IV. Una vez que se cierre el registro de aspirantes, el Consejo Social debe realizar entrevistas públicas a cada uno de los aspirantes, para ampliar la información sobre su trayectoria profesional y conocer su plan de trabajo;
 
-V. El Consejo Social deberá emitir y presentar al Consejo General el dictamen con la terna propuesta;
+V. El Consejo Social deberá emitir y presentar al Consejo General el dictamen con la terna propuesta;
 
-VI. El Consejo General debe aprobar la terna de candidatos, por mayoría simple;
+VI. El Consejo General debe aprobar la terna de candidatos, por mayoría simple;
 
-VII. Una vez aprobada la terna, el Consejo General debe elegir al Contralor, de entre los candidatos propuestos, por el voto de cuando menos las dos terceras partes de la integración del Consejo General;
+VII. Una vez aprobada la terna, el Consejo General debe elegir al Contralor, de entre los candidatos propuestos, por el voto de cuando menos las dos terceras partes de la integración del Consejo General;
 
-VIII. Si ningún candidato alcanza la votación requerida o el Consejo General no resuelve la elección en el plazo señalado en la convocatoria, se entiende que se rechaza la terna propuesta, y se declara desierta la convocatoria y se emite una nueva en la que podrán participar los aspirantes registrados en la anterior convocatoria; y
+VIII. Si ningún candidato alcanza la votación requerida o el Consejo General no resuelve la elección en el plazo señalado en la convocatoria, se entiende que se rechaza la terna propuesta, y se declara desierta la convocatoria y se emite una nueva en la que podrán participar los aspirantes registrados en la anterior convocatoria; y
 
-IX. El Contralor General electo debe rendir la protesta de ley ante el Consejo General Universitario, previo a tomar posesión del cargo.
+IX. El Contralor General electo debe rendir la protesta de ley ante el Consejo General Universitario, previo a tomar posesión del cargo.
 
 ### TÍTULO QUINTO · De los Organos de Gobierno y Autoridades
 
@@ -1686,19 +1688,19 @@ El Secretario General de Gobierno
 
 Lic. José Luis Leal Sanabria
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 15763
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 15763**
 
 UNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 15786
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 15786**
 
 UNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 18800
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 18800**
 
 UNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 19871
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 19871**
 
 Primero.- El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -1706,17 +1708,17 @@ Segundo.- Se derogan todas aquellas disposiciones que contravengan este decreto.
 
 Tercero.- Los trabajadores académicos, administrativos y de confianza no directivos, que antes de la entrada en vigor de esta reforma, cuenten con un contrato o nombramiento vigente definitivo y reúnan los requisitos establecidos en las fracciones III y IV del artículo 18 de la Ley Orgánica de la Universidad de Guadalajara que se derogan con este decreto, conservarán su derecho a jubilarse bajo estas disposiciones, el cual podrán ejercerlo en el momento en que así lo decidan.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28402
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28402**
 
 ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28438
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28438**
 
-PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-SEGUNDO. Se otorga un plazo de 365 días hábiles al poder ejecutivo para que realice todas las adecuaciones y armonizaciones en sus normativas reglamentarias de cada una de las entidades que se regulan por las legislaciones reformadas en el presente.
+SEGUNDO. Se otorga un plazo de 365 días hábiles al poder ejecutivo para que realice todas las adecuaciones y armonizaciones en sus normativas reglamentarias de cada una de las entidades que se regulan por las legislaciones reformadas en el presente.
 
-TERCERO. Conforme a lo establecido en el artículo 3.° fracción VII de la Constitución Política de los Estados Unidos Mexicanos, así como, al artículo 2.° De la Ley General de Educación Superior y respetando la autonomía de la Universidad de Guadalajara, se solicita a la Presidencia de la Mesa Directiva para que se gire comunicación institucional con el Rector General de la Universidad de Guadalajara, en su carácter de Presidente del Consejo General, para que realice la consulta previa, libre e informada a su comunidad universitaria, a los órganos de gobierno competentes de la universidad o institución de educación superior y envíe la respuesta explícita de su máximo órgano de gobierno colegiado, a fin de poder anexar dicha respuesta al presente dictamen, el presente dictamen será votado en la sesión que sea agendado dentro de los plazos y términos que corresponden en su la Ley Orgánica del Poder Legislativo.
+TERCERO. Conforme a lo establecido en el artículo 3.° fracción VII de la Constitución Política de los Estados Unidos Mexicanos, así como, al artículo 2.° De la Ley General de Educación Superior y respetando la autonomía de la Universidad de Guadalajara, se solicita a la Presidencia de la Mesa Directiva para que se gire comunicación institucional con el Rector General de la Universidad de Guadalajara, en su carácter de Presidente del Consejo General, para que realice la consulta previa, libre e informada a su comunidad universitaria, a los órganos de gobierno competentes de la universidad o institución de educación superior y envíe la respuesta explícita de su máximo órgano de gobierno colegiado, a fin de poder anexar dicha respuesta al presente dictamen, el presente dictamen será votado en la sesión que sea agendado dentro de los plazos y términos que corresponden en su la Ley Orgánica del Poder Legislativo.
 
 TABLA DE REFORMAS Y ADICIONES
 
@@ -1732,7 +1734,7 @@ DECRETO 19871.-Se reforma el art. 18 último párrafo, se adicionan los artícul
 
 DECRETO NÚMERO 28402/LXII/21.- Se adiciona un último párrafo del artículo 30 de la Ley Orgánica de la Universidad de Guadalajara. Julio 06 de 2021. Secc. IV
 
-DECRETO 28438/LXII/21.- Se reforma el artículo 49 y se adiciona un artículo 49 A de la Ley Orgánica de la Universidad de Guadalajara.- Sep. 9, 2021 sec. IV.
+DECRETO 28438/LXII/21.- Se reforma el artículo 49 y se adiciona un artículo 49 A de la Ley Orgánica de la Universidad de Guadalajara.- Sep. 9, 2021 sec. IV.
 
 F.E.-Ago. 2 de 1994.
 

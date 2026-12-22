@@ -2736,7 +2736,7 @@ Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Franc
 
 DECRETO 245, QUE REFORMÓ LOS ARTÍCULOS 140, 142 Y 143 DE LA LEY DE SEGURIDAD PÚBLICA DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXI LEGISLATURA, PUBLICADO EN EL PERIODICIO OFICIAL DEL ESTADO No. 5726 DE FECHA 12 DE MAYO DE 2015.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor tres días después de su publicación en el Periódico Oficial del Estado.
 
@@ -2772,7 +2772,7 @@ C. Balbina Alejandra Hidalgo Zavala, Diputada Presidenta.- C. Irayde del Carmen 
 
 DECRETO 44, QUE REFORMÓ LOS ARTÍCULOS 52, 55, PÁRRAFO PRIMERO, Y 56, TODOS DE LA LEY DE SEGURIDAD PÚBLICA DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 1647 SEGUNDA SECCIÓN DE FECHA 24 DE MARZO DE 2022.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

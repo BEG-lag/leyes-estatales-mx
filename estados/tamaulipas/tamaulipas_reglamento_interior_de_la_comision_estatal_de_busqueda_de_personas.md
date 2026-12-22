@@ -34,9 +34,9 @@ De acuerdo con los principios que rigen su funcionamiento, la Comisión aplicar�
 
 I. La Comisión Estatal de Búsqueda de Personas, a través de su titular y sus unidades administrativas,
 
-conducirá́ sus actividades en forma programada para fomentar, conducir, vigilar y evaluar la política
+conducirá sus actividades en forma programada para fomentar, conducir, vigilar y evaluar la política
 
-estatal en materia de personas desaparecidas y no localizadas, así́ como para llevar a cabo las acciones de fomento, regulación y control necesarias para una adecuada gestión y administración en el ámbito de su competencia, en concordancia con los Planes Nacional y Estatal de Desarrollo;
+estatal en materia de personas desaparecidas y no localizadas, así como para llevar a cabo las acciones de fomento, regulación y control necesarias para una adecuada gestión y administración en el ámbito de su competencia, en concordancia con los Planes Nacional y Estatal de Desarrollo;
 
 II. El personal de la Comisión Estatal de Búsqueda de Personas prestará sus servicios conforme a los principios de efectividad, exhaustividad, debida diligencia, enfoque diferencial y especializado, enfoque humanitario, gratuidad, igualdad y no discriminación, interés superior de la niñez, máxima protección, no revictimización, participación conjunta, perspectiva de género, presunción de vida y verdad; y
 
@@ -106,7 +106,7 @@ Cada área administrativa contará con el personal profesional, técnico y admin
 
 ###### ARTÍCULO 9.
 
-Al frente de las actividades administrativas de la Comisión habrá una persona titular, quien durará en el cargo cuatro años a partir de su designación y para el desempeño de sus funciones se auxiliará de las unidades administrativas establecidas en este Reglamento, así́ como del personal técnico y administrativo que las necesidades del servicio requieran y el presupuesto asignado lo permita.
+Al frente de las actividades administrativas de la Comisión habrá una persona titular, quien durará en el cargo cuatro años a partir de su designación y para el desempeño de sus funciones se auxiliará de las unidades administrativas establecidas en este Reglamento, así como del personal técnico y administrativo que las necesidades del servicio requieran y el presupuesto asignado lo permita.
 
 ###### ARTÍCULO 10.
 
@@ -172,7 +172,7 @@ XXIX. Elaborar diagnósticos periódicos, que permitan conocer la existencia de 
 
 XXX. Suministrar, sistematizar, analizar y actualizar la información de hechos y datos sobre la desaparición de personas;
 
-XXXI. Supervisar la elaboración de informes de análisis de contexto que incorporen a los procesos de búsqueda, elementos sociológicos, antropológicos y victimológicos, a fin de fortalecer las acciones de búsqueda, así́ como implementar un registro y control de los mismos;
+XXXI. Supervisar la elaboración de informes de análisis de contexto que incorporen a los procesos de búsqueda, elementos sociológicos, antropológicos y victimológicos, a fin de fortalecer las acciones de búsqueda, así como implementar un registro y control de los mismos;
 
 XXXII. Realizar las acciones necesarias para recabar y cruzar la información contenida en las bases de datos y registros, así como con la información contenida en otros sistemas que puedan contribuir en la búsqueda, localización e identificación de una persona desaparecida o no localizada;
 
@@ -254,7 +254,7 @@ VIII. Diseñar y proponer al superior jerárquico mecanismos de coordinación y 
 
 IX. Coordinar y mantener comunicación permanente con la Comisión Nacional y las Comisiones Locales de Búsqueda de otras entidades federativas, a efecto de mejorar las prácticas para la localización de personas;
 
-X. Garantizar, en el ámbito de su competencia, que se mantenga la cadena de custodia en el lugar de los hechos o hallazgo, así́ como en los que se encuentren o se tengan razones fundadas para creer que se encuentran cadáveres o restos humanos de personas desaparecidas; y
+X. Garantizar, en el ámbito de su competencia, que se mantenga la cadena de custodia en el lugar de los hechos o hallazgo, así como en los que se encuentren o se tengan razones fundadas para creer que se encuentran cadáveres o restos humanos de personas desaparecidas; y
 
 XI. Las demás que determine o delegue la persona titular de la Secretaría, su superior jerárquico y, en su caso, los ordenamientos jurídicos aplicables.
 
@@ -324,7 +324,7 @@ VI. Dar seguimiento a los mecanismos implementados por la Comisión Ejecutiva de
 
 VII. Proveer la información necesaria a la Comisión Nacional, para integrar los informes nacionales, conforme a lo dispuesto en la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Tamaulipas;
 
-VIII. Recibir la información que aporten los particulares u organizaciones civiles en los casos de desaparición forzada de personas y desaparición cometida por particulares, así́ como respecto a personas no localizadas y remitirla a la Fiscalía Especializada;
+VIII. Recibir la información que aporten los particulares u organizaciones civiles en los casos de desaparición forzada de personas y desaparición cometida por particulares, así como respecto a personas no localizadas y remitirla a la Fiscalía Especializada;
 
 IX. Participar en coordinación con la Comisión Nacional, en la elaboración de lineamientos de capacitación, certificación y evaluación del personal que realiza acciones de búsqueda de personas desaparecidas y no localizadas en el Estado de Tamaulipas;
 

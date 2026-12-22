@@ -307,5 +307,3 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado Libre y Soberano
 De conformidad con la fracción I, del artículo 44, de la Constitución Política local y para su observancia, promulgo el presente Decreto en la residencia del Poder Ejecutivo del Estado, en la ciudad de Tuxtla Gutiérrez, Chiapas; a los 09 días del mes de Noviembre del año dos mil dieciséis.
 
 Manuel Velasco Coello Gobernador del Estado.- Juan Carlos Gómez Aranda.- Rubricas.
-
-.

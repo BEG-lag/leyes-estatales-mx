@@ -90,7 +90,7 @@ LEY 160, B. O. 50, sección III, de fecha 23 de junio de 2011.
 
 Decreto 137, B. O. 38, sección I, de fecha 10 de noviembre de 2011, que adiciona un artículo 11.
 
-I N D I C E
+INDICE
 
 LEY QUE REGULA LA IDENTIFICACIÓN DE BIENES Y EDIFICIOS PÚBLICOS
 

@@ -14,6 +14,10 @@ audit_date: '2026-12-19'
 
 # Ley del Territorio de la Ciudad de México
 
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO ÚNICO · Del Objeto
+
 ###### Artículo 1.
 
 La presente ley es reglamentaria del artículo 52, numerales 3, 4, 5 y 6 de la Constitución Política de la Ciudad de México, sus disposiciones son de orden público y tienen por objeto:
@@ -68,9 +72,9 @@ XIX. Persona Titular del Poder Ejecutivo: La Jefa o el Jefe de Gobierno de la Ci
 
 XX. Poder Ejecutivo: El Poder Ejecutivo de la Ciudad de México cuya titularidad recae en la Jefa o el Jefe de Gobierno;
 
-T Í T U L O S E G U N D O D E L A C I U D A D D E M É X I C O Y S U T E R R I T O R I O
+### TÍTULO SEGUNDO · DE LA CIUDAD DE MÉXICO Y SU TERRITORIO
 
-C A P Í T U L O I E x t e n s i ó n y d i v i s i ó n d e l a C i u d a d d e M é x i c o
+#### CAPÍTULO I · Extensión y división de la Ciudad de México
 
 ###### Artículo 3.
 
@@ -148,7 +152,7 @@ XV. Venustiano Carranza, y
 
 XVI. Xochimilco.
 
-C A P Í T U L O I I D e l o s l í m i t e s g e o g r á f i c o s d e l a s d e m a r c a c i o n e s t e r r i t o r i a l e s
+#### CAPÍTULO II · De los límites geográficos de las demarcaciones territoriales
 
 ###### Artículo 8.
 
@@ -192,9 +196,9 @@ La alcaldía estará facultada para aprobar y administrar la subdivisión territ
 
 Las alcaldías cuidarán que las subdivisiones a que se refiere este artículo no promuevan la segregación social en las demarcaciones.
 
-T Í T U L O T E R C E R O D E L A C O M I S I Ó N D E L Í M I T E S T E R R I T O R I A L E S D E L G O B I E R N O D E L A C I U D A D D E M É X I C O
+### TÍTULO TERCERO · DE LA COMISIÓN DE LÍMITES TERRITORIALES DEL GOBIERNO DE LA CIUDAD DE MÉXICO
 
-C A P Í T U L O I D e l a c o n f o r m a c i ó n d e l a C o m i s i ó n d e L í m i t e s T e r r i t o r i a l e s d e l G o b i e r n o d e l a C i u d a d d e M é x i c o
+#### CAPÍTULO I · De la conformación de la Comisión de Límites Territoriales del Gobierno de la Ciudad de México
 
 ###### Artículo 10.
 
@@ -230,7 +234,7 @@ Las determinaciones de la Comisión de la Ciudad se tomarán por mayoría de vot
 
 Los integrantes de la Comisión de la Ciudad podrán designar un suplente para que los represente, mismo que deberá ser de rango inmediato inferior y contará con capacidad de decisión.
 
-C A P Í T U L O I I D e l a s a t r i b u c i o n e s d e l a C o m i s i ó n d e l a C i u d a d
+#### CAPÍTULO II · De las atribuciones de la Comisión de la Ciudad
 
 ###### Artículo 14.
 
@@ -326,7 +330,7 @@ V. Evaluar y dar seguimiento a los planes, programas y acuerdos de la Comisión 
 
 VI. Las demás que contemplen las disposiciones legales aplicables.
 
-C A P Í T U L O I I I D e l a s s e s i o n e s d e l a C o m i s i ó n d e l a C i u d a d
+#### CAPÍTULO III · De las sesiones de la Comisión de la Ciudad
 
 ###### Artículo 18.
 
@@ -394,9 +398,9 @@ XIII. Las demás que contemplen las disposiciones legales aplicables.
 
 La Administración Pública, órganos autónomos y alcaldías, prestarán los apoyos técnicos y materiales que requiera la Comisión de la Ciudad para el desempeño de sus funciones.
 
-T Í T U L O C U A R T O D E L A M O D I F I C A C I Ó N E N E L N Ú M E R O , D E N O M I N A C I Ó N Y L Í M I T E S G E O G R Á F I C O S D E L A S D E M A R C A C I O N E S T E R R I T O R I A L E S
+### TÍTULO CUARTO · DE LA MODIFICACIÓN EN EL NÚMERO, DENOMINACIÓN Y LÍMITES GEOGRÁFICOS DE LAS DEMARCACIONES TERRITORIALES
 
-C A P Í T U L O I D i s p o s i c i o n e s G e n e r a l e s
+#### CAPÍTULO I · Disposiciones Generales
 
 ###### Artículo 23.
 
@@ -466,7 +470,7 @@ Si el territorio o territorios susceptibles de afectarse tuviera población de p
 
 En el supuesto de que la propuesta no sea presentada por la o las alcaldías sujetas a análisis para su modificación en el número, denominación, límites geográficos, el Congreso solicitará opinión de estos órganos de gobierno, la cual deberá ser presentada de manera formal en un plazo no mayor a 60 días naturales a partir de que sean notificadas.
 
-C A P Í T U L O I I D e l a M o d i f i c a c i ó n e n e l N ú m e r o y D e n o m i n a c i ó n d e l a s D e m a r c a c i o n e s T e r r i t o r i a l e s
+#### CAPÍTULO II · De la Modificación en el Número y Denominación de las Demarcaciones Territoriales
 
 ###### Artículo 31.
 
@@ -528,7 +532,7 @@ La persona titular del Poder Ejecutivo, un tercio de las y los diputados que int
 
 Al acordarse la supresión de una demarcación, el Congreso determinará a cuál o cuáles de las demarcaciones colindantes se agregarán los centros de población y territorio que lo formaban, procurando su unidad social, cultural y geográfica.
 
-C A P Í T U L O I I I D e l a M o d i f i c a c i ó n e n l o s L í m i t e s G e o g r á f i c o s d e l a s D e m a r c a c i o n e s T e r r i t o r i a l e s
+#### CAPÍTULO III · De la Modificación en los Límites Geográficos de las Demarcaciones Territoriales
 
 ###### Artículo 40.
 
@@ -560,9 +564,9 @@ Contra las resoluciones que emita el Congreso y pongan fin a los procedimientos 
 
 El Congreso, al emitir la determinación que resuelva el procedimiento de delimitación territorial de las demarcaciones, preservará sus elementos esenciales establecidos en la Constitución Local y demás legislación aplicable.
 
-T Í T U L O Q U I N T O D E L O S P R O C E D I M I E N T O S P A R A L A F I J A C I Ó N D E L Í M I T E S
+### TÍTULO QUINTO · DE LOS PROCEDIMIENTOS PARA LA FIJACIÓN DE LÍMITES
 
-C A P Í T U L O I D e l o s P l a z o s
+#### CAPÍTULO I · De los Plazos
 
 ###### Artículo 45.
 
@@ -582,7 +586,7 @@ II. Se contarán sólo los días hábiles; y
 
 III. No correrán ni se computarán los días en que se suspendan oficialmente las labores en el Congreso. En este caso, la Comisión Legislativa, oportunamente formulará la prevención correspondiente, misma que deberá fijarse en lugar visible.
 
-C A P Í T U L O I I D e l o s C o n v e n i o s d e R e c o n o c i m i e n t o d e L í m i t e s T e r r i t o r i a l e s
+#### CAPÍTULO II · De los Convenios de Reconocimiento de Límites Territoriales
 
 ###### Artículo 48.
 
@@ -674,7 +678,7 @@ IX. El plano topográfico que deberá señalar el cuadro de construcción del po
 
 Para el caso de haber transcurrido el plazo señalado en la fracción V del artículo 50 de esta ley, sin que alguna de las alcaldías se pronuncie al respecto, la persona titular del Poder Ejecutivo desechará la solicitud de convenio, dejando a salvo los derechos de las alcaldías para hacerlos valer ante la instancia correspondiente.
 
-C A P Í T U L O I I I D e l a M e d i a c i ó n p a r a S o l u c i o n a r D i f e r e n d o s L i m í t r o f e s
+#### CAPÍTULO III · De la Mediación para Solucionar Diferendos Limítrofes
 
 ###### Artículo 54.
 
@@ -708,7 +712,7 @@ Los diferendos limítrofes sometidos a la consideración del Congreso, serán re
 
 Los convenios aprobados por el Congreso en los que se fijen los límites territoriales de las demarcaciones y las resoluciones dictadas en los casos de diferendos, constituirán un decreto legislativo el cual será publicado en la Gaceta Oficial de la Ciudad de México.
 
-C A P Í T U L O I V P r o c e d i m i e n t o p a r a l a S o l u c i ó n d e D i f e r e n d o s L i m í t r o f e s
+#### CAPÍTULO IV · Procedimiento para la Solución de Diferendos Limítrofes
 
 ###### Artículo 59.
 
@@ -804,7 +808,7 @@ La Comisión Legislativa podrá solicitar los informes necesarios y estudios té
 
 La Comisión Legislativa establecerá un proceso metodológico que estime conveniente y que, al interior de la misma, permita el análisis de la documentación, pruebas y soportes que presenten las partes interesadas.
 
-C A P Í T U L O V D e l D i c t a m e n d e l a C o m i s i ó n L e g i s l a t i v a
+#### CAPÍTULO V · Del Dictamen de la Comisión Legislativa
 
 ###### Artículo 72.
 
@@ -832,7 +836,7 @@ VII. Las demás que establezca la legislación aplicable.
 
 Una vez aprobado el dictamen por parte de la Comisión Legislativa, será turnado a la Presidencia de la Mesa Directiva del Congreso para que este lo presente ante el pleno en la siguiente sesión para su discusión y en su caso aprobación.
 
-C A P Í T U L O V I D e l D e c r e t o L e g i s l a t i v o
+#### CAPÍTULO VI · Del Decreto Legislativo
 
 ###### Artículo 75.
 
@@ -858,7 +862,7 @@ El decreto que emita el Congreso, deberá publicarse en la Gaceta Oficial de la 
 
 Dentro del plazo señalado en el decreto, el Congreso solicitará a la Comisión de la Ciudad provea lo necesario para el establecimiento material de los señalamientos oficiales, así como el amojonamiento que fije los límites físicos territoriales, en coordinación con las autoridades competentes, debiéndose levantar acta circunstanciada de dicha diligencia, la cual deberá remitir al Congreso en un término de 30 días hábiles.
 
-C A P Í T U L O V I I D e l a E j e c u c i ó n d e l D e c r e t o L e g i s l a t i v o
+#### CAPÍTULO VII · De la Ejecución del Decreto Legislativo
 
 ###### Artículo 78.
 
@@ -872,9 +876,9 @@ La o las alcaldías involucradas en un término de 120 días hábiles a partir d
 
 Las alcaldías con el objeto de preservar los límites territoriales tendrán un derecho de vía a lo largo de toda la franja que una los territorios de cada demarcación.
 
-T Í T U L O S E X T O D E L A C A R T O G R A F Í A
+### TÍTULO SEXTO · DE LA CARTOGRAFÍA
 
-C A P Í T U L O Ú N I C O D e l a C a r t o g r a f í a
+#### CAPÍTULO ÚNICO · De la Cartografía
 
 ###### Artículo 81.
 
@@ -888,7 +892,7 @@ Los poderes, las dependencias, la Administración Pública, órganos autónomos 
 
 La cartografía digital oficial será de uso obligatorio y de observancia general para los poderes, las dependencias, la Administración Pública, órganos autónomos y las alcaldías, en tratándose de la formación de nueva cartografía derivada o temática.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. Remítase a la Jefatura de Gobierno de la Ciudad de México, para su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -910,7 +914,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los once días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintisiete días del mes de diciembre del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- LA SECRETARIA DE DESARROLLO URBANO Y VIVIENDA, ILEANA AUGUSTA VILLALOBOS ESTRADA.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LARISA ORTÍZ QUINTERO.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE APRUEBAN CON MODIFICACIONES LA INICIATIVA MATERIA DEL PRESENTE DICTAMEN, ADICIONANDO UN PÁRRAFO SEGUNDO AL ARTÍCULO 20 DE LA LEY DEL TERRITORIO DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 12 DE OCTUBRE DE 2020.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE APRUEBAN CON MODIFICACIONES LA INICIATIVA MATERIA DEL PRESENTE DICTAMEN, ADICIONANDO UN PÁRRAFO SEGUNDO AL ARTÍCULO 20 DE LA LEY DEL TERRITORIO DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 12 DE OCTUBRE DE 2020.**
 
 PRIMERO. Remítase a la Jefatura de Gobierno de la Ciudad de México, para su publicación en la Gaceta Oficial de la Ciudad de México.
 

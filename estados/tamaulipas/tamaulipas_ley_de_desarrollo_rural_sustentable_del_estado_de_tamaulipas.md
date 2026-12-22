@@ -66,7 +66,7 @@ III. La protección y mejoramiento de los recursos naturales y los servicios amb
 
 IV. El cumplimiento de las normas que aseguren la sanidad, inocuidad y calidad agroalimentaria; y,
 
-V. Contribuir a la soberanía y seguridad agroalimentaria en el Estado mediante el impulso de la producción agropecuaria.
+V. Contribuir a la soberanía y seguridad agroalimentaria en el Estado mediante el impulso de la producción agropecuaria.
 
 *Fracción Reformada, P.O. No. 101, del 21 de agosto de 2024*
 
@@ -1538,7 +1538,7 @@ Dado en la residencia del Poder Ejecutivo, en Victoria, Capital del Estado de Ta
 
 ATENTAMENTE.- "SUFRAGIO EFECTIVO. NO REELECCIÓN.".- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- EGIDIO TORRE CANTÚ.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.-MORELOS CANSECO GÓMEZ.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. LXII-731, DEL 8 DE DICIEMBRE DE 2015 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 151, DEL 17 DE DICIEMBRE DE 2015.
 

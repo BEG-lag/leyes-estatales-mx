@@ -1176,7 +1176,7 @@ Son ingresos extraordinarios los empréstitos, los subsidios o aquellos que el m
 
 Artículo primero.- Para poder percibir aprovechamientos vía infracciones por faltas administrativas, el Ayuntamiento se apegará a lo establecido en su Bando Municipal y a la Ley de Gobierno de los Municipios del Estado de Yucatán, así como a las Leyes aplicables, los que establecerán los montos de las sanciones correspondientes.
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero. Este decreto y las leyes contenidas en él, entrarán en vigor el día primero de enero del año dos mil veintiséis, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán, y tendrán vigencia hasta el treinta y uno de diciembre del mismo año.
 

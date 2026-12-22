@@ -680,7 +680,7 @@ ROBERTO LÓPEZ LARA
 
 (Rúbrica)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27027/LXI/18
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27027/LXI/18**
 
 PRIMERO. Esta ley entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 

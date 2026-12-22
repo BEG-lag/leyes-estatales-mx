@@ -244,7 +244,7 @@ XI. Todas aquellas acciones que atenten o pretendan desvirtuar lo dispuesto en l
 
 Las responsabilidades administrativas y los hechos delictivos que deriven de la inadecuada observancia de la presente Ley, se sancionarán en los términos de las leyes administrativas y penales aplicables.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. La presente Ley entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Hidalgo.
 

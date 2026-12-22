@@ -80,7 +80,7 @@ XIII.- Instituciones Policiales: Los cuerpos de policía en el ámbito estatal y
 
 XIV.- Integrante de Instituciones Policiales: A quien desempeñe funciones de carácter estrictamente policial vinculadas con la investigación, prevención o reacción, vigilancia y custodia de conformidad con la Ley de Seguridad Pública del Estado de Sonora;
 
-XXV.- Uso legítimo de la fuerza pública: La aplicación de técnicas, tácticas y métodos de sometimiento sobre las personas de conformidad con la Ley de Seguridad Pública para el Estado de Sonora, demás disposiciones de esta Ley, así́ como otras disposiciones aplicables en la materia; su finalidad es salvaguardar la vida, las libertades, la integridad y el patrimonio de las personas, así como contribuir a la generación y preservación del orden público y la paz social.
+XXV.- Uso legítimo de la fuerza pública: La aplicación de técnicas, tácticas y métodos de sometimiento sobre las personas de conformidad con la Ley de Seguridad Pública para el Estado de Sonora, demás disposiciones de esta Ley, así como otras disposiciones aplicables en la materia; su finalidad es salvaguardar la vida, las libertades, la integridad y el patrimonio de las personas, así como contribuir a la generación y preservación del orden público y la paz social.
 
 XVI.- Ley General: Ley General del Sistema Nacional de Seguridad Pública;
 
@@ -100,7 +100,7 @@ XXIII.- Secretario: El Secretario de Seguridad Pública del Estado de Sonora;
 
 XXIV.- Sometimiento: la contención que el Integrante de las Instituciones Policiales del Estado de Sonora, ejerce sobre los movimientos de una persona con el fin de asegurarla; y
 
-XXV.- Uso legítimo de la fuerza pública: La aplicación de técnicas, tácticas y métodos de sometimiento sobre las personas de conformidad con la Ley de Seguridad Pública para el Estado de Sonora, demás disposiciones de esta Ley, así́ como otras disposiciones aplicables en la materia; su finalidad es salvaguardar la vida, las libertades, la integridad y el patrimonio de las personas, así como contribuir a la generación y preservación del orden público y la paz social.
+XXV.- Uso legítimo de la fuerza pública: La aplicación de técnicas, tácticas y métodos de sometimiento sobre las personas de conformidad con la Ley de Seguridad Pública para el Estado de Sonora, demás disposiciones de esta Ley, así como otras disposiciones aplicables en la materia; su finalidad es salvaguardar la vida, las libertades, la integridad y el patrimonio de las personas, así como contribuir a la generación y preservación del orden público y la paz social.
 
 Para efectos de la fracción XIII del presente artículo, no se considerarán instituciones policiales de fuerza pública a la Agencia Ministerial de Investigación Criminal, dependiente del organismo constitucional autónomo denominado Fiscalía General de Justicia del Estado de Sonora. Su actuación en el marco de esta Ley será para investigar y conocer de delitos en el ámbito de su competencia, pero no tendrán intervención alguna en protocolos de actuación o uso de la Fuerza Pública.
 
@@ -886,7 +886,7 @@ ARTÍCULO QUINTO.- Hasta en tanto se apruebe y se armonice la legislación local
 
 ARTÍCULO SEXTO.- Hasta en tanto se apruebe y se armonice la legislación local acorde a la Ley Nacional de Ejecución Penal, el uso de la fuerza en los Centros de Reinserción Social en el Estado de Sonora, solo podrá utilizarse en los términos previstos en la Sección Tercera del Capítulo Tercero del Título Tercero de la presente Ley.
 
-TRANSITORIO DEL DECRETO 118
+**TRANSITORIO DEL DECRETO 118**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 

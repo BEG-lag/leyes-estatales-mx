@@ -4,7 +4,7 @@ slug: veracruz_ley_del_sistema_estatal_de_seguridad_publica_para_el_estado_de_ve
 kind: ley
 jurisdiction: Veracruz
 last_reform: '2022-10-12'
-articles: 395
+articles: 398
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/LEYDELSISTEMAESTATALD SEGURIDADPUBLICA12102022.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
@@ -660,7 +660,11 @@ IV. Informar al Secretario Ejecutivo de las actividades de la Conferencia Estata
 
 V. Las demás que le otorgan esta Ley y otros ordenamientos, así como las que se establezcan en las bases para la organización y el funcionamiento de la Conferencia Estatal o le encomiende el Presidente de ésta.
 
-CAPÍTULO VI INSTANCIAS AUXILIARES DEL SISTEMA ESTATAL DE SEGURIDAD PÚBLICA Artículo 52. Para el impulso y el desarrollo de las materias de la coordinación a que se refiere esta Ley, así como para el logro de los objetivos y fines de la seguridad pública, el Sistema Estatal contará con instancias auxiliares en las que participarán las personas representantes de las instituciones del Estado, de los municipios y de las organizaciones de la sociedad civil, en los términos de las disposiciones aplicables.
+#### CAPÍTULO VI · INSTANCIAS AUXILIARES DEL SISTEMA ESTATAL DE SEGURIDAD PÚBLICA
+
+###### Artículo 52.
+
+Para el impulso y el desarrollo de las materias de la coordinación a que se refiere esta Ley, así como para el logro de los objetivos y fines de la seguridad pública, el Sistema Estatal contará con instancias auxiliares en las que participarán las personas representantes de las instituciones del Estado, de los municipios y de las organizaciones de la sociedad civil, en los términos de las disposiciones aplicables.
 
 #### CAPÍTULO VII · DE LAS AUTORIDADES MUNICIPALES
 
@@ -1606,7 +1610,11 @@ XIX. Establecer los Comités del Servicio Profesional de Carrera Policial que se
 
 XX. Las demás que le señalen otras disposiciones legales y reglamentarias.
 
-CAPÍTULO II SELECCIÓN E INGRESO AL SERVICIO PROFESIONAL DE CARRERA POLICIAL Artículo 119. La selección es el proceso que consiste en elegir, de entre las personas aspirantes que hayan sido reclutadas, a quienes cubran el perfil y la formación requeridos para ingresar a las Instituciones Policiales.
+#### CAPÍTULO II · SELECCIÓN E INGRESO AL SERVICIO PROFESIONAL DE CARRERA POLICIAL
+
+###### Artículo 119.
+
+La selección es el proceso que consiste en elegir, de entre las personas aspirantes que hayan sido reclutadas, a quienes cubran el perfil y la formación requeridos para ingresar a las Instituciones Policiales.
 
 Dicho proceso comprende el período de los cursos de formación o capacitación y concluye con la resolución que determine cuáles son las personas candidatas aceptadas.
 
@@ -2650,7 +2658,11 @@ El Centro de Evaluación y Control de Confianza de la Secretaría, su organizaci
 
 Los Centros contarán con el personal especializado que se requiera para su funcionamiento.
 
-CAPÍTULO V DEL CENTRO DE EVALUACIÓN Y CONTROL DE CONFIANZA DE LA SECRETARÍA Artículo 250. El Centro de Evaluación y Control de Confianza de la Secretaría de Seguridad Pública, además de las facultades mencionadas en la presente Ley, se regirá por lo dispuesto en la normativa aplicable a la dependencia de su adscripción.
+#### CAPÍTULO V · DEL CENTRO DE EVALUACIÓN Y CONTROL DE CONFIANZA DE LA SECRETARÍA
+
+###### Artículo 250.
+
+El Centro de Evaluación y Control de Confianza de la Secretaría de Seguridad Pública, además de las facultades mencionadas en la presente Ley, se regirá por lo dispuesto en la normativa aplicable a la dependencia de su adscripción.
 
 ###### Artículo 251.
 
@@ -4000,7 +4012,7 @@ Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la
 
 Residencia del Poder Ejecutivo Estatal, a los veintiséis días del mes de febrero del año dos mil veintiuno.
 
-A t e n t a m e n t e Cuitláhuac García Jiménez Gobernador del Estado Rúbrica
+Atentamente Cuitláhuac García Jiménez Gobernador del Estado Rúbrica
 
 folio 0236
 

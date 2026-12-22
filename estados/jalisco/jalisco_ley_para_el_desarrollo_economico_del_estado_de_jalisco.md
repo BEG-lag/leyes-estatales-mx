@@ -1072,7 +1072,7 @@ Víctor Manuel González Romero
 
 (rúbrica)
 
-TRANSITORIOS DEL DECRETO 24550/LX/13
+**TRANSITORIOS DEL DECRETO 24550/LX/13**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
 
@@ -1102,19 +1102,19 @@ DÉCIMO TERCERO. A la fecha de entrada en vigor del presente Decreto, el Institu
 
 DÉCIMO CUARTO. El Ejecutivo Estatal deberá ordenar una auditoría interna que refleje el estado real y actual en que se encuentran los organismos públicos descentralizados que se fusionan y las condiciones y recursos humanos, materiales y financieros en que recibe el Instituto de Información Estadística y Geográfica del Estado de Jalisco.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27375/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27375/LXII/19**
 
 PRIMERO. El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27375/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27375/LXII/19**
 
 PRIMERO. El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28500/LXII/21
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28500/LXII/21**
 
 PRIMERO. El presente decreto entrará en vigor a partir del día de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -1148,7 +1148,7 @@ DÉCIMO SEGUNDO. Las referencias que en cualquier otro ordenamiento se establezc
 
 DÉCIMO TERCERO. Las disposiciones reglamentarias vigentes, seguirán aplicándose en tanto no se opongan al presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29250/LXIII/23
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29250/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

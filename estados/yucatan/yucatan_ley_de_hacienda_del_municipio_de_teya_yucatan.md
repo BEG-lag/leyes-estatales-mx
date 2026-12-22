@@ -2228,7 +2228,7 @@ Contra cualquier resolución que dicten autoridades fiscales municipales, serán
 
 Artículo único.- En lo no previsto en esta ley, se aplicará supletoriamente, lo establecido por el Código Fiscal del Estado de Yucatán.
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 

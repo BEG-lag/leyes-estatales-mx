@@ -28,6 +28,8 @@ II. Las disposiciones que determinan las funciones y atribuciones de carácter g
 
 III. Los elementos de coordinación y vinculación entre los diferentes actores del sector privado, público y social involucrados en la Estrategia Marca Chiapas; el establecimiento de una marca territorial y el uso del sello distintivo México Chiapas Original.
 
+*REFORMA PUBLICADA EN EL P.O NUM. 097 DE FECHA 15 DE ABRIL DE 2020 DECRETO 211*
+
 ###### Artículo 2.
 
 Son sujetos obligados a observar los preceptos dispuestos en este ordenamiento, las dependencias y entidades de la Administración Pública Estatal, los Ayuntamientos, así como las personas físicas y morales, que ostenten o deseen obtener el Signo Distintivo México Chiapas Original.
@@ -128,6 +130,8 @@ Las Dependencias y Entidades del Ejecutivo Estatal, Organismos Autónomos, así 
 
 Los Ayuntamientos, entre otras acciones, considerarán en sus programas de desarrollo económico, fomentar e incentivar la adhesión a los esquemas y mecanismos de la Estrategia Marca Chiapas; procurando espacios dentro de sus eventos, ferias y mercados públicos, así como la creación de una ventanilla informativa de la Marca Chiapas para impulsar la comercialización de los productos que ostenten el Signo Distintivo; así como su difusión entre los agentes económicos locales.
 
+*REFORMA PUBLICADA EN EL P.O NUM. 097 DE FECHA 15 DE ABRIL DE 2020 DECRETO 211*
+
 ###### Artículo 13.
 
 La Administración Pública Estatal, centralizada y paraestatal, así como los Poderes Legislativo, Judicial y los Ayuntamientos, promoverán el consumo de productos y servicios chiapanecos, preferentemente los que ostenten el Signo Distintivo o se encuentren vinculados con la Estrategia Marca Chiapas.
@@ -219,6 +223,8 @@ II. El Comité sesionará ordinariamente cuando menos dos veces al año y de man
 ###### Artículo 25.
 
 Las dependencias, entidades, instituciones y organismos autónomos que formen parte del Comité, incluirán en el desarrollo de sus programas, proyectos y acciones que consideren prioritarias para el fortalecimiento del mismo, así como aquellas que se estimen necesarias para coadyuvar con el fomento, desarrollo y consolidación de la Estrategia Marca Chiapas, con la finalidad de beneficiar a los empresarios asociados, así como a los que soliciten su adhesión a dicha estrategia.
+
+*REFORMA PUBLICADA EN EL P.O NUM. 097 DE FECHA 15 DE ABRIL DE 2020 DECRETO 211*
 
 ###### Artículo 26.
 

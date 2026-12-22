@@ -950,7 +950,7 @@ ARTÍCULO 110 Las responsabilidades en las que incurran los notarios y los juece
 
 **TRANSITORIOS**
 
-(Del Decreto del Honorable Congreso del Estado de Puebla, por el que expide la Ley de Instituciones de Asistencia Privada para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el lunes 19 de mayo de 2014, Número 11, Segunda Sección, Tomo CDLXIX).
+**(Del Decreto del Honorable Congreso del Estado de Puebla, por el que expide la Ley de Instituciones de Asistencia Privada para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el lunes 19 de mayo de 2014, Número 11, Segunda Sección, Tomo CDLXIX).**
 
 PRIMERO.- La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

@@ -428,15 +428,15 @@ ARTICULO CUARTO.- El Ejecutivo del Estado realizará las reasignaciones de recur
 
 ARTICULO QUINTO.- El reglamento interno del Centro deberá ser aprobado a más tardar a los treinta días naturales contados a partir de la fecha de la sesión de instalación del mismo.
 
-TRANSITORIOS DEL DECRETO 164
+**TRANSITORIOS DEL DECRETO 164**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 165
+**TRANSITORIOS DEL DECRETO 165**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 114
+**TRANSITORIOS DEL DECRETO 114**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -462,4 +462,4 @@ Decreto 199; B. O. No. 29, sección II, de fecha 09 de abril de 2018, que reform
 
 Decreto 114; B. O. No. 7, sección III, de fecha 23 de julio de 2020, que reforma el párrafo segundo y se adiciona un párrafo tercero al artículo 20.
 
-I N D I C E
+INDICE

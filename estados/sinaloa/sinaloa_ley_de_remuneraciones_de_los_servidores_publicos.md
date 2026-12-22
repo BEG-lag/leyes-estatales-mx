@@ -282,8 +282,6 @@ El Secretario de Administración y Finanzas
 
 CARLOS GERARDO ORTEGA CARRICARTE
 
-\----------
-
 (Se declaran inválidos los artículos 19, 20, 21, párrafo primero, 22 y 23 por resolutivo de sentencia de la Suprema Corte de Justicia de la Nación, emitida en la Acción de Inconstitucionalidad 36/2019 y su acumulada 37/2019, en fecha de sesión 21 de enero de 2025.)
 
 \-O0o0o0o0oO0o0o0oo0o0o0o-

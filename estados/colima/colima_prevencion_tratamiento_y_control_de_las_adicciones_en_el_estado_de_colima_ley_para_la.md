@@ -4,7 +4,7 @@ slug: colima_prevencion_tratamiento_y_control_de_las_adicciones_en_el_estado_de_
 kind: otro
 jurisdiction: Colima
 last_reform: '2022-11-19'
-articles: 81
+articles: 82
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Control_Adicciones_19nov2022.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
@@ -270,7 +270,9 @@ El POSIT se aplica frecuentemente por el UNEME CAPA, que es la Unidad de Especia
 
 *ADICIONADO DECRETO 175, P.O. 77, SUPL. 1, 19 NOVIEMBRE 2022*
 
-ARTIULO 20 TER.- Una vez que se tenga el consentimiento por escrito de quienes ejerzan la patria potestad y/o tutores de los alumnos, cuando así lo considere necesario el Director del plantel, solicitará de manera formal a la Secretaría de Salud se lleve a cabo la aplicación del cuestionario de tamizaje POSIT a los alumnos de educación básica y media superior, de 12 a 18 años, salvaguardando en todo momento los derechos de las niñas, niños y adolescentes.
+###### ARTÍCULO 20 TER.
+
+Una vez que se tenga el consentimiento por escrito de quienes ejerzan la patria potestad y/o tutores de los alumnos, cuando así lo considere necesario el Director del plantel, solicitará de manera formal a la Secretaría de Salud se lleve a cabo la aplicación del cuestionario de tamizaje POSIT a los alumnos de educación básica y media superior, de 12 a 18 años, salvaguardando en todo momento los derechos de las niñas, niños y adolescentes.
 
 *ADICIONADO DECRETO 175, P.O. 77, SUPL. 1, 19 NOVIEMBRE 2022*
 

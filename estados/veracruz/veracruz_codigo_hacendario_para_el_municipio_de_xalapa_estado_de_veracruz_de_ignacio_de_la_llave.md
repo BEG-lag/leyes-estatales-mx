@@ -3038,7 +3038,7 @@ a) Copias en papel bond por plano general de localidad, con curvas de nivel al m
 
 b) Copias en papel bond por plano general de localidad, en escalas aproximadas 1:4,000, 1:5,000, 1:7,500 y 1:10,000;
 
-c) Copias en papel bond por plano manzanero de localidades catastradas, en escala 1:500 ó
+c) Copias en papel bond por plano manzanero de localidades catastradas, en escala 1:500 ó 1:1,000:
 
 1\. De 1 hasta 100 planos, por plano; y
 
@@ -5260,7 +5260,7 @@ Diputado Presidente, Ramiro de la Vequia Bernardi.- Rúbrica. Diputada Secretari
 
 Por lo tanto en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado y en cumplimiento del oficio SG/5031, de los diputados Presidente y Secretario de la Sexagésima Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los treinta días del mes de junio del año dos mil seis.
 
-A t e n t a m e n t e Sufragio efectivo. No reelección.
+Atentamente Sufragio efectivo. No reelección.
 
 Licenciado Fidel Herrera Beltrán, Gobernador del Estado.- Rúbrica.
 

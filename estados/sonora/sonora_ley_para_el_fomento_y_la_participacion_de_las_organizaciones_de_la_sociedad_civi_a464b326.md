@@ -452,7 +452,7 @@ ARTÍCULO TERCERO.- El Comité deberá quedar conformado dentro de los noventa d
 
 ARTÍCULO CUARTO.- El Secretario de Desarrollo Social nombrará al Secretario Técnico, conforme a lo establecido en el artículo 8 de la presente Ley, mismo que será aprobado en la primera reunión ordinaria del Comité.
 
-TRANSITORIO DEL DECRETO 238
+**TRANSITORIO DEL DECRETO 238**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -462,7 +462,7 @@ Ley 277; B. O. No. 8 sección VI, de fecha 25 de enero de 2018.
 
 DECRETO No. 238; B.O. Edición Especial, de fecha 31 de julio de 2018, que adicionan los párrafos segundo, tercero y cuarto al artículo 20.
 
-I N D I C E
+INDICE
 
 LEY PARA EL FOMENTO Y LA PARTICIPACIÓN DE LAS ORGANIZACIONES DE LA SOCIEDAD CIVIL PARA EL ESTADO DE SONORA 6
 
@@ -492,6 +492,6 @@ CAPÍTULO VI 14
 
 DE LOS MEDIOS DE DEFENSA 14
 
-T R A N S I T O R I O S 14
+TRANSITORIOS 14
 
 APÉNDICE 15

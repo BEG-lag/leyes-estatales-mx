@@ -408,6 +408,10 @@ V.- Suscribir convenios de colaboración para lograr la optimización de la proc
 
 VI.- Ejecutar y vigilar la aplicación del desarrollo policial en el ámbito de la investigación de los delitos;
 
+*Fracción reformada el 16/mar/2016.*
+
+*Fracción reformada el 16/mar/2016.*
+
 *Fracción adicionada el 16/mar/2016.*
 
 *Párrafo reformado el 10/mar/2020.*
@@ -493,6 +497,10 @@ IV.- Impulsar la profesionalización de las y los integrantes de las institucion
 V.- Las demás que le asignen los ordenamientos legales.
 
 *Fracción reformada el 18/ene/2024.*
+
+*Fracción reformada el 10/mar/2020.*
+
+*Fracción reformada el 10/mar/2020.*
 
 *Fracción adicionada el 10/mar/2020 y reformada el 18/ene/2024.*
 
@@ -1510,6 +1518,8 @@ Para la aplicación de las estrategias del Sistema Nacional de Seguridad Públic
 
 I.- Los criterios para la evaluación y control de confianza de los servidores públicos, tomando en consideración las recomendaciones, propuestas y lineamientos del Sistema Nacional de Seguridad Publica;
 
+*Fracción reformada el 16/mar/2011.*
+
 *Fracción adicionada el 16/mar/2011.*
 
 *Fracción adicionada el 16/mar/2011.*
@@ -1822,6 +1832,10 @@ Corresponde a la Secretaría de Seguridad Pública implementar las medidas condu
 
 El servicio de seguridad personal se proporcionará al ex Gobernador del Estado a partir de la fecha en que deje el cargo y será por el tiempo que el ex Gobernador lo solicite por escrito.
 
+*Fracción reformada el 10/mar/2020.*
+
+*Fracción reformada el 10/mar/2020.*
+
 *Fracción adicionada el 10/mar/2020.*
 
 *Título adicionado el 14/sep/2012.*
@@ -2126,7 +2140,9 @@ El Consejo Ciudadano para realizar cabalmente sus funciones, contará con el per
 
 Las relaciones laborales entre el organismo y sus trabajadores, se regirán por la normatividad que resulte aplicable.
 
-(Del Decreto del Honorable Congreso del Estado, que expide la Ley de Seguridad Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 15 de julio de 2009, Número 7, Segunda Sección, Tomo CDXI).
+## TRANSITORIOS
+
+**(Del Decreto del Honorable Congreso del Estado, que expide la Ley de Seguridad Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 15 de julio de 2009, Número 7, Segunda Sección, Tomo CDXI).**
 
 ARTÍCULO PRIMERO.- La presente Ley iniciará su vigencia el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
@@ -2174,7 +2190,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Heroica Puebla de Zaragoza, a los dos días del mes de agosto de dos mil doce.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. FERNANDO LUIS MANZANILLA PRIETO.- Rúbrica.
 
-(Del Decreto del Honorable Congreso del Estado, por el que se REFORMAN los incisos c) y d) de la fracción I del artículo 9, las fracciones XIII, XIV, XV, XVI y XVII del artículo 17; se ADICIONA el inciso e) a la fracción I del artículo 9 y se DEROGA la fracción XVIII del artículo 17 de la Ley de Seguridad Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 27 de noviembre de 2013, Número 10, Quinta Sección, Tomo CDLXIII). PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
+**(Del Decreto del Honorable Congreso del Estado, por el que se REFORMAN los incisos c) y d) de la fracción I del artículo 9, las fracciones XIII, XIV, XV, XVI y XVII del artículo 17; se ADICIONA el inciso e) a la fracción I del artículo 9 y se DEROGA la fracción XVIII del artículo 17 de la Ley de Seguridad Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 27 de noviembre de 2013, Número 10, Quinta Sección, Tomo CDLXIII). PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.**
 
 SEGUNDO.- Se derogan todas aquellas disposiciones que contravengan lo dispuesto por el presente Decreto.
 
@@ -2182,7 +2198,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Heroica Puebla de Zaragoza, a los veintinueve días del mes de abril de dos mil trece.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. LUIS MALDONADO VENEGAS.- Rúbrica.
 
-(Del Decreto del Honorable Congreso del Estado, por el que se REFORMA la fracción XVIII y se ADICIONA la fracción XIX al artículo 17 de la Ley de Seguridad Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 30 de diciembre de 2013, Número 12, Décima Séptima Sección, Tomo CDLXIV).
+**(Del Decreto del Honorable Congreso del Estado, por el que se REFORMA la fracción XVIII y se ADICIONA la fracción XIX al artículo 17 de la Ley de Seguridad Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 30 de diciembre de 2013, Número 12, Décima Séptima Sección, Tomo CDLXIV).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2192,7 +2208,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a uno de noviembre de dos mil trece.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. LUIS MALDONADO VENEGAS.- Rúbrica.
 
-(Del Decreto del Honorable Congreso del Estado, por el que expide la Ley de Seguridad Privada del Estado Libre y Soberano de Puebla; asimismo reforma y deroga diversas disposiciones de la Ley de Seguridad Pública del Estado de Puebla, y reforma, adiciona y deroga diversas disposiciones de la Ley Orgánica de la Administración Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 14 de marzo de 2014, Número 6, Tercera Sección, Tomo CDLXIVII).
+**(Del Decreto del Honorable Congreso del Estado, por el que expide la Ley de Seguridad Privada del Estado Libre y Soberano de Puebla; asimismo reforma y deroga diversas disposiciones de la Ley de Seguridad Pública del Estado de Puebla, y reforma, adiciona y deroga diversas disposiciones de la Ley Orgánica de la Administración Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 14 de marzo de 2014, Número 6, Tercera Sección, Tomo CDLXIVII).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2214,7 +2230,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los trece días del mes de marzo de dos mil catorce.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. LUIS MALDONADO VENEGAS.- Rúbrica.
 
-(Del Decreto del Honorable Congreso del Estado, por el que reforma diversas disposiciones de la Ley de Seguridad Pública del Estado de Puebla, y de la Ley de Seguridad Privada del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el lunes 31 de marzo de 2014, Número 12, Segunda Sección, Tomo CDLXIVII). PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del Decreto del Honorable Congreso del Estado, por el que reforma diversas disposiciones de la Ley de Seguridad Pública del Estado de Puebla, y de la Ley de Seguridad Privada del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el lunes 31 de marzo de 2014, Número 12, Segunda Sección, Tomo CDLXIVII). PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
@@ -2232,7 +2248,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintisiete días del mes de noviembre de dos mil catorce.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. LUIS MALDONADO VENEGAS.- Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones III y IV y adiciona la fracción V, todas del artículo 18 de la Ley de Seguridad Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 16 de marzo de 2016, Número 12, Sexta Sección, Tomo CDXCI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones III y IV y adiciona la fracción V, todas del artículo 18 de la Ley de Seguridad Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 16 de marzo de 2016, Número 12, Sexta Sección, Tomo CDXCI).**
 
 PRIMERO. El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -2242,7 +2258,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los dieciséis días del mes de marzo de dos mil dieciséis. El Gobernador Constitucional del Estado. C. RAFAEL MORENO VALLE ROSAS. Rúbrica. El Secretario General de Gobierno. C. DIÓDORO HUMBERTO CARRASCO ALTAMIRANO. Rúbrica. El Secretario de Seguridad Pública. C. JESÚS RODRÍGUEZ ALMEIDA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona un segundo párrafo a la fracción IX del artículo 4 de la Ley de Seguridad Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 23 de noviembre de 2017, Número 14, Cuarta Sección, Tomo DXI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona un segundo párrafo a la fracción IX del artículo 4 de la Ley de Seguridad Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 23 de noviembre de 2017, Número 14, Cuarta Sección, Tomo DXI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2270,7 +2286,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 C. DIÓDORO HUMBERTO CARRASCO ALTAMIRANO. Rúbrica. El Secretario de Seguridad Pública. C. JESÚS ROBERTO MORALES RODRÍGUEZ. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley de Seguridad Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 25 de julio de 2018, Número 18, Segunda Sección, Tomo DXIX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley de Seguridad Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 25 de julio de 2018, Número 18, Segunda Sección, Tomo DXIX).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2296,7 +2312,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veinticinco días del mes de julio de dos mil dieciocho. El Gobernador Constitucional del Estado. C. JOSÉ ANTONIO GALI FAYAD. Rúbrica. El Secretario General de Gobierno. C. DIÓDORO HUMBERTO CARRASCO ALTAMIRANO. Rúbrica. El Secretario de Seguridad Pública. C. JESÚS ROBERTO MORALES RODRÍGUEZ. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley de Seguridad Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 10 de marzo de 2020, Número 7, Octava Sección, Tomo DXXXIX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley de Seguridad Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 10 de marzo de 2020, Número 7, Octava Sección, Tomo DXXXIX).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2304,7 +2320,7 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los cuatro días del mes de marzo de dos mil veinte. Diputada Presidenta. JOSEFINA GARCÍA HERNÁNDEZ. Rúbrica. Diputado Vicepresidente. JUAN PABLO KURI CARBALLO. Rúbrica. Diputado Vicepresidente. RAÚL ESPINOSA MARTÍNEZ. Rúbrica. Diputado Secretario. URUVIEL GONZÁLEZ VIEYRA. Rúbrica. Diputada Secretaria. BÁRBARA DIMPNA MORÁN AÑORVE. Rúbrica. Por lo tanto, mando se imprima, publique y circule. Dado en la Sede del Poder Ejecutivo del Estado, en la Cuatro Veces Heroica Puebla de Zaragoza, a los diez días del mes de marzo de dos mil veinte. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. El Secretario de Gobernación. CIUDADANO DAVID MÉNDEZ MÁRQUEZ. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 10 de la Ley de Seguridad Pública del Estado de Puebla, publicado en el Periódico Oficial del Estado, el martes 13 de octubre de 2020, Número 9, Novena Sección, Tomo DXLVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 10 de la Ley de Seguridad Pública del Estado de Puebla, publicado en el Periódico Oficial del Estado, el martes 13 de octubre de 2020, Número 9, Novena Sección, Tomo DXLVI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2312,7 +2328,7 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los seis días del mes de octubre de dos mil veinte. Diputada Presidenta. NORA YESSICA MERINO ESCAMILLA. Rúbrica. Diputado Vicepresidente. NIBARDO HERNÁNDEZ SÁNCHEZ. Rúbrica. Diputado Vicepresidente. RAYMUNDO ATANACIO LUNA. Rúbrica. Diputada Secretaria. NANCY JIMÉNEZ MORALES. Diputada Secretaria. LILIANA LUNA AGUIRRE. Rúbrica Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los doce días del mes de octubre de dos mil veinte. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. El Secretario de Gobernación. CIUDADANO DAVID MÉNDEZ MÁRQUEZ. Rúbrica. El Secretario de Seguridad Pública. CIUDADANO RACIEL LÓPEZ SALAZAR. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el inciso b) de la fracción I del artículo 9 de la Ley de Seguridad Pública del Estado de Puebla; así mismo reforma las fracciones XII, XIII y XXXVII del artículo 4, las fracciones VI y VII del 7, la fracción IV del 5, el 8, el primer párrafo del 9, la fracción VII del 18, la fracción IX del Apartado B) del 18 Bis, y los artículos 42, 44, 46 y 55 de la Ley de Vialidad para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el viernes 13 de agosto de 2021, Número 10, Tercera Sección, Tomo DLVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el inciso b) de la fracción I del artículo 9 de la Ley de Seguridad Pública del Estado de Puebla; así mismo reforma las fracciones XII, XIII y XXXVII del artículo 4, las fracciones VI y VII del 7, la fracción IV del 5, el 8, el primer párrafo del 9, la fracción VII del 18, la fracción IX del Apartado B) del 18 Bis, y los artículos 42, 44, 46 y 55 de la Ley de Vialidad para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el viernes 13 de agosto de 2021, Número 10, Tercera Sección, Tomo DLVI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2322,7 +2338,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los seis días del mes de julio de dos mil veintiuno. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. La Secretaria de Gobernación. CIUDADANA ANA LUCÍA HILL MAYORAL. Rúbrica. El Secretario de Seguridad Pública. CIUDADANO ROGELIO LÓPEZ MAYA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción XII del artículo 17 de la Ley de Seguridad Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 2 de septiembre de 2021, Número 2, Edición Vespertina, Tomo DVLII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción XII del artículo 17 de la Ley de Seguridad Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 2 de septiembre de 2021, Número 2, Edición Vespertina, Tomo DVLII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2340,7 +2356,7 @@ EL GOBERNADOR hará publicar y cumplir la presente Disposición. Dada en el Pala
 
 Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los dieciséis días del mes de marzo de dos mil veintidós. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. La Secretaria de Gobernación. CIUDADANA ANA LUCÍA HILL MAYORAL. Rúbrica. El Secretario de Seguridad Pública. CIUDADANO DANIEL IVÁN CRUZ LUNA Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones XVI y XVII del artículo 17, y adiciona la fracción II Bis al artículo 21, y un último párrafo al Apartado A del artículo 56, todos de la Ley de Seguridad Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 25 de agosto de 2023, Número 19, Edición Vespertina, Tomo DLXXX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones XVI y XVII del artículo 17, y adiciona la fracción II Bis al artículo 21, y un último párrafo al Apartado A del artículo 56, todos de la Ley de Seguridad Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 25 de agosto de 2023, Número 19, Edición Vespertina, Tomo DLXXX).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor el día siguiente de su publicación.
 
@@ -2352,7 +2368,7 @@ EL GOBERNADOR SUBSTITUTO hará publicar y cumplir la presente disposición. Dada
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los catorce días del mes de julio de dos mil veintitrés. El Gobernador Substituto del Estado Libre y Soberano de Puebla. LICENCIADO SERGIO SALOMÓN CÉSPEDES PEREGRINA. Rúbrica. El Secretario de Gobernación. CIUDADANO JAVIER AQUINO LIMÓN. Rúbrica. El Secretario de Seguridad Pública. CIUDADANO DANIEL IBAN CRUZ LUNA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones I y IV del artículo 22, y adiciona la fracción V al artículo 22 de la Ley de Seguridad Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 18 de enero de 2024, Número 13, Tercera Sección, Tomo DLXXXV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones I y IV del artículo 22, y adiciona la fracción V al artículo 22 de la Ley de Seguridad Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 18 de enero de 2024, Número 13, Tercera Sección, Tomo DLXXXV).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2362,7 +2378,7 @@ EL GOBERNADOR SUBSTITUTO hará publicar y cumplir la presente disposición. Dada
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, al primer día del mes de diciembre de dos mil veintitrés. El Gobernador Substituto del Estado Libre y Soberano de Puebla. LICENCIADO SERGIO SALOMÓN CÉSPEDES PEREGRINA. Rúbrica. El Secretario de Gobernación. CIUDADANO JAVIER AQUINO LIMÓN. Rúbrica. El Secretario de Seguridad Pública. CIUDADANO DANIEL IVÁN CRUZ LUNA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el primer párrafo del artículo 107 de la Ley de Seguridad Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 16 de abril de 2024, Número 12, Sexta Sección, Tomo DLXXXVIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el primer párrafo del artículo 107 de la Ley de Seguridad Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 16 de abril de 2024, Número 12, Sexta Sección, Tomo DLXXXVIII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

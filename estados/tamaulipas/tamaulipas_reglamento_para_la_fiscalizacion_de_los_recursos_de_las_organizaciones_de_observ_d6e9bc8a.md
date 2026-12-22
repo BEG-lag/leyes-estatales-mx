@@ -164,7 +164,59 @@ Los informes que en términos del presente Reglamento presente la Organización,
 
 INFORME SOBRE EL ORIGEN, MONTO Y APLICACIÓN DEL FINANCIAMIENTO DE LAS ORGANIZACIONES DE OBSERVADORES ELECTORALES, OBTENIDO PARA EL DESARROLLO DE SUS ACTIVIDADES DIRECTAMENTE RELACIONADAS CON LA OBSERVACIÓN ELECTORAL
 
-3\. RESPONSABLE DE LA INFORMACIÓN(3.1) Nombre de la persona física o del representante legal de la organización de observadores electorales:(Apellido Paterno)(Apellido Materno)(Nombre (s))(3.2) FIRMA3. RESPONSABLE DE LA INFORMACIÓN(3.1) Nombre de la persona física o del representante legal de la organización de observadores electorales:(Apellido Paterno)(Apellido Materno)(Nombre (s))(3.2) FIRMAINFORMACIÓN FINANCIERAINGRESOS \*Monto total de ingresos en efectivo obtenidos para el desarrollo de sus actividades directamente relacionadas con la observación electoral:\$Monto total de ingresos en especie obtenidos para el desarrollo de sus actividades directamente relacionadas con la observación electoral:\$TOTAL INGRESOS\$\* Anexar relación de los montos recibidos de cada una de sus fuentes de financiamiento.2.2 EGRESOS\*\*Monto total erogado para el desarrollo de sus actividades directamente relacionadas con la observación electoral:\$\*\* Anexar relación de los gastos realizados y programados en cada uno de los rubros de aplicación2.3 SALDO\$INFORMACIÓN FINANCIERAINGRESOS \*Monto total de ingresos en efectivo obtenidos para el desarrollo de sus actividades directamente relacionadas con la observación electoral:\$Monto total de ingresos en especie obtenidos para el desarrollo de sus actividades directamente relacionadas con la observación electoral:\$TOTAL INGRESOS\$\* Anexar relación de los montos recibidos de cada una de sus fuentes de financiamiento.2.2 EGRESOS\*\*Monto total erogado para el desarrollo de sus actividades directamente relacionadas con la observación electoral:\$\*\* Anexar relación de los gastos realizados y programados en cada uno de los rubros de aplicación2.3 SALDO\$(3.3) LUGAR Y FECHA:(3.3) LUGAR Y FECHA:1. IDENTIFICACIÓN1.1 Nombre de la persona física o de la organización de observadores electorales:1.2. Domicilio:(Calle)(Número)(Colonia)(Delegación o Municipio)(C.P.)(Entidad Federativa)1.3. Teléfono:1. IDENTIFICACIÓN1.1 Nombre de la persona física o de la organización de observadores electorales:1.2. Domicilio:(Calle)(Número)(Colonia)(Delegación o Municipio)(C.P.)(Entidad Federativa)1.3. Teléfono:
+3\. RESPONSABLE DE LA INFORMACIÓN
+
+(3.1) Nombre de la persona física o del representante legal de la organización de observadores electorales:
+
+(Apellido Paterno)
+
+(Apellido Materno)
+
+(Nombre (s))
+
+(3.2) FIRMA
+
+2\. INFORMACIÓN FINANCIERA
+
+2.1 INGRESOS \*
+
+Monto total de ingresos en efectivo obtenidos para el desarrollo de sus actividades directamente relacionadas con la observación electoral:
+
+Monto total de ingresos en especie obtenidos para el desarrollo de sus actividades directamente relacionadas con la observación electoral:
+
+TOTAL INGRESOS
+
+Anexar relación de los montos recibidos de cada una de sus fuentes de financiamiento.
+
+2.2 EGRESOS\*\*
+
+Monto total erogado para el desarrollo de sus actividades directamente relacionadas con la observación electoral:
+
+Anexar relación de los gastos realizados y programados en cada uno de los rubros de aplicación
+
+2.3 SALDO
+
+(3.3) LUGAR Y FECHA:
+
+1\. IDENTIFICACIÓN
+
+1.1 Nombre de la persona física o de la organización de observadores electorales:
+
+1.2. Domicilio:
+
+(Calle)
+
+(Número)
+
+(Colonia)
+
+(Delegación o Municipio)
+
+(C.P.)
+
+(Entidad Federativa)
+
+1.3. Teléfono:
 
 INSTRUCTIVO DE LLENADO DEL FORMATO PARA LA PRESENTACIÓN DEL INFORME SOBRE EL ORIGEN, MONTO Y APLICACIÓN DEL FINANCIAMIENTO DE LAS ORGANIZACIONES DE OBSERVADORES ELECTORALES, OBTENIDO PARA EL DESARROLLO DE SUS ACTIVIDADES DIRECTAMENTE RELACIONADAS CON LA OBSERVACIÓN ELECTORAL
 

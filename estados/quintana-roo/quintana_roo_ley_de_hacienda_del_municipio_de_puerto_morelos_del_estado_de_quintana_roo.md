@@ -434,9 +434,9 @@ Cuando no se expidan boletos o comprobantes, la Tesorería 2.5 a 15 UMA. fijará
 
 III. Circos:
 
-Cuando no se expidan boletos o comprobantes la Tesorería 4.0 a 7.0 UMA. fijará una cuota diaria de:
+8% Cuando no se expidan boletos o comprobantes la Tesorería 4.0 a 7.0 UMA. fijará una cuota diaria de:
 
-IV. Jaripeos, box, lucha, juegos deportivos, kermeses o verbenas:
+IV. Jaripeos, box, lucha, juegos deportivos, kermeses o 12% verbenas:
 
 V. Ferias y juegos mecánicos en general: 10%.
 
@@ -1174,13 +1174,13 @@ Los oficiales del Registro Civil que actúen sin que hayan sido cubiertos los de
 
 ###### Artículo 74.
 
-Es objeto de este derecho, el estudio y en su caso, la expedición de toda licencia de construcción, sus refrendos o prórrogas y su terminación de obra, con independencia a que dichas obras sean o no ejecutadas. Su expedición se realizará previo el pago de derechos en cada uno de los rubros: licencia, prórroga o terminación de obra con base a los metros cuadrados solicitados en los planos y cálculos a que deba someterse la construcción, una vez que hayan sido aprobados por la autoridad correspondiente de acuerdo a la tipología y aplicando la siguiente:
+Es objeto de este derecho, el estudio y en su caso, la expedición de toda licencia de construcción, sus refrendos o prórrogas y su terminación de obra, con independencia a que dichas obras sean o no ejecutadas. Su expedición se realizará previo el pago de derechos en cada uno de los rubros: licencia, prórroga o terminación de obra con base a los metros cuadrados solicitados en los planos y cálculos a que deba someterse la construcción, una vez que hayan sido aprobados por la autoridad correspondiente de acuerdo a la tipología y aplicando la siguiente:
 
 TARIFA
 
 I. Cuando se trate de casa habitación:
 
-a) Interés social, se pagará por m2 de construcción: 0.30 UMA.
+a) Interés social, se pagará por m2 de construcción: 0.30 UMA.
 
 Quedarán exentas de pago de este derecho cuando sea autoconstrucción de vivienda unifamiliar, previa verificación de la autoridad correspondiente, y la superficie total de construcción no sea mayor a 55 m2 de construcción total; no aplica para ampliaciones.
 
@@ -1244,11 +1244,11 @@ b) Zona Turística:
 
 1\. Altura entre 3.00 a 18.00 metros: 500 UMA
 
-2\. Altura de 18.01 a 30.00 metros 700 UMA Tratándose de construcciones y/o ampliaciones con motivo de la apertura de un primer negocio en los términos que señala la fracción XXVI del artículo 3 de la Ley de Desarrollo Económico y Competitividad para el Estado de Quintana Roo, se otorgará un descuento de hasta el 50% en el pago de la licencia de construcción, previa acreditación de los requisitos que establezca el ayuntamiento.
+2\. Altura de 18.01 a 30.00 metros 700 UMA Tratándose de construcciones y/o ampliaciones con motivo de la apertura de un primer negocio en los términos que señala la fracción XXVI del artículo 3 de la Ley de Desarrollo Económico y Competitividad para el Estado de Quintana Roo, se otorgará un descuento de hasta el 50% en el pago de la licencia de construcción, previa acreditación de los requisitos que establezca el ayuntamiento.
 
-VI. Fraccionamiento de terreno: Sobre el monto total del presupuesto de obras de urbanización por ejecutar en el fraccionamiento o en las zonas que van a desarrollarse 2%. En este caso los derechos comprenden los gastos de revisión y el estudio de planos y proyectos, así́ como la, urbanización y se cobrarán en efectivo al quedar definidos los proyectos, antes de iniciar las obras.
+VI. Fraccionamiento de terreno: Sobre el monto total del presupuesto de obras de urbanización por ejecutar en el fraccionamiento o en las zonas que van a desarrollarse 2%. En este caso los derechos comprenden los gastos de revisión y el estudio de planos y proyectos, así como la, urbanización y se cobrarán en efectivo al quedar definidos los proyectos, antes de iniciar las obras.
 
-El fraccionamiento de terreno, cuando sea destinado a la vivienda de interés social y popular se cobrará el 1% en los términos del párrafo anterior.
+El fraccionamiento de terreno, cuando sea destinado a la vivienda de interés social y popular se cobrará el 1% en los términos del párrafo anterior.
 
 Cuando el Municipio no pueda efectuar por sí mismo la función contenida en la fracción II, de este artículo, podrá convenir con el Estado la mejor manera de llevarla a cabo, a fin de no ocasionar con su ejercicio afectación a la población.
 
@@ -1270,7 +1270,7 @@ IX. Por la Urbanización de obra 2% sobre el presupuesto de obra concluida inclu
 
 ###### Artículo 75.
 
-La ejecución de toda obra sin licencia respectiva, así como el excedente de cualquier parámetro urbano marcado en el Programa de Desarrollo Urbano vigente conforme al uso de suelo del predio en cuestión, se sancionará de 1.0 a 12.50 veces la UMA por metro cuadrado, multa que podrá ampliarse hasta un 50% del costo estimado de la obra en caso de reincidencia. Tratándose de viviendas de interés medio, la sanción no podrá exceder en un 30% sobre el valor total de la construcción realizada.
+La ejecución de toda obra sin licencia respectiva, así como el excedente de cualquier parámetro urbano marcado en el Programa de Desarrollo Urbano vigente conforme al uso de suelo del predio en cuestión, se sancionará de 1.0 a 12.50 veces la UMA por metro cuadrado, multa que podrá ampliarse hasta un 50% del costo estimado de la obra en caso de reincidencia. Tratándose de viviendas de interés medio, la sanción no podrá exceder en un 30% sobre el valor total de la construcción realizada.
 
 *Párrafo reformado POE 09-12-2024*
 
@@ -1294,7 +1294,7 @@ Las licencias de demolición se conferirán previa expedición de las autorizaci
 
 TARIFA
 
-I. Cuando se trata de casa-habitación cualquiera que sea su 0.25 MA.
+I. Cuando se trata de casa-habitación cualquiera que sea su 0.25 MA.
 
 *Fracción reformada POE 09-12-2024*
 
@@ -1304,11 +1304,11 @@ II. Tratándose de construcciones determinadas a fines 0.50 UMA.
 
 *Fracción reformada POE 09-12-2024*
 
-distintos a lo señalado en el inciso anterior, se cobrará por m2:
+distintos a lo señalado en el inciso anterior, se cobrará por m2:
 
 ###### Artículo 78.
 
-Por la regularización de las licencias para obras de construcción, se pagará el importe hasta 5 veces de la tarifa correspondiente prevista en el artículo 74 de esta ley.
+Por la regularización de las licencias para obras de construcción, se pagará el importe hasta 5 veces de la tarifa correspondiente prevista en el artículo 74 de esta ley.
 
 *Artículo reformado POE 09-12-2024*
 
@@ -3284,6 +3284,8 @@ f) Para instalación de circos, exposiciones y juegos:
 
 2\. Por cada juego mecánico (menos de 10 juegos mecánicos).
 
+1
+
 3\. Por cada juego mecánico extra (más de 10 juegos mecánicos)
 
 g) Derogado
@@ -3293,6 +3295,8 @@ IV. Anuencias aprobatorias del Programa Interno de Protección Civil.
 a) Para marinas:
 
 1\. Para instalaciones con afluencia menor a 49 personas.
+
+25
 
 2\. Para afluencia de 50 a 100 personas. 55
 
@@ -3339,6 +3343,8 @@ c) Para hoteles:
 5\. Para instalaciones con afluencia masiva de más de 999 personas. 500
 
 6\. Para instalaciones que utilicen, almacenen y/o distribuyen gas LP y/o combustibles en recipientes fijos de hasta 5,000 litros.
+
+150
 
 7\. Para instalaciones que utilicen, almacenen y/o distribuyen gas LP y/o combustibles en recipientes fijos de hasta 10,000 litros.
 
@@ -3432,11 +3438,15 @@ g) Para locales comerciales y renovaciones de mediano y alto riesgo.
 
 250 6.5 En instalaciones o edificaciones que alojen a más de 250 personas.
 
+350
+
 7\. Por locales con productos químicos y/o combustibles para
 
 autoconsumo hasta por 100 kg o litros. 20
 
 8\. Por locales con productos químicos y/o combustibles para autoconsumo de 101 hasta 200 kg o litros.
+
+25
 
 9\. Por locales con productos químicos y/o combustibles para
 
@@ -3557,6 +3567,8 @@ a 1000 m2 de terreno y/o construcción.
 a 1001 hasta 3000 m2 de terreno y/o construcción. 75
 
 4\. Revisión de proyecto en plano y visita de campo, de alto riesgo mayor a 3001 m2 de terreno y/o construcción.
+
+100
 
 5\. Revisión de proyecto en plano y visita de campo para instalación de
 
@@ -4134,6 +4146,8 @@ XVII Legislatura
 
 ÚNICO. Se reforman: El artículo 12; el segundo párrafo del artículo 13; el segundo párrafo del artículo 18; las fracciones I, III, V y VII del artículo 24; las fracciones II y III del artículo 26; el párrafo primero y la fracción VI del artículo 28; el primer párrafo del artículo 32; la denominación del Capítulo III del Título Segundo de los Impuestos; el artículo 34; el artículo 35; el segundo párrafo del artículo 40; el primer párrafo del artículo 57; los incisos c), d), g), h), i) y j) de la fracción I del artículo 70; el artículo 74; el primer párrafo del artículo 75; las fracciones I y II del artículo 77; el artículo 78; los incisos b), c), d) e) y f) de la fracción I, los incisos a) y b) de la fracción II y los incisos a) y b) de la fracción III del artículo 79; la fracción IV del artículo 81; el inciso h) de la fracción II del artículo 84; el numeral 3 de la fracción I, los incisos a), b), c), d), e) y f) de la fracción III, los inciso d) y n) de la fracción V del artículo 89; el artículo 92; el artículo 94; la fracción III del artículo 95; la fracción I del artículo 98; el párrafo segundo del artículo 110; el artículo 111; la fracción I, los incisos a) y b) de la fracción II, las fracciones III, VI, VII, VIII, IX, X, XI, XII, XIII, XIV, XV y XVI del artículo 112; el segundo párrafo del artículo 119; el artículo 120; los párrafos segundo, tercero, cuarto, quinto y séptimo de la fracción I, el segundo párrafo de la fracción III del artículo 128; la fracción X del artículo 132; la Decreto 058
 
-09 de diciembre de 2024 denominación del Capítulo XXIV para establecerse como “Del
+09 de diciembre de 2024 denominación del Capítulo XXIV para establecerse como “Del
 
-XVIII Legislatura Órgano Interno de Control Municipal” del Título Tercero Derechos; el párrafo segundo del artículo 133; el artículo 134; la denominación del Capítulo XXV para establecerse como “En Materia de Protección Ambiental” del Título Tercero Derechos; la denominación de la Sección Segunda para establecerse como Capítulo XXV BIS denominado “En Materia de Saneamiento Ambiental” del Título Tercero Derechos; el artículo 136; el artículo 137; el artículo 138; el artículo 140; la denominación del Capítulo XXXI para establecerse como “Por la vigilancia del servicio profesional de los Peritos Responsables de Obra” del Título Tercero Derechos; el artículo 145 y el artículo 146. Se derogan: el concepto de “Obra de Funcionamiento” en la Categoría de Rústico establecidos en las tablas de Tasas Impositivas para los Valores Catastrales y las Tasas Impositivas para los Valores declarados del artículo 14; el segundo párrafo y las fracciones I y II del artículo 32. Se adicionan: dos párrafos al artículo 16; las fracciones XI, XII y XIII del artículo 24; la fracción XIV al artículo 37; la fracción IV al artículo 53; la fracción XIV del artículo 61; los numerales 1 y 2 al inciso c), los numerales 1 y 2 al inciso d) de la fracción I, los incisos p), q), r), s) y t) a la fracción IV del artículo 70; un tercer párrafo con las fracciones I y II al artículo 75; los incisos a) y b) a la fracción IV, la fracción VII con los incisos a) y b) del artículo 81; los incisos g), h) e i) a la fracción I del artículo 84; el inciso c) con los numerales 1, 2 y 3, el inciso d) con los numerales 1, 2 y 3 a la fracción I, los incisos g) y h), un último párrafo a la fracción III del artículo 89; el artículo 92 Bis; las fracciones VI y VII al artículo 95; la fracción IV al artículo 98; las dos últimas fracciones al artículo 112; las fracciones I y II al artículo 119; el inciso a) al tercer párrafo de la fracción I, el párrafo octavo con el inciso b) y los párrafos noveno y décimo a la fracción I, la tabla de “Rango de kg. por día, de Residuos Sólidos Generados” y el último párrafo a la fracción III del artículo 128; la tabla de conceptos del A al G a la fracción X del artículo 132; la Sección Primera “De la Verificación, Control y Fiscalización de Obra Pública”; la Sección Segunda “De las Constancias, Copias y Análisis de Documentación para Contratación de Auditores Externos” con el artículo 133 Bis; al Capítulo XXIV del Título Tercero Derechos, el artículo 136 BIS; el segundo párrafo al artículo 139 y el último párrafo al artículo 158.
+XVIII Legislatura Órgano Interno de Control Municipal” del Título Tercero Derechos; el párrafo segundo del artículo 133; el artículo 134; la denominación del Capítulo XXV para establecerse como “En Materia de Protección Ambiental” del Título Tercero Derechos; la denominación de la Sección Segunda para establecerse como Capítulo XXV BIS denominado “En Materia de Saneamiento Ambiental” del Título Tercero Derechos; el artículo 136; el artículo 137; el artículo 138; el artículo 140; la denominación del Capítulo XXXI para establecerse como “Por la vigilancia del servicio profesional de los Peritos Responsables de Obra” del Título Tercero Derechos; el artículo 145 y el artículo 146. Se derogan: el concepto de “Obra de Funcionamiento” en la Categoría de Rústico establecidos en las tablas de Tasas Impositivas para los Valores Catastrales y las Tasas Impositivas para los Valores declarados del artículo 14; el segundo párrafo y las fracciones I y II del artículo 32. Se adicionan: dos párrafos al artículo 16; las fracciones XI, XII y XIII del artículo 24; la fracción XIV al artículo 37; la fracción IV al artículo 53; la fracción XIV del artículo 61; los numerales 1 y 2 al inciso c), los numerales 1 y 2 al inciso d) de la fracción I, los incisos p), q), r), s) y t) a la fracción IV del artículo 70; un tercer párrafo con las fracciones I y II al artículo 75; los incisos a) y b) a la fracción IV, la fracción VII con los incisos a) y b) del artículo 81; los incisos g), h) e i) a la fracción I del artículo 84; el inciso c) con los numerales 1, 2 y 3, el inciso d) con los numerales 1, 2 y 3 a la fracción I, los incisos g) y h), un último párrafo a la fracción III del artículo 89; el artículo 92 Bis; las fracciones VI y VII al artículo 95; la fracción IV al artículo 98; las dos últimas fracciones al artículo 112; las fracciones I y II al artículo 119; el inciso a) al tercer párrafo de la fracción I, el párrafo octavo con el inciso b) y los párrafos noveno y décimo a la fracción I, la tabla de “Rango de kg. por día, de Residuos Sólidos Generados” y el último párrafo a la fracción III del artículo 128; la tabla de conceptos del A al G a la fracción X del artículo 132; la
+
+Sección Primera “De la Verificación, Control y Fiscalización de Obra Pública”; la Sección Segunda “De las Constancias, Copias y Análisis de Documentación para Contratación de Auditores Externos” con el artículo 133 Bis; al Capítulo XXIV del Título Tercero Derechos, el artículo 136 BIS; el segundo párrafo al artículo 139 y el último párrafo al artículo 158.

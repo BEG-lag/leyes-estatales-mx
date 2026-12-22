@@ -735,8 +735,6 @@ Rúbrica.
 
 *N. DE E. A CONTINUACION SE TRANSCRIBEN LOS ARTICULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.*
 
-.
-
 *Fe de Erratas de la Ley de Regulación y Fomento del Sistema de Tiempo Compartido - del Estado de Guerrero, publicada en el Periódico Oficial número 93 de fecha 3 de noviembre de 1989 (a los artículos 14 y 64*
 
 P.O. No. 110 ALCANCE, DE FECHA MARTES 26 DE DICIEMBRE DE 1989.

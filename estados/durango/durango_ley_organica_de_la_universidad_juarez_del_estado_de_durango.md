@@ -1101,8 +1101,6 @@ DIP. ADRIÁN VALLES MARTÍNEZ, PRESIDENTE; DIP. EMILIANO HERNÁNDEZ CAMARGO, SEC
 
 DECRETO 539, LXVI LEGISLATURA, PERIÓDICO OFICIAL 65 DE FECHA 15 DE AGOSTO DE 2013.
 
-\------------------------------------------------------------------------------------------------------------------------
-
 DECRETO LXVII LEGISLATURA, PERIODICO OFICIAL No. 92 DE FECHA 16 DE NOVIEMBRE DE 2017.
 
 ARTÍCULO ÚNICO. Se reforma la fracción XI de artículo 49 de la LEY ORGÁNICA DE LA UNIVERSIDAD JUÁREZ DEL ESTADO DE DURANGO, para quedar como sigue:

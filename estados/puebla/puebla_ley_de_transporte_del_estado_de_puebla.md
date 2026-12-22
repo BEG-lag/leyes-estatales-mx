@@ -734,7 +734,7 @@ Los detalles y características de los estudios técnicos estarán contenidos en
 
 ###### ARTÍCULO 58.
 
-Declaratoria de necesidad. La Secretaría, en caso de ser procedente el establecimiento de nuevos servicios o la modificación de los ya existentes, emitirán la declaratoria de necesidad publica de transporte, que deberá́ ser publicada en el Periódico Oficial del Estado. La declaratoria de necesidad debe contener:
+Declaratoria de necesidad. La Secretaría, en caso de ser procedente el establecimiento de nuevos servicios o la modificación de los ya existentes, emitirán la declaratoria de necesidad publica de transporte, que deberá ser publicada en el Periódico Oficial del Estado. La declaratoria de necesidad debe contener:
 
 I. Los resultados de los estudios técnicos realizados por la Secretaría que justifiquen su emisión;
 
@@ -1804,7 +1804,7 @@ Notificaciones. Las notificaciones, citatorios, requerimientos, solicitudes de i
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE TRANSPORTE DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el viernes 3 de diciembre de 2021, Número 3, Edición Vespertina, Tomo DLX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE TRANSPORTE DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el viernes 3 de diciembre de 2021, Número 3, Edición Vespertina, Tomo DLX).**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1826,7 +1826,7 @@ Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III 
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones VI y VII del artículo 15 y adiciona la fracción VIII al 15 de la Ley de Transporte del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 14 de marzo de 2023, Número 10, Quinta Sección, Tomo DLXXV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones VI y VII del artículo 15 y adiciona la fracción VIII al 15 de la Ley de Transporte del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 14 de marzo de 2023, Número 10, Quinta Sección, Tomo DLXXV).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1838,7 +1838,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma los incisos k) y l) de la fracción V del artículo 14, el artículo 43, el tercer párrafo del artículo 44, el artículo 49, el segundo párrafo del artículo 50, el segundo párrafo del artículo 53 y el cuarto párrafo del artículo 105, y se adicionan el artículo 9 Bis, un último párrafo al artículo 53, un último párrafo al artículo 105 y un último párrafo al artículo 119, todos de la Ley de Transporte del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 22 de marzo de 2024, Número 15, Tercera Edición Vespertina, Tomo DLXXXVII). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma los incisos k) y l) de la fracción V del artículo 14, el artículo 43, el tercer párrafo del artículo 44, el artículo 49, el segundo párrafo del artículo 50, el segundo párrafo del artículo 53 y el cuarto párrafo del artículo 105, y se adicionan el artículo 9 Bis, un último párrafo al artículo 53, un último párrafo al artículo 105 y un último párrafo al artículo 119, todos de la Ley de Transporte del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 22 de marzo de 2024, Número 15, Tercera Edición Vespertina, Tomo DLXXXVII). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
@@ -1848,7 +1848,7 @@ Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción VII del artículo 86, la fracción VIII del artículo 87, el acápite del 89, el segundo párrafo del artículo 92 y el acápite del artículo 117, y deroga la fracción III del artículo 84 y la fracción VI del artículo 87, todos de la Ley de Transporte del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 15 de agosto de 2024, Número 11, Quinta Sección, Tomo DXCII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción VII del artículo 86, la fracción VIII del artículo 87, el acápite del 89, el segundo párrafo del artículo 92 y el acápite del artículo 117, y deroga la fracción III del artículo 84 y la fracción VI del artículo 87, todos de la Ley de Transporte del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 15 de agosto de 2024, Número 11, Quinta Sección, Tomo DXCII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1880,7 +1880,7 @@ Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones XXIII y XXIV del artículo 11 y el 26; y adiciona la fracción XXV al artículo 11, un inciso g) a la fracción I del 14, el 30 Bis, el 30 Ter y el 30 Quáter, todos de la Ley de Transporte del Estado de Puebla; publicado en el Periódico Oficial del estado, el jueves 4 de diciembre de 2025, Número 4, Décima Sexta Edición Vespertina, Tomo DCVIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones XXIII y XXIV del artículo 11 y el 26; y adiciona la fracción XXV al artículo 11, un inciso g) a la fracción I del 14, el 30 Bis, el 30 Ter y el 30 Quáter, todos de la Ley de Transporte del Estado de Puebla; publicado en el Periódico Oficial del estado, el jueves 4 de diciembre de 2025, Número 4, Décima Sexta Edición Vespertina, Tomo DCVIII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

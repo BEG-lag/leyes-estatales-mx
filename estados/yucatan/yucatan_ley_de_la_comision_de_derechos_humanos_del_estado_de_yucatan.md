@@ -462,7 +462,7 @@ Procedimiento para la elección de consejeros
 
 La elección de los consejeros deberá ser en todo momento transparente y se sujetará al procedimiento siguiente:
 
-I. La comisión permanente expedirá una convocatoria pública dirigida a las asociaciones civiles, cámaras empresariales, colegios de profesionistas e instituciones educativas de nivel superior con la finalidad de allegarse de propuestas de candidatos a consejeros. La convocatoria deberá́ publicarse en el Diario Oficial del Gobierno del Estado de Yucatán y en uno de los diarios o periódicos de circulación estatal, a más tardar treinta días naturales antes de la fecha en que deban designarse a los consejeros.
+I. La comisión permanente expedirá una convocatoria pública dirigida a las asociaciones civiles, cámaras empresariales, colegios de profesionistas e instituciones educativas de nivel superior con la finalidad de allegarse de propuestas de candidatos a consejeros. La convocatoria deberá publicarse en el Diario Oficial del Gobierno del Estado de Yucatán y en uno de los diarios o periódicos de circulación estatal, a más tardar treinta días naturales antes de la fecha en que deban designarse a los consejeros.
 
 II. Cada asociación civil, cámara empresarial, colegio de profesionistas e institución educativa de nivel superior a través de su representante legal, podrá proponer hasta dos candidatos a consejeros.
 
@@ -930,7 +930,7 @@ Los documentos emitidos por la comisión, dentro de los procedimientos estableci
 
 Puestos de confianza
 
-Todos los servidores públicos que integran la comisión, serán considerados trabajadores de confianza debido a la naturaleza de sus funciones. El personal que preste sus servicios en la comisión, se regirá́ por la Ley de los Trabajadores al Servicio del Estado y Municipios de Yucatán y por las condiciones generales de trabajo que para tal efecto se elaboren. La comisión estará facultada en todo momento para instaurar un servicio civil de carrera.
+Todos los servidores públicos que integran la comisión, serán considerados trabajadores de confianza debido a la naturaleza de sus funciones. El personal que preste sus servicios en la comisión, se regirá por la Ley de los Trabajadores al Servicio del Estado y Municipios de Yucatán y por las condiciones generales de trabajo que para tal efecto se elaboren. La comisión estará facultada en todo momento para instaurar un servicio civil de carrera.
 
 #### Capítulo XII · Informe anual de actividades de la comisión
 
@@ -1072,7 +1072,7 @@ Datos de integración de la queja
 
 El quejoso o, en su caso, la comisión, integrará la queja con los datos siguientes:
 
-I. El nombre, edad, sexo, nacionalidad, ocupación o profesión, domicilio, número telefónico, en su caso, nombre de quien autoriza como su Representante si así lo desea y firma de la persona que la promueva. Cuando el quejoso no sepa firmar estampará su huella digital y otra persona firmará a su ruego. Cuando se presente por una persona distinta al presuntamente agraviado, se deberá ́ indicar, cuando menos, el nombre y demás datos que se tengan, de este último, los que se complementarán una vez que se ratifique la queja.
+I. El nombre, edad, sexo, nacionalidad, ocupación o profesión, domicilio, número telefónico, en su caso, nombre de quien autoriza como su Representante si así lo desea y firma de la persona que la promueva. Cuando el quejoso no sepa firmar estampará su huella digital y otra persona firmará a su ruego. Cuando se presente por una persona distinta al presuntamente agraviado, se deberá indicar, cuando menos, el nombre y demás datos que se tengan, de este último, los que se complementarán una vez que se ratifique la queja.
 
 *Fracción reformada D.O. 12-01-2024*
 
@@ -1092,7 +1092,7 @@ La Oficialía de Quejas y Orientación registrará las quejas que se presenten y
 
 Desechamiento de las quejas
 
-Cuando se considere que la queja es inadmisible por ser notoriamente improcedente o infundada, la Oficialía de Quejas y Orientación deberá desecharla mediante acuerdo fundado y motivado, dentro de los cinco días naturales siguientes a la fecha de su presentación, lo cual se notificará́ inmediatamente al quejoso.
+Cuando se considere que la queja es inadmisible por ser notoriamente improcedente o infundada, la Oficialía de Quejas y Orientación deberá desecharla mediante acuerdo fundado y motivado, dentro de los cinco días naturales siguientes a la fecha de su presentación, lo cual se notificará inmediatamente al quejoso.
 
 ###### Artículo 68.
 
@@ -1306,7 +1306,7 @@ La recomendación será pública y no tendrá carácter vinculatorio para la aut
 
 Una vez recibida la recomendación por la autoridad o servidor público de que se trate, deberá informar a la comisión, dentro de los quince días hábiles siguientes a su notificación, si acepta dicha recomendación.
 
-En caso de que la autoridad o servidor público acepte la recomendación deberá́ acreditar dentro de los quince días hábiles siguientes a la notificación de la aceptación, que ha cumplido con esta. Dicho plazo podrá ser ampliado cuando la naturaleza de la recomendación así lo amerite.
+En caso de que la autoridad o servidor público acepte la recomendación deberá acreditar dentro de los quince días hábiles siguientes a la notificación de la aceptación, que ha cumplido con esta. Dicho plazo podrá ser ampliado cuando la naturaleza de la recomendación así lo amerite.
 
 ###### Artículo 93.
 
@@ -1374,7 +1374,7 @@ Si las partes no llegan a un acuerdo en la audiencia de conciliación o no acept
 
 Protección de datos personales
 
-La comisión no estará obligada a entregar ninguna de las pruebas o copias certificadas de sus actuaciones a la autoridad o servidor público a los cuales dirigió́ alguna recomendación o a algún particular. Cuando dichos documentos sean solicitados, el presidente de la comisión determinará, en todo caso, si entrega o no versiones públicas, en los términos de la ley de la materia.
+La comisión no estará obligada a entregar ninguna de las pruebas o copias certificadas de sus actuaciones a la autoridad o servidor público a los cuales dirigió alguna recomendación o a algún particular. Cuando dichos documentos sean solicitados, el presidente de la comisión determinará, en todo caso, si entrega o no versiones públicas, en los términos de la ley de la materia.
 
 Se exceptúa de lo dispuesto en el párrafo anterior, los casos en que el quejoso o sus familiares en línea ascendente o descendente en cualquier grado o colaterales hasta el segundo grado, ofrezcan como medio de convicción en un procedimiento jurisdiccional las pruebas o constancias que integraron la queja ventilada ante la propia comisión.
 
@@ -1410,7 +1410,7 @@ El incidente de presentación de persona no prejuzga sobre la responsabilidad pe
 
 Plazo para la interposición del incidente
 
-El incidente de presentación de persona se podrá hacer valer ante la comisión en cualquier momento, incluso de manera verbal, o por cualquier medio de comunicación como teléfono, fax o correo electrónico, cuando esté en riesgo la vida, la integridad corporal, la salud física y mental de una persona. La comisión resolverá de inmediato la procedencia o improcedencia del citado incidente. Su resolución será inatacable.
+El incidente de presentación de persona se podrá hacer valer ante la comisión en cualquier momento, incluso de manera verbal, o por cualquier medio de comunicación como teléfono, fax o correo electrónico, cuando esté en riesgo la vida, la integridad corporal, la salud física y mental de una persona. La comisión resolverá de inmediato la procedencia o improcedencia del citado incidente. Su resolución será inatacable.
 
 En caso de que la comisión resuelva procedente la solicitud del incidente de presentación de persona, se trasladará al sitio en donde se afirme o presuma que se encuentra detenida ilegalmente una persona, a fin de dar cumplimiento a su resolución. Al efecto, se hará acompañar del solicitante o de quien conozca al detenido y de un médico, para que, en su caso, pueda certificar la identidad del presentado, así como el estado físico en que se encuentra o bien, de que no se encontraba dicha persona en el lugar descrito.
 
@@ -1964,7 +1964,7 @@ Artículo décimo. Se reforma la fracción XX del artículo 25 de la Ley Orgáni
 
 Artículo décimo primero. Se reforma el párrafo segundo del artículo 22 de la Ley de Bienestar Energético para el Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 
@@ -2042,7 +2042,7 @@ Por el que se modifica la Ley de la Comisión de Derechos Humanos del Estado de 
 
 Artículo único. Se reforman la denominación del Capítulo IX Bis, el epígrafe y el primer párrafo del artículo 43 Bis, y el primer párrafo del artículo 43 Ter, todos de la Ley de la Comisión de Derechos Humanos del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 

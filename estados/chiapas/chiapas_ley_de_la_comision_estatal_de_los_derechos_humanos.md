@@ -932,7 +932,7 @@ Manuel Velasco Coello, Gobernador del Estado de Chiapas.- Óscar Eduardo Ramíre
 
 *REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 235 4TA SECCIÓN DE FECHA 04 DE MAYO DE 2016*
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -948,7 +948,7 @@ Manuel Velasco Coello Gobernador del Estado.- Rubricas.
 
 (ULTIMA REFORMA PUBLICADA EN EL P. O. NÚM 265 2DA. SECCIÓN, DE FECHA 09 DE NOVIEMBRE DE 2016)
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

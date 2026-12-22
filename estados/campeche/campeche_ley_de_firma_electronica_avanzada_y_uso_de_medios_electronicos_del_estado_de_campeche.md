@@ -480,7 +480,7 @@ APROBADO MEDIANTE DECRETO 170, PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO No. 
 
 DECRETO 100, QUE REFORMÓ EL SEGUNDO PÁRRAFO DEL ARTÍCULO 22, EXPEDIDO POR LA LXII LEGISLATURA, PUBLICADO EN EL P.O. No. 0344 SEGUNDA SECCIÓN DE FECHA 22 DE DICIEMBRE DE 2016.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- Las modificaciones a las disposiciones contenidas en la Ley Orgánica de la Administración Pública del Estado de Campeche entrarán en vigor al día siguiente de la publicación de este decreto en el Periódico Oficial del Estado de Campeche. El sistema de registros y control de las erogaciones personales deberá estar en operación a más tardar el 1 de enero de 2018.
 

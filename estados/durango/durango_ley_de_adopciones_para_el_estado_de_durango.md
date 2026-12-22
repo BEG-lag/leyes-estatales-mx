@@ -592,8 +592,6 @@ DIP. MARCO AURELIO ROSALES SARACCO, PRESIDENTE.- DIP. RENÉ CARREÓN GÓMEZ, SEC
 
 DECRETO 421, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 50, DE FECHA 20 DE DICIEMBRE DE 2009.
 
-\------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 463, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 31 DE FECHA 18 DE ABRIL DE 2010.
 
 ARTÍCULO ÚNICO: SE REFORMAN EL PRIMER PÁRRAFO DEL ARTÍCULO 10, EL ARTÍCULO 11 Y EL ARTÍCULO 21; IGUALMENTE SE ADICIONA UN SEGUNDO PÁRRAFO A LA FRACCIÓN III DEL ARTÍCULO 14 DE LA LEY DE ADOPCIONES PARA EL ESTADO DE DURANGO.
@@ -609,8 +607,6 @@ El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará y di
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (25) veinticinco días del mes de febrero del año (2010) dos mil diez.
 
 DIP. JORGE HERRERA DELGADO, PRESIDENTE. - DIP. SONIA CATALINA MERCADO GALLEGOS, SECRETARIA. - DIP. ROSAURO MEZA SIFUENTES, SECRETARIO. - RÚBRICAS.
-
-\------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 395, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 93 DE FECHA 19 DE NOVIEMBRE DE 2020.
 
@@ -628,8 +624,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. RIGOBERTO QUIÑONEZ SAMANIEGO, PRESIDENTE; DIP. CINTHYA LETICIA MARTELL NEVÁREZ, SECRETARIA; DIP. JOSÉ LUIS ROCHA MEDINA, SECRETARIO. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 152, LXX LEGISLATURA, PERIODICO OFICIAL No. 28 DE FECHA 6 DE ABRIL DE 2025.
 
 ARTÍCULO ÚNICO: Se reforma la fracción IV y se adicionan las fracciones V y VI al artículo 7 de la Ley de Adopciones para el Estado de Durango.
@@ -645,8 +639,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (25) veinticinco días del mes de marzo del año (2025) dos mil veinticinco.
 
 DIP. MARÍA DEL ROCÍO REBOLLO MENDOZA PRESIDENTA. DIP. DELIA LETICIA ENRIQUEZ ARRIAGA SECRETARIA. DIP. VERÓNICA GONZÁLEZ OLGUÍN SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 525, LXX LEGISLATURA, PERIODICO OFICIAL No. 93 DE FECHA 19 DE NOVIEMBRE DE 2026.
 

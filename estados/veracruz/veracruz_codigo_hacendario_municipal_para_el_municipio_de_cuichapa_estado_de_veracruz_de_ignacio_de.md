@@ -4,7 +4,7 @@ slug: veracruz_codigo_hacendario_municipal_para_el_municipio_de_cuichapa_estado_
 kind: codigo
 jurisdiction: Veracruz
 last_reform: '2023-08-23'
-articles: 491
+articles: 492
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/CODIGO HACENDARIO PARA EL MUNICIPIO DE CUICHAPA T.O. 23-08-2023.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
@@ -1445,7 +1445,7 @@ Los contribuyentes del impuesto predial que sean pensionados o jubilados y, en c
 
 Las personas mayores de sesenta años, contribuyentes de este impuesto, que no se encuentren en los supuestos descritos, también tendrán derecho a obtener el descuento al que se refiere el párrafo anterior, previo cumplimiento de los requisitos señalados en el mismo, si el valor catastral del inmueble correspondiente no excediere de 6,575.00 UMAs.
 
-El Ayuntamiento, por acuerdo del Cabildo, podrá́ otorgar igualmente el descuento del cincuenta por ciento en el pago de esta contribución a madres solteras que sean jefas de familia, siempre que reúnan los requisitos señalados en el párrafo anterior. En ese caso, la tesorería municipal informará al Congreso del Estado y al Órgano de Fiscalización Superior sobre el acuerdo referido.
+El Ayuntamiento, por acuerdo del Cabildo, podrá otorgar igualmente el descuento del cincuenta por ciento en el pago de esta contribución a madres solteras que sean jefas de familia, siempre que reúnan los requisitos señalados en el párrafo anterior. En ese caso, la tesorería municipal informará al Congreso del Estado y al Órgano de Fiscalización Superior sobre el acuerdo referido.
 
 A estos descuentos no se podrá adicionar el descuento señalado en el artículo 118 de este Código.
 
@@ -3669,7 +3669,9 @@ diversas, despacho jurídico, consultorios, estacionamiento, estéticas, foto es
 
 Bancos; Casas de cambio, tiendas de autoservicio,
 
-Comercio gimnasios, museos, galerías de arte, auditorios, Medio, acuarios, carnicerías y demás negociaciones
+Comercio gimnasios, museos, galerías de arte, auditorios,
+
+8 Medio, acuarios, carnicerías y demás negociaciones
 
 similares.
 
@@ -4057,7 +4059,11 @@ UMAs
 
 381 a 500 metros cuadrados 49
 
-En estos casos, la autoridad en materia de protección civil estará facultada para incrementar el monto en 20 Unidades de Medida y Actualización adicionales por cada 500 metros cuadrados de superficie o fracción que exceda los primeros 500 metros cuadrados de superficie de los rubros mencionados. Artículo 252 Por Visto bueno con uso de gas, para locales comerciales establecidos en el municipio de Cuichapa se pagarán:
+En estos casos, la autoridad en materia de protección civil estará facultada para incrementar el monto en 20 Unidades de Medida y Actualización adicionales por cada 500 metros cuadrados de superficie o fracción que exceda los primeros 500 metros cuadrados de superficie de los rubros mencionados.
+
+###### Artículo 252.
+
+Por Visto bueno con uso de gas, para locales comerciales establecidos en el municipio de Cuichapa se pagarán:
 
 UMAs
 

@@ -1008,7 +1008,7 @@ Las responsabilidades a que se refiere esta Ley, son independientes de las de or
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE PLANEACIÓN PARA EL DESARROLLO DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el martes 14 de enero de 2020, Número 9, Cuarta Sección, Tomo DXXXVII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE PLANEACIÓN PARA EL DESARROLLO DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el martes 14 de enero de 2020, Número 9, Cuarta Sección, Tomo DXXXVII).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.
 
@@ -1026,7 +1026,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en la S
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones II, III, IV y el párrafo tercero del artículo 78, y adiciona la fracción V al 78 de la Ley de Planeación para el Desarrollo del Estado de Puebla; reforma las fracciones II, III, IV y el párrafo tercero del artículo 135 y adiciona la fracción V al 135 de la Ley de Coordinación Hacendaria del Estado de Puebla y sus Municipios; así como reforma la fracción III del artículo 116 de la Ley Orgánica Municipal; publicado en el Periódico Oficial del Estado, el viernes 25 de agosto de 2023, número 19, Segunda Edición Vespertina, Tomo DLXXX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones II, III, IV y el párrafo tercero del artículo 78, y adiciona la fracción V al 78 de la Ley de Planeación para el Desarrollo del Estado de Puebla; reforma las fracciones II, III, IV y el párrafo tercero del artículo 135 y adiciona la fracción V al 135 de la Ley de Coordinación Hacendaria del Estado de Puebla y sus Municipios; así como reforma la fracción III del artículo 116 de la Ley Orgánica Municipal; publicado en el Periódico Oficial del Estado, el viernes 25 de agosto de 2023, número 19, Segunda Edición Vespertina, Tomo DLXXX).**
 
 PRIMERO. El presente Decreto entrará en vigor al día hábil siguiente de su publicación en el Periódico Oficial del Estado.
 

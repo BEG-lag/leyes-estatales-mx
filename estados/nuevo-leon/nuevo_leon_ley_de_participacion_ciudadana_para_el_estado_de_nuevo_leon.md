@@ -4,7 +4,7 @@ slug: nuevo_leon_ley_de_participacion_ciudadana_para_el_estado_de_nuevo_leon
 kind: ley
 jurisdiction: Nuevo León
 last_reform: '2016-05-13'
-articles: 126
+articles: 127
 source: https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY%20DE%20PARTICIPACION%20CIUDADANA%20PARA%20EL%20ESTADO%20DE%20NUEVO%20LEON.doc
 publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
@@ -797,7 +797,9 @@ III. Evaluar el desempeño del comité ciudadano correspondiente; y
 
 IV. La revisión y seguimiento de los programas y políticas públicas a desarrollarse en su lugar de residencia.
 
-Artículos 94.- Para efectos de votación solo tendrán derecho a ella las y los ciudadanos que sean vecinos o propietarios de bienes inmuebles en la sección o fraccionamiento que corresponda, que mediante su credencial de elector vigente u otros documentos oficiales acrediten tener su domicilio dentro de la sección o fraccionamiento que corresponda a la asamblea ciudadana.
+###### Artículo 94.
+
+Para efectos de votación solo tendrán derecho a ella las y los ciudadanos que sean vecinos o propietarios de bienes inmuebles en la sección o fraccionamiento que corresponda, que mediante su credencial de elector vigente u otros documentos oficiales acrediten tener su domicilio dentro de la sección o fraccionamiento que corresponda a la asamblea ciudadana.
 
 ###### Artículo 95.
 

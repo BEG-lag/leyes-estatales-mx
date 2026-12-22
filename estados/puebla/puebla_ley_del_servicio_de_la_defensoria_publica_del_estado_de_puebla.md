@@ -69,7 +69,11 @@ III. En materia civil y administrativa, a cualquier persona y de manera preferen
 
 *Fracción reformada el 25/nov/2013.*
 
+*Fracción reformada el 25/nov/2013.*
+
 *Fracción derogada el 25/nov/2013.*
+
+*Articulo reformado el 25/nov/2013.*
 
 *Fracción reformada el 26/mar/2021.*
 
@@ -124,6 +128,8 @@ II. La vinculación con universidades, instituciones y programas sociales que en
 III. La creación de talleres que promuevan el respeto a los derechos fundamentales.
 
 *Fracción reformada el 27/nov/2014.*
+
+*Fracción reformada el 25/nov/2013.*
 
 *Párrafo reformado el 25/nov/2013.*
 
@@ -300,6 +306,8 @@ IV.- Analizar las constancias que obren en la carpeta de investigación, a fin d
 V.- Comunicarse directa y personalmente con el imputado, cuando lo estime conveniente, siempre y cuando esto no altere el desarrollo normal de las audiencias;
 
 VI.- Recabar y ofrecer los medios de prueba necesarios para la defensa;
+
+*Fracción reformada el 25/nov/2013.*
 
 *Fracción reformada el 25/nov/2013 y el 8/abr/2022.*
 
@@ -545,9 +553,9 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintisiete días del mes de noviembre de dos mil catorce.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. LUIS MALDONADO VENEGAS.- Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones IV y V del artículo 6; y adiciona la fracción VI al 6, de la
+## TRANSITORIOS
 
-publicado en el Periódico Oficial del Estado, el miércoles 22 de enero de 2020, Número 15, Tercera Sección, Tomo DXXXVII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones IV y V del artículo 6; y adiciona la fracción VI al 6, de la Ley del Servicio de la Defensoría Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 22 de enero de 2020, Número 15, Tercera Sección, Tomo DXXXVII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -561,7 +569,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintiséis días del mes de febrero de dos mil veintiuno. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. La Secretaria de Gobernación. CIUDADANA ANA LUCÍA HILL MAYORAL. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el último párrafo del artículo 6 y las fracciones XII y XIII del artículo 24; y se adiciona la fracción XIV al artículo 24, todos de la Ley del Servicio de la Defensoría Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 8 de abril de 2022, Número 6, Tercera Edición Vespertina, Tomo DLXIV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el último párrafo del artículo 6 y las fracciones XII y XIII del artículo 24; y se adiciona la fracción XIV al artículo 24, todos de la Ley del Servicio de la Defensoría Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 8 de abril de 2022, Número 6, Tercera Edición Vespertina, Tomo DLXIV).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

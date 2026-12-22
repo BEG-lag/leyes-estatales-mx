@@ -2892,7 +2892,7 @@ I.- Por incompetencia de la Procuraduría o las autoridades municipales correspo
 
 II.- Cuando no existan contravenciones a la normatividad ambiental;
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- La presente Ley entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 

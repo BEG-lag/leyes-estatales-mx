@@ -354,13 +354,11 @@ DIP. RODOLFO BENITO GUERRERO GARCÍA, PRESIDENTE.- DIP. ISMAEL SÁNCHEZ GALINDO,
 
 DECRETO 240, LXIII LEGISLATURA, PERIÓDICO OFICIAL No. 52, DE FECHA 29 DE JUNIO DE 2006.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 186, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 42 DE FECHA 23/11/2008
 
 SE REFORMAN LOS ARTÍCULOS DEL 1 AL 31 Y SE DEROGAN LOS ARTÍCULOS 32, 33 Y 34.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
 
@@ -377,8 +375,6 @@ El Ciudadano Gobernador Constitucional del Estado, dispondrá se publique, circu
 Dado en el Salón de sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (05) cinco días del mes de noviembre del año (2008) dos mil ocho.
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTE.- DIP. JOSÉ GABRIEL RODRÍGUEZ VILLA, SECRETARIO.- DIP. JOSÉ ARREOLA CONTRERAS, SECRETARIO.- RÚBRICAS.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 106, LXVI LEGISLATURA, PERIODICO OFICIAL No. 23 DE FECHA 19 DE MARZO DE 2017.
 
@@ -400,8 +396,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. JORGE ALEJANDRO SALUM DEL PALACIO, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. SILVIA PATRICIA JIMÉNEZ DELGADO, SECRETARIA. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 525, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 40 DE FECHA 20 DE MAYO DE 2021.
 
 PRIMERO: Que adiciona la fracción IV BIS al artículo 3, así mismo reforma la fracción II y III y se adiciona la fracción IV al artículo 16 de la Ley de protección a los no fumadores para el Estado de Durango.
@@ -417,8 +411,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (22) veintidós días del mes de abril del año (2021) dos mil veintiuno.
 
 DIP. MARÍA ELENA GONZÁLEZ RIVERA, PRESIDENTE; DIP. LUIS GREGORIO MORENO MORALES, SECRETARIO; DIP. NANCI CAROLINA VÁSQUEZ LUNA, SECRETARIA. RÚBRICAS.
-
-\--------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 581, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 53 DE FECHA 4 DE JULIO DE 2021.
 
@@ -436,8 +428,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTA; DIP. MARÍA ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. CINTHYA LETICIA MARTELL NEVÁREZ, SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 338, LXIX LEGISLATURA, PERIODICO OFICIAL No. 26 DE FECHA 30 DE MARZO DE 2023.
 
 ARTÍCULO ÚNICO. – Se reforma la fracción II del artículo 9, el párrafo primero del artículo 12 y el párrafo primero del artículo 18; se adiciona la fracción VII y se recorren las subsecuentes para ocupar el lugar correspondiente del artículo 3 de la Ley de Protección a los No Fumadores para el Estado de Durango.
@@ -453,8 +443,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (15.) quince días del mes de marzo del año (2023) dos mil veintitrés.
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 521, LXX LEGISLATURA, PERIODICO OFICIAL No. 92 DE FECHA 15 DE NOVIEMBRE DE 2026.
 

@@ -14,6 +14,8 @@ audit_date: '2026-12-19'
 
 # Ley del Sistema Público de Radiodifusión para la Ciudad de México
 
+#### CAPÍTULO I · Disposiciones Generales
+
 ###### Artículo 1.
 
 La presente Ley es de orden público e interés general, es reglamentaria del Artículo 16, Apartado F, numeral 8, de la Constitución Política de la Ciudad de México y tiene por objeto crear y regular el Sistema Público de Radiodifusión de la Ciudad de México.
@@ -70,7 +72,7 @@ I. Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciud
 
 II. Ley de Procedimiento Administrativo de la Ciudad de México.
 
-C A P Í T U L O I I P r i n c i p i o s r e c t o r e s
+#### CAPÍTULO II · Principios rectores
 
 ###### Artículo 5.
 
@@ -116,7 +118,7 @@ XIX. Transparencia, protección de datos y rendición de cuentas: Cumplir con la
 
 XX. Los demás principios que establecen las Constituciones Federal y Local. El Sistema garantizará los principios rectores mencionados anteriormente en todas sus actuaciones y actividades.
 
-C A P Í T U L O I I I A t r i b u c i o n e s y o b l i g a c i o n e s d e l S i s t e m a
+#### CAPÍTULO III · Atribuciones y obligaciones del Sistema
 
 ###### Artículo 6.
 
@@ -180,7 +182,7 @@ En ambos casos, el Sistema deberá celebrar acuerdos o convenios de colaboració
 
 Los poderes preservarán su autonomía e independencia editorial en todo momento.
 
-C A P Í T U L O I V D e l a e s t r u c t u r a o r g á n i c a d e l S i s t e m a
+#### CAPÍTULO IV · De la estructura orgánica del Sistema
 
 ###### Artículo 9.
 
@@ -192,7 +194,9 @@ II. Dirección General del Sistema, y
 
 III. Consejo Consultivo Ciudadano de Programación.
 
-La persona Titular de la Dirección General contará con la estructura administrativa que se establezca en el Estatuto Orgánico del Sistema, siempre que se cuente con la suficiencia presupuestaria. C A P Í T U L O V D e l C o n s e j o d e A d m i n i s t r a c i ó n
+La persona Titular de la Dirección General contará con la estructura administrativa que se establezca en el Estatuto Orgánico del Sistema, siempre que se cuente con la suficiencia presupuestaria.
+
+#### CAPÍTULO V · Del Consejo de Administración
 
 ###### Artículo 10.
 
@@ -314,7 +318,7 @@ XXII. Las demás atribuciones que le confieran esta Ley, la Ley Orgánica del Po
 
 Todas las sesiones del Consejo de Administración, serán públicas, excepto aquellas que establezca el Estatuto Orgánico y aquellas que traten asuntos clasificados o reservados en términos de la Ley de Transparencia, Acceso a la Información Pública y Rendición de Cuentas de la Ciudad de México y la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados de la Ciudad de México.
 
-C A P Í T U L O V I D e l a D i r e c c i ó n G e n e r a l d e l S i s t e m a
+#### CAPÍTULO VI · De la Dirección General del Sistema
 
 ###### Artículo 15.
 
@@ -404,7 +408,7 @@ XXI. Ejercer todas aquellas atribuciones otorgadas al Sistema que no hayan sido 
 
 XXII. Las demás que esta Ley, la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad, el Estatuto Orgánico y otras disposiciones jurídicas aplicables le confieran.
 
-C A P Í T U L O V I I D e l C o n s e j o C o n s u l t i v o C i u d a d a n o
+#### CAPÍTULO VII · Del Consejo Consultivo Ciudadano
 
 ###### Artículo 20.
 
@@ -466,7 +470,7 @@ XII. Las demás que se le otorguen en el Estatuto Orgánico y otras disposicione
 
 Todas las sesiones del Consejo Consultivo serán públicas, excepto las que establezca el Estatuto Orgánico.
 
-C A P Í T U L O V I I I D e l n o m b r a m i e n t o d e l a s p e r s o n a s C o n s e j e r a s C i u d a d a n a s y d e l a p e r s o n a T i t u l a r d e l a D i r e c c i ó n G e n e r a l
+#### CAPÍTULO VIII · Del nombramiento de las personas Consejeras Ciudadanas y de la persona Titular de la Dirección General
 
 ###### Artículo 25.
 
@@ -524,13 +528,13 @@ VIII. Las personas Consejeras deberán observar independencia e imparcialidad en
 
 IX. Las instituciones, organizaciones o personas que hayan propuesto a la persona titular de la Dirección General no ejercerán en ellos representación o poder alguno.
 
-C A P Í T U L O I X D e l Ó r g a n o I n t e r n o d e C o n t r o l
+C A P Í T U L O I X Del Órgano Interno de Control
 
 ###### Artículo 28.
 
 El Órgano Interno de Control del Sistema será designado por la persona titular de la Secretaría de la Contraloría General de la Ciudad de México y deberá vigilar que la administración de los programas y recursos del Sistema se realicen de acuerdo con las disposiciones de esta Ley, sus normas y Estatutos, así como realizar las auditorías sobre los mismos. Lo anterior de conformidad con la legislación y la normatividad que regula las funciones de auditoría y control en la Ciudad
 
-C A P Í T U L O X D e l p a t r i m o n i o d e l S i s t e m a
+C A P Í T U L O X Del patrimonio del Sistema
 
 ###### Artículo 29.
 
@@ -542,7 +546,7 @@ II. Los bienes muebles e inmuebles, tangibles e intangibles que le asigne el Con
 
 III. Los demás ingresos que perciba en términos de las disposiciones jurídicas aplicables.
 
-C A P Í T U L O X I D e r e c h o s d e l a s a u d i e n c i a s
+C A P Í T U L O X I Derechos de las audiencias
 
 ###### Artículo 30.
 
@@ -588,7 +592,7 @@ Estos servicios deberán estar disponibles en al menos uno de los programas de t
 
 El Sistema divulgará amplia y permanentemente los derechos de las audiencias y promoverá espacios de reflexión, participación y retroalimentación con sus audiencias.
 
-C a p í t u l o X I I D e l a s y l o s T r a b a j a d o r e s d e l S i s t e m a
+#### Capítulo XII · De las y los Trabajadores del Sistema
 
 ###### Artículo 31.
 

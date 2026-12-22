@@ -364,6 +364,8 @@ y limpieza de la zona federal marítimo terrestre
 
 Incentivos por inspección y vigilancia (multas administrativas federales
 
+6 0
+
 no fiscales)
 
 85 Fondos Distintos de Aportaciones 0

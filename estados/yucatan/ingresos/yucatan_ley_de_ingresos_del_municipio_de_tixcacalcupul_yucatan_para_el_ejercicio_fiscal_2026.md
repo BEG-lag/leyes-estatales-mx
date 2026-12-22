@@ -282,7 +282,7 @@ El Municipio de Tixcacalcupul, podrá celebrar con el Gobierno Estatal y/o Feder
 
 Artículo único. Para poder percibir aprovechamientos, por vía de infracciones derivadas de faltas administrativas, el Ayuntamiento deberá contar con los reglamentos municipales respectivos, los que establecerán los montos de las sanciones correspondientes y falta de dichos reglamentos y/o normativas municipales, se aplicara supletoriamente los reglamentos y leyes Estatales respectivamente.
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero. Este decreto y las leyes contenidas en él, entrarán en vigor el día primero de enero del año dos mil veintiseis, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán, y tendrán vigencia hasta el treinta y uno de diciembre del mismo año.
 

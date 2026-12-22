@@ -269,7 +269,7 @@ A P E N D I C E
 
 LEY 243; B. O. No. 19 sección III, de fecha 6 de marzo de 2006.
 
-Í N D I C E
+ÍNDICE
 
 LEY DE SOCIEDADES MUTUALISTAS PARA EL ESTADO DE SONORA…………………………4
 

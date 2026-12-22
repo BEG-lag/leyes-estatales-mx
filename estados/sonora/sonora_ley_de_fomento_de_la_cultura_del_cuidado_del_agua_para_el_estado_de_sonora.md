@@ -200,7 +200,7 @@ IV.- Promover planes y programas coordinados con las entidades públicas y priva
 
 V.- Coadyuvar en la creación de una educación y cultura ambiental en torno al cuidado y uso razonable del agua.
 
-ARTÍCULO TRANSITORIO
+## TRANSITORIOS
 
 UNICO.- Esta ley entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -208,31 +208,31 @@ A P E N D I C E
 
 Ley No. 78, B. O. 29 sección II, de fecha 12 de abril de 2010.
 
-I N D I C E
+INDICE
 
 LEY DE FOMENTO DE LA CULTURA DEL CUIDADO DEL AGUA PARA EL
 
 ESTADO DE SONORA…………………………………………………………………..5
 
-#### CAPÍTULO PRIMERO · ……………………………………………………………………5
+CAPÍTULO PRIMERO……………………………………………………………………5
 
 DISPOSICIONES GENERALES………………………………………………………..5
 
-#### CAPÍTULO SEGUNDO · …………………………………………………………………..5
+CAPÍTULO SEGUNDO…………………………………………………………………..5
 
 ATRIBUCIONES EN MATERIA DE USO RACIONALY CUIDADO DE AGUA…….5
 
-#### CAPÍTULO TERCERO · …………………………………………………………………..7
+CAPÍTULO TERCERO…………………………………………………………………..7
 
 EL CONSEJO CONSULTIVO PARA EL FOMENTO AL CUIDADO DEL
 
 AGUA EN EL ESTADO…………………………………………………………………..7
 
-#### CAPÍTULO CUARTO · …………………………………………………………………….8
+CAPÍTULO CUARTO…………………………………………………………………….8
 
 El PROGRAMA ESTATAL DE FOMENTO AL CUIDADO DEL AGUA……………..8
 
-#### CAPÍTULO QUINTO · ……………………………………………………………………..9
+CAPÍTULO QUINTO……………………………………………………………………..9
 
 DEL FOMENTO AL CUIDADO Y USO RACIONAL DEL AGUA…………………….9
 

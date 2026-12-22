@@ -14,6 +14,10 @@ audit_date: '2026-12-19'
 
 # Ley de Salud de la Ciudad de México
 
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO I · GENERALIDADES
+
 ###### Artículo 1.
 
 La presente Ley es de orden público e interés social y tiene por objeto:
@@ -286,7 +290,7 @@ La prestación y verificación de los servicios de salud se realizarán atendien
 
 Las Autoridades Sanitarias emitirán las disposiciones y lineamientos técnicos locales para el desarrollo de actividades de salubridad, así como la regulación y control sanitario, con el objeto de unificar, precisar y establecer principios, criterios, políticas y estrategias de salud.
 
-C A P Í T U L O I I S E C R E T A R Í A D E S A L U D
+#### CAPÍTULO II · SECRETARÍA DE SALUD
 
 ###### Artículo 11.
 
@@ -346,7 +350,7 @@ XXVI. Participar en forma coordinada en las actividades de protección y bienest
 
 XXVII. Las demás que correspondan de conformidad con las leyes y otros ordenamientos jurídicos aplicables.
 
-C A P Í T U L O I I I D E R E C H O S Y O B L I G A C I O N E S D E L A S P E R S O N A S U S U A R I A S D E L O S S E R V I C I O S D E S A L U D
+#### CAPÍTULO III · DERECHOS Y OBLIGACIONES DE LAS PERSONAS USUARIAS DE LOS SERVICIOS DE SALUD
 
 ###### Artículo 12.
 
@@ -468,7 +472,7 @@ La Acción Popular podrá ser ejercida por cualquier persona, bastando para darl
 
 Los datos personales para ejercer la Acción Popular serán protegidos, de conformidad con la legislación en la materia y no se constituirán en un requisito para la procedencia de su denuncia.
 
-C A P Í T U L O I V S I S T E M A D E S A L U D D E L A C I U D A D D E M É X I C O Y D E L A S C O M P E T E N C I A S
+#### CAPÍTULO IV · SISTEMA DE SALUD DE LA CIUDAD DE MÉXICO Y DE LAS COMPETENCIAS
 
 ###### Artículo 16.
 
@@ -656,7 +660,7 @@ Las acciones dirigidas a la contención de riesgos y daños en zonas de alta y m
 
 La autoridad sanitaria podrá establecer multas en el ejercicio de sus facultades, debidamente fundadas y motivadas, de conformidad con el Reglamento de la presente Ley.
 
-C A P Í T U L O V C O N S E J O S , C O M I S I O N E S Y C O M I T É S
+#### CAPÍTULO V · CONSEJOS, COMISIONES Y COMITÉS
 
 ###### Artículo 24.
 
@@ -1056,9 +1060,9 @@ Al Consejo podrán asistir personas expertas invitadas en materia de salud menta
 
 El Consejo de Salud Mental, contará con una Secretaría Técnica cuyas facultades se establecerán en el Reglamento Interno que para tal efecto se expida.
 
-T Í T U L O S E G U N D O S A L U B R I D A D G E N E R A L
+### TÍTULO SEGUNDO · SALUBRIDAD GENERAL
 
-C A P Í T U L O I S I S T E M A D E A T E N C I Ó N M É D I C A D E U R G E N C I A S
+#### CAPÍTULO I · SISTEMA DE ATENCIÓN MÉDICA DE URGENCIAS
 
 ###### Artículo 44.
 
@@ -1092,7 +1096,7 @@ IV. Trasladar al paciente a la institución pública, social o privada más cerc
 
 V. Asistir en todo momento al paciente para que reciba los servicios de atención prehospitalaria de las urgencias médicas en alguna institución pública, social o privada.
 
-C A P Í T U L O I I U N I D A D E S M Ó V I L E S P A R A L A A T E N C I Ó N P R E H O S P I T A L A R I A
+#### CAPÍTULO II · UNIDADES MÓVILES PARA LA ATENCIÓN PREHOSPITALARIA
 
 ###### Artículo 48.
 
@@ -1140,7 +1144,7 @@ X. Contar con las soluciones, medicamentos, insumos y demás equipo médico prev
 
 Las instituciones que otorguen atención prehospitalaria inscribirán ante la Agencia de Protección Sanitaria del Gobierno de la Ciudad de México al personal técnico asignado a sus unidades móviles en el registro de Técnicos en Urgencias Médicas de la Secretaría, para lo cual deberán presentar la documentación que avale la capacitación de los candidatos, conforme al artículo 47 de la presente Ley.
 
-C A P Í T U L O I I I P R E V E N C I Ó N Y C O N T R O L D E E N F E R M E D A D E S
+#### CAPÍTULO III · PREVENCIÓN Y CONTROL DE ENFERMEDADES
 
 ###### Artículo 53.
 
@@ -1200,7 +1204,7 @@ VII. Programar, organizar y orientar acciones informativas permanentes sobre los
 
 VIII. Las demás que se consideren necesarias y prioritarias.
 
-C A P Í T U L O I V S I S T E M A D E A L E R T A S A N I T A R I A
+#### CAPÍTULO IV · SISTEMA DE ALERTA SANITARIA
 
 ###### Artículo 58.
 
@@ -1218,7 +1222,7 @@ El Semáforo Epidemiológico de la Ciudad, será la herramienta para la determin
 
 El Semáforo estará organizado en cuatro niveles. Cada nivel estará asociado a un color y a una serie de medidas sanitarias en la Ciudad. Las medidas asociadas a cada nivel serán acumulativas, es decir, cada nivel deberá incluir las de todos los niveles anteriores y contener las acciones específicas de protección a la salud que deberán adoptarse, de acuerdo con la emergencia sanitaria o desastre de que se trate.
 
-C A P Í T U L O V L A B O R A T O R I O D E S A L U D P Ú B L I C A D E L A C I U D A D D E M É X I C O
+#### CAPÍTULO V · LABORATORIO DE SALUD PÚBLICA DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 61.
 
@@ -1250,7 +1254,7 @@ VIII. Dar apoyo en la vigilancia epidemiológica mediante el diagnóstico y segu
 
 IX. Las demás que le señalen otras leyes y disposiciones aplicables.
 
-C A P Í T U L O V I A T E N C I Ó N M A T E R N O - I N F A N T I L
+#### CAPÍTULO VI · ATENCIÓN MATERNO-INFANTIL
 
 ###### Artículo 64.
 
@@ -1310,7 +1314,7 @@ Corresponde al Gobierno establecer y promover acciones específicas para protege
 
 El Gobierno, a través de las instancias competentes promoverá la realización del examen médico integral a los educandos, incorporando sus resultados a la Cartilla Nacional de Salud de niños y niñas escolares para su uso por la autoridad educativa.
 
-C A P Í T U L O V I I S E R V I C I O S D E S A L U D S E X U A L , R E P R O D U C T I V A Y D E P L A N I F I C A C I Ó N F A M I L I A R
+#### CAPÍTULO VII · SERVICIOS DE SALUD SEXUAL, REPRODUCTIVA Y DE PLANIFICACIÓN FAMILIAR
 
 ###### Artículo 67.
 
@@ -1352,7 +1356,7 @@ XII. La prevención y atención médica integral de las infecciones de transmisi
 
 El Gobierno, a través de la Secretaría, aplicará anualmente la vacuna contra el Virus del Papiloma Humano en niñas y niños a partir de los 11 años que residan y/o asistan a las escuelas públicas de la Ciudad e implementará campañas permanentes de información respecto a este virus, sus formas de prevención y factores de riesgo.
 
-C A P Í T U L O V I I I P R E V E N C I Ó N Y A T E N C I Ó N D E L C Á N C E R
+#### CAPÍTULO VIII · PREVENCIÓN Y ATENCIÓN DEL CÁNCER
 
 ###### Artículo 70.
 
@@ -1366,7 +1370,7 @@ En la Ciudad se garantizará la extensión cuantitativa y cualitativa de los ser
 
 La Secretaría emitirá las disposiciones, lineamientos, programas y reglas para la atención integral del cáncer, las cuales tendrán como objetivo unificar la prestación de esos servicios, así como las acciones de promoción de la salud, prevención, consejería, detección, diagnóstico, tratamiento y rehabilitación integral.
 
-C A P Í T U L O I X P R E V E N C I Ó N Y A T E N C I Ó N D E L V I H - S I D A
+C A P Í T U L O I X PREVENCIÓN Y ATENCIÓN DEL VIH-SIDA
 
 ###### Artículo 73.
 
@@ -1462,7 +1466,7 @@ Los Servicios de Salud Pública de la Ciudad dispondrán de programas, servicios
 
 Las Clínicas Especializadas para la Prevención y Atención Integral del VIH/SIDA de la Ciudad tendrán por objeto otorgar servicios para la prevención y la atención integral del VIH/SIDA y otras ITS, y estarán coordinadas por la Unidad Administrativa para la Prevención y Atención Integral del VIH/SIDA de la Ciudad de México.
 
-C A P Í T U L O X I N T E R R U P C I Ó N L E G A L D E L E M B A R A Z O
+C A P Í T U L O X INTERRUPCIÓN LEGAL DEL EMBARAZO
 
 ###### Artículo 81.
 
@@ -1484,7 +1488,7 @@ Cuando sea urgente la interrupción del embarazo para salvaguardar la salud o la
 
 Es obligación de las instituciones públicas de salud del Gobierno garantizar la oportuna prestación de los servicios y la permanente disponibilidad de personal de salud no objetor de conciencia en la materia.
 
-C A P Í T U L O X I S A L U D B U C A L
+C A P Í T U L O X I SALUD BUCAL
 
 ###### Artículo 83.
 
@@ -1500,7 +1504,7 @@ Asimismo, realizará la revisión, identificación y canalización de niñas, ni
 
 Las características de los servicios de salud bucal y dental, así como los elementos del paquete de salud bucodental serán establecidos a través del Reglamento de la presente Ley o los programas sociales correspondientes.
 
-C A P Í T U L O X I I S A L U D A U D I T I V A
+#### CAPÍTULO XII · SALUD AUDITIVA
 
 ###### Artículo 86.
 
@@ -1514,7 +1518,7 @@ Todas las personas en la Ciudad que por prescripción médica lo necesiten, tend
 
 La entrega de aparatos auditivos a las personas residentes de la Ciudad estará a cargo de la Secretaría de Inclusión y Bienestar Social y se sujetará al cumplimiento de los requisitos que establezca el Programa correspondiente de Aparatos Auditivos Gratuitos.
 
-C A P Í T U L O X I I I S A L U D M E N T A L
+#### CAPÍTULO XIII · SALUD MENTAL
 
 ###### Artículo 89.
 
@@ -1542,7 +1546,7 @@ VI. Acceder y mantener el vínculo con el sistema educativo y el empleo, y no se
 
 VII. Evitar la divulgación de la información a terceros por alguno de los medios de comunicación existentes sobre la atención brindada por el personal de salud mental en las diversas instituciones que presten el servicio, cuando no medie su autorización expresa.
 
-C A P Í T U L O X I V A T E N C I Ó N M É D I C A P A R A L A S P E R S O N A S M A Y O R E S
+#### CAPÍTULO XIV · ATENCIÓN MÉDICA PARA LAS PERSONAS MAYORES
 
 ###### Artículo 92.
 
@@ -1560,7 +1564,7 @@ III. Difusión de información y orientaciones dirigidas a las personas mayores 
 
 IV. Participación en programas permanentes que promuevan el respeto a la dignidad y derechos de las personas mayores, entre ellos, la pensión alimentaria, la integración familiar, social y la participación activa de este grupo de atención prioritaria, por conducto de la Secretaría de Inclusión y el Sistema para el Desarrollo Integral de la Familia de la Ciudad de México.
 
-C A P Í T U L O X V P R E S T A C I Ó N G R A T U I T A D E S E R V I C I O S D E S A L U D , M E D I C A M E N T O S E I N S U M O S A S O C I A D O S P A R A L A S P E R S O N A S S I N S E G U R I D A D S O C I A L
+C A P Í T U L O X V PRESTACIÓN GRATUITA DE SERVICIOS DE SALUD, MEDICAMENTOS E INSUMOS ASOCIADOS PARA LAS PERSONAS SIN SEGURIDAD SOCIAL
 
 ###### Artículo 94.
 
@@ -1618,7 +1622,7 @@ I. Realice acciones en perjuicio del acceso a los servicios gratuitos de salud, 
 
 II. Proporcione información falsa para determinar su condición laboral o de beneficiario de la seguridad social.
 
-C A P Í T U L O X V I A C T I V I D A D E S P R O F E S I O N A L E S Y T É C N I C A S A U X I L I A R E S E N L A C I U D A D D E M É X I C O
+#### CAPÍTULO XVI · ACTIVIDADES PROFESIONALES Y TÉCNICAS AUXILIARES EN LA CIUDAD DE MÉXICO
 
 *Reforma publicada en la GOCDMX el 19 de enero de 2023*
 
@@ -1682,7 +1686,7 @@ La prestación del servicio social de los pasantes de las profesiones para la sa
 
 La Secretaría en sus respectivos ámbitos de competencia, con la participación de las instituciones de educación superior, elaborarán programas de carácter social para los profesionales de la salud, en beneficio de la colectividad, de conformidad con las disposiciones legales aplicables al ejercicio profesional.
 
-C A P Í T U L O X V I I I N V E S T I G A C I Ó N P A R A L A S A L U D
+#### CAPÍTULO XVII · INVESTIGACIÓN PARA LA SALUD
 
 ###### Artículo 109.
 
@@ -1702,7 +1706,9 @@ Para el cumplimiento y funcionamiento referente a la investigación para la salu
 
 ###### Artículo 111.
 
-El Gobierno apoyará y financiará, a través de la Secretaría de Educación en coordinación con la Secretaría, el funcionamiento de establecimientos públicos y el desarrollo de programas específicos destinados a la investigación y educación para la salud, particularmente en materia de educación para la salud, efectos del medio ambiente en la salud, salud pública, alertas sanitarias, nutrición, obesidad, trastornos alimentarios, enfermedades transmisibles, prevención de accidentes, discapacidad, VIH-SIDA, equidad de género, salud sexual y reproductiva, medicinas alternativas y determinantes sociales de la salud-enfermedad, entre otros, así como la difusión y aplicación de sus resultados y descubrimientos. C A P Í T U L O X V I I I P R O M O C I Ó N D E L A S A L U D
+El Gobierno apoyará y financiará, a través de la Secretaría de Educación en coordinación con la Secretaría, el funcionamiento de establecimientos públicos y el desarrollo de programas específicos destinados a la investigación y educación para la salud, particularmente en materia de educación para la salud, efectos del medio ambiente en la salud, salud pública, alertas sanitarias, nutrición, obesidad, trastornos alimentarios, enfermedades transmisibles, prevención de accidentes, discapacidad, VIH-SIDA, equidad de género, salud sexual y reproductiva, medicinas alternativas y determinantes sociales de la salud-enfermedad, entre otros, así como la difusión y aplicación de sus resultados y descubrimientos.
+
+#### CAPÍTULO XVIII · PROMOCIÓN DE LA SALUD
 
 ###### Artículo 112.
 
@@ -1730,7 +1736,7 @@ IV. El impulso a la participación comunitaria y social en pro de la salud, y
 
 V. La reorientación de los servicios de salud hacia la universalidad, la atención primaria a la salud y la organización en redes integradas e integrales.
 
-C A P Í T U L O X I X N U T R I C I Ó N , S O B R E P E S O , O B E S I D A D Y T R A S T O R N O S A L I M E N T A R I O S
+#### CAPÍTULO XIX · NUTRICIÓN, SOBREPESO, OBESIDAD Y TRASTORNOS ALIMENTARIOS
 
 ###### Artículo 114.
 
@@ -1762,7 +1768,7 @@ IX. Las demás que se establezcan en las disposiciones aplicables.
 
 Con el fin de garantizar la salud pública, así como prevenir, controlar y tratar los síntomas y complicaciones crónicas y agudas relacionadas con la diabetes, se fomentarán hábitos y medidas que permiten tener un estilo de vida saludable; de igual forma, se elaborarán programas y proyectos especializados con la participación del Gobierno, a través de las instituciones integrantes del Sistema de Salud, la Secretaría de Educación, los medios de comunicación y los sectores público y privado.
 
-C A P Í T U L O X X E F E C T O S D E L M E D I O A M B I E N T E E N L A S A L U D
+C A P Í T U L O X X EFECTOS DEL MEDIO AMBIENTE EN LA SALUD
 
 ###### Artículo 117.
 
@@ -1786,7 +1792,9 @@ VI. Instrumentar acciones de prevención de enfermedades generadas por la exposi
 
 VII. Proporcionar atención y, en su caso, la referencia oportuna a la institución especializada, a las personas que presenten efectos dañinos en su salud por la exposición al asbesto, y
 
-VIII. Las demás que les reconozcan la Ley General y las normas reglamentarias correspondientes. C A P Í T U L O X X I E N F E R M E D A D E S T R A N S M I S I B L E S Y N O T R A N S M I S I B L E S
+VIII. Las demás que les reconozcan la Ley General y las normas reglamentarias correspondientes.
+
+#### CAPÍTULO XXI · ENFERMEDADES TRANSMISIBLES Y NO TRANSMISIBLES
 
 ###### Artículo 119.
 
@@ -1816,7 +1824,7 @@ VIII. Las demás, establecidas en las disposiciones aplicables, que sean necesar
 
 Queda facultada la Secretaría para utilizar como elementos auxiliares en la lucha contra las epidemias, todos los recursos médicos y de asistencia social de los sectores público, social y privado existentes en las zonas, colonias y comunidades afectadas y en las colindantes, de acuerdo con las disposiciones aplicables que emita la persona titular de la Jefatura de Gobierno y las autoridades sanitarias.
 
-C A P Í T U L O X X I I U S O , A B U S O Y D E P E N D E N C I A D E S U S T A N C I A S P S I C O A C T I V A S
+#### CAPÍTULO XXII · USO, ABUSO Y DEPENDENCIA DE SUSTANCIAS PSICOACTIVAS
 
 ###### Artículo 122.
 
@@ -1960,7 +1968,7 @@ V. Participar y coadyuvar con la Unidad Administrativa para la Atención y Preve
 
 VI. Las demás que le sean asignadas por las disposiciones legales aplicables.
 
-C A P Í T U L O X X I I I P R E V E N C I Ó N Y A T E N C I Ó N M É D I C A D E A C C I D E N T E S
+#### CAPÍTULO XXIII · PREVENCIÓN Y ATENCIÓN MÉDICA DE ACCIDENTES
 
 ###### Artículo 134.
 
@@ -1982,7 +1990,7 @@ IV. Realizar programas intensivos permanentes, en coordinación con las autorida
 
 V. Las demás que le reconozcan las disposiciones legales aplicables.
 
-C A P Í T U L O X X I V P R E V E N C I Ó N D E L A D I S C A P A C I D A D Y R E H A B I L I T A C I Ó N D E P E R S O N A S C O N D I S C A P A C I D A D
+#### CAPÍTULO XXIV · PREVENCIÓN DE LA DISCAPACIDAD Y REHABILITACIÓN DE PERSONAS CON DISCAPACIDAD
 
 ###### Artículo 136.
 
@@ -2002,7 +2010,7 @@ VI. Coadyuvar en los programas de adecuación urbanística y arquitectónica, es
 
 VII. Las demás que le reconozcan las disposiciones legales aplicables.
 
-C A P Í T U L O X X V D O N A C I Ó N Y T R A S P L A N T E S
+#### CAPÍTULO XXV · DONACIÓN Y TRASPLANTES
 
 ###### Artículo 137.
 
@@ -2086,7 +2094,9 @@ X. Coadyuvar con la autoridad sanitaria federal, para la autorización, revocaci
 
 XI. Coadyuvar con las autoridades competentes en la prevención y combate de la disposición ilegal de órganos y tejidos humanos, y
 
-XII. Las demás que le otorgue la presente Ley y otras disposiciones legales vigentes y aplicables. C A P Í T U L O X X V I T R A N S F U S I Ó N S A N G U Í N E A E N L A C I U D A D D E M É X I C O
+XII. Las demás que le otorgue la presente Ley y otras disposiciones legales vigentes y aplicables.
+
+#### CAPÍTULO XXVI · TRANSFUSIÓN SANGUÍNEA EN LA CIUDAD DE MÉXICO
 
 ###### Artículo 143.
 
@@ -2112,7 +2122,7 @@ IX. Coadyuvar, en el ámbito de sus competencias, con las autoridades correspond
 
 X. Promover la constitución de los Comités de Medicina Transfusional en las unidades médicas del Gobierno de la Ciudad de México.
 
-C A P Í T U L O X X V I I S E R V I C I O S D E S A L U D E N C E N T R O S D E R E C L U S I Ó N
+#### CAPÍTULO XXVII · SERVICIOS DE SALUD EN CENTROS DE RECLUSIÓN
 
 ###### Artículo 144.
 
@@ -2134,7 +2144,7 @@ Tratándose de enfermedades que requieran atención de emergencia, graves o cuan
 
 La Secretaría, a partir de que el personal médico haga de su conocimiento alguna enfermedad transmisible, deberá dictar las medidas necesarias de seguridad sanitaria, mismas que deberán ser atendidas por las autoridades competentes para controlar y evitar su propagación.
 
-C A P Í T U L O X X V I I I P R Á C T I C A S , C O N O C I M I E N T O S T R A D I C I O N A L E S E N S A L U D Y M E D I C I N A I N T E G R A T I V A
+#### CAPÍTULO XXVIII · PRÁCTICAS, CONOCIMIENTOS TRADICIONALES EN SALUD Y MEDICINA INTEGRATIVA
 
 ###### Artículo 146.
 
@@ -2162,7 +2172,7 @@ IV. Impulsar, con el apoyo de la Secretaría de Educación, la investigación ci
 
 V. Definir, con la participación de los pueblos, barrios originarios y comunidades indígenas habitantes, los programas de salud dirigidos a ellos mismos.
 
-C A P Í T U L O X X I X V O L U N T A D A N T I C I P A D A Y C U I D A D O S P A L I A T I V O S
+#### CAPÍTULO XXIX · VOLUNTAD ANTICIPADA Y CUIDADOS PALIATIVOS
 
 ###### Artículo 149.
 
@@ -2218,7 +2228,9 @@ Comprenden acciones para el control de diversos síntomas, tales como el dolor, 
 
 Los cuidados paliativos podrán ser proporcionados por un equipo multidisciplinario de profesionales de la salud, de manera ambulatoria y en los hogares de las personas padecientes.
 
-T Í T U L O T E R C E R O F O M E N T O , R E G U L A C I Ó N , C O N T R O L Y V I G I L A N C I A S A N I T A R I A C A P Í T U L O I D I S P O S I C I O N E S I N I C I A L E S
+### TÍTULO TERCERO · FOMENTO, REGULACIÓN, CONTROL Y VIGILANCIA SANITARIA
+
+#### CAPÍTULO I · DISPOSICIONES INICIALES
 
 ###### Artículo 156.
 
@@ -2326,7 +2338,7 @@ IV. Transferencia del asunto a autoridades competentes para su atención, cuando
 
 V. Visita de verificación sanitaria, y en su caso, la aplicación de medidas de seguridad y sanciones, cuando sea necesario.
 
-C A P Í T U L O I I A G E N C I A D E P R O T E C C I Ó N S A N I T A R I A D E L G O B I E R N O D E L A C I U D A D D E M É X I C O
+#### CAPÍTULO II · AGENCIA DE PROTECCIÓN SANITARIA DEL GOBIERNO DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 159.
 
@@ -2516,7 +2528,7 @@ VI. Desarrollar estrategias de comunicación para atender emergencias, alertas s
 
 VII. Las demás materias que determine esta Ley y otras disposiciones legales aplicables a la vigilancia y al fomento sanitario.
 
-C A P Í T U L O I I I S A L U B R I D A D L O C A L
+#### CAPÍTULO III · SALUBRIDAD LOCAL
 
 ###### Artículo 164.
 
@@ -2568,7 +2580,7 @@ Queda prohibido a los titulares, responsables o trabajadores de los cementerios,
 
 En caso de desacato se impondrán las sanciones administrativas de carácter sanitario, sin menoscabo de las penas establecidas en la Ley General, el Código Penal vigente en la Ciudad de México y otras disposiciones legales aplicables.
 
-C A P Í T U L O I V A U T O R I Z A C I O N E S
+#### CAPÍTULO IV · AUTORIZACIONES
 
 ###### Artículo 171.
 
@@ -2608,7 +2620,7 @@ XII. uando lo solicite el interesado, y
 
 XIII.En los demás casos que determine la Agencia de Protección Sanitaria del Gobierno de la Ciudad de México.
 
-C A P Í T U L O V C E R T I F I C A D O S
+#### CAPÍTULO V · CERTIFICADOS
 
 ###### Artículo 173.
 
@@ -2640,7 +2652,7 @@ Servicios de Salud Pública de la Ciudad de México dispondrán de personal méd
 
 La autoridad sanitaria podrá imponer las sanciones administrativas establecidas en esta Ley, así como suspender la dotación y prohibir la expedición de los certificados, al personal médico que emita certificados apócrifos, registre información falsa en ellos, certifique la defunción sin haber revisado el cuerpo y constatado la muerte y las probables causas de defunción, realice el cobro por la expedición, se niegue a expedirlo o haga mal uso de los mismos, con independencia de las penas establecidas en el Código Penal y otras disposiciones legales aplicables.
 
-C A P Í T U L O V I V I G I L A N C I A S A N I T A R I A Y M E D I D A S D E S E G U R I D A D
+#### CAPÍTULO VI · VIGILANCIA SANITARIA Y MEDIDAS DE SEGURIDAD
 
 ###### Artículo 177.
 
@@ -2704,7 +2716,7 @@ XII. La desocupación y desalojo de casas, edificios, establecimientos y en gene
 
 XIII. Las demás medidas de índole sanitaria que determinen las autoridades sanitarias competentes, que puedan evitar que se causen o continúen causando riesgos o daños a la salud.
 
-C A P Í T U L O V I I S A N C I O N E S A D M I N I S T R A T I V A S
+#### CAPÍTULO VII · SANCIONES ADMINISTRATIVAS
 
 ###### Artículo 182.
 
@@ -2754,7 +2766,7 @@ Los montos generados por concepto de multas y otros actos regulados por la prese
 
 Sin perjuicio de la imposición de las sanciones procedentes, cuando del contenido de un acta de verificación se desprenda la posible comisión de uno o varios delitos, la Agencia de Protección Sanitaria formulará la denuncia correspondiente ante el Ministerio Público.
 
-C A P Í T U L O V I I I R E C U R S O D E I N C O N F O R M I D A D
+#### CAPÍTULO VIII · RECURSO DE INCONFORMIDAD
 
 ###### Artículo 187.
 
@@ -2792,7 +2804,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los siete días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los seis días del mes de agosto del año dos mil veintiuno.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- LA SECRETARIA DE CULTURA, VANNESA BOHÓRQUEZ LÓPEZ.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUIZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM URZÚA VENEGAS.- FIRMA.- LA SECRETARIA DE INCLUSION Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA. LA SECRETARIA DE LAS MUJERES, INGRID GÓMEZ SARACÍBAR.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDIGENAS, LAURA ITA ANDEHUI RUIZ MONDRAGÓN.- FIRMA. LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN V DEL ARTÍCULO 3 Y LOS ARTÍCULOS 75 Y 79 TODOS DE LA LEY DE SALUD DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 21 DE OCTUBRE DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN V DEL ARTÍCULO 3 Y LOS ARTÍCULOS 75 Y 79 TODOS DE LA LEY DE SALUD DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 21 DE OCTUBRE DE 2022.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2802,7 +2814,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintisiete día
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veinte días del mes octubre del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- EL ENCARGADO DE DESPACHO DE LA SECRETARÍA DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID AURORA GÓMEZ SARACÍBAR.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, MODIFICAN Y ADICIONAN DIVERSAS DISPOSICIONES A LA LEY DE SALUD DE LA CIUDAD DE MÉXICO, LA LEY DE DERECHOS DE LOS PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES EN LA CIUDAD DE MÉXICO Y LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO PARA PREVENIR LA VIOLENCIA OBSTÉTRICA A LAS MUJERES INDÍGENAS, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 22 DE DICIEMBRE DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, MODIFICAN Y ADICIONAN DIVERSAS DISPOSICIONES A LA LEY DE SALUD DE LA CIUDAD DE MÉXICO, LA LEY DE DERECHOS DE LOS PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES EN LA CIUDAD DE MÉXICO Y LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO PARA PREVENIR LA VIOLENCIA OBSTÉTRICA A LAS MUJERES INDÍGENAS, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 22 DE DICIEMBRE DE 2022.**
 
 PRIMERO. - Remítase a la Jefatura de Gobierno de la Ciudad de México y en consecuencia sea publicado en la Gaceta Oficial de la Ciudad de México.
 
@@ -2812,7 +2824,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los catorce días de
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintidós días del mes de diciembre del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- LA SECRETARIA DE CULTURA, CLAUDIA STELLA CURIEL DE ICAZA.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, CARLOS ALBERTO ULLOA PÉREZ.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUIZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID GÓMEZ SARACÍBAR.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JESÚS ANTONIO ESTEVA MEDINA.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LAURA ITA ANDEHUI RUIZ MONDRAGÓN.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO, JOSÉ LUIS RODRÍGUEZ DÍAZ DE LEÓN.- FIRMA.- LA SECRETARÍA DE TURISMO, NATHALIE VERONIQUE DESPLAS PUEL.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA LA FRACCIÓN X AL ARTÍCULO 6 DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 12 DE DICIEMBRE DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA LA FRACCIÓN X AL ARTÍCULO 6 DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 12 DE DICIEMBRE DE 2022.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2822,7 +2834,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintinueve día
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los nueve días del mes de diciembre del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID GÓMEZ SARACÍBAR.- FIRMA
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, MODIFICAN Y ADICIONAN DIVERSAS DISPOSICIONES A LA LEY DE SALUD DE LA CIUDAD DE MÉXICO, LA LEY DE DERECHOS DE LOS PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES EN LA CIUDAD DE MÉXICO Y LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO PARA PREVENIR LA VIOLENCIA OBSTÉTRICA A LAS MUJERES INDÍGENAS, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 22 DE DICIEMBRE DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, MODIFICAN Y ADICIONAN DIVERSAS DISPOSICIONES A LA LEY DE SALUD DE LA CIUDAD DE MÉXICO, LA LEY DE DERECHOS DE LOS PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES EN LA CIUDAD DE MÉXICO Y LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO PARA PREVENIR LA VIOLENCIA OBSTÉTRICA A LAS MUJERES INDÍGENAS, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 22 DE DICIEMBRE DE 2022.**
 
 PRIMERO. - Remítase a la Jefatura de Gobierno de la Ciudad de México y en consecuencia sea publicado en la Gaceta Oficial de la Ciudad de México.
 
@@ -2832,7 +2844,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los catorce días de
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintidós días del mes de diciembre del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- LA SECRETARIA DE CULTURA, CLAUDIA STELLA CURIEL DE ICAZA.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, CARLOS ALBERTO ULLOA PÉREZ.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUIZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID GÓMEZ SARACÍBAR.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JESÚS ANTONIO ESTEVA MEDINA.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LAURA ITA ANDEHUI RUIZ MONDRAGÓN.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO, JOSÉ LUIS RODRÍGUEZ DÍAZ DE LEÓN.- FIRMA.- LA SECRETARÍA DE TURISMO, NATHALIE VERONIQUE DESPLAS PUEL.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 9 DE LA LEY DE SALUD DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 19 DE ENERO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 9 DE LA LEY DE SALUD DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 19 DE ENERO DE 2023.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno para su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2844,7 +2856,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los trece días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los dieciocho días del mes de enero del año dos mil veintitrés.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA LA FRACCIÓN IX AL ARTÍCULO 1, SE CAMBIA LA DENOMINACIÓN DEL CAPÍTULO XVI, SE MODIFICA EL ARTÍCULO 100 Y SE RECORREN LOS CAPÍTULOS Y ARTÍCULOS SUBSECUENTES DE LA LEY DE SALUD DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 19 DE ENERO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA LA FRACCIÓN IX AL ARTÍCULO 1, SE CAMBIA LA DENOMINACIÓN DEL CAPÍTULO XVI, SE MODIFICA EL ARTÍCULO 100 Y SE RECORREN LOS CAPÍTULOS Y ARTÍCULOS SUBSECUENTES DE LA LEY DE SALUD DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 19 DE ENERO DE 2023.**
 
 PRIMERO. – Remítase a la persona titular de la Jefatura de Gobierno para su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2856,7 +2868,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintinueve día
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los dieciocho días del mes de enero del año dos mil veintitrés.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LAS FRACCIONES I, IX, X Y SE ADICIONA LA FRACCIÓN XI, TODAS DEL ARTÍCULO 64 DE LA LEY DE SALUD DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE AGOSTO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LAS FRACCIONES I, IX, X Y SE ADICIONA LA FRACCIÓN XI, TODAS DEL ARTÍCULO 64 DE LA LEY DE SALUD DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE AGOSTO DE 2023.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial de la Ciudad de México.
 
@@ -2866,7 +2878,7 @@ TERCERO.- Se derogan todas las disposiciones legales y reglamentarias que se opo
 
 Palacio Legislativo del Congreso de la Ciudad de México, a los veintiún días del mes de julio del año dos mil veintitrés.- POR LA MESA DIRECTIVA.- DIPUTADO FAUSTO MANUEL ZAMORANO ESPARZA, PRESIDENTE.- DIPUTADA MARCELA FUENTE CASTILLO, SECRETARIA.- DIPUTADA MARIA GABRIELA SALIDO MAGOS, SECRETARIA.- (Firmas) Con fundamento en lo dispuesto por los artículos 122, apartado A, base III, de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a), de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3 fracciones XVII y XVIII, 7, párrafo primero, 10, fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los 3 días del mes de agosto del año dos mil veintitrés.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MTRO. MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID AURORA GÓMEZ SARACÍBAR.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA LA FRACCIÓN IV BIS AL ARTÍCULO 57 DE LA LEY DE SALUD DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 10 DE OCTUBRE DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA LA FRACCIÓN IV BIS AL ARTÍCULO 57 DE LA LEY DE SALUD DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 10 DE OCTUBRE DE 2023.**
 
 PRIMERO. - Remítase a la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2876,7 +2888,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los siete días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, base III, de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a), de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3, fracciones XVII y XVIII, 7, párrafo primero, 10, fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los nueve días del mes de octubre del año dos mil veintitrés.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MTRO. MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 138, 140 Y 141 DE LA LEY DE SALUD DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 10 DE OCTUBRE DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 138, 140 Y 141 DE LA LEY DE SALUD DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 10 DE OCTUBRE DE 2023.**
 
 ARTÍCULO PRIMERO. Remítase a la Jefatura de Gobierno para efectos de su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

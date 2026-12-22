@@ -652,6 +652,8 @@ De igual manera será obligación de la autoridad encargada de su ejecución fac
 
 El Programa Estatal de Ordenamiento Territorial establecerá las políticas generales, estrategias y acciones para el Ordenamiento territorial sustentable del Estado y constituirá el marco de referencia para guiar y dar congruencia a las acciones, inversiones, obras y servicios de la administración pública estatal y municipal.
 
+*Artículo reformado mediante decreto número 725, aprobado por la LXIII Legislatura el 30 de septiembre del 2017 y publicada en el Periódico Oficial Extra del 31 de octubre del 2017*
+
 ###### ARTÍCULO 20.
 
 El Programa Estatal de Ordenamiento Territorial, de conformidad con lo establecido en el artículo 29 de la Ley General de Asentamientos Humanos, deberá contener:
@@ -1450,6 +1452,8 @@ XVIII. Metodología o indicadores para dar seguimiento y evaluar la aplicación 
 
 XIX. El anexo gráfico impreso y digital que corresponda.
 
+*Artículo reformado mediante decreto número 725, aprobado por la LXIII Legislatura el 30 de septiembre del 2017 y publicada en el Periódico Oficial Extra del 31 de octubre del 2017*
+
 ###### ARTÍCULO 67.
 
 La formulación y aprobación de los Programas de Zonas Metropolitanas y Conurbadas se sujetarán a lo descrito en los artículos 42 y 58, correspondiendo a las Comisiones de Zonas Metropolitanas y de Conurbadas respectivas, conducir el proceso y aprobar, en su caso, el programa de que se trate.
@@ -1548,7 +1552,7 @@ Cuando los terrenos de un ejido o comunidad se encuentren ubicados en las Reserv
 
 . Para constituir, ampliar y delimitar la zona de urbanización ejidal o comunal y su reserva de crecimiento, así como para promover la regularización de la tenencia de predios en los que se hayan constituido asentamientos humanos irregulares, la asamblea ejidal o de comuneros respectiva deberá ajustarse a las disposiciones de la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley General de Desarrollo Forestal Sustentable, la Ley General de Asentamientos Humanos, la presente Ley, así como a las disposiciones jurídicas locales de desarrollo urbano y a la zonificación contenida en los programas aplicables en la materia. En estos casos, se requiere la autorización del municipio en el que se encuentre ubicado el ejido o comunidad.
 
-*Artículo reformado mediante decreto número 725, aprobado por la LXIII Legislatura el 30 de septiembre del 2017 y publicada*
+*Artículo reformado mediante decreto número 725, aprobado por la LXIII Legislatura el 30 de septiembre del 2017 y publicada en el Periódico Oficial Extra del 31 de octubre del 2017*
 
 ###### ARTÍCULO 81.
 
@@ -1652,7 +1656,7 @@ XIII. Las demás que se consideren necesarias para el mejor efecto de las accion
 
 *Artículo reformado mediante decreto número 725, aprobado por la LXIII Legislatura el 30 de septiembre del 2017 y publicada en el Periódico Oficial Extra del 31 de octubre del 2017*
 
-*Artículo reformado mediante decreto número 2760, aprobado por la LXIV Legislatura del Estado el 22 de septiembre del 2021 y publicado en el Periódico Oficial número 43 Octava Sección de fecha 23 de octubre del*
+*Artículo reformado mediante decreto número 2760, aprobado por la LXIV Legislatura del Estado el 22 de septiembre del 2021 y publicado en el Periódico Oficial número 43 Octava Sección de fecha 23 de octubre del 2021*
 
 ###### ARTÍCULO 89.
 
@@ -1690,7 +1694,7 @@ VII. El área deberá contar con elementos de integración con el área urbaniza
 
 VIII. El área deberá contar con factibilidad para ser dotada de infraestructura y los servicios públicos de agua potable, drenaje sanitario, energía eléctrica y alumbrado público.
 
-*Artículo reformado mediante decreto número 725, aprobado por la LXIII Legislatura el 30 de septiembre del 2017 y publicada*
+*Artículo reformado mediante decreto número 725, aprobado por la LXIII Legislatura el 30 de septiembre del 2017 y publicada en el Periódico Oficial Extra del 31 de octubre del 2017*
 
 #### CAPÍTULO TERCERO · DEL SUELO Y LAS RESERVAS TERRITORIALES
 
@@ -1730,6 +1734,8 @@ Las acciones de reubicación se llevarán a cabo por el Estado en coordinación 
 
 . Los programas de regularización de la tenencia de la tierra, cualquiera que sea el régimen jurídico de tenencia, se sujetarán a las disposiciones de planeación urbana y se instrumentarán como una acción de Mejoramiento urbano aprobada por las autoridades municipales que corresponda.
 
+*Artículo reformado mediante decreto número 725, aprobado por la LXIII Legislatura el 30 de septiembre del 2017 y publicada en el Periódico Oficial Extra del 31 de octubre del 2017*
+
 ###### ARTÍCULO 97.
 
 La regularización de la tenencia de la tierra como una acción de mejoramiento urbano, deberá considerar la ejecución por cooperación y solidaridad de las obras de infraestructura, equipamiento o servicios urbanos que requiera el asentamiento humano correspondiente.
@@ -1766,7 +1772,7 @@ IV. Ninguna persona podrá resultar beneficiada por la regularización con más 
 
 V. Para el caso de lotes mayores, éstos se destinarán para equipamiento u otros usos de carácter público.
 
-*Artículo reformado mediante decreto número 725, aprobado por la LXIII Legislatura el 30 de septiembre del 2017 y publicada*
+*Artículo reformado mediante decreto número 725, aprobado por la LXIII Legislatura el 30 de septiembre del 2017 y publicada en el Periódico Oficial Extra del 31 de octubre del 2017*
 
 #### CAPÍTULO CUARTO · DEL REAGRUPAMIENTO DE PREDIOS
 
@@ -2442,6 +2448,8 @@ Todos los proyectos relativos a la estructura vial deberán corresponder a la es
 
 En el caso de centros de población que no cuenten con programa, los proyectos referidos en el párrafo anterior, se ejecutarán de conformidad a lo dispuesto en la presente Ley, sus reglamentos y demás disposiciones normativas en la materia
 
+*Artículo reformado mediante decreto número 725, aprobado por la LXIII Legislatura el 30 de septiembre del 2017 y publicada en el Periódico Oficial Extra del 31 de octubre del 2017*
+
 ###### ARTÍCULO 153.
 
 El Municipio respectivo determinará de conformidad a lo dispuesto en la presente Ley, sus reglamentos, programas de ordenamiento territorial o de desarrollo urbano y demás lineamientos normativos en la materia:
@@ -2852,6 +2860,8 @@ Para la autorización de construcciones de obras localizadas en zonas y monument
 
 Todas las obras públicas y privadas que se realicen en el Estado, deberán sujetarse a lo dispuesto por los programas de ordenamiento territorial y de desarrollo urbano que correspondan. En caso de no contar con los instrumentos antes citados, las construcciones deberán apegarse a lo dispuesto por la presente Ley y su Reglamento.
 
+*Artículo reformado mediante decreto número 725, aprobado por la LXIII Legislatura el 30 de septiembre del 2017 y publicada en el Periódico Oficial Extra del 31 de octubre del 2017*
+
 ###### ARTÍCULO 196.
 
 Para garantizar la seguridad, libre tránsito y accesibilidad requeridas por las personas con discapacidad y senescentes, la construcción y adecuación de la infraestructura, el equipamiento y los servicios urbanos, así como los conjuntos habitacionales que constituyan un complejo arquitectónico, deberán contemplar las disposiciones urbanísticas y arquitectónicas adecuadas a sus necesidades, de conformidad con la normatividad aplicable en la materia.
@@ -2944,6 +2954,8 @@ La vigilancia a que se refiere el párrafo anterior se desarrollará conforme a 
 
 Los actos administrativos y los procedimientos que emanen de esta Ley se desarrollarán conforme a las formalidades establecidas en la Ley mencionada en el párrafo anterior
 
+*Artículo reformado mediante decreto número 725, aprobado por la LXIII Legislatura el 30 de septiembre del 2017 y publicada en el Periódico Oficial Extra del 31 de octubre del 2017*
+
 *Artículo reformado mediante decreto número 1568, aprobado por la LXIV Legislatura el 15 de julio del 2020 y publicada en el Periódico Oficial 35 Quinta Sección del 29 de agosto del 2020*
 
 ###### ARTÍCULO 208.
@@ -2987,6 +2999,8 @@ III. Los datos que permitan identificar al presunto infractor, y
 IV. Las pruebas que en su caso ofrezca el denunciante.
 
 No se admitirán a trámite denuncias notoriamente improcedentes o infundadas, aquéllas en las que se advierta mala fe, carencia de fundamento o inexistencia de petición, lo cual se notificará al denunciante.
+
+*Artículo reformado mediante decreto número 725, aprobado por la LXIII Legislatura el 30 de septiembre del 2017 y publicada en el Periódico Oficial Extra del 31 de octubre del 2017*
 
 ###### ARTÍCULO 213.
 
@@ -3212,7 +3226,7 @@ PUBLICADO EN EL PERIÓDICO OFICIAL EXTRA DEL 31 DE OCTUBRE DEL 2017
 
 ARTÍCULO ÚNICO.- SE REFORMAN; los artículos 3 fracciones III, IV, V, VI, VII, X, y XI; 4; 6 fracciones III, IV y V; 7; 8; 10; 11; 12 fracción VIII; 13; 14; 15; 16; 17; 18; las denominaciones de las Secciones I, II y III del Capítulo Tercero del Título Segundo; los artículos 19; 20 párrafo primero; 21 párrafo primero y los inicios c), h), i) y k) de la fracción VI; los artículos 22 párrafo primero; 23; 24; 25 párrafo primero, los incisos a) b) c) y d) de la fracción I y los incisos g) y h) de la fracción IV; los artículos 27; 28; 29; 30; 31; 33 fracciones I, III y XIII; las denominaciones de las Secciones I, II y III del Capítulo Séptimo del Título Segundo; los artículos 34; 35; 36 párrafo primero y las fracciones VII, VIII y XI; los artículos 37; 38; 39 párrafo primero y la fracción II; los artículos 40; 42; 43; la denominación del Capítulo Noveno del Título Segundo; 45; 47; 48; 49; 50; 52 párrafo primero y fracción I; el artículo 53 fracción II y párrafo tercero;el artículo 55 fracción I; los artículos 56; 57; 58; 59; 62; 63 párrafo primero y las fracciones III y V; el artículo 64 párrafo primero; los artículos 65; 66; 67; 68 párrafo primero y las fracciones II y III; los artículos 69; 72; 73; 75; 76; 78; 79; 80; 82 párrafo primero; los artículos 83; 84; 85; 86; 87; 88; 89 fracción I; el artículo 90 párrafo primero y las fracciones III y VII; los artículos 91; 96; 98 fracción I; los artículos 99; 100 fracciones I, II y IV; la denominación del Capítulo Cuarto del Título Cuarto; los artículos 101; 102; 103; 104 párrafo primero; el artículo 105 párrafo primero; el artículo 106 párrafo primero; el artículo 108 párrafos primero y último; los artículos 109; 110; 113 párrafo primero; los artículos 116; 120; 121; la denominación del Capítulo Décimo del Título Cuarto; el artículo 122 fracciones I, II y VIII; los artículos 123; 124 párrafo primero; el artículo 129 fracciones III y IV; los artículos 131; 132; 134 párrafo primero; los artículos 135; 138; 139 párrafo primero; los artículos 140; 141 párrafo segundo; el artículo 144 párrafo primero y la fracción V; el artículo 145; la denominación del Capítulo Tercero del Título Quinto; los artículos 146; 147; 148; 149; 150; 151; la denominación del Capítulo Segundo del Título Decreto 725 Página 2 GOBIERNO CONSTITUCIONAL DEL ESTADO DE OAXACA PODER LEGISLATIVO Sexto; los artículos 152; 153; 162; 163; 166; 167; 170; 171 párrafo segundo; los artículos 173; 184; 185; 186 fracciones I y V; los artículos 191; 195; 198; 206; 207; 209; la denominación del Capítulo Segundo del Título Séptimo; los artículos 210; 211; 212; 213; 214; 215; la denominación del Capítulo Cuarto del Título Séptimo; los artículos 222; 223; 224; 225; 226 y 227; SE ADICIONAN; las fracciones VII y VIII al artículo 1; la fracción XII al artículo 3; las fracciones VI y VII al artículo 6; las fracciones X, XI y XII al artículo 12; la fracción X al artículo 20; los artículos 28 BIS; 33 BIS; las fracciones VII y VIII al artículo 51; un cuarto párrafo al artículo 53; los artículos 127 BIS; 146 BIS; 154 BIS; la fracción IX al artículo 186; el Capítulo Quinto al Título Séptimo; los artículos 228 y 229; SE DEROGAN; los artículos 32; 44; 61 y 107, todos de la Ley de Ordenamiento Territorial y Desarrollo Urbano para el Estado de Oaxaca.
 
-**T R A N S I T O R I O S :**
+**TRANSITORIOS:**
 
 PRIMERO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Oaxaca.
 

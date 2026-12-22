@@ -286,8 +286,6 @@ Dado en el Salón de Sesiones Honorable Congreso del Estado, en Victoria de Dura
 
 DIP. CLAUDIA JULIETA DOMÍNGUEZ ESPINOZA, PRESIDENTA; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. FRANCISCO JAVIER IBARRA JAQUEZ, SECRETARIO; RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 066, LXX LEGISLATURA, PERIODICO OFICIAL No. 96 DE FECHA 1 DE DICIEMBRE DE 2024.
 
 **ARTÍCULOS TRANSITORIOS**

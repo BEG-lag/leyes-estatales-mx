@@ -4,7 +4,7 @@ slug: quintana_roo_ley_de_derechos_cultura_y_organizacion_indigena_del_estado_de
 kind: ley
 jurisdiction: Quintana Roo
 last_reform: '2022-08-24'
-articles: 80
+articles: 82
 source: https://documentos.congresoqroo.gob.mx/leyes/L76-XVI-20220824-L1620220824246-ley-derechos.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
@@ -119,7 +119,9 @@ Las autoridades estatales serán responsables de la procuración, administració
 
 *Artículo reformado POE 04-07-2017*
 
-Artículos 8.- Los indígenas que se establezcan en el territorio del Estado de Quintana Roo, tienen derecho a conservar sus costumbres, usos, tradiciones, idioma, religión, indumentaria y en general todos los rasgos culturales que los distingan, de conformidad con los principios que establece la presente Ley.
+###### Artículo 8.
+
+Los indígenas que se establezcan en el territorio del Estado de Quintana Roo, tienen derecho a conservar sus costumbres, usos, tradiciones, idioma, religión, indumentaria y en general todos los rasgos culturales que los distingan, de conformidad con los principios que establece la presente Ley.
 
 ###### Artículo 9.
 
@@ -203,6 +205,8 @@ En los términos del artículo anterior, el Estado, a través de sus institucion
 
 El pueblo maya y las comunidades indígenas tienen derecho al uso y respeto de sus nombres y apellidos en los términos de su escritura y pronunciación. De la misma manera se mantendrá, pronunciará y escribirá la toponimia de sus asentamientos.
 
+*Artículo reformado POE 04-07-2017*
+
 #### CAPITULO III · EDUCACION
 
 Numeración reformada POE 04-07-2017
@@ -284,6 +288,8 @@ El Estado garantizará los derechos individuales de los niños y niñas indígen
 ###### Artículo 32.
 
 El Estado velará por la salud, bienestar, respeto y reconocimiento de la dignidad y experiencia de las personas adultas mayores del pueblo maya y las comunidades indígenas. Igualmente, procurará que los programas de asistencia social alcancen a estas personas.
+
+*Artículo reformado POE 09-04-2013, 04-07-2017*
 
 #### CAPITULO V · SALUD
 
@@ -799,7 +805,9 @@ El lnstituto administrará y dispondrá libremente de su patrimonio en el cumpli
 
 #### CAPÍTULO VI · DEL REGIMEN LABORAL
 
-Artículo 59-Ñ.- Las relaciones laborales con el personal del Instituto se regirán por lo establecido en la ley de los Trabajadores al Servicio de los Poderes Legislativo, Ejecutivo y Judicial, de los Ayuntamientos y Organismos Descentralizados del Estado de Quintana Roo.
+###### Artículo 59-Ñ.
+
+Las relaciones laborales con el personal del Instituto se regirán por lo establecido en la ley de los Trabajadores al Servicio de los Poderes Legislativo, Ejecutivo y Judicial, de los Ayuntamientos y Organismos Descentralizados del Estado de Quintana Roo.
 
 *Artículo adicionado POE 04-07-2017*
 
@@ -895,7 +903,7 @@ Diputada Presidente: Diputado Secretario:
 
 Mildred Avila Vera. Israel Barbosa Heredia
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 249 DE LA XIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 9 DE ABRIL DE 2013.
 
@@ -1001,7 +1009,7 @@ CUARTO. Los órganos administrativos, con sus recursos humanos, materiales y fin
 
 QUINTO. Los derechos laborales adquiridos por el personal de la Subsecretaria de Asuntos lndígenas en ninguna manera se verán afectados al ser transferidos al Instituto para el Desarrollo del Pueblo Maya y las Comunidades lndígenas del Estado de Quintana Roo.
 
-SEXTO. Los compromisos y procedimientos que en materia de comunidades lndígenas y desarrollo de la etnia maya que correspondan a la Secretaria de Desarrollo Social e lndígena a la entrada en vigor del presente Decreto, serán transferidos y asumidos de Inmediato al Instituto para el Desarrollo del Pueblo Maya y las Comunidades Indígenas
+SEXTO. Los compromisos y procedimientos que en materia de comunidades lndígenas y desarrollo de la etnia maya que correspondan a la Secretaria de Desarrollo Social e lndígena a la entrada en vigor del presente Decreto, serán transferidos y asumidos de Inmediato al Instituto para el Desarrollo del Pueblo Maya y las Comunidades Indígenas del Estado de Quintana Roo.
 
 SÉPTIMO. El Instituto para el Desarrollo de los Pueblos lndígenas y la Protección a la Cultura Maya del Estado de Quintana Roo cuenta con un plazo de treinta días hábiles contados a partir de la fecha de instalación de la Junta Directiva para la expedición del Reglamento Interior, así como de noventa días hábiles para expedir los Manuales de Organización y Procedimientos para su debido funcionamiento y operatividad.
 
@@ -1021,13 +1029,13 @@ Diputada Presidenta: Diputada Secretaria:
 
 Lic. Mayuli Latifa Martínez Simón C. Eugenia Guadalupe Solís Salazar
 
-DECRETO 246 DE LA XVl LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 24 DE AGOSTO DE
+DECRETO 246 DE LA XVl LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 24 DE AGOSTO DE 2022.
 
 **ARTÍCULOS TRANSITORIOS**
 
 Primero. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
-Segundo. El Titular del Poder Ejecutivo del Estado de Quintana Roo, dispondrá que el texto íntegro de la presente Ley que se expide se traduzca a las lenguas indígenas del Estado de Quintana Roo y ordenará su difusión en sus comunidades, lo cual se llevará a cabo de manera progresiva con el objeto de cumplir dicha traducción en la totalidad de las lenguas indígenas existentes en el territorio estatal.
+Segundo. El Titular del Poder Ejecutivo del Estado de Quintana Roo, dispondrá que el texto íntegro de la presente Ley que se expide se traduzca a las lenguas indígenas del Estado de Quintana Roo y ordenará su difusión en sus comunidades, lo cual se llevará a cabo de manera progresiva con el objeto de cumplir dicha traducción en la totalidad de las lenguas indígenas existentes en el territorio estatal.
 
 Tercero. Los demás Poderes del Estado y los Órgano Públicos Autónomos del Estado de Quintana Roo, armonizarán su marco normativo interno con lo establecido en la presente Ley que se expide, en un plazo de seis meses.
 

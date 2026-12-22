@@ -641,7 +641,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 (RÚBRICA)
 
-ARTÍCULOS TRANSITORIOS DEL ACU 034/2018
+**ARTÍCULOS TRANSITORIOS DEL ACU 034/2018**
 
 PRIMERO. El presente acuerdo entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

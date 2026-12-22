@@ -4,7 +4,7 @@ slug: tamaulipas_ley_organica_del_poder_judicial_del_estado_de_tamaulipas
 kind: ley
 jurisdiction: Tamaulipas
 last_reform: '2026-03-06'
-articles: 312
+articles: 313
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20Organica%20del%20Poder%20Judicial%2003-03-%202026--2.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
@@ -4109,7 +4109,9 @@ IV.- Las Juezas y Jueces de Control; y
 
 V.- Las Juezas y Jueces de Ejecución de Sanciones.
 
-ARTÍCULOS 284.- Para ser Jueza o Juez de Control o del Tribunal de Enjuiciamiento, se requiere cumplir con lo previsto en el artículo 117 de la Constitución Política del Estado.
+###### ARTÍCULO 284.
+
+Para ser Jueza o Juez de Control o del Tribunal de Enjuiciamiento, se requiere cumplir con lo previsto en el artículo 117 de la Constitución Política del Estado.
 
 ###### ARTÍCULO 285.
 
@@ -4373,7 +4375,7 @@ Dado en la residencia del Poder Ejecutivo, en Victoria, Capital del Estado de Ta
 
 ATENTAMENTE.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE TAMAULIPAS.- AMÉRICO VILLARREAL ANAYA.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.- HÉCTOR JOEL VILLEGAS GONZÁLEZ.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY**
 
 1\. ARTÍCULO TRANSITORIO DEL DECRETO No. 66-381, DEL 26 DE AGOSTO DE 2025 Y PUBLICADO EN EL PERIÓDICO OFICIAL EDICIÓN VESPERTINA No. 102, DEL 26 DE AGOSTO DE 2025.
 

@@ -484,8 +484,6 @@ El Secretario General de Gobierno, Lic. CARLOS GALINDO MARTÍNEZ. RÚBRICA.
 
 DECRETO 260, LIV LEGISLATURA, PERIÓDICO OFICIAL 25, FECHA 1980/09/25.
 
-\--------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 161, LXVI LEGISLATURA, PERIODICO OFICIAL 39 DE FECHA 15 DE MAYO DE 2014
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 21, 22, 26, 27, 29, 36, 39, 47, 48, 50 y 52 de la Ley de Bienes del Estado de Durango, para quedar como sigue:

@@ -14,6 +14,10 @@ audit_date: '2026-12-19'
 
 # Ley de Mejor Regulatoria para la Ciudad de México
 
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO ÚNICO · Del Objeto y Definiciones
+
 ###### Artículo 1.
 
 La presente Ley es de orden público y tiene por objeto establecer las bases, principios, procedimientos e instrumentos para la implementación de la política de Mejora Regulatoria en la Ciudad de México.
@@ -170,9 +174,9 @@ XIII. Promover las acciones para reducir el costo económico derivado de los req
 
 XIV. Diferenciar los requisitos, Trámites y Servicios para facilitar el establecimiento y funcionamiento de las empresas según su nivel de riesgo, considerando su tamaño, la rentabilidad social, la ubicación en zonas de atención prioritaria, así como otras características relevantes para la Ciudad de México.
 
-T Í T U L O S E G U N D O D E L S I S T E M A D E M E J O R A R E G U L A T O R I A
+### TÍTULO SEGUNDO · DEL SISTEMA DE MEJORA REGULATORIA
 
-C A P Í T U L O P R I M E R O D e l a I n t e g r a c i ó n d e l S i s t e m a
+#### CAPÍTULO PRIMERO · De la Integración del Sistema
 
 ###### Artículo 8.
 
@@ -194,7 +198,7 @@ IV. Los Sujetos Obligados.
 
 La Mejora Regulatoria en la Ciudad de México, contemplará la participación ciudadana como un elemento fundamental para asegurar que las Regulaciones tengan un beneficio superior a sus costos y el máximo bienestar social.
 
-C A P Í T U L O S E G U N D O D e l C o n s e j o D e M e j o r a R e g u l a t o r i a
+#### CAPÍTULO SEGUNDO · Del Consejo De Mejora Regulatoria
 
 ###### Artículo 11.
 
@@ -392,7 +396,7 @@ En caso de ausencia de la o el presidente del Consejo, sus funciones serán real
 
 El Secretario Ejecutivo en sus ausencias, será suplido por el Secretario Técnico, quién no podrá presidir el Consejo.
 
-C A P Í T U L O T E R C E R O D e l a E s t r a t e g i a d e M e j o r a R e g u l a t o r i a
+#### CAPÍTULO TERCERO · De la Estrategia de Mejora Regulatoria
 
 ###### Artículo 21.
 
@@ -442,9 +446,7 @@ XV. Las demás que se deriven de esta Ley y otras disposiciones jurídicas aplic
 
 Los Sujetos Obligados se sujetarán a las directrices establecidas en la Estrategia a efecto de garantizar la congruencia de acciones con sus Programas y los mecanismos de seguimiento y evaluación establecidos por la Unidad.
 
-C A P Í T U L O C U A R T O
-
-D e l a s A u t o r i d a d e s e n M a t e r i a d e M e j o r a R e g u l a t o r i a
+#### CAPÍTULO CUARTO · De las Autoridades en Materia de Mejora Regulatoria
 
 ###### Artículo 25.
 
@@ -454,7 +456,7 @@ I. La Unidad, y
 
 II. Los Enlaces.
 
-S e c c i ó n I D e l a U n i d a d d e M e j o r a R e g u l a t o r i a
+##### Sección I · De la Unidad de Mejora Regulatoria
 
 ###### Artículo 26.
 
@@ -510,7 +512,7 @@ XIX. Fungir como Secretario Ejecutivo del Consejo, y
 
 XX. Las demás que le otorguen la presente Ley, su Reglamento y demás disposiciones jurídicas.
 
-S e c c i ó n I I D e l o s E n l a c e s d e M e j o r a R e g u l a t o r i a
+##### Sección II · De los Enlaces de Mejora Regulatoria
 
 ###### Artículo 29.
 
@@ -532,9 +534,7 @@ VII. Coordinar al interior del Sujeto Obligado la actualización de los Trámite
 
 VIII. Las demás que establezca la Ley, su Reglamento y otras disposiciones aplicables.
 
-C A P Í T U L O Q U I N T O
-
-D e l o s P o d e r e s L e g i s l a t i v o y J u d i c i a l , l o s O r g a n i s m o s c o n A u t o n o m í a C o n s t i t u c i o n a l y l o s O r g a n i s m o s c o n J u r i s d i c c i ó n C o n t e n c i o s a q u e n o F o r m e n P a r t e d e l P o d e r J u d i c i a l
+#### CAPÍTULO QUINTO · De los Poderes Legislativo y Judicial, los Organismos con Autonomía Constitucional y los Organismos con Jurisdicción Contenciosa que no Formen Parte del Poder Judicial
 
 ###### Artículo 30.
 
@@ -542,11 +542,9 @@ Los Poderes Legislativo y Judicial, así como los organismos con autonomía cons
 
 Lo previsto en el párrafo anterior no será aplicable para procesos jurisdiccionales.
 
-T Í T U L O T E R C E R O
+### TÍTULO TERCERO · DE LAS HERRAMIENTAS DEL SISTEMA DE MEJORA REGULATORIA
 
-D E L A S H E R R A M I E N T A S D E L S I S T E M A D E M E J O R A R E G U L A T O R I A
-
-C A P Í T U L O P R I M E R O D e l a s H e r r a m i e n t a s
+#### CAPÍTULO PRIMERO · De las Herramientas
 
 ###### Artículo 31.
 
@@ -562,7 +560,7 @@ IV. Los Programas, y
 
 V. Las Encuestas, Información Estadística y Evaluación en materia de Mejora Regulatoria.
 
-C A P Í T U L O S E G U N D O D e l C a t á l o g o d e R e g u l a c i o n e s , T r á m i t e s y S e r v i c i o s
+#### CAPÍTULO SEGUNDO · Del Catálogo de Regulaciones, Trámites y Servicios
 
 ###### Artículo 32.
 
@@ -583,8 +581,6 @@ III. El Expediente Electrónico;
 IV. El Registro de Visitas Domiciliarias, y
 
 V. La Protesta Ciudadana.
-
-.
 
 ###### Artículo 34.
 
@@ -622,7 +618,7 @@ XII. La demás información que se prevea en la Estrategia.
 
 En los casos de que la Unidad identifique errores u omisiones en la información inscrita, solicitará al Sujeto Obligado para que éste subsane, en un plazo que no deberá exceder de los diez días, en caso contrario, dará vista a la Secretaría de la Contraloría para que realice las acciones correspondientes en el ámbito de sus atribuciones.
 
-S e c c i ó n I I D e l R e g i s t r o E l e c t r ó n i c o d e T r á m i t e s y S e r v i c i o s
+##### Sección II · Del Registro Electrónico de Trámites y Servicios
 
 ###### Artículo 36.
 
@@ -736,7 +732,7 @@ La Unidad otorgará la Constancia de Inscripción del Trámite o Servicio de que
 
 Los Trámites, Servicios y los formatos de solicitud que se inscriban en el Registro, surtirán sus efectos jurídicos una vez que se publiquen en la Gaceta Oficial de la Ciudad de México.
 
-S e c c i ó n I I I D e l E x p e d i e n t e E l e c t r ó n i c o
+##### Sección III · Del Expediente Electrónico
 
 ###### Artículo 45.
 
@@ -776,7 +772,7 @@ IV. Que cuente con la Firma Electrónica o equivalente de la persona servidora p
 
 La protección y el tratamiento de los documentos y/o datos vinculados con un Expediente Electrónico, será responsabilidad de los Sujetos Obligados que los recaben.
 
-S e c c i ó n I V D e l R e g i s t r o d e l a s V i s i t a s D o m i c i l i a r i a s
+##### Sección IV · Del Registro de las Visitas Domiciliarias
 
 ###### Artículo 52.
 
@@ -818,7 +814,7 @@ Los Sujetos Obligados serán los responsables de ingresar la información direct
 
 En caso de que el Instituto de Verificación Administrativa de la Ciudad de México identifique errores u omisiones en la información proporcionada, lo comunicará al Sujeto Obligado en un plazo de cinco días. Estas observaciones tendrán carácter vinculante para los Sujetos Obligados, quienes contarán con un plazo de cinco días para solventar las observaciones o expresar la justificación por la cual no son atendibles dichas observaciones. Una vez agotado el procedimiento anterior y habiéndose solventado las observaciones, el Instituto de Verificación Administrativa de la Ciudad de México publicará dentro del plazo de cinco días la información en el Padrón.
 
-S e c c i ó n V D e l a P r o t e s t a C i u d a d a n a
+##### Sección V · De la Protesta Ciudadana
 
 ###### Artículo 58.
 
@@ -832,7 +828,7 @@ La Unidad dispondrá lo necesario para que las personas puedan presentar la Prot
 
 La Unidad dará seguimiento a la atención que los Sujetos Obligados y los órganos competentes en materia de responsabilidades den a la Protesta Ciudadana. De lo anterior, se informará anualmente al Consejo.
 
-C A P Í T U L O T E R C E R O D e l a A g e n d a R e g u l a t o r i a
+#### CAPÍTULO TERCERO · De la Agenda Regulatoria
 
 ###### Artículo 61.
 
@@ -868,7 +864,7 @@ IV. Los Sujetos Obligados demuestren a la Unidad que la expedición de la Propue
 
 V. Las Propuestas Regulatorias que sean emitidas directamente por la persona titular de la Jefatura de Gobierno.
 
-C A P Í T U L O C U A R T O D e l A n á l i s i s d e I m p a c t o R e g u l a t o r i o
+#### CAPÍTULO CUARTO · Del Análisis de Impacto Regulatorio
 
 ###### Artículo 63.
 
@@ -1006,7 +1002,7 @@ Para el logro del mayor beneficio social de la Regulación sujeta a revisión, l
 
 El proceso de revisión al que hace referencia este artículo se realizará conforme a las disposiciones que al efecto apruebe el Consejo.
 
-C A P Í T U L O Q U I N T O D e l o s P r o g r a m a s d e M e j o r a R e g u l a t o r i a
+#### CAPÍTULO QUINTO · De los Programas de Mejora Regulatoria
 
 ###### Artículo 75.
 
@@ -1046,9 +1042,7 @@ III. No exigir la presentación de datos y documentos, y
 
 IV. Implementar cualquier otra acción de mejora a los Trámites y Servicios de su competencia.
 
-C A P Í T U L O S E X T O
-
-D e l a s E n c u e s t a s , I n f o r m a c i ó n E s t a d í s t i c a y E v a l u a c i ó n e n M a t e r i a d e M e j o r a R e g u l a t o r i a
+#### CAPÍTULO SEXTO · De las Encuestas, Información Estadística y Evaluación en Materia de Mejora Regulatoria
 
 ###### Artículo 80.
 
@@ -1058,11 +1052,9 @@ La Unidad promoverá entre los sectores social, privado, público y académico l
 
 El Consejo compartirá la información relativa a los registros administrativos, censos, y encuestas que, por su naturaleza estadística, sean requeridos por el Observatorio Nacional de Mejora Regulatoria y el Instituto Nacional de Estadística y Geografía para el desarrollo adecuado de sus propios indicadores, censos y encuestas nacionales en materia de mejora regulatoria.
 
-T Í T U L O C U A R T O
+### TÍTULO CUARTO · DE LAS RESPONSABILIDADES ADMINISTRATIVAS EN MATERIA DE MEJORA REGULATORIA
 
-D E L A S R E S P O N S A B I L I D A D E S A D M I N I S T R A T I V A S E N M A T E R I A D E M E J O R A R E G U L A T O R I A
-
-C A P Í T U L O Ú N I C O D e l a s R e s p o n s a b i l i d a d e s A d m i n i s t r a t i v a s
+#### CAPÍTULO ÚNICO · De las Responsabilidades Administrativas
 
 ###### Artículo 82.
 
@@ -1100,7 +1092,7 @@ Las infracciones administrativas descritas serán causa de responsabilidades adm
 
 La Unidad hará del conocimiento a los órganos competentes del incumplimiento a las disposiciones de esta Ley y de los hechos de corrupción que tenga conocimiento, con el objeto de dar inicio a la investigación de responsabilidades administrativas correspondiente, sin perjuicio de las demás responsabilidades que pudiesen resultar.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1130,7 +1122,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los trece días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintisiete días del mes de diciembre del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- EL SECRETARIO DE CULTURA, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- LA SECRETARIA DE DESARROLLO URBANO Y VIVIENDA, ILEANA AUGUSTA VILLALOBOS ESTRADA.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUIZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, GABRIELA RODRÍGUEZ RAMÍREZ.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JESÚS ANTONIO ESTEVA MEDINA.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LARISA ORTÍZ QUINTERO.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, HAYDEÉ SOLEDAD ARAGÓN MARTÍNEZ.- FIRMA.- EL SECRETARIO DE TURISMO, CARLOS MACKINLAY GROHMANN.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN VIII AL ARTÍCULO 13 DE LA LEY DE MEJORA REGULATORIA PARA LA CIUDAD DE MÉXICO PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 10 DE JUNIO DE 2022.
+**TRANSITORIO DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN VIII AL ARTÍCULO 13 DE LA LEY DE MEJORA REGULATORIA PARA LA CIUDAD DE MÉXICO PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 10 DE JUNIO DE 2022.**
 
 Primero. Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

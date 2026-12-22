@@ -2486,7 +2486,7 @@ predios, cada uno:
 
  4
 
-Comercial 4  Industrial  Agropecuario  Servicios
+Comercial 4  Industrial 3  Agropecuario  Servicios
 
 III Por licencias: 1 a 40 m2
 
@@ -2532,7 +2532,7 @@ Comercial 15  Industrial 15  Agropecuario 10  De servicio 10
 
 Industrial 15  Agropecuario 15  Servicio
 
-81 a 100 m2 UMAS  Residencial 14  Medio 11  Interés Social  Popular  Comercial  Industrial
+81 a 100 m2 UMAS  Residencial 14  Medio 11  Interés Social 6  Popular 5  Comercial 30  Industrial 30
 
  Agropecuario 20
 
@@ -2578,7 +2578,7 @@ Comercial 35  Industrial 25  Agropecuario 25  Servicio
 
 Industrial 35  Agropecuario 35  Servicio
 
-301 a 500 m2 UMAS  Residencial 28  Medio 25  Interés Social  Popular  Comercial  Industrial
+301 a 500 m2 UMAS  Residencial 28  Medio 25  Interés Social --  Popular --  Comercial 50  Industrial 50
 
  Agropecuario 40
 
@@ -2628,7 +2628,7 @@ en cualquier caso. UMAS
 
 Industrial 2  Agropecuario 4  Servicio
 
-Más 21 a 50 ml UMAS  Residencial 10  Medio 5  Interés Social 4  Popular 2  Comercial  Industrial
+Más 21 a 50 ml UMAS  Residencial 10  Medio 5  Interés Social 4  Popular 2  Comercial 9  Industrial 9
 
  Agropecuario 3
 
@@ -2674,7 +2674,7 @@ Más 201 a 500 ml UMAS
 
 Industrial 5  Agropecuario 8  Servicio
 
-Más 500 ml UMAS  Residencial 18  Medio 9  Interés Social 8  Popular 6  Comercial 18  Industrial
+Más 500 ml UMAS  Residencial 18  Medio 9  Interés Social 8  Popular 6  Comercial 18  Industrial 18
 
  Agropecuario 6
 
@@ -2733,6 +2733,8 @@ Más 50 a 100 m2 UMAS
  Comercial 15
 
  Industrial 15
+
+ 8
 
 Agropecuario  De Servicio.
 
@@ -2800,6 +2802,8 @@ Más 1 a 500 m2 i) Para fusionar, subdividir, lotificar y relotificar UMAS terre
 
  Industrial 15
 
+ 10
+
 Agropecuario 10  Servicio
 
 Más 501 a 1,000 m2 UMAS  Residencial 20  Medio 15  Interés Social 10  Popular 8  Comercial 25  Industrial 25  Agropecuario 15
@@ -2844,6 +2848,8 @@ Más 5,001 a 10,000 m2 UMAS
 
  Agropecuario 40
 
+ 30
+
 Servicio
 
 Más de 10,000 m2 UMAS  Residencial --  Medio --  Interés Social --  Popular --  Comercial 70  Industrial 70  Agropecuario 50  Servicio 50
@@ -2874,7 +2880,7 @@ Más 500 a 1,000 m2 UMAS  Residencial 20  Medio 15  Interés Social 10 
 
 Más 1,000 a 3,000 m2 UMAS
 
- Residencial
+ Residencial 30
 
  Medio 20
 
@@ -2887,6 +2893,8 @@ Más 1,000 a 3,000 m2 UMAS
  Industrial 35
 
  Agropecuario 20
+
+ 20
 
 Servicio
 
@@ -2916,7 +2924,7 @@ k) Por la conversión al régimen de propiedad en condominio en rangos de metros
 
 UMAS
 
- Residencial
+ Residencial 10
 
  Medio 8
 
@@ -2929,6 +2937,8 @@ UMAS
  Industrial 15
 
  Agropecuario 5
+
+ 10
 
 Servicio
 
@@ -3014,7 +3024,7 @@ cobrará de la siguiente manera: UMAS
 
 Comercial 5  Industrial 2  Agropecuario 4  Servicio
 
-Más 200 a 300 m2 UMAS  Residencial  Medio  Interés Social  Popular
+Más 200 a 300 m2 UMAS  Residencial 5  Medio 5  Interés Social 4  Popular
 
  Comercial 7
 
@@ -6516,7 +6526,7 @@ Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la
 
 Residencia del Poder Ejecutivo Estatal, a los veintidós días del mes de diciembre del año dos mil veintitrés.
 
-A t e n t a m e n t e
+Atentamente
 
 Cuitláhuac García Jiménez Gobernador del Estado Rúbrica.
 

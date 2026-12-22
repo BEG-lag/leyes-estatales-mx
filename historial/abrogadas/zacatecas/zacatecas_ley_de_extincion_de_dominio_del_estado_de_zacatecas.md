@@ -4,7 +4,7 @@ slug: zacatecas_ley_de_extincion_de_dominio_del_estado_de_zacatecas
 kind: ley
 jurisdiction: Zacatecas
 last_reform: '2015-04-11'
-articles: 84
+articles: 85
 source: https://www.congresozac.gob.mx/65/ley&cual=159&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas
 captured: '2026-12-19'
@@ -303,7 +303,7 @@ IX. Las demás que considere necesarias, siempre y cuando estén contenidas en l
 
 Indica la Acción de Extinción de Dominio, el Juez, a petición del Ministerio Público, o de oficio, en el auto admisorio de la demanda o en cualquier etapa del procedimiento podrá acordar las medidas cautelares en el artículo anterior.
 
-ARTPICULO 24
+###### ARTÍCULO 24.
 
 Tratándose de bienes inmuebles, las medidas cautelares, dictadas por el Juez, se inscribirán en el Registro Público de la Propiedad que corresponda y no podrá verificarse, en dicho bien, ningún embargo, toma de posesión, diligencia precautoria o cualquier otra que entorpezca el curso del juicio, sino en virtud de sentencia ejecutoriada relativa al mismo bien, debidamente registrada y anterior en fecha a la inscripción de la referida demanda o en razón de providencia precautoria solicitada ante el Juez por acreedor con mejor derecho, en fecha anterior a la de inscripción de la demanda.
 
@@ -827,7 +827,7 @@ EL SECRETARIO GENERAL DE GOBIERNO
 
 ESAÚ HERNÁNDEZ HERRERA.
 
-ARTICULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO
+**ARTICULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO**
 
 PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (02 DE MARZO DE 2011). PUBLICACIÓN ORIGINAL
 

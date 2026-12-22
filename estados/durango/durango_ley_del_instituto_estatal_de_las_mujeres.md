@@ -362,8 +362,6 @@ DIP. AGUSTÍN BERNARDO BONILLA SAUCEDO, PRESIDENTE; DIP. PABLO CESAR AGUILAR PAL
 
 DECRETO 298 LXVI LEGISLATURA, PERIODICO OFICIAL 103 DE FECHA 25 DE DICIEMBRE DE 2014.
 
-\---------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 223, LXVII LEGISLATURA, PERIODICO OFICIAL No. 92 DE FECHA 16 DE NOVIEMBRE DE 2017.
 
 ARTÍCULO ÚNICO. Se reforma la fracción II del artículo 13, de la LEY DEL INSTITUTO ESTATAL DE LAS MUJERES, para quedar como sigue:
@@ -380,8 +378,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. Rosa maría Triana martínez, SECRETARIa; DIP. Elia estrada macias, SECRETARIA. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 224, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 104 BIS DE FECHA 29 DE DICIEMBRE DE 2019.
 
 ARTÍCULO ÚNICO.- Se reforma las fracciones XI y XII y se adicionan las fracciones XIII a la XVI del artículo 6 de la Ley del Instituto Estatal de las Mujeres.
@@ -397,8 +393,6 @@ El Ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (27) veintisiete días del mes de noviembre del año (2019) dos mil diecinueve.
 
 DIP. CINTHYA LETICIA MARTELL NEVÁREZ, PRESIDENTA; DIP. ELIA DEL CARMEN TOVAR VALERO, SECRETARIA; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA. RÚBRICAS.
-
-\----------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 061, LXX LEGISLATURA, PERIODICO OFICIAL No. 95 BIS DE FECHA 28 DE NOVIEMBRE DE 2024.
 

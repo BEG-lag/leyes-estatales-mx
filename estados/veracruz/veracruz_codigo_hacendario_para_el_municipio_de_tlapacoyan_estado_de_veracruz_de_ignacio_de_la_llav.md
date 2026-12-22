@@ -2219,7 +2219,7 @@ XVI. Tiendas de Servicio en Gasolineras; 250
 
 XVII. Hoteles y moteles; 250
 
-XVIII. Hoteles con Establecimientos con juegos de apuestas y azar permitidos;
+XVIII. Hoteles con Establecimientos con juegos de apuestas y 5,000 azar permitidos;
 
 XIX. Kermeses, ferias y bailes públicos; 200
 
@@ -2229,7 +2229,7 @@ XXI. Loncherías, taquerías, marisquerías, fondas, coctelerías, torterías, p
 
 XXII. Minisúper; 200
 
-XXIII. Peñas, canta bar, karaoke, café bar, video bar y café cantante;
+XXIII. Peñas, canta bar, karaoke, café bar, video bar y café 200 cantante;
 
 XXIV. Pulquerías, y/o Venta de aguardiente a granel; 200
 
@@ -2533,7 +2533,7 @@ Popular 1
 
 Si el terreno es de uso:
 
-4 Comercial 4 Industrial Agropecuario De servicio
+4 Comercial 4 Industrial 2 Agropecuario De servicio
 
 III. Por la expedición de licencias:
 
@@ -2673,7 +2673,7 @@ Medio 5
 
 Interés Social 1
 
-Popular
+1 Popular
 
 De más de 40 a 60 M2
 
@@ -3101,7 +3101,7 @@ Industrial 35
 
 Agropecuario 15
 
-De Servicio De más de 10,000 M2
+24 De Servicio De más de 10,000 M2
 
 Comercial 45
 
@@ -3596,6 +3596,8 @@ Servicios 0.20
 Agropecuario 5.00
 
 p) De uso de suelo para la construcción de estructuras para la instalación de antenas de telecomunicación, así como estructuras para anuncios publicitarios o de mayor como espectaculares y tanques elevados, por metro lineal o fracción, de piso pegado a tierra o azotea pagaran;
+
+20.00
 
 Por la Regularización de uso de suelo para la construcción de estructuras descritas anteriormente; 10.00
 
@@ -6495,7 +6497,7 @@ Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la
 
 Residencia del Poder Ejecutivo Estatal, a los dos días del mes de agosto del año dos mil veinticuatro.
 
-A t e n t a m e n t e
+Atentamente
 
 CUITLÁHUAC GARCÍA JIMÉNEZ GOBERNADOR DEL ESTADO RÚBRICA.
 

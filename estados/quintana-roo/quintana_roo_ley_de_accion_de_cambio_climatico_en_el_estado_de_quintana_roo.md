@@ -4,7 +4,7 @@ slug: quintana_roo_ley_de_accion_de_cambio_climatico_en_el_estado_de_quintana_ro
 kind: ley
 jurisdiction: Quintana Roo
 last_reform: '2023-06-16'
-articles: 68
+articles: 69
 source: https://documentos.congresoqroo.gob.mx/leyes/L8-XVII-20230616-L1720230616065.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
@@ -117,6 +117,8 @@ XV-A. Marco Reforzado de Transparencia: Al conjunto de reglas para que los país
 *Fracción adicionada POE 30-06-2022*
 
 XVI. Mitigación: A la aplicación de las Políticas y acciones destinadas a reducir las emisiones de las fuentes, o mejorar los sumideros de gases y compuestos de efecto invernadero;
+
+*Fracción reformada POE 30-06-2022*
 
 XVII.- Normas Técnicas Ambientales: Disposiciones de carácter obligatorio en el Estado, que tienen por objeto establecer los requisitos, especificaciones, condiciones, procedimientos, parámetros y límites permisibles que deberán observarse en el desarrollo de actividades que causen o puedan causar desequilibrio ecológico o daño al ambiente; para prevenir, reducir, mitigar, y en su caso, compensar los efectos adversos o alteraciones que se ocasionen o puedan ocasionar al ambiente y sus recursos, así como considerar las condiciones necesarias para reorientar los procesos y tecnologías de protección al ambiente y al desarrollo sustentable;
 
@@ -286,6 +288,8 @@ II. Elaborar informes de seguimiento sobre el cumplimiento de los objetivos que 
 
 III. Colaborar en la actualización y publicación del atlas estatal de riesgo con la dependencia responsable de éste, en coordinación con sus municipios, conforme a los criterios emitidos por la federación;
 
+*Fracción reformada POE 30-06-2022*
+
 IV. Coordinar la política estatal de acción de cambio climático;
 
 V. Coadyuvar con la Procuraduría en el cumplimiento de sus funciones sancionatorias;
@@ -317,6 +321,8 @@ XIV. Plantear propuestas de actuación a todos aquellos órganos que ostenten co
 XV. Promover la coordinación y realizar las labores de seguimiento pertinentes de las políticas de mitigación y de adaptación al cambio climático y de todas aquellas actuaciones que, en relación con la acción de cambio climático, sean desarrolladas por el Gobierno Estatal, siguiendo las directrices establecidas en la planeación correspondiente y atendiendo siempre al conocimiento disponible de la vulnerabilidad, riesgo derivado de ésta y medidas de adaptación a adoptar;
 
 XVI. Colaborar con los municipios en la elaboración e instrumentación de sus Programas Municipales de Acción Climática mediante la asistencia técnica;
+
+*Fracción reformada POE 30-06-2022*
 
 XVII. Difundir en la página web institucional de Internet prevista en el artículo 41 de esta Ley, en el mes de septiembre, un informe anual de actividades sobre los resultados de mitigación de emisiones y de adaptación al cambio climático;
 
@@ -634,6 +640,8 @@ j) Derogada.
 
 II. En centros urbanos de más de cinco mil habitantes, establecer estrategias de apoyo a los municipios a fin de que se logre una gestión de los residuos sólidos que disminuya de forma gradual las emisiones de metano;
 
+*Fracción reformada POE 30-06-2022*
+
 III. En todos los centros urbanos, las unidades de transporte público deberán cumplir los estándares de emisión, sujetándose a los programas de verificación vehicular o los concesionarios podrán optar por otros sistemas de transporte colectivo más eficientes;
 
 IV. El Estado, conforme a las normas federales de la materia, procurará la generación de energía eléctrica para sus instalaciones, con la utilización de fuentes no contaminantes, como el viento, la luz solar, la biomasa, el oleaje marino, de acuerdo con lo establecido en el Plan Energético.
@@ -666,11 +674,13 @@ VI. En materia de conservación y uso sustentable de la biodiversidad, se consid
 
 ###### Artículo 18.
 
-El Sistema MRV-ME se integrará en una plataforma digital asequible que permita el almacenamiento, captura, consulta de información, resultados y fichas metodológicas, generando reportes, información y gráficos.
+El Sistema MRV-ME se integrará en una plataforma digital asequible que permita el almacenamiento, captura, consulta de información, resultados y fichas metodológicas, generando reportes, información y gráficos.
+
+*Fracción reformada POE 30-06-2022*
 
 ###### Artículo 18 BIS.
 
-El Sistema MRV-ME tendrá́ por objeto lo siguiente:
+El Sistema MRV-ME tendrá por objeto lo siguiente:
 
 I. Evaluar anualmente, de manera transparente y confiable, el grado de avance en el Programa Estatal.
 
@@ -680,13 +690,13 @@ III. Desarrollar una base de datos con la información de todas las medidas en e
 
 Los resultados del Sistema MRV-ME, serán accesibles a toda persona a través de las plataformas y medios electrónicos del Gobierno del Estado, conforme la legislación aplicable en materia de transparencia y acceso a la información pública.
 
-La Secretaría, en coordinación con la Comisión, desarrollará y publicará el conjunto de lineamientos, criterios e indicadores que guiarán u orientarán la evaluación de las políticas de cambio climático en el Estado.
+La Secretaría, en coordinación con la Comisión, desarrollará y publicará el conjunto de lineamientos, criterios e indicadores que guiarán u orientarán la evaluación de las políticas de cambio climático en el Estado.
 
 *Artículo adicionado POE 30-10-2015. Reformado POE 30-06-2022*
 
 ###### Artículo 18 TER.
 
-La Secretaría integrará un Registro Estatal de Emisiones con la finalidad de inscribir los reportes de emisiones de las fuentes fijas y móviles de competencia estatal, el cual contendrá́ los siguientes elementos:
+La Secretaría integrará un Registro Estatal de Emisiones con la finalidad de inscribir los reportes de emisiones de las fuentes fijas y móviles de competencia estatal, el cual contendrá los siguientes elementos:
 
 I. Los gases o compuestos de efecto invernadero que deberán reportarse para la integración del Registro Estatal de Emisiones.
 
@@ -1022,15 +1032,15 @@ Las Autoridades Estatales y Municipales llevarán a cabo acciones que tendrán p
 
 ###### Artículo 42 BIS.
 
-Para los efectos de esta Ley, la Secretaría dará́ seguimiento al avance y cumplimiento de las medidas y metas del Programa Estatal por medio del Sistema MRV- ME, que integre los mecanismos de medición, reporte y verificación de las medidas de mitigación y el monitoreo y evaluación de las medidas de adaptación.
+Para los efectos de esta Ley, la Secretaría dará seguimiento al avance y cumplimiento de las medidas y metas del Programa Estatal por medio del Sistema MRV- ME, que integre los mecanismos de medición, reporte y verificación de las medidas de mitigación y el monitoreo y evaluación de las medidas de adaptación.
 
-Los integrantes de la Comisión, así́ como otras entidades responsables de la implementación de medidas contenidas en el Programa Estatal, reportarán a la Secretaría los avances en el cumplimiento de estas, en los términos establecidos en la presente Ley y los procedimientos señalados por la Secretaría.
+Los integrantes de la Comisión, así como otras entidades responsables de la implementación de medidas contenidas en el Programa Estatal, reportarán a la Secretaría los avances en el cumplimiento de estas, en los términos establecidos en la presente Ley y los procedimientos señalados por la Secretaría.
 
 *Artículo adicionado POE 30-06-2022*
 
 ###### Artículo 42 TER.
 
-El Programa Estatal se evaluará durante los doce meses previos a la finalización de su vigencia, sin embargo, podrán establecerse plazos intermedios en los casos que así́ determine la Comisión y la Secretaría.
+El Programa Estatal se evaluará durante los doce meses previos a la finalización de su vigencia, sin embargo, podrán establecerse plazos intermedios en los casos que así determine la Comisión y la Secretaría.
 
 Los criterios y el procedimiento de dicha evaluación se regirán por las disposiciones que para tal efecto emita la Secretaría.
 
@@ -1126,7 +1136,11 @@ En caso de no atender lo requerido por la autoridad en el plazo señalado, se ha
 
 Los servidores públicos encargados de la aplicación y vigilancia de esta Ley serán responsables de la debida observancia y cumplimiento de la misma. Su incumplimiento será causa de responsabilidad administrativa y serán aplicables las sanciones previstas en la Ley General de Responsabilidades Administrativas y demás leyes aplicables, sin perjuicio de la responsabilidad civil y penal a que haya lugar.
 
-*Artículo reformado POE 30-06-2022 Artículo 47.- Los servidores públicos a que se refiere el presente Capítulo serán responsables del manejo de la información a que tengan acceso con motivo de la operación de los registros y, en su caso, serán sancionados conforme a las disposiciones de la instancia normativa en materia de transparencia y acceso a la información pública.*
+*Artículo reformado POE 30-06-2022*
+
+###### Artículo 47.
+
+Los servidores públicos a que se refiere el presente Capítulo serán responsables del manejo de la información a que tengan acceso con motivo de la operación de los registros y, en su caso, serán sancionados conforme a las disposiciones de la instancia normativa en materia de transparencia y acceso a la información pública.
 
 ###### Artículo 48.
 
@@ -1310,7 +1324,7 @@ De conformidad con lo dispuesto en el Noveno Transitorio del Decreto 306, public
 
 ARTÍCULO ÚNICO: Se reforman: el artículo 1, el artículo 2, el artículo 10, la fracción IV del artículo 14, la denominación del Capítulo V para Decreto No. 328 quedar como “Del Programa Estatal y Municipal” y el artículo 38; y se 30 de octubre de 2015 XIV Legislatura adicionan: un párrafo tercero al artículo 3, un párrafo segundo al artículo 5, el artículo 10 BIS, el artículo 18 BIS, el artículo 18 TER y la fracción VII al artículo 36.
 
-ÚNICO. SE REFORMAN: El artículo 1, las fracciones I, III, XIV, XVI, XVIII, XX, XXIV, XXV y XXVI del artículo 2, el artículo 3, el artículo 4, el artículo 6, el artículo 8, las fracciones I, III,V, VI, IX, XVI, XVII y XVIII del artículo 10, las fracciones II, III y sus incisos f) y g), la fracción IV, V, XIV y XVIII del artículo 10 BIS, el artículo 11, el artículo 12, el artículo 13, la fracción III del artículo 14, el inciso i) de la fracción I y las fracciones II y IV del artículo 16, el Capítulo V denominado “Del Programa Estatal y Municipal” para pasar a ser Capítulo V BIS que se denominará “Del Programa Municipal”, el artículo 18, el artículo 18 BIS, el artículo 18 TER, la denominación del Capítulo VI “Integración de los objetivos de mitigación de emisiones en las políticas sectoriales” para pasar a ser “Adopción e Integración de los objetivos de mitigación en los programas sectoriales”, el artículo 19, el artículo 21, las fracciones II y IV del artículo 26, la denominación del Capítulo VII denominado “Fomento de Instrumentos para Reducción de Emisiones” para pasar a ser “Instrumentos Económicos”, el artículo 28, el artículo 29, el artículo 30, el artículo 32, la 30 de junio de 2022 Decreto No. 254 denominación del Capítulo X “Información y Participación Pública” para XVI Legislatura pasar a ser “Derecho a la Información y la Participación social”, el artículo 40 y el artículo 46. SE DEROGAN: las fracciones IV y XXI del artículo 2, el inciso j) de la fracción I del artículo 16, el Capítulo VI BIS denominado “De las Azoteas Verdes” y los artículos 27 BIS, artículo 27 ter y artículo 27 QUÁTER, el articulo 33 y SE ADICIONAN: las fracciones I-A, I-B, I-C,
+ÚNICO. SE REFORMAN: El artículo 1, las fracciones I, III, XIV, XVI, XVIII, XX, XXIV, XXV y XXVI del artículo 2, el artículo 3, el artículo 4, el artículo 6, el artículo 8, las fracciones I, III,V, VI, IX, XVI, XVII y XVIII del artículo 10, las fracciones II, III y sus incisos f) y g), la fracción IV, V, XIV y XVIII del artículo 10 BIS, el artículo 11, el artículo 12, el artículo 13, la fracción III del artículo 14, el inciso i) de la fracción I y las fracciones II y IV del artículo 16, el Capítulo V denominado “Del Programa Estatal y Municipal” para pasar a ser Capítulo V BIS que se denominará “Del Programa Municipal”, el artículo 18, el artículo 18 BIS, el artículo 18 TER, la denominación del Capítulo VI “Integración de los objetivos de mitigación de emisiones en las políticas sectoriales” para pasar a ser “Adopción e Integración de los objetivos de mitigación en los programas sectoriales”, el artículo 19, el artículo 21, las fracciones II y IV del artículo 26, la denominación del Capítulo VII denominado “Fomento de Instrumentos para Reducción de Emisiones” para pasar a ser “Instrumentos Económicos”, el artículo 28, el artículo 29, el artículo 30, el artículo 32, la 30 de junio de 2022 Decreto No. 254 denominación del Capítulo X “Información y Participación Pública” para XVI Legislatura pasar a ser “Derecho a la Información y la Participación social”, el artículo 40 y el artículo 46. SE DEROGAN: las fracciones IV y XXI del artículo 2, el inciso j) de la fracción I del artículo 16, el Capítulo VI BIS denominado “De las Azoteas Verdes” y los artículos 27 BIS, artículo 27 ter y artículo 27 QUÁTER, el articulo 33 y SE ADICIONAN: las fracciones I-A, I-B, I-C,
 
 VI-A, VIII-A, VIII-B, XII-A, XV-A, XVIII-A, XVIII-B, XVIII-C, XXI-A, XXIV-A,
 

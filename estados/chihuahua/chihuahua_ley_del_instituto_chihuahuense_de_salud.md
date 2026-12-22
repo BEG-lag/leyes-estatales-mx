@@ -288,7 +288,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO QUINCUAGÉSIMO SEGUNDO.- Se reforma el artículo 6, fracción IV de la Ley del Instituto Chihuahuense de Salud.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 

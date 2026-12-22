@@ -1985,7 +1985,7 @@ ANA CRISTINA LEDEZMA LÓPEZ DIPUTADA SECRETARIA RÚBRICA.
 
 Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/00001614 de las diputadas Presidente y Secretaria de la Sexagésima Tercera Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los tres días del mes de agosto del año dos mil quince.
 
-A T E N T A M E N T E
+ATENTAMENTE
 
 SUFRAGIO EFECTIVO. NO REELECCIÓN
 

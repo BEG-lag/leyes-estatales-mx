@@ -488,7 +488,7 @@ Publicado en el Periódico Oficial del Estado No. 59 del 23 de julio de 2014
 
 ARTÍCULO ÚNICO.- Se REFORMA del Artículo Único, el nombre de la Ley, así como los artículos 1, párrafos primero y segundo; 2; 3, párrafo primero y sus fracciones I, II y III; 4, primer párrafo y fracciones III, IX, X, XI y XIV; la denominación del Título Segundo y su Capítulo I; artículos 5, párrafos primero y segundo; 6, párrafo primero; 14, en sus fracciones I, II, III, IV, X, XII, XV y XVII; 15; 17, primer párrafo; 18; 20; primer párrafo y fracciones I, II, IV, V y XI; 21, primer párrafo; 22, párrafos primero y segundo; 23, primer párrafo y fracciones I y II; 24; 25, primer párrafo; 26; 30; 31; 32; 33; 34, párrafos primero y segundo; 36; la denominación del Título Sexto; 37 y 38, primer párrafo, todos del Decreto número 765/2012 II P.O., publicado en el Periódico Oficial del Estado, de fecha 06 de junio de 2012, por medio del cual se expidió la Ley del Subsistema de Preparatoria Abierta del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -522,7 +522,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO CUADRAGÉSIMO SEGUNDO.- Se reforman los artículos 1; 3, fracción VII; 6, fracción I; 34; 35 y 38 de la Ley del Subsistema de Preparatoria Abierta y Tele bachillerato Del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -598,6 +598,6 @@ TÍTULO SEXTO DE LA EXTINCIÓN O LIQUIDACIÓN DEL SUBSISTEMA DE PREPARATORIA ABI
 
 TRANSITORIOS | DEL PRIMERO AL DÉCIMO
 
-TRANSITORIOS DEL DECRETO No. 497-2014 II P.O. | DEL PRIMERO AL QUINTO
+**TRANSITORIOS DEL DECRETO No. 497-2014 II P.O. | DEL PRIMERO AL QUINTO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO**

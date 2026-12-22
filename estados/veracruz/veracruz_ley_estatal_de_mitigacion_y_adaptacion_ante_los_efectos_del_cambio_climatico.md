@@ -546,7 +546,7 @@ ACELA SERVÍN MURRIETA DIPUTADA SECRETARIA
 
 Por lo tanto, en atención a los dispuesto por el artículo 49 fracción II, de la Constitución Política del Estado, y en cumplimiento del oficio SG/001842 de los diputados presidente y secretario de la Sexagésima Primera Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo estatal, a los 3 días del mes de noviembre del año dos mil diez.
 
-A t e n t a m e n t e Sufragio efectivo. No reelección
+Atentamente Sufragio efectivo. No reelección
 
 Licenciado Fidel Herrera Beltrán Gobernador del Estado Rúbrica.
 

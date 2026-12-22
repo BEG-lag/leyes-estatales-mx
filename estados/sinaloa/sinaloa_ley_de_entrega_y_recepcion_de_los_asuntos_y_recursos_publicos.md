@@ -468,7 +468,7 @@ En este caso, el servidor público entrante al tomar posesión, o el encargado d
 
 La Auditoría Superior del Estado, la secretaría de contraloría, así como los órganos equivalentes del Poder Judicial, de los municipios y de los organismos autónomos, según corresponda, vigilarán el cumplimiento de las disposiciones y procedimientos a que se refiere esta ley, pudiendo dictar en su respectiva esfera de competencia, las medidas necesarias para su observancia.
 
-ARTÍCULO TRANSITORIO:
+## TRANSITORIOS
 
 ARTÍCULO ÚNICO. El presente Decreto entrará en vigor a los treinta días después de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 

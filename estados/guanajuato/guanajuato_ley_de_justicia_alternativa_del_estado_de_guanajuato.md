@@ -204,8 +204,6 @@ III. Un capítulo de declaraciones, si se juzga necesario;
 
 IV. Un capítulo de los antecedentes que motivaron el trámite de la mediación y conciliación;
 
-\+
-
 *REFORMADA, P.O. 21 DE JUNIO DE 2011*
 
 V. Un capítulo de cláusulas, con una descripción precisa de las obligaciones de dar, hacer o no hacer que hubieran acordado los interesados, así como la forma y tiempo en que éstas deban cumplirse.

@@ -666,7 +666,9 @@ BERNARDO BORBON VILCHES
 
 (RUBRICA)
 
-TRANSITORIO PRIMERO.- Fue reformado por Decreto No. 203, publicado en el Periódico Oficial No. 4, de fecha 23 de enero de 2009, Tomo CXVI, expedido por la H. XIX Legislatura, siendo Gobernador Constitucional el C. José Guadalupe Osuna Millan 2007-2013;
+**TRANSITORIO**
+
+PRIMERO.- Fue reformado por Decreto No. 203, publicado en el Periódico Oficial No. 4, de fecha 23 de enero de 2009, Tomo CXVI, expedido por la H. XIX Legislatura, siendo Gobernador Constitucional el C. José Guadalupe Osuna Millan 2007-2013;
 
 TRANSITORIO QUINTO.- Fue reformado por Decreto No. 203, publicado en el Periódico Oficial No. 4, de fecha 23 de enero de 2009, Tomo CXVI, expedido por la H. XIX Legislatura, siendo Gobernador Constitucional el C. José Guadalupe Osuna Millan 2007-2013;
 
@@ -766,7 +768,7 @@ JOSE FRANCISCO BLAKE MORA
 
 ARTÍCULO SEPTIMO TRANSITORIO DEL DECRETO No. 359, POR EL QUE SE REFORMA EL ARTÍCULO 3, PUBLICADO EN EL PERIÓDICO OFICIAL No. 53, SECCIÓN I, TOMO CXXII, DE FECHA 20 DE NOVIEMBRE DE 2015, EXPEDIDO POR LA H. XXI LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LA MADRID 2013-2019.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ÚNICO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -842,7 +844,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 275, POR EL QUE SE APRUEBA LA REFORMA A LOS ARTÍCULOS 1, 2, 3, 4, 7, 11, 13, 14, 19, 20, 21, 22, 24, 25, 27, 29, 33, 35, 36, 38, 45, 47, 48, 50, 51, 52, 53, SE ADICIONA UN ARTÍCULO 54 Y SE MODIFICA LA DENOMINACIÓN DEL CAPÍTULO VI; PUBLICADO EN EL PERIÓDICO OFICIAL No. 32, SECCIÓN I, DE FECHA 05 DE JUNIO DE 2026, TOMO CXXXIII; EXPEDIDO POR LA H. XXV LEGISLATURA; SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 

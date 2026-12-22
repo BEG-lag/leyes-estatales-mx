@@ -226,7 +226,7 @@ Para efectos del artículo anterior, en la instalación y operación de los cent
 
 a) En ningún caso se deberán recibir residuos peligrosos y se deberá informar al generador de éstos sobre su manejo y disposición final;
 
-b) Definirán de manera conjunta la ubicación de los centros de acopio, cuidando que los espacios donde se dispongan los contenedores sean de fácil acceso y cuenten con la vigilancia necesaria para evitar se les dé un uso distinto a aquel para el que fueron instalados;
+b) Definirán de manera conjunta la ubicación de los centros de acopio, cuidando que los espacios donde se dispongan los contenedores sean de fácil acceso y cuenten con la vigilancia necesaria para evitar se les dé un uso distinto a aquel para el que fueron instalados;
 
 c) Los contenedores para los centros de acopio serán suministrados por la Secretaría debiendo cumplir con las especificaciones técnicas y de imagen que la misma determine; y
 

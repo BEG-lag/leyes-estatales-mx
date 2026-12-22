@@ -62,7 +62,7 @@ No serán sujetas de la extinción de la pretensión punitiva y la potestad de e
 
 Como parte extensiva de los beneficios de la presente Ley, se planteará la creación de un programa de becas y apoyos a la reinserción social, a los estudios o a trabajos, para los ex detenidos y procesados, y en el caso de aquellos que hayan fallecido para sus familiares.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 

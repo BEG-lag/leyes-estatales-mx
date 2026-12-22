@@ -4,7 +4,7 @@ slug: campeche_ley_de_bienes_del_estado_de_campeche_y_de_sus_municipios
 kind: ley
 jurisdiction: Campeche
 last_reform: '2023-02-15'
-articles: 103
+articles: 104
 source: https://legislacion.congresocam.gob.mx/~documents/leyes/ley-de-bienes-del-estado-de-campeche-y-de-sus-municipios/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
@@ -663,7 +663,9 @@ Sin perjuicio del ejercicio de las acciones que en la vía judicial correspondan
 
 El procedimiento a que se refiere este Capítulo estará a cargo de la Secretaría como autoridad estatal y del Ayuntamiento, con la participación que corresponda al Síndico de Asuntos Jurídicos, como autoridad municipal. Los reglamentos administrativos y municipales establecerán las disposiciones que en su caso se requieran.
 
-ARTÍCULOO 87.- El procedimiento de recuperación de bienes inmuebles propiedad del Estado o del Municipio podrá llevarse a cabo en los supuestos siguientes cuando:
+###### ARTÍCULO 87.
+
+El procedimiento de recuperación de bienes inmuebles propiedad del Estado o del Municipio podrá llevarse a cabo en los supuestos siguientes cuando:
 
 I. Se use, aproveche o explote un bien inmueble propiedad del Estado o de algún Municipio, sin título emitido por la autoridad estatal o municipal competente en términos de esta Ley;
 

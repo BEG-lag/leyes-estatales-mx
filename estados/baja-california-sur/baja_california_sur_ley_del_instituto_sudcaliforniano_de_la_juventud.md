@@ -244,7 +244,7 @@ ARTÍCULO SEPTIMO.- Se deroga el decreto número 714, por el que se creó el Ins
 
 Dado en la Sala de Sesiones del Poder Legislativo.- La Paz, Baja California Sur, a los diez días del mes de junio de mil novecientos noventa y nueve. PRESIDENTE.- DIP. BENITO MURILLO AGUILAR.- Rubrica. SECRETARIA.- DIP. DOMINGA ZUMAYA ALUCANO.- Rubrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 3292
 

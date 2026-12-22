@@ -4,7 +4,7 @@ slug: oaxaca_ley_que_establece_el_archivo_general_de_notarias_y_del_registro_pub
 kind: ley
 jurisdiction: Oaxaca
 last_reform: '1933-12-23'
-articles: 0
+articles: 9
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/214.pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
@@ -30,11 +30,17 @@ DECRETA:
 
 LEY QUE ESTABLECE EL ARCHIVO GENERAL DE NOTARIAS Y DEL REGISTRO PUBLICO DE LA PROPIEDAD PERTENECIENTE AL ESTADO
 
-Artículo Primero.- Se establece en la Capital del Estado de Oaxaca, el "Archivo General de Notarías y del Registro Público de la Propiedad perteneciente al mismo Estado".
+###### Artículo Primero.
 
-Artículo Segundo.- El Archivo General de Notarías y del Registro Público de la Propiedad a que se refiere el artículo anterior, se abrirá al servicio público a partir del día primero de marzo del próximo año de 1934, y dependerá de la Secretaría General del Gobierno de esta Entidad.
+Se establece en la Capital del Estado de Oaxaca, el "Archivo General de Notarías y del Registro Público de la Propiedad perteneciente al mismo Estado".
 
-Artículo Tercero.- El "Archivo General" estará formado:
+###### Artículo Segundo.
+
+El Archivo General de Notarías y del Registro Público de la Propiedad a que se refiere el artículo anterior, se abrirá al servicio público a partir del día primero de marzo del próximo año de 1934, y dependerá de la Secretaría General del Gobierno de esta Entidad.
+
+###### Artículo Tercero.
+
+El "Archivo General" estará formado:
 
 I.- Con los protocolos cerrados, sus apéndices, minutas y cuantos documentos les sean anexos que todos los Notarios en ejercicio o Jueces Receptores están obligados a remitir a la Dirección de dicho Archivo al finalizar cada año y de conformidad con lo dispuesto por la Ley del Notariado del Estado.
 
@@ -52,21 +58,33 @@ con expresión del número de fojas utilizadas en cada uno de estos libros y el 
 
 V.- Con los libros que deberán remitir los Jueces de Primera Instancia referentes al Registro Público de la Propiedad que tengan en su poder actualmente o ya archivados, cualquiera que sea la época de que procedan, asentando en cada uno de ellos los datos a que se refiere la fracción anterior. La remisión de los protocolos y libros ya cerrados deberá hacerse desde luego y la de los demás, se hará dentro de los primeros diez días del mes de marzo de 1934.
 
-Artículo Cuarto.- Tanto los Notarios residentes en esta Capital, como los que tuvieren su domicilio en algunos de los Distritos foráneos, lo mismo que los Jueces de Primera Instancia que accidentalmente actúen por receptoría, cerrarán los protocolos en que hubieren actuado, al terminar el mes de diciembre de cada año, remitiéndolos sin demora al Archivo General, para que se les provea con oportunidad de nuevos libros debidamente autorizados, sin cuyo requisito será nulo y de ningún valor lo que actuaren uno y otros.
+###### Artículo Cuarto.
 
-Artículo Quinto.- Los Notarios Públicos del Distrito del Centro, los domiciliados en los foráneos y los Jueces de Primera Instancia que accidentalmente actuaren, por receptoría, sólo podrán expedir los testimonios y copias de los actos asentados en sus respectivos protocolos durante el año del otorgamiento de esos actos. Desde el día 1o. de enero del año siguiente, únicamente el Archivo General de Notarías tendrá la facultad de expedirlos, en el concepto de que, si las constancias que pidan los interesados pudieran perjudicar a tercera persona, sólo podrán expedirlos previo mandamiento judicial que se insertará en la misma copia o testimonio.
+Tanto los Notarios residentes en esta Capital, como los que tuvieren su domicilio en algunos de los Distritos foráneos, lo mismo que los Jueces de Primera Instancia que accidentalmente actúen por receptoría, cerrarán los protocolos en que hubieren actuado, al terminar el mes de diciembre de cada año, remitiéndolos sin demora al Archivo General, para que se les provea con oportunidad de nuevos libros debidamente autorizados, sin cuyo requisito será nulo y de ningún valor lo que actuaren uno y otros.
 
-Artículo Sexto.- En lo sucesivo sólo el Director del Archivo General de Notarías y del Registro Público de la Propiedad de todo el Estado, tendrá la facultad de expedir los certificados de gravámenes y demás constancias que soliciten los interesados anteriores al año de la inscripción respectiva. Durante el año del Registro, tendrán valor jurídico las copias y certificados que expidan los Jueces foráneos que tengan a su cargo el Registro Público de la Propiedad.
+###### Artículo Quinto.
 
-Artículo Séptimo.- Desde el día primero de marzo del año próximo de 1934, el Encargado del Registro Público de la Propiedad en el Distrito Judicial del Centro, será el Director del Archivo General de Notarías y del Registro Público teniendo todas las obligaciones y responsabilidades legales correspondientes a ese cargo, debiendo estar asistido por el Oficial Mayor en todas sus actuaciones.
+Los Notarios Públicos del Distrito del Centro, los domiciliados en los foráneos y los Jueces de Primera Instancia que accidentalmente actuaren, por receptoría, sólo podrán expedir los testimonios y copias de los actos asentados en sus respectivos protocolos durante el año del otorgamiento de esos actos. Desde el día 1o. de enero del año siguiente, únicamente el Archivo General de Notarías tendrá la facultad de expedirlos, en el concepto de que, si las constancias que pidan los interesados pudieran perjudicar a tercera persona, sólo podrán expedirlos previo mandamiento judicial que se insertará en la misma copia o testimonio.
 
-Artículo Octavo.- El Director del Archivo General de Notarías y del Registro Público que la presente Ley establece será un Notario en ejercicio de los residentes en esto (sic) misma Capital, estará auxiliado por un Oficial Mayor y los demás empleados que designe el Ejecutivo en el Reglamento respectivo, y con las obligaciones que éste les asigne. Todos los empleados de esta dependencia serán nombrados libremente por el Gobernador del Estado y tendrán los sueldos que señale el Presupuesto de Egresos respectivo.
+###### Artículo Sexto.
+
+En lo sucesivo sólo el Director del Archivo General de Notarías y del Registro Público de la Propiedad de todo el Estado, tendrá la facultad de expedir los certificados de gravámenes y demás constancias que soliciten los interesados anteriores al año de la inscripción respectiva. Durante el año del Registro, tendrán valor jurídico las copias y certificados que expidan los Jueces foráneos que tengan a su cargo el Registro Público de la Propiedad.
+
+###### Artículo Séptimo.
+
+Desde el día primero de marzo del año próximo de 1934, el Encargado del Registro Público de la Propiedad en el Distrito Judicial del Centro, será el Director del Archivo General de Notarías y del Registro Público teniendo todas las obligaciones y responsabilidades legales correspondientes a ese cargo, debiendo estar asistido por el Oficial Mayor en todas sus actuaciones.
+
+###### Artículo Octavo.
+
+El Director del Archivo General de Notarías y del Registro Público que la presente Ley establece será un Notario en ejercicio de los residentes en esto (sic) misma Capital, estará auxiliado por un Oficial Mayor y los demás empleados que designe el Ejecutivo en el Reglamento respectivo, y con las obligaciones que éste les asigne. Todos los empleados de esta dependencia serán nombrados libremente por el Gobernador del Estado y tendrán los sueldos que señale el Presupuesto de Egresos respectivo.
 
 www.congresooaxaca.gob.mx 2 ciilceo@congresooaxaca.gob.mx
 
 H. Congreso del Estado Libre y Soberano de Oaxaca LXI Legislatura Constitucional Centro de Información e Investigaciones Legislativas (CIILCEO) Unidad de Investigaciones Legislativas PODER LEGISLATIVO
 
-Artículo Noveno.- El Director del Archivo General de Notarías y del Registro Público no podrá actuar durante este ejercicio como Notario y su protocolo, apéndices, minutas y demás documentos anexos deberá concentrarlos a la Dirección del mencionado Archivo.
+###### Artículo Noveno.
+
+El Director del Archivo General de Notarías y del Registro Público no podrá actuar durante este ejercicio como Notario y su protocolo, apéndices, minutas y demás documentos anexos deberá concentrarlos a la Dirección del mencionado Archivo.
 
 www.congresooaxaca.gob.mx 3 ciilceo@congresooaxaca.gob.mx
 

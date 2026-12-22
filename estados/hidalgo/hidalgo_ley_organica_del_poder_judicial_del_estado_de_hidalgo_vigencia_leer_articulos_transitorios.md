@@ -2642,7 +2642,7 @@ Las licencias por causa justificada hasta por quince días, de las personas serv
 
 La ausencia sin causa justificada una vez concluido el plazo de una licencia, dará lugar a que se declare vacante el cargo.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

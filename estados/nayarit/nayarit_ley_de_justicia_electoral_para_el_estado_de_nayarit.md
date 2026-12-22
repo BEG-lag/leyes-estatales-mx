@@ -4,7 +4,7 @@ slug: nayarit_ley_de_justicia_electoral_para_el_estado_de_nayarit
 kind: ley
 jurisdiction: Nayarit
 last_reform: '2020-10-07'
-articles: 106
+articles: 107
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/justicia_electoral_para_el_estado_de_nayarit_ley_de.docx
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
@@ -1421,7 +1421,9 @@ III. Cuando los candidatos que hubieren obtenido la mayoría de votos, no reúna
 
 IV. Cuando se utilicen recursos públicos o se destinen programas sociales de cualquier nivel de gobierno para favorecer a determinado partido político y sus candidatos; siempre que se encuentren plenamente acreditadas y se demuestre que las mismas fueron determinantes para el resultado de la elección, salvo que las irregularidades sean imputables al partido político o coalición promovente o sus candidatos.
 
-Artículo. 93.- Con independencia de lo establecido en el artículo anterior, las elecciones serán nulas por violaciones graves, dolosas y determinantes en los casos previstos en los incisos a, b y c, del párrafo noveno, apartado D, del artículo 135 de la Constitución local.
+###### Artículo 93.
+
+Con independencia de lo establecido en el artículo anterior, las elecciones serán nulas por violaciones graves, dolosas y determinantes en los casos previstos en los incisos a, b y c, del párrafo noveno, apartado D, del artículo 135 de la Constitución local.
 
 Dichas violaciones deberán acreditarse de manera objetiva y material.
 

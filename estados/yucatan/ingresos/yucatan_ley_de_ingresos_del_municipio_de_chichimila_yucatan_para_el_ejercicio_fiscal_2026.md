@@ -278,7 +278,7 @@ El total de ingresos que el Municipio de Chichimilá, Yucatán percibirá durant
 
 Artículo único. Para poder percibir aprovechamientos, por vía de infracciones derivadas de faltas administrativas, el Ayuntamiento deberá contar con los reglamentos municipales respectivos, los que establecerán los montos de las sanciones correspondientes, y ante falta de dichos reglamentos municipales, se tomará supletoriamente los reglamentos y leyes estatales para los cobros correspondientes.
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero. Este decreto y las leyes contenidas en él, entrarán en vigor el día primero de enero del año dos mil veintiseis, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán, y tendrán vigencia hasta el treinta y uno de diciembre del mismo año.
 

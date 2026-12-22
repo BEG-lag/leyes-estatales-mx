@@ -1402,7 +1402,7 @@ Publicado en el Diario Oficial del Gobierno del Estado de Yucatán
 
 el 29 de diciembre de 2023
 
-D E C R E T O
+DECRETO
 
 Por el que se reforman las leyes de Hacienda de los Municipios de Chichimilá, Hocabá, Motul, Oxkutzcab, Sacalum, Temax y Valladolid, todas del Estado de Yucatán
 
@@ -1420,7 +1420,7 @@ Artículo Sexto.- Se reforman las fracciones XV y XVIII del artículo 91, y se a
 
 Artículo Séptimo.- Se reforma el numeral 37 del artículo 73; se reforma el artículo 91; se reforma el artículo 112; se adiciona el inciso a) a la fracción I, y se adiciona un último párrafo al artículo 123, y se adiciona el artículo 178 Bis, todos de la Ley de Hacienda para el Municipio de Valladolid, Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero. Este decreto entrará en vigor el día siguiente de su publicación, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 

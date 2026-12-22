@@ -4,7 +4,7 @@ slug: baja_california_ley_de_turismo_del_estado_de_baja_california
 kind: ley
 jurisdiction: Baja California
 last_reform: '2026-03-13'
-articles: 100
+articles: 101
 source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_VII/20260313_LEYTURISMO.DOC
 publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
@@ -728,7 +728,9 @@ La Secretaría, el Estado y los Municipios supervisarán que lo dispuesto en est
 
 *Artículo Reformado*
 
-ARTÍCULO 50 QUARTER.- La Secretaría, considerando la viabilidad técnica, económica y financiera de los Proyectos Turísticos que promuevan organismos o empresas de los sectores social y privado, auxiliará en la gestión de estímulos, para que proporcionen instalaciones y servicios que tengan en cuenta todos los aspectos de accesibilidad para las personas con discapacidad y las adultas mayores ante las Autoridades Federales, Estatales y Municipales.
+###### ARTÍCULO 50 QUARTER.
+
+La Secretaría, considerando la viabilidad técnica, económica y financiera de los Proyectos Turísticos que promuevan organismos o empresas de los sectores social y privado, auxiliará en la gestión de estímulos, para que proporcionen instalaciones y servicios que tengan en cuenta todos los aspectos de accesibilidad para las personas con discapacidad y las adultas mayores ante las Autoridades Federales, Estatales y Municipales.
 
 *Artículo Adicionado*
 
@@ -1614,7 +1616,7 @@ FRANCISCO ANTONIO GARCÍA BURGOS
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 474, POR EL QUE SE REFORMA LA FRACCIÓN IV DEL ARTÍCULO 2, LAS FRACCIONES XXV, XXVI Y ADICIÓN DE LA FRACCIÓN XXVII AL ARTÍCULO 3; SE REFORMA LA DENOMINACIÓN DEL CAPÍTULO VII ADICIONÁNDOSE DOS SECCIONES, ASÍ COMO LOS ARTÍCULOS 50 BIS, 50 TER, 50 QUARTER Y 50 QUINQUIES; PUBLICADO EN EL PERIÓDICO OFICIAL No. 29, DE FECHA 28 DE JUNIO DE 2013, TOMO CXX; EXPEDIDO POR LA H. XX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSÉ GUADALUPE OSUNA MILLÁN 2007-2013.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -1650,7 +1652,7 @@ CUAUHTEMOC CARDONA BENAVIDES
 
 ARTÍCULO UNICO TRANSITORIO DEL DECRETO No. 277, POR EL QUE SE REFORMAN LAS FRACCIONES V, VI, VII, VIII, IX, X, XI DEL ARTÍCULO 46, PUBLICADO EN EL PERIÓDICO OFICIAL No. 30, SECCION III, TOMO CXXII, DE FECHA 26 DE JUNIO DE 2015, EXPEDIDO POR LA H. XXI LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEDA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1874,7 +1876,7 @@ DEL ESTADO DE BAJA CALIFORNIA
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 328, POR EL QUE SE REFORMA AL ARTÍCULO 3 Y ADICIÓN DE LOS ARTÍCULOS 8 BIS, 29 BIS, 29 TER, 29 QUATER, 29 QUINQUIES Y 29 SEXTIES; PUBLICADO EN EL PERIÓDICO OFICIAL No. 70, SECCIÓN I, TOMO CXXX, DE FECHA 08 DE DICIEMBRE DE 2023, EXPEDIDO POR LA H. XXIV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -1954,7 +1956,7 @@ DEL ESTADO DE BAJA CALIFORNIA
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 231, POR EL QUE SE APRUEBA LA REFORMA AL ARTÍCULO 2; PUBLICADO EN EL PERIÓDICO OFICIAL No. 16, DE FECHA 13 DE MARZO DE 2026, TOMO CXXXIII, EXPEDIDO POR LA H. XXV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- La presente reforma entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado de Baja California.
 

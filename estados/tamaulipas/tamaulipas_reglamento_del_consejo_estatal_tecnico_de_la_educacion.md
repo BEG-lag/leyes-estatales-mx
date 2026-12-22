@@ -60,9 +60,7 @@ V.- La formación, capacitación, actualización y superación del personal dire
 
 VI.- Otros temas relativos al funcionamiento y desarrollo del sistema educativo en la entidad.
 
-C A P I T U L O II
-
-De la Estructura del Consejo Estatal Técnico de la Educación
+#### CAPITULO II · De la Estructura del Consejo Estatal Técnico de la Educación
 
 ###### ARTÍCULO 5º.
 
@@ -124,9 +122,7 @@ El Consejo Estatal Técnico de la Educación contará con un Secretariado Técni
 
 El Secretario Técnico del Consejo y los miembros del Secretariado serán designados por el Presidente Ejecutivo, quien podrá delegar esta atribución en el Secretario Ejecutivo.
 
-C A P Í T U L O III
-
-Del Funcionamiento del Consejo Estatal
+#### CAPÍTULO III · Del Funcionamiento del Consejo Estatal
 
 Técnico de la Educación
 
@@ -154,9 +150,7 @@ I.- Las tres áreas del Secretariado Técnico operarán en forma permanente y ma
 
 II.- El Secretariado Técnico estará permanentemente vinculado con las instancias técnico – pedagógicas de la Dirección General de Educación y los demás tipos y modalidades que integran el Sistema Educativo Estatal.
 
-C A P Í T U L O IV
-
-De las Facultades y Obligaciones de sus integrantes
+#### CAPÍTULO IV · De las Facultades y Obligaciones de sus integrantes
 
 ###### ARTÍCULO 16.
 

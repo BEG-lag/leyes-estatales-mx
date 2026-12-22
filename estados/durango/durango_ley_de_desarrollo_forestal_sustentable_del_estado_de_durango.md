@@ -1211,13 +1211,11 @@ DIP. JOSÉ MA. ALCANTAR CHÁVEZ, PRESIDENTE..- DIP. ANDRÉS BECERRA RUIZ, SECRET
 
 DECRETO No. 397, LXII LEGISLATURA, PERIODICO OFICIAL 48 BIS, DE FECHA 13/06/2004
 
-\---------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO NO. 390, LXVI LEGISLATURA, PERIODICO OFICIAL 76 BIS, DE FECHA 20 DE SEPTIEMBRE DE 2015
 
 ARTÍCULO ÚNICO.- Se reforman y adicionan los artículos 2, fracciones I a IX, adicionándosele una fracción X; 5, fracción III; 12, fracciones VIII y de la XXIX a la XXXVII; 13, fracción VII; 15, último párrafo; 26; 29, 68 adicionando un último párrafo y tres fracciones de la I a la III; se adiciona un segundo párrafo al artículo 74; 86 y; 101, todos de la Ley de Desarrollo Forestal Sustentable del Estado de Durango, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -1228,8 +1226,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (06) séis días del mes de Agosto del año (2015) dos mil quince
 
 DIP. luis iván gurrola vega, PRESIDENTE; DIP. agustín bernardo bonilla saucedo, SECRETARIO; DIP. arturo kampfner díaz, SECRETARIo.
-
-\-------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 87, LXVII LEGISLATURA, PERIODICO OFICIAL No. 19 DE FECHA 5 DE MARZO DE 2017.
 
@@ -1251,8 +1247,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. JORGE ALEJANDRO SALUM DEL PALACIO, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. SILVIA PATRICIA JIMÉNEZ DELGADO, SECRETARIA. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 365, LXVII LEGISLATURA, PERIODICO OFICIAL No. 29 DE FECHA 12 DE ABRIL DE 2018.
 
 ARTÍCULO ÚNICO.- Se reforma el primer párrafo del artículo 82 de la Ley de Desarrollo Forestal Sustentable del Estado de Durango.
@@ -1269,13 +1263,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. JESÚS EVER MEJORADO REYES, PRESIDENTE; DIP. rodolfo dorador pérez gavilán, SECRETARIo; DIP. marisol peña rodríguez, SECRETARIa. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 18, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 99 DE FECHA 13 DE DICIEMBRE DE 2018.
 
 ARTÍCULO ÚNICO: Se reforma el artículo 1 de la Ley de Desarrollo Forestal Sustentable del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -1287,13 +1279,11 @@ Dado en el Salón de Sesiones del Congreso del Estado, en Victoria de Durango, D
 
 DIP. JOSÉ ANTONIO OCHOA RODRÍGUEZ, PRESIDENTE; DIP. GABRIELA HERNÁNDEZ LÓPEZ, SECRETARIA; DIP. ELIA DEL CARMEN TOVAR VALERO, SECRETARIA. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 117, LXVIII LEGISLATURA, PERIODICO OFICIAL # 55 DE FECHA 11 DE JULIO DE 2019.
 
 ARTÍCULO ÚNICO: Se reforma la fracción II del artículo 2; se adiciona una fracción I, recorriendo las subsecuentes del artículo 6, y se adiciona una fracción XXXVII, recorriendo las subsecuentes del artículo 12 de la Ley de Desarrollo Forestal Sustentable del Estado de Durango.
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -1304,14 +1294,12 @@ El Ciudadano Gobernador del Estado, Sancionará, Promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (31) treinta y un días del mes de mayo del año (2019) dos mil diecinueve.
 
 DIP. CLAUDIA JULIETA DOMÍNGUEZ ESPINOZA, PRESIDENTE; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. SONIA CATALINA MERCADO GALLEGOS, SECRETARIA. RÚBRICAS.
-
-\--------------------------------------------------------------------------------------------------------------------------------------------------
 
 decreto 118, lxviii legislatura, periodico oficial # 55 de fecha 11 de julio de 2019.
 
 ARTÍCULO ÚNICO: Se reforman los artículos 48 y 73 de la Ley de Desarrollo Forestal Sustentable del Estado de Durango.
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -1323,13 +1311,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. CLAUDIA JULIETA DOMÍNGUEZ ESPINOZA, PRESIDENTE; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. SONIA CATALINA MERCADO GALLEGOS, SECRETARIA. RÚBRICAS.
 
-\-------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 119, LXVIII LEGISLATURA, PERIODICO OFICIAL # 55 DE FECHA 11 DE JULIO DE 2019.
 
 ARTÍCULO ÚNICO: Se reforman los artículos 53, 57 y 61 de la Ley de Desarrollo Forestal Sustentable del Estado de Durango.
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 

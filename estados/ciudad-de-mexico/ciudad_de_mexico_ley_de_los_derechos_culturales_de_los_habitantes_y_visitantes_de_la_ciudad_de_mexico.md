@@ -14,6 +14,10 @@ audit_date: '2026-12-19'
 
 # Ley de los Derechos Culturales de los Habitantes y Visitantes de la Ciudad de México
 
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO I · DE LOS OBJETIVOS DE LA LEY
+
 ###### ARTÍCULO 1.
 
 La presente Ley tiene como fundamento los artículos 1, 2, 4, de la Constitución Política de los Estados Unidos Mexicanos, así como el artículo 8, apartado D de la Constitución Política de la Ciudad de México.
@@ -88,9 +92,9 @@ XV. Secretaría: Secretaría de Cultura del Gobierno de la Ciudad de México.
 
 XVI. Comunidad o colectivo cultural: Conjunto de ciudadanos que se identifican entre sí por compartir rasgos culturales comunes, tales como: la lengua, la memoria histórica, la adscripción a un pueblo indígena o barrio originario, por afinidades generacionales, de género o preferencias sexuales, formas de vida y convivencia y gustos artísticos y culturales, entre otros.
 
-C A P Í T U L O I I D E L A A U T O R I D A D R E S P O N S A B L E D E V I G I L A R L A
+#### CAPÍTULO II · DE LA AUTORIDAD RESPONSABLE DE VIGILAR LA
 
-P U N T U A L O B S E R V A N C I A D E E S T A L E Y Y L A T R A N S V E R S A L I D A D E N S U C U M P L I M I E N T O
+PUNTUALOBSERVANCIA DE ESTA LEY Y LA TRANSVERSALIDAD EN SU CUMPLIMIENTO
 
 ###### ARTÍCULO 5.
 
@@ -132,11 +136,9 @@ La Comisión recibirá y dará curso a las quejas que en el ámbito de su compet
 
 La Comisión y la Secretaría, a través del Instituto, establecerán los convenios necesarios con el objetivo de optimizar y actualizar los mecanismos e instrumentos de política pública destinados a la protección, respeto, promoción e investigación de los derechos culturales.
 
-T Í T U L O S E G U N D O D E L O S D E R E C H O S C U L T U R A L E S
+### TÍTULO SEGUNDO · DE LOS DERECHOS CULTURALES
 
-C A P Í T U L O I
-
-D E L O S D E R E C H O S C U L T U R A L E S E N L A C I U D A D D E M E X I C O Y M E D I O S P A R A S U E X I G I B I L I D A D
+#### CAPÍTULO I · DE LOS DERECHOS CULTURALES EN LA CIUDAD DE MEXICO Y MEDIOS PARA SU EXIGIBILIDAD
 
 ###### ARTÍCULO 10.
 
@@ -198,7 +200,7 @@ Los pueblos y barrios originarios, así como los productores culturales populare
 
 La persona titular de la Jefatura de Gobierno de la Ciudad de México dotará de los recursos presupuestales necesarios para el desarrollo de esta ley en término de lo estipulado en el capítulo II, artículo 19, fracción IV de la Ley de Fomento Cultural del Distrito Federal.
 
-C A P Í T U L O I I D E L O S M E D I O S D E D E F E N S A P A R A L A E X I G I B I L I D A D D E L O S D E R E C H O S C U L T U R A L E S
+#### CAPÍTULO II · DE LOS MEDIOS DE DEFENSA PARA LA EXIGIBILIDAD DE LOS DERECHOS CULTURALES
 
 ###### ARTÍCULO 13.
 
@@ -238,9 +240,9 @@ Se Deroga.
 
 Se Deroga.
 
-C A P Í T U L O I I I D E L Ó R G A N O E N C A R G A D O D E L A P R O M O C I Ó N , D I F U S I Ó N E
+#### CAPÍTULO III · DEL ÓRGANO ENCARGADO DE LA PROMOCIÓN, DIFUSIÓN E
 
-I N V E S T I G A C I Ó N D E L O S D E R E C H O S C U L T U R A L E S E N L A C I U D A D D E M É X I C O
+INVESTIGACIÓN DE LOS DERECHOS CULTURALES EN LA CIUDAD DE MÉXICO
 
 ###### ARTÍCULO 22.
 
@@ -384,13 +386,9 @@ V. Se Deroga.
 
 Se Deroga.
 
-T Í T U L O C U A R T O
+### TÍTULO CUARTO · DE LA POLITICA PUBLICA DEL GOBIERNO DE LA CIUDAD SOBRE LOS DERECHOS CULTURALES
 
-D E L A P O L I T I C A P U B L I C A D E L G O B I E R N O D E L A C I U D A D S O B R E L O S D E R E C H O S C U L T U R A L E S
-
-C A P Í T U L O Ú N I C O
-
-D E L A R E C T O R I A D E L A P O L I T I C A P U B L I C A E N M A T E R I A D E D E R E C H O S C U L T U R A L E S Y L O S F I N E S D E L A M I S M A
+#### CAPÍTULO ÚNICO · DE LA RECTORIA DELA POLITICA PUBLICA EN MATERIA DE DERECHOS CULTURALES Y LOS FINES DE LA MISMA
 
 ###### ARTÍCULO 35.
 
@@ -442,9 +440,9 @@ XII. En la protección y defensa de los derechos culturales queda prohibida toda
 
 La política pública del Gobierno de la Ciudad en materia de derechos culturales se aplicará en estricto apego a sus facultades establecidas en los artículos 73 fracción XXIXÑ, 122, 124 y 133, de la Constitución Política de los Estados Unidos Mexicanos, artículo 8º de la Constitución Política de la Ciudad de México, respetando en todo momento aquellas facultades consideradas como facultades exclusivas del Gobierno Federal y, en estricto apego a su jurisdicción, acatando los principios y criterios de los instrumentos de derecho internacional signados por nuestro país.
 
-T Í T U L O C U A R T O D E L A S F A L T A S , R E S P O N S A B I L I D A D E S Y D E L I T O S
+### TÍTULO CUARTO · DE LAS FALTAS, RESPONSABILIDADES Y DELITOS
 
-C A P Í T U L O Ú N I C O D E L A S F A L T A S A D M I N I S T R A T I V A S , D E L I T O S Y S A N C I O N E S E N M A T E R I A D E D E R E C H O S C U L T U R A L E S
+#### CAPÍTULO ÚNICO · DE LAS FALTAS ADMINISTRATIVAS, DELITOS Y SANCIONES EN MATERIA DE DERECHOS CULTURALES
 
 ###### ARTÍCULO 38.
 
@@ -474,7 +472,7 @@ IV. La trasgresión sistemática de los derechos culturales.
 
 Se Deroga.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO.- Publíquese el presente Decreto en la Gaceta Oficial de la Ciudad de México, y para su mayor difusión publíquese en el Diario Oficial de la Federación.
 
@@ -496,7 +494,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los dieciocho días del mes de enero del año dos mil dieciocho.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE CULTURA, EDUARDO VÁZQUEZ MARTÍN.- FIRMA.- EL SECRETARIO DE FINANZAS, EDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE SE REFORMAN, DEROGAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE LOS DERECHOS CULTURALES DE LOS HABITANTES Y VISITANTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 20 DE MAYO DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE SE REFORMAN, DEROGAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE LOS DERECHOS CULTURALES DE LOS HABITANTES Y VISITANTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 20 DE MAYO DE 2019.**
 
 PRIMERO.- Publíquese el presente Decreto en la Gaceta Oficial de la Ciudad de México, y para su mayor difusión, en el Diario Oficial de la Federación.
 
@@ -508,7 +506,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los dos días del me
 
 Con fundamento en lo dispuesto por los artículos 122, Apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7, 10 fracción II y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los quince días del mes de abril del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ÍCELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE CULTURA.- JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN IX DEL ARTÍCULO 3 DE LA LEY DE DERECHOS CULTURALES DE LOS HABITANTES Y VISITANTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE MARZO DE 2024.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN IX DEL ARTÍCULO 3 DE LA LEY DE DERECHOS CULTURALES DE LOS HABITANTES Y VISITANTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE MARZO DE 2024.**
 
 Primero. Remítase a la persona titular de la Jefatura de Gobierno de la Ciudad de México, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

@@ -4,7 +4,7 @@ slug: quintana_roo_ley_de_los_trabajadores_al_servicio_de_los_poderes_legislativ
 kind: ley
 jurisdiction: Quintana Roo
 last_reform: '2026-12-07'
-articles: 176
+articles: 177
 source: https://documentos.congresoqroo.gob.mx/leyes/L159-XVIII-20261207-L1820261207200-Ley-de-los-Trabajadores-al-Serv.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
@@ -384,7 +384,9 @@ La mujer trabajadora tendrá derecho de una semana de descanso con el pago de sa
 
 *Artículo adicionado POE 30-10-2009*
 
-Artículo 35-Sépties. Las personas trabajadoras gozarán, al menos dos veces al año, de permiso con goce integro de salario para someterse a la realización de exámenes médicos de prevención y detección del cáncer, o de cualquier otra enfermedad crónica degenerativa, a disposición por parte de las instituciones de salud públicas o privadas.
+###### Artículo 35-Sépties.
+
+Las personas trabajadoras gozarán, al menos dos veces al año, de permiso con goce integro de salario para someterse a la realización de exámenes médicos de prevención y detección del cáncer, o de cualquier otra enfermedad crónica degenerativa, a disposición por parte de las instituciones de salud públicas o privadas.
 
 Las personas trabajadoras gozarán de permiso con goce de salario íntegro para acudir a citas médicas cuya finalidad sea el tratamiento de cáncer mediante quimioterapias, radioterapias u otro procedimiento oncológico, o cualquier otro padecimiento crónico degenerativo y/o terminal, para sus ascendientes hasta en segundo grado, descendientes, hermanos, cónyuge, concubina o concubino o dependientes económicos que padezca tal enfermedad.
 
@@ -1474,9 +1476,9 @@ Diputado Presidente Diputada Secretaria.
 
 Sebastian Uc Yam. Faride Cheluja De Aguilar. ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
 
-DECRETO 020 DE LA II LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 15 DE DICIEMBRE
+DECRETO 020 DE LA II LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 15 DE DICIEMBRE DE 1978.
 
-**T R A N S I T O R I O**
+**TRANSITORIO**
 
 ARTICULO PRIMERO.- Esta reforma entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
@@ -1498,9 +1500,9 @@ DADO en el Salón de Sesiones de la H. II Legislatura Constitucional del Estado 
 
 Diputado Presidente. Diputado Secretario.
 
-Faride Cheluja de Aguilar. German García Padilla. DECRETO 077 DE LA VI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 29 DE MAYO
+Faride Cheluja de Aguilar. German García Padilla. DECRETO 077 DE LA VI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 29 DE MAYO DE 1992.
 
-**T R A N S I T O R I O S:**
+**TRANSITORIOS:**
 
 ARTICULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Quintana Roo.
 
@@ -1552,7 +1554,7 @@ Maria E. Montufar Bailón. Iván R. Santos Escobar.
 
 DECRETO 271 DE LA XI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 11 DE MARZO DE 2008.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -1564,7 +1566,7 @@ Lic. Francisco A. Flota Medrano Lic. Juan C. Pallares Bueno
 
 DECRETO 176 DE LA XII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 30 DE OCTUBRE DE 2009.
 
-ARTÍCULO TRANSITORIO:
+**ARTÍCULO TRANSITORIO:**
 
 ÚNICO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado.
 
@@ -1572,7 +1574,7 @@ Salón de Sesiones del Honorable Poder Legislativo, en la ciudad de Chetumal, ca
 
 Diputado Presidente: Diputada Secretaria:
 
-M.V.Z. Froylan Sosa Flota. Lic. María Hadad Castillo. DECRETO 436 DE LA XII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 22 DE MARZO
+M.V.Z. Froylan Sosa Flota. Lic. María Hadad Castillo. DECRETO 436 DE LA XII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 22 DE MARZO DE 2011.
 
 **ARTÍCULOS TRANSITORIOS:**
 
@@ -1588,7 +1590,7 @@ Ing. Mario Alberto Castro Basto. C. Marisol Ávila Lagos.
 
 DECRETO 116 DE LA XIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 30 DE MAYO DE 2012.
 
-**T R A N S I T O R I O S:**
+**TRANSITORIOS:**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -1598,7 +1600,7 @@ Salón de Sesiones del Honorable Poder Legislativo, en la ciudad de Chetumal, ca
 
 Diputado Presidente: Diputado Secretario:
 
-Profr. Luciano Sima Cab. Lic. José de la Peña Ruíz de Chávez. DECRETO 301 DE LA XIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 30 DE JULIO
+Profr. Luciano Sima Cab. Lic. José de la Peña Ruíz de Chávez. DECRETO 301 DE LA XIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 30 DE JULIO DE 2013.
 
 **ARTÍCULOS TRANSITORIOS:**
 
@@ -1614,7 +1616,7 @@ C. Jorge Enríque Aguilar Cheluja Lic. Alondra Maribell Herrera Pavón
 
 DECRETO 312 DE LA XIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 06 DE SEPTIEMBRE DE 2013.
 
-ARTÍCULO TRANSITORIO:
+**ARTÍCULO TRANSITORIO:**
 
 ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -1650,7 +1652,7 @@ Diputado Presidente: Diputada Secretaria:
 
 Lic. Eduardo Lorenzo Martínez Arcila. Lic. Iris Adriana Mora Vallejo.
 
-DECRETO 133 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 16 DE JULIO
+DECRETO 133 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 16 DE JULIO DE 2021.
 
 **TRANSITORIOS**
 
@@ -1690,7 +1692,7 @@ Diputada Presidenta: Diputada Secretaria:
 
 L.A.E. Euterpe Alicia Gutiérrez Valasis. Lic. Kira Iris San.
 
-DECRETO 073 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 02 DE JUNIO
+DECRETO 073 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 02 DE JUNIO DE 2023.
 
 **TRANSITORIOS**
 
@@ -1706,7 +1708,7 @@ Salón de Sesiones del Honorable Poder Legislativo, en la ciudad de Chetumal, ca
 
 Diputada Presidenta: Diputada Secretaria:
 
-Profra. Mildred Concepción Avila Vera. L.C.P. Cristina Del Carmen Alcérreca Manzanero. DECRETO 064 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 16 DE JUNIO
+Profra. Mildred Concepción Avila Vera. L.C.P. Cristina Del Carmen Alcérreca Manzanero. DECRETO 064 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 16 DE JUNIO DE 2022.
 
 **ARTÍCULOS TRANSITORIOS**
 

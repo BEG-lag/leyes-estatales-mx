@@ -4,7 +4,7 @@ slug: san_luis_potosi_ley_de_asociaciones_publico_privadas_en_proyectos_para_la_
 kind: ley
 jurisdiction: San Luis Potosí
 last_reform: '2024-06-14'
-articles: 103
+articles: 108
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2025/08/Ley%20de%20Asociaciones%20Publico%20Privadas%20%20%28al%2014%20Junio%202024%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
@@ -914,7 +914,9 @@ La dependencia o entidad competente que reciba el proyecto, contará con un plaz
 
 *ADICIONADO P.O. 27 DE ABRIL DE 2017*
 
-ARTÍCULO 58 QUINQUE. En el análisis del proyecto, la dependencia o entidad podrá requerir por escrito al interesado aclaraciones o información adicional, o podrá ella misma realizar los estudios complementarios.
+###### ARTÍCULO 58 QUINQUE.
+
+En el análisis del proyecto, la dependencia o entidad podrá requerir por escrito al interesado aclaraciones o información adicional, o podrá ella misma realizar los estudios complementarios.
 
 Asimismo, podrá transferir el proyecto a otra dependencia o entidad estatal o municipal, o invitar a éstas y otras instancias de la administración pública federal, estatal o municipal, a participar en el proyecto.
 
@@ -1002,7 +1004,9 @@ En los supuestos del artículo 58 Septies de esta Ley, el promotor deberá justi
 
 *ADICIONADO P.O. 27 DE ABRIL DE 2017*
 
-ARTÍCULO 58 QUÁTERDECIES. Las dependencias estatales y municipales considerarán la recepción de proyectos autofinanciables, siempre y cuando sean considerados por éstas como de utilidad pública, de acuerdo a las necesidades sociales y económicas.
+###### ARTÍCULO 58 QUÁTERDECIES.
+
+Las dependencias estatales y municipales considerarán la recepción de proyectos autofinanciables, siempre y cuando sean considerados por éstas como de utilidad pública, de acuerdo a las necesidades sociales y económicas.
 
 Sólo se analizarán los proyectos autofinanciables que se presenten acompañados del respectivo estudio de factibilidad, que deberá incluir lo siguiente:
 
@@ -1032,15 +1036,21 @@ La aludida opinión se notificará a quien presente el proyecto, y deberá publi
 
 *ADICIONADO P.O. 27 DE ABRIL DE 2017*
 
-ARTÍCULO 58 SEXDECIES. Si el proyecto es procedente, la dependencia o entidad celebrará el convenio correspondiente.
+###### ARTÍCULO 58 SEXDECIES.
+
+Si el proyecto es procedente, la dependencia o entidad celebrará el convenio correspondiente.
 
 *ADICIONADO P.O. 27 DE ABRIL DE 2017*
 
-ARTÍCULO 58 SEPTEDECIES. Si el proyecto no es procedente por no ser de interés público, o por presentar inconvenientes, la dependencia o entidad así lo comunicará al promotor, en el término establecido en el artículo 58 Quindecies de esta Ley.
+###### ARTÍCULO 58 SEPTEDECIES.
+
+Si el proyecto no es procedente por no ser de interés público, o por presentar inconvenientes, la dependencia o entidad así lo comunicará al promotor, en el término establecido en el artículo 58 Quindecies de esta Ley.
 
 *ADICIONADO P.O. 27 DE ABRIL DE 2017*
 
-ARTÍCULO 58 OCTEDECIES. La presentación de propuestas no confiere ningún derecho a los promotores. Para todos los casos, la propiedad del proyecto y de los estudios queda salvaguardada por las leyes respectivas. Las dependencias y entidades no están obligadas al pago de proyectos ni de los estudios respectivos.
+###### ARTÍCULO 58 OCTEDECIES.
+
+La presentación de propuestas no confiere ningún derecho a los promotores. Para todos los casos, la propiedad del proyecto y de los estudios queda salvaguardada por las leyes respectivas. Las dependencias y entidades no están obligadas al pago de proyectos ni de los estudios respectivos.
 
 ### TÍTULO SEXTO · CELEBRACIÓN Y EJECUCIÓN DE LOS CONTRATOS
 

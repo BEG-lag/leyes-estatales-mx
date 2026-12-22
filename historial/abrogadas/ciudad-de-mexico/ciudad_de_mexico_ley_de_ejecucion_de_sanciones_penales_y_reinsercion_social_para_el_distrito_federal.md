@@ -16,6 +16,8 @@ audit_note: Ley Nacional de Ejecución Penal (DOF 2016-06-16) abrogó las leyes 
 
 # Ley de Ejecución de Sanciones Penales y Reinserción Social para el Distrito Federal
 
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES Y OBJETIVO DE LA LEY
+
 ###### ARTÍCULO 1º.
 
 NATURALEZA DE LA LEY, AUTORIDADES COMPETENTES Y APLICACIÓN SUPLETORIA DE LA LEY. Las disposiciones contenidas en esta Ley son de orden público y de interés social y su aplicación corresponde, en el ámbito de sus respectivas competencias, a los Órganos de Gobierno Ejecutivo y Judicial en el Distrito Federal, así como a las autoridades vinculadas y auxiliares con el Sistema Penitenciario a que hace referencia el presente ordenamiento.
@@ -158,11 +160,9 @@ IV. Vestir las prendas que proporcione el establecimiento penitenciario o determ
 
 PROHIBICIÓN A LOS SENTENCIADOS INTERNOS. Ningún sentenciado podrá desempeñar funciones de autoridad, empleo o cargo administrativo al interior de los establecimientos penitenciarios.
 
-T Í T U L O S E G U N D O
+### TÍTULO SEGUNDO · DE LA AUTORIDAD JUDICIAL, SU COMPETENCIA Y LOS MEDIOS DE IMPUGNACIÓN
 
-D E L A A U T O R I D A D J U D I C I A L , S U C O M P E T E N C I A Y L O S M E D I O S D E I M P U G N A C I Ó N
-
-C A P Í T U L O P R I M E R O D e l J u e z d e E j e c u c i ó n
+#### CAPÍTULO PRIMERO · Del Juez de Ejecución
 
 ###### ARTÍCULO 8º.
 
@@ -204,7 +204,7 @@ XIV. Otorgar el beneficio de medidas de protección y seguridad que se indican e
 
 XV. Las demás atribuciones que esta Ley y otros ordenamientos le confieran.
 
-C A P Í T U L O S E G U N D O D e l P r o c e d i m i e n t o d e E j e c u c i ó n
+#### CAPÍTULO SEGUNDO · Del Procedimiento de Ejecución
 
 ###### ARTÍCULO 10.
 
@@ -266,7 +266,7 @@ Acto seguido, procederá a dar el uso de la palabra al oferente de la petición 
 
 Quedará a discreción del Juez de Ejecución la concesión del derecho de réplica y dúplica, cuando el debate así lo amerite. A continuación, el Juez declarará cerrado el debate y dictará la resolución procedente.
 
-C A P Í T U L O T E R C E R O D e l o s R e c u r s o s
+#### CAPÍTULO TERCERO · De los Recursos
 
 ###### ARTÍCULO 17.
 
@@ -302,9 +302,9 @@ TRAMITACIÓN. Para los efectos de la interposición, radicación, tramitación y
 
 RESOLUCIONES. Todas las resoluciones que se emitan en el recurso de apelación, las pronunciará la Sala Especializada.
 
-T Í T U L O T E R C E R O D E L A E J E C U C I Ó N D E L A S P E N A S
+### TÍTULO TERCERO · DE LA EJECUCIÓN DE LAS PENAS
 
-C A P Í T U L O P R I M E R O D i s p o s i c i o n e s G e n e r a l e s
+#### CAPÍTULO PRIMERO · Disposiciones Generales
 
 ###### ARTÍCULO 23.
 
@@ -314,7 +314,7 @@ DE LAS UNIDADES DE ATENCIÓN INTEGRAL. Para auxiliar a los órganos jurisdiccion
 
 FUNCIONES DE LAS UNIDADES. Las funciones de estas Unidades son las de apoyar en el ámbito de las competencias de las partes a analizar los expedientes técnicos y la evolución del sentenciado en el tratamiento técnico progresivo y sus capacidades para la reinserción social. La actuación de estas Unidades se regulará en el Reglamento de esta Ley.
 
-C A P Í T U L O S E G U N D O L a P e n a d e P r i s i ó n
+#### CAPÍTULO SEGUNDO · La Pena de Prisión
 
 ###### ARTÍCULO 25.
 
@@ -338,7 +338,7 @@ II. Cuando el sentenciado reporte diversas penas por delitos cometidos antes de 
 
 III. Si el sentenciado estuvo sujeto de forma simultánea a dos o más procesos por la comisión de diversos delitos, y en tales casos se haya dictado prisión preventiva y luego sentencia condenatoria, el tiempo que se cumplió con dicha medida cautelar se computará para el descuento de cada una de las penas de prisión impuestas.
 
-C A P Í T U L O T E R C E R O B e n e f i c i o s P e n i t e n c i a r i o s
+#### CAPÍTULO TERCERO · Beneficios Penitenciarios
 
 ###### ARTÍCULO 29.
 
@@ -352,7 +352,7 @@ III. Libertad Preparatoria; y,
 
 IV. Remisión Parcial de la Pena.
 
-C A P Í T U L O C U A R T O R e c l u s i ó n d o m i c i l i a r i a m e d i a n t e m o n i t o r e o e l e c t r ó n i c o a d i s t a n c i a
+#### CAPÍTULO CUARTO · Reclusión domiciliaria mediante monitoreo electrónico a distancia
 
 ###### ARTÍCULO 30.
 
@@ -388,7 +388,7 @@ IMPROCEDENCIA DE LA RECLUSIÓN DOMICILIARIA. No se otorgará el beneficio median
 
 Así como aquellos delitos previstos en leyes generales de competencia del Distrito Federal.
 
-C A P Í T U L O Q U I N T O I m p r o c e d e n c i a d e B e n e f i c i o s P e n i t e n c i a r i o s
+#### CAPÍTULO QUINTO · Improcedencia de Beneficios Penitenciarios
 
 ###### ARTÍCULO 33.
 
@@ -396,7 +396,7 @@ IMPROCEDENCIA. Los beneficios penitenciarios, en su modalidad de tratamiento pre
 
 Así como aquellos delitos previstos en leyes generales de competencia del Distrito Federal.
 
-C A P Í T U L O S E X T O D e l T r a t a m i e n t o P r e l i b e r a c i o n a l
+#### CAPÍTULO SEXTO · Del Tratamiento Preliberacional
 
 ###### ARTÍCULO 34.
 
@@ -430,7 +430,7 @@ VII. No estar sujeto a otro proceso del fuero común o federal.
 
 A efecto de dar cumplimiento a lo establecido en las fracciones III, IV y V del presente ordenamiento, el centro penitenciario deberá remitir al Juez un informe que deberá contener además de lo establecido en dichas fracciones, una evaluación de la evolución del promovente que, con base en los resultados de la participación en los programas y tratamientos, determine la viabilidad de su reinserción. El anterior informe será factor determinante para la concesión o negativa del beneficio señalado en el presente numeral.
 
-C A P Í T U L O S É P T I M O D e l a L i b e r t a d P r e p a r a t o r i a
+#### CAPÍTULO SÉPTIMO · De la Libertad Preparatoria
 
 ###### ARTÍCULO 36.
 
@@ -458,7 +458,7 @@ II. Se encuentre en cualquiera de los tipos penales señalados en el artículo 3
 
 III. Con anterioridad se le haya concedido el tratamiento en externación de reclusión domiciliaria de monitoreo electrónico y/o algún beneficio de libertad anticipada y se encuentren vigentes o que alguno de éstos le hubiese sido revocado
 
-C A P Í T U L O O C T A V O D e l a R e m i s i ó n P a r c i a l d e l a P e n a
+#### CAPÍTULO OCTAVO · De la Remisión Parcial de la Pena
 
 ###### ARTÍCULO 39.
 
@@ -470,7 +470,7 @@ II. Que participe regularmente en las actividades laborales, educativas, deporti
 
 III. Que con base en los estudios técnicos que practique el Centro Penitenciario, pueda determinarse la viabilidad de su reinserción social. Este será el factor determinante para la concesión o negativa de la remisión parcial de la pena, que no podrá fundarse exclusivamente en los dos requisitos anteriores.
 
-C A P Í T U L O N O V E N O L i n e a m i e n t o s G e n e r a l e s A p l i c a b l e s A L o s B e n e f i c i o s P e n i t e n c i a r i o s
+#### CAPÍTULO NOVENO · Lineamientos Generales Aplicables A Los Beneficios Penitenciarios
 
 ###### ARTÍCULO 40.
 
@@ -508,9 +508,9 @@ El sentenciado, cuyo beneficio haya sido revocado, cumplirá en prisión el rest
 
 VIGILANCIA. Los sentenciados que disfruten de algún beneficio estarán sujetos a la vigilancia de la autoridad determinada por el Juez de Ejecución, por el tiempo que les falte para extinguir su sanción.
 
-T Í T U L O C U A R T O C U M P L I M I E N T O D E S E N T E N C I A
+### TÍTULO CUARTO · CUMPLIMIENTO DE SENTENCIA
 
-C A P Í T U L O P R I M E R O D e l o s I m p u t a b l e s
+#### CAPÍTULO PRIMERO · De los Imputables
 
 ###### ARTÍCULO 46.
 
@@ -538,9 +538,7 @@ INHABILITACIÓN MAYOR A LA PENA PRIVATIVA DE LIBERTAD. Si la pena impuesta hubie
 
 COMUNICACIÓN DE LA REHABILITACIÓN. La rehabilitación de los derechos será ordenada por el Juez de Ejecución, y dicha resolución la comunicará a las autoridades correspondientes.
 
-C A P Í T U L O S E G U N D O
-
-D e l o s I n i m p u t a b l e s y P e r s o n a s c o n D i s c a p a c i d a d P s i c o - S o c i a l
+#### CAPÍTULO SEGUNDO · De los Inimputables y Personas con Discapacidad Psico-Social
 
 ###### ARTÍCULO 52.
 
@@ -564,11 +562,9 @@ II. Cuente con la valoración técnica que determine una adecuada vigilancia y c
 
 III. Cuente con un responsable legal que garantice que la persona con discapacidad psico- social se sujetará a las obligaciones que establezca el Juez de Ejecución.
 
-T Í T U L O Q U I N T O
+### TÍTULO QUINTO · JUSTICIA RESTAURATIVA EN LA EJECUCIÓN DE SENTENCIAS
 
-J U S T I C I A R E S T A U R A T I V A E N L A E J E C U C I Ó N D E S E N T E N C I A S
-
-C A P Í T U L O Ú N I C O E n l a R e p a r a c i ó n d e l D a ñ o
+#### CAPÍTULO ÚNICO · En la Reparación del Daño
 
 ###### ARTÍCULO 56.
 
@@ -610,9 +606,9 @@ II. La entrega, mediante el traslado de dominio, de bienes muebles o inmuebles; 
 
 III. Cualquier otra que sea acordada en la Unidad de Mediación o el Centro de Justicia Alternativa, siempre que no vulnere derechos de terceros.
 
-T Í T U L O S E X T O D E L S I S T E M A P E N I T E N C I A R I O
+### TÍTULO SEXTO · DEL SISTEMA PENITENCIARIO
 
-C A P Í T U L O P R I M E R O D e l a s A u t o r i d a d e s
+#### CAPÍTULO PRIMERO · De las Autoridades
 
 ###### ARTÍCULO 63.
 
@@ -656,7 +652,7 @@ XVII. Comunicar de manera oportuna al Juez de Ejecución el incumplimiento de la
 
 XVIII. Las demás que otras Leyes y Reglamentos le confieren.
 
-C A P Í T U L O S E G U N D O D e l a P r e v e n c i ó n E s p e c i a l
+#### CAPÍTULO SEGUNDO · De la Prevención Especial
 
 ###### ARTÍCULO 65.
 
@@ -732,7 +728,7 @@ OBLIGACIÓN DE DENUNCIA. Cualquier violación a lo dispuesto en los artículos a
 
 UNIFORME. Los uniformes que utilicen los sentenciados no deberán poseer características denigrantes ni que señalen en forma humillante su condición. Las prendas de vestir deberán estar en buen estado, en condiciones higiénicas de uso. La Autoridad Penitenciaria, a través del reglamento correspondiente, establecerá las formas y condiciones para dar cumplimiento a esta disposición.
 
-C A P Í T U L O T E R C E R O D e l a u b i c a c i ó n d e l o s S e n t e n c i a d o s e n l o s C e n t r o s P e n i t e n c i a r i o s
+#### CAPÍTULO TERCERO · De la ubicación de los Sentenciados en los Centros Penitenciarios
 
 ###### ARTÍCULO 79.
 
@@ -786,7 +782,7 @@ VII. Sección de Deporte, Cultura y Recreación, en este apartado se registrará
 
 VIII. Sección de Criminología, en la cual se registrarán los resultados del seguimiento de la trayectoria institucional del sentenciado, así como los elementos internos y externos con los que cuenta para no volver a delinquir.
 
-C A P Í T U L O C U A R T O D e l T r a t a m i e n t o d e l o s S e n t e n c i a d o s I n t e r n o s
+#### CAPÍTULO CUARTO · Del Tratamiento de los Sentenciados Internos
 
 ###### ARTÍCULO 85.
 
@@ -828,7 +824,7 @@ Los familiares de los sentenciados y demás personas que pretendan ingresar a lo
 
 REINCORPORACIÓN AL GRUPO SOCIAL. El período de reincorporación se inicia con la obtención de la libertad, en cualquiera de sus modalidades. Obtenida la libertad, el Instituto proporcionará a los sentenciados la ayuda necesaria a fin de reincorporarlos al medio social.
 
-C A P Í T U L O Q U I N T O D e l a E d u c a c i ó n d e l o s S e n t e n c i a d o s I n t e r n o s
+#### CAPÍTULO QUINTO · De la Educación de los Sentenciados Internos
 
 ###### ARTÍCULO 92.
 
@@ -856,7 +852,7 @@ V. Con la aprobación del Consejo Técnico Interdisciplinario y el aval de la Se
 
 Los programas educativos deberán incorporar también enseñanzas para el uso de tecnologías, así como contener componentes de educación en valores y habilidades para la vida, con el objeto de dotar a los individuos de las herramientas necesarias para la reinserción exitosa a la sociedad y evitar su reincidencia delictiva. La Subsecretaría definirá, en coordinación con las autoridades competentes, de qué manera se implementarán estos componentes dentro de los programas educativos.
 
-C A P Í T U L O S E X T O D e l T r a b a j o R e a l i z a d o p o r l o s S e n t e n c i a d o s I n t e r n o s
+#### CAPÍTULO SEXTO · Del Trabajo Realizado por los Sentenciados Internos
 
 ###### ARTÍCULO 95.
 
@@ -924,7 +920,7 @@ DE LA CAPACITACIÓN PARA EL TRABAJO. La autoridad penitenciaria, establecerá un
 
 Para tal efecto la Secretaría del Trabajo y Fomento al Empleo, la Secretaría de Desarrollo Social y la Secretaría de Desarrollo Económico, todas del Gobierno del Distrito Federal, deberán coordinar sus programas y actividades con la Subsecretaría de Sistema Penitenciario.
 
-C A P Í T U L O S É P T I M O D e l a S a l u d d e l o s S e n t e n c i a d o s I n t e r n o s
+#### CAPÍTULO SÉPTIMO · De la Salud de los Sentenciados Internos
 
 ###### Artículo 101.
 
@@ -1000,7 +996,7 @@ INFORMES A LAS AUTORIDADES. Las áreas médicas, psicológicas y psiquiátricas 
 
 ENFERMOS MENTALES. Al área de psiquiatría corresponderá detectar y tratar las enfermedades mentales y emocionales de los sentenciados, primordialmente cuando representen una amenaza para su propia integridad física, la de terceros o la seguridad de los Centros Penitenciarios.
 
-C A P Í T U L O O C T A V O D e l a s A c t i v i d a d e s D e p o r t i v a s y R e c r e a t i v a s
+#### CAPÍTULO OCTAVO · De las Actividades Deportivas y Recreativas
 
 ###### ARTÍCULO 113.
 
@@ -1030,7 +1026,7 @@ VÍNCULOS CON OTRAS INSTITUCIONES. Con la finalidad de cumplir dicho objetivo la
 
 *adicionalmente podrá establecer vínculos de participación con instituciones públicas y privadas en materia de deporte y recreación.*
 
-C A P Í T U L O N O V E N O D e l R é g i m e n d e D i s c i p l i n a r i o
+#### CAPÍTULO NOVENO · Del Régimen de Disciplinario
 
 ###### ARTÍCULO 116.
 
@@ -1148,7 +1144,7 @@ La interposición del recurso a que hace mención el párrafo anterior, suspende
 
 RECURSO DE REVISIÓN. Si el sentenciado no estuviere conforme con la resolución dictada, podrá interponer recurso de revisión ante la Subsecretaría para que en un plazo que no exceda de cinco días hábiles, se pronuncie confirmando, revocando o modificando la decisión del Consejo Técnico Interdisciplinario, o en su caso la que dicte en el recurso de reconsideración.
 
-C A P Í T U L O D É C I M O D e l o s C o n s e j o s T é c n i c o s I n t e r d i s c i p l i n a r i o s
+#### CAPÍTULO DÉCIMO · De los Consejos Técnicos Interdisciplinarios
 
 ###### ARTÍCULO 123.
 
@@ -1218,7 +1214,7 @@ XI. Las demás que le confieran otros ordenamientos jurídicos y administrativos
 
 REGLAMENTACIÓN. El funcionamiento y operación del Consejo Técnico Interdisciplinario de los Centros Penitenciarios será determinado en el Manual Específico de Operación de los Consejos Técnicos Interdisciplinarios de cada Centro.
 
-C A P Í T U L O D É C I M O P R I M E R O D e l a D i s c i p l i n a a l I n t e r i o r d e l o s C e n t r o s P e n i t e n c i a r i o s
+#### CAPÍTULO DÉCIMO PRIMERO · De la Disciplina al Interior de los Centros Penitenciarios
 
 ###### ARTÍCULO 129.
 
@@ -1282,7 +1278,7 @@ X. Todos los actos contrarios a lo establecido en esta Ley y su Reglamento.
 
 CONSERVACIÓN DE LAS ÁREAS. Todo sentenciado deberá contribuir al orden, limpieza e higiene del Centro Penitenciario. El Reglamento y demás disposiciones internas determinarán la organización de los trabajos para dichos fines.
 
-C A P Í T U L O D É C I M O S E G U N D O D e l C o m i t é d e V i s i t a G e n e r a l
+#### CAPÍTULO DÉCIMO SEGUNDO · Del Comité de Visita General
 
 ###### ARTÍCULO 136.
 
@@ -1318,9 +1314,9 @@ La Subsecretaría informará en forma periódica a las instituciones participant
 
 ORGANISMOS DE DERECHOS HUMANOS. Las Autoridades Penitenciarias encargadas de la organización, vigilancia y funcionamiento de los Centros Penitenciarios tienen la obligación de conceder todas las facilidades requeridas por los visitadores de los organismos de derechos humanos a fin de puedan desempeñar sus labores.
 
-T Í T U L O S É P T I M O D E L P E R S O N A L P E N I T E N C I A R I O
+### TÍTULO SÉPTIMO · DEL PERSONAL PENITENCIARIO
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### ARTÍCULO 140.
 
@@ -1360,9 +1356,11 @@ FALTAS. Las faltas administrativas cometidas por los servidores públicos del Si
 
 Por lo que, los Consejos Técnicos Interdisciplinarios, están impedidos para resolver sobre los actos u omisiones que pudieran implicar responsabilidad administrativa.
 
-T Í T U L O O C T A V O S I S T E M A P O S P E N I T E N C I A R I O
+### TÍTULO OCTAVO · SISTEMA POSPENITENCIARIO
 
-D E L A S R E D E S D E A P O Y O S O C I A L Y D E L I N S T I T U T O C A P Í T U L O Ú N I C O
+DE LAS REDES DE APOYO SOCIAL Y DEL INSTITUTO
+
+#### CAPÍTULO ÚNICO
 
 ###### ARTÍCULO 146.
 

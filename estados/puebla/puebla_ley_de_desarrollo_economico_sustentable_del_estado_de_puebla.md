@@ -1314,7 +1314,7 @@ Las Personas Servidoras Públicas que incurran en los supuestos referidos en el 
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE DESARROLLO ECONÓMICO SUSTENTABLE DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el martes 27 de febrero de 2024, Número 18, Edición Vespertina, Tomo DLXXXVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE DESARROLLO ECONÓMICO SUSTENTABLE DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el martes 27 de febrero de 2024, Número 18, Edición Vespertina, Tomo DLXXXVI).**
 
 PRIMERO. La presente Ley entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

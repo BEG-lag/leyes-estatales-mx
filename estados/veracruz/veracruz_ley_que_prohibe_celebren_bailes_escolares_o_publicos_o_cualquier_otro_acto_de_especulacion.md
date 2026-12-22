@@ -18,7 +18,7 @@ LEY QUE PROHIBE CELEBREN BAILES ESCOLARES O PUBLICOS O CUALQUIER OTRO ACTO DE ES
 
 ULTIMA REFORMA PUBLICADA EN LA GACETA OFICIAL: 13 DE MARZO DE 1941
 
-Ley publicada en la Gaceta Oficial del Gobierno del Estado de Veracruz-Llave, el 26 de octubre de
+Ley publicada en la Gaceta Oficial del Gobierno del Estado de Veracruz-Llave, el 26 de octubre de 1935.
 
 GUILLERMO REBOLLEDO, Gobernador Interino del Estado Libre y Soberano de Veracruz-Llave, a sus habitantes, sabed:
 

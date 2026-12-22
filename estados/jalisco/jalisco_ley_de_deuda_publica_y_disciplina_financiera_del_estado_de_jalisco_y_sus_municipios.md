@@ -4,7 +4,7 @@ slug: jalisco_ley_de_deuda_publica_y_disciplina_financiera_del_estado_de_jalisco
 kind: ley
 jurisdiction: Jalisco
 last_reform: '2021-07-06'
-articles: 60
+articles: 61
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20de%20Deuda%20P%C3%BAblica%20y%20Disciplina%20Financiera%20del%20Estado%20de%20Jalisco%20y%20sus%20Municipios-290525.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
@@ -166,7 +166,9 @@ VII. Las demás que conforme a la naturaleza y objeto de las mismas contengan di
 
 Corresponderá a la Secretaría la interpretación de esta Ley para efectos administrativos.
 
-Artículo. 10. Tanto en los instrumentos que formalicen la contratación de financiamiento, como en los documentos o títulos correspondientes a su disposición, e inclusive en el acta de emisión, como en los títulos y certificados, tratándose de operaciones bursátiles, deberán citarse los decretos de autorización o el fundamento legal para su celebración y, en su caso, los acuerdos del ayuntamiento, mediante los cuales se autorizan los mismos, así como la prohibición expresa de su venta, cesión o transmisión a extranjeros, sean estos gobiernos, entidades gubernamentales, sociedades, particulares u organismos internacionales; los documentos no tendrán validez sino se consignan dichos datos ni se reconocerán las cesiones que contravengan las prohibiciones anteriores.
+###### Artículo 10.
+
+Tanto en los instrumentos que formalicen la contratación de financiamiento, como en los documentos o títulos correspondientes a su disposición, e inclusive en el acta de emisión, como en los títulos y certificados, tratándose de operaciones bursátiles, deberán citarse los decretos de autorización o el fundamento legal para su celebración y, en su caso, los acuerdos del ayuntamiento, mediante los cuales se autorizan los mismos, así como la prohibición expresa de su venta, cesión o transmisión a extranjeros, sean estos gobiernos, entidades gubernamentales, sociedades, particulares u organismos internacionales; los documentos no tendrán validez sino se consignan dichos datos ni se reconocerán las cesiones que contravengan las prohibiciones anteriores.
 
 ### TÍTULO SEGUNDO · AUTORIDADES EN MATERIA DE FINANCIAMIENTO PÚBLICO
 
@@ -504,8 +506,6 @@ En el supuesto que no existieran operaciones de crédito susceptibles de compara
 
 La contratación de financiamiento en el mercado bursátil será directamente coordinada por el titular de la Secretaría, el Tesorero o Encargado de la Hacienda Municipal o su equivalente en cada ente público a efecto de confirmar que en el proceso de emisión respectivo se obtuvieron las mejores condiciones de mercado de conformidad con la presente Ley y la Ley de Disciplina, lo anterior sin perjuicio de la asistencia, acompañamiento y asesoría por parte del agente o intermediario colocador colocador (sic) correspondiente.
 
-.
-
 ###### Artículo 37.
 
 Las inconformidades por parte de alguna institución financiera o particular participante o invitado en los procesos competitivos para la contratación de financiamiento se resolverán en el ámbito administrativo mediante la presentación por escrito de la misma, en un término de tres días hábiles contados a partir de que se tuviera conocimiento del acto cuya irregularidad se reclame y ante el servidor público facultado para la coordinación general del proceso.
@@ -828,7 +828,7 @@ ROBERTO LÓPEZ LARA
 
 (RÚBRICA)
 
-TRANSITORIOS DEL DECRETO 28413/LXII/21
+**TRANSITORIOS DEL DECRETO 28413/LXII/21**
 
 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

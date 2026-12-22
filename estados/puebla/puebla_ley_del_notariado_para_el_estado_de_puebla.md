@@ -164,6 +164,8 @@ Se deroga.
 
 El Decreto, fundado y motivado, deberá prever un examen de oposición hasta por tres Notarías, tomando en cuenta la población económicamente activa, así como las necesidades Notariales de ésta, mediando el tiempo conveniente entre cada convocatoria.
 
+*Párrafo reformado el 16/feb/2024.*
+
 *Fracción reformada el 16/feb/2024.*
 
 *Fracción reformada el 16/feb/2024.*
@@ -714,6 +716,8 @@ I. El desarrollo del Servicio Profesional Notarial consiste en; guardar, cumplir
 
 II. La difusión de los instrumentos informativos y formativos para el ejercicio imparcial del derecho preventivo y la dictaminación objetiva, en el desarrollo del Estado Constitucional de Derecho.
 
+*Párrafo reformado el 16/feb/2024.*
+
 *Artículo reformado el 16/feb/2024.*
 
 *Fracción reformada el 16/feb/2024.*
@@ -749,6 +753,8 @@ III. Estar en pleno ejercicio de sus derechos y gozar de facultades físicas y m
 IV. Gozar de buena reputación personal y honorabilidad profesional;
 
 *Artículo reformado el 14/oct/2022.*
+
+*Párrafo reformado el 16/feb/2024.*
 
 *Artículo reformado el 14/oct/2022.*
 
@@ -1133,6 +1139,8 @@ d) Titular de la Notaría.
 La persona Titular del Poder Ejecutivo expedirá las patentes a que se refiere el artículo anterior, y tomará la protesta del fiel desempeño de las funciones que desempeñen los Notarios mencionados en los incisos c) y d) del artículo 67 a quien o quienes hayan resultado triunfadores en el examen, en un plazo que no excederá de treinta días hábiles, contados a partir de la fecha de celebración del mismo.
 
 *Artículo reformado el 14/oct/2022.*
+
+*Párrafo reformado el 16/feb/2024.*
 
 *Inciso derogado el 16/feb/2024.*
 
@@ -2896,6 +2904,8 @@ Se sancionará a la persona titular de la Notaría con multa de treinta y siete 
 
 I. Por reincidir, en la comisión de alguna de las faltas a que se refiere el artículo anterior;
 
+*Párrafo reformado el 16/feb/2024.*
+
 *Artículo reformado el 16/feb/2024.*
 
 Acápite reformado el 5/ago/2024.
@@ -3784,6 +3794,8 @@ II. Redactar bajo su estricta y personal responsabilidad, los acuerdos, actas y 
 
 III. Autorizará con su firma y en uso del sello del Consejo de Notarios, previo acuerdo de este último, los informes que deban rendirse en cuanto a la opinión relacionada con los procedimientos de queja;
 
+*Párrafo reformado el 16/feb/2024.*
+
 *Fracción reformada el 16/feb/2024.*
 
 *Fracción reformada el 16/feb/2024.*
@@ -3846,6 +3858,8 @@ Las sesiones del Consejo de Notarios serán convocadas por la persona titular de
 
 Las citaciones se harán con, por lo menos, tres días de anticipación, por medio de circular y correo electrónico, y las decisiones serán
 
+*Párrafo reformado el 16/feb/2024.*
+
 *Artículo reformado el 16/feb/2024.*
 
 *Fracción reformada el 16/feb/2024.*
@@ -3858,7 +3872,7 @@ Para el supuesto al que hace referencia el párrafo tercero del inciso c) fracci
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DEL NOTARIADO PARA EL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el viernes 5 de marzo de 2021, Número 5, Cuarta sección, Tomo DLI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DEL NOTARIADO PARA EL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el viernes 5 de marzo de 2021, Número 5, Cuarta sección, Tomo DLI).**
 
 PRIMERO. La presente Ley entrará en vigor al día siguiente su publicación en el Periódico Oficial del Estado de Puebla.
 
@@ -3898,7 +3912,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma diversas disposiciones de la Ley del Notariado para el Estado de Puebla; y del Código Penal del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el viernes 1 de julio de 2022, Número 1, Segunda Edición Vespertina, Tomo DLXVII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma diversas disposiciones de la Ley del Notariado para el Estado de Puebla; y del Código Penal del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el viernes 1 de julio de 2022, Número 1, Segunda Edición Vespertina, Tomo DLXVII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3908,7 +3922,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por virtud del cual se reforman, adicionan y derogan diversas disposiciones de la Ley del Notariado para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 14 de octubre de 2022, Número 10, Segunda Sección, Tomo DLXX).
+**(Del DECRETO del Honorable Congreso del Estado, por virtud del cual se reforman, adicionan y derogan diversas disposiciones de la Ley del Notariado para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 14 de octubre de 2022, Número 10, Segunda Sección, Tomo DLXX).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3936,7 +3950,7 @@ Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el tercer párrafo del artículo 58 BIS, la fracción XIII del artículo 64, el artículo 68, el primer párrafo de la fracción I del artículo 72 y la fracción III del artículo 132 BIS, y deroga el segundo párrafo de la fracción XI del artículo 64, todos de la Ley del Notariado para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 11 de abril de 2024, Número 9, Tercera Sección, Tomo DLXXXVIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el tercer párrafo del artículo 58 BIS, la fracción XIII del artículo 64, el artículo 68, el primer párrafo de la fracción I del artículo 72 y la fracción III del artículo 132 BIS, y deroga el segundo párrafo de la fracción XI del artículo 64, todos de la Ley del Notariado para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 11 de abril de 2024, Número 9, Tercera Sección, Tomo DLXXXVIII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3948,7 +3962,7 @@ Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el acápite y la fracción VI del artículo 55, el inciso d) del 56, el inciso c) de la fracción 11 del 61, el inciso c) de la fracción II del 64, el acápite y la fracción III del 242 y el acápite del 293, y adiciona un párrafo tercero al artículo 299 de la Ley del Notariado para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 5 de agosto de 2024, Número 3, Quinta Sección, Tomo DXCII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el acápite y la fracción VI del artículo 55, el inciso d) del 56, el inciso c) de la fracción 11 del 61, el inciso c) de la fracción II del 64, el acápite y la fracción III del 242 y el acápite del 293, y adiciona un párrafo tercero al artículo 299 de la Ley del Notariado para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 5 de agosto de 2024, Número 3, Quinta Sección, Tomo DXCII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

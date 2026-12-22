@@ -4,7 +4,7 @@ slug: nuevo_leon_ley_del_instituto_estatal_de_cultura_fisica_y_deporte
 kind: ley
 jurisdiction: Nuevo León
 last_reform: '2025-11-07'
-articles: 29
+articles: 31
 source: https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY%20DEL%20INSTITUTO%20ESTATAL%20DE%20CULTURA%20FISICA%20Y%20DEPORTE.doc
 publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
@@ -541,9 +541,9 @@ XIII. Promover métodos y acciones que permitan al organismo realizar las activi
 
 *ADICIONADO, P.O. 10 DE ENERO DE 2018*
 
-###### Artículo 18 Bis.
+###### Artículo 18 Bis II.
 
-II.- Son atribuciones para el Director de Calidad en el Deporte, las siguientes:
+Son atribuciones para el Director de Calidad en el Deporte, las siguientes:
 
 I. Diseñar estrategias para la consolidación de alto rendimiento de los atletas del Estado;
 
@@ -557,7 +557,9 @@ V. Generar estrategias para el desarrollo del proceso de selección de los atlet
 
 *ADICIONADO, P.O. 10 DE ENERO DE 2018*
 
-Artículo 18 Bis III.- Son atribuciones para el Director de Educación y Formación Deportiva:
+###### Artículo 18 Bis III.
+
+Son atribuciones para el Director de Educación y Formación Deportiva:
 
 I. Diseñar estrategias para promover la cultura física en el Estado;
 
@@ -573,7 +575,9 @@ VI. Establecer estrategias para el establecimiento del sistema estatal de capaci
 
 *ADICIONADO, P.O. 10 DE ENERO DE 2018*
 
-Artículo 18 Bis IV.- Son atribuciones para el Director del Deporte Adaptado:
+###### Artículo 18 Bis IV.
+
+Son atribuciones para el Director del Deporte Adaptado:
 
 I. Coordinar las áreas de fomento de deporte adaptado y talentos paralímpicos;
 

@@ -1438,6 +1438,6 @@ Artículo Segundo.- Se derogan todas las disposiciones de igual o menor jerarqu�
 
 El Ejecutivo del Estado dispondrá se publique, circule y se dé el debido cumplimiento al presente Decreto.
 
-Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas, a los 18 días del mes de agosto del año dos mil veintiséis.D. P.C. ALEJANDRA GÓMEZ MENDOZA.- D. S.C. JUAN MARCOS TRINIDAD PALOMARES.- Rúbrica.-
+Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas, a los 18 días del mes de agosto del año dos mil veintiséis.D. P.C. ALEJANDRA GÓMEZ MENDOZA.- D. S.C. JUAN MARCOS TRINIDAD PALOMARES.- Rúbrica.-
 
 De conformidad con la fracción I del artículo 59 de la Constitución Política Local y para su observancia, promulgo el presente Decreto en la Residencia del Poder Ejecutivo del Estado, en la Ciudad de Tuxtla Gutiérrez, Chiapas; a los diecinueve días del mes de agosto del año dos mil veintiséis.- Óscar Eduardo Ramírez Aguilar, Gobernador del Estado de Chiapas.- Dulce María Rodríguez Ovando, Secretaria General de Gobierno y Mediación.- Rúbricas.

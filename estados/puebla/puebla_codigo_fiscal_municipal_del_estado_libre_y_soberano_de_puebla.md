@@ -1368,7 +1368,7 @@ Las autoridades fiscales mandarán reponer el procedimiento administrativo, cuan
 
 ## TRANSITORIOS
 
-(Del decreto que expide el Código Fiscal Municipal del Estado Libre y Soberano de Puebla, publicado en el Periódico Oficial el 5 de diciembre de 2001, Tomo CCCXX, número 2, Tercera Sección) Primero. El presente Código deberá publicarse en el Periódico Oficial del Estado y entrará en vigor a partir del primero de enero del año dos mil dos.
+**(Del decreto que expide el Código Fiscal Municipal del Estado Libre y Soberano de Puebla, publicado en el Periódico Oficial el 5 de diciembre de 2001, Tomo CCCXX, número 2, Tercera Sección) Primero. El presente Código deberá publicarse en el Periódico Oficial del Estado y entrará en vigor a partir del primero de enero del año dos mil dos.**
 
 Segundo. Se derogan todas las disposiciones que se opongan al presente Código.
 
@@ -1378,9 +1378,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del decreto por virtud del cual reforma diversas disposiciones del
-
-publicado en el Periódico Oficial el 29 de diciembre de 2006, Tomo CCCLXXX, número 11, Quincuagésima quinta Sección) Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del decreto por virtud del cual reforma diversas disposiciones del Código Fiscal Municipal del Estado Libre y Soberano de Puebla, publicado en el Periódico Oficial el 29 de diciembre de 2006, Tomo CCCLXXX, número 11, Quincuagésima quinta Sección) Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 Segundo. Se derogan las disposiciones que se opongan a lo dispuesto por el presente Decreto.
 

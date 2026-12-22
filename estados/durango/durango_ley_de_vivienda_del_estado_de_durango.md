@@ -4,7 +4,7 @@ slug: durango_ley_de_vivienda_del_estado_de_durango
 kind: ley
 jurisdiction: Durango
 last_reform: '2018-11-01'
-articles: 56
+articles: 75
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20VIVlENDA.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
@@ -14,6 +14,44 @@ congress_last_reform: '2018-11-01'
 ---
 
 # Ley de Vivienda del Estado de Durango
+
+#### CAPÍTULO PRIMERO · DE LAS DISPOSICIONES GENERALES
+
+###### ARTÍCULO 1.
+
+Objeto de la Ley y Declaratoria de Orden Público e Interés Social
+
+La presente Ley es reglamentaria del artículo 25° de la Constitución Política del Estado Libre y Soberano de Durango en materia de Vivienda. Sus disposiciones son de orden público e interés social y tienen por objeto lo siguiente:
+
+I. Sentar las bases para la planeación, construcción y ejecución de políticas públicas estatales de vivienda, así como la estructuración de programas y acciones habitacionales dentro de las respectivas competencias de los gobiernos estatales, y municipales, para el desarrollo integral y sustentable del Estado en materia de vivienda;
+
+II. Definir los lineamientos generales de la política de vivienda, así como de sus programas, instrumentos y apoyos para la producción de vivienda en la entidad, que garanticen que toda familia pueda contar con una vivienda digna y decorosa;
+
+III. Fomentar la participación de los sectores público, privado y social para la producción, mejora, financiamiento de la vivienda digna, adecuada y decorosa para todos los duranguenses;
+
+IV. Establecer los criterios de protección y apoyo para la población en situación de pobreza, riesgo o vulnerabilidad, así como al apoyo a la producción social de vivienda en el Estado, y
+
+V. Integrar el Sistema Estatal de Información e Indicadores de Vivienda.
+
+*ARTICULO REFORMADO POR DEC. 388 P.O. 76 DE 20 DE SEPTIEMBRE DE 2015*
+
+###### ARTÍCULO 2.
+
+Legislación Supletoria
+
+Son de aplicación supletoria a lo dispuesto en este ordenamiento, la Ley de Vivienda de carácter Federal, la Ley General de Asentamientos Humanos, la Ley General del Equilibrio Ecológico y la Protección del Ambiente y la Ley General de Desarrollo Social; así como la Ley de Planeación, la Ley General de Desarrollo Urbano, Ley de Desarrollo Social y la Ley de Gestión Ambiental Sustentable, todas del Estado de Durango.
+
+###### ARTÍCULO 3.
+
+Principios Generales
+
+La vivienda es un factor prioritario para el desarrollo económico y un elemento básico para el bienestar de los habitantes del Estado de Durango, esta ley reconoce el derecho universal a una vivienda adecuada, digna y decorosa.
+
+Las disposiciones de la presente Ley y sus reglamentos, deberán aplicarse bajo los principios de equidad, inclusión social, no discriminación y con perspectiva de género, de manera que toda persona sin importar su origen étnico, edad, discapacidad, condición social, estado de salud, religión, opiniones, preferencia sexual, o estado civil, o cualquier otra pueda disfrutar del derecho a una vivienda digna y decorosa, entendiéndose por ésta: el lugar seguro, salubre y habitable; que cumpla con las disposiciones jurídicas y normativas aplicables en materia de asentamientos humanos y construcción; contemple criterios para la prevención de desastres y la protección física de sus ocupantes ante los elementos naturales potencialmente agresivos; que permita el disfrute de la intimidad y la integración económica, cultural, social y urbana; y sobre la cual sus ocupantes tengan la seguridad jurídica de su propiedad o legítima posesión.
+
+Las políticas y programas, así como los instrumentos y apoyos a la vivienda a que se refiere este ordenamiento, se regirán bajo los principios de respeto a la legalidad y protección jurídica a la legítima tenencia, y se orientarán a desincentivar el fraccionamiento ilegal, y el despojo de bienes inmuebles, propiciando además la erradicación del crecimiento irregular de las ciudades.
+
+*ARTICULO REFORMADO POR DEC. 388 P.O. 76 DE 20 DE SEPTIEMBRE DE 2015*
 
 ###### ARTÍCULO 3 BIS.
 
@@ -65,9 +103,11 @@ XX.-Vivienda en alto riesgo: Inmueble que derivado de sus condiciones de ubicaci
 
 *ARTICULO REFORMADO POR DEC. 388 P.O. 76 DE 20 DE SEPTIEMBRE DE 2015*
 
+###### ARTÍCULO 4.
+
 Principios Generales
 
-ARTÍCULO La Política de Vivienda en el Estado se orientará por los siguientes principios, líneas generales y acciones:
+La Política de Vivienda en el Estado se orientará por los siguientes principios, líneas generales y acciones:
 
 *PÁRRAFO REFORMADO POR DEC. 388 P.O. 76 DE 20 DE SEPTIEMBRE DE 2015*
 
@@ -97,19 +137,25 @@ XI. Promover y estimular la producción y distribución de materiales y elemento
 
 XII. La difusión y la información de los programas públicos de vivienda, con objeto de un mejor conocimiento por los beneficiarios.
 
+###### ARTÍCULO 5.
+
 Políticas Generales
 
-ARTÍCULO Las políticas y los programas públicos de vivienda, así como los instrumentos y apoyos a la vivienda a que se refiere la presente Ley deberán considerar los distintos tipos y modalidades de producción habitacional, entre otras: la promovida empresarialmente y la autoproducida o autoconstruida, en propiedad, arrendamiento o en otras formas legítimas de tenencia; así como para las diversas necesidades habitacionales: adquisición o habilitación de suelo; lotes con servicios básicos; mejoramiento de vivienda; sustitución de vivienda; vivienda nueva; y, apoyo, capacitación, asistencia integral e investigación de vivienda y suelo, propiciando que la oferta de vivienda digna refleje los costos de suelo, de infraestructura, servicios, edificación, financiamiento y titulación más bajos de los mercados respectivos, para lo cual se incorporarán medidas de información, competencia, transparencia y las demás que sean convenientes para lograr este propósito.
+Las políticas y los programas públicos de vivienda, así como los instrumentos y apoyos a la vivienda a que se refiere la presente Ley deberán considerar los distintos tipos y modalidades de producción habitacional, entre otras: la promovida empresarialmente y la autoproducida o autoconstruida, en propiedad, arrendamiento o en otras formas legítimas de tenencia; así como para las diversas necesidades habitacionales: adquisición o habilitación de suelo; lotes con servicios básicos; mejoramiento de vivienda; sustitución de vivienda; vivienda nueva; y, apoyo, capacitación, asistencia integral e investigación de vivienda y suelo, propiciando que la oferta de vivienda digna refleje los costos de suelo, de infraestructura, servicios, edificación, financiamiento y titulación más bajos de los mercados respectivos, para lo cual se incorporarán medidas de información, competencia, transparencia y las demás que sean convenientes para lograr este propósito.
 
 #### CAPÍTULO SEGUNDO · DE LAS AUTORIDADES Y SUS ÓRGANOS AUXILIARES
 
+###### ARTÍCULO 6.
+
 Atribuciones y Competencias
 
-ARTÍCULO El Titular del Poder Ejecutivo del Estado y los municipios ejercerán sus atribuciones de manera concurrente y responsable, de conformidad con lo previsto en la presente Ley y sus respectivos reglamentos; asimismo, coordinarán las acciones relacionadas con la planeación del desarrollo urbano y habitacional, así como para la ejecución de acciones e inversiones en la materia, para simplificar trámites y optimizar recursos en los programas de vivienda y para la promoción de desarrollos urbanos integrales sustentables, fraccionamientos populares y de interés social.
+El Titular del Poder Ejecutivo del Estado y los municipios ejercerán sus atribuciones de manera concurrente y responsable, de conformidad con lo previsto en la presente Ley y sus respectivos reglamentos; asimismo, coordinarán las acciones relacionadas con la planeación del desarrollo urbano y habitacional, así como para la ejecución de acciones e inversiones en la materia, para simplificar trámites y optimizar recursos en los programas de vivienda y para la promoción de desarrollos urbanos integrales sustentables, fraccionamientos populares y de interés social.
+
+###### ARTÍCULO 7.
 
 Atribuciones del Gobierno del Estado
 
-ARTÍCULO Corresponde al Titular del Poder Ejecutivo del Estado el ejercicio de las siguientes atribuciones:
+Corresponde al Titular del Poder Ejecutivo del Estado el ejercicio de las siguientes atribuciones:
 
 I. Formular, aprobar y conducir la política estatal de vivienda, de conformidad con lo dispuesto por la presente Ley y demás ordenamientos aplicables;
 
@@ -131,9 +177,11 @@ VIII. Establecer la bases para operar el Sistema de Información, así como para
 
 IX. Las demás que dispongan las leyes u otros ordenamientos legales aplicables.
 
+###### ARTÍCULO 8.
+
 Atribuciones de los Municipios
 
-ARTÍCULO Corresponde a los municipios, en el ámbito de sus respectivas jurisdicciones, y atendiendo a su dimensión y complejidad, las siguientes atribuciones:
+Corresponde a los municipios, en el ámbito de sus respectivas jurisdicciones, y atendiendo a su dimensión y complejidad, las siguientes atribuciones:
 
 I. Fijar la política municipal de vivienda en congruencia con la presente Ley;
 
@@ -173,13 +221,17 @@ Comisión de Suelo y Vivienda
 
 *REFORMADO POR DEC. 388 P.O. 76 DE 20 DE SEPTIEMBRE DE 2015*
 
-ARTÍCULO Se crea un Organismo Público Descentralizado, con personalidad jurídica y patrimonio propio, que se denominará Comisión Estatal de Suelo y Vivienda de Durango, sectorizado bajo la coordinación de la Secretaría de Desarrollo Social.
+###### ARTÍCULO 9.
+
+Se crea un Organismo Público Descentralizado, con personalidad jurídica y patrimonio propio, que se denominará Comisión Estatal de Suelo y Vivienda de Durango, sectorizado bajo la coordinación de la Secretaría de Desarrollo Social.
 
 Domicilio
 
 *REFORMADO POR DEC. 388 P.O. 76 DE 20 DE SEPTIEMBRE DE 2015*
 
-ARTÍCULO El domicilio legal de la Comisión Estatal, será la ciudad de Victoria de Durango, Durango, contando con la facultad, previa autorización de la Junta de Gobierno, para instalar unidades administrativas en otras localidades del Estado, cuando así sea necesario, atendiéndose además a la disponibilidad de carácter presupuestal con la que se cuente.
+###### ARTÍCULO 10.
+
+El domicilio legal de la Comisión Estatal, será la ciudad de Victoria de Durango, Durango, contando con la facultad, previa autorización de la Junta de Gobierno, para instalar unidades administrativas en otras localidades del Estado, cuando así sea necesario, atendiéndose además a la disponibilidad de carácter presupuestal con la que se cuente.
 
 *REFORMADO POR DEC. 554 P.O.47 DE 12 DE JUNIO DE 2016*
 
@@ -187,7 +239,9 @@ Objeto de la Comisión
 
 *REFORMADO POR DEC. 388 P.O. 76 DE 20 DE SEPTIEMBRE DE 2015*
 
-ARTÍCULO La Comisión Estatal, tiene por objeto:
+###### ARTÍCULO 11.
+
+La Comisión Estatal, tiene por objeto:
 
 *REFORMADO POR DEC. 554 P.O.47 DE 12 DE JUNIO DE 2016*
 
@@ -239,9 +293,11 @@ XXIII. Fomentar y apoyar programas y proyectos para la constitución y operació
 
 XXIV. Vigilar en el ámbito de su competencia, el cumplimiento de la presente Ley y de los programas de vivienda.
 
+###### ARTÍCULO 12.
+
 Patrimonio de la Comisión Estatal
 
-ARTÍCULO El patrimonio de la Comisión Estatal estará integrado por:
+El patrimonio de la Comisión Estatal estará integrado por:
 
 *REFORMADO POR DEC. 554 P.O.47 DE 12 DE JUNIO DE 2016*
 
@@ -253,15 +309,19 @@ III. Los incrementos que obtenga de la inversión de sus recursos, y
 
 IV. Los bienes y derechos que obtenga por cualquier título.
 
+###### ARTÍCULO 13.
+
 Autonomía de Gestión
 
-ARTÍCULO La Comisión Estatal gozará de autonomía de gestión para el cabal cumplimiento de su objeto y de los objetivos y metas señalados en sus programas. Al efecto contará con una administración ágil y eficiente y se sujetarán a los sistemas de control establecidos en la Ley de Entidades Paraestatales del Estado de Durango.
+La Comisión Estatal gozará de autonomía de gestión para el cabal cumplimiento de su objeto y de los objetivos y metas señalados en sus programas. Al efecto contará con una administración ágil y eficiente y se sujetarán a los sistemas de control establecidos en la Ley de Entidades Paraestatales del Estado de Durango.
 
 *REFORMADO POR DEC. 554 P.O.47 DE 12 DE JUNIO DE 2016*
 
+###### ARTÍCULO 14.
+
 Integración del Órgano de Gobierno de la Comisión Estatal
 
-ARTÍCULO Para su operación, administración y funcionamiento, la Comisión Estatal contará con una Junta Gobierno y un Director General, así como con las unidades administrativas necesarias para cumplir con su objeto.
+Para su operación, administración y funcionamiento, la Comisión Estatal contará con una Junta Gobierno y un Director General, así como con las unidades administrativas necesarias para cumplir con su objeto.
 
 *REFORMADO POR DEC. 554 P.O.47 DE 12 DE JUNIO DE 2016*
 
@@ -269,7 +329,9 @@ Conformación de la Junta de Gobierno
 
 *REFORMADO POR DEC. 388 P.O. 76 DE 20 DE SEPTIEMBRE DE 2015*
 
-ARTÍCULO La autoridad suprema de la Comisión Estatal es su Junta de Gobierno que se integra con:
+###### ARTÍCULO 15.
+
+La autoridad suprema de la Comisión Estatal es su Junta de Gobierno que se integra con:
 
 *REFORMADO POR DEC. 554 P.O.47 DE 12 DE JUNIO DE 2016*
 
@@ -297,9 +359,11 @@ Así mismo el Director General de la Comisión Estatal fungirá como Secretario 
 
 *REFORMADO POR DEC. 554 P.O.47 DE 12 DE JUNIO DE 2016*
 
+###### ARTÍCULO 16.
+
 Sesiones del Órgano de Gobierno de la Comisión Estatal
 
-ARTÍCULO La Junta de Gobierno sesionara ordinariamente como mínimo cuatro veces por año y extraordinariamente cuantas veces sea necesario a criterio de su Presidente.
+La Junta de Gobierno sesionara ordinariamente como mínimo cuatro veces por año y extraordinariamente cuantas veces sea necesario a criterio de su Presidente.
 
 La Junta de Gobierno sesionará válidamente con la asistencia de la mitad más uno de sus miembros. Sus decisiones se tomarán por mayoría de votos de los miembros presentes; quien la presida tendrá voto de calidad en caso de empate.
 
@@ -307,9 +371,11 @@ Tendrán derecho a voz y voto el Presidente y los Vocales, propietarios o suplen
 
 A las sesiones ordinarias y extraordinarias de la Junta podrán asistir, a invitación de su Presidente, los titulares de otras dependencias, entidades y órganos administrativos de la administración Pública Estatal; así como representantes de las dependencias y entidades de la Administración Pública Federal y de los gobiernos de los municipios del Estado. También podrán asistir, bajo la misma invitación, las personas físicas o representantes de personas morales cuya presencia se considere indispensable para la adopción de acuerdos por parte de la Junta de Gobierno.
 
+###### ARTÍCULO 17.
+
 Atribuciones del Órgano de Gobierno de la Comisión Estatal
 
-ARTÍCULO La Junta de Gobierno tendrá las atribuciones indelegables siguientes:
+La Junta de Gobierno tendrá las atribuciones indelegables siguientes:
 
 I. Aprobar el Reglamento Interior de la Comisión Estatal;
 
@@ -345,9 +411,11 @@ X. Conocer y resolver aquellos asuntos que por su importancia, trascendencia o c
 
 XI. Las demás que determine la presente Ley, el Reglamento Interior de la Comisión Estatal, y demás disposiciones legales aplicables.
 
+###### ARTÍCULO 18.
+
 Director General de la Comisión Estatal
 
-ARTÍCULO El Director General de la Comisión Estatal tendrá la representación legal del mismo y contará con las siguientes facultades:
+El Director General de la Comisión Estatal tendrá la representación legal del mismo y contará con las siguientes facultades:
 
 *REFORMADO POR DEC. 554 P.O.47 DE 12 DE JUNIO DE 2016*
 
@@ -391,9 +459,11 @@ Las funciones de control, evaluación y vigilancia de la gestión pública de la
 
 *REFORMADO POR DEC. 388 P.O. 76 DE 20 DE SEPTIEMBRE DE 2015*
 
+###### ARTÍCULO 19.
+
 Régimen Laboral de los Servidores Públicos
 
-ARTÍCULO Los trabajadores de la Comisión Estatal se regirán conforme a lo dispuesto en el Apartado A del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos.
+Los trabajadores de la Comisión Estatal se regirán conforme a lo dispuesto en el Apartado A del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos.
 
 *REFORMADO POR DEC. 554 P.O.47 DE 12 DE JUNIO DE 2016*
 
@@ -709,8 +779,6 @@ La Comisión Estatal promoverá ante los organismos financieros de vivienda que 
 
 *REFORMADO POR DEC. 554 P.O.47 DE 12 DE JUNIO DE 2016*
 
-.
-
 ###### ARTÍCULO 47.
 
 Normas para la regularización territorial
@@ -1007,8 +1075,6 @@ DIP. RODOLFO BENITO GUERRERO GARCÍA.-PRESIDENTE, DIP. JOSÉ ANTONIO OCHOA RODR�
 
 DECRETO No. 98, LXV LEGISLATURA, PERIÓDICO OFICIAL No. 41 DE FECHA 22 DE MAYO DE 2011.
 
-\--------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 114, LXV LEGISLATURA, PERIÓDICO OFICIAL No. 50, DE FECHA 23 DE JUNIO DE 2011.
 
 ARTÍCULO ÚNICO: Se reforman los artículos cuarto y quinto transitorios y se adiciona un artículo noveno transitorio del Decreto No. 98, de fecha 11 de mayo de 2011, que contiene Ley de Vivienda del Estado de Durango.
@@ -1025,15 +1091,13 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MIGUEL ÁNGEL OLVERA ESCALERA.-PRESIDENTE, DIP. ALEONSO PALACIO JAQUEZ.-SECRETARIO, DIP. FELIPE DE JESÚS GARZA GONZÁLEZ.- SECRETARIO. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 286, LXV LEGISLATURA, PERIÓDICO OFICIAL No. 5 DE FECHA 15 DE JULIO DE 2012.
 
 ARTÍCULO PRIMERO.- Se reforma el artículo 47 de la Ley de Vivienda del Estado de Durango.
 
 ARTÍCULO SEGUNDO.- Se adiciona un artículo 47 bis a la Ley de Vivienda del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
 
@@ -1044,8 +1108,6 @@ El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará y di
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (15) quince días del mes de junio del año (2012) dos mil doce.
 
 DIP. EMILIANO HERNÁNDEZ CAMARGO.-PRESIDENTE, DIP. JOSÉ ANTONIO OCHOA RODRÍGUEZ.-SECRETARIO, DIP. MARCIAL SAÚL GARCÍA ABRAHAM.- SECRETARIO. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 388, LXVI LEGISLATURA, PERIÓDICO OFICIAL 76 DE FECHA 20 DE SEPTIEMBRE DE 2015.
 
@@ -1063,13 +1125,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. luis iván gurrola vega, PRESIDENTE; DIP. agustín bernardo bonilla saucedo, SECRETARIO; DIP. arturo kampfner díaz, SECRETARIo. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 554, LXVI LEGISLATURA, PERIÓDICO OFICIAL 47 DE FECHA 12 DE JUNIO DE 2016
 
 ARTÍCULO PRIMERO.- Se reforman los artículos 3 bis en su fracción IV; 7 en su fracción V; 8 en su fracción XII; 10; 11 en su párrafo primero; 12 en su párrafo primero; 13; 14; 15 en su párrafo primero, así como su párrafo cuarto y quinto; 17 en su fracciones I, III, IV, V, VII, XI; 18 en su párrafo primero y su fracciones II, IV, V, VI, VII, VIII, IX; 19; 20; 23 en su fracción III; 27 en su párrafo tercero; 29; 30 en su párrafo primero y segundo; 31; 39; 40 en su párrafo primero; 41 en su párrafo primero; 44; 46 en su párrafo segundo; 48; 49; 51; 52; 55 en su párrafo primero; 56 en su párrafo primero; 57; 61; 62 en su párrafo primero; 63 y 64 en su párrafo segundo, todos de la Ley de Vivienda del Estado de Durango, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -1080,8 +1140,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (24) veinticuatro días del mes de Mayo del año (2016) dos mil dieciséis.
 
 DIP. LUIS FERNANDO SOTO JACQUEZ, PRESIDENTE; DIP. ALICIA GARCÍA VALENZUELA, SECRETARIA; DIP. PABLO CESAR AGUILAR PALACIO, SECRETARIO. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 03, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 87 DE FECHA I DE NOVIEMBRE DE 2018.
 

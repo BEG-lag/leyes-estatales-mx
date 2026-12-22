@@ -4,7 +4,7 @@ slug: chihuahua_ley_general_del_sistema_de_documentacion_e_informacion_publica_d
 kind: ley
 jurisdiction: Chihuahua
 last_reform: '2016-10-03'
-articles: 26
+articles: 28
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/130.docx
 publisher: H. Congreso del Estado de Chihuahua
 captured: '2026-12-19'
@@ -78,7 +78,9 @@ Derogado
 
 #### CAPÍTULO SEGUNDO · DE LA ADMINISTRACIÓN DE DOCUMENTOS
 
-ARTÍCULO del 5o. al 17 Derogados
+###### Artículos 5o. al 17.
+
+Derogados
 
 *[Artículos del 5 al 17 derogados mediante Decreto No. 1207-2013 X P.E. publicado en el P.O.E. No. 51 del 26 de junio de 2013]*
 
@@ -128,7 +130,9 @@ VIII. Participar en la planeación de la creación de bibliotecas escolares dent
 
 ##### SECCIÓN PRIMERA · DEL COMITÉ TÉCNICO DE DOCUMENTACIÓN
 
-ARTÍCULOS del 23 al 29. Derogados
+###### Artículos 23 al 29.
+
+Derogados
 
 *[Artículos del 23 al 29 derogados mediante Decreto No. 1207-2013 X P.E. publicado en el P.O.E. No. 51 del 26 de junio de 2013]*
 
@@ -462,7 +466,7 @@ Decreto publicado en el Periódico Oficial del Estado No. 51 del 26 de junio de 
 
 ARTÍCULO TERCERO.- Se REFORMA el artículo 1º, y se DEROGAN los artículos 3º, en sus fracciones I, II, III; incisos b), c), d), e) y j) de la IV y V; 4º al 20 y del 23 al 31; 32, en su inciso A), las fracciones I, II, IV, V, X y XI, y del inciso B), la fracción III; 34, fracción VI, y 37, fracción IX, todos de la Ley General del Sistema de Documentación e Información Pública del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- La presente Ley entrará en vigor 180 días después de la fecha de su publicación en el Periódico Oficial del Estado.
 
@@ -494,7 +498,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO QUINCUAGÉSIMO SÉPTIMO.- Se reforma el artículo 34, fracción II de la Ley General del Sistema de Documentación e Información Pública del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -566,10 +570,10 @@ CAPÍTULO SEXTO DE LAS INFRACCIONES Y SANCIONES | DEL 42 AL 47
 
 TRANSITORIOS | DEL PRIMERO AL QUINTO
 
-TRANSITORIOS DEL DECRETO No. 413-99 I P.O. | DEL PRIMERO AL SEXTO
+**TRANSITORIOS DEL DECRETO No. 413-99 I P.O. | DEL PRIMERO AL SEXTO**
 
-TRANSITORIOS DEL DECRETO No. 965-07 II P.O. | DEL PRIMERO AL SEXTO
+**TRANSITORIOS DEL DECRETO No. 965-07 II P.O. | DEL PRIMERO AL SEXTO**
 
-TRANSITORIOS DEL DECRETO No. 1207-2013 X P.E. | DEL PRIMERO AL SÉPTIMO
+**TRANSITORIOS DEL DECRETO No. 1207-2013 X P.E. | DEL PRIMERO AL SÉPTIMO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO**

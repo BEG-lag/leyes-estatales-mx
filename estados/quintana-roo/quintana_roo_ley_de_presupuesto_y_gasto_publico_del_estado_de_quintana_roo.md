@@ -100,6 +100,8 @@ En cada una de las dependencias y entidades del Ejecutivo, los titulares serán 
 
 El Ejecutivo del Estado, autorizará por conducto de la Secretaría de Finanzas y Planeación la participación Estatal en las empresas, sociedades o asociaciones civiles o mercantiles, ya sea en su creación, para aumentar su capital o patrimonio o adquisición total o parte de estos.
 
+*Artículo reformado POE 03-11-2016*
+
 ###### Artículo 12.
 
 Solo se podrán constituir o incrementar fideicomisos de los mencionados en la fracción VI del artículo 6° de esta ley con la autorización del Gobernador del Estado, quien propondrá la modificación o disolución de los mismos, cuando así convenga al interés público.
@@ -141,6 +143,8 @@ El Gasto Público Estatal se basará en el Presupuesto que se formulará con apo
 ###### Artículo 18.
 
 La estructura del Presupuesto de Egresos del Gobierno del Estado, tendrá una base programática y se le dará una sustentación que abarque todas las funciones del mismo, conforme a los conceptos y metodologías de la Gestión para Resultados y del Presupuesto basado en Resultados. La Secretaría de Finanzas y Planeación será la que apruebe la estructura programática en que se basará el Presupuesto de Egresos.
+
+*Artículo reformado POE 03-11-2016*
 
 ###### Artículo 19.
 
@@ -271,6 +275,8 @@ La Secretaría de Finanzas y Planeación, queda facultada para formular el proye
 La Secretaría de Finanzas y Planeación deberá incluir en el anteproyecto de su presupuesto, las previsiones de la amortización y pago del servicio de la deuda pública, de las asociaciones público-privadas y de los contratos de obra que se hubieren celebrado con base en autorizaciones de erogaciones plurianuales para proyectos de inversión en infraestructura, en los programas específicos que al efecto formule.
 
 En todo caso, las asignaciones de recursos de los ejercicios fiscales subsecuentes a la aprobación de las partidas a que se refiere el párrafo anterior deberán aprobarse en el Presupuesto de Egresos, toda vez que éstas derivan de compromisos adquiridos y previamente autorizados en los Presupuestos de Egresos de ejercicios fiscales anteriores, o bien, mediante decretos específicos, en términos de la normatividad aplicable.
+
+*Artículo reformado POE 03-11-2016, 02-04-2024*
 
 ###### Artículo 29.
 
@@ -502,6 +508,8 @@ Todas las dependencias del Ejecutivo Estatal en el ejercicio de sus asignaciones
 
 Todos los entes públicos a que se refieren las fracciones de la III a la VI del artículo 6º de esta ley, informarán a la Secretaría de Finanzas y Planeación, antes del 31 de diciembre de cada año, el monto y características de su deuda pública o pasivo circulante del ejercicio en curso.
 
+*Artículo reformado POE 03-11-2016*
+
 ###### Artículo 46.
 
 Solamente podrán hacerse pagos con cargos al presupuesto de egresos del año anterior por los conceptos efectivamente devengados en este ejercicio, siempre que la Secretaría de Finanzas y Planeación tenga conocimiento oportuno y lo autorice.
@@ -531,6 +539,8 @@ Queda facultada la Secretaría de Finanzas y Planeación para dictar las normas 
 ###### Artículo 50.
 
 Salvo lo previsto en las leyes, el Ejecutivo del Estado por conducto de la Secretaría de Finanzas y Planeación, determinará en forma expresa y general cuando procederá aceptar la compatibilidad para el desempeño de dos o más empleos o comisiones con cargo a los presupuestos de los entes públicos que correspondan, sin perjuicio del estricto cumplimiento de las tareas, horarios y jornadas de trabajo. En todo caso los interesados podrán optar por empleo o comisión que les convenga. En los casos que exista incompatibilidad en el desempeño de dos o más empleos o comisiones, la Secretaría de Finanzas y Planeación suspenderá el pago correspondiente y fincará en su caso las responsabilidades que procedan.
+
+*Artículo reformado POE 03-11-2016, 16-07-2021*
 
 ###### Artículo 51.
 
@@ -740,7 +750,7 @@ Diputado Presidente Diputada Secretaria
 
 Manuel J. Tacu Escalante Margarita Torres Pérez
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 125 DE LA XIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUINTANA ROO EL 20 DE JUNIO DE 2012.
 

@@ -4,7 +4,7 @@ slug: hidalgo_no_118_25_marzo_1991_f_de_e_31_mayo_1991
 kind: ley
 jurisdiction: Hidalgo
 last_reform: '2026-11-20'
-articles: 71
+articles: 73
 source: https://www.congreso-hidalgo.gob.mx/biblioteca_legislativa/leyes_cintillo/Ley%20de%20Bienes%20para%20el%20Estado%20de%20Hidalgo.doc
 publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
@@ -16,6 +16,12 @@ numbering_gaps:
 ---
 
 # Ley de Bienes para el Estado de Hidalgo
+
+#### CAPITULO PRIMERO · DISPOSICIONES GENERALES
+
+###### Artículo 1.
+
+La presente Ley es reglamentaria de los artículos 101 a 104 de la Constitución Política del Estado libre y soberano DE HIDALGO y sus disposiciones son de orden público e interés social.
 
 ###### Articulo 2º.
 
@@ -81,7 +87,9 @@ VII.- Los demás bienes muebles o inmuebles que adquiera el Estado, no comprendi
 
 Todas las controversias que se susciten sobre bienes del dominio público o privado del Estado de Hidalgo, sitos dentro de su territorio, se decidirán por los Tribunales del Poder Judicial del mismo Estado, cualquiera que fuere su monto.
 
-¬Artículo 8º.-¬ La OFICIALÍA Mayor o, en su caso, otras Dependencia del Poder Ejecutivo del Estado que conforme a la Ley Orgánica de la Administración Pública del propio Estado tengan a su cargo atribuciones generales de poseer, administrar, conservar y vigilar inmuebles de propiedad del Estado, serán competentes de sus respectivas esferas de atribuciones para:
+###### Artículo 8º.
+
+La OFICIALÍA Mayor o, en su caso, otras Dependencia del Poder Ejecutivo del Estado que conforme a la Ley Orgánica de la Administración Pública del propio Estado tengan a su cargo atribuciones generales de poseer, administrar, conservar y vigilar inmuebles de propiedad del Estado, serán competentes de sus respectivas esferas de atribuciones para:
 
 I.- Otorgar concesiones, asignaciones y permisos para el uso, aprovechamiento o explotación de los bienes inmuebles de dominio público del Estado;
 

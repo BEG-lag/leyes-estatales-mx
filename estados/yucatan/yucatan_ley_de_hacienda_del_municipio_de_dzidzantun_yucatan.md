@@ -4,7 +4,7 @@ slug: yucatan_ley_de_hacienda_del_municipio_de_dzidzantun_yucatan
 kind: ley
 jurisdiction: Yucatán
 last_reform: '2022-12-30'
-articles: 174
+articles: 175
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/f9e4fc_LEY%20HACIENDA%20DZIDZANTUN-%20(%C3%9Altima%20Ref-30-dic-22).doc
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
@@ -1638,7 +1638,7 @@ Todos los predios que se encuentren comprendidos en el inicio del área de la UG
 
 \| Superficie de 2500.01 en adelante | 350
 
-\| CONSTANCIA DE TERMINACIÓN DE OBRA: Se causará un derecho por terminación de obra, equivalente al 25 por ciento del valor de la Licencia de Construcción. Licencia para realizar demolición \$ 3.00 por metro cuadrado. Constancia de régimen de Condominio \$40.00 por predio, departamento o local. Constancia de alineamiento \$ 4.00 por metro lineal de frente o frentes del predio que den a la vía pública. Constancia para Obras de Urbanización \$0.75 por metro cuadrado de vía pública. Sellado de planos \$ 45.00 por el servicio. Revisión de planos para trámites de uso del suelo \$ 40.00 (fijo) Licencias para efectuar excavaciones \$ 9.00 por metro cúbico. Licencia para hacer cortes en banquetas, pavimento (zanjas) y guarniciones \$ 40.00 por metro lineal. Licencia para construir bardas o colocar pisos \$ 3.00 por metro cuadrado. Permiso por construcción de fraccionamientos \$ 30.00 por metro cuadrado. |
+\| CONSTANCIA DE TERMINACIÓN DE OBRA: Se causará un derecho por terminación de obra, equivalente al 25 por ciento del valor de la Licencia de Construcción. Permiso por construcción de fraccionamientos \$ 30.00 por metro cuadrado. |
 
 Licencia para realizar demolición \$ 3.00 por metro cuadrado. | Constancia de régimen de Condominio \$40.00 por predio, departamento o local.
 
@@ -2184,7 +2184,9 @@ En el caso que el Municipio necesitara para cumplimentar la normativa de control
 
 *Artículo adicionado D.O. 30-12-2022*
 
-Artículo 117 Qinquies.- TIPOLOGIAS MORFOLOGICAS – Definiciones y Clasificación
+###### Artículo 117 Qinquies.
+
+TIPOLOGIAS MORFOLOGICAS – Definiciones y Clasificación
 
 I. Estructura soporte de antenas: Todas aquellas estructuras, ya sea que estén fijadas a nivel de piso o sobre una edificación existente, y sirvan como soporte para las antenas destinadas a los servicios de radiocomunicaciones.
 
@@ -2524,7 +2526,7 @@ Las unidades de transparencia podrán exceptuar el pago de reproducción y enví
 
 #### CAPÍTULO XII · Derechos por los Servicios de Agua Potable
 
-###### Artículo 126 Bis.
+###### Articulo 126 Bis.
 
 Por los servicios correspondientes al servicio de estadía en el muelle municipal se causará y pagará la cantidad de:
 
@@ -3010,7 +3012,7 @@ C. VÍCTOR EDMUNDO CABALLERO DURÁN
 
 SECRETARIO GENERAL DE GOBIERNO
 
-D E C R E T O 322
+DECRETO 322
 
 Publicado en el Diario Oficial del Estado el 18 de Diciembre de 2015
 
@@ -3040,7 +3042,7 @@ Roberto Antonio Rodríguez Asaf
 
 Secretario General de Gobierno
 
-D E C R E T O 429
+DECRETO 429
 
 Publicado en el Diario Oficial del Estado el 28 de Diciembre de 2016
 
@@ -3070,7 +3072,7 @@ Roberto Antonio Rodríguez Asaf
 
 Secretario general de Gobierno
 
-D E C R E T O 22
+DECRETO 22
 
 Publicado en el Diario Oficial del Estado el 29 de Diciembre de 2018
 
@@ -3104,7 +3106,7 @@ Publicado el 27 de Diciembre de 2019
 
 ARTÍCULO TERCERO.- Se reforman los artículos 94 y 97 de la Ley de Hacienda para el Municipio de Dzidzantún, Yucatán para quedar como sigue:
 
-**T R A N S I T O R I O S :**
+**TRANSITORIOS :**
 
 ARTÍCULO PRIMERO.- Este Decreto entrará en vigor el día primero de enero del año 2020, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -3142,7 +3144,7 @@ ARTÍCULO TERCERO.- Se reforma el primer párrafo del artículo 3; el cuarto y q
 
 ARTÍCULO CUARTO.- Se reforma la denominación de la Sección Cuarta del CAPÍTULO II para pasar a ser “Impuesto sobre Diversiones y Espectáculos”; se reforman los artículos 73; 87; 91; 112; 118; 139 y 149 de la Ley de Hacienda del Municipio de Valladolid, Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Artículo Único.- Este Decreto entrará en vigor el día primero de enero del año 2021, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -3266,7 +3268,7 @@ ARTÍCULO DÉCIMO SEXTO.- Se reforma la tabla relativa a predios rústicos conte
 
 ARTÍCULO DÉCIMO SÉPTIMO.- Se reforman la denominación de la Sección Segunda, Capitulo Segundo, Título Segundo y el artículo 74, ambos de la Ley de Hacienda del Municipio de Yaxcabá, Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo Primero.- Este decreto entrará en vigor el día siguiente de su publicación, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 

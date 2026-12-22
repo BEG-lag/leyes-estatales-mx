@@ -280,7 +280,7 @@ ARTÍCULO SEXTO.- El Reglamento Interior de la Procuraduría deberá ser expedid
 
 ARTÍCULO SÉPTIMO.- En todo caso, la Procuraduría no podrá iniciar sus funciones sino hasta en tanto la Secretaría de la Contraloría General designe al o los organismos de control y vigilancia correspondientes.
 
-TRANSITORIO DEL DECRETO 76
+**TRANSITORIO DEL DECRETO 76**
 
 ARTÍCULO ÚNICO. - El presente Decreto entrará en vigor al siguiente día de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -290,7 +290,7 @@ LEY 165, B. O. 37, sección II, de fecha 7 de noviembre de 2011.
 
 DECRETO No. 76; B. O. No. 11, sección II, de fecha 08 de agosto de 2016, que reforma la fracción I del artículo 6.
 
-I N D I C E
+INDICE
 
 LEY QUE CREA LA PROCURADURÍA AMBIENTAL DEL ESTADO DE SONORA……….…5
 
@@ -324,4 +324,4 @@ CAPÍTULO VII…………………………………………………………�
 
 DEL RÉGIMEN LABORAL…………………………………………………………………………...11
 
-T R A N S I T O R I O S………………………………………………………………………………11
+TRANSITORIO S………………………………………………………………………………11

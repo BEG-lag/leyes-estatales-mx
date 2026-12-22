@@ -2316,13 +2316,11 @@ DIP GABRIELA VÁZQUEZ CHACÓN, PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ, SECRET
 
 DECRETO 398, LXX LEGISLATURA, PERIODICO OFICIAL No. 46 BIS DE FECHA 07 DE JUNIO DE 2026.
 
-\------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 517, LXX LEGISLATURA, PERIODICO OFICIAL No. 87 BIS DE FECHA 29 DE OCTUBRE DE 2026.
 
 ARTÍCULO ÚNICO: Se adicionan el TÍTULO DÉCIMO PRIMERO, denominado “DE LA PROTECCIÓN A SERVIDORES PÚBLICOS”, mismo que contiene el “CAPÍTULO ÚNICO” denominado “DISPOSICIONES GENERALES”, así como los artículos 183 y 184 a la Ley del Sistema Estatal de Seguridad Pública.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 

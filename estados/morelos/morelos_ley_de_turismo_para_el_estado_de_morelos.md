@@ -79,7 +79,7 @@ XXIV. Turismo, a las actividades que realizan las personas durante sus viajes y 
 
 XXV. Turismo idiomático, a las actividades que realizan las personas durante sus viajes y estancias en lugares distintos al de origen, por un período de tiempo consecutivo inferior a un año, con el fin de hacer una inmersión lingüística en un idioma distinto al de su entorno natural;
 
-XXVI. Turista, a las personas que viajan temporalmente fuera de su lugar de residencia habitual, pernoctando cuando menos una noche, y que utilicen alguno de los servicios turísticos a que se refiere está Ley, incluidos los que se contraten a través de plataformas tecnológicas, sin perjuicio de lo dispuesto para efectos migratorios por la Ley General de Población;
+XXVI. Turista, a las personas que viajan temporalmente fuera de su lugar de residencia habitual, pernoctando cuando menos una noche, y que utilicen alguno de los servicios turísticos a que se refiere está Ley, incluidos los que se contraten a través de plataformas tecnológicas, sin perjuicio de lo dispuesto para efectos migratorios por la Ley General de Población;
 
 XXVII. Visitante, a la persona que viaja trasladándose temporalmente fuera de su lugar de residencia habitual, sin realizar pernocta, siempre que no sea por motivos de empleo remunerado en el destino y que utilice alguno de los servicios a que se refiere esta Ley, y
 

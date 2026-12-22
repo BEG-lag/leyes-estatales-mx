@@ -372,7 +372,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO TRIGÉSIMO NOVENO.- Se reforman los artículos 6, fracción I y 26 de la Ley del Instituto de Capacitación para el Trabajo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -452,4 +452,4 @@ CAPITULO XI DEL COMISARIO PÚBLICO | 26
 
 TRANSITORIOS | DEL PRIMERO AL CUARTO
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO**

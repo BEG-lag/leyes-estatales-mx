@@ -2113,7 +2113,7 @@ El Secretario General de Gobierno
 
 Lic. Eugenio Ruiz Orozco
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 13087
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 13087**
 
 PRIMERO.- Las reformas contenidas en el presente Decreto entrarán en vigor a partir del día siguiente de su publicación en el Periódico Oficial El Estado de Jalisco.
 
@@ -2121,7 +2121,7 @@ SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 TERCERO.- Los procedimientos que se encuentren en trámite, ante el Tribunal de Arbitraje y Escalafón del Estado, relativos a Servidores Públicos pertenecientes a los Tribunales a que se refiere el Art. 39 de la Constitución Política del Estado, deberán ser concluidos en los términos de la Ley para los Servidores Públicos del Estado de Jalisco y sus Municipios.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 18740
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 18740**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Jalisco.
 
@@ -2135,7 +2135,7 @@ QUINTO.- Los servidores públicos que reciban la seguridad social a través del 
 
 SEXTO.- Para los efectos del artículo 4, de esta ley, son servidores públicos de confianza los Síndicos que se desempeñan en el actual periodo constitucional de los Ayuntamientos 2001-2003.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 19453
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 19453**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -2143,7 +2143,7 @@ SEGUNDO.- Se derogan todas las disposiciones legales que se opongan al presente 
 
 TERCERO.- Para el ejercicio fiscal del 2002, el Comité Técnico de Valoración Salarial del Estado de Jalisco y sus Municipios, será convocado de inmediato, para que a más tardar el 31 de marzo del 2002, evalúe las percepciones aprobadas en los presupuestos respectivos, sin que esta evaluación pueda afectar las prestaciones ya aprobadas.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 19499
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 19499**
 
 PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial “El Estado de Jalisco“.
 
@@ -2165,11 +2165,11 @@ A falta de acuerdo, tanto el magistrado designado por el Gobernador del Estado c
 
 SÉPTIMO.- El Secretario de Acuerdos del Tribunal adscrito al Pleno fungirá, durante el mes de julio del año 2002, como magistrado provisional con las facultades y obligaciones que le da la Ley a los demás magistrados.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 19924
+**ARTÍCULO TRANSITORIO DEL DECRETO 19924**
 
 ÚNICO.- Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”, en cuanto al artículo 41, éste será obligatorio a partir del 1º.de enero del 2004.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 20047
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 20047**
 
 PRIMERO.- Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -2177,13 +2177,13 @@ SEGUNDO.- Los derechos adquiridos por los servidores públicos para recibir ince
 
 TERCERO.- A los servidores públicos y titulares no sujetos a las condiciones generales de trabajo les serán respetados sus derechos de conformidad a los acuerdos presupuestarios para el ejercicio fiscal de 2003.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 20566
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 20566**
 
 PRIMERO.- Este decreto entrará en vigor al día siguiente a la entrada en vigor del decreto número 20514 que contiene reformas al art. 111 de la Constitución Política del Estado de Jalisco, previa su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO.- El Comité Técnico de Transparencia y Valoración Salarial, deberá reunirse de forma inmediata a fin de aprobar su reglamento interno. El reglamento deberá ser aprobado dentro de los noventa días siguientes a la enterada en vigor del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 24121/LIX/12
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24121/LIX/12**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
@@ -2201,49 +2201,49 @@ SEXTO. Las nuevas disposiciones del artículo 17, contempladas en las fracciones
 
 SÉPTIMO. En tanto las entidades públicas no definan la unidad administrativa que fungirá como órgano de control disciplinario de conformidad con el artículo 25 de la Ley para los Servidores Públicos del Estado de Jalisco y sus Municipios, el titular de la dependencia o entidad podrá delegar al funcionario encargado del jurídico, o quien haga sus veces, mediante acuerdo, la facultad de iniciar el procedimiento respectivo, quien una vez desahogado el mismo, remitirá las actuaciones al titular o encargado para que dicte la resolución respectiva.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 24461/LX/13
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24461/LX/13**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
 SEGUNDO. Los juicios iniciados con las disposiciones anteriores a la presente reforma deberán concluirse de conformidad con ellas.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 24546/LX/13
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24546/LX/13**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
 SEGUNDO. En el caso de los magistrados y los jueces se atenderá a lo dispuesto por el artículo 16, fracción III, párrafo sexto de la Constitución Política de los Estados Unidos Mexicanos.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 24917/LX/14
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24917/LX/14**
 
 PRIMERO. El presente decreto entrará en vigor el día 1º. De enero de 2015, previa su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. Las dependencias y entidades deberán prever en su proyecto de presupuesto las erogaciones necesarias para el apoyo a que se refiere el presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25904/LXI/16
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25904/LXI/16**
 
 PRIMERO. El presente decreto entrará vigor al siguiente día de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. La reforma del artículo 46 bis de la Ley para los Servidores Públicos del Estado de Jalisco y sus Municipios, entrará en vigor el 31 de octubre de 2018.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 26303/LXI/17
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 26303/LXI/17**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. La denominación de los tribunales de lo administrativo a que hace referencia la reforma al artículo 9 del presente decreto se entenderá como Tribunales de Justicia Administrativa una vez entre en vigor la reforma constitucional actualmente en tránsito.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27240/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27240/LXII/19**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco”.
 
 SEGUNDO. El Poder Ejecutivo del Estado y los ayuntamientos contarán con un plazo de 120 días naturales, contados a partir de la entrada en vigor de este decreto, para la implementación de las acciones derivadas de las disposiciones contenidas en las reformas del presente instrumento.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27259/LXII19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27259/LXII19**
 
 PRIMERO. El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27582/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27582/LXII/19**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -2253,7 +2253,7 @@ TERCERO. Se instruye a la Secretaría de Trabajo y Previsión Social para emitir
 
 CUARTO. Se instruye a la Secretaría de Igualdad Sustantiva entre Mujeres y Hombres para emitir y publicar en los portales electrónicos los lineamientos de sensibilización y formación sobre el ejercicio de la paternidad responsable y corresponsabilidad en el cuidado y crianza de las hijas e hijos.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27922/LXII/20
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27922/LXII/20**
 
 PRIMERO. El presente decreto entrará en vigor el día de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -2265,7 +2265,7 @@ CUARTO. La Secretaría de Igualdad Sustantiva entre Mujeres y Hombres del Gobier
 
 QUINTO. El Congreso del Estado deberá realizar, en un término de 60 días naturales, las adecuaciones suficientes para garantizar la creación y operación de la Base Estadística Estatal de Violencia Política prevista por la fracción XXXV del artículo 8 de la presente Ley.
 
-ARTÍCULOS TRANSITORIOS AL DECRETO 28439/LXII/21
+**ARTÍCULOS TRANSITORIOS AL DECRETO 28439/LXII/21**
 
 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
@@ -2285,7 +2285,7 @@ Octavo. Las entidades públicas que incorporen a sus servidores públicos en raz
 
 Noveno. Las entidades públicas dispondrán de un plazo de sesenta días naturales contados a partir de la entrada en vigor del presente decreto, para dar cumplimiento al presente decreto en términos de la reforma que se aprueba al artículo 33 de la Ley del Instituto de Pensiones del Estado de Jalisco, quedando sujeta la afiliación correspondiente a la aprobación de dicho Instituto con base en los requisitos que establece la presente Ley. Dicha afiliación no tendrá efectos retroactivos.
 
-ARTÍCULOS TRANSITORIOS AL DECRETO 28849/LXIII/22
+**ARTÍCULOS TRANSITORIOS AL DECRETO 28849/LXIII/22**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -2301,7 +2301,7 @@ SEXTO. El Gobierno del Estado en coordinación con los municipios asignarán los
 
 SÉPTIMO. La Secretaría de Educación, conforme a la suficiencia presupuestal asignada, instrumentará las acciones establecidas en la presente Ley.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29129/LXIII/23
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29129/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor a partir de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -2309,7 +2309,7 @@ SEGUNDO. EL Poder Ejecutivo, así como a los poderes Judicial y Legislativo, tod
 
 TERCERO. Por única ocasión en el presente año de 2023, el día que se declarará inhábil en razón a la conmemoración del Bicentenario del Nacimiento del Estado Libre y Soberano de Jalisco, será el viernes 16 de junio; para los años subsecuentes será como se estableció en la Ley para los Servidores Públicos, Ley de Justicia Administrativa y Ley del Procedimiento Administrativo, respectivamente, todas del Estado de Jalisco.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29199/LXIII/23
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29199/LXIII/23**
 
 ÚNICO. Publíquese el presente decreto, el cual entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

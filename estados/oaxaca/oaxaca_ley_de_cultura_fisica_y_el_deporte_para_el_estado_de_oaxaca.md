@@ -90,7 +90,7 @@ XVI. Diseñar, aplicar y difundir políticas públicas para reconocer, incentiva
 
 XVII. Preservar, fomentar, y promover la difusión de los deportes autóctonos y de los juegos tradicionales del Estado de Oaxaca.
 
-*Artículo reformado mediante decreto número 850, aprobado por la LXV Legislatura del Estado el 1 de febrero del 2023 y publicado en el Periódico Oficial número 8 Vigésima Primera Sección, de fecha 25 de febrero del*
+*Artículo reformado mediante decreto número 850, aprobado por la LXV Legislatura del Estado el 1 de febrero del 2023 y publicado en el Periódico Oficial número 8 Vigésima Primera Sección, de fecha 25 de febrero del 2023*
 
 *Artículo reformado mediante decreto número 813, aprobado por la LXVI Legislatura del Estado el 30 de septiembre del 2025 y publicado en el Periódico Oficial número 813 Décima sección, de fecha 25 de octubre del 2025*
 

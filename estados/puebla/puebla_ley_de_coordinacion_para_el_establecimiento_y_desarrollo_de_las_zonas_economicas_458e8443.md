@@ -224,7 +224,7 @@ Las responsabilidades administrativas a que se refiere el presente Capítulo ser
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE COORDINACIÓN PARA EL ESTABLECIMIENTO Y DESARROLLO DE LAS ZONAS ECONÓMICAS ESPECIALES DEL ESTADO LIBRE Y SOBERANO DE PUEBLA; publicado en el Periódico Oficial del Estado, el miércoles 15 de noviembre de 2017, Número 10, Cuarta Sección, Tomo DXI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE COORDINACIÓN PARA EL ESTABLECIMIENTO Y DESARROLLO DE LAS ZONAS ECONÓMICAS ESPECIALES DEL ESTADO LIBRE Y SOBERANO DE PUEBLA; publicado en el Periódico Oficial del Estado, el miércoles 15 de noviembre de 2017, Número 10, Cuarta Sección, Tomo DXI).**
 
 PRIMERO. El presente Decreto se publicará en el Periódico Oficial del Estado, y entrará en vigor el día de su publicación.
 

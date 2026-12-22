@@ -2020,8 +2020,6 @@ Se excluyen del cobro de servicio doméstico aquellas cuentas o tomas donde por 
 
 b) Vecindades, con vivienda de una habitación y servicios sanitarios comunes:
 
-1.- Hasta por ocho viviendas: \$ 117.86 |
-
 1.- Hasta por ocho viviendas: \$ 117.86
 
 2.- Por cada vivienda excedente de ocho: \$ 9.62 |

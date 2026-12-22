@@ -305,5 +305,3 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 DIP. carlos emilio contreras Galindo, PRESIDENTE; DIP. RICARDO DEL RIVERO MARTÍNEZ, SECRETARIO; DIP. LUIS IVÁN GURROLA VEGA, SECRETARIO.
 
 DECRETO N° 130 DE LA LXVI LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE DURANGO N° 20 BIS DE FECHA 9 DE MARZO DE 2014.
-
-\----------------------------------------------------------------------------------------------------------------------

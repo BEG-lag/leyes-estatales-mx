@@ -432,7 +432,7 @@ El Congreso proveerá lo necesario para que una vez que el Decreto adquiera firm
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, que expide la LEY PARA LA DELIMITACIÓN TERRITORIAL DE LOS MUNICIPIOS DEL ESTADO LIBRE Y SOBERANO DE PUEBLA; publicado en el Periódico Oficial del Estado, el lunes 14 de diciembre de 2009, Número 6 Segunda Sección).
+**(Del DECRETO del Honorable Congreso del Estado, que expide la LEY PARA LA DELIMITACIÓN TERRITORIAL DE LOS MUNICIPIOS DEL ESTADO LIBRE Y SOBERANO DE PUEBLA; publicado en el Periódico Oficial del Estado, el lunes 14 de diciembre de 2009, Número 6 Segunda Sección).**
 
 PRIMERO.-La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial Estado.
 

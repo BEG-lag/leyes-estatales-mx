@@ -14,7 +14,15 @@ audit_date: '2026-12-19'
 
 # Decreto que Crea el Reconocimiento "Diputado Profesor Pánfilo Novelo Martín", del H. Congreso del Estado de Yucatán
 
-H. CONGRESO DEL ESTADO DE YUCATÁNH. CONGRESO DEL ESTADO DE YUCATÁNDecreto que crea el reconocimiento “DIPUTADO PROFESOR PÁNFILO NOVELO MARTÍN, del H. Congreso del Estado de Yucatán”Decreto que crea el reconocimiento “DIPUTADO PROFESOR PÁNFILO NOVELO MARTÍN, del H. Congreso del Estado de Yucatán”Publicación D.O. 8-Diciembre-2008Publicación D.O. 8-Diciembre-2008SECRETARÍA GENERAL DEL PODER LEGISLATIVOUNIDAD DE SERVICIOS TÉCNICO-LEGISLATIVOSSECRETARÍA GENERAL DEL PODER LEGISLATIVOUNIDAD DE SERVICIOS TÉCNICO-LEGISLATIVOS
+H. CONGRESO DEL ESTADO DE YUCATÁN
+
+Decreto que crea el reconocimiento “DIPUTADO PROFESOR PÁNFILO NOVELO MARTÍN, del H. Congreso del Estado de Yucatán”
+
+Publicación D.O. 8-Diciembre-2008
+
+SECRETARÍA GENERAL DEL PODER LEGISLATIVO
+
+UNIDAD DE SERVICIOS TÉCNICO-LEGISLATIVOS
 
 DECRETO NÚMERO 144
 

@@ -198,7 +198,7 @@ Gubernamental.
 
 ###### ARTÍCULO 11.
 
-El Sistema Estatal se reunirá́ cuando menos dos veces al año, a convocatoria de su Presidente.
+El Sistema Estatal se reunirá cuando menos dos veces al año, a convocatoria de su Presidente.
 
 ###### ARTÍCULO 12.
 

@@ -4,7 +4,7 @@ slug: chihuahua_ley_electoral_reglamentaria_de_los_articulos_99_100_101_102_y_10
 kind: ley
 jurisdiction: Chihuahua
 last_reform: '2025-09-01'
-articles: 145
+articles: 146
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1455.docx
 publisher: H. Congreso del Estado de Chihuahua
 captured: '2026-12-19'
@@ -1095,7 +1095,9 @@ Asimismo, en casos extraordinarios, podrán ordenar que se realice alguna dilige
 
 ##### SECCIÓN DÉCIMO TERCERA · DE LAS NOTIFICACIONES Y DE LA ACUMULACIÓN
 
-Artículos 122. Para la realización de las notificaciones dentro de los medios de impugnación previstos en el presente ordenamiento, se estará a lo dispuesto en los artículos 336, 337, 338 y 339 de la Ley Electoral.
+###### Artículo 122.
+
+Para la realización de las notificaciones dentro de los medios de impugnación previstos en el presente ordenamiento, se estará a lo dispuesto en los artículos 336, 337, 338 y 339 de la Ley Electoral.
 
 ###### Artículo 123.
 

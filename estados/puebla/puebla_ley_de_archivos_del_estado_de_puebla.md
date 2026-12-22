@@ -1264,7 +1264,7 @@ Los Tribunales Estatales serán los competentes para sancionar los delitos estab
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE ARCHIVOS DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el miércoles 28 de febrero de 2024, Número 19, Tercera Sección, Tomo DLXXXVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE ARCHIVOS DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el miércoles 28 de febrero de 2024, Número 19, Tercera Sección, Tomo DLXXXVI).**
 
 PRIMERO. El presente ordenamiento entrará en vigor al día hábil siguiente de su publicación en el Periódico Oficial del Estado.
 

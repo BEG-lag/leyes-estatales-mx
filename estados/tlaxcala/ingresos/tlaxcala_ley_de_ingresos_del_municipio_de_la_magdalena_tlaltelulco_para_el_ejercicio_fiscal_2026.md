@@ -319,7 +319,7 @@ III. Proporcionar a la Tesorería los datos o informes que le sean solicitados, 
 
 En caso de omisión se harán acreedores a la multa correspondiente.
 
-###### Artículo 18.
+###### Articulo 18.
 
 Por la expedición de manifestaciones catastrales, siempre que ésta se haya realizado en el mes que le corresponde, será expedida de forma gratuita, en caso contrario, se cobrará el equivalente a 2 UMA más la multa correspondiente; por la reposición de manifestación catastral, 3 UMA.
 
@@ -744,8 +744,6 @@ a) Culturales, previa autorización de la Secretaría del Ayuntamiento, 3 UMA, e
 b) Populares, previa autorización de la Secretaría del Ayuntamiento, 10 UMA, y
 
 II. Por la verificación en eventos de temporada, 2 UMA.
-
-.
 
 #### CAPÍTULO III · EXPEDICIONES DE CERTIFICACIONES, CONSTANCIAS EN GENERAL Y REPRODUCCIONES DE INFORMACIÓN PÚBLICA MUNICIPAL
 
@@ -1282,8 +1280,6 @@ SECRETARIO DE GOBIERNO
 LUIS ANTONIO RAMÍREZ HERNÁNDEZ
 
 Rúbrica y sello
-
-
 
 ANEXO DE LA LEY DE INGRESOS DEL MUNICIPIO DE LA MAGDALENA TLALTELULCO
 

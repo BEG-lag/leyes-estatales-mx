@@ -2186,9 +2186,7 @@ El Secretario General de Gobierno
 
 GONZALO GÓMEZ FLORES
 
-\--------
-
-ARTÍCULOS TRANSITORIOS DE LAS REFORMAS
+**ARTÍCULOS TRANSITORIOS DE LAS REFORMAS**
 
 (Sentencia de fecha 29 de abril de 2019, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en la acción de inconstitucionalidad 112/2017, notificada en fecha 7 de octubre de 2019).
 

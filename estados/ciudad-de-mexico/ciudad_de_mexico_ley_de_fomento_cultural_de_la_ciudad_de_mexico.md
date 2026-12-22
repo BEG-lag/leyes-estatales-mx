@@ -14,6 +14,10 @@ audit_date: '2026-12-19'
 
 # Ley de Fomento Cultural de la Ciudad de México
 
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO ÚNICO · OBJETO Y PRINCIPIOS
+
 ###### Artículo 1.
 
 La presente Ley es de orden público e interés social y tiene por objeto regular las acciones de fomento, desarrollo y protección de la diversidad de las expresiones culturales en la Ciudad de México.
@@ -146,9 +150,9 @@ XXII. Secretaría: Secretaría de Cultura de la Ciudad de México, y
 
 XXIII. Sistema: Sistema de Fomento y Desarrollo Cultural de la Ciudad de México.
 
-T Í T U L O S E G U N D O D E L F O M E N T O , P R O T E C C I Ó N Y D E S A R R O L L O D E L A D I V E R S I D A D D E L A S E X P R E S I O N E S C U L T U R A L E S
+### TÍTULO SEGUNDO · DEL FOMENTO, PROTECCIÓN Y DESARROLLO DE LA DIVERSIDAD DE LAS EXPRESIONES CULTURALES
 
-C A P I T U L O I O B J E T I V O S G E N E R A L E S
+#### CAPITULO I · OBJETIVOS GENERALES
 
 ###### Artículo 5.
 
@@ -196,7 +200,7 @@ XVIII. Proveer de educación y formación artística gratuita y de calidad a la 
 
 XIX. En lo correspondiente al desarrollo de la cinematografía en la Ciudad, se fomentará la actividad del sector cinematográfico a través del Fideicomiso para la Promoción y Desarrollo del Cine Mexicano en la Ciudad de México, PROCINECDMX.
 
-C A P Í T U L O I I D E L S I S T E M A D E F O M E N T O Y D E S A R R O L L O C U L T U R A L D E L A C I U D A D
+#### CAPÍTULO II · DEL SISTEMA DE FOMENTO Y DESARROLLO CULTURAL DE LA CIUDAD
 
 ###### Artículo 6.
 
@@ -238,7 +242,7 @@ V. Organizará y mantendrá actualizado un sistema de información y comunicaci�
 
 VI. Propondrá mecanismos para la generación de conocimiento e información pública que permita a la ciudadanía incidir en la toma de decisiones y en el análisis de las políticas culturales de la Ciudad.
 
-C A P Í T U L O I I I D E L A C O O R D I N A C I Ó N F E D E R A L E I N T E R N A C I O N A L
+#### CAPÍTULO III · DE LA COORDINACIÓN FEDERAL E INTERNACIONAL
 
 ###### Artículo 10.
 
@@ -260,9 +264,9 @@ La Secretaría, previa autorización de la persona titular de la Jefatura de Gob
 
 La Secretaría promoverá discusiones, foros de análisis, programas y estrategias con organismos públicos y privados, nacionales e internacionales encaminados a encontrar nuevas vías y alternativas para estimular la actividad cultural en la Ciudad, para la igualdad de género y no discriminación.
 
-T Í T U L O T E R C E R O D E L A S A U T O R I D A D E S
+### TÍTULO TERCERO · DE LAS AUTORIDADES
 
-C A P Í T U L O Ú N I C O D E L A S A U T O R I D A D E S E N C A R G A D A S D E L A A P L I C A C I Ó N D E E S T A L E Y
+#### CAPÍTULO ÚNICO · DE LAS AUTORIDADES ENCARGADAS DE LA APLICACIÓN DE ESTA L E Y
 
 ###### Artículo 15.
 
@@ -414,9 +418,9 @@ XIII BIS. Integrar indicadores de género y no discriminación en el Programa de
 
 XIV. Las demás que esta Ley y otros ordenamientos jurídicos le confieran.
 
-T Í T U L O C U A R T O D E L A P A R T I C I P A C I Ó N S O C I A L
+### TÍTULO CUARTO · DE LA PARTICIPACIÓN SOCIAL
 
-C A P Í T U L O I D E L C O N S E J O D E F O M E N T O Y D E S A R R O L L O C U L T U R A L D E L A C I U D A D D E M É X I C O
+#### CAPÍTULO I · DEL CONSEJO DE FOMENTO Y DESARROLLO CULTURAL DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 21.
 
@@ -436,7 +440,7 @@ IV. Sugerir mecanismos de participación de la sociedad en general en el fortale
 
 V. Opinar sobre las condiciones que impulsen y promuevan el libre intercambio y circulación de ideas, expresiones culturales y actividades, bienes y servicios culturales, para su creación, producción, distribución, difusión y disfrute en las diversas demarcaciones de la Ciudad;
 
-V BIS. Con el apoyo de la Comisión de la Memoria Histórica de la Ciudad de México y de las Alcaldías, poner a consideración del Sistema, un catálogo de Manifestaciones y Expresiones Culturales en la Ciudad de México, mismo que deberá́ ser actualizado periódicamente, incluyendo la cultura sonidera;
+V BIS. Con el apoyo de la Comisión de la Memoria Histórica de la Ciudad de México y de las Alcaldías, poner a consideración del Sistema, un catálogo de Manifestaciones y Expresiones Culturales en la Ciudad de México, mismo que deberá ser actualizado periódicamente, incluyendo la cultura sonidera;
 
 *Fracción adicionada y publicada en la GOCDMX el 15 de junio de 2023*
 
@@ -494,7 +498,7 @@ Las personas representantes de las instituciones que conforman el Consejo, será
 
 El Consejo se reunirá de manera obligatoria cada cuatro meses de manera ordinaria, previa convocatoria de su Presidencia y de manera extraordinaria cuando la Presidencia lo estime conveniente o cuando las dos terceras partes de los integrantes del Consejo así lo consideren.
 
-C A P Í T U L O I I D E L O S C O N S E J O S D E L A S A L C A L D Í A S P A R A E L A C C E S O , C O N S E R V A C I Ó N , D E S A R R O L L O Y F O M E N T O C U L T U R A L
+#### CAPÍTULO II · DE LOS CONSEJOS DE LAS ALCALDÍAS PARA EL ACCESO, CONSERVACIÓN, DESARROLLO Y FOMENTO CULTURAL
 
 ###### Artículo 26.
 
@@ -554,7 +558,7 @@ VII BIS. Analizar y emitir observaciones de manera anual, sobre los informes en 
 
 VIII. Las demás que esta Ley y otros ordenamientos jurídicos le confieran.
 
-C A P Í T U L O I I I D E L R E C O N O C I M I E N T O D E L A S F O R M A S D E P A R T I C I P A C I Ó N S O C I A L
+#### CAPÍTULO III · DEL RECONOCIMIENTO DE LAS FORMAS DE PARTICIPACIÓN SOCIAL
 
 ###### Artículo 30.
 
@@ -572,7 +576,7 @@ La participación social para el fomento y desarrollo cultural se expresa a part
 
 El Gobierno de la Ciudad, reconoce las diversas formas de participación de la sociedad, por lo que podrá apoyar, promover y fortalecer las iniciativas de debate, propuesta, concertación, consulta, coordinación, diagnóstico, deliberación, diálogo, información y decisión, mediante la utilización, creación, apoyo o fortalecimiento de plataformas y mecanismos diversos digitales o presenciales.
 
-C A P Í T U L O I V D E L A I N F O R M A C I Ó N , D I F U S I Ó N Y V I N C U L A C I Ó N S O C I A L D E L A C U L T U R A
+#### CAPÍTULO IV · DE LA INFORMACIÓN, DIFUSIÓN Y VINCULACIÓN SOCIAL DE LA CULTURA
 
 ###### Artículo 34.
 
@@ -588,9 +592,9 @@ La Secretaría podrá implementar una plataforma para presentar de manera virtua
 
 La participación social que vincula a personas creadoras, promotoras, instituciones, organizaciones, colectivos, difusores culturales y habitantes de la Ciudad en general, facilitará la discusión, coordinación y evaluación de los programas y acciones culturales.
 
-T Í T U L O Q U I N T O D E L P R O G R A M A S E C T O R I A L Y L O S P R O G R A M A S D E L A S A L C A L D Í A S P A R A E L F O M E N T O Y D E S A R R O L L O C U L T U R A L E N L A C I U D A D .
+### TÍTULO QUINTO · DEL PROGRAMA SECTORIAL Y LOS PROGRAMAS DE LAS ALCALDÍAS PARA EL FOMENTO Y DESARROLLO CULTURAL EN LA CIUDAD.
 
-C A P Í T U L O I D E L P R O G R A M A S E C T O R I A L P A R A E L F O M E N T O Y D E S A R R O L L O C U L T U R A L D E L A C I U D A D D E M É X I C O
+#### CAPÍTULO I · DEL PROGRAMA SECTORIAL PARA EL FOMENTO Y DESARROLLO CULTURAL DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 37.
 
@@ -602,13 +606,15 @@ El Programa podrá revisarse y, en su caso, actualizarse y modificarse, después
 
 El Programa Sectorial para el ámbito cultural en la Ciudad considerará la integración y estructura establecida en los lineamientos para el diseño emitidos por el Instituto.
 
-C A P Í T U L O I I D E L O S P R O G R A M A S D E F O M E N T O Y D E S A R R O L L O C U L T U R A L D E L A S A L C A L D Í A S
+#### CAPÍTULO II · DE LOS PROGRAMAS DE FOMENTO Y DESARROLLO CULTURAL DE LAS ALCALDÍAS
 
 ###### Artículo 39.
 
 En los Programas de Gobierno de cada demarcación territorial, se deberán incluir, las acciones conducentes para el fomento y desarrollo cultural en su demarcación, mediante un documento denominado Programa de Fomento y Desarrollo Cultural de las Alcaldías, elaborado de acuerdo con los lineamientos establecidos por el Instituto.
 
-T Í T U L O S E X T O D E L P A T R I M O N I O C U L T U R A L Y L A M E M O R I A H I S T Ó R I C A D E L A C I U D A D D E M É X I C O C A P Í T U L O I D E L A P O L Í T I C A P A R A L A C O N S E R V A C I Ó N D E L P A T R I M O N I O C U L T U R A L Y L A M E M O R I A H I S T Ó R I C A D E L A C I U D A D
+### TÍTULO SEXTO · DEL PATRIMONIO CULTURAL Y LA MEMORIA HISTÓRICA DE LA CIUDAD DE MÉXICO
+
+#### CAPÍTULO I · DE LA POLÍTICA PARA LA CONSERVACIÓN DEL PATRIMONIO CULTURAL Y LA MEMORIA HISTÓRICA DE LA CIUDAD
 
 ###### Artículo 40.
 
@@ -626,7 +632,7 @@ La Secretaría promoverá el ejercicio de la crónica ciudadana, así como el de
 
 Los apoyos y estímulos que otorgue la Administración Pública de la Ciudad de México a la investigación, catalogación, conservación, recuperación, restauración y difusión de los bienes del patrimonio cultural se concederán de acuerdo con criterios de concurrencia y objetividad, dentro de las previsiones presupuestarias.
 
-C A P Í T U L O I I D E L A S D E C L A R A T O R I A S D E P A T R I M O N I O C U L T U R A L M A T E R I A L E I N M A T E R I A L D E L A C I U D A D
+#### CAPÍTULO II · DE LAS DECLARATORIAS DE PATRIMONIO CULTURAL MATERIAL E INMATERIAL DE LA CIUDAD
 
 ###### Artículo 44.
 
@@ -660,7 +666,7 @@ e) Obligaciones de los órganos participantes de la Administración Pública de 
 
 El incumplimiento de las medidas establecidas en los planes de manejo o salvaguardia, según el caso, ameritarán la pérdida o revocación de la Declaratoria correspondiente.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. Remítase el presente Decreto a la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -690,7 +696,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los diez días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintiséis días del mes de mayo del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE CULTURA, CLAUDIA STELLA CURIEL DE ICAZA.- FIRMA.-
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE PATRIMONIO CULTURAL, NATURAL Y BIOCULTURAL DE LA CIUDAD DE MÉXICO Y DE LA LEY DE FOMENTO CULTURAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 27 DE OCTUBRE DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE PATRIMONIO CULTURAL, NATURAL Y BIOCULTURAL DE LA CIUDAD DE MÉXICO Y DE LA LEY DE FOMENTO CULTURAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 27 DE OCTUBRE DE 2022.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno de la Ciudad de México, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -700,7 +706,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los ocho días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintiséis días del mes de octubre del año dos mil veintidós.-LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE CULTURA, VANNESA BOHÓRQUEZ LÓPEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LAS FRACCIONES XIII DEL ARTÍCULO 20 Y VII DEL ARTÍCULO 29 Y SE ADICIONAN LAS FRACCIONES VII BIS AL ARTÍCULO 5; XIII BIS AL ARTÍCULO 20; Y VII BIS AL ARTÍCULO 29, TODOS DE LA LEY DE FOMENTO CULTURAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 27 DE OCTUBRE DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LAS FRACCIONES XIII DEL ARTÍCULO 20 Y VII DEL ARTÍCULO 29 Y SE ADICIONAN LAS FRACCIONES VII BIS AL ARTÍCULO 5; XIII BIS AL ARTÍCULO 20; Y VII BIS AL ARTÍCULO 29, TODOS DE LA LEY DE FOMENTO CULTURAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 27 DE OCTUBRE DE 2022.**
 
 Primero. Remítase a la persona titular de la Jefatura de Gobierno de la Ciudad de México, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -710,7 +716,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los ocho días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintiséis días del mes de octubre del año dos mil veintidós.-LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE CULTURA, VANNESA BOHÓRQUEZ LÓPEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL SE REFORMAN LAS FRACCIONES V; X; X BIS Y XIII DEL ARTICULO 20 Y SE ADICIONA UNA FRACCIÓN V BIS AL ARTÍCULO 22 DE LA LEY DE FOMENTO CULTURAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 15 DE JUNIO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL SE REFORMAN LAS FRACCIONES V; X; X BIS Y XIII DEL ARTICULO 20 Y SE ADICIONA UNA FRACCIÓN V BIS AL ARTÍCULO 22 DE LA LEY DE FOMENTO CULTURAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 15 DE JUNIO DE 2023.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno de la Ciudad de México, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

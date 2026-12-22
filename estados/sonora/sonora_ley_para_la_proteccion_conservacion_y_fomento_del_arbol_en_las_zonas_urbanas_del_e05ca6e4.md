@@ -874,7 +874,7 @@ ARTÍCULO SEPTIMO.- En el plazo de veinticuatro meses a partir de la entrada en 
 
 ARTÍCULO OCTAVO.- Los municipios, dentro del plazo de 180 días, contado a partir de la entrada en vigor de la presente Ley, deberán contar con una página electrónica mediante la cual se puedan realizar las denuncias a la que se refiere la presente Ley.
 
-TRANSITORIOS DEL DECRETO 83
+**TRANSITORIOS DEL DECRETO 83**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 

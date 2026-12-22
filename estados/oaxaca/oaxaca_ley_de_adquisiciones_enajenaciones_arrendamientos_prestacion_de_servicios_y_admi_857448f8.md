@@ -1214,9 +1214,9 @@ SEXTO. Los procedimientos de contratación y de aplicación de sanciones, así c
 
 N . D E L E .
 
-D E C R E T O S D E R E F O R M A D E L A L E Y D E A D Q U I S I C I O N E S ,
+DECRETOS DE REFORMA DE LA LEY DE ADQUISICIONES,
 
-E N A J E N A C I O N E S , P R E S T A C I Ó N D E S E R V I C I O S Y A D M I N I S T R A C I Ó N D E B I E N E S M U E B L E S E I N M U E B L E S D E L E S T A D O D E O A X A C A
+ENAJENACIONES, PRESTACIÓN DE SERVICIOS Y ADMINISTRACIÓN DE BIENES MUEBLES E INMUEBLES DEL ESTADO DE OAXACA
 
 DECRETO NÚMERO 564 Aprobado el 25 de enero del 2017 por la LXIII Legislatura Publicado en el Periódico Oficial número 4 del 28 de enero del 2017
 

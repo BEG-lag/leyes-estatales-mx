@@ -4,7 +4,7 @@ slug: durango_ley_para_el_desarrollo_y_la_inclusion_de_las_personas_con_discapac
 kind: ley
 jurisdiction: Durango
 last_reform: '2023-05-28'
-articles: 98
+articles: 99
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20PARA%20EL%20DESARROLLO%20LA%20INCLUSION%20DE%20LAS%20PERSONAS%20CON%20DISCAPACIDAD.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
@@ -380,7 +380,11 @@ El transporte público deberá cumplir con las especificaciones técnicas y espe
 
 ###### Artículo 47.
 
-Los concesionarios del servicio de taxis y camiones deberán prestar su servicio de manera eficiente, evitando poner en cualquier riesgo a las personas con discapacidad. Artículo 48. A la persona que haga uso indebido o abuso de las placas de matriculación y/o de los permisos temporales de circulación para las personas con discapacidad, se le sancionará conforme a las disposiciones de la normatividad correspondiente.
+Los concesionarios del servicio de taxis y camiones deberán prestar su servicio de manera eficiente, evitando poner en cualquier riesgo a las personas con discapacidad.
+
+###### Artículo 48.
+
+A la persona que haga uso indebido o abuso de las placas de matriculación y/o de los permisos temporales de circulación para las personas con discapacidad, se le sancionará conforme a las disposiciones de la normatividad correspondiente.
 
 ###### Artículo 49.
 

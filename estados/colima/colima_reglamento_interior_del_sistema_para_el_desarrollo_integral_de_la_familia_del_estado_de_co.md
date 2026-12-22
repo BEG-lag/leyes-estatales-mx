@@ -4,7 +4,7 @@ slug: colima_reglamento_interior_del_sistema_para_el_desarrollo_integral_de_la_f
 kind: reglamento
 jurisdiction: Colima
 last_reform: '2016-07-09'
-articles: 81
+articles: 82
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/Reglamentos/sistema_desrrollo_i_familia.pdf
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
@@ -109,7 +109,11 @@ Relaciones de trabajo
 
 1\. Las relaciones de trabajo entre el DIF Estatal y sus trabajadores se sujetarán a lo dispuesto por Ley de los Trabajadores al Servicio del Gobierno, Ayuntamientos y Organismos Descentralizados del Estado de Colima y demás disposiciones jurídicas aplicables.
 
-#### CAPÍTULO II · DEL SISTEMA PARA EL DESARROLLO INTEGRAL DE LA FAMILIA DEL ESTADO DE COLIMA Artículo 3. Funciones primigenias del DIF Estatal
+#### CAPÍTULO II · DEL SISTEMA PARA EL DESARROLLO INTEGRAL DE LA FAMILIA DEL ESTADO DE COLIMA
+
+###### Artículo 3.
+
+Funciones primigenias del DIF Estatal
 
 1\. El DIF Estatal es un organismo público descentralizado, con personalidad jurídica y patrimonio propios, que funge como regulador de la asistencia social pública en el Estado.
 

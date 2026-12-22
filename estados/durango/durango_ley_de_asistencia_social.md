@@ -660,13 +660,11 @@ Dado en el Palacio del Poder Ejecutivo, en Victoria de Durango, Dgo., a los once
 
 DECRETO 152, LEGISLATURA 60, PERIÓDICO OFICIAL 22, DE FECHA 15/09/96.
 
-\----------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 485, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 11 DE FECHA 5 DE AGOSTO DE 2010.
 
 ARTICULO ÚNICO.- Se reforman los artículos 3, 5, 10, 11, 23, 43 y se adicione una fracción al artículo 10, para quedar como fracción XXII.
 
-**T R A N S I T O R I O S.**
+**TRANSITORIO S.**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación, el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
 
@@ -677,8 +675,6 @@ El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará y di
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (12) doce días del mes de mayo del año (2010) dos mil diez.
 
 DIP. NOEL FLORES REYES.-PRESIDENTE, DIP. JOSÉ ARREOLA CONTRERAS.-SECRETARIO, DIP. MA. ASUNCIÓN I. MARTÍNEZ ZABALA.-SECRETARIA. RÚBRICAS.
-
-\------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO No. 478, LXV LEGISLATURA, PERIODICO OFICIAL No. 32, DE FECHA 21 DE ABRIL DE 2013.
 
@@ -700,8 +696,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. ADRIÁN VALLES MARTÍNEZ, PRESIDENTE; DIP. ALEONSO PALACIO JAQUEZ, SECRETARIO, SECRETARIO; DIP. KARLA ALEJANDRA ZAMORA GARCIA, SECRETARIA. RÚBRICAS.
 
-\-------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 487, LXV LEGISLATURA, PERIODICO OFICIAL 36 DE FECHA 5 DE MAYO DE 2013.
 
 ARTÍCULO PRIMERO.- Se reforma la fracción X y se adiciona una fracción XI al artículo 34 de la Ley de Asistencia Social, para quedar como sigue:
@@ -718,13 +712,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. FELIPE DE JESÚS GARZA GONZÁLEZ, PRESIDENTE; DIP. JUDITH IRENE MURGUÍA CORRAL, SECRETARIA; DIP. MANUELA GUILLERMINA RUIZ EZQUEDA, SECRETARIA. RÚBRICAS.
 
-\-------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 160, LXVI LEGISLATURA, PERIODICO OFICIAL 41 BIS DE FECHA 22 DE MAYO DE 2014.
 
 ARTÍCULO ÚNICO.- Se reforma el artículo 4, la fracción IV del artículo 9; se reforman fracciones I, II, IV, VI, VII, XI, XII, XIV, XV, XVI, XVII, XX, XXI y XXII, así mismo se deroga la fracción XVII del artículo 10 y se adicionan las fracciones VIII, IX y X al artículo 11, recorriéndose las subsecuentes fracciones; se adicionan los capítulos XIV, XV y XVI, y se recorren los demás capítulos y artículos de manera subsecuente, se reforma el capítulo XVIII para pasar a ser XXI; todos de la Ley de Asistencia Social, para quedar en los siguientes términos:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor tres días después de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -735,8 +727,6 @@ El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará y di
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (14) catorce días del mes de Mayo del año (2014) dos mil catorce.
 
 DIP. FERNANDO BARRAGÁN GUTIÉRREZ, PRESIDENTE; DIP. ISRAEL SOTO PEÑA, SECRETARIO; DIP. ALICIA GARCÍA VALENZUELA, SECRETARIA. RÚBRICAS.
-
-\-------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 391, LXVI LEGISLATURA, PERIODICO OFICIAL No. 72, DE FECHA 6 DE SEPTIEMBRE DE 2015.
 
@@ -753,8 +743,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (18) dieciocho días del mes de Agosto del año (2015) dos mil quince
 
 DIP. LUIS IVÁN GURROLA VEGA, PRESIDENTE; DIP. AGUSTÍN BERNARDO BONILLA SAUCEDO, SECRETARIO; DIP. ARTURO KAMPFNER DÍAZ, SECRETARIO.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 480. LXVIII LEGISLATURA, PERIODICO OFICIAL No. 105 BIS DE FECHA 24 DE DICIEMBRE DE 2020.
 

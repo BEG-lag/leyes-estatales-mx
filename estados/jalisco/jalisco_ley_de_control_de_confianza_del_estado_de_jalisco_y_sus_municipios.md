@@ -324,7 +324,7 @@ VÍCTOR MANUEL GONZÁLEZ ROMERO
 
 (rúbrica)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25423/LX/15
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25423/LX/15**
 
 PRIMERO. El presente Decreto entrará en vigor el día en que entre en vigor la reforma al artículo 53 de la Constitución Política del Estado de Jalisco, y previa su publicación en el periódico oficial "El Estado de Jalisco".
 

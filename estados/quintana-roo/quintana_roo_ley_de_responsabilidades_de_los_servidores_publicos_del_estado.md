@@ -860,7 +860,7 @@ Gabriela M. Rodríguez Gálvez. Elizama Be Cituk. ARTÍCULOS TRANSITORIOS DE DEC
 
 DECRETO 117 DE LA X LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUINTANA ROO EL 04 DE JUNIO DE 2004.
 
-**T R A N S I T O R I O**
+**TRANSITORIO**
 
 UNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
@@ -872,7 +872,7 @@ Elizama Be Cituk. Pablo De J. Rivero Arceo.
 
 DECRETO 226 DE LA XI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUINTANA ROO EL 27 DE NOVIEMBRE DE 2007.
 
-ARTÍCULO TRANSITORIO:
+**ARTÍCULO TRANSITORIO:**
 
 ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Quintana Roo.
 
@@ -884,7 +884,7 @@ Dr. Juan M. Chang Medina. Lic. Juan C. Pallares Bueno.
 
 DECRETO 335 DE LA XII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUINTANA ROO EL 05 DE NOVIEMBRE DE 2010.
 
-ARTÍCULO TRANSITORIO:
+**ARTÍCULO TRANSITORIO:**
 
 ÚNICO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 

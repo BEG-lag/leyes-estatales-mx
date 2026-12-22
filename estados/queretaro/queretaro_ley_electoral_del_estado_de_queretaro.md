@@ -102,7 +102,7 @@ o) Paridad de género. Principio constitucional que tiene por objetivo lograr la
 
 p) Tribunal Electoral. La autoridad jurisdiccional local en la materia denominada Tribunal Electoral del Estado de Querétaro. (Ref. P.O. No.58, 15-VII-26)
 
-q) Violencia política. Toda acción u omisión ejercida contra las personas, que tiene por objeto o resultado limitar, anular o menoscabar el ejercicio efectivo de los derechos político electorales; la participación y representación política y pública; el desempeño de un cargo, actividad o responsabilidad y la toma de decisiones inherentes a los mismos; y las prerrogativas y funciones públicas. Se entenderá́ por violencia política hacia las mujeres cualquiera de estas conductas cometidas en su perjuicio en razón de género independientemente del mecanismo que se utilice para su comisión, lo cual incluye los digitales o mediáticos. (Adición P.O. No.58, 15-VII-26)
+q) Violencia política. Toda acción u omisión ejercida contra las personas, que tiene por objeto o resultado limitar, anular o menoscabar el ejercicio efectivo de los derechos político electorales; la participación y representación política y pública; el desempeño de un cargo, actividad o responsabilidad y la toma de decisiones inherentes a los mismos; y las prerrogativas y funciones públicas. Se entenderá por violencia política hacia las mujeres cualquiera de estas conductas cometidas en su perjuicio en razón de género independientemente del mecanismo que se utilice para su comisión, lo cual incluye los digitales o mediáticos. (Adición P.O. No.58, 15-VII-26)
 
 Se entenderá que las acciones u omisiones se basan en elementos de género, cuando se dirijan a una mujer por ser mujer; le afecten desproporcionadamente o tengan un impacto diferenciado en ella. (Adición P.O. No.58, 15-VII-26)
 
@@ -140,9 +140,9 @@ En todo caso, deberán atenderse las disposiciones reglamentarias del artículo 
 
 El sufragio es la expresión de la voluntad soberana de la ciudadanía. El voto popular es un derecho y una obligación. El voto es universal, libre, secreto, personal, directo e intransferible para todos los cargos de elección popular en el Estado y las consultas populares. Quedan prohibidos los actos que generen presión o coacción al electorado.
 
-Tiene derecho al voto la ciudadanía con residencia en el Estado y las personas nacidas en el estado que residen en el extranjero que goce del pleno ejercicio de sus derechos políticos electorales, esté incluida en la lista nominal de electores, cuente con credencial para votar y no se encuentre en cualquiera de las restricciones a que se refiera la normatividad aplicable. (Ref. P.O. No. 58, 15-VII-
+Tiene derecho al voto la ciudadanía con residencia en el Estado y las personas nacidas en el estado que residen en el extranjero que goce del pleno ejercicio de sus derechos políticos electorales, esté incluida en la lista nominal de electores, cuente con credencial para votar y no se encuentre en cualquiera de las restricciones a que se refiera la normatividad aplicable. (Ref. P.O. No. 58, 15-VII- 26)
 
-El ejercicio de los derechos y el cumplimiento de las obligaciones de la ciudadanía en el ámbito político electoral se regirá́ por el principio de la no violencia.
+El ejercicio de los derechos y el cumplimiento de las obligaciones de la ciudadanía en el ámbito político electoral se regirá por el principio de la no violencia.
 
 El voto de la ciudadanía con residencia en el extranjero, solo será aplicable para la elección de la gubernatura y se sujetará a lo establecido en la Constitución Política, la Constitución Local, las Leyes Generales y las determinaciones que para tal efecto emita el Instituto.
 
@@ -216,7 +216,7 @@ VII. No ser ministra o ministro de algún culto religioso; y (Ref. P.O. No. 58, 
 
 VIII. No haber sido condenado por sentencia definitiva por delitos contra la vida y la integridad corporal; contra la libertad y seguridad sexuales, el normal desarrollo psicosexual; por violencia familiar, violencia familiar equiparada o doméstica, violación a la intimidad sexual; por violencia política contra las mujeres en razón de género, en cualquiera de sus modalidades y tipos. (Ref. P.O. No. 58, 15-VII-26).
 
-IX. No ser declarada como persona deudora alimentaria morosa. (Adición. P.O. No. 58, 15-VII-
+IX. No ser declarada como persona deudora alimentaria morosa. (Adición. P.O. No. 58, 15-VII- 26).
 
 Para efectos de lo previsto en la fracción V del presente artículo, las candidaturas postuladas deberán manifestar por escrito, bajo protesta de decir verdad, que cumplen con el requisito citado y, en su caso, podrán reincorporarse a sus funciones, después del día de la elección, en términos de esta Ley. (Ref. P.O. No. 58, 15-VII-26).
 
@@ -244,7 +244,7 @@ III. Las personas integrantes del Ayuntamiento que hayan obtenido el triunfo com
 
 VII-26).
 
-IV. Podrán ser electas consecutivamente como candidaturas independientes, las personas integrantes del Ayuntamiento que pierdan o renuncien a su militancia en el partido que las postuló, antes de la mitad de su mandato, para tal efecto deberán reunir los requisitos y procedimientos que establece la normatividad aplicable. (Ref. P.O. No. 58, 15-VII-
+IV. Podrán ser electas consecutivamente como candidaturas independientes, las personas integrantes del Ayuntamiento que pierdan o renuncien a su militancia en el partido que las postuló, antes de la mitad de su mandato, para tal efecto deberán reunir los requisitos y procedimientos que establece la normatividad aplicable. (Ref. P.O. No. 58, 15-VII- 26).
 
 ###### Artículo 17.
 
@@ -998,7 +998,7 @@ Para el desahogo de los asuntos de su competencia, el Consejo General actuará e
 
 La convocatoria a sesión deberá ser notificada cuando menos con dos días de anticipación, tratándose de ordinarias; para el caso de las extraordinarias se podrá hacer hasta el día anterior a la celebración de la misma y de manera excepcional en casos urgentes se podrá convocar el día en que se desahogue la sesión. En todos los casos, la convocatoria deberá señalar los puntos del orden del día que serán tratados.
 
-La persona titular de la Presidencia del Consejo General convocará a sesiones extraordinarias o urgentes cuando lo estime necesario, o a petición de la mayoría de las consejerías electorales o de las representaciones de los partidos políticos, conjunta o separadamente. (Ref. P.O. No. 58, 15-VII-
+La persona titular de la Presidencia del Consejo General convocará a sesiones extraordinarias o urgentes cuando lo estime necesario, o a petición de la mayoría de las consejerías electorales o de las representaciones de los partidos políticos, conjunta o separadamente. (Ref. P.O. No. 58, 15-VII- 26).
 
 Se podrá convocar a sesión urgente a fin de dar cumplimiento a las resoluciones jurisdiccionales o determinaciones del Instituto Nacional.
 
@@ -1712,7 +1712,7 @@ a) Nombre completo y domicilio de la persona representante legal de las niñas, 
 
 b) Nombre completo y domicilio de la niña, niño o adolescente.
 
-c) Anotación de que la persona representante legal de las niñas, niños y adolescentes conoce el propósito y las características del contenido de la propaganda político electoral o mensajes, así́ como el tiempo y espacio en el que se utilice la imagen de la niña, niño o adolescente. En caso de ser necesario se deberá́ realizar la traducción a otro idioma o lengua.
+c) Anotación de que la persona representante legal de las niñas, niños y adolescentes conoce el propósito y las características del contenido de la propaganda político electoral o mensajes, así como el tiempo y espacio en el que se utilice la imagen de la niña, niño o adolescente. En caso de ser necesario se deberá realizar la traducción a otro idioma o lengua.
 
 d) Mención expresa de que se autoriza que la imagen, voz y/o cualquier otro dato de identificación aparezca en la propaganda político electoral o mensajes.
 
@@ -1722,7 +1722,7 @@ f) La firma autógrafa de la persona representante legal de las niñas, niños y
 
 g) Copia del acta de nacimiento de la niña, niño o adolescente o, en su caso, copia del documento necesario para acreditar el vínculo entre dichas personas y la persona representante legal para otorgar el consentimiento; y
 
-II. Opinión de la niña, niño o adolescente cuya imagen busca utilizarse en la propaganda electoral, atendiendo a su edad y desarrollo, misma que deberá́ ser recabada conforme al formato que proporcione la autoridad electoral.
+II. Opinión de la niña, niño o adolescente cuya imagen busca utilizarse en la propaganda electoral, atendiendo a su edad y desarrollo, misma que deberá ser recabada conforme al formato que proporcione la autoridad electoral.
 
 Para el caso de personas menores de seis años, no será necesario recabar la opinión informada, bastará el consentimiento de la persona representante legal de las niñas, niños y adolescentes.
 
@@ -2520,7 +2520,7 @@ Apartado B. En caso de incumplimiento en la postulación de las fórmulas indíg
 
 I. Se requerirá al partido o candidatura independiente para que, en el plazo de cuarenta y ocho horas, contadas a partir de la notificación, rectifique la solicitud de registro de candidaturas, además de apercibirle de que, en caso de no hacerlo, se le tendrá como no presentada la solicitud; y
 
-II. En el caso de cualquier postulación de personas indígenas, se deberá́ acreditar una autoadscripción calificada de quienes pretendan la candidatura.
+II. En el caso de cualquier postulación de personas indígenas, se deberá acreditar una autoadscripción calificada de quienes pretendan la candidatura.
 
 Para tener por satisfecha la acreditación de la auto adscripción calificada, además de la declaración individual de adscripción, se deben presentar elementos objetivos que demuestren el vínculo de la persona con la comunidad a la que pertenecen, a través de los medios de prueba idóneos.
 
@@ -3054,7 +3054,7 @@ Constituyen infracciones a la presente Ley por parte de las personas extranjeras
 
 ###### Artículo 219.
 
-Constituyen infracciones a la presente Ley, por parte de las ministras y ministros de culto, asociaciones, iglesias o agrupaciones de cualquier religión o secta: (Ref. P.O. No. 58,15-VII-
+Constituyen infracciones a la presente Ley, por parte de las ministras y ministros de culto, asociaciones, iglesias o agrupaciones de cualquier religión o secta: (Ref. P.O. No. 58,15-VII- 26).
 
 I. La inducción al electorado a abstenerse de votar o bien a hacerlo a favor o en contra de partidos políticos, coaliciones, candidaturas o candidaturas independientes que participen en el proceso;
 
@@ -3438,8 +3438,6 @@ II. Su revisión, dentro del plazo de cuarenta y ocho horas posteriores a su rec
 
 III. En caso de ser procedente, deberá determinar y realizar las diligencias necesarias para dictar medidas cautelares, dentro del plazo de cuarenta y ocho horas, contadas a partir de que se tengan los elementos para resolver. El pronunciamiento respectivo se podrá impugnar ante el Tribunal Electoral. (Ref. P.O. No. 58, 15-VII-26).
 
-.
-
 ###### Artículo 239.
 
 La denuncia será desechada de plano por la Dirección Ejecutiva de Asuntos Jurídicos sin prevención alguna cuando no reúna los requisitos indicados en las fracciones I y VI, del artículo 237, de esta Ley.
@@ -3624,7 +3622,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS VEINTIDÓS DÍAS DEL MES DE MAYO DEL AÑO DOS MIL VEINTE.
 
-A T E N T A M E N T E QUINCUAGÉSIMA NOVENA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE QUINCUAGÉSIMA NOVENA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. SINUHÉ ARTURO PIEDRAGIL ORTIZ PRESIDENTA Rúbrica
 

@@ -56,6 +56,8 @@ ceremonias o eventos privados
 
 15 Impuestos sobre Nóminas y Asimilables
 
+0
+
 16 Impuestos Ecológicos
 
 8,970,407
@@ -192,7 +194,7 @@ morada conyugal 28,904
 
 27 Servicios en materia de salubridad 0
 
-28 Servicios del registro único de personas acreditadas 29 Servicios que presta la Dirección de Zona Federal Marítimo
+28 Servicios del registro único de personas acreditadas 0 29 Servicios que presta la Dirección de Zona Federal Marítimo
 
 Terrestre 2,550,300
 
@@ -388,7 +390,9 @@ federales no fiscales) 0
 
 TRANSFERENCIAS, ASIGNACIONES, SUBSIDIOS Y
 
-SUBVENCIONES,Y PENSIONES Y JUBILACIONES
+9 0
+
+SUBVENCIONES,Y PENSIONES Y JUBILACIONES 0
 
 91 Transferencias y asignaciones
 
@@ -401,6 +405,8 @@ SUBVENCIONES,Y PENSIONES Y JUBILACIONES
 1 Del gobierno federal 0
 
 2 Del gobierno del estado 0
+
+0
 
 95 Pensiones y jubilaciones
 

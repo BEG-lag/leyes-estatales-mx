@@ -219,7 +219,7 @@ ARTÍCULO PRIMERO.- La presente Ley entrará en vigor el día de su publicación
 
 ARTÍCULO SEGUNDO.- Los ayuntamientos en un plazo no mayor a 90 días hábiles, contado a partir de la entrada en vigor de la presente Ley, deberán emitir o adecuar los Reglamentos necesarios, en los términos del presente ordenamiento.
 
-TRANSITORIO DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -229,7 +229,7 @@ LEY 81, B. O. No. 51, sección V, de fecha 27 de junio de 2013.
 
 DECRETO No. 148; B. O. No. 10, sección III, de fecha 03 de agosto de 2017, que reforma la fracción II del artículo 17.
 
-I N D I C E
+INDICE
 
 LEY QUE ESTABLECE LAS BASES PARA QUE LOS AYUNTAMIENTOS
 

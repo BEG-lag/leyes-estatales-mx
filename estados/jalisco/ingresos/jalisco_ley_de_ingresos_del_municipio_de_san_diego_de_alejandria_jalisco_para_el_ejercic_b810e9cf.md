@@ -4,7 +4,7 @@ slug: jalisco_ley_de_ingresos_del_municipio_de_san_diego_de_alejandria_jalisco_p
 kind: ley
 jurisdiction: Jalisco
 last_reform: '2026-11-10'
-articles: 93
+articles: 94
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Ingresos/Ley%20de%20Ingresos%20del%20Municipio%20de%20San%20Diego%20de%20Alejandr%C3%ADa,%20Jalisco%20para%20el%20ejercicio%20fiscal%202026-081226.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
@@ -823,7 +823,11 @@ IV. Arrendamiento o concesión de excusados y baños públicos en bienes de domi
 
 V. Arrendamiento de inmuebles de dominio público para anuncios eventuales, por metro cuadrado diariamente, de \$57.71 hasta \$115.41
 
-VI. Arrendamiento de inmuebles de dominio público para anuncios permanentes, por metro cuadrado mensualmente, de: \$34.12 hasta \$68.24 Artículo 37.- El importe de las rentas o de los ingresos por las concesiones de otros bienes muebles o inmuebles, propiedad del municipio de dominio público, no especificados en el artículo anterior, será fijado en los contratos respectivos, previo acuerdo del Ayuntamiento y en los términos del artículo 180 de la Ley de Hacienda Municipal del Estado de Jalisco.
+VI. Arrendamiento de inmuebles de dominio público para anuncios permanentes, por metro cuadrado mensualmente, de: \$34.12 hasta \$68.24
+
+###### Artículo 37.
+
+El importe de las rentas o de los ingresos por las concesiones de otros bienes muebles o inmuebles, propiedad del municipio de dominio público, no especificados en el artículo anterior, será fijado en los contratos respectivos, previo acuerdo del Ayuntamiento y en los términos del artículo 180 de la Ley de Hacienda Municipal del Estado de Jalisco.
 
 ###### Artículo 38.
 

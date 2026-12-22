@@ -1844,7 +1844,7 @@ Cuando proceda el pago de la reparación, el fondo registrará el fallo judicial
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que se expide la LEY DE VÍCTIMAS DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el 6 de diciembre de 2019, Número 5, Sexta Sección, Tomo DXXXVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que se expide la LEY DE VÍCTIMAS DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el 6 de diciembre de 2019, Número 5, Sexta Sección, Tomo DXXXVI).**
 
 PRIMERO. La presente Ley deberá ser publicada en el Periódico Oficial del Estado y entrará en vigor el primero de enero de dos mil veinte, con la Ley de Egresos del Estado de Puebla para el ejercicio fiscal respectivo.
 
@@ -1866,7 +1866,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 26, el acápite y la fracción I del 31 de la Ley de Víctimas del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 4 de octubre de 2024, Número 3, Quinta Sección, Tomo DXCIV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 26, el acápite y la fracción I del 31 de la Ley de Víctimas del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 4 de octubre de 2024, Número 3, Quinta Sección, Tomo DXCIV).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

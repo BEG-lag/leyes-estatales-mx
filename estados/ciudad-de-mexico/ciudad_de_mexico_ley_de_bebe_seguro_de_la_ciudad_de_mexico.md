@@ -142,9 +142,7 @@ XVII. Reglamento: Reglamento de la presente Ley;
 
 XVIII. Seguridad alimentaria: La seguridad alimentaria comprende el acceso en todo momento a comida suficiente para llevar una vida activa y sana, lo cual está asociado a los conceptos de estabilidad, suficiencia y variedad de los alimentos.
 
-C A P Í T U L O I I
-
-D E L A C O B E R T U R A P A R A L A S N I Ñ A S Y L O S N I Ñ O S D E 0 A 1 2 M E S E S
+#### CAPÍTULO II · DE LA COBERTURA PARA LAS NIÑAS Y LOS NIÑOS DE 0 A 12 MESES
 
 ###### Artículo 7.
 
@@ -212,7 +210,7 @@ VI. Acudir mensual o periódicamente a una consulta médica de control y observa
 
 El DIF-CDMX podrá suspender y en su caso cancelar el apoyo económico a los derechohabientes de esta ley, por incumplimiento de cualquiera de las obligaciones establecidas en ella o en la normatividad regulatoria, en las leyes aplicables o en el Convenio respectivo o bien cuando se detecte el incumplimiento en alguno de los requisitos señalados en el Reglamento de la presente Ley o las Reglas de Operación vigentes del Programa, entre ellas, cuando la niña o niño se encuentre en el rango de 0 a 6 meses y la madre del derechohabiente no proporcione lactancia materna exclusiva, sin una razón médica.
 
-C A P Í T U L O I I I D E L P R O C E D I M I E N T O , S U P E R V I S I Ó N Y C O N T R O L
+#### CAPÍTULO III · DEL PROCEDIMIENTO, SUPERVISIÓN Y CONTROL
 
 ###### Artículo 17.
 
@@ -230,7 +228,7 @@ Cuando la autoridad en sus facultades de revisión del trámite detecte falsedad
 
 Asimismo, hará de conocimiento a la Contraloría Interna, y en su caso, a través del área Jurídica, presentará la denuncia de hechos posiblemente constitutivos de delito ante el Ministerio Público.
 
-C A P Í T U L O I V D E L O S R E Q U I S I T O S D E A C C E S O Y P E R M A N E N C I A
+#### CAPÍTULO IV · DE LOS REQUISITOS DE ACCESO Y PERMANENCIA
 
 ###### Artículo 20.
 
@@ -256,13 +254,13 @@ En caso de que el interesado considere incumplimiento de cualquier disposición 
 
 Los requisitos, derechos, obligaciones, procedimientos y plazos para que las personas derechohabientes puedan acceder al disfrute de los beneficios de este programa social, serán difundidos por el DIF-CDMX y estarán plasmados en carteles distribuidos en los Centros de Desarrollo Comunitario del mismo, alcaldías y colonias de alta pobreza, determinadas por el área que opera el programa; así como en hospitales materno infantiles de la Secretaría de Salud de la Ciudad de México.
 
-C A P Í T U L O V I D E L A S S A N C I O N E S A P L I C A B L E S A L O S S E R V I D O R E S P Ú B L I C O S R E S P O N S A B L E S D E A P L I C A R L A P R E S E N T E L E Y
+#### CAPÍTULO VI · DE LAS SANCIONES APLICABLES A LOS SERVIDORES PÚBLICOS RESPONSABLES DE APLICAR LA PRESENTE LEY
 
 ###### Artículo 24.
 
 Los servidores públicos de la Ciudad de México serán responsables por todo acto u omisión que viole, infrinja, incumpla o contraríe las disposiciones de esta Ley, y la Ley Federal de Responsabilidades de los Servidores Públicos.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO.- La presente Ley entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal, en consecuencia túrnese al Jefe de Gobierno del Distrito Federal para su promulgación y publicación en la Gaceta Oficial del Distrito Federal y en el Diario Oficial de la Federación para su mayor difusión.
 
@@ -278,13 +276,13 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los diecinueve días del mes de diciembre del año dos mil dieciséis.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ABROGA LA FRACCIÓN III, SE REFORMA LA FRACCIÓN IV Y SE ADICIONA UN ÚLTIMO PÁRRAFO AL ARTÍCULO 9 DE LA LEY DE BEBE SEGURO DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 3 DE DICIEMBRE DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ABROGA LA FRACCIÓN III, SE REFORMA LA FRACCIÓN IV Y SE ADICIONA UN ÚLTIMO PÁRRAFO AL ARTÍCULO 9 DE LA LEY DE BEBE SEGURO DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 3 DE DICIEMBRE DE 2019.**
 
 ÚNICO. - El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
 Palacio Legislativo del Congreso de la Ciudad de México, a los veinticuatro días del mes de septiembre del año dos mil diecinueve. POR LA MESA DIRECTIVA.- DIPUTADA ISABELA ROSALES HERRERA, PRESIDENTA.- DIPUTADA MARTHA SOLEDAD VENTURA ÁVILA, SECRETARIA.- DIPUTADA MARGARITA SALDAÑA HERNÁNDEZ, SECRETARIA.- (Firmas) Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los cinco días del mes de noviembre del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN II DEL ARTÍCULO 2, EL PRIMER PÁRRAFO DEL ARTÍCULO 3, LA FRACCIÓN I DEL ARTÍCULO 4, LA FRACCIÓN V DEL ARTÍCULO 5, Y, EL ARTÍCULO 13; TODOS ELLOS DE LA LEY DE BEBÉ SEGURO DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 02 DE MARZO DE 2021.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN II DEL ARTÍCULO 2, EL PRIMER PÁRRAFO DEL ARTÍCULO 3, LA FRACCIÓN I DEL ARTÍCULO 4, LA FRACCIÓN V DEL ARTÍCULO 5, Y, EL ARTÍCULO 13; TODOS ELLOS DE LA LEY DE BEBÉ SEGURO DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 02 DE MARZO DE 2021.**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -292,7 +290,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los dieciocho días 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, al primer día del mes de marzo del año dos mil veintiuno.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LAS FRACCIONES III Y IV DEL ARTÍCULO 2; LA FRACCIÓN XIII DEL ARTÍCULO 6; EL ARTÍCULO 12; EL PÁRRAFO SEGUNDO Y TERCERO DEL ARTÍCULO 22 Y EL ARTÍCULO 23 DE LA LEY DE BEBÉ SEGURO DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL DÍA 12 DE DICIEMBRE DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LAS FRACCIONES III Y IV DEL ARTÍCULO 2; LA FRACCIÓN XIII DEL ARTÍCULO 6; EL ARTÍCULO 12; EL PÁRRAFO SEGUNDO Y TERCERO DEL ARTÍCULO 22 Y EL ARTÍCULO 23 DE LA LEY DE BEBÉ SEGURO DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL DÍA 12 DE DICIEMBRE DE 2022.**
 
 PRIMERO.- Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -302,7 +300,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintidós días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los nueve días del mes de diciembre del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 5o DE LA LEY DE BEBÉ SEGURO DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE ABRIL DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 5o DE LA LEY DE BEBÉ SEGURO DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE ABRIL DE 2023.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno para su publicación en la Gaceta Oficial de la Ciudad de México.
 

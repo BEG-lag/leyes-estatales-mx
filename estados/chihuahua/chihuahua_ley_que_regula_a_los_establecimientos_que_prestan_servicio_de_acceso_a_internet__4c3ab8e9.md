@@ -213,7 +213,7 @@ Publicado en el Periódico Oficial del Estado No. 15 del 22 de febrero de 2017
 
 ARTÍCULO TRIGÉSIMO QUINTO.- Se reforma el artículo 13, fracción II de la Ley que Regula a los Establecimientos que Prestan Servicio de Acceso a Internet en el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de conformidad a lo dispuesto por el último párrafo del artículo 202 de la Constitución Política del Estado de Chihuahua.
 
@@ -251,4 +251,4 @@ CAPÍTULO VII DE LA DEFENSA JURÍDICA DE LOS PARTICULARES | 15
 
 TRANSITORIOS | DEL PRIMERO AL TERCERO
 
-TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.E. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.E. | DEL PRIMERO AL TERCERO**

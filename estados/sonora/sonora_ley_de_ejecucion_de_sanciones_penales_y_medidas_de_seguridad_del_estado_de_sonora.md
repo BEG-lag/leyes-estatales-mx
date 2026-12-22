@@ -2411,7 +2411,7 @@ Artículo Quinto.
 
 El Congreso del Estado, en el presupuesto de Egresos del Gobierno del Estado del Ejercicio fiscal de 2013, previa propuesta del Poder Ejecutivo y Judicial del Estado, aprobará los recursos económicos necesarios para proveer los recursos humanos y materiales indispensables para implementar el nuevo sistema de ejecución de sanciones penales y medidas de seguridad en el Estado.
 
-TRANSITORIOS DEL DECRETO 18
+**TRANSITORIOS DEL DECRETO 18**
 
 Artículo Primero.-
 
@@ -2421,7 +2421,7 @@ Artículo Segundo.-
 
 Se derogan todas aquellas disposiciones que se opongan al presente Decreto.
 
-TRANSITORIO DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -2433,7 +2433,7 @@ Decreto 18; B. O. No. 48 sección VII, de fecha 14 de diciembre de 2015, que ref
 
 DECRETO No. 148; B. O. No. 10, sección III, de fecha 03 de agosto de 2017, que reforma el artículo 35 BIS C.
 
-I N D I C E
+INDICE
 
 LEY DE EJECUCIÓN DE SANCIONES PENALES Y MEDIDAS DE SEGURIDAD
 
@@ -2631,4 +2631,4 @@ CAPÍTULO ÚNICO………………………………………………………�
 
 CAUSAS DE EXTINCIÓN………………………………………………………………………………..67
 
-T R A N S I T O R I O S…………………………………………………………………………………68
+TRANSITORIO S…………………………………………………………………………………68

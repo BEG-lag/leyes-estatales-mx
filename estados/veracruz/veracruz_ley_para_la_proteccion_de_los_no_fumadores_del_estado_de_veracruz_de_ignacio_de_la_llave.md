@@ -4,7 +4,7 @@ slug: veracruz_ley_para_la_proteccion_de_los_no_fumadores_del_estado_de_veracruz
 kind: ley
 jurisdiction: Veracruz
 last_reform: '2020-02-04'
-articles: 53
+articles: 54
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/LPNOFUMADORES04022020.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
@@ -291,9 +291,11 @@ En las zonas exclusivas para fumar ubicadas al aire libre a las que se refiere e
 
 Los propietarios, poseedores o responsables de los establecimientos mercantiles, oficinas, industrias o empresas de que se trate serán responsables en forma subsidiaria con el infractor, si existiere alguna persona fumando fuera de las áreas destinadas para ello, previa responsabilidad por omisión en adoptar las medidas que impidan el consumo de tabaco en lugares no permitidos.
 
-#### CAPÍTULO V
+#### CAPÍTULO V · DE LAS ACCIONES DE PREVENCIÓN Y PROTECCIÓN CONTRA EL TABAQUISMO
 
-DE LAS ACCIONES DE PREVENCIÓN Y PROTECCIÓN CONTRA EL TABAQUISMO Artículo 25. El Ejecutivo del Estado, por conducto de la Secretaría, promoverá las medidas necesarias para prevenir y atender el tabaquismo entre los servidores públicos estatales. Igual responsabilidad tendrán los Ayuntamientos en lo que respecta a los servidores públicos de sus dependencias y entidades.
+###### Artículo 25.
+
+El Ejecutivo del Estado, por conducto de la Secretaría, promoverá las medidas necesarias para prevenir y atender el tabaquismo entre los servidores públicos estatales. Igual responsabilidad tendrán los Ayuntamientos en lo que respecta a los servidores públicos de sus dependencias y entidades.
 
 ###### Artículo 26.
 
@@ -493,7 +495,7 @@ Rúbrica Rúbrica
 
 Por lo tanto en atención a lo dispuesto por e artículo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/002414 de los diputados Presidente y Secretario de la Sexagésima Segunda Legislatura del Honorable Congreso del Estado, mando se publique y se le de cumplimiento. Residencia del Poder Ejecutivo Estatal, a los veintitrés días del mes de diciembre del año dos mil once.
 
-A t e n t a m e n t e Sufragio efectivo. No reelección Dr. Javier Duarte de Ochoa Gobernador del Estado Rúbrica
+Atentamente Sufragio efectivo. No reelección Dr. Javier Duarte de Ochoa Gobernador del Estado Rúbrica
 
 Folio 061 A CONTINUACIÓN SE TRANSCRIBEN LOS ARTICULOS TRANSITORIOS DE LOS DECRETOS DE REFORMA A LA PRESENTE LEY.
 

@@ -1502,7 +1502,7 @@ Es responsabilidad de los centros educativos, hospitales, clínicas, centros de 
 
 Tratándose de violencia familiar se deberá comunicar a la Fiscalía General del Estado para que ésta proceda en los términos previstos para este tipo de casos.
 
-#### CAPITULO II · DE LOS CENTROS DE REFUGIO TEMPORAL PARA MUJERES VÍCTIMAS DE
+#### CAPITULO II · DE LOS CENTROS DE REFUGIO TEMPORAL PARA MUJERES VÍCTIMAS DE VIOLENCIA
 
 ###### Artículo 63.
 

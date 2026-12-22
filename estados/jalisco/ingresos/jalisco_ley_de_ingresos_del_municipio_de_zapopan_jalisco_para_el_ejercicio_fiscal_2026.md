@@ -996,8 +996,6 @@ BASE FISCAL
 
 Límite Inferior | Limite Superior | Cuota fija | Tasa para Aplicarse sobre el Excedente del Límite Inferior
 
-\$ |
-
 0.01 | 620,100.00 | 0.00 | 0.0002300
 
 620,100.01 | 944,864.00 | 142.63 | 0.0002300
@@ -5970,13 +5968,13 @@ En el caso de actividades recreativas o lúdicas que generen conflictos vecinale
 
 20.- Por estacionar, conducir o permitir que se tripulen vehículos en las banquetas y demás lugares exclusivos para el peatón; de: 18.95 a 75.91 UMA
 
-21.- Por impedir o estorbar el estacionamiento de vehículos en sitios permitidos, así́ como colocar objetos en áreas de estacionamiento de uso común con el propósito de reservarlos como de uso privado, sin que medie permiso o autorización de la autoridad competente; de: 33.84 a 69.44 UMA
+21.- Por impedir o estorbar el estacionamiento de vehículos en sitios permitidos, así como colocar objetos en áreas de estacionamiento de uso común con el propósito de reservarlos como de uso privado, sin que medie permiso o autorización de la autoridad competente; de: 33.84 a 69.44 UMA
 
 22.- Por prestar algún servicio sin que le sea solicitado y molestar de cualquier manera a quien lo reciba para obtener un pago por el mismo; de:
 
 1.10 a 42.67 UMA
 
-23.- Por maltratar, ensuciar, pintar, pegar o promocionar signos, símbolos, palabras, figuras o imágenes o hacer uso indebido de las fachadas de los edificios públicos o privados, casa habitación monumentos, vehículos, bienes públicos o privados sin autorización del propietario, arrendatario o poseedor, siempre y cuando no exista querella de la parte afectada; se agravará la sanción si los contenidos tienen un claro sesgo sexista, violento, diversifóbico y discriminatorio de cualquier tipo; de: 138.89 a 243.06 UMA
+23.- Por maltratar, ensuciar, pintar, pegar o promocionar signos, símbolos, palabras, figuras o imágenes o hacer uso indebido de las fachadas de los edificios públicos o privados, casa habitación monumentos, vehículos, bienes públicos o privados sin autorización del propietario, arrendatario o poseedor, siempre y cuando no exista querella de la parte afectada; se agravará la sanción si los contenidos tienen un claro sesgo sexista, violento, diversifóbico y discriminatorio de cualquier tipo; de: 138.89 a 243.06 UMA
 
 24.- Por solicitar con falsedad los servicios de policía, ambulancia, bomberos o de establecimientos médicos o asistenciales públicos y/o provocar por falsas alarmas, la movilización de los diversos cuerpos de seguridad federales, estatales o municipales o de los grupos de socorro y asistencia, mediante llamadas telefónicas, sistemas de alarma o por cualquier otro medio; de:
 

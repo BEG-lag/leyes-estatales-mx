@@ -3259,11 +3259,7 @@ DIP. MARÍA DEL ROCÍO REBOLLO MENDOZA PRESIDENTA, DIP. OCTAVIO ULISES ADAME SEC
 
 DECRETO 186, LXX LEGISLATURA, PERIODICO OFICIAL No. 65 BIS DE FECHA 14 DE AGOSTO DE 2025.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 *FE DE ERRATAS AL DECRETO 186, LXX LEGISLATURA, PERIODICO OFICIAL No. 67 BIS DE FECHA 21 DE AGOSTO DE 2025.*
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 394, LXX LEGISLATURA, PERIODICO OFICIAL No. 38 DE FECHA 10 DE MAYO DE 2026.
 
@@ -3284,8 +3280,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (30) treinta días del mes de abril del año (2026) dos mil veintiséis.
 
 DIP. GABRIELA VÁZQUEZ CHACÓN, PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 530, LXX LEGISLATURA, PERIODICO OFICIAL No. 89 BIS DE FECHA 05 DE NOVIEMBRE DE 2026.
 

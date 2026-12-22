@@ -84,8 +84,6 @@ DIP. israel soto peña, PRESIDENTE; DIP. JOSÉ ALFREDO MARTÍNEZ NúÑEZ, SECRET
 
 decreto 186, lxvi legislatura, periodico oficial 92 de fecha 16 de noviembre de 2014.
 
-\---------------------------------------------------------------------------------------------------------------------
-
 DECRETO 394, LXVI LEGISLATURA, PERIODICO OFICIAL 72 DE FECHA 6 DE SEPTIEMBRE DE 2015.
 
 ARTICULO ÚNICO.- Se adiciona un párrafo tercero al artículo 6 y un párrafo segundo al artículo 7, ambos de la Ley de Indulto para el Estado de Durango, para quedar como sigue:

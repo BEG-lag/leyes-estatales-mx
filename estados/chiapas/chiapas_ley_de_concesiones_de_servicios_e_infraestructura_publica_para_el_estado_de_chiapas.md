@@ -708,7 +708,7 @@ MANUEL VELASCO COELLO, GOBERNADOR DEL ESTADO.- OSCAR EDUARDO RAMIREZ AGUILAR, SE
 
 (ÚLTIMA REFORMA PUBLICADA EN EL P. O. NUM 368-3ª. SECC. DE FECHA 23 DE MAYO 2018.)
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

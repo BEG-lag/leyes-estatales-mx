@@ -154,7 +154,7 @@ c) Hacer públicos los documentos que hayan sido entregados para su inscripción
 
 d) Hacer público el cronograma de audiencias en donde se entrevistará a los postulantes; y
 
-e) Las audiencias serán públicas en las que se invitará a participar a investigadores, académicos y a organizaciones de la sociedad civil, especialistas en la materia.
+e) Las audiencias serán públicas en las que se invitará a participar a investigadores, académicos y a organizaciones de la sociedad civil, especialistas en la materia.
 
 ###### Artículo 11.
 

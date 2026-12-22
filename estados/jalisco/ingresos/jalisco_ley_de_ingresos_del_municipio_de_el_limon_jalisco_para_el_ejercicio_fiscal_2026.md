@@ -3088,8 +3088,6 @@ IV. Enajenación de bienes inmuebles, siempre y cuando se cumplan las disposicio
 
 V. Otros productos de capital no especificados.
 
-.
-
 ### TÍTULO SEXTO · APROVECHAMIENTOS
 
 #### CAPÍTULO PRIMERO · APROVECHAMIENTOS DE TIPO CORRIENTE
@@ -3620,21 +3618,9 @@ Datos Informativos
 
 1\. Ingresos Derivados de Financiamientos con Fuente de Pago de Recursos de Libre Disposición \*\*
 
-\-
-
-\-
-
 2\. Ingresos Derivados de Financiamientos con Fuente de Pago de Transferencias Federales Etiquetadas
 
-\-
-
-\-
-
 3\. Ingresos Derivados de Financiamiento
-
-\-
-
-\-
 
 Formato 7 c) Resultados de Ingresos - LDF
 
@@ -3726,15 +3712,7 @@ Datos Informativos
 
 1\. Ingresos Derivados de Financiamientos con Fuente de Pago de Recursos de Libre Disposición \*\*
 
-\-
-
-\-
-
 2\. Ingresos Derivados de Financiamientos con Fuente de Pago de Transferencias Federales Etiquetadas
-
-\-
-
-\-
 
 3\. Ingresos Derivados de Financiamiento
 
@@ -3751,5 +3729,3 @@ APROBACIÓN: 28 de noviembre de 2025
 PUBLICACIÓN: 23 de diciembre de 2028 sec. XVIII
 
 VIGENCIA: 1 de enero de 2026
-
-PAGE \\\* MERGEFORMAT99

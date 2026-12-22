@@ -631,7 +631,7 @@ Arturo Zamora Jiménez
 
 (rúbrica)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27947/LXII/20
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27947/LXII/20**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

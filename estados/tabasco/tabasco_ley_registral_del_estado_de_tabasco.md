@@ -38,6 +38,8 @@ II. Las normas legales con las cuales el Estado proporcionará el servicio de da
 
 III. Las bases normativas para la organización y funcionamiento de la Coordinación Catastral y Registral de la Secretaría de Planeación y Finanzas.
 
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
+
 ###### Artículo 3.
 
 Todos los bienes inmuebles ubicados dentro del territorio del Estado de Tabasco, deberán estar manifestados y requisitados en el catastro e inscritos en la Coordinación Catastral y Registral de la Secretaría de Planeación y Finanzas.
@@ -61,6 +63,8 @@ IV. CONSENTIMIENTO: Para que en los asientos inscritos exista una modificación,
 V. PRELACIÓN: Los actos inscritos en la Coordinación Catastral y Registral de la Secretaría de Planeación y Finanzas producirán sus efectos desde el día y la hora en que el documento se presente en la oficina registral;
 
 VI. CALIFICACIÓN: Todo documento presentado para su registro debe ser examinado por el Registrador en cuanto a sus elementos de existencia y validez, a fin de que satisfaga los requisitos señalados por la Ley Registral del Estado de Tabasco;
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 VII. INSCRIPCIÓN: Corresponde a todo asiento o captura que se realice en la Coordinación Catastral y Registral de la Secretaría de Planeación y Finanzas sobre los bienes inmuebles y una vez inscritos produce efectos jurídicos frente a terceros;
 
@@ -326,6 +330,8 @@ asientos registrales correctamente bajo su responsabilidad y supervisión; y
 
 VI. Los demás que las disposiciones legales le confieran; así como aquellas que sean inherentes al área de su competencia.
 
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
+
 Para determinar el importe de los derechos registrales que deban ser cubiertos por los usuarios, se estará a lo establecido en la Ley de Hacienda del Estado de Tabasco. Sólo por excepción, y en términos legales debidamente justificados, se eximirá del pago de las contribuciones a quienes están en los supuestos normativos correspondientes, a la falta de este requisito se denegará el servicio sin responsabilidad del personal de la Coordinación.
 
 ###### Artículo 24.
@@ -366,6 +372,8 @@ c) Búsquedas de Antecedentes Registrales por índices de libro o de conclusión
 
 Los documentos registrables son los establecidos en el Libro Segundo, Título Octavo, Capitulo II del Código Civil para el Estado de Tabasco, concernientes a los títulos sujetos a registro y de los efectos legales de los mismos, así como los que se dispongan en otras leyes. También serán sujetos de dicho registro las medidas cautelares dictadas por el juez competente, previa petición a éste del agente del Ministerio Público legitimado para el caso, en los términos de la Ley de Extinción de Dominio del Estado de Tabasco.
 
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
+
 ###### Artículo 26.
 
 Sólo se registrarán actos en la Coordinación u Oficina Registral que le corresponda por su circunscripción; no podrán ser inscritos títulos traslativos de dominio ó gravámenes sobre bienes inmuebles sin que estén previamente inscritos.
@@ -396,7 +404,11 @@ Toda calificación y posterior inscripción de los actos jurídicos que se efect
 
 La Coordinación, para el cumplimiento de sus fines y una adecuada prestación del servicio registral, contará con un programa informático en su oficina central y en las registrales, que se integrará con una base de datos de almacenamiento, a través de la cual se realizará la captura, almacenamiento, custodia, seguridad, consulta, reproducción, digitalización, verificación, administración y transmisión. De la información contenida en dicho programa se expedirán las constancias y certificaciones de los actos procedentes.
 
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
+
 Para este efecto, la Coordinación contará con un Manual del Usuario del Sistema en el que se especificaran los usos y formas de efectuar su manejo, y sus respectivos manuales de organización y de procedimientos que especifiquen las funciones y atribuciones de cada unidad y servidor público que intervenga en el procedimiento registral.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 ###### Artículo 31.
 
@@ -613,6 +625,8 @@ La Secretaría llevará un control de los certificados de firma electrónica vig
 La Coordinación enviará un registro de firmas autógrafas de los registradores, a la Procuraduría Fiscal para actualizar el acervo de los servidores públicos a quienes les esté encomendada la fe pública registra.
 
 #### CAPÍTULO QUINTO · DE LA CLASIFICACIÓN DE INSCRIPCIONES.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 ###### Artículo 47.
 
@@ -876,9 +890,13 @@ Se exceptúan de ser inscritos en este apartado, los poderes de las personas jur
 
 #### CAPÍTULO DÉCIMO TERCERO · DEL PROCEDIMIENTO REGISTRAL
 
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
+
 ###### Artículo 73.
 
 El interesado o su representante o bien el Fedatario público, en el Área de Gestión Documental de la Oficina Central o de las Registrales que corresponda, presentará su solicitud en el formato autorizado, acompañada del testimonio o documentos legibles, en original o copia certificada, de los señalados en la ley en el que conste el acto a Inscribir, en dos tantos, y acreditando haber efectuado el pago de los impuestos y derechos que se encuentran establecidos en la Ley de Hacienda del Estado.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 Cuando en un mismo documento consten varios actos registrables en distintas secciones u oficinas de la Coordinación, el interesado señalará este supuesto en los formatos autorizados, debiendo comprobar el pago de derechos respectivo por cada movimiento solicitado.
 
@@ -903,6 +921,8 @@ V. Entrega al solicitante.
 Los documentos traslativos de dominio deberán ser inscritos ante el Registro Público de la Propiedad de su jurisdicción, para posteriormente a ello y bajo la absoluta responsabilidad del Notario autorizante, se procedan a ser manifestados ante las dependencias catastrales municipales competentes.
 
 El Reglamento de esta Ley especificará los tiempos de respuesta y entrega de documentos de acuerdo a cada trámite.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 ###### Artículo 74.
 
@@ -986,6 +1006,8 @@ Si durante la vigencia de las anotaciones correspondientes a los avisos menciona
 
 El aviso preventivo no cerrará el folio.
 
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
+
 ###### Artículo 82.
 
 El servidor público con facultades de registrador procederá a la suspensión de la inscripción en el sistema informático de la Coordinación en los casos que en un documento se encuentren defectos u omisiones subsanables, para lo cual emitirá un reporte de prevención al interesado para que en el término de seis días hábiles contados a partir del día siguiente de notificada la prevención, subsane la deficiencia.
@@ -1013,6 +1035,8 @@ Aquellos que no sean retirados dentro de los treinta días naturales siguientes 
 ###### Artículo 86.
 
 De la resolución que determine la suspensión o la denegación del servicio, el Registrador o funcionario con facultades de registrador, en un término máximo de setenta y dos horas, la hará del conocimiento del superior jerárquico correspondiente fundando y motivando su determinación.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 ###### Artículo 87.
 
@@ -1075,6 +1099,8 @@ Incurrirán también en responsabilidad quienes por sí o por interpósita perso
 daño patrimonial al Gobierno del Estado de Tabasco. Lo anterior no
 
 eximirá de la responsabilidad penal en que se incurra.
+
+*REFORMADO P.O. 7753 C 24 DE DICIEMBRE DE 2016*
 
 ###### Artículo 93.
 

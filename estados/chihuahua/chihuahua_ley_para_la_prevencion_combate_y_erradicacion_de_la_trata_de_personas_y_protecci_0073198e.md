@@ -614,7 +614,7 @@ SEGUNDO.- Se derogan las disposiciones que se opongan al presente Decreto.
 
 TERCERO.- De existir recursos en el Fondo Estatal de Protección y Asistencia a las Víctimas de los Delitos en Materia de Trata de Personas, creado mediante ARTÍCULO SÉPTIMO del Decreto No.1201/2013 X P.E., publicado en el Periódico Oficial del Estado el 10 de mayo de 2014, deberán ser transferidos al Fondo Estatal para la Prevención, Combate y Erradicación de la Trata de Personas y Protección, Atención y Asistencia a las Víctimas creado mediante Decreto No. LXV/EXLEY/0384/2017 I P.O., publicado el 14 de octubre de 2017 en el Periódico Oficial del Estado.
 
-**T R A N S I T O R I O**
+**TRANSITORIO**
 
 ARTÍCULO ÚNICO.- Con fundamento en lo que expresa el artículo 183 de la Ley Orgánica del Poder Legislativo del Estado de Chihuahua, mándese promulgar el presente Decreto con las observaciones aceptadas.
 
@@ -648,6 +648,6 @@ CAPÍTULO OCTAVO DEL FONDO ESTATAL PARA LA PREVENCIÓN, COMBATE Y ERRADICACIÓN 
 
 TRANSITORIOS | DEL PRIMERO AL SEXTO
 
-TRANSITORIOS DEL DEC. LXV/RFLEY/0759/2018 II P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DEC. LXV/RFLEY/0759/2018 II P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DEC. LXV/RFDEC/0846/2018 XV P.E. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DEC. LXV/RFDEC/0846/2018 XV P.E. | DEL PRIMERO AL TERCERO**

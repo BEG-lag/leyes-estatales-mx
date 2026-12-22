@@ -4,7 +4,7 @@ slug: san_luis_potosi_ley_de_proteccion_a_los_animales_para_el_estado_de_san_lui
 kind: ley
 jurisdiction: San Luis Potosí
 last_reform: '2026-10-16'
-articles: 147
+articles: 153
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/05/Ley%20de%20Proteccion%20a%20los%20Animales%20%28al%2028%20de%20mayo%20de%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
@@ -388,7 +388,9 @@ Una vez cumplidos los requisitos, el ayuntamiento deberá proporcionar al Protec
 
 Los Ayuntamientos tienen la obligación de difundir y promover el registro de animales comunitarios.
 
-ARTÍCULO 46 Quinque. El registro de animales comunitarios será permanente, por lo que las autoridades competentes, deberán establecer periodos específicos de registro.
+###### ARTÍCULO 46 Quinque.
+
+El registro de animales comunitarios será permanente, por lo que las autoridades competentes, deberán establecer periodos específicos de registro.
 
 ###### ARTÍCULO 46 Sexties.
 
@@ -970,27 +972,37 @@ IX. Cumplir con los requisitos establecidos en el presente ordenamiento para los
 
 *CAPÍTULO COMPLETO ADICIONADO EN EL P.O DEL EDO. DEL 21 DE MARZO DE 2025*
 
-#### Capitulo III Bis · De las guarderías, hoteles, spas y pensiones
+#### Capitulo III Bis · De las guarderías, hoteles, spas y pensiones
 
 *ADICIONADO EN P.O. DEL EDO EL 21 DE MARZO DE 2025*
 
-ARTÍCULO 99 BIS. Se consideran como guarderías, hoteles, spas y pensiones, los espacios físicos en los que se ofrecen diversos servicios para el cuidado y atención de animales de compañía por un tiempo determinado.
+###### ARTÍCULO 99 BIS.
+
+Se consideran como guarderías, hoteles, spas y pensiones, los espacios físicos en los que se ofrecen diversos servicios para el cuidado y atención de animales de compañía por un tiempo determinado.
 
 *ADICIONADO EN P.O. DEL EDO EL 21 DE MARZO DE 2025*
 
-ARTÍCULO 99 TER. Los lugares denominados guarderías, hoteles, spas y pensiones de animales deberán contar con la asesoría de un médico veterinario, para que los animales tengan los cuidados necesarios.
+###### ARTÍCULO 99 TER.
+
+Los lugares denominados guarderías, hoteles, spas y pensiones de animales deberán contar con la asesoría de un médico veterinario, para que los animales tengan los cuidados necesarios.
 
 *ADICIONADO EN P.O. DEL EDO EL 21 DE MARZO DE 2025*
 
-ARTÍCULO 99 QUATER. Las guarderías, hoteles, spas y pensiones de animales evitarán poner especies distintas, en la misma área de atención.
+###### ARTÍCULO 99 QUATER.
+
+Las guarderías, hoteles, spas y pensiones de animales evitarán poner especies distintas, en la misma área de atención.
 
 *ADICIONADO EN P.O. DEL EDO EL 21 DE MARZO DE 2025*
 
-ARTÍCULO 99 QUINQUE. En las guarderías, hoteles, spas y pensiones para animales, está prohibido alojar animales con enfermedades infecto contagiosas.
+###### ARTÍCULO 99 QUINQUE.
+
+En las guarderías, hoteles, spas y pensiones para animales, está prohibido alojar animales con enfermedades infecto contagiosas.
 
 *ADICIONADO EN P.O. DEL EDO EL 21 DE MARZO DE 2025*
 
-ARTÍCULO 99 SEXTIES. Las guarderías, hoteles, spas y pensiones para animales, deberán contar con: zona de alimentación, centro de atención médica, espacio de aseo, área de descanso, y zona recreativa.
+###### ARTÍCULO 99 SEXTIES.
+
+Las guarderías, hoteles, spas y pensiones para animales, deberán contar con: zona de alimentación, centro de atención médica, espacio de aseo, área de descanso, y zona recreativa.
 
 #### Capítulo IV · De La Entrega Responsable
 
@@ -1088,7 +1100,7 @@ Queda prohibido el azuzar a un perro o cualquier otro animal para que ataque a l
 
 ###### ARTÍCULO 117.
 
-Queda prohibido organizar, inducir o provocar peleas de animales, así como entrenarlos o utilizarlos como “sparring” para tales fines. Estas conductas serán sancionadas conforme a lo establecido en el Código Penal del Estado de San Luis Potosí, con independencias de las sanciones administrativas a que haya lugar conforme a lo establecido en esta Ley.
+Queda prohibido organizar, inducir o provocar peleas de animales, así como entrenarlos o utilizarlos como “sparring” para tales fines. Estas conductas serán sancionadas conforme a lo establecido en el Código Penal del Estado de San Luis Potosí, con independencias de las sanciones administrativas a que haya lugar conforme a lo establecido en esta Ley.
 
 ###### ARTÍCULO 118.
 
@@ -1298,7 +1310,7 @@ TERCERO. La prohibición prevista en el ahora párrafo segundo del artículo 36 
 
 P.O DEL EDO DEL 21 DE MARZO DE 2025
 
-PRIMERO. Este Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado "Plan de San Luis".
+PRIMERO. Este Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado "Plan de San Luis".
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 

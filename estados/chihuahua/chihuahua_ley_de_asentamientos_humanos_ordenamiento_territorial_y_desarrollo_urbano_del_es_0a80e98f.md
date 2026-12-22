@@ -5656,7 +5656,7 @@ Publicado en el Periódico Oficial del Estado No. 36 del 04 de mayo de 2022
 
 ARTÍCULO ÚNICO.- Se adicionan el artículo 190 Bis; y al artículo 349, fracción I, el inciso d), de la Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

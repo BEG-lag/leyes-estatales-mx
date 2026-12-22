@@ -1272,7 +1272,7 @@ El Tribunal de Justicia Administrativa, establecerá el procedimiento para la su
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que se expide la Ley de Mecanismos Alternativos de Solución de Controversias para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el domingo 15 de marzo de 2026, Número 11, Séptima Sección, Tomo DCXI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que se expide la Ley de Mecanismos Alternativos de Solución de Controversias para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el domingo 15 de marzo de 2026, Número 11, Séptima Sección, Tomo DCXI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, sin perjuicio de lo previsto en los transitorios siguientes.
 
@@ -1302,7 +1302,7 @@ Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por él que se deroga la fracción III del artículo 33, de la Ley de Mecanismos Alternativos de Solución de Controversias para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el viernes 31 de julio de 2026, Número 23, Cuarta Edición Vespertina, Tomo DCXV).
+**(Del DECRETO del Honorable Congreso del Estado, por él que se deroga la fracción III del artículo 33, de la Ley de Mecanismos Alternativos de Solución de Controversias para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el viernes 31 de julio de 2026, Número 23, Cuarta Edición Vespertina, Tomo DCXV).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

@@ -710,7 +710,7 @@ LIC. HÉCTOR PÉREZ PLAZOLA
 
 (RÚBRICA)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 21696
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 21696**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial el Estado de Jalisco.
 
@@ -722,13 +722,13 @@ CUARTO.- La Procuraduría Estatal de Protección al Ambiente entrará en funcion
 
 Quinto.- (sic) En el cumplimiento del presente Decreto, se respetarán los derechos laborales y de seguridad social de los trabajadores que sean transferidos de una dependencia a otra.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 26319/LXI/17
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 26319/LXI/17**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. Las obras de urbanización iniciadas con anterioridad a la entrada en vigor del presente decreto, seguirán su trámite con los requisitos establecidos al momento de su presentación.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29585/LXIII/24
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29585/LXIII/24**
 
 PRIMERO. El presente decreto entrará en vigor el día 1 de enero de 2025, previa publicación en el periódico oficial en “El Estado de Jalisco”.
 

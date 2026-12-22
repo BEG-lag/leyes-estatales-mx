@@ -1003,13 +1003,13 @@ ROBERTO LÓPEZ LARA
 
 (Rubrica)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27240/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27240/LXII/19**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco”.
 
 SEGUNDO. El Poder Ejecutivo del Estado y los ayuntamientos contarán con un plazo de 120 días naturales, contados a partir de la entrada en vigor de este decreto, para la implementación de las acciones derivadas de las disposiciones contenidas en las reformas del presente instrumento.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27922/LXII/20
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27922/LXII/20**
 
 PRIMERO. El presente decreto entrará en vigor el día de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -1021,13 +1021,13 @@ CUARTO. La Secretaría de Igualdad Sustantiva entre Mujeres y Hombres del Gobier
 
 QUINTO. El Congreso del Estado deberá realizar, en un término de 60 días naturales, las adecuaciones suficientes para garantizar la creación y operación de la Base Estadística Estatal de Violencia Política prevista por la fracción XXXV del artículo 8 de la presente Ley.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28441/LX/15
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28441/LX/15**
 
 PRIMERO: El presente decreto entra en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. Se otorga un plazo máximo de 120 días para que los entes públicos municipales, armonicen los reglamentos correspondientes.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28804/LXIII/22
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28804/LXIII/22**
 
 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 

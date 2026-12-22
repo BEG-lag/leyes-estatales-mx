@@ -4,7 +4,7 @@ slug: tamaulipas_ley_para_el_fomento_de_la_apicultura_en_el_estado_de_tamaulipas
 kind: ley
 jurisdiction: Tamaulipas
 last_reform: '2026-04-09'
-articles: 74
+articles: 75
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20para%20el%20Fomento%20de%20la%20Apicultura%2009-04-2026.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
@@ -521,7 +521,7 @@ Cualquier apicultor podrá dedicarse al giro zootécnico de cría de reinas cump
 
 Los apicultores que se dediquen al giro zootécnico de cría, movilización y comercialización de abejas reinas y zánganos en el Estado, están obligados a registrarse en la Secretaría.
 
-ARTÍCUYLO 53.
+###### ARTÍCULO 53.
 
 La producción de abejas reina deberá basarse en las normas que establezca la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación, para favorecer la producción de abejas en cuanto a prolificidad, docilidad, productividad y resistencia a enfermedades.
 
@@ -697,7 +697,7 @@ Dado en la residencia del Poder Ejecutivo, en Ciudad Victoria, Capital del Estad
 
 ATENTAMENTE.- “SUFRAGIO EFECTIVO. NO REELECCIÓN”.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- TOMÁS YARRINGTON RUVALCABA.- Rúbrica.- LA SECRETARIA GENERAL DE GOBIERNO.- MERCEDES DEL CARMEN GUILLÉN VICENTE.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. LIX- 563, DEL 8 DE AGOSTO DE 2006 Y PUBLICADO EN EL ANEXO AL PERIÓDICO OFICIAL No. 107, DEL 6 DE SEPTIEMBRE DE 2006.
 

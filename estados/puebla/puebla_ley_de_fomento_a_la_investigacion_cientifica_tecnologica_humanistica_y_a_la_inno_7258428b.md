@@ -452,7 +452,7 @@ IV. Proponer las medidas, esquemas de financiamiento y facilidades administrativ
 
 ## TRANSITORIOS
 
-(Del Decreto que expide la Ley de Fomento a la Investigación Científica, Tecnológica, Humanística y a la Innovación para el Estado de Puebla, publicado en el Periódico Oficial el 31 de diciembre de 2004, Tomo CCCLVI, Número 14, Trigésima Novena Sección).
+**(Del Decreto que expide la Ley de Fomento a la Investigación Científica, Tecnológica, Humanística y a la Innovación para el Estado de Puebla, publicado en el Periódico Oficial el 31 de diciembre de 2004, Tomo CCCLVI, Número 14, Trigésima Novena Sección).**
 
 Primero. La presente ley deberá publicarse en el Periódico Oficial del Estado y entrará en vigor el primero de enero de dos mil cinco.
 

@@ -1038,21 +1038,21 @@ IV.- Conservar en buen estado los Archivos de expedientes, incluyendo los de los
 
 ## TRANSITORIOS
 
-Art. 1o.- La presente Ley del Servicio Civil, entrará en vigor tres días después de su publicación, en el Periódico Oficial del Estado.
+Artículo 1o.- La presente Ley del Servicio Civil, entrará en vigor tres días después de su publicación, en el Periódico Oficial del Estado.
 
-Art. 2o.- La formación de los escalafones para ajustarlos a las disposiciones de esta Ley, se harán desde luego y de común acuerdo por los representantes de los Poderes del Estado y de la Organización de Trabajadores a que pertenezcan los interesados, comprobando en cada caso la competencia del trabajador, antigüedad del mismo, sin que pueda perjudicar la situación legal del trabajador en el puesto que ocupa. Si surgiere divergencia de pareceres, resolverá en última instancia el Tribunal de Arbitraje.
+Artículo 2o.- La formación de los escalafones para ajustarlos a las disposiciones de esta Ley, se harán desde luego y de común acuerdo por los representantes de los Poderes del Estado y de la Organización de Trabajadores a que pertenezcan los interesados, comprobando en cada caso la competencia del trabajador, antigüedad del mismo, sin que pueda perjudicar la situación legal del trabajador en el puesto que ocupa. Si surgiere divergencia de pareceres, resolverá en última instancia el Tribunal de Arbitraje.
 
-Art. 3o.- La designación e integración del Tribunal de Arbitraje, se hará en un término de treinta días a contar de la publicación de esta Ley.
+Artículo 3o.- La designación e integración del Tribunal de Arbitraje, se hará en un término de treinta días a contar de la publicación de esta Ley.
 
-Art. 4o.- El Tribunal de Arbitraje se organizará y funcionará de conformidad con su reglamento especial.
+Artículo 4o.- El Tribunal de Arbitraje se organizará y funcionará de conformidad con su reglamento especial.
 
-Art. 5o.- La disposición de esta Ley relacionada con las enfermedades, no profesionales, solo estarán vigentes mientras los trabajadores al servicio del Estado ingresen al Seguro Social.
+Artículo 5o.- La disposición de esta Ley relacionada con las enfermedades, no profesionales, solo estarán vigentes mientras los trabajadores al servicio del Estado ingresen al Seguro Social.
 
-Art. 6o.- Los derechos de los trabajadores al Servicio del Estado, en materia de pensiones y jubilaciones, se sujetarán a las Leyes que al respecto se expidan.
+Artículo 6o.- Los derechos de los trabajadores al Servicio del Estado, en materia de pensiones y jubilaciones, se sujetarán a las Leyes que al respecto se expidan.
 
 *ADICIONADO, P. O. 13 DE OCTUBRE DE 1993*
 
-Art. 7o.- El trabajador que haya iniciado sus labores antes del día 23 de enero de 1983 y haga devolución del certificado de reconocimiento de derechos a que se refiere el artículo séptimo transitorio de la Ley de Instituto de Seguridad y Servicios Sociales de los trabajadores del Estado de Nuevo León, tendrá derecho a una indemnización consistente en:
+Artículo 7o.- El trabajador que haya iniciado sus labores antes del día 23 de enero de 1983 y haga devolución del certificado de reconocimiento de derechos a que se refiere el artículo séptimo transitorio de la Ley de Instituto de Seguridad y Servicios Sociales de los trabajadores del Estado de Nuevo León, tendrá derecho a una indemnización consistente en:
 
 I.- El pago de tres meses de salario;
 
@@ -1064,7 +1064,7 @@ El trabajador que de por terminados los efectos de su nombramiento las condicion
 
 *ADICIONADO, P. O. 13 DE OCTUBRE DE 1993*
 
-Art. 8o.- Los trabajadores sujetos al régimen de cotización de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado promulgada el día 22 de enero de 1983, que continúen laborando después de haber cumplido treinta años de antigüedad en el servicio y veintiocho años, en el caso de las mujeres. se harán acreedores anualmente a un bono cuyo valor sera equivalente al cinco por ciento de su salario base de cotización.
+Artículo 8o.- Los trabajadores sujetos al régimen de cotización de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado promulgada el día 22 de enero de 1983, que continúen laborando después de haber cumplido treinta años de antigüedad en el servicio y veintiocho años, en el caso de las mujeres. se harán acreedores anualmente a un bono cuyo valor sera equivalente al cinco por ciento de su salario base de cotización.
 
 *REFORMADO, P.O. 24 DE DICIEMBRE DE 1993*
 
@@ -1086,7 +1086,9 @@ Dado en el Despacho del Poder Ejecutivo en Monterrey, Nuevo León, a los cinco d
 
 P.O. 25 DE ENERO DE 1964. DEC. 120
 
-TRANSITORIO: UNICO:- Este Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+**TRANSITORIO**
+
+UNICO:- Este Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P. O. 15 DE NOVIEMBRE DE 1969. DEC. 145
 
@@ -1118,7 +1120,7 @@ P.O. 24 DE DICIEMBRE DE 1993. DEC. 242
 
 UNICO: El presente Decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-ARTICULO TRANSITORIO DEL DECRETO 95 PUBLICADO EN EL PERIODICO OFICIAL DE FECHA 13 DE JUNIO DE 2007.
+**ARTICULO TRANSITORIO DEL DECRETO 95 PUBLICADO EN EL PERIODICO OFICIAL DE FECHA 13 DE JUNIO DE 2007.**
 
 Artículo Único.- El presente decreto entrará en vigor una vez que inicie la vigencia de la Ley del Órgano de Fiscalización Superior.
 

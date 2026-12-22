@@ -226,7 +226,7 @@ El beneficio del seguro de desempleo será entregado por la Secretaría, a trav�
 
 ARTÍCULO ÚNICO.- La presente Ley entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-T R A N S I T O R I O DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -236,7 +236,7 @@ Ley No. 175, B. O. 44 sección II, de fecha 2 de junio de 2014.
 
 DECRETO No. 148; B. O. No. 10, sección III, de fecha 03 de agosto de 2017, que reforma el artículo 11.
 
-I N D I C E
+INDICE
 
 LEY DE FOMENTO AL EMPLEO PARA EL ESTADO DE SONORA………...…..5
 

@@ -2177,7 +2177,7 @@ VIGÉSIMO. Se deberán hacer todos los ajustes presupuestarios necesarios a fin 
 
 VIGÉSIMO PRIMERO. El Ejecutivo del Estado, en un plazo de noventa días naturales a partir de la entrada en vigor de la presente Ley, deberá expedir el Reglamento de ésta conforme a lo dispuesto en el presente Decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29585/LXIII/24
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29585/LXIII/24**
 
 PRIMERO. El presente decreto entrará en vigor el día 1 de enero de 2025, previa publicación en el periódico oficial en “El Estado de Jalisco”.
 
@@ -2325,7 +2325,7 @@ DÉCIMO PRIMERO. El Titular del Poder Ejecutivo, deberá aprobar y publicar las 
 
 En el caso de la Secretaría de Seguridad y de la Fiscalía del Estado, sus reglamentos deberán prever la colaboración con la Secretaría de Inteligencia y Búsqueda, en los términos que disponga la ley.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 29585/LXIV/25
+**ARTÍCULO TRANSITORIO DEL DECRETO 29585/LXIV/25**
 
 ÚNICO. - El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

@@ -156,7 +156,7 @@ A P E N D I C E
 
 LEY 171.- B.O. No. Edición Especial, de fecha 07 de julio de 2023.
 
-I N D I C E
+INDICE
 
 LEY DE ATENCIÓN Y GESTIÓN CIUDADANA EN LA 5
 

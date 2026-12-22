@@ -304,7 +304,7 @@ A P E N D I C E
 
 Ley 170; B. O. No. 25 sección VII, de fecha 25 de septiembre de 2008.
 
-I N D I C E
+INDICE
 
 LEY ORGÁNICA DE LA PROCURADURÍA DE LA DEFENSA DEL MENOR Y LA FAMILIA DEL ESTADO DE SONORA………………………………………………………………………………………5
 

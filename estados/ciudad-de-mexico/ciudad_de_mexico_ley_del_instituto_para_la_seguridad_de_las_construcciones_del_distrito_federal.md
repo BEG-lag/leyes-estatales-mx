@@ -14,6 +14,8 @@ audit_date: '2026-12-19'
 
 # Ley del Instituto para la Seguridad de las Construcciones del Distrito Federal
 
+#### CAPÍTULO PRIMERO · Disposiciones Generales
+
 ###### Artículo 1.
 
 La presente Ley tiene por objeto crear el Instituto para la Seguridad de las Construcciones en el Distrito Federal, como un organismo descentralizado de la Administración Pública del Distrito Federal, con personalidad jurídica y patrimonio propio, sectorizado a la Secretaría de Obras y Servicios con atribuciones específicas en materia de seguridad estructural.
@@ -66,7 +68,7 @@ IV. Los demás bienes y derechos que obtengan de conformidad con los ordenamient
 
 Las relaciones laborales de los Servidores Públicos del Instituto se regirán por el Apartado B del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos.
 
-C A P Í T U L O S E G U N D O D e l a s A t r i b u c i o n e s d e l I n s t i t u t o
+#### CAPÍTULO SEGUNDO · De las Atribuciones del Instituto
 
 ###### Artículo 5.
 
@@ -118,7 +120,7 @@ XXII. Proponer normas técnicas y demás disposiciones administrativas o reforma
 
 XXIII. Las demás que se determinen en otras disposiciones legales y administrativas.
 
-C A P Í T U L O T E R C E R O D e l a O r g a n i z a c i ó n d e l I n s t i t u t o
+#### CAPÍTULO TERCERO · De la Organización del Instituto
 
 ###### Artículo 6.
 
@@ -168,7 +170,7 @@ IX. Proponer las Bases Generales para la organización del Acervo Documental de 
 
 X. Las demás que le confieran las disposiciones jurídicas y administrativas aplicables.
 
-C A P Í T U L O C U A R T O D e l a D i r e c c i ó n G e n e r a l
+#### CAPÍTULO CUARTO · De la Dirección General
 
 ###### Artículo 8.
 
@@ -246,7 +248,7 @@ VI. Por incumplir las resoluciones de los órganos jurisdiccionales Federales o 
 
 La remoción del Director General del Instituto, será resuelta por el Jefe de Gobierno.
 
-C A P Í T U L O Q U I N T O D e l a s S e s i o n e s
+#### CAPÍTULO QUINTO · De las Sesiones
 
 ###### Artículo 11.
 
@@ -260,7 +262,7 @@ El Director General del Instituto fungirá como Secretario Técnico en las sesio
 
 El Presidente podrá invitar a las personas, profesionistas, representantes de las instituciones educativas, organizaciones empresariales y agrupaciones de profesionales relacionadas con la industria de la construcción, que estime pertinente o a propuesta de los demás miembros o del Director General, quienes asistirán a las sesiones con voz y sin derecho a voto.
 
-C A P Í T U L O S E X T O D e l C o m i t é
+#### CAPÍTULO SEXTO · Del Comité
 
 ###### Artículo 12.
 
@@ -304,7 +306,7 @@ La comisión sesionará de manera ordinaria cada tres meses y de forma extraordi
 
 El Instituto, a través de su Director General, promoverá en forma permanente campañas de difusión para incrementar el número de aspirantes a desarrollar la función de Director Responsable de Obra y Corresponsable en seguridad estructural para participar como Revisores.
 
-C A P Í T U L O S É P T I M O D e L a s R e v i s i o n e s
+#### CAPÍTULO SÉPTIMO · De Las Revisiones
 
 ###### Artículo 18.
 
@@ -366,7 +368,7 @@ El titular de la Secretaría dictará sus resoluciones dentro de los diez días 
 
 Las resoluciones del Secretario de Desarrollo Urbano y Vivienda serán definitivas.
 
-C A P Í T U L O O C T A V O D e l a s I n f r a c c i o n e s y S a n c i o n e s
+#### CAPÍTULO OCTAVO · De las Infracciones y Sanciones
 
 ###### Artículo 23.
 
@@ -400,7 +402,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los treinta días del
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veintidós días del mes de octubre del año dos mil diez.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ÁNGEL ÁVILA PÉREZ.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, FELIPE LEAL FERNÁNDEZ.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, FERNANDO JOSÉ ABOITIZ SARO.- FIRMA.- EL SECRETARIO DE FINANZAS, ARMANDO LÓPEZ CÁRDENAS.- FIRMA.- EL SECRETARIO DE PROTECCIÓN CIVIL, ELIAS MIGUEL MORENO BRIZUELA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DIPOSICIONES DE LA LEY DEL INSTITUTO PARA LA SEGURIDAD DE LAS CONSTRUCCIONES DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 16 DE MAYO DE 2012.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DIPOSICIONES DE LA LEY DEL INSTITUTO PARA LA SEGURIDAD DE LAS CONSTRUCCIONES DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 16 DE MAYO DE 2012.**
 
 PRIMERO. Publíquese en la Gaceta Oficial del Distrito Federal.
 

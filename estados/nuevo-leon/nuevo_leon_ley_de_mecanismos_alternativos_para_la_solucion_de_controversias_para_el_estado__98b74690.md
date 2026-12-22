@@ -612,7 +612,7 @@ Si no hubiera convenio sobre el objeto total o parcial de la mediación, y si un
 
 ###### Artículo 46.
 
-La conciliación se desarrollará en los mismos términos previstos para la mediación; sin embargo, a diferencia de esta, el facilitador estará́ autorizado para proponer soluciones basadas en escenarios posibles y discernir los más idóneos para las partes, con respeto a los principios de esta Ley.
+La conciliación se desarrollará en los mismos términos previstos para la mediación; sin embargo, a diferencia de esta, el facilitador estará autorizado para proponer soluciones basadas en escenarios posibles y discernir los más idóneos para las partes, con respeto a los principios de esta Ley.
 
 El facilitador podrá proponer la alternativa que considere más viable para la solución de la controversia, siendo decisión de las partes el adoptarlas o no.
 

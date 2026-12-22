@@ -25,11 +25,11 @@ Que el XLIII Congreso Constitucional del Estado Libre y Soberano de Yucatán, De
 
 ###### ARTICULO PRIMERO.
 
-¬ Se crea un organismo que funcionará en forma autónoma, con personalidad jurídica, que se denominará Comisión de Fomento Pesquero de Yucatán.
+Se crea un organismo que funcionará en forma autónoma, con personalidad jurídica, que se denominará Comisión de Fomento Pesquero de Yucatán.
 
 ###### ARTICULO SEGUNDO.
 
-¬ La Comisión de Fomento Pesquero de Yucatán, que se crea, tendrá los objetivos siguientes:
+La Comisión de Fomento Pesquero de Yucatán, que se crea, tendrá los objetivos siguientes:
 
 a).- Conocer y estudiar los problemas que surjan relacionados con la industria pesquera y proponer soluciones a los mismos en todos sus aspectos;
 
@@ -49,15 +49,15 @@ h).- Crear, vigilar y supervisar el funcionamiento de organismos que se encargue
 
 ###### ARTICULO TERCERO.
 
-¬ La Comisión de Fomento Pesquero de Yucatán, estará integrada por doce miembros, que serán: el Presidente nombrado por el Ejecutivo del Estado como su representante; el Secretario y el Tesorero designados por mayoría de votos en una Asamblea General de los interesados en la industria pesquera convocada por el Presidente y nueve vocales representantes de las Secretarías de Marina, de Industria y Comercio, de Hacienda y Crédito Público y de los Industriales, de los armadores de las cooperativas de pescadores, de los permisionarios libres, de la Cámara de Comercio y de la Dirección General de Planeación.
+La Comisión de Fomento Pesquero de Yucatán, estará integrada por doce miembros, que serán: el Presidente nombrado por el Ejecutivo del Estado como su representante; el Secretario y el Tesorero designados por mayoría de votos en una Asamblea General de los interesados en la industria pesquera convocada por el Presidente y nueve vocales representantes de las Secretarías de Marina, de Industria y Comercio, de Hacienda y Crédito Público y de los Industriales, de los armadores de las cooperativas de pescadores, de los permisionarios libres, de la Cámara de Comercio y de la Dirección General de Planeación.
 
 ###### ARTICULO CUARTO.
 
-¬ Los miembros de la Comisión serán designados por las dependencias y organismos que representen a solicitud del Presidente de la Comisión. Durarán en su encargo un año, pero podrán ser nuevamente designados o relevados del cargo durante su ejercicio, libremente por quienes los hubiesen designado.
+Los miembros de la Comisión serán designados por las dependencias y organismos que representen a solicitud del Presidente de la Comisión. Durarán en su encargo un año, pero podrán ser nuevamente designados o relevados del cargo durante su ejercicio, libremente por quienes los hubiesen designado.
 
 ###### ARTICULO QUINTO.
 
-¬ El patrimonio de la Comisión de Fomento Pesquero de Yucatán, se formará:
+El patrimonio de la Comisión de Fomento Pesquero de Yucatán, se formará:
 
 a).- De las aportaciones del Gobierno del Estado;
 
@@ -71,7 +71,7 @@ e).- De los bienes muebles e inmuebles que por cualquier concepto pertenezcan o 
 
 ###### ARTICULO SEXTO.
 
-¬ Se autoriza a la Comisión para que formule el Reglamento interior de la misma y los demás que considere necesarios para regir su funcionamiento.
+Se autoriza a la Comisión para que formule el Reglamento interior de la misma y los demás que considere necesarios para regir su funcionamiento.
 
 ## TRANSITORIOS
 

@@ -50,6 +50,8 @@ Para los efectos de esta Ley se entenderá por:
 
 *REFORMADO P.O. 8781 “L” 31-OCT-2026*
 
+*REFORMADO P.O. 8057 “N” 23-NOV-2019*
+
 I. Beneficiarias: las personas que habitan en el territorio del estado de Tabasco y que cumplan con la normatividad que requieren los programas de desarrollo social;
 
 *REFORMADO P.O. 8057 “N” 23-NOV-2019*
@@ -95,6 +97,8 @@ XI. Padrones de la Secretaría: registro de las personas beneficiarias de los pr
 *REFORMADO P.O. 8781 “L” 31-OCT-2026*
 
 XII. Secretaría: la Secretaría de Bienestar;
+
+*REFORMADO P.O. 8057 “N” 23-NOV-2019*
 
 XIII. Sistema Estatal: el Sistema Estatal de Desarrollo Social; y
 
@@ -482,6 +486,8 @@ Corresponde a los Gobiernos municipales:
 
 I. Elaborar y ejecutar el Programa Municipal de Desarrollo Social, en los términos que establezcan los ordenamientos aplicables;
 
+*REFORMADO P.O. 8057 “N” 23-NOV-2019*
+
 II. Coordinar junto con el Ejecutivo del Estado la ejecución del programa estatal en la materia;
 
 III. Proporcionar a la Secretaría la información de beneficiarios y programas de desarrollo social para su integración en el Padrón;
@@ -676,6 +682,8 @@ El Consejo Estatal realizará un diagnóstico sobre el desarrollo social en el E
 
 El Consejo Estatal tendrá las facultades y obligaciones siguientes:
 
+*REFORMADO P.O. 8057 “N” 23-NOV-2019*
+
 I. Proponer los recursos fiscales ordinarios a incorporarse en el anteproyecto anual de egresos estatal destinados al desarrollo social, observando las disposiciones de los artículos 23 y 24 de esta Ley;
 
 *REFORMADO P.O. 8057 “N” 23-NOV-2019*
@@ -777,6 +785,8 @@ IV. Marginación y pobreza;
 V. Derechos Humanos y grupos vulnerables; y
 
 VI. Productividad y empleo.
+
+*REFORMADO P.O. 8057 “N” 23-NOV-2019*
 
 ###### ARTÍCULO 60.
 

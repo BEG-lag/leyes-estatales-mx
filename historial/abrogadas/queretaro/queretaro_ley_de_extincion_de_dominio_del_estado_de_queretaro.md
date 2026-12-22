@@ -468,7 +468,7 @@ Las demás notificaciones se realizarán por lista.
 
 ###### Artículo 50.
 
-Cuando hubiere que citar a juicio a alguna persona que haya desaparecido, no tenga domicilio fijo o se ignore dónde se encuentra, la notificación se realizará por edictos en los términos de lo dispuesto en el artículo 122 del Código de Procedimientos Civiles y por Internet. En este último caso, la Fiscalía deberá habilitar un sitio especial en su portal de Internet a fin de hacer accesible el conocimiento de la notificación a que se refiere este artículo. (Ref. P. O. No. 55, 29-VI-
+Cuando hubiere que citar a juicio a alguna persona que haya desaparecido, no tenga domicilio fijo o se ignore dónde se encuentra, la notificación se realizará por edictos en los términos de lo dispuesto en el artículo 122 del Código de Procedimientos Civiles y por Internet. En este último caso, la Fiscalía deberá habilitar un sitio especial en su portal de Internet a fin de hacer accesible el conocimiento de la notificación a que se refiere este artículo. (Ref. P. O. No. 55, 29-VI- 18)
 
 No se ordenará el emplazamiento por edictos, si previamente no se comprueba que, mediante los informes que vía oficio judicial se soliciten y que rindan las autoridades federales, locales y municipales competentes, en su caso, en materia de seguridad pública y procuración de justicia, electoral, de servicios de salud y seguridad social, de agua potable, de servicio de electricidad, de licencias de manejo, de funcionamiento de negocios, de infracciones de tránsito, de registros de contribuyentes, catastrales y vehiculares, así como las empresas concesionarias o permisionarias de servicios de telefonía, gas y televisión por cable, en el sentido de que una vez agotada la búsqueda en sus archivos, no se cuenta con datos de localización de la persona respectiva.
 
@@ -720,7 +720,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS VEINTISIETE DÍAS DEL MES DE FEBRERO DEL AÑO DOS MIL CATORCE.
 
-A T E N T A M E N T E
+ATENTAMENTE
 
 QUINCUAGÉSIMA SEPTIMA LEGISLATURA
 

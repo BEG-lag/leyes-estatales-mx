@@ -176,19 +176,21 @@ Diputado Secretario
 
 EL DECRETO DE EXPEDICION DE LA PRESENTE LEY, NO SEÑALA DISPOSICIONES TRANSITORIAS EN RELACION CON LA PUESTA EN VIGENCIA DEL TEXTO CREADO, EN CONSECUENCIA SERAN APLICABLES SUPLETORIAMENTE LAS REGLAS GENERALES DE INTERPRETACION DE LAS NORMAS PREVISTAS EN EL ARTÍCULO 19 DE LA CONSTITUCIÓN POLITICA DEL ESTADO DE JALISCO.
 
-ARTICULOS TRANSITORIOS DEL DECRETO 4918
+## TRANSITORIOS
+
+**ARTICULOS TRANSITORIOS DEL DECRETO 4918**
 
 PRIMERO. Los procedimientos de expropiación que actualmente se encuentran instaurados pero sin tener la resolución correspondiente, se iniciarán de nuevo observándose las disposiciones contenidas en el precepto anterior.
 
 SEGUNDO. Esta Ley surtirá sus efectos a partir del día siguiente de su publicación en el Periódico Oficial.
 
-TRANSITORIOS DEL DECRETO 15099
+**TRANSITORIOS DEL DECRETO 15099**
 
 Primero.- Esta reforma entrará en vigor a los sesenta días de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 Segundo.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 30208/LXIV/26
+**ARTÍCULO TRANSITORIO DEL DECRETO 30208/LXIV/26**
 
 ÚNICO. El presente Decreto entrará en vigor de conformidad con la declaratoria de incorporación del Código Nacional de Procedimientos Civiles y Familiares al orden jurídico del Estado de Jalisco que al efecto emita el Congreso del Estado de Jalisco, previa su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

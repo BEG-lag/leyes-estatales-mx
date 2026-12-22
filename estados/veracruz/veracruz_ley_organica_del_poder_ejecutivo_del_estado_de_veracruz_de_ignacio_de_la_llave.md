@@ -2536,7 +2536,7 @@ Ana Lara Villar Diputada secretaria (Rúbrica)
 
 Por tanto, en cumplimiento de los artículos 35 párrafo segundo 49 fracción II de la Constitución Política del Estado, mando se publique, y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, en la ciudad de Xalapa-Enríquez, Veracruz, a los dieciocho días del mes de mayo del año dos mil.
 
-A t e n t a m e n t e
+Atentamente
 
 Sufragio efectivo. No Reelección Licenciado Miguel Alemán Velazco Gobernador del Estado.-Rúbrica
 

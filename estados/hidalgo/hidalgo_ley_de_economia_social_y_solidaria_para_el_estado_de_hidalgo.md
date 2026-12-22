@@ -478,7 +478,7 @@ Los resultados de las evaluaciones serán entregados a las comisiones competente
 
 De acuerdo con los resultados de las evaluaciones, la Secretaría podrá emitir opinión y en su caso observaciones pertinentes, a efecto de someterlas a consideración de la persona titular del Ejecutivo Estatal.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Hidalgo.
 

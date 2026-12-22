@@ -113,11 +113,15 @@ XXV. Registro Nacional de Personal: el Registro Nacional de Personal de Segurida
 
 XXVI. Secretaría de Seguridad Pública: la Secretaría de Seguridad Pública y Protección Ciudadana del Gobierno del Estado de Tabasco;
 
+*REFORMADO P.O. 8693 27-DIC-2025*
+
 *REFORMADO P.O. 7979 23-FEB-2019*
 
 XXVII. Secretario: la persona titular de la Secretaría de Seguridad y Protección Ciudadana del Gobierno del Estado de Tabasco;
 
 XXVIII. Secretariado Ejecutivo: el Secretariado Ejecutivo del Sistema Estatal de Seguridad Pública;
+
+*REFORMADO P.O. 8693 27-DIC-2025*
 
 XXIX. Secretario Ejecutivo: la persona Titular del Secretariado Ejecutivo del Sistema Estatal de Seguridad Pública;
 
@@ -160,6 +164,8 @@ La presente Ley tiene como fin regular:
 *REFORMADO P.O. 8693 27*
 
 I. El marco jurídico para la organización, estructura y funcionamiento de Instituciones Policiales y el Servicio de Carrera;
+
+*REFORMADO P.O. 8693 27-DIC-2025*
 
 II. La prestación del servicio de seguridad pública y la relación administrativa entre los miembros de las Instituciones Policiales, con motivo de la prestación de sus servicios, conforme al artículo 123, apartado B, fracción XIII, de la Constitución Federal;
 
@@ -223,6 +229,8 @@ Los municipios podrán celebrar convenios con el Poder Ejecutivo del Estado para
 
 Asimismo, los municipios y el Poder Ejecutivo del Estado podrán celebrar convenios o acuerdos para establecer instancias de coordinación con el objetivo de contribuir al cumplimiento de la función de la seguridad pública, en concordancia con la estrategia de seguridad estatal y con la participación de la Secretaría.
 
+*REFORMADO P.O. 8693 27-DIC-2025*
+
 En los casos de fuerza mayor o alteración grave del orden público, la persona titular del Poder Ejecutivo podrá disponer de la policía preventiva municipal, conforme a lo señalado en el artículo 65 de la Constitución Local.
 
 ###### Artículo 10.
@@ -256,6 +264,8 @@ IV. Establecer y coordinar programas en materia de prevención de las violencias
 *REFORMADO P.O. 8693 27-DIC-2025*
 
 V. Suministrar, intercambiar, actualizar y sistematizar todo tipo de información sobre seguridad pública, a través de los sistemas, instancias o mecanismos establecidos por la Ley General, la presente Ley y demás disposiciones aplicables;
+
+*REFORMADO P.O. 8693 27-DIC-2025*
 
 VI. Coadyuvar con la Federación en la vigilancia y protección de las instalaciones estratégicas y de aquellas otras que las leyes determinen; -DIC-2025
 
@@ -955,6 +965,8 @@ I. Ejercer la máxima autoridad y mando en la Secretaría, bajo las órdenes de 
 
 II. Dictar las disposiciones necesarias para asegurar y proteger en forma inmediata el orden y la paz públicos, así como la integridad física de las personas y sus bienes; prevenir la comisión de delitos e infracciones administrativas; auxiliar a las autoridades competentes, cuando así lo soliciten o se requiera, en la investigación y persecución de los delitos; y concurrir, en términos de la ley, con las autoridades competentes, en casos de siniestro o desastre;
 
+*REFORMADO P.O. 8693 27-DIC-2025*
+
 III. Elaborar, en coordinación con el Secretariado Ejecutivo las propuestas de contenido del Programa Estatal de Seguridad Pública;
 
 IV. Participar en la Conferencia Nacional de Secretarios de Seguridad Pública u órganos equivalentes y ejecutar, en el ámbito de su competencia, los acuerdos respectivos;
@@ -1217,6 +1229,8 @@ Las Direcciones de Seguridad de Seguridad Pública Municipal, serán integradas 
 
 *REFORMADO P.O. 8746 “G” 01-JUL-2026*
 
+*REFORMADO P.O. 8693 27-DIC-2025*
+
 ###### Artículo 46.
 
 Clasificación de las Instituciones Policiales.
@@ -1437,6 +1451,8 @@ V. Protección y Custodia: Mantener la seguridad y el orden dentro de los centro
 
 Organización de las Instituciones Policiales
 
+*REFORMADO P.O. 8693 27-DIC-2025*
+
 Para el debido ejercicio de las atribuciones enumeradas en el artículo anterior, las instituciones policiales podrán contar con las siguientes divisiones, cuyas actividades específicas se establecerán en el respectivo Reglamento de esta Ley:
 
 *REFORMADO P.O. 8693 27-DIC-2025*
@@ -1524,6 +1540,8 @@ A) Para las divisiones de proximidad, de reacción y de custodia las categorías
 I. Oficiales
 
 II. Escala básica
+
+*REFORMADO P.O. 8693 27-DIC-2025*
 
 B) Para la división de atención a víctimas, deberá cubrir las categorías de:
 
@@ -1871,6 +1889,8 @@ CARRERA
 
 GENERALES
 
+*REFORMADO P.O. 8693 27-DIC-2025*
+
 ###### Artículo 65.
 
 Servicio de Carrera El servicio de carrera es el sistema integral de carácter obligatorio y permanente, conforme al que se establecen los lineamientos que definen los procedimientos de reclutamiento, selección, ingreso, registro, profesionalización, certificación individual, permanencia, promoción, reconocimiento, reingreso y terminación del servicio de las personas integrantes de las Instituciones de Seguridad Pública.
@@ -2099,9 +2119,13 @@ El ingreso es el proceso de integración de los candidatos a la estructura insti
 
 Requisitos de ingreso
 
+*REFORMADO P.O. 8693 27-DIC-2025*
+
 El ingreso al Servicio de Carrera se hará por convocatoria pública abierta, debiendo los aspirantes cumplir los requisitos siguientes:
 
 I. Ser ciudadano mexicano por nacimiento en pleno ejercicio de sus derechos políticos y civiles, sin tener otra nacionalidad;
+
+*REFORMADO P.O. 8693 27-DIC-2025*
 
 II. Acreditar que ha concluido la enseñanza media superior o su equivalente y, para las áreas de investigación e inteligencia, acreditar haber concluido la enseñanza superior o su equivalente;
 
@@ -2196,6 +2220,8 @@ La corporación policial analizará la solicitud a fin de determinar si el inter
 ###### Artículo 84.
 
 Remuneración ordinaria
+
+*REFORMADO P.O. 8693 27-DIC-2025*
 
 Las instituciones policiales cubrirán a los policías una contraprestación económica por los servicios prestados, la que se integrará por la remuneración ordinaria y, en su caso, la compensación que determinen las autoridades competentes, conforme a la disponibilidad presupuestal.
 
@@ -2341,6 +2367,8 @@ III. Haber observado buena conducta y cumplir con los requisitos de permanencia;
 
 IV. Cumplir con el perfil y requisitos del puesto a ocupar;
 
+*REFORMADO P.O. 8693 27-DIC-2025*
+
 V. Haber aprobado los cursos de formación, capacitación o profesionalización continua;
 
 VI. Haber obtenido evaluación satisfactoria del desempeño; y
@@ -2379,6 +2407,8 @@ La profesionalización será el elemento fundamental para el otorgamiento de los
 
 Reconocimientos
 
+*REFORMADO P.O. 8693 27-DIC-2025*
+
 El Régimen de Reconocimientos y Estímulos es el mecanismo por el cual las instituciones policiales otorgan incentivos públicos a sus integrantes por actos de servicio meritorios o por su trayectoria ejemplar, con la finalidad de promover la lealtad, el valor, el mérito y la honradez, así como fomentar la calidad y la efectividad en el desempeño del servicio, incrementar sus posibilidades de promoción y ascenso, y fortalecer su identidad institucional.
 
 El régimen de que se trata comprende los distintivos, recompensas, condecoraciones, menciones honoríficas y citaciones, por medio de los cuales se reconoce y promueve la actuación heroica, valiente, ejemplar y sobresaliente, así como los demás actos meritorios de los policías.
@@ -2402,6 +2432,8 @@ La Comisión del Servicio Profesional de Carrera de la institución respectiva e
 ###### Artículo 101.
 
 Conclusión
+
+*REFORMADO P.O. 8693 27-DIC-2025*
 
 La separación definitiva de los integrantes del Servicio de Carrera Policial, tiene como efecto inmediato la cancelación del nombramiento respectivo y la cesación de sus efectos legales por las siguientes causas:
 
@@ -2480,6 +2512,8 @@ La disciplina demanda respeto mutuo entre quien ostente autoridad o mando y sus 
 ###### Artículo 104.
 
 Cumplimiento del deber
+
+*REFORMADO P.O. 8693 27-DIC-2025*
 
 Las instituciones policiales exigirán de sus integrantes el más estricto cumplimiento del deber, a efecto de salvaguardar la integridad y los derechos de las personas, prevenir la comisión de delitos y lograr los objetivos y fines de la seguridad pública.
 
@@ -2989,6 +3023,8 @@ El Centro Estatal contará con las facultades que al efecto determine la normati
 
 Las instituciones de seguridad pública, deberán cumplir con la política nacional en materia de acreditación y certificación que señala la Ley General, misma que incluirá la certificación y acreditación de las instituciones de seguridad pública y la certificación individual del personal integrante de las mismas, siendo aplicable a las personas servidoras públicas en instituciones policiales, ministeriales, periciales y penitenciarias.
 
+*REFORMADO P.O. 8693 27-DIC-2025*
+
 ###### Artículo 147.
 
 Certificación Individual.
@@ -3028,6 +3064,8 @@ Objeto de las evaluaciones
 La certificación tiene por objeto:
 
 I. Reconocer en los aspirantes e Integrantes de las Instituciones de Seguridad Pública, las habilidades, destrezas, aptitudes, conocimientos generales y específicos para desempeñar sus funciones, conforme a los perfiles aprobados; y
+
+*REFORMADO P.O. 8693 27-DIC-2025*
 
 II. Identificar los factores de riesgo que interfieran, repercutan o pongan en peligro el desempeño de las funciones policiales, ministeriales, periciales y penitenciarias con el fin de garantizar la calidad de los servicios, enfocándose, cuando menos, a los siguientes aspectos de las personas integrantes de las Instituciones de Seguridad Pública del Estado:
 
@@ -3335,6 +3373,8 @@ Adscripción
 
 El Centro de Comando y Control formará parte de la estructura orgánica de la Secretaría, se encargará de la operación y coordinación del Sistema Estatal de Información, y atención de emergencias que integran tecnologías de videovigilancia, identificación vehicular, análisis de datos y coordinación operativa, permitiendo la toma de decisiones a situaciones de riesgo e incidencia delictiva, mejorando la capacidad de reacción ante emergencias y apoyar la investigación criminal, a través de la concentración de información y coordinación interinstitucional con las Instituciones de Seguridad Pública, protección civil, servicios médicos y dependencias de los tres órdenes de gobierno.
 
+*REFORMADO P.O. 8693 27-DIC-2025*
+
 Podrán establecerse Centros de Comando y Control en los municipios, que formarán parte de su estructura de Seguridad Pública, mismos que replicarán los fines y objetivos del Centro de Comando y Control Estatal, con excepción de lo relativo a la operación y coordinación del Sistema Estatal de Información.
 
 ###### Artículo 165.
@@ -3428,6 +3468,8 @@ El incumplimiento de estas disposiciones será sancionado conforme a lo establec
 ###### Artículo 167.
 
 El Centro de Comando y Control del Estado coadyuvará con las Instituciones de Seguridad Pública para la obtención de usuarios y controles de acceso a los registros y bases de datos que establezca la Ley General y esta Ley, de conformidad con los niveles de consulta que para tal efecto se establezcan; del mismo modo llevará un control pormenorizado de los accesos, movimientos y consultas realizados.
+
+*REFORMADO P.O. 8693 27-DIC-2025*
 
 En ningún caso se proporcionará información que ponga en riesgo la Seguridad Pública o física de las personas, ni que atente contra su honor. En todo caso, la información que administre el Centro de Comando y Control se sujetará a la normatividad vigente en materia de transparencia y acceso a la información pública y protección de datos personales.
 
@@ -3740,6 +3782,8 @@ V. La persona titular del Tribunal Superior de Justicia; y
 *REFORMADO P.O. 8693 27-DIC-2025*
 
 VI. Las personas titulares de las Vicefiscalías.
+
+*REFORMADO P.O. 8693 27-DIC-2025*
 
 Sólo en casos excepcionales, previa autorización de la persona titular del Poder Ejecutivo, se podrán prestar de forma temporal servicios de seguridad a personas distintas a las señaladas en el artículo anterior, ya sean servidores públicos de otros órdenes de gobierno o particulares; cuando por sus características, circunstancias o situación específicas, sean objeto de amenazas o agresiones, o exista causa fundada para temer por su integridad física.
 

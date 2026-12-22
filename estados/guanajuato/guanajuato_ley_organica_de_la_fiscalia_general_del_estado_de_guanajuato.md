@@ -390,7 +390,7 @@ I. Incumplir de manera reiterada con los fines institucionales previstos en esta
 
 II. Participar, tolerar, consentir o apoyar violaciones graves a los derechos humanos, o cometer violaciones graves a la Constitución General, a la Constitución Local y a las leyes.
 
-El Gobernador del Estado deberá acreditar la causa grave que motivó la destitución de la persona titular de la Fiscalía General e informar al Congreso del Estado.
+El Gobernador del Estado deberá acreditar la causa grave que motivó la destitución de la persona titular de la Fiscalía General e informar al Congreso del Estado.
 
 ###### Artículo 19.
 

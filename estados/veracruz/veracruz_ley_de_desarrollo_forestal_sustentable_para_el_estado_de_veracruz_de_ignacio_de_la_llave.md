@@ -1172,7 +1172,7 @@ GLADYS MERLÍN CASTRO DIPUTADA SECRETARIA RÙBRICA
 
 Por lo tanto, en atención a lo dispuesto por el articulo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/5002, de los diputados Presidente y Secretario de la Sexagésima Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los veintinueve días del mes de junio del año dos mil seis.
 
-A t e n t a m e n t e Sufragio efectivo. No reelección.
+Atentamente Sufragio efectivo. No reelección.
 
 LICENCIADO FIDEL HERRERA BERTRÁN GOBERNADOR DEL ESTADO RUBRICA.
 

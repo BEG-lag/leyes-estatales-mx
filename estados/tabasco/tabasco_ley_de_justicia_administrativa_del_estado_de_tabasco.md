@@ -2138,13 +2138,19 @@ Conceptos Estímulos Ejercicio fiscal Periodo de pago
 
 Derecho de refrendo 01 al 31 de enero de
 
+20%
+
 anual de placas, de la 2027.
+
+2027
 
 tarjeta de circulación y 01 al 28 de febrero de
 
+15%
+
 de la calcomanía. 2027.
 
-01 al 31 de marzo de
+01 al 31 de marzo de 10% 2027.
 
 8% 01 al 30 de abril de 2027.
 

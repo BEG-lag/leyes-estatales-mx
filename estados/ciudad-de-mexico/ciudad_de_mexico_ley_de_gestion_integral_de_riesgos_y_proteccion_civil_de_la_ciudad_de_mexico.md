@@ -14,6 +14,10 @@ audit_date: '2026-12-19'
 
 # Ley de Gestión Integral de Riesgos y Protección Civil de la Ciudad de México
 
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO ÚNICO
+
 ###### Artículo 1.
 
 La presente Ley es aplicable en el territorio de la Ciudad de México, sus disposiciones son de orden público e interés general y tiene por objeto:
@@ -212,9 +216,9 @@ Los poderes Ejecutivo, Legislativo y Judicial locales, los organismos constituci
 
 Para efectos de la presente Ley, son supletorias, en lo que corresponda, la ley de Procedimiento Administrativo, la ley de Establecimientos Mercantiles, la ley para la Celebración de Espectáculos Públicos y el Reglamento de Construcciones, todas vigentes en la Ciudad de México, así como las demás que les resulten aplicables.
 
-T Í T U L O S E G U N D O D E L S I S T E M A D E G E S T I Ó N I N T E G R A L D E R I E S G O S Y P R O T E C C I Ó N C I V I L D E L A C I U D A D D E M É X I C O
+### TÍTULO SEGUNDO · DEL SISTEMA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL DE LA CIUDAD DE MÉXICO
 
-C A P Í T U L O I D E L S I S T E M A
+#### CAPÍTULO I · DEL SISTEMA
 
 ###### Artículo 6.
 
@@ -292,7 +296,7 @@ La Secretaría calificará los daños, pérdidas y perjuicios generados a los pr
 
 La coordinación en todas las fases de la Gestión Integral de Riesgos, corresponderá a la Secretaría; en materia de fenómenos sanitarios corresponderá a la Secretaría de Salud, los fenómenos ecológicos y medio ambientales a la Secretaría del Medio Ambiente y los fenómenos químico tecnológicos a la Secretaría del Trabajo y Fomento al Empleo cuando se trate de centros de trabajo, así como los fenómenos socio-organizativos a las Secretarías de Gobierno y Seguridad Ciudadana en los términos de la normatividad aplicable.
 
-C A P Í T U L O I I D E L A J E F A T U R A D E G O B I E R N O
+#### CAPÍTULO II · DE LA JEFATURA DE GOBIERNO
 
 ###### Artículo 13.
 
@@ -318,7 +322,7 @@ IX. Instruir las acciones y establecer convenios o acuerdos de coordinación y c
 
 X. Las demás que le asigne la presente Ley y otras disposiciones normativas.
 
-C A P Í T U L O I I I D E L A S E C R E T A R Í A
+#### CAPÍTULO III · DE LA SECRETARÍA
 
 ###### Artículo 14.
 
@@ -434,7 +438,7 @@ XLIV QUINTUS) Verificar o inspeccionar a los establecimientos mercantiles que co
 
 *Fracción adicionada y publicada en la GOCDXM el 28 de abril de 2023*
 
-C A P Í T U L O I V D E L A S A L C A L D Í A S
+#### CAPÍTULO IV · DE LAS ALCALDÍAS
 
 ###### Artículo 15.
 
@@ -556,7 +560,7 @@ Las Unidades de Gestión Integral de Riesgos y Protección Civil contarán en su
 
 La vigencia del nombramiento del personal de dicha Unidad dependerá, sin perjuicio de lo establecido en otras legislaciones, del cumplimiento de los requisitos de capacitación y experiencia en la materia establecida en esta Ley.
 
-C A P Í T U L O V D E L C O N S E J O D E G E S T I Ó N I N T E G R A L D E R I E S G O S Y P R O T E C C I Ó N C I V I L D E L A C I U D A D D E M É X I C O
+#### CAPÍTULO V · DEL CONSEJO DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 22.
 
@@ -744,7 +748,7 @@ Las políticas, lineamientos y acciones de coordinación entre la Ciudad de Méx
 
 Los convenios de coordinación incluirán en su contenido las acciones a realizar, los responsables de ejecutarlas y, en su caso, las aportaciones financieras de los obligados para la prevención y atención de emergencias o desastres.
 
-C A P Í T U L O V I D E L C O N S E J O D E L A A L C A L D Í A
+#### CAPÍTULO VI · DEL CONSEJO DE LA ALCALDÍA
 
 ###### Artículo 33.
 
@@ -894,9 +898,9 @@ Los Consejos de las Alcaldías celebrarán sesiones ordinarias semestrales y las
 
 Con motivo del cambio de administración, la primera sesión ordinaria del Consejo de la Alcaldía deberá realizarse a más tardar en 60 días naturales después de la toma de posesión de la nueva persona titular de la Alcaldía;
 
-T Í T U L O T E R C E R O D E L O S P R O G R A M A S D E G E S T I Ó N I N T E G R A L D E R I E S G O S Y P R O T E C C I Ó N C I V I L
+### TÍTULO TERCERO · DE LOS PROGRAMAS DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL
 
-C A P Í T U L O I G E N E R A L I D A D E S
+#### CAPÍTULO I · GENERALIDADES
 
 ###### Artículo 46.
 
@@ -920,7 +924,7 @@ V. Los Programas Especiales de Protección Civil; y
 
 VI. Los Programas Específicos de Protección Civil.
 
-C A P Í T U L O I I D E L P R O G R A M A G E N E R A L
+#### CAPÍTULO II · DEL PROGRAMA GENERAL
 
 ###### Artículo 48.
 
@@ -1002,7 +1006,7 @@ X. La definición de mecanismos y procedimientos para el establecimiento de refu
 
 El Programa General hará las veces de programa sectorial para todos los efectos legales a que haya lugar.
 
-C A P Í T U L O I I I D E L O S P R O G R A M A S D E A L C A L D Í A
+#### CAPÍTULO III · DE LOS PROGRAMAS DE ALCALDÍA
 
 ###### Artículo 52.
 
@@ -1038,7 +1042,7 @@ IX. Mecanismos de control y evaluación.
 
 En la primera sesión ordinaria de los Consejos de Alcaldía se presentará el Programa de Alcaldía correspondiente para conocimiento de los integrantes.
 
-C A P Í T U L O I V D E L O S P R O G R A M A S I N T E R N O S
+#### CAPÍTULO IV · DE LOS PROGRAMAS INTERNOS
 
 ###### Artículo 56.
 
@@ -1240,7 +1244,7 @@ V. Manifestación expresa de la responsabilidad solidaria que tiene el Responsab
 
 *Fracción modificada y publicada en la GOCDXM el 28 de abril de 2023*
 
-C A P Í T U L O V D E L O S P R O G R A M A S E S P E C I A L E S
+#### CAPÍTULO V · DE LOS PROGRAMAS ESPECIALES
 
 ###### Artículo 72.
 
@@ -1348,7 +1352,7 @@ Las visitas a que se refiere el párrafo anterior se realizarán de forma aleato
 
 *Artículo modificado y publicado en la GOCDXM el 28 de abril de 2023*
 
-C A P Í T U L O V I D E L O S P R O G R A M A S E S P E C Í F I C O S
+#### CAPÍTULO VI · DE LOS PROGRAMAS ESPECÍFICOS
 
 ###### Artículo 80.
 
@@ -1368,9 +1372,9 @@ IV. Inundaciones;
 
 V. Caída de ceniza por erupción volcánica.
 
-T Í T U L O C U A R T O I N S T R U M E N T O S D E L A G E S T I Ó N I N T E G R A L D E R I E S G O S Y P R O T E C C I Ó N C I V I L
+### TÍTULO CUARTO · INSTRUMENTOS DE LA GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN C I V I L
 
-C A P Í T U L O I A T L A S D E R I E S G O S
+#### CAPÍTULO I · ATLAS DE RIESGOS
 
 ###### Artículo 82.
 
@@ -1384,7 +1388,7 @@ El Atlas de Riesgos de la Ciudad de México, estará conformado por distintas ca
 
 Los Atlas de Riesgos de las Alcaldías, deberán ser elaborados de conformidad con las disposiciones y lineamientos de orden técnico que para el efecto emita la Secretaría, mismos que serán de carácter obligatorio.
 
-C A P Í T U L O I I S I S T E M A D E A L E R T A T E M P R A N A Y A L E R T A S , A V I S O S Y Q U E J A S E N M A T E R I A D E P R O T E C C I Ó N C I V I L .
+#### CAPÍTULO II · SISTEMA DE ALERTA TEMPRANA Y ALERTAS, AVISOS Y QUEJAS EN MATERIA DE PROTECCIÓN CIVIL.
 
 ###### Artículo 85.
 
@@ -1454,7 +1458,7 @@ Para la procedencia de la queja, es indispensable el señalamiento de los datos 
 
 La Secretaría o las Alcaldías, a más tardar dentro de los diez días hábiles siguientes a la presentación de la queja, harán del conocimiento de la o el quejoso el trámite que se haya dado a aquella.
 
-C A P Í T U L O I I I D E L A S O P I N I O N E S Y D I C T Á M E N E S T É C N I C O S Y E S T U D I O S D E R I E S G O
+#### CAPÍTULO III · DE LAS OPINIONES Y DICTÁMENES TÉCNICOS Y ESTUDIOS DE RIESGO
 
 ###### Artículo 96.
 
@@ -1512,7 +1516,7 @@ Se deroga.
 
 Se deroga.
 
-C A P Í T U L O I V D E L C E N T R O D E G E S T I Ó N I N T E G R A L D E R I E S G O S
+#### CAPÍTULO IV · DEL CENTRO DE GESTIÓN INTEGRAL DE RIESGOS
 
 ###### Artículo 102.
 
@@ -1522,7 +1526,7 @@ La Secretaría, con las Unidades Administrativas y Técnicas Operativas con las 
 
 La Secretaría podrá invitar a especialistas de los sectores públicos, privado, social y académico a que asesoren de manera gratuita, altruista y solidaria a la realización de los trabajos que se desarrollen en el Centro de Gestión Integral de Riesgos.
 
-C A P Í T U L O V D E L A C A P A C I T A C I Ó N , D I F U S I Ó N Y D I V U L G A C I Ó N D E L A C U L T U R A D E L A G E S T I Ó N I N T E G R A L D E R I E S G O S Y P R O T E C C I Ó N C I V I L
+#### CAPÍTULO V · DE LA CAPACITACIÓN, DIFUSIÓN Y DIVULGACIÓN DE LA CULTURA DE LA GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL
 
 ###### Artículo 104.
 
@@ -1576,9 +1580,9 @@ La Secretaría coordinará campañas permanentes de capacitación y concientizac
 
 La Secretaría, en coordinación con las Alcaldías, promoverán e impulsarán las acciones necesarias a fin de garantizar que las unidades habitacionales y edificios departamentales cuenten con Sistema de Alerta Temprana.
 
-T Í T U L O Q U I N T O D E L A S M E D I D A S O P E R A T I V A S D E L A G E S T I Ó N I N T E G R A L D E R I E S G O S Y P R O T E C C I Ó N C I V I L
+### TÍTULO QUINTO · DE LAS MEDIDAS OPERATIVAS DE LA GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL
 
-C A P Í T U L O I D E L A O P E R A C I Ó N G E N E R A L
+#### CAPÍTULO I · DE LA OPERACIÓN GENERAL
 
 ###### Artículo 108.
 
@@ -1620,7 +1624,7 @@ Se considera que el Sistema actúa bajo procedimiento especial cuando existe Dec
 
 En estos casos, la Secretaría dispondrá de todos los recursos materiales y humanos que integran el Sistema.
 
-C A P Í T U L O I I D E L A I D E N T I F I C A C I Ó N D E R I E S G O S , P R E V I S I Ó N , P R E V E N C I Ó N , M I T I G A C I Ó N Y P R E P A R A C I Ó N
+#### CAPÍTULO II · DE LA IDENTIFICACIÓN DE RIESGOS, PREVISIÓN, PREVENCIÓN, MITIGACIÓN Y PREPARACIÓN
 
 ###### Artículo 113.
 
@@ -1736,7 +1740,7 @@ La Secretaría definirá el contenido de la información de la promoción a la q
 
 Se deroga.
 
-C A P Í T U L O I I I D E L A S A C C I O N E S D E A T E N C I Ó N D E L A E M E R G E N C I A O A U X I L I O
+#### CAPÍTULO III · DE LAS ACCIONES DE ATENCIÓN DE LA EMERGENCIA O AUXILIO
 
 ###### Artículo 122.
 
@@ -1788,7 +1792,7 @@ Cuando las afectaciones de un mismo Fenómeno Perturbador impacten a dos o más 
 
 En caso de que superen las capacidades operativas o financieras del conjunto, la Secretaría, solicitará a la Jefatura de Gobierno la emisión de la Declaratoria de Desastre, en los términos a que se refiere esta Ley.
 
-C A P Í T U L O I V D E L P R O C E D I M I E N T O E S P E C I A L P A R A L A A T E N C I Ó N D E L A E M E R G E N C I A
+#### CAPÍTULO IV · DEL PROCEDIMIENTO ESPECIAL PARA LA ATENCIÓN DE LA EMERGENCIA
 
 ###### Artículo 128.
 
@@ -1898,7 +1902,7 @@ II. Servicios de Apoyo Psicológico para el personal que atiende la Emergencia; 
 
 III. Evaluación anual que acredite que cuentan con los conocimientos necesarios para brindar ayuda a los destinatarios de las acciones tendientes a generar Resiliencia.
 
-C A P Í T U L O V D E L A A T E N C I Ó N D E D E S A S T R E S
+#### CAPÍTULO V · DE LA ATENCIÓN DE DESASTRES
 
 ###### Artículo 141.
 
@@ -1934,7 +1938,7 @@ Durante el Desastre, el Centro de Mando Estratégico de la Ciudad de México y l
 
 Cuando los efectos de un Fenómeno Perturbador superen las capacidades operativas o financieras del Sistema, la Jefatura de Gobierno solicitará a la persona titular del Ejecutivo Federal la expedición de una Declaratoria de Emergencia o una Declaratoria de Desastre, de acuerdo con el procedimiento establecido en la Ley General de Protección Civil.
 
-C A P Í T U L O V I D E L A R E C U P E R A C I Ó N Y R E C O N S T R U C C I Ó N D E D E S A S T R E S
+#### CAPÍTULO VI · DE LA RECUPERACIÓN Y RECONSTRUCCIÓN DE DESASTRES
 
 ###### Artículo 149.
 
@@ -1974,7 +1978,7 @@ La Secretaría establecerá la coordinación interinstitucional que facilite e i
 
 Las acciones de reconstrucción se establecerán en el Programa General y se basarán en los principios establecidos en la Ley para la Reconstrucción Integral de la Ciudad de México.
 
-C A P Í T U L O V I I D E L P U E S T O D E M A N D O
+#### CAPÍTULO VII · DEL PUESTO DE MANDO
 
 ###### Artículo 155.
 
@@ -1990,7 +1994,7 @@ En casos de Emergencia o Desastre, la persona a cargo del Puesto de Mando se aux
 
 Sus decisiones se ceñirán a los fines de la presente Ley.
 
-C A P Í T U L O V I I I D E L A R E S I L I E N C I A
+#### CAPÍTULO VIII · DE LA RESILIENCIA
 
 ###### Artículo 158.
 
@@ -2112,9 +2116,9 @@ XII. Las demás funciones que se deriven de esta Ley y su Reglamento.
 
 El Consejo de Resiliencia tendrá órganos de trabajo denominados Comisiones Técnicas encargadas de realizar trabajos y estudios específicos derivados de sus atribuciones, cuya organización y funcionamiento se establecerán en el Reglamento de la presente Ley.
 
-T Í T U L O S E X T O D E L A P A R T I C I P A C I Ó N C I U D A D A N A Y V O L U N T A R I A
+### TÍTULO SEXTO · DE LA PARTICIPACIÓN CIUDADANA Y VOLUNTARIA
 
-C A P Í T U L O I D E L O S G R U P O S V O L U N T A R I O S
+#### CAPÍTULO I · DE LOS GRUPOS VOLUNTARIOS
 
 ###### Artículo 169.
 
@@ -2176,7 +2180,7 @@ IX. Revalidar cada dos años su registro, mediante la renovación de los requisi
 
 X. Participar en todas aquellas actividades del Programa General que estén en posibilidad de realizar, así como aquellas a las que convoquen las Alcaldías o la Secretaría.
 
-C A P Í T U L O I I D E L O S B R I G A D I S T A S C O M U N I T A R I O S
+#### CAPÍTULO II · DE LOS BRIGADISTAS COMUNITARIOS
 
 ###### Artículo 174.
 
@@ -2194,7 +2198,7 @@ Las características y alcances de los Brigadistas Comunitarios se establecerán
 
 La Secretaría promoverá y coordinará el funcionamiento y capacitación de la Red de Brigadistas Comunitarios de la Ciudad de México, en coordinación con las Alcaldías.
 
-C A P Í T U L O I I I D E L O S C O M I T É S D E A Y U D A M U T U A
+#### CAPÍTULO III · DE LOS COMITÉS DE AYUDA MUTUA
 
 ###### Artículo 177.
 
@@ -2234,7 +2238,9 @@ II. Recibir capacitación;
 
 III. Comunicar a la Secretaría o a las Alcaldías, la presencia de una situación de probable o inminente Riesgo; y
 
-IV. Coordinarse bajo el mando de las autoridades en caso de una Emergencia o Desastre. C A P Í T U L O I V D E L O S M E D I O S D E C O M U N I C A C I Ó N
+IV. Coordinarse bajo el mando de las autoridades en caso de una Emergencia o Desastre.
+
+#### CAPÍTULO IV · DE LOS MEDIOS DE COMUNICACIÓN
 
 ###### Artículo 180.
 
@@ -2276,7 +2282,7 @@ En caso de Emergencia, o Desastre que afecte a una o más Alcaldías, la informa
 
 La Secretaría promoverá cursos de capacitación para los representantes de los medios de comunicación a fin de que conozcan el funcionamiento del Sistema.
 
-C A P Í T U L O V D E L R E S P O N S A B L E O F I C I A L D E P R O T E C C I Ó N C I V I L
+#### CAPÍTULO V · DEL RESPONSABLE OFICIAL DE PROTECCIÓN CIVIL
 
 ###### Artículo 187.
 
@@ -2466,9 +2472,9 @@ Los colegios de profesionistas registrados en los términos de la Ley General de
 
 El ROPC concluirá sus funciones y responsabilidades en los términos que se señalen en el Reglamento.
 
-T Í T U L O S É P T I M O D E L F I N A N C I A M I E N T O D E L A G E S T I Ó N I N T E G R A L D E R I E S G O S Y P R O T E C C I Ó N C I V I L
+### TÍTULO SÉPTIMO · DEL FINANCIAMIENTO DE LA GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL
 
-C A P Í T U L O I G E N E R A L I D A D E S
+#### CAPÍTULO I · GENERALIDADES
 
 ###### Artículo 204.
 
@@ -2492,7 +2498,7 @@ La administración pública de la Ciudad de México podrá recibir donaciones pa
 
 La Secretaría en coordinación con la Secretaría de Administración y Finanzas, establecerá las bases para recibir, distribuir y aplicar, de acuerdo a las prioridades, los donativos y remanentes de éstos, para los fines que establece el artículo anterior. La totalidad de los recursos obtenidos en materia de Protección Civil a los que se refiere la presente Ley serán destinados a integrar el patrimonio del FONADEN.
 
-C A P Í T U L O I I D E L A T R A N S F E R E N C I A D E R I E S G O S
+#### CAPÍTULO II · DE LA TRANSFERENCIA DE RIESGOS
 
 ###### Artículo 208.
 
@@ -2502,9 +2508,9 @@ Es responsabilidad del Gobierno de la Ciudad de México, conforme a su disponibi
 
 Corresponde al Gobierno de la Ciudad de México impulsar en sus procesos de planeación y presupuesto, recursos destinados al sostenimiento del Fideicomiso del FONADEN, que permitan el desarrollo de los programas y el cumplimiento de los objetivos del Sistema.
 
-T Í T U L O O C T A V O D E L A S V I S I T A S D E V E R I F I C A C I Ó N , M E D I D A S C A U T E L A R E S Y D E S E G U R I D A D , S A N C I O N E S Y R E C U R S O S
+### TÍTULO OCTAVO · DE LAS VISITAS DE VERIFICACIÓN, MEDIDAS CAUTELARES Y DE SEGURIDAD, SANCIONES Y RECURSOS
 
-C A P Í T U L O I D E L A E J E C U C I Ó N D E L A S V I S I T A S D E V E R I F I C A C I Ó N E I M P O S I C I Ó N D E L A S M E D I D A S C A U T E L A R E S Y D E S E G U R I D A D
+#### CAPÍTULO I · DE LA EJECUCIÓN DE LAS VISITAS DE VERIFICACIÓN E IMPOSICIÓN DE LAS MEDIDAS CAUTELARES Y DE SEGURIDAD
 
 ###### Artículo 210.
 
@@ -2566,7 +2572,7 @@ La orden de desocupación no implica la pérdida de los derechos u obligaciones 
 
 Se deroga.
 
-C A P Í T U L O I I D E L A S S A N C I O N E S
+#### CAPÍTULO II · DE LAS SANCIONES
 
 ###### Artículo 218.
 
@@ -2756,13 +2762,13 @@ Para la imposición de las sanciones a que se refiere este ordenamiento que apli
 
 Lo anterior sin perjuicio de las denuncias y procedimientos correspondientes generados por las conductas que pudieran constituir delitos o generar daños.
 
-C A P Í T U L O I I I D E L O S R E C U R S O S
+#### CAPÍTULO III · DE LOS RECURSOS
 
 ###### Artículo 237.
 
 Contra las resoluciones emitidas por la Secretaría, las Alcaldías o la autoridad administrativa competente para realizar verificaciones que impongan una sanción, procederá el recurso de inconformidad, de acuerdo a lo previsto en la Ley de Procedimiento Administrativo de la Ciudad de México. De igual manera, las y los particulares podrán interponer el juicio de nulidad ante el Tribunal de Justicia Administrativa de la Ciudad de México.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. Publíquese el presente Decreto en la Gaceta Oficial de la Ciudad de México.
 
@@ -2802,7 +2808,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintitrés día
 
 Con fundamento en lo dispuesto por los artículos 122, Apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7, 10 fracción II, 12, y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los cinco días del mes de junio del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ÍCELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- EL SECRETARIO DE CULTURA, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, JOSÉ LUIS BEATO GONZÁLEZ.- FIRMA.- LA SECRETARIA DE DESARROLLO URBANO Y VIVIENDA, ILEANA AUGUSTA VILLALOBOS ESTRADA.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUÍZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, GABRIELA RODRÍGUEZ RAMÍREZ.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JESÚS ANTONIO ESTEVA MEDINA.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LARISA ORTIZ QUINTERO.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, JESÚS ORTA MARTÍNEZ.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, HAYDEÉ SOLEDAD ARAGÓN MARTÍNEZ.- FIRMA.- EL SECRETARIO DE TURISMO, CARLOS MACKINLAY GROHMANN.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE MODIFICA LA DENOMINACIÓN DE LA LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL Y DE LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS EN EL DISTRITO FEDERAL; Y SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL DE LA CIUDAD DE MÉXICO, DE LA LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL, DE LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS EN EL DISTRITO FEDERAL, ASÍ COMO DEL CÓDIGO CIVIL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 02 DE MARZO DE 2021.
+**TRANSITORIO DEL DECRETO POR EL QUE SE MODIFICA LA DENOMINACIÓN DE LA LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL Y DE LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS EN EL DISTRITO FEDERAL; Y SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL DE LA CIUDAD DE MÉXICO, DE LA LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL, DE LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS EN EL DISTRITO FEDERAL, ASÍ COMO DEL CÓDIGO CIVIL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 02 DE MARZO DE 2021.**
 
 PRIMERO. - Publíquese en la Gaceta Oficial de la Ciudad de México para su conocimiento y en el Diario Oficial de la Federación para su mayor difusión.
 
@@ -2818,7 +2824,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los once días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, al primer día del mes de marzo del año dos mil veintiuno.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- LA SECRETARIA DE CULTURA, VANNESA BOHÓRQUEZ LÓPEZ.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, CARLOS ALBERTO ULLOA PÉREZ.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUIZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JESÚS ANTONIO ESTEVA MEDINA.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.- EL SECRETARIO DE TURISMO, CARLOS MACKINLAY GROHMANN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA DIVERSAS DISPOSICIONES DE LA LEY DE GESTION INTEGRAL DE RIESGOS Y PROTECCION CIVIL DE LA CIUDAD DE MEXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 28 DE ABRIL DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA DIVERSAS DISPOSICIONES DE LA LEY DE GESTION INTEGRAL DE RIESGOS Y PROTECCION CIVIL DE LA CIUDAD DE MEXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 28 DE ABRIL DE 2023.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

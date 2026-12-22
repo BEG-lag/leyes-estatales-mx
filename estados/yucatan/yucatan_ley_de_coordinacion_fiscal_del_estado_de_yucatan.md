@@ -360,7 +360,7 @@ Artículo Único.- Se reforma el artículo 6 de la Ley de Coordinación Fiscal d
 
 Estado de Yucatán, para quedar en los siguientes términos:
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 Artículo Primero.- Este Decreto entrará en vigor el día uno de enero del año dos mil seis, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -394,7 +394,7 @@ Publicado en el Diario Oficial del Estado el 30 de Diciembre de 2009
 
 ARTÍCULO ÚNICO.- Se reforma el numeral 6 del artículo 5 de la Ley de Coordinación Fiscal del Estado de Yucatán, para quedar como sigue:
 
-**T R A N S I T O R I O S :**
+**TRANSITORIOS :**
 
 ARTÍCULO PRIMERO.- Este Decreto entrará en vigor el día uno de enero del año dos mil diez.
 
@@ -408,7 +408,7 @@ Publicado en el Diario Oficial del Estado el 20 de Diciembre de 2013
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 3 y 4; se reforma el numeral 2, se adicionan los párrafos segundo y tercero al numeral 6 y se adiciona el numeral 7 al artículo 5; se reforman los párrafos segundo, cuarto, quinto, séptimo y décimo del artículo 7; se reforma el segundo párrafo del artículo 8; se reforma el artículo 9; se reforma el primer párrafo del artículo 10; se reforma la fracción I del artículo 14; se reforma la fracción II del artículo 15 y se reforma el último párrafo del artículo 16, todos de la Ley de Coordinación Fiscal del Estado de Yucatán, para quedar como siguen:
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 ARTÍCULO PRIMERO.- Este Decreto entrará en vigor el día 1 de enero del año 2014, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -438,7 +438,7 @@ Publicado en el Diario Oficial del Estado el 26 de Diciembre de 2014
 
 Artículo Único. Se reforma el artículo 1; se reforman los numerales 5 y 7, y se adicionan los numerales 8 y 9 del artículo 5; se reforma el párrafo primero del artículo 6; se adiciona el artículo 6 Bis; se reforma el artículo 8, y se adiciona el Capítulo III Bis denominado “De las Aportaciones Federales al Estado y los Municipios”, conteniendo los artículos 9 Bis y 9 Ter, todos de la Ley de Coordinación Fiscal del Estado de Yucatán, para quedar como sigue:
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 Primero. Entrada en vigor
 
@@ -550,7 +550,7 @@ Para modificar la Ley de Coordinación Fiscal del Estado de Yucatán.
 
 Artículo único. Se reforman los numerales 9 y 10, y se adiciona el numeral 11 todos al artículo 5 de la Ley de Coordinación Fiscal del Estado de Yucatán, para quedar como sigue:
 
-Artículo transitorio
+**Artículo transitorio**
 
 Único. Entrada en vigor
 
@@ -622,7 +622,7 @@ Por el que se modifica el Código Fiscal del Estado de Yucatán, la Ley de Coord
 
 Artículo Segundo. Se reforman la fracción V del artículo 6; y el inciso b) de la fracción III del artículo 6 bis; ambos de la Ley de Coordinación Fiscal del Estado de Yucatán, para quedar como sigue:
 
-Artículo transitorio
+**Artículo transitorio**
 
 Único. Entrada en vigor
 
@@ -658,7 +658,7 @@ Para modificar la Ley de Coordinación Fiscal del Estado de Yucatán
 
 Artículo único. Se adiciona el artículo 7 Bis a la Ley de Coordinación Fiscal del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Artículo único. Entrada en vigor
 

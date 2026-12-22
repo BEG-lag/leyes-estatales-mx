@@ -862,7 +862,9 @@ La trasgresión a los principios y programas que esta Ley prevé será sancionad
 
 *Artículo reformado el 6/dic/2019.*
 
-(Del DECRETO del H. Congreso del Estado, que expide la LEY PARA LA IGUALDAD ENTE MUJERES Y HOMBRES DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el día 22 de Agosto de 2008, Número 10, Segunda Sección, Tomo CD).
+## TRANSITORIOS
+
+**(Del DECRETO del H. Congreso del Estado, que expide la LEY PARA LA IGUALDAD ENTE MUJERES Y HOMBRES DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el día 22 de Agosto de 2008, Número 10, Segunda Sección, Tomo CD).**
 
 PRIMERO. - La presente Ley entrará en vigor al siguiente día de su publicación en el Periódico Oficial del Estado.
 
@@ -1010,13 +1012,13 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los diecinueve días del mes de agosto de dos mil veinticinco. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. CIUDADANO ALEJANDRO ARMENTA MIER. Rúbrica. El Secretario de Gobernación. CIUDADANO JOSÉ SAMUEL AGUILAR PALA. Rúbrica. El Secretario de Desarrollo Económico y Trabajo. CIUDADANO VICTOR GERARDO GABRIEL CHEDRAUI. Rúbrica. La Secretaria de Las Mujeres. CIUDADANA YADIRA LIRA NAVARRO. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que se reforma el primer párrafo del artículo 2, la fracción XIII del artículo 4 y el primer párrafo del artículo 7 Ter de la Ley para la Igualdad entre Mujeres y Hombres del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 26 de junio de 2026, Número 20. Séptima Edición, Tomo DCXIV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que se reforma el primer párrafo del artículo 2, la fracción XIII del artículo 4 y el primer párrafo del artículo 7 Ter de la Ley para la Igualdad entre Mujeres y Hombres del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 26 de junio de 2026, Número 20. Séptima Edición, Tomo DCXIV).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor el día siguiente de su publicación. SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los quince días del mes de mayo de dos mil veintiséis. Diputado Presidente. MARCOS CASTRO MARTÍNEZ. Rúbrica. Diputada Vicepresidenta. ELISA LIMON BALDERRABANO. Rúbrica. Diputada Vicepresidenta. KATHYA SÁNCHEZ RODRÍGUEZ. Rúbrica. Diputada Secretaria. XEL ARIANNA HERNÁNDEZ GARCÍA. Rúbrica. Diputado Secretario. ROBERTO ZATARÁIN LEAL. Rúbrica. Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los quince días del mes de mayo de dos mil veintiséis. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. CIUDADANO ALEJANDRO ARMENTA MIER. Rúbrica. El Secretario de Gobernación. CIUDADANO JOSÉ SAMUEL AGUILAR PALA. Rúbrica. La Secretaría de las Mujeres. CIUDADANA YADIRA LIRA NAVARRO. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que se reforma el primer párrafo y las fracciones XIV y XV del artículo 10 y se adiciona la fracción XVI al artículo 10 de la Ley para la Igualdad entre Mujeres y Hombres del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 10 de agosto de 2026, Número 6. Cuarta Edición Vespertina, Tomo DCXVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que se reforma el primer párrafo y las fracciones XIV y XV del artículo 10 y se adiciona la fracción XVI al artículo 10 de la Ley para la Igualdad entre Mujeres y Hombres del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 10 de agosto de 2026, Número 6. Cuarta Edición Vespertina, Tomo DCXVI).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor el día siguiente de su publicación. SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 

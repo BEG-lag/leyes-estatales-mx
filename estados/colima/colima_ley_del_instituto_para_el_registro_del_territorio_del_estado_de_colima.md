@@ -4,7 +4,7 @@ slug: colima_ley_del_instituto_para_el_registro_del_territorio_del_estado_de_col
 kind: ley
 jurisdiction: Colima
 last_reform: '2025-12-29'
-articles: 202
+articles: 204
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/instituto_registro_territorio_29_DICIEMBRE_2025_.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
@@ -1078,7 +1078,9 @@ El Instituto contará con un OIC, que se integrará de conformidad a los criteri
 
 Para la atención de los asuntos y la sustanciación de los procedimientos en el OIC, la Contraloría nombrará al personal que sea necesario para el desarrollo de sus funciones considerando las disposiciones administrativas y demás normativa emitida para tal efecto.
 
-ARTÍCULO 43 QUARTER. Para el adecuado cumplimiento de las atribuciones de la persona titular del OIC y de las áreas que lo integran, el Consejo, la Dirección General y demás unidades administrativas del Instituto le proporcionarán la información que solicite.
+###### ARTÍCULO 43 QUARTER.
+
+Para el adecuado cumplimiento de las atribuciones de la persona titular del OIC y de las áreas que lo integran, el Consejo, la Dirección General y demás unidades administrativas del Instituto le proporcionarán la información que solicite.
 
 #### CAPÍTULO IV · DEL PATRIMONIO
 
@@ -1600,7 +1602,9 @@ Las cancelaciones realizadas por las autoridades gubernamentales se podrán real
 
 *ADICIONADO, DECRETO 223, P.O. NÚM. 127, SUPL. 2, 27 DICIEMBRE 2025*
 
-ARTÍCULO 89 QUARTER.- La cancelación de las anotaciones preventivas, embargos o cualquier otro registro ordenado por una autoridad sólo podrá hacerse por mandamiento de la misma autoridad que ordenó o quien la substituya en el conocimiento del caso o por diversa autoridad, en tal caso deberá motivar y fundamentar la causa generadora de la cancelación salvo los casos contemplados en la presente Ley, su reglamento y otras disposiciones legales.
+###### ARTÍCULO 89 QUARTER.
+
+La cancelación de las anotaciones preventivas, embargos o cualquier otro registro ordenado por una autoridad sólo podrá hacerse por mandamiento de la misma autoridad que ordenó o quien la substituya en el conocimiento del caso o por diversa autoridad, en tal caso deberá motivar y fundamentar la causa generadora de la cancelación salvo los casos contemplados en la presente Ley, su reglamento y otras disposiciones legales.
 
 No obstante, podrá hacerse la cancelación a solicitud de la parte acreedora o la deudora, si ésta acredita fehacientemente haber cubierto el adeudo.
 

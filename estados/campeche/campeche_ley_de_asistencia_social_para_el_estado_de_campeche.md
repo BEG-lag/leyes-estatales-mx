@@ -1026,7 +1026,7 @@ EXPEDIDA POR DECRETO NUM. 269, P.O. 2108, 6/ABRIL/2000. LVI LEGISLATURA.
 
 DECRETO 94, QUE REFORMÓ LA FRACCIÓN X DEL ARTÍCULO 82 Y DEROGÓ LAS FRACCIONES II Y IX DEL ARTÍCULO 80, EXPEDIDO POR LA LVII LEGISLATURA, PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO No. 2503 DE FECHA 26 DE NOVIEMBRE DE 2001.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1038,7 +1038,7 @@ C. Sergio Pérez Jiménez, Diputado Presidente.- C. Carlos E. Baqueiro Cáceres,
 
 DECRETO 181, QUE REFORMÓ LA FRACCIÓN XV DEL ARTÍCULO 37, EXPEDIDO POR LA LX LEGISLATURA, PUBLICADO EN PERIÓDICO OFICIAL DEL ESTADO No. 5054, DE FECHA 13 DE AGOSTO DE 2012.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor a los seis meses después de su publicación en el Periódico Oficial del Estado.
 
@@ -1052,7 +1052,7 @@ Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Franc
 
 DECRETO 56, QUE REFORMÓ LA FRACCIÓN II DEL ARTÍCULO 9 Y DEROGÓ LAS FRACCIONES I Y II DEL ARTÍCULO 10, EXPEDIDO POR LA LXI LEGISLATURA, PUBLICADO EN PERIÓDICO OFICIAL DEL ESTADO No. 5321, DE FECHA 10 DE SEPTIEMBRE DE 2013.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor tres días después de su publicación en el Periódico Oficial del Estado.
 

@@ -762,35 +762,35 @@ C.P. JOSÉ RAFAEL RÍOS MARTÍNEZ
 
 (RÚBRICA)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 21831-LVII
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 21831-LVII**
 
 UNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 21845/LVIII/07
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 21845/LVIII/07**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 22284/LVIII/08
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 22284/LVIII/08**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
 SEGUNDO. Una vez publicado el presente decreto remítase a los ayuntamientos de los municipios en el Estado, a efecto de que actualicen sus reglamentos de conformidad con las disposiciones de la presente reforma de ley.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 22746/LVIII/09
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 22746/LVIII/09**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 23120/LIX/10
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 23120/LIX/10**
 
 PRIMERO. El presente decreto entrará en vigor a los treinta días siguiente al de su publicación en el periódico oficial El Estado de Jalisco.
 
 SEGUNDO. Se autoriza al Poder Ejecutivo del Estado, por conducto de la Secretaría de Finanzas, a realizar las modificaciones y adecuaciones presupuestales necesarias para el debido cumplimiento del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25523/LX/15
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25523/LX/15**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25840/LX/15
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25840/LX/15**
 
 ARTÍCULO ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 

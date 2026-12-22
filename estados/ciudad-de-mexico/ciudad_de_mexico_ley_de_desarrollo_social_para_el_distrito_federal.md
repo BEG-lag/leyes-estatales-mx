@@ -14,6 +14,8 @@ audit_date: '2026-12-19'
 
 # Ley de Desarrollo Social para el Distrito Federal
 
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
+
 ###### Artículo 1.
 
 Las disposiciones de la presente Ley son de orden público e interés social y tiene por objeto ampliar las oportunidades de las personas, prestando especial atención a su condición humana tendiente a garantizar los Derechos Humanos, para:
@@ -178,7 +180,7 @@ Está prohibida toda práctica discriminatoria en el otorgamiento de subsidios y
 
 Toda persona, de manera directa, tiene derecho a beneficiarse de las políticas y programas de desarrollo social, siempre que cumpla con la normativa aplicable.
 
-C A P Í T U L O S E G U N D O D E L A S F A C U L T A D E S
+#### CAPÍTULO SEGUNDO · DE LAS FACULTADES
 
 ###### Artículo 9.
 
@@ -270,7 +272,7 @@ XII. Celebrar convenios con instituciones públicas y privadas para llevar a cab
 
 XIII. Organizar y coordinar la formulación y elaboración de los proyectos de preparación profesional enfocados en atender necesidades sociales con instituciones académicas.
 
-C A P Í T U L O T E R C E R O D E L C O N S E J O D E D E S A R R O L L O S O C I A L
+#### CAPÍTULO TERCERO · DEL CONSEJO DE DESARROLLO SOCIAL
 
 ###### Artículo 12.
 
@@ -370,7 +372,7 @@ El Consejo se reunirá de manera obligatoria dos veces por año de forma ordinar
 
 La Administración Pública del Distrito Federal velará por el cumplimiento de los acuerdos del Consejo de Desarrollo Social, sin que éstos tengan carácter vinculatorio; procurará dar observancia y deberán publicarse en la Gaceta Oficial de la Ciudad de México.
 
-C A P Í T U L O C U A R T O I N T E G R A C I Ó N Y F U N C I O N E S D E L C O N S E J O D E L E G A C I O N A L D E D E S A R R O L L O S O C I A L
+#### CAPÍTULO CUARTO · INTEGRACIÓN Y FUNCIONES DEL CONSEJO DELEGACIONAL DE DESARROLLO SOCIAL
 
 ###### Artículo 18.
 
@@ -414,9 +416,7 @@ Por cada miembro titular se nombrará un suplente, quien en caso de ausencia del
 
 En el ámbito de su competencia los Consejos Delegacionales tendrán las mismas funciones que la ley señala para el Consejo.
 
-C A P Í T U L O Q U I N T O
-
-D E L A C O M I S I Ó N I N T E R I N S T I T U C I O N A L D E D E S A R R O L L O S O C I A L
+#### CAPÍTULO QUINTO · DE LA COMISIÓN INTERINSTITUCIONAL DE DESARROLLO SOCIAL
 
 ###### Artículo 21.
 
@@ -468,7 +468,7 @@ XI. Resolver en forma definitiva e inatacable las recomendaciones controvertidas
 
 La Comisión deberá reunirse trimestralmente para evaluar y fortalecer los mecanismos de coordinación en el Desarrollo Social.
 
-C A P Í T U L O S E X T O D E L A P L A N E A C I Ó N , P R O G R A M A C I Ó N Y P R E S U P U E S T A C I Ó N
+#### CAPÍTULO SEXTO · DE LA PLANEACIÓN, PROGRAMACIÓN Y PRESUPUESTACIÓN
 
 ###### Artículo 25.
 
@@ -554,7 +554,7 @@ I. Creará un Sistema de Información en materia de Desarrollo Social, que estar
 
 II. Recibirá las propuestas de los Consejos Delegacionales, organizaciones civiles y de la sociedad en general a fin de analizarlas y, en su caso, incorporarlas a los criterios de ejecución del Programa de Desarrollo Social, coordinándose para ello con el Consejo.
 
-C A P Í T U L O S É P T I M O D E L O S P R O G R A M A S D E D E S A R R O L L O S O C I A L
+#### CAPÍTULO SÉPTIMO · DE LOS PROGRAMAS DE DESARROLLO SOCIAL
 
 ###### Artículo 32.
 
@@ -640,7 +640,7 @@ Las Dependencias y entidades, así como los dieciséis Órganos Político Admini
 
 El Instituto de las Mujeres, la Procuraduría General de Justicia, el Sistema para el Desarrollo Integral de la Familia, entre otras dependencias y entidades todas del Distrito Federal participarán en la elaboración de los lineamientos, metodología, materiales y todo lo relacionado a la capacitación, que en este artículo se menciona, bajo la coordinación de la dependencia que opere el programa.
 
-C A P Í T U L O O C T A V O D E L A P A R T I C I P A C I Ó N S O C I A L
+#### CAPÍTULO OCTAVO · DE LA PARTICIPACIÓN SOCIAL
 
 ###### Artículo 39.
 
@@ -706,9 +706,9 @@ II. La evaluación de las acciones de los distintos agentes que intervienen en p
 
 III. El fomento y el apoyo directo a proyectos de atención a grupos específicos en el reconocimiento y ejercicio de sus derechos, la atención de sus necesidades básicas, la promoción de la equidad, el respeto a los derechos humanos, la construcción de una cultura de la igualdad y la diversidad, el logro de la equidad de género, así como el apoyo concreto a proyectos de producción, construcción, comercialización, financiamiento, abasto, dotación de servicios básicos y capacitación que tiendan a innovar las concepciones, acciones y estrategias de Desarrollo Social.
 
-C A P Í T U L O N O V E N O D E L A E V A L U A C I Ó N Y D E L C O N S E J O D E E V A L U A C I Ó N D E L D E S A R R O L L O S O C I A L
+#### CAPÍTULO NOVENO · DE LA EVALUACIÓN Y DEL CONSEJO DE EVALUACIÓN DEL DESARROLLO SOCIAL
 
-D e l a E v a l u a c i ó n
+De la Evaluación
 
 ###### Artículo 42.
 
@@ -734,7 +734,7 @@ Los datos personales de los participantes o beneficiarios de los programas de de
 
 El Consejo de Evaluación podrá tener acceso a las bases de datos de los programas sociales para propósitos exclusivos de evaluación, responsabilizándose de su uso y de la garantía de confidencialidad y de protección de datos personales establecidos en los ordenamientos de la materia.
 
-D e l C o n s e j o d e E v a l u a c i ó n d e l D e s a r r o l l o S o c i a l
+Del Consejo de Evaluación del Desarrollo Social
 
 ###### Artículo 42 B.
 
@@ -874,7 +874,7 @@ La Junta se reunirá con la periodicidad que señale el Estatuto Orgánico del C
 
 Las acciones de las organizaciones civiles para la realización de proyectos o programas públicos de Desarrollo Social deberán sujetarse a la evaluación de la instancia gubernamental responsable de la instrumentación del programa, sin perjuicio de la evaluación interna que realicen.
 
-C A P Í T U L O D É C I M O D E L A D E N U N C I A C I U D A D A N A
+#### CAPÍTULO DÉCIMO · DE LA DENUNCIA CIUDADANA
 
 ###### Artículo 44.
 
@@ -896,7 +896,7 @@ Todo proceso por el cual resulte una resolución a favor o en contra del asunto 
 
 Las faltas en las que incurran quienes se hallen legalmente facultados para la aplicación de la presente Ley, se sujetarán a los procedimientos y sanciones que señala la Ley Federal de Responsabilidades de los Servidores Públicos, además de las leyes aplicables.
 
-C A P Í T U L O D E C I M O P R I M E R O D E L A S A U D I T O R I A S
+#### CAPÍTULO DECIMOPRIMERO · DE LAS AUDITORIAS
 
 ###### Artículo 49.
 
@@ -908,7 +908,7 @@ Las auditorias sólo podrán ser efectuadas por los órganos facultados para ell
 
 Para efecto de velar por el cumplimiento honesto, transparente y eficiente en la aplicación de la política de desarrollo social, la Asamblea Legislativa, en uso de sus facultades, solicitará la realización de las auditorias a los programas sociales que considere convenientes.
 
-C A P Í T U L O D U O D É C I M O D E L A S P E R S O N A S D E R E C H O H A B I E N T E S O B E N E F I C I A R I A S
+#### CAPÍTULO DUODÉCIMO · DE LAS PERSONAS DERECHOHABIENTES O BENEFICIARIAS
 
 ###### Artículo 51.
 
@@ -930,7 +930,7 @@ VII. Una vez concluida la vigencia y el objetivo del programa social, y transcur
 
 VIII. Toda persona derechohabiente o beneficiario queda sujeta a cumplir con lo establecido en la normativa aplicable a cada programa social.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO.- La presente Ley entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -940,7 +940,7 @@ TERCERO.- El Consejo de Desarrollo Social, los Consejos Delegacionales y la Comi
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C. Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II del Estatuto de Gobierno del Distrito Federal, y para su debida publicación y observancia, expido el presente Decreto Promulgatorio, en la Residencia de la Jefa de Gobierno del Distrito Federal, en la Ciudad de México, a los veinticuatro días del mes de abril de dos mil.- LA JEFA DE GOBIERNO DEL DISTRITO FEDERAL, ROSARIO ROBLES BERLANGA.- FIRMA.- EL SECRETARIO DE GOBIERNO, LEONEL GODOY RANGEL.- FIRMA.- LA SECRETARIA DE DESARROLLO SOCIAL, CLARA JUSIDMAN RAPOPORT.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN ARTÍCULO 28 BIS AL CAPÍTULO SEXTO DE LA PLANEACIÓN, PROGRAMACIÓN Y PRESUPUESTACIÓN DE LA LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 26 DE DICIEMBRE DE 2002.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN ARTÍCULO 28 BIS AL CAPÍTULO SEXTO DE LA PLANEACIÓN, PROGRAMACIÓN Y PRESUPUESTACIÓN DE LA LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 26 DE DICIEMBRE DE 2002.**
 
 PRIMERO.- Túrnese al Jefe de Gobierno del Distrito Federal para su promulgación y publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -950,11 +950,11 @@ TERCERO.- Se derogan todas aquellas disposiciones que se opongan al presente dec
 
 CUARTO.- El Jefe de Gobierno del Distrito Federal, realizara las adecuaciones necesarias en los materiales entregados con el objeto de cumplir los programas sociales específicos, a fin de dar cumplimiento al presente acuerdo.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE ADICIONA LA LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 27 DE ENERO DE 2004.
+**TRANSITORIO DEL DECRETO POR EL QUE SE ADICIONA LA LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 27 DE ENERO DE 2004.**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 16 DE MAYO DE 2005.
+**TRANSITORIOS DEL DECRETO QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 16 DE MAYO DE 2005.**
 
 PRIMERO.- Túrnese al Jefe de Gobierno del Distrito Federal para su promulgación y publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -964,7 +964,7 @@ TERCERO.- Se derogan todas aquellas disposiciones que se opongan al contenido de
 
 CUARTO.- A más tardar en noventa días naturales posteriores a la entrada en vigencia de la presente Iniciativa de Decreto que Reforma, Adiciona y Deroga Diversas Disposiciones a la Ley de Desarrollo Social para el Distrito Federal deberán instalarse el Consejo de Desarrollo Social y los Consejos Delegacionales de Desarrollo Social.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSOS ARTÍCULOS DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL, LEY DE FOMENTO PARA EL DESARROLLO ECONÓMICO DEL DISTRITO FEDERAL, LEY DE ASISTENCIA E INTEGRACIÓN SOCIAL PARA EL DISTRITO FEDERAL, LEY DE FOMENTO COOPERATIVO PARA EL DISTRITO FEDERAL, LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL, LEY DE FOMENTO CULTURAL DEL DISTRITO FEDERAL, LEY PARA PREVENIR Y ERRADICAR LA DISCRIMINACIÓN EN EL DISTRITO FEDERAL Y LA LEY DE EDUCACIÓN DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 6 DE FEBRERO DE 2007.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSOS ARTÍCULOS DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL, LEY DE FOMENTO PARA EL DESARROLLO ECONÓMICO DEL DISTRITO FEDERAL, LEY DE ASISTENCIA E INTEGRACIÓN SOCIAL PARA EL DISTRITO FEDERAL, LEY DE FOMENTO COOPERATIVO PARA EL DISTRITO FEDERAL, LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL, LEY DE FOMENTO CULTURAL DEL DISTRITO FEDERAL, LEY PARA PREVENIR Y ERRADICAR LA DISCRIMINACIÓN EN EL DISTRITO FEDERAL Y LA LEY DE EDUCACIÓN DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 6 DE FEBRERO DE 2007.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal, y en el Diario Oficial de la Federación para su mayor difusión.
 
@@ -978,7 +978,7 @@ QUINTO.- Los asuntos que con motivo del presente Decreto deban pasar de una depe
 
 SEXTO.- El Titular de la Jefatura de Gobierno por conducto de la Secretaría de Finanzas, y de conformidad con la normatividad aplicable, dotará de recursos a las Secretarías de reciente creación, adecuando el presupuesto autorizado para las dependencias en el ejercicio 2007, mediante movimientos programáticos- presupuestarios compensados.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA Y ADICIONA LA LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 3 DE NOVIEMBRE DE 2008.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA Y ADICIONA LA LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 3 DE NOVIEMBRE DE 2008.**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -990,7 +990,7 @@ CUARTO.- En un periodo no mayor de 60 días contado a partir de la entrada en vi
 
 *reformas, el Jefe de Gobierno del Distrito Federal deberá publicar las reformas y adecuaciones necesarias al Reglamento de la Ley de Desarrollo Social para el Distrito Federal.*
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 11 DE FEBRERO DE 2009.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 11 DE FEBRERO DE 2009.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal y en el Diario Oficial de la Federación para su mayor difusión.
 
@@ -1008,13 +1008,13 @@ SEXTO.- El Consejo de Evaluación a que hace referencia el presente Decreto es e
 
 SÉPTIMO.- La Asamblea Legislativa del Distrito Federal deberá aprobar los recursos necesarios para el funcionamiento del Consejo de Evaluación.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA EL ARTÍCULO 38 BIS DE LA LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 13 DE SEPTIEMBRE DE 2011.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA EL ARTÍCULO 38 BIS DE LA LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 13 DE SEPTIEMBRE DE 2011.**
 
 PRIMERO.- Publíquese el presente Decreto en la Gaceta Oficial del Distrito Federal.
 
 SEGUNDO.- El presente decreto, entrará en vigor el día siguiente de su publicación.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 28 DE NOVIEMBRE DE 2016.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 28 DE NOVIEMBRE DE 2016.**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -1034,7 +1034,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los veinticuatro días del mes de noviembre del año dos mil dieciséis.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE PREVENCIÓN SOCIAL DEL DELITO Y LA VIOLENCIA PARA EL DISTRITO FEDERAL; DE LA LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL; DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL Y DE LA LEY ORGÁNICA DE LA SECRETARÍA DE SEGURIDAD PÚBLICA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 05 DE JULIO DE 2017.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE PREVENCIÓN SOCIAL DEL DELITO Y LA VIOLENCIA PARA EL DISTRITO FEDERAL; DE LA LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL; DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL Y DE LA LEY ORGÁNICA DE LA SECRETARÍA DE SEGURIDAD PÚBLICA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 05 DE JULIO DE 2017.**
 
 PRIMERO.- El presente Decreto entrara en vigor el día siguiente de su publicación en la gaceta oficial de Ciudad de México.
 
@@ -1050,7 +1050,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los cinco días del mes de julio del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.- EL SECRETARIO DE FINANZAS, ÉDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, HIRAM ALMEIDA ESTRADA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 30 DE OCTUBRE DE 2017.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 30 DE OCTUBRE DE 2017.**
 
 PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación.
 
@@ -1062,7 +1062,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los veintiseis días del mes de octubre del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 21 DE FEBRERO DE 2018.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 21 DE FEBRERO DE 2018.**
 
 ARTÍCULO PRIMERO. - El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1076,7 +1076,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los diecinueve días del mes de febrero del año dos mil dieciocho.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 3, FRACCIÓN I; 4, FRACCIÓN XIII; 7; 39; 42 C, FRACCIÓN I Y XVI; SE ADICIONAN LAS FRACCIONES XVII Y XVIII, RECORRIÉNDOSE EN SU ORDEN LAS SUBSECUENTES DEL ARTÍCULO 42 C DE LA LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL; Y SE REFORMA EL ARTÍCULO 128 Y SE ADICIONAN LOS PÁRRAFOS OCTAVO, NOVENO, DÉCIMO, DÉCIMO PRIMERO Y DÉCIMO SEGUNDO AL ARTÍCULO 129 DE LA LEY DE AUSTERIDAD, TRANSPARENCIA EN REMUNERACIONES, PRESTACIONES Y EJERCICIO DE RECURSOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 22 DE AGOSTO DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 3, FRACCIÓN I; 4, FRACCIÓN XIII; 7; 39; 42 C, FRACCIÓN I Y XVI; SE ADICIONAN LAS FRACCIONES XVII Y XVIII, RECORRIÉNDOSE EN SU ORDEN LAS SUBSECUENTES DEL ARTÍCULO 42 C DE LA LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL; Y SE REFORMA EL ARTÍCULO 128 Y SE ADICIONAN LOS PÁRRAFOS OCTAVO, NOVENO, DÉCIMO, DÉCIMO PRIMERO Y DÉCIMO SEGUNDO AL ARTÍCULO 129 DE LA LEY DE AUSTERIDAD, TRANSPARENCIA EN REMUNERACIONES, PRESTACIONES Y EJERCICIO DE RECURSOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 22 DE AGOSTO DE 2019.**
 
 PRIMERO. El presente Decreto entrará en vigor el día siguiente de su publicación.
 
@@ -1094,7 +1094,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los treinta días de
 
 Con fundamento en lo dispuesto por los artículos 122, Apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2, 3, fracciones XVII y XVIII, 7, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los diecinueve días del mes de junio del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, JOSÉ LUIS BEATO GONZÁLEZ.- FIRMA.- LA SECRETARIA DE DESARROLLO URBANO Y VIVIENDA, ILEANA AUGUSTA VILLALOBOS ESTRADA.-FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.-LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, GABRIELA RODRÍGUEZ RAMÍREZ.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LARISA ORTIZ QUINTERO.-FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.-FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO.-FIRMA.
 
-TRANSITORIOS DEL DECRETO SE REFORMA LA FRACCIÓN II DEL ARTÍCULO 1 DE LA LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 23 DE MARZO DE 2022.
+**TRANSITORIOS DEL DECRETO SE REFORMA LA FRACCIÓN II DEL ARTÍCULO 1 DE LA LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 23 DE MARZO DE 2022.**
 
 PRIMERO. - Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1104,7 +1104,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los quince días del
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintidós días del mes de marzo del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE CULTURA, CLAUDIA CURIEL DE ICAZA.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUIZ GUTIÉRREZ.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, CARLOS ALBERTO ULLOA PÉREZ.- FIRMA-.LA DE SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO, JOSÉ LUIS RODRÍGUEZ DÍAZ DE LEÓN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA LA FRACCIÓN XIV, AL ARTÍCULO 4, DE LA LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 06 DE DICIEMBRE DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA LA FRACCIÓN XIV, AL ARTÍCULO 4, DE LA LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 06 DE DICIEMBRE DE 2023.**
 
 PRIMERO. - Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

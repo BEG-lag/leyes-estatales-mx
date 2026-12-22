@@ -4,7 +4,7 @@ slug: puebla_ley_de_egresos_del_estado_de_puebla_para_el_ejercicio_fiscal_2025
 kind: ley
 jurisdiction: Puebla
 last_reform: '2025-12-01'
-articles: 123
+articles: 124
 source: https://ojp.puebla.gob.mx/media/k2/attachments/Ley_de_Egresos_del_Estado_de_Puebla,_para_el_Ejercicio_Fiscal_2025_T2_18122024.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
@@ -209,7 +209,11 @@ Sin perjuicio de lo anterior, las Transferencias Federales Etiquetadas que, al 3
 
 ### TÍTULO CUARTO · DEL EJERCICIO DEL PRESUPUESTO ORIENTADO A RESULTADOS
 
-CAPÍTULO I DE LA ADMINISTRACIÓN Y EJERCICIO DEL PRESUPUESTO ORIENTADO A RESULTADOS ARTÍCULO 19 En los actos concernientes al ejercicio de Recursos Públicos, las y los titulares de los Ejecutores de Gasto, en corresponsabilidad con los titulares de sus áreas administrativas, deberán observar las siguientes disposiciones:
+#### CAPÍTULO I · DE LA ADMINISTRACIÓN Y EJERCICIO DEL PRESUPUESTO ORIENTADO A RESULTADOS
+
+###### ARTÍCULO 19.
+
+En los actos concernientes al ejercicio de Recursos Públicos, las y los titulares de los Ejecutores de Gasto, en corresponsabilidad con los titulares de sus áreas administrativas, deberán observar las siguientes disposiciones:
 
 I. Realizar los actos administrativos para la contratación de servicios personales, debiéndose apegar en todo momento a su estructura orgánica, plantilla, tabulador y presupuesto autorizados;
 
@@ -999,7 +1003,7 @@ El Presupuesto de Egresos dispone recursos en la Secretaría de Educación para 
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE EGRESOS DEL ESTADO DE PUEBLA, para el Ejercicio Fiscal 2025; publicado en el Periódico Oficial del Estado, el miércoles 18 de diciembre de 2024, Número 13, Segunda Sección, Tomo DXCVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE EGRESOS DEL ESTADO DE PUEBLA, para el Ejercicio Fiscal 2025; publicado en el Periódico Oficial del Estado, el miércoles 18 de diciembre de 2024, Número 13, Segunda Sección, Tomo DXCVI).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y tendrá vigencia del primero de enero al treinta y uno de diciembre del año dos mil veinticinco, o hasta en tanto entre en vigor el ordenamiento jurídico que regirá para el siguiente Ejercicio Fiscal.
 
@@ -2707,8 +2711,6 @@ jubilados (como %) Crecimiento esperado de los
 
 activos (como 0.59% 0.59% 0.59%
 
-%)
-
 Edad de
 
 Jubilación o 60.66 38.92 58.03
@@ -2909,7 +2911,9 @@ Derivado de la sustitución Fiduciaria, el Fideicomiso paso de Evercore F/0023 a
 
 dic-25 83,467,488.68 3,213,567.74 733,087.14 3,946,654.88
 
-Aprobado por el H. Congreso del Estado mediante Decreto, publicado en el Periódico Oficial del Estado el 16 de marzo de Institución Bancaria: BBVA Bancomer
+Aprobado por el H. Congreso del Estado mediante Decreto, publicado en el Periódico Oficial del Estado el 16 de marzo de 2005.
+
+Institución Bancaria: BBVA Bancomer
 
 Principal (Capital) Intereses Total
 
@@ -8337,8 +8341,6 @@ Porcentaje
 
 Aportación Aportación Aportación Aportación Total
 
-(%) (%) (%) (%)
-
 Nombre del Programa
 
 Dependencia / Dependencia / Dependencia / Dependencia /
@@ -8380,8 +8382,6 @@ Federal Estatal Municipal Otros
 Porcentaje
 
 Aportación Aportación Aportación Aportación Total
-
-(%) (%) (%) (%)
 
 Nombre del Programa
 
@@ -8428,8 +8428,6 @@ Federal Estatal Municipal Otros
 Porcentaje
 
 Aportación Aportación Aportación Aportación Total
-
-(%) (%) (%) (%)
 
 Nombre del Programa
 
@@ -8506,8 +8504,6 @@ Federal Estatal Municipal Otros
 Porcentaje
 
 Aportación Aportación Aportación Aportación Total
-
-(%) (%) (%) (%)
 
 Nombre del Programa
 
@@ -8602,8 +8598,6 @@ Federal Estatal Municipal Otros
 Porcentaje
 
 Aportación Aportación Aportación Aportación Total
-
-(%) (%) (%) (%)
 
 Nombre del Programa
 
@@ -10294,8 +10288,6 @@ Para el total de percepciones se contemplan todas las prestaciones.
 Prestaciones anuales. El aguinaldo se paga en el mes de diciembre. La prima vacacional se paga en 2 partes; la primera (50%) en mayo, y la segunda parte (50%) en diciembre.
 
 I. Sistema para el Desarrollo Integral de la Familia del Estado de Puebla
-
-–
 
 Percepciones Deducciones Remuneración Mensual Neta y Bruta Remuneración Anual
 
@@ -14710,10 +14702,6 @@ Ingresos para el año .
 Además, • Por otra parte, en términos generales la estimación, para los periodos , por cada rubro de ingresos, se encuentra definido por la siguiente ecuación:
 
 • Donde:
-
-• )
-
-•
 
 *Adicionalmente, de acuerdo con los pronósticos realizados de manera anual, se realizaron una serie de suavizaciones exponenciales, a través del Modelo Holt Winters, utilizando la información histórica disponible.*
 

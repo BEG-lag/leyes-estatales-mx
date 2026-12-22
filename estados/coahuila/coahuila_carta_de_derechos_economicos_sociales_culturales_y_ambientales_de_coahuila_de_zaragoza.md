@@ -748,7 +748,7 @@ Es de interés público la defensa de las personas defensoras del medio ambiente
 
 ###### Artículo 125.
 
-El Estado tomará medidas apropiadas, efectivas y oportunas para prevenir, investigar y sancionar ataques, amenazas o intimidaciones que los defensores de los derechos humanos en asuntos ambientales puedan sufrir en el ejercicio de sus derechos.
+El Estado tomará medidas apropiadas, efectivas y oportunas para prevenir, investigar y sancionar ataques, amenazas o intimidaciones que los defensores de los derechos humanos en asuntos ambientales puedan sufrir en el ejercicio de sus derechos.
 
 ###### Artículo 126.
 

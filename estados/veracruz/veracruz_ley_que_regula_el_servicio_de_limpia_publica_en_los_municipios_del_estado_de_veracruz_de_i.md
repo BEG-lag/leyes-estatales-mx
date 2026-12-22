@@ -531,6 +531,6 @@ Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la
 
 Residencia del Poder Ejecutivo Estatal, a los siete días del mes de noviembre del año dos mil dieciséis.
 
-A t e n t a m e n t e Dr. Flavino Ríos Alvarado Gobernador del Estado Rúbrica.
+Atentamente Dr. Flavino Ríos Alvarado Gobernador del Estado Rúbrica.
 
 folio 1387

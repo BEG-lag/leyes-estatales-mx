@@ -810,43 +810,43 @@ Los integrantes del Comité de Participación Social a que se refieren los incis
 
 TERCERO. Se autoriza a la Secretaría de Planeación, Administración y Finanzas, a realizar las adecuaciones presupuestales y administrativas necesarias que se requieran para la implementación de este Decreto y del Sistema Estatal Anticorrupción en términos de las disposiciones aplicables y conforme a la disponibilidad presupuestal.
 
-TRANSITORIO DEL DECRETO 26724/LXI/17
+**TRANSITORIO DEL DECRETO 26724/LXI/17**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El estado de Jalisco”.
 
-TRANSITORIO DEL DECRETO 28438/LXII/21
+**TRANSITORIO DEL DECRETO 28438/LXII/21**
 
-PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-SEGUNDO. Se otorga un plazo de 365 días hábiles al poder ejecutivo para que realice todas las adecuaciones y armonizaciones en sus normativas reglamentarias de cada una de las entidades que se regulan por las legislaciones reformadas en el presente.
+SEGUNDO. Se otorga un plazo de 365 días hábiles al poder ejecutivo para que realice todas las adecuaciones y armonizaciones en sus normativas reglamentarias de cada una de las entidades que se regulan por las legislaciones reformadas en el presente.
 
-TERCERO. Conforme a lo establecido en el artículo 3.° fracción VII de la Constitución Política de los Estados Unidos Mexicanos, así como, al artículo 2.° De la Ley General de Educación Superior y respetando la autonomía de la Universidad de Guadalajara, se solicita a la Presidencia de la Mesa Directiva para que se gire comunicación institucional con el Rector General de la Universidad de Guadalajara, en su carácter de Presidente del Consejo General, para que realice la consulta previa, libre e informada a su comunidad universitaria, a los órganos de gobierno competentes de la universidad o institución de educación superior y envíe la respuesta explícita de su máximo órgano de gobierno colegiado, a fin de poder anexar dicha respuesta al presente dictamen, el presente dictamen será votado en la sesión que sea agendado dentro de los plazos y términos que corresponden en su la Ley Orgánica del Poder Legislativo.
+TERCERO. Conforme a lo establecido en el artículo 3.° fracción VII de la Constitución Política de los Estados Unidos Mexicanos, así como, al artículo 2.° De la Ley General de Educación Superior y respetando la autonomía de la Universidad de Guadalajara, se solicita a la Presidencia de la Mesa Directiva para que se gire comunicación institucional con el Rector General de la Universidad de Guadalajara, en su carácter de Presidente del Consejo General, para que realice la consulta previa, libre e informada a su comunidad universitaria, a los órganos de gobierno competentes de la universidad o institución de educación superior y envíe la respuesta explícita de su máximo órgano de gobierno colegiado, a fin de poder anexar dicha respuesta al presente dictamen, el presente dictamen será votado en la sesión que sea agendado dentro de los plazos y términos que corresponden en su la Ley Orgánica del Poder Legislativo.
 
-TRANSITORIO DEL DECRETO 28497/LXII/21
+**TRANSITORIO DEL DECRETO 28497/LXII/21**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El estado de Jalisco
 
-TRANSITORIO DEL DECRETO 28822/LXIII/22
+**TRANSITORIO DEL DECRETO 28822/LXIII/22**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El estado de Jalisco”
 
-TRANSITORIO DEL DECRETO 29137/LXIII/23
+**TRANSITORIO DEL DECRETO 29137/LXIII/23**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El estado de Jalisco”.
 
-TRANSITORIO DEL DECRETO 29179/LXIII/23
+**TRANSITORIO DEL DECRETO 29179/LXIII/23**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El estado de Jalisco”.
 
-TRANSITORIO DEL DECRETO 29179/LXIII/23
+**TRANSITORIO DEL DECRETO 29179/LXIII/23**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El estado de Jalisco”.
 
-TRANSITORIO DEL DECRETO 29180/LXIII/23
+**TRANSITORIO DEL DECRETO 29180/LXIII/23**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El estado de Jalisco”.
 
-TRANSITORIO DEL DECRETO 29187/LXIII/23
+**TRANSITORIO DEL DECRETO 29187/LXIII/23**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El estado de Jalisco”.
 

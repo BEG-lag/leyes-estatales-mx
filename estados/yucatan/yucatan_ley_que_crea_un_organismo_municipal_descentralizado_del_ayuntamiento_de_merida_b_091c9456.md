@@ -4,7 +4,7 @@ slug: yucatan_ley_que_crea_un_organismo_municipal_descentralizado_del_ayuntamien
 kind: ley
 jurisdiction: Yucatán
 last_reform: '1978-10-03'
-articles: 0
+articles: 14
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/edd4bd_L-CREA-ORG-DESC--ABASTOS-MERIDA.DOC
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
@@ -15,7 +15,21 @@ congress_last_reform: '1978-10-03'
 
 # Ley que Crea un Organismo Municipal Descentralizado del Ayuntamiento de Mérida Bajo la Denominación de Abastos de Mérida
 
-H. CONGRESO DEL ESTADO DE YUCATÁNH. CONGRESO DEL ESTADO DE YUCATÁNLEY QUE CREA UN ORGANISMO MUNICIPAL DESCENTRALIZADO DEL AYUNTAMIENTO DE MÉRIDA BAJO LA DENOMINACIÓN DE "ABASTOS DE MÉRIDA".LEY QUE CREA UN ORGANISMO MUNICIPAL DESCENTRALIZADO DEL AYUNTAMIENTO DE MÉRIDA BAJO LA DENOMINACIÓN DE "ABASTOS DE MÉRIDA".Publicación D.O. 3-Octubre-1978Publicación D.O. 3-Octubre-1978SECRETARÍA GENERAL DEL PODER LEGISLATIVOUNIDAD DE SERVICIOS TÉCNICO-LEGISLATIVOSSECRETARÍA GENERAL DEL PODER LEGISLATIVOUNIDAD DE SERVICIOS TÉCNICO-LEGISLATIVOS
+H. CONGRESO DEL ESTADO DE YUCATÁN
+
+LEY QUE CREA UN ORGANISMO MUNICIPAL DESCENTRALIZADO
+
+DEL AYUNTAMIENTO
+
+DE MÉRIDA BAJO LA DENOMINACIÓN DE
+
+"ABASTOS DE MÉRIDA".
+
+Publicación D.O. 3-Octubre-1978
+
+SECRETARÍA GENERAL DEL PODER LEGISLATIVO
+
+UNIDAD DE SERVICIOS TÉCNICO-LEGISLATIVOS
 
 DECRETO NÚMERO 223
 
@@ -29,11 +43,17 @@ DEL AYUNTAMIENTO DE MERIDA BAJO LA DENOMINACION DE
 
 "ABASTOS DE MERIDA".
 
-Artículo Primero.- Se crea un Organismo Municipal Descentralizado con personalidad jurídica y patrimonio propios, bajo la denominación de "ABASTOS DE MERIDA", cuyas actividades tendrán la índole de servicios públicos.
+###### Artículo Primero.
 
-Artículo Segundo.- "ABASTOS DE MERIDA" tiene como finalidad la prestación de servicio de corrales, la adquisición y matanza de ganado, el servicio de refrigeración fundamental de carnes, la industrialización y venta de los productos derivados de esta actividad, la adquisición de los bienes muebles e inmuebles así como la celebración de contratos y la realización de los actos necesarios o convenientes para los fines enumerados.
+Se crea un Organismo Municipal Descentralizado con personalidad jurídica y patrimonio propios, bajo la denominación de "ABASTOS DE MERIDA", cuyas actividades tendrán la índole de servicios públicos.
 
-Artículo Tercero.- El patrimonio de "ABASTOS DE MERIDA" estará integrado por los siguientes bienes:
+###### Artículo Segundo.
+
+"ABASTOS DE MERIDA" tiene como finalidad la prestación de servicio de corrales, la adquisición y matanza de ganado, el servicio de refrigeración fundamental de carnes, la industrialización y venta de los productos derivados de esta actividad, la adquisición de los bienes muebles e inmuebles así como la celebración de contratos y la realización de los actos necesarios o convenientes para los fines enumerados.
+
+###### Artículo Tercero.
+
+El patrimonio de "ABASTOS DE MERIDA" estará integrado por los siguientes bienes:
 
 a) Muebles e inmuebles que actualmente se encuentran en el nuevo rastro municipal ubicado en el "Desarrollo Agropecuario Yucalpetén”.
 
@@ -41,15 +61,21 @@ b) Cualesquiera otros bienes muebles e inmuebles cuya propiedad le sea transmiti
 
 c) Bienes y derechos que adquiera por virtud de cualquier título jurídico.
 
-Artículo Cuarto.- La dirección y administración de "ABASTOS DE MERIDA" corresponde:
+###### Artículo Cuarto.
+
+La dirección y administración de "ABASTOS DE MERIDA" corresponde:
 
 1.- Al Consejo de Administración.
 
 2.- Al director General.
 
-Artículo Quinto.- El Consejo de Administración de "ABASTOS DE MERIDA" estará integrado por las personas que desempeñen los cargos de Presidente Municipal de Mérida, quien fungirá como Presidente y podrá ejercer voto de calidad en caso de empate; el Secretario y el Tesorero del Ayuntamiento de Mérida, un Representante del Ejecutivo del Estado y el Director General.
+###### Artículo Quinto.
 
-Artículo Sexto.- Son facultades del Consejo de Administración:
+El Consejo de Administración de "ABASTOS DE MERIDA" estará integrado por las personas que desempeñen los cargos de Presidente Municipal de Mérida, quien fungirá como Presidente y podrá ejercer voto de calidad en caso de empate; el Secretario y el Tesorero del Ayuntamiento de Mérida, un Representante del Ejecutivo del Estado y el Director General.
+
+###### Artículo Sexto.
+
+Son facultades del Consejo de Administración:
 
 I.- Dictar las normas generales y establecer los criterios que deben orientar las actividades del organismo.
 
@@ -63,11 +89,17 @@ V.- Acrecentar su patrimonio dictando los acuerdos que procedan para incorporar 
 
 VI.- Formular el Reglamento correspondiente.
 
-Artículo Séptimo.- La creación de nuevos rastros en el Municipio de Mérida sólo podrá autorizarse por acuerdo expreso del Consejo de Administración de "ABASTOS DE MERIDA".
+###### Artículo Séptimo.
 
-Artículo Octavo.- El Presidente del Consejo tiene la representación legal del organismo y será el ejecutor de los acuerdos y decisiones del mismo, con todas las facultades generales y especiales para el mandatario general que señala el artículo 1,669 del Código Civil del Estado, con la sola limitación de obtener acuerdo del Consejo de Administración para realizar actos de dominio cuyo monto exceda de la suma que fije el propio Consejo.
+La creación de nuevos rastros en el Municipio de Mérida sólo podrá autorizarse por acuerdo expreso del Consejo de Administración de "ABASTOS DE MERIDA".
 
-Artículo Noveno.- Además de las atribuciones a que se refiere el artículo anterior, el Presidente del Consejo de Administración tendrá las siguientes:
+###### Artículo Octavo.
+
+El Presidente del Consejo tiene la representación legal del organismo y será el ejecutor de los acuerdos y decisiones del mismo, con todas las facultades generales y especiales para el mandatario general que señala el artículo 1,669 del Código Civil del Estado, con la sola limitación de obtener acuerdo del Consejo de Administración para realizar actos de dominio cuyo monto exceda de la suma que fije el propio Consejo.
+
+###### Artículo Noveno.
+
+Además de las atribuciones a que se refiere el artículo anterior, el Presidente del Consejo de Administración tendrá las siguientes:
 
 a) Seleccionar y nombrar al personal técnico y administrativo del organismo.
 
@@ -81,15 +113,21 @@ e) Someter a la aprobación del Consejo de Administración los asuntos o negocio
 
 f) Las que le señale el Consejo de Administración.
 
-Artículo Décimo.- Son obligaciones del Director General:
+###### Artículo Décimo.
+
+Son obligaciones del Director General:
 
 1\) Ejecutar los programas que le sean señalados por el consejo de administración a través de su Presidente o por éste.
 
 2\) Someter a consideración del Presidente del Consejo de Administración los informes, estados mensuales de contabilidad, balances ordinarios y extraordinarios del organismo y rendir estados financieros cuantas veces le sean requeridos.
 
-Artículo Décimo Primero.- Los funcionarios y empleados de "ABASTOS DE MERIDA" que deban de manejar fondos, otorgarán la garantía que determine el Consejo de Administración.
+###### Artículo Décimo Primero.
 
-Artículo Décimo Segundo.- A los ingresos que produzca "ABASTOS DE MERIDA" se les dará, por su orden, la siguiente aplicación:
+Los funcionarios y empleados de "ABASTOS DE MERIDA" que deban de manejar fondos, otorgarán la garantía que determine el Consejo de Administración.
+
+###### Artículo Décimo Segundo.
+
+A los ingresos que produzca "ABASTOS DE MERIDA" se les dará, por su orden, la siguiente aplicación:
 
 a) Para la autosuficiencia económica de su funcionamiento.
 
@@ -101,9 +139,13 @@ d) Para lo que determine el Consejo en relación al mejor cumplimiento de las fi
 
 e) Satisfechas las obligaciones anteriores, os excedentes se entregarán a la Tesorería Municipal de Mérida para su ingreso a la Hacienda Pública y aplicación a los fines de la Administración Municipal.
 
-Artículo Décimo Tercero.- "ABASTOS DE MERIDA" presentará anualmente al Ayuntamiento de Mérida su balance general y los estados financieros mensuales con sus anexos, para su revisión y glosa de cuentas, con objeto de que esté en posibilidad de constatar la buena marcha del organismo y, en su caso, hacer las observaciones que se requieran para ese fin, pudiendo solicitar al Congreso su disolución si no cumple satisfactoriamente con las finalidades para las que fue creado.
+###### Artículo Décimo Tercero.
 
-Artículo Décimo Cuarto.- Cuando legalmente deje de existir "ABASTOS DE MERIDA", todos los bienes que formen su patrimonio pasarán a ser parte integrante del patrimonio del Ayuntamiento de Mérida.
+"ABASTOS DE MERIDA" presentará anualmente al Ayuntamiento de Mérida su balance general y los estados financieros mensuales con sus anexos, para su revisión y glosa de cuentas, con objeto de que esté en posibilidad de constatar la buena marcha del organismo y, en su caso, hacer las observaciones que se requieran para ese fin, pudiendo solicitar al Congreso su disolución si no cumple satisfactoriamente con las finalidades para las que fue creado.
+
+###### Artículo Décimo Cuarto.
+
+Cuando legalmente deje de existir "ABASTOS DE MERIDA", todos los bienes que formen su patrimonio pasarán a ser parte integrante del patrimonio del Ayuntamiento de Mérida.
 
 ## TRANSITORIOS
 

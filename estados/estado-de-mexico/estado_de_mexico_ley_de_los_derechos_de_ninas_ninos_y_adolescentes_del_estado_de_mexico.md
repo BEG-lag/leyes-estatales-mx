@@ -580,7 +580,7 @@ En todos los casos se respetará el derecho a la intimidad de niñas, niños y a
 
 ###### Artículo 32.
 
-El Sistema Estatal de Salud garantizará que todos los sectores de la sociedad tengan acceso a educación y asistencia en materia de principios básicos de salud, práctica de hábitos de higiene dental y nutrición, ventajas de la lactancia materna exclusiva durante los primeros seis meses y complementaria hasta los dos años de edad, así́ como la prevención de embarazos, higiene, medidas de prevención de accidentes y demás aspectos relacionados con la salud de niñas, niños y adolescentes.
+El Sistema Estatal de Salud garantizará que todos los sectores de la sociedad tengan acceso a educación y asistencia en materia de principios básicos de salud, práctica de hábitos de higiene dental y nutrición, ventajas de la lactancia materna exclusiva durante los primeros seis meses y complementaria hasta los dos años de edad, así como la prevención de embarazos, higiene, medidas de prevención de accidentes y demás aspectos relacionados con la salud de niñas, niños y adolescentes.
 
 Así mismo, promoverá las políticas públicas que garanticen el pleno cumplimiento del derecho a la salud atendiendo al derecho de prioridad, al interés superior de las niñas, niños y adolescentes, la igualdad sustantiva y la no discriminación, así como establecer acciones afirmativas a favor de las niñas, niños y adolescentes.
 
@@ -632,7 +632,7 @@ IX. Establecer mecanismos que permitan la recopilación periódica y sistemátic
 
 X. Promover convenios de colaboración y coordinación entre las instancias públicas y privadas estales, nacionales e internacionales para el cumplimiento de las acciones previstas en este Capítulo.
 
-XI. Participar en la constitución de bancos de prótesis, órtesis, ayudas técnicas y medicinas de uso restringido, facilitando su gestión y obtención a la población con discapacidad y de escasos recursos, a través de los mecanismos institucionales que determine cada orden de Gobierno.
+XI. Participar en la constitución de bancos de prótesis, órtesis, ayudas técnicas y medicinas de uso restringido, facilitando su gestión y obtención a la población con discapacidad y de escasos recursos, a través de los mecanismos institucionales que determine cada orden de Gobierno.
 
 XII. Realizar convenios a fin de otorgar descuentos preferenciales en medicamentos, prótesis, órtesis, además de los que se requieran para el tratamiento y rehabilitación de las personas con discapacidad.
 

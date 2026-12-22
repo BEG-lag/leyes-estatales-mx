@@ -163,8 +163,6 @@ VII.- Proponer que en la toma de decisiones, en materia de esta ley, las autorid
 
 VIII.- Las demás atribuciones que conforme a esta ley y otras disposiciones aplicables le correspondan.
 
-.
-
 ###### ARTÍCULO 10 BIS.
 
 La Secretaria de Educación y Cultura podrá celebrar convenios con asociaciones civiles legalmente constituidas, cuya finalidad y objeto sea el realizar labor altruista en beneficio de los adultos mayores, para efecto de que las asociaciones civiles canalicen personas adultos mayores para coadyuvar de manera voluntaria en planteles educativos públicos del Estado en las labores de seguridad peatonal de alguna comunidad educativa determinada.
@@ -555,7 +553,7 @@ ARTÍCULO SEGUNDO.- El Ejecutivo del Estado cuenta con un plazo de ciento ochent
 
 ARTÍCULO TERCERO.- La Secretaría de Educación y Cultura promoverá la implementación de reglamentos interiores de los centros educativos, que permitan el adecuado cumplimiento de la presente ley.
 
-TRANSITORIOS DEL DECRETO 87
+**TRANSITORIOS DEL DECRETO 87**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -563,11 +561,11 @@ ARTÍCULO SEGUNDO.- El Ejecutivo del Estado cuenta con un plazo de ciento ochent
 
 ARTÍCULO TERCERO.- El Ejecutivo del Estado, a través de las dependencias a su cargo y las que se señalan en el artículo 7 de la Ley de Seguridad Escolar para el Estado de Sonora, cuenta con un plazo de trescientos sesenta días naturales, contado a partir de la publicación del presente decreto, para acreditar a la totalidad del personal docente, administrativo y de apoyo, que labora en las instituciones educativas donde aplique la Ley de Seguridad Escolar para el Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 183
+**TRANSITORIO DEL DECRETO 183**
 
 ARTÍCULO ÚNICO.- El presente decreto entrara en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 161
+**TRANSITORIO DEL DECRETO 161**
 
 PRIMERO.- El presente Decreto entrará en vigor a partir de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -585,7 +583,7 @@ Decreto 183, B. O. No. 5, sección I, de fecha 16 de julio de 2015, que adiciona
 
 Decreto 161, B. O. No. 16, sección IV, de fecha 22 de febrero de 2024, que REFORMAN los artículos 1; 2, fracciones II, V y VI; 3, fracciones I, II, III y VIII; 5; 6, fracciones I y II; 7, fracciones II, VIII y IX; 9, primer párrafo y fracciones II y IV; 10, fracciones III, IV y VI; 10 BIS, párrafo primero; 11, primer párrafo, y fracciones II, III y IV; 12, fracciones I y IV; 13, fracciones II y III; 14, fracción III; 15, fracciones IV, VIII y IX; 16; 17, párrafo primero; 18; 19; 20, párrafo primero y fracciones II, VI, IX, X, XII y XIII; 21, fracción XI; 22; 23, párrafo primero y fracción I; 25; 26, párrafo primero; 27; 28; 30; 31; 32; 35, fracciones I, II, III, IV y VII; 36 BIS, párrafo segundo; 38 y 39; se ADICIONA una fracción X al artículo 7; y se DEROGA la fracción III del artículo 9.
 
-I N D I C E
+INDICE
 
 CAPÍTULO I……………………………………………………………………………………………..13
 

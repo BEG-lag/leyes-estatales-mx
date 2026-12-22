@@ -4,7 +4,7 @@ slug: chiapas_ley_de_las_culturas_y_las_artes_del_estado_de_chiapas
 kind: ley
 jurisdiction: Chiapas
 last_reform: '2009-01-28'
-articles: 158
+articles: 159
 source: https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/ley%20de%20las%20culturas%20y%20las%20artes%20del%20estado%20de%20chiapas.pdf?v=Mg==
 publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
@@ -689,7 +689,9 @@ El estado reconoce a las culturas populares, como proceso de creación cultural 
 
 Las diferentes autoridades responsables de la oferta educativa y cultural de esta ley, consideraran como cultura popular aspectos tan diversos como las artesanías para el uso doméstico y decorativo, las formas de organización social y local, paralelas a las instituciones sociales oficiales, que caracterizan a una sociedad civil y política, y el cúmulo de conocimientos de cada grupo en particular.
 
-Artículo- 55.- El Ejecutivo del Estado establecerá lo necesario para que la cultura popular, sea impulsada como producto inseparable de un desarrollo maduro y equilibrado del individuo dentro de la sociedad.
+###### Artículo 55.
+
+El Ejecutivo del Estado establecerá lo necesario para que la cultura popular, sea impulsada como producto inseparable de un desarrollo maduro y equilibrado del individuo dentro de la sociedad.
 
 ###### Artículo 56.
 

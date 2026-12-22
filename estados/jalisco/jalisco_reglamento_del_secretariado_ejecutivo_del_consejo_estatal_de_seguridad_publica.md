@@ -1053,7 +1053,7 @@ Secretario General de Gobierno
 
 (RÚBRICA)
 
-ARTÍCULOS TRANSITORIOS DEL ACUERDO DIGELAG ACU 004/2013
+**ARTÍCULOS TRANSITORIOS DEL ACUERDO DIGELAG ACU 004/2013**
 
 PRIMERO. El presente acuerdo iniciará su vigencia el día siguiente al de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

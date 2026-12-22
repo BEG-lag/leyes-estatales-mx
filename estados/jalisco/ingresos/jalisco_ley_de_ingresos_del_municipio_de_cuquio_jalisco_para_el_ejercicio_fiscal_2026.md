@@ -76,25 +76,17 @@ Impuesto sobre transmisiones patrimoniales
 
 Impuesto sobre negocios jurídicos
 
-\$ -
-
 1.4
 
 Impuestos al Comercio Exterior
-
-\$ -
 
 1.5
 
 Impuestos sobre nóminas y asimilables
 
-\$ -
-
 1.6
 
 Impuestos ecológicos
-
-\$ -
 
 1.7
 
@@ -124,61 +116,41 @@ Gastos de Ejecución y notificación de adeudo
 
 Actualización
 
-\$ -
-
 1.7.5
 
 Financiamiento por convenios
-
-\$ -
 
 1.8
 
 OTROS IMPUESTOS
 
-\$ -
-
 1.9
 
 IMPUESTOS NO COMPRENDIDOS EN LA LEY DE INGRESOS VIGENTE, CAUSADOS EN EJERCICIOS FISCALES ANTERIORES PENDIENTES DE LIQUIDACIÓN O PAGO
-
-\$ -
 
 2
 
 CUOTAS Y APORTACIONES DE SEGURIDAD SOCIAL
 
-\$ -
-
 2.1
 
 Aportaciones para fondos de vivienda
-
-\$ -
 
 2.2
 
 Cuotas para la seguridad social
 
-\$ -
-
 2.3
 
 Cuotas de ahorro para el retiro
-
-\$ -
 
 2.4
 
 Otras cuotas y aportaciones para la Seguridad Social
 
-\$ -
-
 2.5
 
 Accesorios de cuotas y aportaciones de Seguridad Social
-
-\$ -
 
 3
 
@@ -201,8 +173,6 @@ Contribuciones por obras públicas
 3.2
 
 CONTRIBUCIONES DE MEJORAS NO COMPRENDIDAS EN LA LEY DE INGRESOS VIGENTE, CAUSADAS EN EJERCICIOS FISCALES ANTERIORES PENDIENTES DE LIQUIDACIÓN O PAGO
-
-\$ -
 
 4
 
@@ -244,25 +214,17 @@ Licencias
 
 Permiso de construcción, reconstrucción y remodelación
 
-\$ -
-
 4.2.3
 
 Otras Licencias, autorizaciones o servicios de obras públicas
-
-\$ -
 
 4.2.4
 
 Alineamientos
 
-\$ -
-
 4.2.5
 
 Aseo Público
-
-\$ -
 
 4.2.6
 
@@ -298,49 +260,33 @@ Servicios de Catastro
 
 Derechos por revisión de avalúos
 
-\$ -
-
 4.2.12
 
 Estacionamientos
-
-\$ -
 
 4.2.13
 
 Sanidad animal
 
-\$ -
-
 4.3
 
 OTROS DERECHOS
-
-\$ -
 
 4.3.1
 
 Derechos diversos
 
-\$ -
-
 4.4
 
 ACCESORIOS DE DERECHOS
-
-\$ -
 
 4.4.1
 
 Accesorios
 
-\$ -
-
 4.5
 
 DERECHOS NO COMPRENDIDOS EN LA LEY DE INGRESOS VIGENTE, CAUSADOS EN EJERCICIOS FISCALES ANTERIORES PENDIENTES DE LIQUIDACIÓN O PAGO
-
-\$ -
 
 5
 
@@ -358,13 +304,9 @@ PRODUCTOS
 
 Financiamiento por Convenios
 
-\$ -
-
 5.1.2
 
 Intereses y rendimientos bancarios
-
-\$ -
 
 5.1.3
 
@@ -376,8 +318,6 @@ Productos Diversos
 
 Servicios Proporcionados
 
-\$ -
-
 5.1.5
 
 Uso, goce, aprovechamiento o explotación de bienes de dominio privado
@@ -387,8 +327,6 @@ Uso, goce, aprovechamiento o explotación de bienes de dominio privado
 5.2
 
 PRODUCTOS NO COMPRENDIDOS EN LA LEY DE INGRESOS VIGENTE, CAUSADOS EN EJERCICIOS FISCALES ANTERIORES PENDIENTES DE LIQUIDACIÓN O PAGO
-
-\$ -
 
 6
 
@@ -400,43 +338,29 @@ APROVECHAMIENTOS
 
 APROVECHAMIENTOS
 
-\$ -
-
 6.1.1
 
 Multas
-
-\$ -
 
 6.1.2
 
 Indemnizaciones
 
-\$ -
-
 6.1.3
 
 Reintegros
-
-\$ -
 
 6.1.4
 
 Recargos
 
-\$ -
-
 6.1.5
 
 Gastos de ejecución
 
-\$ -
-
 6.1.6
 
 Diversos
-
-\$ -
 
 6.2
 
@@ -448,73 +372,49 @@ APROVECHAMIENTOS PATRIMONIALES
 
 ACCESORIOS DE APROVECHAMIENTOS
 
-\$ -
-
 6.4
 
 APROVECHAMIENTOS NO COMPRENDIDOS EN LA LEY DE INGRESOS VIGENTE, CAUSADOS EN EJERCICIOS FISCALES ANTERIORES PENDIENTES DE LIQUIDACIÓN O PAGO
-
-\$ -
 
 7
 
 INGRESOS POR VENTA DE BIENES, PRESTACIÓN DE SERVICIOS Y OTROS INGRESOS
 
-\$ -
-
 7.1
 
 Ingresos por venta de bienes y prestación de servicios de Instituciones Públicas de Seguridad social
-
-\$ -
 
 7.2
 
 Ingresos por venta de bienes y prestación de servicios de Empresas Productivas del Estado
 
-\$ -
-
 7.3
 
 Ingresos por venta de bienes y prestación de servicios de Entidades Paraestatales y Fideicomisos no Empresariales y no Financieros
-
-\$ -
 
 7.4
 
 Ingresos por venta de bienes y prestación de servicios de Entidades Paraestatales Empresariales no Financieras con Participación Estatal Mayoritaria
 
-\$ -
-
 7.5
 
 Ingresos por venta de bienes y prestación de servicios de Entidades Paraestatales Empresariales Financieras Monetarias con Participación Estatal Mayoritaria
-
-\$ -
 
 7.6
 
 Ingresos por venta de bienes y prestación de servicios de Entidades Paraestatales Empresariales Financieras no Monetarias con Participación Estatal Mayoritaria
 
-\$ -
-
 7.7
 
 Ingresos por venta de bienes y prestación de servicios de Fideicomisos Financieros Públicos con Participación Estatal Mayoritaria
-
-\$ -
 
 7.8
 
 Ingresos por ventas de bienes y prestación de servicios de los Poderes Legislativo y Judicial, y de los Órganos Autónomos
 
-\$ -
-
 7.9
 
 OTROS INGRESOS
-
-\$ -
 
 8
 
@@ -562,19 +462,13 @@ Fondo de aportaciones fortalecimiento municipal
 
 CONVENIOS
 
-\$ -
-
 8.3.1
 
 FORTASEG
 
-\$ -
-
 8.3.2
 
 HABITAT
-
-\$ -
 
 8.4
 
@@ -586,67 +480,45 @@ INCENTIVOS DERIVADOS DE LA COLABORACIÓN FISCAL
 
 FONDOS DISTINTOS DE APORTACIONES
 
-\$ -
-
 9
 
 Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones
-
-\$ -
 
 9.1
 
 TRANSFERENCIAS Y ASIGNACIONES
 
-\$ -
-
 9.2
 
 SUBSIDIOS Y SUBVENCIONES
-
-\$ -
 
 9.2.1
 
 Subsidios
 
-\$ -
-
 9.3
 
 PENSIONES Y JUBILACIONES
-
-\$ -
 
 9.4
 
 Transferencias del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo
 
-\$ -
-
 0
 
 INGRESOS DERIVADOS DE FINANCIAMIENTOS
-
-\$ -
 
 1
 
 ENDEUDAMIENTO INTERNO
 
-\$ -
-
 2
 
 ENDEUDAMIENTO EXTERNO
 
-\$ -
-
 3
 
 FINANCIAMIENTO INTERNO
-
-\$ -
 
 Total
 
@@ -4921,5 +4793,3 @@ APROBACIÓN: 28 de noviembre de 2025
 PUBLICACIÓN: 23 de diciembre de 2025 sec. XV
 
 VIGENCIA: 1 de enero de 2026
-
-PAGE \\\* MERGEFORMAT110

@@ -1443,8 +1443,6 @@ DIP. FELIPE DE JESÚS GARZA GONZÁLEZ.-PRESIDENTE, DIP. JUDITH IRENE MURGUÍA CO
 
 DECRETO No. 489, LXV LEGISLATURA, PERIÓDICO No. 40, DE FECHA 19 DE MAYO DE 2013.
 
-\----------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 100, LXVI LEGISLATURA, PERIODICO OFICIAL 99 DE FECHA 12 DE DICIEMBRE DE 2013.
 
 ARTÍCULO ÚNICO. Se reforman los artículos 1, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93 y 94, así mismo la denominación de los Títulos y Capítulos correspondientes; y se adicionan las fracciones IX, X, XI, XII y XIII al artículo 2, así como los artículos 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124 y 125 los mismos con sus respectivos Títulos y capítulos; todos de la Ley de Protección y Bienestar Animal para la Sustentabilidad del Estado de Durango
@@ -1469,8 +1467,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MANUEL HERRERA RUIZ, PRESIDENTE; DIP. RICARDO DEL RIVERO MARTÍNEZ, SECRETARIO; DIP. MARÍA LUISA GONZÁLEZ ACHEM, SECRETARIA. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 74, LXVI LEGISLATURA, PERIODICO OFICIAL No. 19 DE FECHA 5 DE MARZO DE 2017.
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 111 fracciones II y III; y 112 de la Ley de Protección y Bienestar Animal para la Sustentabilidad del Estado de Durango, para quedar como sigue:
@@ -1490,8 +1486,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo. a los (31) treinta y un días del mes de enero de (2017) dos mil diecisiete.
 
 DIP. JORGE ALEJANDRO SALUM DEL PALACIO, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. SILVIA PATRICIA JIMÉNEZ DELGADO, SECRETARIA. RÚBRICAS.
-
-\------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 144, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 28 EXT. DE FECHA 15 DE OCTUBRE DE 2019.
 
@@ -1513,8 +1507,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GABRIELA HERNÁNDEZ LÓPEZ, PRESIDENTA; DIP. ALEJANDRO JURADO FLORES, SECRETARIO; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 62, LXIX LEGISLATURA, PERIODICO OFICIAL No. 103 BIS DE FECHA 26 DE DICIEMBRE DE 2021.
 
 ARTÍCULO ÚNICO: Se adiciona un artículo 16 bis de la Ley de Protección y Bienestar Animal para la Sustentabilidad del Estado de Durango.
@@ -1531,13 +1523,11 @@ Dado en el Salón de Sesiones del Congreso del Estado, en Victoria de Durango, D
 
 DIP. GERARDO GALAVIZ MARTÍNEZ, PRESIDENTE; DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ, SECRETARIA; DIP. ALEJANDRA DEL VALLE RAMÍREZ, SECRETARIA. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 66, LXIX LEGISLATURA, PERIODICO OFICIAL No. 103 BIS DE FECHA 26 DE DICIEMBRE DE 2021.
 
 ÚNICO: Se Reforman la fracción XXIV del artículo 3, los artículos 4, 5 fracción I, 6, 8 primer párrafo, 8 BIS primer párrafo, 8 TER primer párrafo, 12, 33, 51, inciso e) fracción I al artículo 63, la denominación del Capítulo VII, el primer párrafo del artículo 64, los artículos 65, 66, 78 primer párrafo, 84 segundo párrafo, 85 primer párrafo, 87 tercer párrafo y 107 fracción IV; Se Derogan las fracciones XLI y XLVII del artículo 3 todos de la LEY DE PROTECCIÓN Y BIENESTAR ANIMAL PARA LA SUSTENTABILIDAD DEL ESTADO DE DURANGO.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -1550,8 +1540,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Congreso del Estado, en Victoria de Durango, Dgo., a los 14 (catorce) días del mes de diciembre del año de 2021 (dos mil veintiuno).
 
 DIP. GERARDO GALAVIZ MARTÍNEZ, PRESIDENTE; DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ, SECRETARIA; DIP. ALEJANDRA DEL VALLE RAMÍREZ, secretaria. RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 474, LXIX LEGISLATURA, PERIODICO OFICIAL No. 93 BIS DE FECHA 19 DE NOVIEMBRE DE 2023.
 
@@ -1569,8 +1557,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. RICARDO FIDEL PACHECO RODRÍGUEZ PRESIDENTE. DIP. MARISOL CARRILLO QUIROGA SECRETARIA. DIP. FRANCISCO LONDRES BOTELLO CASTRO SECRETARIO.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 205, LXX LEGISLATURA, PERIODICO OFICIAL No. 87 DE FECHA 30 DE OCTUBRE DE 2025.
 
 ARTÍCULO ÚNICO. –Se adiciona la fracción I recorriéndose las demás de manera subsecuente, todas del artículo 2; se reforman, la fracción II del artículo 2, las fracciones V y XII del artículo 3, todos de la Ley de Protección y Bienestar Animal para la Sustentabilidad del Estado de Durango.
@@ -1586,8 +1572,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (08) ocho días del mes de octubre del año (2025) dos mil veinticinco.
 
 DIP. GABRIELA VÁZQUEZ CHACÓN PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO SECRETARIO.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 206, LXX LEGISLATURA, PERIODICO OFICIAL No. 87 DE FECHA 30 DE OCTUBRE DE 2025.
 

@@ -904,7 +904,7 @@ Artículo Segundo.- Se derogan todas aquellas disposiciones legales, reglamentar
 
 (Del Decreto No. 524 publicado en el P.O. No. 018 del 10 de febrero del 2016).
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
 
@@ -1035,5 +1035,3 @@ Decreto 375, publicado en el P.O. No. 009, del 20 de enero del 2023.
 Decreto No. 8, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 150, de fecha 11 de diciembre de 2024.
 
 Decreto No. 119, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 069, de fecha 06 de junio de 2025)
-
-\- - - - - - - - - - - - - - - - - - - - - - - - - -

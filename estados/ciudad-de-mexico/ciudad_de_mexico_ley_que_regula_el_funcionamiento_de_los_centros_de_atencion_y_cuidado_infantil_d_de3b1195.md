@@ -4,7 +4,7 @@ slug: ciudad_de_mexico_ley_que_regula_el_funcionamiento_de_los_centros_de_atenci
 kind: ley
 jurisdiction: Ciudad de México
 last_reform: '2022-12-12'
-articles: 57
+articles: 58
 source: https://www.congresocdmx.gob.mx/archivo-88e9be57002b9cd50bc710c11cfb1fe41e4e9d59.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
@@ -13,6 +13,8 @@ audit_date: '2026-12-19'
 ---
 
 # Ley que Regula el Funcionamiento de los Centros de Atención y Cuidado Infantil de la Ciudad de México
+
+#### CAPÍTULO I · Disposiciones Generales
 
 ###### ARTÍCULO 1.
 
@@ -78,7 +80,9 @@ II. CACI Privados: Todos los que son creados, financiados y administrados por pa
 
 III. CACI Comunitarios: En estos, el Gobierno de la Ciudad de México, las alcaldías y/o las personas físicas o morales participan en el financiamiento o establecimiento de centros que proporcionan diversos servicios de cuidado y atención a la infancia
 
-Artículo. 5 Bis. - El Gobierno de la Ciudad de México, de acuerdo al presupuesto asignado, procurará el establecimiento de los CACI en zonas de alta y muy alta marginación.
+###### Artículo 5 Bis.
+
+El Gobierno de la Ciudad de México, de acuerdo al presupuesto asignado, procurará el establecimiento de los CACI en zonas de alta y muy alta marginación.
 
 ###### ARTICULO 5 Ter.
 
@@ -96,7 +100,7 @@ II. Maternal: de 1 año seis meses a tres años de edad.
 
 III. Preescolar: de 3 a 5 años 11 meses de edad.
 
-C A P Í T U L O I I D e l a s A t r i b u c i o n e s
+#### CAPÍTULO II · De las Atribuciones
 
 ###### ARTÍCULO 7.
 
@@ -200,9 +204,7 @@ V. Secretaría de Educación; y
 
 VI. Una persona representante de la Secretaría de Inclusión y Bienestar Social.
 
-C A P Í T U L O I I I
-
-C o m i t é d e D e s a r r o l l o I n t e r i n s t i t u c i o n a l d e A t e n c i ó n y C u i d a d o d e l a I n f a n c i a
+#### CAPÍTULO III · Comité de Desarrollo Interinstitucional de Atención y Cuidado de la Infancia
 
 ###### ARTÍCULO 14.
 
@@ -224,9 +226,7 @@ VI. Las demás que le otorguen las leyes aplicables y el Reglamento de los CACI.
 
 \- Los CACI Públicos, Privados y Comunitarios que presten el servicio de atención y cuidado infantil en la Ciudad de México, con independencia de su régimen interno, deberán sujetarse, en lo conducente, a las disposiciones de esta Ley, y deberán registrarse en el Sistema para el Desarrollo Integral de la Familia, a efecto de realizar el trámite para la autorización de apertura.
 
-C A P Í T U L O I V
-
-M e d i d a s d e S e g u r i d a d e n l o s C e n t r o s d e A t e n c i ó n y C u i d a d o I n f a n t i l
+#### CAPÍTULO IV · Medidas de Seguridad en los Centros de Atención y Cuidado Infantil
 
 ###### ARTÍCULO 16.
 
@@ -298,7 +298,7 @@ VII. Se debe contar con al menos una salida de emergencia, debiéndose verificar
 
 Además de lo previsto en la presente ley, los CACI que brinden servicios educativos observarán lo dispuesto en la normatividad aplicable. Aquellos que además de dar cuidado y atención infantil impartan educación inicial o preescolar, conforme a los convenios, acuerdos y demás normatividad que en materia de educación resulte aplicable, la capacitación y supervisión se llevarán a cabo en coordinación entre la Secretaría de Educación y el DIF CDMX.
 
-C A P Í T U L O V D e l P e r s o n a l
+#### CAPÍTULO V · Del Personal
 
 ###### ARTÍCULO 23.
 
@@ -320,9 +320,7 @@ Los prestadores del servicio de cuidado deberán tratar a los niños y niñas co
 
 Asimismo, podrán orientar a la madre, padre, o quienes judicialmente se le hubiere confiado la guarda o custodia, o ejerza la patria potestad, respecto de los asuntos relacionados con los niños y niñas en un ambiente de ética y confidencialidad, considerando el interés común acerca del desarrollo integral de los mismos.
 
-C A P Í T U L O V I
-
-D e l a a d m i s i ó n d e l o s N i ñ o s y N i ñ a s
+#### CAPÍTULO VI · De la admisión de los Niños y Niñas
 
 ###### ARTÍCULO 27.
 
@@ -348,7 +346,7 @@ V Bis. Una vez atendidos los supuestos de las fracciones anteriores, se proceder
 
 VI. Se encuentren en los demás casos que determine el Comité de Desarrollo Interinstitucional de Atención y Cuidado de la Infancia
 
-En los casos anteriores, el Gobierno de la Ciudad de México cubrirá́ el costo de los servicios de acuerdo a la suficiencia presupuestal disponible y atendiendo a los criterios socioeconómicos que para tales efectos sean expedidos anualmente por la autoridad.
+En los casos anteriores, el Gobierno de la Ciudad de México cubrirá el costo de los servicios de acuerdo a la suficiencia presupuestal disponible y atendiendo a los criterios socioeconómicos que para tales efectos sean expedidos anualmente por la autoridad.
 
 ###### ARTÍCULO 28.
 
@@ -380,7 +378,7 @@ e) Fotografías del usuario necesarias que dicte la política de los CACI, y
 
 f) Nombre y fotografías de las personas autorizadas para recoger al niño o niña en ausencia del usuario, cuyo número no excederá de tres, debiendo ser mayores de edad.
 
-C A P Í T U L O V I I D e l a s O b l i g a c i o n e s d e l U s u a r i o
+#### CAPÍTULO VII · De las Obligaciones del Usuario
 
 ###### ARTÍCULO 30.
 
@@ -450,7 +448,7 @@ En este caso se informará al usuario o personas autorizadas dicha situación, q
 
 El personal que acompañe al niño o la niña al centro de Salud o el lugar médico, permanecerá hasta en tanto llegue el usuario o personas autorizadas, las cuales se deberán identificar plenamente.
 
-C A P Í T U L O V I I I D e l a e n t r e g a d e l o s N i ñ o s o N i ñ a s
+#### CAPÍTULO VIII · De la entrega de los Niños o Niñas
 
 ###### ARTÍCULO 42.
 
@@ -466,7 +464,7 @@ En el supuesto de que algún infante no sea recogido, el personal de los CACI, d
 
 Asimismo, el usuario se hará acreedor a las sanciones que sobre el particular se establezcan. C A P Í T U L O I X
 
-D e l a a u t o r i z a c i ó n d e a p e r t u r a d e l o s C e n t r o s d e A t e n c i ó n y C u i d a d o I n f a n t i l
+De la autorización de apertura de los Centros de Atención y Cuidado Infantil
 
 ###### ARTÍCULO 45.
 
@@ -506,7 +504,7 @@ III. Dejar de satisfacer los requisitos de operación o incumplir con las obliga
 
 Las autorizaciones de apertura deberán contener los datos del titular, nombre o denominación del CACI y su ubicación, el número de control respectivo, la fecha de expedición, el horario y días de prestación de servicio, en su caso, atendiendo a la modalidad, según sea el caso.
 
-C A P Í T U L O X D e l a c a p a c i t a c i ó n d e l p e r s o n a l
+C A P Í T U L O X De la capacitación del personal
 
 ###### ARTÍCULO 50.
 
@@ -522,13 +520,13 @@ II. Establecer un sistema permanente de capacitación y actualización del perso
 
 III. Estimular y reconocer la calidad en la prestación del servicio.
 
-C A P Í T U L O X I D e l a s I n s p e c c i o n e s y V i s i t a s
+#### CAPÍTULO X I · De las Inspecciones y Visitas
 
 ###### ARTÍCULO 52.
 
 En los CACI se practicarán las inspecciones, visitas y verificaciones que resulten pertinentes, con la finalidad de garantizar su buen funcionamiento en los rubros de cuidado y atención infantil, seguridad, nutrición, salubridad e higiene, los procedimientos se realizarán de conformidad con lo previsto en esta Ley, el Reglamento y demás normatividad aplicable.
 
-C A P I T U L O X I I D e l a S u s p e n s i ó n
+#### CAPITULO XII · De la Suspensión
 
 ###### ARTÍCULO 53.
 
@@ -548,9 +546,7 @@ III. Cuando sobrevenga algún fenómeno natural, contingencia o causa operativa 
 
 Las sanciones, así como la revocación de las autorizaciones de apertura, serán por resolución que emane de los procedimientos establecidos en la Ley de Procedimiento Administrativo aplicable al ámbito local.
 
-C A P Í T U L O X I I I
-
-D e l F o n d o d e A p o y o p a r a l a R e g u l a r i z a c i ó n d e l o s C e n t r o s d e A t e n c i ó n y C u i d a d o I n f a n t i l
+#### CAPÍTULO XIII · Del Fondo de Apoyo para la Regularización de los Centros de Atención y Cuidado Infantil
 
 ###### Artículo 56.
 
@@ -584,7 +580,7 @@ SEXTO.- El Comité Interinstitucional deberá quedar legalmente instalado dentro
 
 Recinto de la Asamblea Legislativa del Distrito Federal, a los veinte días del mes de diciembre del año dos mil diez.- POR LA MESA DIRECTIVA.- DIP. KAREN QUIROGA ANGUIANO, PRESIDENTA.- DIP. JUAN JOSÉ LARIOS MÉNDEZ, SECRETARIO.- DIP. JUAN CARLOS ZÁRRAGA SARMIENTO, SECRETARIO.- (Firmas) En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los diecisiete días del mes de mayo del año dos mil once.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.-EL SECRETARIO DE GOBIERNO, JOSÉ ÁNGEL ÁVILA PÉREZ.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARTHA DELGADO PERALTA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, FERNANDO JOSÉ ABOITIZ SARO.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE FINANZAS, ARMANDO LÓPEZ CÁRDENAS.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, MARIO M. DELGADO CARRILLO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 27 DE LA LEY QUE REGULA EL FUNCIONAMIENTO DE LOS CENTROS DE ATENCIÓN Y CUIDADO INFANTIL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 25 DE MARZO DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 27 DE LA LEY QUE REGULA EL FUNCIONAMIENTO DE LOS CENTROS DE ATENCIÓN Y CUIDADO INFANTIL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 25 DE MARZO DE 2019.**
 
 ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -592,7 +588,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los cinco días del 
 
 Con fundamento en lo dispuesto por los artículos 122, Apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7, párrafo primero, 10 fracción II, 12, y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veinte días del mes de febrero del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA DENOMINACIÓN DE LA LEY; SE REFORMAN LOS ARTÍCULOS 1, 2, 3, 4 FRACCIONES I, VII, VIII, IX, X, XII, XV, XVI, XVII Y XVIII, 5, 7, FRACCIÓN IV, 8, PRIMER PÁRRAFO, 9, FRACCIONES I Y V 13, 15, 22, 27, 46, FRACCIONES I Y II, INCISO C), 47, 55 Y 56; Y SE ADICIONAN LOS ARTÍCULOS 5 BIS Y 5 TER TODOS DE LA LEY QUE REGULA EL FUNCIONAMIENTO DE LOS CENTROS DE ATENCIÓN Y CUIDADO INFANTIL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 20 DE MARZO DE 2020.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA DENOMINACIÓN DE LA LEY; SE REFORMAN LOS ARTÍCULOS 1, 2, 3, 4 FRACCIONES I, VII, VIII, IX, X, XII, XV, XVI, XVII Y XVIII, 5, 7, FRACCIÓN IV, 8, PRIMER PÁRRAFO, 9, FRACCIONES I Y V 13, 15, 22, 27, 46, FRACCIONES I Y II, INCISO C), 47, 55 Y 56; Y SE ADICIONAN LOS ARTÍCULOS 5 BIS Y 5 TER TODOS DE LA LEY QUE REGULA EL FUNCIONAMIENTO DE LOS CENTROS DE ATENCIÓN Y CUIDADO INFANTIL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 20 DE MARZO DE 2020.**
 
 PRIMERO. - Remítase a la Jefatura de Gobierno de la Ciudad de México, para su publicación en la Gaceta Oficial de la Ciudad de México
 
@@ -604,7 +600,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los tres días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los diecinueve días del mes marzo del año dos mil veinte.-LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA LA FRACCIÓN V Y SE ADICIONA UNA FRACCIÓN V BIS AL ARTÍCULO 27 DE LA LEY QUE REGULA EL FUNCIONAMIENTO DE LOS CENTROS DE ATENCIÓN Y CUIDADO INFANTIL PARA LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 12 DE DICIEMBRE DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA LA FRACCIÓN V Y SE ADICIONA UNA FRACCIÓN V BIS AL ARTÍCULO 27 DE LA LEY QUE REGULA EL FUNCIONAMIENTO DE LOS CENTROS DE ATENCIÓN Y CUIDADO INFANTIL PARA LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 12 DE DICIEMBRE DE 2022.**
 
 PRIMERO. - Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

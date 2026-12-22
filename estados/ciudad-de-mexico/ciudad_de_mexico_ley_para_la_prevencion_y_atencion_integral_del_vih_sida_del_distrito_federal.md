@@ -14,6 +14,8 @@ audit_date: '2026-12-19'
 
 # Ley para la Prevención y Atención Integral del VIH-sida del Distrito Federal
 
+#### CAPÍTULO PRIMERO · Disposiciones Generales
+
 ###### Artículo 1.
 
 Las disposiciones de esta Ley son de orden público, de interés social y de observancia general en el Distrito Federal.
@@ -94,7 +96,7 @@ El Jefe de Gobierno y el Centro fomentarán la participación de los sectores so
 
 En todo lo no previsto por esta Ley, será de aplicación supletoria la Ley de Salud, la Ley para Prevenir y Eliminar la Discriminación, la Ley que establece el Derecho al Acceso Gratuito a los Servicios Médicos y Medicamentos a las Personas Residentes en el Distrito Federal que Carecen de Seguridad Social Laboral y la Ley de Procedimiento Administrativo todos del Distrito Federal.
 
-C A P Í T U L O S E G U N D O D e l o s p r i n c i p i o s y d e r e c h o s e n m a t e r i a d e p r e v e n c i ó n y p r o g r a m a s d e a t e n c i ó n i n t e g r a l d e l V I H / S I D A y o t r a s I T S
+#### CAPÍTULO SEGUNDO · De los principios y derechos en materia de prevención y programas de atención integral del VIH/SIDA y otras ITS
 
 ###### Artículo 9.
 
@@ -226,9 +228,7 @@ A efecto de proteger la confidencialidad del diagnóstico de VIH, los padrones d
 
 El Gobierno del Distrito Federal impulsará la instalación de un Laboratorio Clínico, de Biología Molecular y Conteo Linfocitario, el cual tendrá como objetivo proporcionar servicios de diagnóstico y monitoreo a la Clínica.
 
-C A P Í T U L O T E R C E R O
-
-D e l C e n t r o p a r a l a P r e v e n c i ó n y A t e n c i ó n I n t e g r a l d e l V I H / S I D A d e l D i s t r i t o F e d e r a l
+#### CAPÍTULO TERCERO · Del Centro para la Prevención y Atención Integral del VIH/SIDA del Distrito Federal
 
 ###### Artículo 23.
 
@@ -348,9 +348,7 @@ V. Contar con experiencia en el desempeño de funciones o cargos de alto nivel d
 
 En los Lineamientos de Operación respectivos se establecerán sus atribuciones.
 
-C A P Í T U L O C U A R T O
-
-D e l C o n s e j o p a r a l a P r e v e n c i ó n y l a A t e n c i ó n I n t e g r a l d e l V I H / S I D A e n e l D i s t r i t o F e d e r a l
+#### CAPÍTULO CUARTO · Del Consejo para la Prevención y la Atención Integral del VIH/SIDA en el Distrito Federal
 
 ###### Artículo 26.
 
@@ -452,7 +450,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veinticuatro día
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los dieciocho días del mes de junio del año dos mil doce.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, HÉCTOR SERRANO CORTÉS.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JESÚS VALDÉS PEÑA.- FIRMA.- EL SECRETARIO DE SALUD, ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, SALVADOR MARTÍNEZ DELLA ROCCA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA PREVENCIÓN Y ATENCIÓN INTEGRAL DEL VIH/SIDA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 23 DE SEPTIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA PREVENCIÓN Y ATENCIÓN INTEGRAL DEL VIH/SIDA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 23 DE SEPTIEMBRE DE 2014.**
 
 PRIMERO.- El presente Decreto entrará en vigor a los sesenta días naturales siguientes de su publicación en la Gaceta Oficial Distrito Federal.
 

@@ -255,7 +255,7 @@ ARTICULO PRIMERO.- El presente ordenamiento entrará en vigor el día siguiente 
 
 ARTICULO SEGUNDO.- Se abroga el Acuerdo que contiene el Arancel para los Notarios del Estado de Sonora, publicado en el Boletín Oficial número 2 de fecha 5 de julio de 1984 y se derogan las disposiciones que se opongan a la presente Ley.
 
-TRANSITORIO DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -265,8 +265,8 @@ LEY No. 109.- B.O. No. 52, SECCIÓN I, de fecha 29 de diciembre de 1989.
 
 DECRETO No. 148; B. O. No. 10, sección III, de fecha 03 de agosto de 2017, que reforman los artículos 5o, 7o, 8o, 12, 16, 17 fracciones II y III, 18 fracciones III y IV, 19 fracciones I y II, 21 párrafo primero, 22, fracciones I y II, 23 y 26.
 
-I N D I C E
+INDICE
 
 LEY QUE ESTABLECE EL ARANCEL PARA LOS NOTARIOS DEL ESTADO DE SONORA 1
 
-T R A N S I T O R I O S 6
+TRANSITORIOS 6

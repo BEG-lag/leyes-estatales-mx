@@ -1172,7 +1172,7 @@ ARTÍCULO SEGUNDO.- El Poder Ejecutivo expedirá el Reglamento de la presente Le
 
 ARTÍCULO TERCERO.- Se derogan todas las disposiciones que se opongan a la presente Ley.
 
-T R A N S I T O R I O S DEL DECRETO 168
+**TRANSITORIOS DEL DECRETO 168**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor en todo el Estado de Sonora a partir del 1 de enero de 2021, previa su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -1180,7 +1180,7 @@ ARTÍCULO SEGUNDO.- Se derogan todas aquellas disposiciones que se opongan al pr
 
 ARTÍCULO TERCERO.- La Secretaría de Hacienda, a más tardar el día 20 de febrero de 2021 y previa consulta con las Comisiones de Hacienda del Congreso del Estado, deberá emitir las reglas de carácter general para la distribución de los recursos que se recuden con motivo de la contribución para el fortalecimiento y sostenimiento de los cuerpos de bomberos contenida en los artículos 292 BIS-6, 292 BIS-7 y 292 Bis-8 de la Ley de Hacienda del Estado.
 
-T R A N S I T O R I O S DEL DECRETO 90
+**TRANSITORIOS DEL DECRETO 90**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor a partir del 1 de enero de 2023, previa su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -1190,17 +1190,17 @@ ARTÍCULO TERCERO.- El 10% del importe de los recursos recaudados durante el eje
 
 ARTÍCULO CUARTO.- El Instituto Catastral y Registral para el Estado de Sonora, deberá emitir los lineamientos relativos a la presentación de la fianza para hacer uso del escritorio notarial, a que se hace referencia en el artículo 326, fracción V, numeral 8, párrafo tercero, de la Ley de Hacienda del Estado de Sonora, dentro del plazo de 90 días naturales a la entrada en vigor del presente Decreto.
 
-T R A N S I T O R I O DEL DECRETO 155
+**TRANSITORIO DEL DECRETO 155**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor a partir del 1 de enero de 2024, previa su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-T R A N S I T O R I O S DEL DECRETO 10
+**TRANSITORIOS DEL DECRETO 10**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor en todo el Estado de Sonora a partir del 01 de enero de 2025, previa su publicación en el Boletín Oficial del Gobierno del Estado.
 
 ARTÍCULO SEGUNDO.- Se derogan todas aquellas disposiciones que se opongan al presente Decreto.
 
-T R A N S I T O R I O S DEL DECRETO 76
+**TRANSITORIOS DEL DECRETO 76**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor en todo el Estado de Sonora a partir del 01 de enero de 2026, previa su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -1230,7 +1230,7 @@ DECRETO No. 10; B. O. Edición Especial, de fecha 27 de diciembre de 2024, que R
 
 DECRETO No. 76; B. O. Edición Especial, de fecha 12 de diciembre de 2025, que reforman la fracción XXXI del artículo 3; el numeral 3 del inciso A) de la fracción I, el numeral 3 del inciso B) de la fracción I, el segundo párrafo del inciso B), de la fracción I, el inciso C) de la fracción VI, del artículo 19; el primer y tercer párrafo del artículo 24; y se adicionan la fracción XLI al artículo 3; y el inciso E) a la fracción II del artículo 7.
 
-I N D I C E
+INDICE
 
 LEY DE CONTROL VEHICULAR PARA EL ESTADO DE SONORA. 5
 
@@ -1332,4 +1332,4 @@ CAPITULO III 28
 
 DE LOS RECURSOS 28
 
-T R A N S I T O R I O S 28
+TRANSITORIOS 28

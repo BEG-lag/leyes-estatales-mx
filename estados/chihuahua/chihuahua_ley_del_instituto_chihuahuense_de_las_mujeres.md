@@ -442,7 +442,7 @@ Publicado en el Periódico Oficial del Estado No. 64 del 12 de agosto de 2015
 
 ARTÍCULO ÚNICO.- Se reforma el artículo 2; las fracciones II y IV del artículo 4; y se adiciona un párrafo segundo al artículo 3; todos de la Ley del Instituto Chihuahuense de la Mujer.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -464,7 +464,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO QUINCUAGÉSIMO PRIMERO.- Se reforma el artículo 7, fracción VI de la Ley del Instituto Chihuahuense de la Mujer.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -522,7 +522,7 @@ Publicado en el Periódico Oficial del Estado No. 14 del 18 de febrero de 2017
 
 ARTÍCULO PRIMERO.- Se reforma el Decreto No. 274-02 II P.O., en su ARTÍCULO ÚNICO, párrafos primero y segundo, así como en sus artículos 1, primer párrafo; 2; 7, en su fracción VI; y 10, fracción III.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -562,10 +562,10 @@ CAPÍTULO SÉPTIMO RÉGIMEN LABORAL | DEL 26 AL 27
 
 TRANSITORIOS | DEL PRIMERO AL SEGUNDO
 
-TRANSITORIOS DEL DECRETO No. 859-12 VII P.E. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 859-12 VII P.E. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. 899-15 II P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 899-15 II P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0215/2016 I P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0215/2016 I P.O. | DEL PRIMERO AL TERCERO**

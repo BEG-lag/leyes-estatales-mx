@@ -4,7 +4,7 @@ slug: jalisco_ley_del_notariado_del_estado_de_jalisco
 kind: ley
 jurisdiction: Jalisco
 last_reform: '2026-07-28'
-articles: 235
+articles: 236
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20del%20Notariado%20del%20Estado%20de%20Jalisco-120826.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
@@ -746,7 +746,7 @@ En caso de extravío, robo, alteración o deterioro del sello, éste será repue
 
 Si existiere convenio de asociación notarial, el sello del asociado contendrá además dicha circunstancia; en caso de conclusión del mismo, el sello deberá entregarse para su destrucción al titular de la Dirección del Archivo de Instrumentos Públicos.
 
-La contravención a lo dispuesto en el presente artículo se sancionará de conformidad con las disposiciones aplicables.
+La contravención a lo dispuesto en el presente artículo se sancionará de conformidad con las disposiciones aplicables.
 
 ###### Artículo 47.
 
@@ -838,7 +838,7 @@ Los notarios en el estado de Jalisco, como un acto de voluntad anticipada, podr�
 
 ###### Artículo 53 ter.
 
-En caso del fallecimiento de un notario que no tuviere celebrado convenio de asociación notarial, se informará de inmediato a la Secretaría General de Gobierno para que, escuchando la opinión del Consejo de Notarios, autorice la asistencia temporal de un notario adscrito a la misma región notarial del fallecido por un plazo de seis meses, prorrogables por una sola ocasión, para que concluya los trámites de los instrumentos autorizados por el faltante, en los términos del artículo 53 de esta ley, para cuyo efecto conservará durante ese plazo el protocolo del notario fallecido, al término del cual deberá́ remitirlo al Archivo de Instrumentos Públicos para su resguardo definitivo, de conformidad al artículo 198, fracción I de esta ley. En este caso, se deberá́ hacer mención al oficio de autorización en cada intervención que realice con el cargo conferido.
+En caso del fallecimiento de un notario que no tuviere celebrado convenio de asociación notarial, se informará de inmediato a la Secretaría General de Gobierno para que, escuchando la opinión del Consejo de Notarios, autorice la asistencia temporal de un notario adscrito a la misma región notarial del fallecido por un plazo de seis meses, prorrogables por una sola ocasión, para que concluya los trámites de los instrumentos autorizados por el faltante, en los términos del artículo 53 de esta ley, para cuyo efecto conservará durante ese plazo el protocolo del notario fallecido, al término del cual deberá remitirlo al Archivo de Instrumentos Públicos para su resguardo definitivo, de conformidad al artículo 198, fracción I de esta ley. En este caso, se deberá hacer mención al oficio de autorización en cada intervención que realice con el cargo conferido.
 
 ###### Artículo 53 quáter.
 
@@ -848,7 +848,7 @@ I. El notario asistente actuará por el tiempo que dure el convenio en los folio
 
 II. El notario asistente podrá expedir testimonios y copias certificadas que soliciten los interesados, de instrumentos asentados en los libros de protocolo y de registro de certificaciones;
 
-III. Los pagos de impuestos y derechos que por motivo de la licencia efectúe el notario asistente, serán responsabilidad únicamente del notario asistido;
+III. Los pagos de impuestos y derechos que por motivo de la licencia efectúe el notario asistente, serán responsabilidad únicamente del notario asistido;
 
 IV. El notario asistente no podrá llevar a cabo actuaciones fuera de la Notaria en los folios del Notario asistido;
 
@@ -978,7 +978,7 @@ Protocolo es el conjunto de folios ordenados numérica y cronológicamente, en l
 
 El Consejo de Notarios, a solicitud del notario y a costa de éste, autorizará imprimir los folios y el papel testimonio que requiera para su ejercicio. Los folios serán remitidos al Archivo de Instrumentos Públicos, para su entrega. El papel testimonio tendrá las características que determine el Consejo de Notarios quien lo entregará al solicitante por conducto del Colegio de Notarios.
 
-La Dirección del Archivo de instrumentos Públicos no entregará folios a los notarios públicos que no hubiesen presentado algún tomo debidamente encuadernado para efectos y dentro del término establecido en el artículo 70 de la presente Ley. Para tal efecto, los notarios públicos pueden solicitar a la Dirección una única e inaplazable prórroga de 60 sesenta días naturales especificando en la petición la causa del retraso.
+La Dirección del Archivo de instrumentos Públicos no entregará folios a los notarios públicos que no hubiesen presentado algún tomo debidamente encuadernado para efectos y dentro del término establecido en el artículo 70 de la presente Ley. Para tal efecto, los notarios públicos pueden solicitar a la Dirección una única e inaplazable prórroga de 60 sesenta días naturales especificando en la petición la causa del retraso.
 
 ###### Artículo 63.
 
@@ -1454,7 +1454,9 @@ X. Nombre completo del notario, número de la notaría y municipio de adscripci�
 
 Esta disposición se aplicará aun cuando el protocolo del notario en donde se hubiere asentado el testamento que se revoque, pertenezca a otra entidad federativa.
 
-Artículo 115 bis. En el supuesto de que por causas de fuerza mayor la plataforma electrónica del Archivo de Instrumentos Públicos o la de la Procuraduría Social, en términos del artículo 115 de esta Ley, no permita la recepción de los avisos y duplicados electrónicos, de conformidad con lo establecido en este capítulo, la Dirección o la Procuraduría, darán aviso al Colegio de Notarios del Estado, a efecto de permitir la recepción de avisos y duplicados, con las características enunciadas en los artículos 108 y 115 de esta ley, en formato físico, dentro del término de dos días hábiles siguientes a dicho aviso.
+###### Artículo 115 bis.
+
+En el supuesto de que por causas de fuerza mayor la plataforma electrónica del Archivo de Instrumentos Públicos o la de la Procuraduría Social, en términos del artículo 115 de esta Ley, no permita la recepción de los avisos y duplicados electrónicos, de conformidad con lo establecido en este capítulo, la Dirección o la Procuraduría, darán aviso al Colegio de Notarios del Estado, a efecto de permitir la recepción de avisos y duplicados, con las características enunciadas en los artículos 108 y 115 de esta ley, en formato físico, dentro del término de dos días hábiles siguientes a dicho aviso.
 
 #### CAPÍTULO V · Del Libro de Documentos o Apéndice
 
@@ -2252,8 +2254,6 @@ IV. Promover la cultura jurídica en general y en particular la de sus asociados
 
 V. Tomar las medidas necesarias para que la función notarial se preste en cumplimiento de la presente Ley, bajo los criterios de eficiencia y valores éticos que debe observar el notario en el ejercicio de su función; por lo que en caso de quejas o inconformidades que en forma reiterada se presenten por parte de la ciudadanía, ya sea por conducto de la Consejería Jurídica del Poder Ejecutivo del Estado o al Colegio de Notarios, en contra de algún notario, el Consejo de Notarios, previo haber escuchado al notario señalado, podrá acordar la suspensión de entrega de folios, papel testimonio u hologramas, hasta en tanto se emita la resolución prevista en la fracción V del artículo 175 de la ley, misma que se comunicará al notario implicado, a la Secretaría General de Gobierno y a la Consejería Jurídica del Poder Ejecutivo del Estado para los efectos legales correspondientes. La resolución anterior deberá ser tomada por cuando menos el 75% de los integrantes de dicho Consejo.
 
-.
-
 VI. Resolver las consultas que le hicieren las autoridades y los notarios, así como las diferencias que surjan entre éstos y los particulares respecto de las funciones que competan a este Colegio;
 
 VII. Celebrar en representación de los Notarios del Estado, convenios de vigencia general para la prestación de servicios a los organismos de promoción de la vivienda y regularización de la tenencia de la tierra, así como el otorgamiento de disposiciones testamentarias;
@@ -2526,7 +2526,7 @@ Mtro. Gerardo Octavio Solis Gómez
 
 (rúbrica)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 21432
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 21432**
 
 PRIMERO.- El presente Decreto entrará en vigor a partir del 1º. de enero del 2007, previa su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -2534,7 +2534,7 @@ SEGUNDO.- Las autoridades obligadas deberán emitir las disposiciones reglamenta
 
 TERCERO.- Las reformas contenidas en el artículo tercero del presente decreto relativas a la Ley del Registro Público de la Propiedad del Estado de Jalisco, entrarán en vigor a partir del día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 21595
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 21595**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”, salvo lo establecido en los artículos siguientes.
 
@@ -2550,7 +2550,7 @@ III. En caso de escrituras sucesivas que se refieren al mismo inmueble, y que se
 
 El Titular del Ejecutivo, a través de la Secretaría General de Gobierno, mediante acuerdo administrativo, podrá establecer, en su caso, las bases para la debida aplicación y cumplimiento del presente artículo.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 24800/LX/13
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24800/LX/13**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -2572,7 +2572,7 @@ NOVENO. La vigencia de los certificados electrónicos a que se refiere el artíc
 
 DÉCIMO. Los certificados electrónicos, así como los actos realizados con ellos, en los términos de la Ley de Firma Electrónica Certificada para el Estado de Jalisco y sus Municipios, continuarán surtiendo sus efectos legales.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 26926/LXI/18
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 26926/LXI/18**
 
 PRIMERO. El presente decreto iniciará su vigencia al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -2584,7 +2584,7 @@ CUARTO. Derogado.
 
 QUINTO. Las presentes disposiciones surtirán todos sus efectos en tanto no se opongan expresamente a las disposiciones en materia procesal civil y familiar.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27218/LXII/18
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27218/LXII/18**
 
 PRIMERO. El Presente decreto entrará en vigor el día 6 de diciembre de 2018, previa su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -2598,19 +2598,19 @@ QUINTO. Las órdenes emitidas para practicar visitas de inspección a notarías 
 
 Los procedimientos de oficio o queja administrativa en contra de notarios públicos, así como cualquier trámite o procedimiento de responsabilidad notarial o vinculado a la función notarial, serán substanciados por la Consejería Jurídica del Poder Ejecutivo del Estado hasta su conclusión.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28727/LXIII/21
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28727/LXIII/21**
 
-PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. El Titular del Poder Ejecutivo dentro de los 180 días naturales siguientes a la entrada en vigor del presente decreto, deberá realizar las adecuaciones reglamentarias, así como las técnicas y electrónicas necesarias para su cumplimiento.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28841/LXIII/22
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28841/LXIII/22**
 
 PRIMERO. El presente decreto entrará en vigor a partir del día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. La Dirección del Archivo de Instrumentos Públicos deberá realizar ante la Contraloría del Estado la correspondiente acta de entrega - recepción a la Dirección del Archivo Histórico del Estado, de conformidad con lo que señala la Ley de Entrega Recepción del Estado de Jalisco y sus Municipios, el artículo 30 fracción X de la Ley de Archivos del Estado de Jalisco y sus Municipios, y demás normas aplicables en materia de archivos de los documentos denominados como "Tierras y Aguas", "Libros de Gobierno de la Audiencia de Guadalajara", y los archivos de "Escribanos Públicos", en un plazo no mayor a 180 días a partir de la entrada en vigor del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29153/LXIII/23
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29153/LXIII/23**
 
 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -2630,7 +2630,7 @@ Octavo. La Subsecretaría General de Gobierno tendrá un plazo de 15 días hábi
 
 Durante el lapso establecido en el párrafo anterior, estarán suspendidos los términos y plazos en todos los procedimientos de responsabilidad notarial materia de dicha transferencia.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 30208/LXIV/26
+**ARTÍCULO TRANSITORIO DEL DECRETO 30208/LXIV/26**
 
 ÚNICO. El presente Decreto entrará en vigor de conformidad con la declaratoria de incorporación del Código Nacional de Procedimientos Civiles y Familiares al orden jurídico del Estado de Jalisco que al efecto emita el Congreso del Estado de Jalisco, previa su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

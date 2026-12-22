@@ -332,7 +332,7 @@ El personal técnico y administrativo que sea necesario para el buen funcionamie
 
 El personal de seguridad que se requiera para el buen funcionamiento del Edificio será capacitado, supervisado y nombrado por la Secretaría de Seguridad Pública.
 
-ARTÍCULO TRANSITORIO
+## TRANSITORIOS
 
 ÚNICO.- El presente reglamento entrará en vigor a partir de su publicación en el Periódico Oficial del Estado.
 

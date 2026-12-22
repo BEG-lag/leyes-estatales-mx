@@ -544,7 +544,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO SEGUNDO.- Se reforman los artículo 8, fracción I, inciso b) y último párrafo del artículo 18 de la Ley de Planeación del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -600,7 +600,7 @@ ARTÍCULO SEGUNDO.- Se REFORMAN los artículos 209 y 211, fracción IX; y se ADI
 
 ARTÍCULO TERCERO.- Se ADICIONA al artículo 7, fracción I, un inciso a) TER, de la Ley de Planeación del Estado de Chihuahua.
 
-A R T Í C U L O S T R A N S I T O R I O S
+**ARTÍCULOS TRANSITORIOS**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -762,10 +762,10 @@ CAPITULO VIII RESPONSABILIDADES | DEL 42 AL 43
 
 TRANSITORIOS | DEL PRIMERO AL CUARTO
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLYC/0982/2021 II P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLYC/0982/2021 II P.O. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO LXVI/RFLEY/1057/2021 XIV P.E. | DEL PRIMERO AL DÉCIMO
+**TRANSITORIOS DEL DECRETO LXVI/RFLEY/1057/2021 XIV P.E. | DEL PRIMERO AL DÉCIMO**
 
-TRANSITORIOS DEL DECRETO LXVII/RFLEY/0658/2023 I P.O. | DEL PRIMERO AL OCTAVO
+**TRANSITORIOS DEL DECRETO LXVII/RFLEY/0658/2023 I P.O. | DEL PRIMERO AL OCTAVO**

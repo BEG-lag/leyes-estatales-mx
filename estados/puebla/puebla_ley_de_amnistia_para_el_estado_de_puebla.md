@@ -214,7 +214,7 @@ La Secretaría de Gobernación, por conducto de las instancias competentes, coor
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE AMNISTÍA PARA EL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el jueves 3 de octubre de 2024, Número 2, Séptima Sección, Tomo DXCIV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE AMNISTÍA PARA EL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el jueves 3 de octubre de 2024, Número 2, Séptima Sección, Tomo DXCIV).**
 
 PRIMERO. La presente Ley entrará en vigor a partir del día siguiente al de su publicación en el Periódico Oficial del Estado de Puebla. SEGUNDO. Se abroga la Ley de Amnistía para el Estado de Puebla, publicada el seis de octubre de mil novecientos setenta y ocho en el Periódico Oficial del Estado; y se derogan todas las disposiciones que se opongan a la presente Ley.
 

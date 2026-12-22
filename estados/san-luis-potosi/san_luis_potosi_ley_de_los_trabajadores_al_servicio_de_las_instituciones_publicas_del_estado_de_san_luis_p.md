@@ -4,7 +4,7 @@ slug: san_luis_potosi_ley_de_los_trabajadores_al_servicio_de_las_instituciones_p
 kind: ley
 jurisdiction: San Luis Potosí
 last_reform: '2026-03-25'
-articles: 208
+articles: 209
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/03/Ley%20de%20los%20Trabajadores%20al_Servicio%20de%20las%20Instituciones%20P%C3%BAblicas%20del%20Estado%20%28al%2025%20de%20marzo%20de%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
@@ -298,9 +298,11 @@ Los trabajadores que obtengan licencias sin goce de sueldo, no perderán derecho
 
 *ADICIONADO EN EL P.O. DEL EDO. EL 03 DE ENERO DE 2025*
 
-ARTÍCULO 35 Bis. Las personas trabajadoras tendrán derecho a un día con goce de sueldo, para realizarse exámenes médicos para la detección y prevención del cáncer; previa solicitud y aprobación del área de adscripción correspondiente; debiendo presentar el certificado médico o documento que lo acredite.
+###### ARTÍCULO 35 Bis.
 
-Los exámenes médicos de detección y prevención del cáncer no implicarán un gasto adicional por parte de las instituciones públicas del Estado.
+Las personas trabajadoras tendrán derecho a un día con goce de sueldo, para realizarse exámenes médicos para la detección y prevención del cáncer; previa solicitud y aprobación del área de adscripción correspondiente; debiendo presentar el certificado médico o documento que lo acredite.
+
+Los exámenes médicos de detección y prevención del cáncer no implicarán un gasto adicional por parte de las instituciones públicas del Estado.
 
 ###### ARTICULO 36.
 
@@ -500,11 +502,11 @@ XV. Implementar, con base en el Programa Interno de Protección Civil que establ
 
 *FRACCION ADICIONADA EN EL P.O. DEL EDO. EL 14 DE ENERO DE 2014*
 
-XVI.- Establecer periodos de descanso durante la jornada de trabajo, de acuerdo a la naturaleza del cargo, puesto y de las funciones de las personas trabajadoras, no se les podrá obligar a permanecer de pie durante la totalidad de la jornada laboral, ni prohibirles tomar asiento. Las Instituciones públicas del Estado y Municipios deberán mantener un número suficiente de asientos o sillas con respaldo a disposición de las personas trabajadoras, las que deberán estar ubicadas en áreas específicas que para tal efecto se designen, en las mismas instalaciones del lugar de trabajo; y
+XVI.- Establecer periodos de descanso durante la jornada de trabajo, de acuerdo a la naturaleza del cargo, puesto y de las funciones de las personas trabajadoras, no se les podrá obligar a permanecer de pie durante la totalidad de la jornada laboral, ni prohibirles tomar asiento. Las Instituciones públicas del Estado y Municipios deberán mantener un número suficiente de asientos o sillas con respaldo a disposición de las personas trabajadoras, las que deberán estar ubicadas en áreas específicas que para tal efecto se designen, en las mismas instalaciones del lugar de trabajo; y
 
 *FRACCION ADICIONADA EN EL P.O. DEL EDO. EL 08 DE ABRIL DE 2025*
 
-XVII.- Cumplir con las demás obligaciones que deriven de este ordenamiento.
+XVII.- Cumplir con las demás obligaciones que deriven de este ordenamiento.
 
 #### CAPITULO II · De las Obligaciones de los Trabajadores
 
@@ -1862,7 +1864,7 @@ ARTICULO SEGUNDO.- La presente ley abroga el Estatuto Jurídico de los Trabajado
 
 ARTICULO TERCERO.- Los procesos que se encuentren pendientes a la vigencia de esta ley, serán resueltos conforme al estatuto que se abroga.
 
-ARTICULO CUARTO.- Tratándose de aspectos sindicales no quedarán comprendidos dentro de esta ley, los trabajadores de la educación que integran las Secciones 26 y 52 del Sindicato Nacional de Trabajadores de la Educación, en virtud de que el Acuerdo Nacional para la modernización de la Educación Básica, establece: “Los gobiernos de los Estados reconocen al Sindicato Nacional de Trabajadores de la Educación como el titular de las relaciones laborales colectivas de los trabajadores de base que prestan sus servicios en los establecimientos y unidades administrativas que se incorporan al sistema educativo estatal”.
+ARTICULO CUARTO.- Tratándose de aspectos sindicales no quedarán comprendidos dentro de esta ley, los trabajadores de la educación que integran las Secciones 26 y 52 del Sindicato Nacional de Trabajadores de la Educación, en virtud de que el Acuerdo Nacional para la modernización de la Educación Básica, establece: “Los gobiernos de los Estados reconocen al Sindicato Nacional de Trabajadores de la Educación como el titular de las relaciones laborales colectivas de los trabajadores de base que prestan sus servicios en los establecimientos y unidades administrativas que se incorporan al sistema educativo estatal”.
 
 Lo tendrá entendido el Ejecutivo del Estado y lo hará publicar, circular y obedecer.
 
@@ -2152,7 +2154,7 @@ SEGUNDO. Se derogan todas las disposiciones legales que se opongan al presente D
 
 P.O. DEL EDO. DEL 03 ENERO DE 2025
 
-ÚNICO. Este Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado "Plan de San Luis". Lo tendrá entendido el Ejecutivo del Estado, lo hará publicar, circular y obedecer.
+ÚNICO. Este Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado "Plan de San Luis". Lo tendrá entendido el Ejecutivo del Estado, lo hará publicar, circular y obedecer.
 
 P.O DEL EDO. EL 08 DE ABRIL 2025
 
@@ -2170,6 +2172,6 @@ SEGUNDO. Se derogan todas las disposiciones legales que se opongan al presente D
 
 P.O. DEL EDO. EL 25 DE MARZO DE 2026
 
-PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan a este Decreto.

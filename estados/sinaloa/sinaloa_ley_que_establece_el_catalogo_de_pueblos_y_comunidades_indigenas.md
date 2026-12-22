@@ -608,9 +608,7 @@ El Secretario de Desarrollo Social
 
 RAÚL CARRILLO CASTAÑOS
 
-\---------------------------------------------------
-
-ARTÍCULO TRANSITORIOS DE LAS REFORMAS
+**ARTÍCULO TRANSITORIOS DE LAS REFORMAS**
 
 (Del Decreto No. 508, publicado en el P.O. No. 065 del 25 de mayo de 2018).
 

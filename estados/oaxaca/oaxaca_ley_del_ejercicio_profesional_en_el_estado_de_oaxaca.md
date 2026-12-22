@@ -400,6 +400,6 @@ Decreto 2032 Aprobado el 29 de octubre del 2010
 
 ARTÍCULO ÚNICO: Se REFORMA el artículo 5º de la Ley del Ejercicio Profesional en el Estado de Oaxaca.
 
-**T R A N S I T O R I O :**
+**TRANSITORIO:**
 
 ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Oaxaca.

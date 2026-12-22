@@ -1086,6 +1086,14 @@ cumplir con 30 años de promediar
 
 cotización
 
+0 0
+
+1 1
+
+2 2
+
+3 3
+
 4 4
 
 5 5
@@ -1178,7 +1186,7 @@ ANA CRISTINA LEDEZMA LÓPEZ DIPUTADA SECRETARIA Rúbrica.
 
 Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/001713 de las diputadas presidenta y secretaria de la Sexagésima Tercera Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los dieciocho días del mes de julio del año dos mil catorce.
 
-A t e n t a m e n t e Sufragio efectivo. No reelección Dr. Javier Duarte de Ochoa
+Atentamente Sufragio efectivo. No reelección Dr. Javier Duarte de Ochoa
 
 folio 1121
 

@@ -586,7 +586,7 @@ El Secretario General de Gobierno
 
 C. Gerardo O. Vargas Landeros
 
-ARTICULOS TRANSITORIOS DE LAS REFORMAS
+**ARTICULOS TRANSITORIOS DE LAS REFORMAS**
 
 (Decreto No. 547, publicado en el P.O. No. 097, de fecha 11 de agosto de 2023). NOTA: Las reformas y adiciones referentes a la presente Ley se encuentran incluidas en el artículo primero de contenido.
 

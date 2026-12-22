@@ -1424,7 +1424,7 @@ Artículo primero. Se abroga la Ley de Hacienda del municipio de Tahdziú, Yucat
 
 Artículo segundo. En lo no previsto por esta ley, se aplicará supletoriamente lo establecido por el Código Fiscal y la Ley General de Hacienda para los Municipios, ambas del estado de Yucatán.
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 

@@ -932,8 +932,6 @@ DIP. ADAN SORIA RAMÍREZ, PRESIDENTE; DIP. MIGUEL ANGEL ASTORGA ARREOLA, SECRETA
 
 DECRETO 215, 62 LEGISLATURA, PERIÓDICO OFICIAL 48 BIS DE FECHA 15/06/2003
 
-\------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 493, LXV LEGISLATURA, PERIÓDICO OFICIAL No. 43, DE FECHA 30 DE MAYO DE 2013.
 
 ARTÍCULO ÚNICO: Se reforma el artículo 1 y se adiciona un título décimo denominado DE LAS ACCIONES PARA PREVENIR Y COMBATIR EL ABUSO EN EL CONSUMO DEL ALCOHOL, de la Ley para el Control de Bebidas con Contenido Alcohólico del Estado de Durango.
@@ -949,8 +947,6 @@ El Ciudadano Gobernador Constitucional del Estado sancionará, promulgará y dis
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (07) siete días del mes de mayo del año (2013) dos mil trece.
 
 DIP. KARLA ALEJANDRA ZAMORA GARCÍA.-PRESIDENTA, DIP. MARÍA DEL REFUGIO VÁZQUEZ RODRÍGUEZ.-SECRETARIA, DIP. CECILIO CAMPOS JIMÉNEZ.- SECRETARIO. RÚBRICAS.
-
-\--------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 520, LXV LEGISLATURA, PERIÓDICO OFICIAL No. 68, DE FECHA 25 DE AGOSTO DE 2013.
 
@@ -978,13 +974,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. RAÚL ANTONIO MERAZ RAMÍREZ, PRESIDENTE.- DIP. ROSA MARÍA GALVÁN RODRÍGUEZ, SECRETARIA.- DIP. MANUEL IBARRA MIRANO, SECRETARIO.- RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 114, LXVI LEGISLATURA, PERIODICO OFICIAL No. 23 DE FECHA 19 DE MARZO DE 2017.
 
 ARTÍCULO ÚNICO. Se reforma el artículo 68 de la Ley para el Control de Bebidas con Contenido Alcohólico del Estado de Durango, para quedar como sigue:
 
-A R T Í C U L O S T R A N S I T O R I O S
+**ARTÍCULOS TRANSITORIOS**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -999,8 +993,6 @@ El ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo. a los (16) dieciseis días del mes de febrero de (2017) dos mil diecisiete.
 
 DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. MAR GRECIA OLIVA GUERRERO, SECRETARIA. RÚBRICAS.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 277, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 26 DE FECHA 29 DE MARZO DE 2020.
 
@@ -1017,8 +1009,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (10) diez días del mes de marzo del año (2020) dos mil veinte.
 
 DIP. MARIA ELENA GONZÁLEZ RIVERA, PRESIDENTA; DIP. NANCI CAROLINA VÁSQUEZ LUNA, SECRETARIA; DIP. MARIO ALFONSO DELGADO MENDOZA, SECRETARIO. RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 455 LXX LEGISLATURA, PERIODICO OFICIAL No. 87 BIS DE FECHA 29 DE OCTUBRE DE 2026.
 

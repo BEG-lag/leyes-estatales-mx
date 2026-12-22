@@ -712,7 +712,7 @@ A P E N D I C E
 
 LEY 289.- B.O. No. 21, Sección I, de fecha 10 de septiembre de 2018.
 
-I N D I C E
+INDICE
 
 LEY DE PLANEACIÓN DEL ESTADO DE SONORA 11
 

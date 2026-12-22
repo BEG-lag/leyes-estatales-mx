@@ -174,8 +174,6 @@ j) Derogado (Decreto No. LXI-496, Anexo al P.O. No. 105, del 30 de agosto de 201
 
 k) Las demás que se deriven de otros ordenamientos legales.
 
-.
-
 ###### ARTÍCULO 16.
 
 *Derogado (Decreto No. LXI-496, Anexo al P.O. No. 105, del 30 de agosto de 2012).*

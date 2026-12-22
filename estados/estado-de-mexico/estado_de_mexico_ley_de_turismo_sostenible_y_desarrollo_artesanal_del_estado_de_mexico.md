@@ -216,7 +216,7 @@ Son atribuciones del Titular del Ejecutivo:
 
 I. Aprobar el Programa;
 
-II. Aprobar las Zonas de Interés Turístico Sustentable;
+II. Aprobar las Zonas de Interés Turístico Sustentable;
 
 III. Presidir el Consejo Estatal; y
 

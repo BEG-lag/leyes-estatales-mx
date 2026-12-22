@@ -888,13 +888,11 @@ DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTE.- DIP. JUAN MORENO ESPINOZA, SE
 
 DECRETO 276, LXIV LEGISLATURA, PERIÓDICO OFICIAL 46 BIS, DE FECHA 7 DE JUNIO DE 2009.
 
-\------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 127, LXVI LEGISLATURA, PERIÓDICO OFICIAL 4 EXTRAORDINARIO DE FECHA 18 DE MARZO DE 2014.
 
 ARTÍCULO ÚNICO.- Se reforma el artículo 3 y se adiciona un Titulo Quinto denominado de la Lectura con un nuevo Capítulo denominado del Mes de la Lectura Duranguense a la Ley del Libro y Bibliotecas Públicas del Estado de Durango para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTICULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
 
@@ -905,8 +903,6 @@ El Ciudadano Gobernador Constitucional del Estado, sancionará, dispondrá se pu
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (25) veinticinco días del mes de febrero del año (2014) dos mil catorce.
 
 DIP. CARLOS MATUK LÓPEZ DE NAVA, PRESIDENTE; DIP. JUAN QUIÑONEZ RUIZ, SECRETARIO; DIP. FERNANDO BARRAGÁN GUTIÉRREZ, SECRETARIO. RÚBRICAS.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 99, LXVI LEGISLATURA, PERIODICO OFICIAL No. 23 DE FECHA 19 DE MARZO DE 2017.
 

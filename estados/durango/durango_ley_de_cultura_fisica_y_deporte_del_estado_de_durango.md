@@ -1031,8 +1031,6 @@ DIP. ARTURO KAMPFNER DÍAZ, PRESIDENTE; DIP. MARCO AURELIO ROSALES SARACCO, SECR
 
 DECRETO No.619, LXVI LEGISLATURA, PERIÓDICO OFICIAL No. 76, DE FECHA 25 DE SEPTIEMBRE DE 2016.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 109, LXVII LEGISLATURA, PERIODICO OFICIAL No. 23 DEL 19 DE MARZO DE 2017.
 
 ARTÍCULO ÚNICO: Se reforma el artículo 67 fracciones de la I a la III de la Ley de Cultural Física y Deporte del Estado de Durango para quedar como sigue:
@@ -1053,8 +1051,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. MAR GRECIA OLIVA GUERRERO, SECRETARIA. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 211, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 98 DE FECHA 8 DE DICIEMBRE DE 2019.
 
 ARTÍCULO ÚNICO. - Se adiciona un segundo párrafo al artículo 15 de la Ley de Cultura Física y Deporte del Estado de Durango.
@@ -1070,8 +1066,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (13) trece días del mes de noviembre del año (2019) dos mil diecinueve.
 
 DIP. GABRIELA HERNÁNDEZ LÓPEZ, PRESIDENTA; DIP. ELIA DEL CARMEN TOVAR VALERO, SECRETARIA; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA. RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 212, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 98 DE FECHA 8 DE DICIEMBRE DE 2019.
 
@@ -1091,13 +1085,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GABRIELA HERNÁNDEZ LÓPEZ, PRESIDENTA; DIP. ELIA DEL CARMEN TOVAR VALERO, SECRETARIA; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 262, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 20 DE FECHA 8 DE MARZO DE 2020.
 
 ARTÍCULO ÚNICO: Se reforma la fracción XII del artículo 7, así como también se adiciona la fracción V BIS al artículo 24 de la Ley de Cultura Física y Deporte del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -1108,8 +1100,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (20) veinte días del mes de febrero del año (2020) dos mil veinte.
 
 DIP. MARIA ELENA GONZÁLEZ RIVERA, PRESIDENTA; DIP. NANCI CAROLINA VÁSQUEZ LUNA, SECRETARIA; DIP. MARIO ALFONSO DELGADO MENDOZA, SECRETARIO. RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 226, LXIX LEGISLATURA, PERIODICO OFICIAL No. 85 DE FECHA 23 DE OCTUBRE DE 2022.
 
@@ -1127,8 +1117,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABÉ AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMÉNEZ DELGADO SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 255, LXIX LEGISLATURA, PERIODICO OFICIAL No. 95 DE FECHA 27 DE NOVIEMBRE DE 2022.
 
 ARTÍCULO ÚNICO. Se adiciona la fracción VIII del artículo 61, recorriéndose la subsecuente, se modifica el párrafo segundo del artículo 83 y se adiciona la fracción XII del artículo 84, recorriéndose la subsecuente, todos de la Ley de Cultura Física y Deporte del Estado de Durango.
@@ -1145,8 +1133,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 327, LXIX LEGISLATURA, PERIODICO OFICIAL No. 23 DE FECHA 19 DE MARZO DE 2023.
 
 ÚNICO. - Se reforma el artículo 74 de la LEY DE CULTURA FÍSICA Y DEPORTE DEL ESTADO DE DURANGO.
@@ -1162,8 +1148,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (28) veintiocho días del mes de febrero del año (2023) dos mil veintitrés.
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 328, LXIX LEGISLATURA, PERIODICO OFICIAL No. 23 DE FECHA 19 DE MARZO DE 2023.
 

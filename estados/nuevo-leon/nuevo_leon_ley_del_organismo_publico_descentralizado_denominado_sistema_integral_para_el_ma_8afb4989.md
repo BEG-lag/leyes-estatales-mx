@@ -32,9 +32,7 @@ Queda excluido el servicio público de recolección directa de basura doméstica
 
 El Organismo podrá comercializar los desechos sólidos y subproductos a que se refiere el primer párrafo de este artículo sujetándose a las Leyes aplicables.
 
-C A P I T U L O II
-
-A T R I B U C I O N E S
+#### CAPITULO II · A T R I B U C I O N E S
 
 ###### ARTICULO 3.
 
@@ -76,9 +74,7 @@ X.- Administrar los ingresos del sistema y los bienes que se incorporen a su pat
 
 XI.- Las demás que le señalen las normas jurídicas aplicables.
 
-C A P I T U L O III
-
-PATRIMONIO
+#### CAPITULO III · PATRIMONIO
 
 *REFORMADA, P.O. 17 DE AGOSTO DE 2005*
 
@@ -118,9 +114,7 @@ El pago de las cuotas y tarifas por los servicios que preste el Sistema Integral
 
 El Sistema Integral para el Manejo Ecológico y Procesamiento de Desechos, como entidad de la Administración Pública Paraestatal, gozará respecto a su patrimonio de las franquicias, prerrogativas y privilegios concedidos a los fondos y bienes del Estado.
 
-C A P I T U L O IV
-
-DIRECCION Y ADMINISTRACIÓN
+#### CAPITULO IV · DIRECCION Y ADMINISTRACIÓN
 
 *REFORMADA, P.O. 17 DE AGOSTO DE 2005*
 

@@ -174,6 +174,8 @@ IX. Evento Deportivo: Cualquier encuentro entre deportistas afiliados a las asoc
 
 X. Evento Deportivo Masivo: Sin importar el número de personas que se encuentren reunidas, será cualquier evento deportivo abierto al público, que se realice en instalaciones deportivas, estadios, recintos o edificios deportivos, que tenga una capacidad de aforo igual o superior al resultado de multiplicar por cien el número mínimo de competidores que, conforme al reglamento o normatividad de la disciplina que corresponda, deba estar activo dentro de un área de competencia; o bien, aquél que se realice en lugares abiertos, cuando el número de competidores sea igual o mayor a doscientos; y,
 
+*ADICIONADA, P.O. 28 DE MAYO DE 2015*
+
 XI. Evento Deportivo con fines de espectáculo: Cualquier evento deportivo en el que se condicione el acceso de los aficionados o espectadores al pago de una tarifa para presenciarlo.
 
 *REFORMADO, P.O. 28 DE MAYO DE 2015*
@@ -398,6 +400,8 @@ XXXI. Aprobar a propuesta del director general el nombramiento de los funcionari
 
 XXXII. Establecer, conforme al programa sectorial, lo relativo al impulso de políticas específicas en materia de cultura física y deporte destinadas al desarrollo e integración de las personas con discapacidad; y,
 
+*ADICIONADA, P.O. 28 DE MAYO DE 2015*
+
 XXXIII. Establecer, con sujeción a las disposiciones legales relativas, con la intervención que corresponda a las dependencias Federales y Estatales las normas y bases para la adquisición, arrendamiento y enajenación de inmuebles que la CECUFID requiera para la prestación de sus servicios y de acuerdo a los procedimientos establecidos en el Reglamento de esta Ley.
 
 ###### Artículo 20.
@@ -550,6 +554,8 @@ XXII. Verificar y asegurar que los estatutos y demás reglamentos deportivos que
 
 XXIII. Emitir opinión en la formulación de los programas deportivos de las Asociaciones Deportivas;
 
+*ADICIONADA, P.O. 28 DE MAYO DE 2015*
+
 XXIV. Fijar criterios para que dentro de los programas en los que se establezca la práctica de actividades de cultura física, recreación, rehabilitación o deporte dentro del territorio estatal, se ofrezcan las medidas de seguridad necesarias, de acuerdo con las Normas Oficiales Mexicanas y demás disposiciones que para tal efecto expida la Dependencia con competencia en la materia;
 
 *ADICIONADA, P.O. 28 DE MAYO DE 2015*
@@ -653,6 +659,8 @@ V. Dar seguimiento y ejecutar las políticas y planes aprobados por la CECUFID y
 *REFORMADA, P.O. 28 DE MAYO DE 2015*
 
 VI. Establecer procedimientos de promoción en materia de cultura física y deporte; y,
+
+*ADICIONADA, P.O. 28 DE MAYO DE 2015*
 
 VII. Promover los mecanismos y acciones encaminados a prevenir y erradicar la violencia en eventos deportivos en cualquiera de sus modalidades y garantizar el desarrollo pacífico de los mismos, resguardando los recintos donde se celebren los espectáculos y sus inmediaciones, de tal manera que proporcionen seguridad a las personas y a los bienes patrimoniales, en coordinación con las autoridades de Seguridad Pública, Privada y de Protección Civil correspondientes.
 
@@ -833,6 +841,8 @@ IV. Colaborar con la Administración Pública del Estado y de los Municipios en 
 *ADICIONADA, P.O. 28 DE MAYO DE 2015*
 
 V. Colaborar con la Administración Pública del Estado y de los Municipios en la prevención de la violencia en el deporte y eventos o espectáculos públicos o privados en materia de activación física, cultura física o deporte;
+
+*ADICIONADA, P.O. 28 DE MAYO DE 2015*
 
 VI. Actuar como el organismo rector de su disciplina deportiva, en todas sus categorías, especialidades y modalidades, en el Estado;
 
@@ -1155,6 +1165,8 @@ VII. Promover con CONDE, Universidades y demás instituciones educativas la part
 VIII. Promover con las Universidades la participación en los programas deportivos universitarios y cooperar con éstas para la dotación de instalaciones y medios necesarios para el desarrollo de sus programas;
 
 IX. Fomentar y promover equitativamente planes y programas destinados al impulso y desarrollo de la actividad física y del deporte para las personas con discapacidad; y,
+
+*ADICIONADA, P.O. 28 DE MAYO DE 2015*
 
 X. Realizar cualquier actividad que contribuya al desarrollo de las competiciones que de acuerdo con la legislación vigente corresponda a la CECUFID.
 
@@ -1598,7 +1610,7 @@ SUFRAGIO EFECTIVO. NO REELECCION.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- LÁ
 
 N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS
 
-TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.
+**TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.**
 
 P.O. 3 DE FEBRERO DE 2005.
 

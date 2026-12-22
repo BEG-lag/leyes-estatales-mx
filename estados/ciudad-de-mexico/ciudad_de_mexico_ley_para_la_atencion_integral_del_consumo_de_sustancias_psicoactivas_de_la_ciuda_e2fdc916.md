@@ -17,6 +17,10 @@ numbering_gaps:
 
 # Ley para la Atención Integral del Consumo de Sustancias Psicoactivas de la Ciudad de México
 
+### TÍTULO PRIMERO · FUNDAMENTOS BÁSICOS
+
+#### CAPÍTULO PRIMERO · Disposiciones generales
+
 ###### Artículo 1°.
 
 Las disposiciones de la presente Ley son de orden público, interés social y de observancia general en la Ciudad de México. Los derechos que deriven de ella serán aplicables a todas las personas que habitan y transitan en la Ciudad de México con un enfoque de derechos humanos y de perspectiva de género, teniendo por objeto lo siguiente:
@@ -135,7 +139,7 @@ XXXVIII. Visita de Verificación: Diligencia de carácter administrativo que ord
 
 La prestación de servicios en los términos y modalidades establecidas en la presente Ley, se realizará atendiendo a lo dispuesto en los lineamientos que emitan organismos internacionales, la Ley General de Salud, la Ley de Salud de la Ciudad de México, las Normas Oficiales Mexicanas en la materia, y demás instrumentos jurídicos aplicables.
 
-C A P Í T U L O S E G U N D O D e l o s d e r e c h o s y o b l i g a c i o n e s d e l a s p e r s o n a s c o n c o n s u m o d e s u s t a n c i a s p s i c o a c t i v a s
+#### CAPÍTULO SEGUNDO · De los derechos y obligaciones de las personas con consumo de sustancias psicoactivas
 
 ###### Artículo 5°.
 
@@ -183,7 +187,7 @@ V. Las demás que les sean asignadas por las disposiciones legales aplicables.
 
 Las personas usuarias cuyo ingreso a un Centro de Atención de Adicciones sea voluntario, involuntario, obligatorio o en cumplimiento de una medida alternativa al proceso judicial, cuentan con los mismos derechos y obligaciones reconocidos en la presente Ley, para lo cual deberá apegarse a lo establecido en las disposiciones respectivas de este ordenamiento jurídico.
 
-C A P Í T U L O T E R C E R O D e l a d i s t r i b u c i ó n d e c o m p e t e n c i a s
+#### CAPÍTULO TERCERO · De la distribución de competencias
 
 ###### Artículo 8°.
 
@@ -245,9 +249,9 @@ Los programas a los que se refiere el párrafo anterior se dirigirán de manera 
 
 Las autoridades de las Alcaldías, en caso de tener conocimiento sobre la venta o suministro, mediante cualquier forma, a menores de edad, personas que no tienen capacidad para comprender el significado del hecho o personas que no tienen capacidad para resistirlo, de sustancias inhalables determinadas por la presente Ley y las, disposiciones reglamentarias emitidas por las autoridades correspondientes, darán aviso al Ministerio Público sobre hechos que pudieran ser constitutivos de un delito, en términos de la legislación aplicable.
 
-T Í T U L O S E G U N D O D E L P R O G R A M A G E N E R A L P A R A L A A T E N C I Ó N I N T E G R A L D E L C O N S U M O D E S U S T A N C I A S P S I C O A C T I V A S D E L A C I U D A D D E M É X I C O
+### TÍTULO SEGUNDO · DEL PROGRAMA GENERAL PARA LA ATENCIÓN INTEGRAL DEL CONSUMO DE SUSTANCIAS PSICOACTIVAS DE LA CIUDAD DE MÉXICO
 
-C A P Í T U L O Ú N I C O D i s p o s i c i o n e s G e n e r a l e s
+#### CAPÍTULO ÚNICO · Disposiciones Generales
 
 ###### Artículo 11.
 
@@ -411,9 +415,9 @@ El Instituto emitirá los lineamientos de aplicación obligatoria para la organi
 
 Con motivo de cambio de administración trianual, la primera sesión ordinaria de los Consejos de las Alcaldías deberá realizarse a más tardar en 90 días naturales posteriores a la toma de posesión de la nueva administración.
 
-T Í T U L O T E R C E R O D E L A A T E N C I Ó N I N T E G R A L D E L C O N S U M O D E S U S T A N C I A S P S I C O A C T I V A S
+### TÍTULO TERCERO · DE LA ATENCIÓN INTEGRAL DEL CONSUMO DE SUSTANCIAS PSICOACTIVAS
 
-C A P Í T U L O P R I M E R O D e l a s m o d a l i d a d e s y e s t r a t e g i a s p a r a l a p r e v e n c i ó n d e l c o n s u m o d e s u s t a n c i a s p s i c o a c t i v a s
+#### CAPÍTULO PRIMERO · De las modalidades y estrategias para la prevención del consumo de sustancias psicoactivas
 
 ###### Artículo 22.
 
@@ -501,7 +505,7 @@ La reducción de riesgos y daños asociados al consumo de sustancias psicoactiva
 
 La intervención breve implica la motivación de las personas, la potencialización de sus capacidades y la utilización de los elementos de su comunidad, para generar un cambio conductual a favor de su salud, con el fin de prevenir y disminuir la progresión del consumo de sustancias psicoactivas y de los factores de riesgo asociados.
 
-C A P Í T U L O S E G U N D O D e l a i n t e r v e n c i ó n , t r a t a m i e n t o y r e h a b i l i t a c i ó n d e l c o n s u m o d e s u s t a n c i a s p s i c o a c t i v a s
+#### CAPÍTULO SEGUNDO · De la intervención, tratamiento y rehabilitación del consumo de sustancias psicoactivas
 
 ###### Artículo 36.
 
@@ -553,7 +557,7 @@ En los programas sociales que diseñe y aplique la Administración Pública de l
 
 Las acciones descritas en el párrafo que antecede, deberán ser informadas al Instituto para que sean difundidas entre las personas usuarias de los Centros de Atención Integral del Consumo de Sustancias Psicoactivas y de los Centros de Atención de Adicciones para promover su reinserción laboral. Asimismo las instituciones que lleven a cabo las acciones referidas deberán reportar periódicamente al Instituto sobre los avances, con la finalidad de recabar información útil en el diseño de políticas públicas.
 
-C A P Í T U L O T E R C E R O D e l o s m e n o r e s y a d o l e s c e n t e s e n c o n f l i c t o c o n l a l e y p o r c o n s u m o d e s u s t a n c i a s p s i c o a c t i v a s
+#### CAPÍTULO TERCERO · De los menores y adolescentes en conflicto con la ley por consumo de sustancias psicoactivas
 
 ###### Artículo 45.
 
@@ -563,7 +567,7 @@ El Instituto coadyuvará en la aplicación de los programas de tratamiento y rei
 
 El Juez por medio de la autoridad competente y en conocimiento del Instituto podrá en cualquier momento aplicar un examen de detección toxicológica cuando el menor o adolescente haya decidido voluntariamente incorporarse a un tratamiento de atención integral del consumo de sustancias psicoactivas; así mismo, establecerá colaboración con las Alcaldías correspondientes, para la aplicación de las acciones de integración comunitaria.
 
-C A P Í T U L O C U A R T O D e l a i n t e g r a c i ó n c o m u n i t a r i a
+#### CAPÍTULO CUARTO · De la integración comunitaria
 
 ###### Artículo 46.
 
@@ -619,11 +623,9 @@ Los Centros de Atención de Adicciones, de acuerdo con lo establecido por el Ins
 
 El Jefe de Gobierno de la Ciudad de México podrá establecer los supuestos de exención del pago de contribuciones y el porcentaje de la misma, a los titulares de centros de trabajo en cuya planta laboral se incorporen a personas usuarias de los servicios de los Centros de Atención Integral del Consumo de Sustancias Psicoactivas que sean referidos por el Instituto.
 
-T Í T U L O C U A R T O D E L O S C E N T R O S D E A T E N C I Ó N D E A D I C C I O N E S
+### TÍTULO CUARTO · DE LOS CENTROS DE ATENCIÓN DE ADICCIONES
 
-C A P Í T U L O P R I M E R O
-
-Disposiciones generales para el tratamiento y rehabilitación del consumo de sustancias psicoactivas en los Centros de Atención de Adicciones
+#### CAPÍTULO PRIMERO · Disposiciones generales para el tratamiento y rehabilitación del consumo de sustancias psicoactivas en los Centros de Atención de Adicciones
 
 ###### Artículo 50.
 
@@ -785,7 +787,7 @@ Los Centros de Atención de Adicciones observarán lo dispuesto en la Norma Ofic
 
 El Jefe de Gobierno dispondrá los mecanismos y facilidades administrativas para fomentar la creación de Centros de Atención de Adicciones por los sectores social y privado. El Instituto brindará asesoría a quien lo solicite respecto de las características y requisitos que deberán cumplir los Centros de Atención de Adicciones para su creación y operación.
 
-C A P Í T U L O S E G U N D O D e l a d e v e r i f i c a c i ó n , s u p e r v i s i ó n y s e g u i m i e n t o d e l a s a c c i o n e s d e l o s C e n t r o s d e A t e n c i ó n d e A d i c c i o n e s
+#### CAPÍTULO SEGUNDO · De la de verificación, supervisión y seguimiento de las acciones de los Centros de Atención de Adicciones
 
 ###### Artículo 58.
 
@@ -821,9 +823,9 @@ Las acciones en materia de seguimiento y evaluación deben orientarse hacia la e
 
 El Instituto diseñará mecanismos para que los Centros de Atención de Adicciones integren un reporte trimestral de sus actividades.
 
-T Í T U L O Q U I N T O D E L I N S T I T U T O P A R A L A A T E N C I Ó N Y P R E V E N C I Ó N D E L A S A D I C C I O N E S E N L A C I U D A D D E M É X I C O
+### TÍTULO QUINTO · DEL INSTITUTO PARA LA ATENCIÓN Y PREVENCIÓN DE LAS ADICCIONES EN LA CIUDAD DE MÉXICO
 
-C A P Í T U L O P R I M E R O D i s p o s i c i o n e s g e n e r a l e s y n a t u r a l e z a
+#### CAPÍTULO PRIMERO · Disposiciones generales y naturaleza
 
 ###### Artículo 62.
 
@@ -849,7 +851,7 @@ VI. Recabar información de las dependencias, entidades y órganos político adm
 
 VII. Dar seguimiento a la ejecución del Programa General.
 
-C A P Í T U L O S E G U N D O D e s u s f u n c i o n e s y a t r i b u c i o n e s
+#### CAPÍTULO SEGUNDO · De sus funciones y atribuciones
 
 ###### Artículo 64.
 
@@ -987,7 +989,7 @@ XII. Asesorar y formular opiniones en materia de consumo de sustancias psicoacti
 
 XIII. Actuar como órgano de coordinación, consulta técnica y normativa en materia de consumo de sustancias psicoactivas ante las dependencias del Gobierno de la Ciudad de México.
 
-C A P Í T U L O T E R C E R O D e s u i n t e g r a c i ó n
+#### CAPÍTULO TERCERO · De su integración
 
 ###### Artículo 66.
 
@@ -1169,7 +1171,7 @@ Las relaciones laborales de los servidores públicos del Instituto se regirán p
 
 El Instituto emitirá los lineamientos para la incorporación de personal especializado y su permanente capacitación, así como para la adquisición y empleo de nuevas tecnologías, que permitan hacer efectivos los principios de certeza, legalidad, independencia, imparcialidad, simplificación, austeridad, transparencia y racionalidad en las funciones del Instituto.
 
-C A P Í T U L O C U A R T O D e l c o n t r o l y v i g i l a n c i a d e l I n s t i t u t o
+#### CAPÍTULO CUARTO · Del control y vigilancia del Instituto
 
 ###### Artículo 76.
 
@@ -1241,7 +1243,7 @@ XI. Rendir anualmente, al Consejo Directivo y a la Contraloría General, un info
 
 XII. Las demás que le atribuyan la presente Ley y demás ordenamientos aplicables.
 
-C A P Í T U L O Q U I N T O D e l p a t r i m o n i o d e l I n s t i t u t o y r e c u r s o s p a r a l a a t e n c i ó n i n t e g r a l d e l c o n s u m o d e s u s t a n c i a s p s i c o a c t i v a s
+#### CAPÍTULO QUINTO · Del patrimonio del Instituto y recursos para la atención integral del consumo de sustancias psicoactivas
 
 ###### Artículo 80.
 
@@ -1281,7 +1283,7 @@ El Jefe de Gobierno, emitirá los lineamientos respectivos para la operación de
 
 El Jefe de Gobierno y el Instituto fomentarán la participación de los sectores social y privado a través de la aportación de recursos al Fideicomiso, en cuyo Comité Técnico se contemplará la participación de representantes de los mismos.
 
-C A P Í T U L O S E X T O D e l a s S a n c i o n e s
+#### CAPÍTULO SEXTO · De las Sanciones
 
 ###### Artículo 87.
 
@@ -1343,7 +1345,7 @@ VII. Por presentar alguna condición física o de salud de los usuarios que no l
 
 VIII. Por no contar con un tratamiento adecuado de acuerdo a la población existente. en el centro.
 
-C A P Í T U L O S É P T I M O D e l R e t i r o d e S e l l o s d e C l a u s u r a o d e S u s p e n s i ó n T e m p o r a l d e A c t i v i d a d e s
+#### CAPÍTULO SÉPTIMO · Del Retiro de Sellos de Clausura o de Suspensión Temporal de Actividades
 
 ###### Artículo 93.
 
@@ -1355,7 +1357,7 @@ Se tendrá en todo momento la atribución de supervisar que subsista el estado d
 
 Cuando se detecte, por medio de inspección ocular o queja, que el centro clausurado no tiene sellos, se ordenará su reposición. Y en caso de quebrantamiento del estado de clausura se procederá a dar vista a la autoridad competente.
 
-C A P Í T U L O D É C I M O O C T A V O P r o c e d i m i e n t o p a r a l a R e v o c a c i ó n d e O f i c i o
+#### CAPÍTULO DÉCIMO OCTAVO · Procedimiento para la Revocación de Oficio
 
 ###### Artículo 95.
 
@@ -1369,7 +1371,7 @@ La audiencia tendrá por objeto la admisión y desahogo de las pruebas ofrecidas
 
 Concluida la audiencia, comparezcan o no los interesados, la autoridad emitirá la resolución del asunto, dentro del término de veinte días hábiles, debiéndose valorar las pruebas ofrecidas, haciendo los razonamientos jurídicos sobre el valor y alcance jurídico de las mismas.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 Artículo Primero. La presente Ley entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -1389,11 +1391,13 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veinte días del 
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veintisiete días del mes de diciembre del año dos mil diez.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ÁNGEL ÁVILA PÉREZ.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, MANUEL MONDRAGÓN Y KALB.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE FINANZAS, ARMANDO LÓPEZ CÁRDENAS.- FIRMA.- LA SECRETARIA DE CULTURA, ELENA CEPEDA DE LEÓN.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, MARIO M. DELGADO CARRILLO.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO, BENITO MIRÓN LINCE.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA ATENCIÓN INTEGRAL DEL CONSUMO DE SUSTANCIAS PSICOACTIVAS DEL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 31 DE MAYO DE 2011.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA ATENCIÓN INTEGRAL DEL CONSUMO DE SUSTANCIAS PSICOACTIVAS DEL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 31 DE MAYO DE 2011.**
 
 ARTÍCULO ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA ATENCIÓN INTEGRAL DEL CONSUMO DE LAS SUSTANCIAS PSICOACTIVAS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 23 DE AGOSTO DE Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA ATENCIÓN INTEGRAL DEL CONSUMO DE LAS SUSTANCIAS PSICOACTIVAS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 23 DE AGOSTO DE 2012.**
+
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
 Segundo. Las Delegaciones contarán con 45 días hábiles para publicar en la Gaceta Oficial del Distrito Federal los programas administrativos correspondientes para dar cumplimiento a lo dispuesto en el artículo 10° del presente Decreto, a partir de la entrada en vigor del mismo.
 
@@ -1419,7 +1423,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veinticinco días
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veintiocho días del mes de noviembre del año dos mil catorce.-EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, DR. MIGUEL ÁNGEL MANCERA ESPINOSA.-FIRMA.-EL SECRETARIO DE GOBIERNO, HÉCTOR SERRANO CORTÉS.-FIRMA.-EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.-FIRMA.-LA SECRETARIA DE DESARROLLO SOCIAL, ROSAÍCELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.-EL SECRETARIO DE DESARROLLO ECONÓMICO, SALOMÓN CHERTORIVSKI WOLDENBERG.-LA SECRETARIA DE EDUCACIÓN, MARA NADIEZHDA ROBLES VILLASEÑOR.-FIRMA.-EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, FELIPE DE JESÚS GUTIÉRREZ GUTIÉRREZ .-FIRMA.-EL SECRETARIO DE SEGURIDAD PÚBLICA, JESÚS RODRÍGUEZ ALMEIDA.-FIRMA.-ELSECRETARIO DE FINANZAS, EDGAR ABRAHAM AMADOR ZAMORA.-FIRMA.-LA SECRETARIA DE MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.-FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA ATENCIÓN INTEGRAL DEL CONSUMO DE SUSTANCIAS PSICOACTIVAS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 12 DE OCTUBRE DE 2018.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA ATENCIÓN INTEGRAL DEL CONSUMO DE SUSTANCIAS PSICOACTIVAS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 12 DE OCTUBRE DE 2018.**
 
 PRIMERO.- El presente Decreto entrará en vigor el día siguiente a su publicación en la Gaceta Oficial de la Ciudad de México.
 

@@ -4,7 +4,7 @@ slug: aguascalientes_ley_del_sistema_estatal_de_seguridad_publica_de_aguascalien
 kind: ley
 jurisdiction: Aguascalientes
 last_reform: '2026-10-21'
-articles: 183
+articles: 185
 source: https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/2510
 publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
@@ -1582,11 +1582,15 @@ La ejecución de la medida estará sujeta a la normatividad reglamentaria sobre 
 
 *ADICIONADO, P.O. 23 DE MAYO DE 2016*
 
-Artículo 58 Ñ.- Cuando el juzgador decrete la medida cautelar de resguardo en el propio domicilio del imputado, establecerá el lugar, tiempo y las condiciones particulares bajo las cuales deberá de cumplirse, por lo que la Unidad Estatal de Medidas Cautelares y Salidas Alternas, realizará la supervisión de acuerdo a lo ordenado por la autoridad judicial.
+###### Artículo 58 Ñ.
+
+Cuando el juzgador decrete la medida cautelar de resguardo en el propio domicilio del imputado, establecerá el lugar, tiempo y las condiciones particulares bajo las cuales deberá de cumplirse, por lo que la Unidad Estatal de Medidas Cautelares y Salidas Alternas, realizará la supervisión de acuerdo a lo ordenado por la autoridad judicial.
 
 *ADICIONADO, P.O. 23 DE MAYO DE 2016*
 
-Artículo 58 O.- En los casos de las medidas cautelares consistentes en la exhibición de garantía económica, embargo de bienes y la inmovilización de cuentas y demás valores que se encuentren dentro del sistema financiero, la Unidad Estatal de Medidas Cautelares y Salidas Alternas tendrá la participación que señale la autoridad jurisdiccional en la medida específica que se dicte, en atención a la naturaleza de la misma.
+###### Artículo 58 O.
+
+En los casos de las medidas cautelares consistentes en la exhibición de garantía económica, embargo de bienes y la inmovilización de cuentas y demás valores que se encuentren dentro del sistema financiero, la Unidad Estatal de Medidas Cautelares y Salidas Alternas tendrá la participación que señale la autoridad jurisdiccional en la medida específica que se dicte, en atención a la naturaleza de la misma.
 
 *ADICIONADO, P.O. 23 DE MAYO DE 2016*
 

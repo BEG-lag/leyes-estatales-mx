@@ -664,7 +664,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO SEXAGÉSIMO.- Se reforma el artículo 22, fracción IV de la Ley para Prevenir y Eliminar la Discriminación en el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -722,7 +722,7 @@ Publicado el 14 de abril de 2021 en el Periódico Oficial del Estado No. 30
 
 ARTÍCULO ÚNICO.- Se REFORMAN los artículos 3, primer y tercer párrafos; 4, fracción I; 9, primer párrafo; y segundo párrafo, fracciones I, II, XIV, XV, XXIV, XXX, XXXII y XXXIII; la denominación del Capítulo II; 11, primer párrafo y las fracciones I, IV, VI, VIII, XI y XII; 12, primer párrafo; 13, primer párrafo, fracciones XVI y XVII; 14, primer párrafo, y las fracciones V, VII, IX y X; 15, primer párrafo; 16, primer y segundo párrafos; 17; 28 y 30; se ADICIONAN a los artículos 4, las fracciones IX y X; 9, segundo párrafo, las fracciones XXXIV a XLII; 10 Bis, 10 Ter, 10 Quáter, 10 Quinquies; 13, la fracción XVIII; y 14, la fracción XI; se DEROGA del artículo 9, segundo párrafo, la fracción XVII, todos de la Ley para Prevenir y Eliminar la Discriminación en el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- Las autoridades e instancias competentes, difundirán por los medios posibles, y llevarán a cabo cursos de capacitación, y demás medidas tendientes, al conocimiento y aplicación de las materias previstas en el presente Decreto.
 
@@ -826,7 +826,7 @@ ARTÍCULO PRIMERO.- se REFORMAN los artículos 7, fracción IX, inciso c); y 62,
 
 ARTÍCULO SEGUNDO.- Se REFORMA el artículo 13, fracciones X y XI, de la Ley para Prevenir y Eliminar la Discriminación en el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -866,12 +866,12 @@ CAPÍTULO V DE LA SANCIÓN DE LAS CONDUCTAS DISCRIMINATORIAS | DEL 30 AL 32
 
 TRANSITORIOS | DEL PRIMERO AL CUARTO
 
-TRANSITORIOS DEL DECRETO 859-2012 VII P.E. | DEL PRIMERO AL SEGUNDO
+**TRANSITORIOS DEL DECRETO 859-2012 VII P.E. | DEL PRIMERO AL SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0980/2021 II P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0980/2021 II P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO LXVI/RFLEY/1057/2021 XIV P.E. | DEL PRIMERO AL DÉCIMO
+**TRANSITORIOS DEL DECRETO LXVI/RFLEY/1057/2021 XIV P.E. | DEL PRIMERO AL DÉCIMO**
 
-TRANSITORIOS DEL DECRETO LXVIII/RFLEY/0583/2026 I P.O | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO LXVIII/RFLEY/0583/2026 I P.O | DEL PRIMERO AL CUARTO**

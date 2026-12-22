@@ -111,8 +111,6 @@ Las comisiones de que se habla en los dos artículos anteriores, propondrán el 
 
 En el Poder Ejecutivo, las incompatibilidades serán analizadas y resueltas por la Secretaría de Administración, a través de su Dirección de Personal. Los servidores públicos que se vean afectados con tal resolución podrán solicitar que ésta sea reconsiderada, por la misma Secretaría.
 
-.
-
 Cuando de los informes obtenidos en el desarrollo del procedimiento se advierta que algún servidor público ha incumplido sus labores, se hará extensiva esta información al Jefe del Departamento respectivo y a la Contraloría del Estado, para los efectos correspondientes.
 
 ###### Artículo 21.

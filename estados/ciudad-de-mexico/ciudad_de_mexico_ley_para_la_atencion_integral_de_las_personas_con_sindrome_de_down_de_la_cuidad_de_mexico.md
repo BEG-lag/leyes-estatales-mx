@@ -14,6 +14,10 @@ audit_date: '2026-12-19'
 
 # Ley para la Atención Integral de las Personas con Síndrome de Down de la Cuidad de México
 
+### TÍTULO PRIMERO
+
+#### CAPÍTULO I · Disposiciones Generales
+
 ###### Artículo 1.
 
 Las disposiciones de esta Ley son de orden público, interés social y observancia general en la Ciudad de México y tendrá por objeto:
@@ -74,7 +78,7 @@ Las disposiciones previstas en la presente Ley se interpretarán y aplicarán at
 
 Las medidas de atención, capacitación, asistencia y protección, beneficiarán a todas las personas con Síndrome de Down y se buscará, en cualquier situación, que prevalezca el cuidado y protección a su condición y su inclusión social.
 
-C A P Í T U L O I I D e l a I n t e r v e n c i ó n y C o o r d i n a c i ó n
+#### CAPÍTULO II · De la Intervención y Coordinación
 
 ###### Artículo 6.
 
@@ -252,9 +256,9 @@ III. Celebrar convenios con las dependencias y entidades de la Administración P
 
 IV. Las demás que se establezcan en el presente ordenamiento y demás normas aplicables.
 
-T Í T U L O S E G U N D O
+### TÍTULO SEGUNDO
 
-C A P Í T U L O I D e l a s P o l í t i c a s y d e l P r o g r a m a d e A t e n c i ó n I n t e g r a l y E s p e c í f i c a a P e r s o n a s c o n S í n d r o m e d e D o w n e n l a C i u d a d d e M é x i c o
+#### CAPÍTULO I · De las Políticas y del Programa de Atención Integral y Específica a Personas con Síndrome de Down en la Ciudad de México
 
 ###### Artículo 17.
 
@@ -294,7 +298,7 @@ X. Los indicadores que habrán de aplicarse y las metas que deberán alcanzarse 
 
 XI. El establecimiento de la evaluación y seguimiento de las actividades que deriven del Programa, fijando indicadores para medir los resultados.
 
-C A P I T U L O I I D e l a U n i d a d p a r a l a A t e n c i ó n I n t e g r a l y E s p e c í f i c a d e l a s P e r s o n a s c o n S í n d r o m e d e D o w n e n la C i u d a d d e M é x i c o
+#### CAPITULO II · De la Unidad para la Atención Integral y Específica de las Personas con Síndrome de Down en la Ciudad de México
 
 ###### Artículo 21.
 
@@ -364,7 +368,7 @@ VII. Participar en nombre del Gobierno de la Ciudad de México, en coordinación
 
 VIII. Las demás que le confieran otras leyes.
 
-C A P Í T U L O I I I D e l a F o r m a c i ó n , A c t u a l i z a c i ó n , P r o f e s i o n a l i z a c i ó n y C a p a c i t a c i ó n d e l a s P e r s o n a s H a b i l i t a d a s p a r a l a A t e n c i ó n d e l a s P e r s o n a s c o n S í n d r o m e d e D o w n
+#### CAPÍTULO III · De la Formación, Actualización, Profesionalización y Capacitación de las Personas Habilitadas para la Atención de las Personas con Síndrome de Down
 
 ###### Artículo 29.
 
@@ -380,7 +384,7 @@ Se deberá brindar capacitación especializada a los servidores públicos que te
 
 La capacitación que se proporcione a los servidores públicos contendrá información disponible a nivel nacional e internacional en la materia que compete a esta Ley, así como la obligación que tienen de aplicarla en el ámbito de sus respectivas competencias, en su calidad de personas servidoras públicas.
 
-C A P Í T U L O I V D e l a s B a s e s p a r a l a E v a l u a c i ó n y R e v i s i ó n d e l a s P o l í t i c a s , P r o g r a m a s y A c c i o n e s
+#### CAPÍTULO IV · De las Bases para la Evaluación y Revisión de las Políticas, Programas y Acciones
 
 ###### Artículo 32.
 
@@ -388,7 +392,7 @@ Las autoridades están obligadas a construir, implementar y actualizar los indic
 
 Tales indicadores serán públicos y se difundirán por los medios disponibles.
 
-C A P Í T U L O V D e l o s M e c a n i s m o s d e A s i s t e n c i a y P r o t e c c i ó n d e l a s P e r s o n a s c o n S í n d r o m e d e D o w n
+#### CAPÍTULO V · De los Mecanismos de Asistencia y Protección de las Personas con Síndrome de Down
 
 ###### Artículo 33.
 
@@ -432,13 +436,13 @@ Las entrevistas, los exámenes y otros tipos de investigaciones que se desarroll
 
 Todos los procedimientos relacionados con la admisión de personas y las medidas adoptadas, se mantendrán estrictamente confidenciales, incluyendo los documentos que se entreguen como justificantes o comprobantes, a excepción de aquellos que cuenten con orden de la autoridad responsable.
 
-C A P Í T U L O V I D e l a s S a n c i o n e s A p l i c a b l e s a l o s S e r v i d o r e s P ú b l i c o s R e s p o n s a b l e s d e A p l i c a r l a P r e s e n t e L e y
+#### CAPÍTULO VI · De las Sanciones Aplicables a los Servidores Públicos Responsables de Aplicar la Presente Ley
 
 ###### Artículo 39.
 
 Los servidores públicos de la Ciudad de México serán responsables por todo acto u omisión que viole, infrinja, incumpla o contraríe las disposiciones de esta Ley, de conformidad con la Ley Federal de Responsabilidades de los Servidores Públicos.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO.- El presente Decreto entrará en vigor el día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 

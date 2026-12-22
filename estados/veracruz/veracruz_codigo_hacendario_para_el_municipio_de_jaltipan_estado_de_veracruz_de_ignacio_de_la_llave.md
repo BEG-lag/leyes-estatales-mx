@@ -5719,7 +5719,7 @@ Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la
 
 Residencia del Poder Ejecutivo Estatal, a los veintidós días del mes de diciembre del año dos mil veintitrés.
 
-A t e n t a m e n t e
+Atentamente
 
 Cuitláhuac García Jiménez Gobernador del Estado Rúbrica.
 
@@ -5737,7 +5737,9 @@ Tomo CCVIII Núm Ext. 518
 
 HACENDARIO PARA EL MUNICIPIO DE JALTIPAN, ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE
 
-TRANSITORIOS Primero. El presente Código entrará en vigor el día primero de enero de 2024, previa publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+**TRANSITORIOS**
+
+Primero. El presente Código entrará en vigor el día primero de enero de 2024, previa publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
 Segundo. En términos del artículo 1 del Código número 302 Hacendario Municipal para el estado de Veracruz de Ignacio de la Llave, publicado en la Gaceta Oficial del estado el 22 de noviembre de 2002, quedará sin aplicación dicho ordenamiento en el municipio de Jáltipan, Veracruz de Ignacio de la Llave, a partir de la vigencia del presente Código.
 

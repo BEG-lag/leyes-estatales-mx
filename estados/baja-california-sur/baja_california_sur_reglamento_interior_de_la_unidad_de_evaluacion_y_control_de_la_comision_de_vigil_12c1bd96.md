@@ -736,7 +736,7 @@ Dado en el Salón de Sesiones del Poder Legislativo del Estado, en La Paz, Baja 
 
 *Párrafo reformado BOGE 31-05-2019*
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 *FE DE ERRATAS AL DECRETO No. 2599*
 

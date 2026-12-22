@@ -562,8 +562,6 @@ Dado en la sede del Poder Ejecutivo, en Victoria, Capital del Estado de Tamaulip
 
 ATENTAMENTE.- “SUFRAGIO EFECTIVO. NO REELECCIÓN.”.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- EGIDIO TORRE CANTÚ.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.- MORELOS CANSECO GÓMEZ.- Rúbrica.
 
-.
-
 REGLAMENTO del Sistema ESTATAL de Becas, CRÉDITOS y Estímulos Educativos de Tamaulipas.
 
 Reglamento del Ejecutivo, del 30 de noviembre de 2011.

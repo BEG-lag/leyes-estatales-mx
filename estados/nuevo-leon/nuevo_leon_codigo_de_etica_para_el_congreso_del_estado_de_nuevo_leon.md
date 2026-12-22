@@ -18,7 +18,7 @@ audit_date: '2026-12-19'
 
 ###### Articulo 1.
 
-El presente Código establecerá́ las normas éticas, principios rectores, los valores y las reglas de integridad que deben observarse en el desempeño del empleo, cargo, o comisión de las Diputadas, Diputados y servidores públicos del Congreso del Estado, así́ como los mecanismos de capacitación, difusión y hacer valer el Código de Ética.
+El presente Código establecerá las normas éticas, principios rectores, los valores y las reglas de integridad que deben observarse en el desempeño del empleo, cargo, o comisión de las Diputadas, Diputados y servidores públicos del Congreso del Estado, así como los mecanismos de capacitación, difusión y hacer valer el Código de Ética.
 
 ###### Artículo 2.
 
@@ -28,11 +28,11 @@ Tiene por objeto que impere una conducta digna, y todos aquellos actos u omision
 
 ###### Articulo 3.
 
-Para los efectos de este Código se entenderá́ por:
+Para los efectos de este Código se entenderá por:
 
 a) Código: El Código de Ética del Congreso del Estado de Nuevo León.
 
-b) Comité́: El Comité́ de Ética.
+b) Comité: El Comité de Ética.
 
 c) Conflicto de interés: Cuando un interés laboral, personal, profesional, familiar o de negocios de la Diputada, Diputado o servidor público pueda afectar el desempeño imparcial y objetivo de sus funciones.
 
@@ -394,7 +394,7 @@ En el caso de los procedimientos en contra de Servidores Públicos, será la Con
 
 ###### Articulo 38.
 
-En todo lo no previsto en el presente Código, se aplicará supletoriamente el Reglamento para el Gobierno Interior del Congreso del Estado de Nuevo León.
+En todo lo no previsto en el presente Código, se aplicará supletoriamente el Reglamento para el Gobierno Interior del Congreso del Estado de Nuevo León.
 
 ## TRANSITORIOS
 

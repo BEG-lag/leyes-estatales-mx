@@ -618,11 +618,11 @@ La hospitalización de personas con padecimientos mentales, se debe ajustar a pr
 
 ###### Artículo 46.
 
-El ingreso de las personas usuarias a las unidades que prestan servicios de atención integral hospitalaria médico-psiquiátrica podrá ser voluntario, de emergencia o involuntario, o por orden de autoridad y se ajustará a los procedimientos siguientes:
+El ingreso de las personas usuarias a las unidades que prestan servicios de atención integral hospitalaria médico-psiquiátrica podrá ser voluntario, de emergencia o involuntario, o por orden de autoridad y se ajustará a los procedimientos siguientes:
 
 I.- El ingreso voluntario requiere de la indicación del médico tratante y de la autorización de la persona usuaria, ambas por escrito;
 
-II.- El ingreso de emergencia o involuntario se presenta en el caso de personas con trastornos mentales severos que requieran atención urgente o representen un peligro grave o inmediato para sí mismos o para los demás. Requiere la indicación de un médico psiquiatra, autorización y consentimiento informado de un familiar hasta en segundo grado o tutor, todas por escrito. En caso de extrema urgencia, la persona usuaria puede ingresar por indicación escrita del médico a cargo del servicio de admisión de la unidad hospitalaria con el visto bueno del médico responsable del servicio tratante; y
+II.- El ingreso de emergencia o involuntario se presenta en el caso de personas con trastornos mentales severos que requieran atención urgente o representen un peligro grave o inmediato para sí mismos o para los demás. Requiere la indicación de un médico psiquiatra, autorización y consentimiento informado de un familiar hasta en segundo grado o tutor, todas por escrito. En caso de extrema urgencia, la persona usuaria puede ingresar por indicación escrita del médico a cargo del servicio de admisión de la unidad hospitalaria con el visto bueno del médico responsable del servicio tratante; y
 
 III.- El ingreso por orden de autoridad, se llevará a cabo cuando lo solicite la autoridad competente.
 
@@ -792,13 +792,13 @@ ARTÍCULO SEXTO.- Las Unidades de Atención Ambulatoria Inmediata y las Unidades
 
 ARTÍCULO SÉPTIMO.- Durante la vigencia de una declaratoria de emergencia, contingencia sanitaria, epidemiológica, desastre o cualquier otra medida urgente encaminada a la conservación de la vida, salud o supervivencia humana en general las obligaciones a que refiere la presente Ley, entre otras, la relativa al artículo 59 de este cuerpo normativo, se suspenderá hasta que exista un balance presupuestal que permita retomar su vigencia y ejecución.
 
-TRANSITORIO DEL DECRETO 59
+**TRANSITORIO DEL DECRETO 59**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
 ARTÍCULO SEGUNDO.- El titular de los Servicios de Salud del Estado de Sonora, a partir de la entrada en vigor del presente Decreto, contará con un plazo no mayor a 60 días para actualizar su marco normativo, a fin de que el mismo sea acorde a lo dispuesto en el presente Decreto.
 
-TRANSITORIO DEL DECRETO 229
+**TRANSITORIO DEL DECRETO 229**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el primero de enero del año dos mil diecinueve, previa su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -814,13 +814,13 @@ ARTÍCULO SEXTO.- Los derechos de los trabajadores de la Dirección General de S
 
 ARTÍCULO SÉPTIMO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-TRANSITORIO DEL DECRETO 38
+**TRANSITORIO DEL DECRETO 38**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día 01 de enero de 2020, previa su publicación en el Boletín Oficial del Estado de Sonora.
 
 Con el objeto de dar cumplimiento a lo dispuesto en el presente Decreto, la Secretaría de Salud Pública deberá establecer los recursos suficientes dentro del proyecto de su presupuesto de egresos para el ejercicio fiscal 2020 y subsiguientes.
 
-TRANSITORIOS DEL DECRETO 168
+**TRANSITORIOS DEL DECRETO 168**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor en todo el Estado de Sonora a partir del 1 de enero de 2021, previa su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -828,7 +828,7 @@ ARTÍCULO SEGUNDO.- Se derogan todas aquellas disposiciones que se opongan al pr
 
 ARTÍCULO TERCERO.- La Secretaría de Hacienda, a más tardar el día 20 de febrero de 2021 y previa consulta con las Comisiones de Hacienda del Congreso del Estado, deberá emitir las reglas de carácter general para la distribución de los recursos que se recuden con motivo de la contribución para el fortalecimiento y sostenimiento de los cuerpos de bomberos contenida en los artículos 292 BIS-6, 292 BIS-7 y 292 Bis-8 de la Ley de Hacienda del Estado.
 
-TRANSITORIOS DEL DECRETO 47
+**TRANSITORIOS DEL DECRETO 47**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -846,7 +846,7 @@ Decreto No. 168, B. O. No. 51, sección III, de fecha 24 de diciembre de 2020, q
 
 Decreto No. 47, B. O. No. 48, sección I, de fecha 16 de junio 2025, que reforman las fracciones VI y VII y se adiciona una fracción VIII al artículo 2º.
 
-I N D I C E
+INDICE
 
 LEY DE SALUD MENTAL DEL ESTADO DE SONORA 4
 

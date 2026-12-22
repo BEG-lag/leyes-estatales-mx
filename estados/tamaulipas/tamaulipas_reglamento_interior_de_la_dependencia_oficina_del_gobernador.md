@@ -2687,9 +2687,9 @@ XIV. Diseñar protocolos y procesos de atención, implementaciones y retroalimen
 
 XVI. Coordinar la elaboración de los reportes de evaluación de las áreas correspondientes a la Agencia de Innovación e Inteligencia Digital de Tamaulipas;
 
-XVII. Informar permanentemente al área superior inmediata de las actividades programadas, en proceso y concluidas, y así́ unificar criterios para el cumplimiento de los objetivos;
+XVII. Informar permanentemente al área superior inmediata de las actividades programadas, en proceso y concluidas, y así unificar criterios para el cumplimiento de los objetivos;
 
-XVIII. Las demás que en el ámbito de su competencia le confiera la normatividad aplicable, así́ como las que le asigne su superior.
+XVIII. Las demás que en el ámbito de su competencia le confiera la normatividad aplicable, así como las que le asigne su superior.
 
 #### CAPÍTULO ÚNICO
 

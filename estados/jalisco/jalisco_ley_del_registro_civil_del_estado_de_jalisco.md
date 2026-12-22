@@ -467,8 +467,6 @@ Las solicitudes de registros extemporáneos se tramitarán y resolverán de conf
 
 Tratándose de la Constancia de inexistencia para el registro extemporáneo de nacimiento, deberá observarse lo estipulado en las leyes de Hacienda respectivas.
 
-.
-
 ###### Artículo 58.
 
 Las actas de registro extemporáneo de nacimiento deberán contener los datos previstos por la ley y hacer referencia a la autorización respectiva.
@@ -1179,7 +1177,7 @@ El Secretario General de Gobierno
 
 Lic. José Luis Leal Sanabria
 
-ARTICULOS TRANSITORIOS DEL DECRETO 17895
+**ARTICULOS TRANSITORIOS DEL DECRETO 17895**
 
 Primero. Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial El Estado de Jalisco.
 
@@ -1187,29 +1185,29 @@ Segundo. La Dirección General del Registro Civil promoverá la suscripción de 
 
 Tercero. Los extractos certificados de las actas de divorcio administrativo contendrán, además de los señalados en el inciso e) de la fracción VII del artículo 121, la expresión de que se hubiere tratado, de divorcio administrativo.
 
-ARTICULOS TRANSITORIOS DEL DECRETO 19872
+**ARTICULOS TRANSITORIOS DEL DECRETO 19872**
 
 PRIMERO. Este Decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. El Ejecutivo del Estado en un término no mayor a 60 días deberá tomar las medidas administrativas pertinentes, para la correcta ejecución de lo contenido en el segundo párrafo del artículo 6.
 
-ARTICULOS TRANSITORIOS DEL DECRETO 20518
+**ARTICULOS TRANSITORIOS DEL DECRETO 20518**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. Publíquese el presente decreto en uno de los diarios de mayor circulación en el Estado, de conformidad a lo previsto en el artículo 15 de la Ley para la Divulgación de la Legislación del Estado de Jalisco.
 
-ARTICULO TRANSITORIO DEL DECRETO 20689
+**ARTICULO TRANSITORIO DEL DECRETO 20689**
 
 UNICO. El presente decreto entrará en vigor a los 90 días siguientes de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-ARTICULO TRANSITORIO DEL DECRETO 21818
+**ARTICULO TRANSITORIO DEL DECRETO 21818**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO.- En lo referente a las modificaciones respectivas al artículo 537 de este código, se ajustará a las disposiciones contenidas en el decreto 21752.
 
-ARTICULOS TRANSITORIOS DEL DECRETO 21921
+**ARTICULOS TRANSITORIOS DEL DECRETO 21921**
 
 PRIMERO.- El presente decreto entrará en vigor a los cuarenta y cinco días siguientes a su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -1217,7 +1215,7 @@ SEGUNDO.- Llévense a cabo las transferencias presupuestales que sean necesarias
 
 TERCERO.- La Dirección General del Registro Civil del Estado deberá desarrollar los programas computacionales y demás herramientas técnico-administrativas que sean indispensables para la ejecución del presente, respetando en todo momento la autonomía de los municipios.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 22694
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 22694**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
@@ -1225,11 +1223,11 @@ SEGUNDO. Se derogan las disposiciones que se opongan al presente.
 
 TERCERO. Los delegados institucionales privados que estén debidamente acreditados, seguirán en funciones y se regularán observando las normas contenidas en la Ley vigente al momento de su acreditación.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 24966/LX/14
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24966/LX/14**
 
 ÚNICO. El presente decreto entrará en vigor el 1.° de enero de 2015, previa publicación en el periódico oficial El Estado de Jalisco.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25455/LX/15
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25455/LX/15**
 
 PRIMERO. El presente decreto entrará en vigor el 1° de enero de 2016, previa su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -1265,7 +1263,7 @@ DÉCIMO CUARTO. La Procuraduría de Protección de Niñas, Niños y Adolescentes
 
 DÉCIMO QUINTO. Se instruye a la Secretaría General de este Congreso, una vez publicado este decreto, comunicar de inmediato a los Ayuntamientos, por conducto de los presidentes municipales correspondientes, para que expidan la regulación y adopten las medidas previstas por esta Ley.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 26926/LXI/18
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 26926/LXI/18**
 
 PRIMERO. El presente decreto iniciará su vigencia al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -1277,7 +1275,7 @@ CUARTO. Los Notarios adscritos a alguno de los municipios de los señalados en l
 
 QUINTO. Las presentes disposiciones surtirán todos sus efectos en tanto no se opongan expresamente a las disposiciones en materia procesal civil y familiar.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27193/LXI/2018
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27193/LXI/2018**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -1291,13 +1289,13 @@ QUINTO. En un plazo de doce meses el Sistema Único de Información en Salud del
 
 SEXTO. El Consejo Estatal y sus consejeros seguirán en funciones y con las atribuciones contenidas en los artículos 7, 9 y 12 de la Ley de Prevención y Combate de la Obesidad, Sobrepeso y Trastornos de la Conducta Alimenticia del Estado de Jalisco. El Ejecutivo del Estado deberá con noventa días, expedir la normativa que corresponda la permanencia y funcionamiento.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27332/2019
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27332/2019**
 
 Primero. El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 Segundo. Se concede al Poder Ejecutivo un plazo de noventa días, a partir de la entrada en vigor del presente decreto, para que se realicen las adecuaciones necesarias al Reglamento de la Ley del Registro Civil del Estado de Jalisco.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27589/LXI/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27589/LXI/19**
 
 Primero.- El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -1317,7 +1315,7 @@ Octavo.- La integración de las auditorías archivísticas en el programa anual 
 
 Noveno.- Para aquellos sujetos obligados que a la entrada en vigor del presente decreto no cuenten con un portal electrónico al que se refiere el artículo 65 de la Ley de Archivos del Estado de Jalisco y sus Municipios que se expide a través de este decreto, la publicación de los expedientes de disposición documental y transferencia secundaria se realizará a través del portal del Archivo General del Estado en los términos de las disposiciones legales aplicables.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27525/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27525/LXII/19**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

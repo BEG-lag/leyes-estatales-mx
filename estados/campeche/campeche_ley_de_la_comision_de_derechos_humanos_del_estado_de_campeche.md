@@ -4,7 +4,7 @@ slug: campeche_ley_de_la_comision_de_derechos_humanos_del_estado_de_campeche
 kind: ley
 jurisdiction: Campeche
 last_reform: '2024-05-16'
-articles: 74
+articles: 75
 source: https://legislacion.congresocam.gob.mx/~documents/anticorrupcion/ley-de-la-comision-de-derechos-humanos-del-estado-de-campeche-1/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
@@ -434,7 +434,9 @@ El Órgano Interno de Control durará cinco años en el cargo, pudiendo ser rati
 
 *Nota: Se reformó mediante decreto No. 180 de la LXII Legislatura, publicado en el P.O. No. 0478 Segunda Sección de fecha 13 de julio de 2017.*
 
-ARTÍCULO 23 quarter.- Para ser titular del Órgano Interno de Control de la Comisión de Derechos Humanos del Estado de Campeche deberá reunir los siguientes requisitos:
+###### ARTÍCULO 23 quarter.
+
+Para ser titular del Órgano Interno de Control de la Comisión de Derechos Humanos del Estado de Campeche deberá reunir los siguientes requisitos:
 
 I. Ser ciudadano mexicano, en pleno ejercicio de sus derechos civiles y políticos;
 
@@ -870,7 +872,7 @@ EXPEDIDA MEDIANTE DECRETO NUM. 66, DE LA LIV LEGISLATURA, PUBLICADO EN EL PERIÓ
 
 DECRETO 279, QUE REFORMÓ LOS ARTÍCULOS 2, EL PÁRRAFO SEGUNDO DEL ARTÍCULO 5, LA FRACCIÓN III DEL ARTÍCULO 8, LOS ARTÍCULOS 9, 10, LAS FRACCIONES I, V Y IX DEL ARTÍCULO 14, EL ARTÍCULOS 16, EL PRIMER PÁRRAFO DEL ARTÍCULO 17, LAS FRACCIONES IV Y VI DEL ARTÍCULO 18, LOS ARTÍCULOS 50 Y 63, EXPEDIDO POR LA LVI LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 2121 DE FECHA 28 DE ABRIL DE 2000.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -884,7 +886,7 @@ Salón de Sesiones del Palacio Legislativo, Campeche, Camp., a 27 de abril del 2
 
 DECRETO 53, QUE REFORMÓ LOS ARTÍCULOS 9,10 Y 16, EXPEDIDO POR LA LVII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 2380, DE FECHA 24 DE MAYO DE 2001.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor el mismo día de su publicación en el Periódico Oficial del Estado.
 
@@ -916,7 +918,7 @@ DECRETO NÚM. 248, QUE REFORMÓ EL ARTÍCULO 1º; EL ARTÍCULO 2º; EL ARTÍCULO
 
 Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los once días del mes de agosto del año dos mil doce.- C. Jorge Luis González Curi, Diputado Presidente.- C. Carlos Alberto Arjona Gutiérrez, Diputado Secretario.- C. Enrique Ku Herrera, Diputado Secretario.- Rúbricas.- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - DECRETO 180, QUE REFORMÓ LA DENOMINACIÓN DEL CAPÍTULO VI “DEL NOMBRAMIENTO Y FACULTADES DEL ÓRGANO INTERNO DE CONTROL“ PARA QUEDAR COMO CAPÍTULO VI “DEL NOMBRAMIENTO Y ATRIBUCIONES DEL ÓRGANO INTERNO DE CONTROL” DEL TÍTULO II Y LOS ARTÍCULOS 23 BIS, 23 TER Y SE ADICIONAN LOS ARTÍCULOS 23 QUARTER Y 23 QUINQUIES, EXPEDIDO POR LA LXII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 0478 SEGUNDA SECCIÓN DE FECHA 13 DE JULIO DE 2017.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor el día 19 de julio de 2017, previa publicación en el Periódico Oficial del Estado.
 

@@ -44,7 +44,7 @@ Para efectos de esta Ley se entiende por:
 
 *FRACCION REFORMADA EN EL P.O. DEL EDO. DEL 11 DE ABRIL DE 2025*
 
-I. Comisión Instructora: la integrada por las comisiones de, Gobernación; y Primera de Justicia, que tiene por objeto admitir y, en su caso, resolver la procedencia del juicio político; determinando si hay elementos que hagan presumir la existencia de los hechos; la presunta responsabilidad del denunciado; y solicitar la conformación de la Comisión Jurisdiccional;
+I. Comisión Instructora: la integrada por las comisiones de, Gobernación; y Primera de Justicia, que tiene por objeto admitir y, en su caso, resolver la procedencia del juicio político; determinando si hay elementos que hagan presumir la existencia de los hechos; la presunta responsabilidad del denunciado; y solicitar la conformación de la Comisión Jurisdiccional;
 
 II. Comisión Jurisdiccional: la que se conforma por el Congreso del Estado de conformidad con su Ley Orgánica, y Reglamento, para sustanciar el procedimiento respectivo, y dictaminar sobre la responsabilidad en el juicio político, proponiendo al Pleno en su resolución, las sanciones que establece esta Ley;
 
@@ -232,7 +232,7 @@ Recibida la denuncia por la oficialía mayor del Congreso, la turnará a más ta
 
 ###### ARTÍCULO 20.
 
-Una vez ratificado el escrito, la Secretaría del Congreso lo turnará con la documentación correspondiente a las comisiones de, Gobernación; y Primera de Justicia, quienes actuarán unidas como Comisión Instructora.
+Una vez ratificado el escrito, la Secretaría del Congreso lo turnará con la documentación correspondiente a las comisiones de, Gobernación; y Primera de Justicia, quienes actuarán unidas como Comisión Instructora.
 
 Recibida la denuncia por las citadas comisiones revisarán de oficio si se actualiza alguna de las causas de improcedencia que señala el artículo 18 de esta Ley.
 
@@ -316,7 +316,7 @@ No podrán votar en ningún caso los diputados que hubiesen presentado la imputa
 
 ###### ARTÍCULO 32.
 
-Para todo lo no previsto en esta Ley respecto a discusiones y votaciones, se observarán, en lo conducente, las reglas que establecen, la Constitución Política del Estado; la Ley Orgánica del Poder Legislativo del Estado; y el Reglamento del Congreso del Estado de San Luis Potosí, para discusión y votación de las leyes.
+Para todo lo no previsto en esta Ley respecto a discusiones y votaciones, se observarán, en lo conducente, las reglas que establecen, la Constitución Política del Estado; la Ley Orgánica del Poder Legislativo del Estado; y el Reglamento del Congreso del Estado de San Luis Potosí, para discusión y votación de las leyes.
 
 En todo caso, las votaciones deberán ser nominales para formular, aprobar o reprobar las conclusiones o dictámenes de la Comisión Jurisdiccional, y para resolver incidental o definitivamente en el procedimiento.
 
@@ -344,7 +344,7 @@ En la apreciación y valoración de las pruebas, se observarán las disposicione
 
 ###### ARTÍCULO 37.
 
-El Congreso substanciará el procedimiento de juicio político consignado en la presente Ley por conducto de la Comisión Jurisdiccional creada al efecto, la cual estará integrada en términos de la Ley Orgánica del Poder Legislativo, y el Reglamento del Congreso del Estado de San Luis Potosí.
+El Congreso substanciará el procedimiento de juicio político consignado en la presente Ley por conducto de la Comisión Jurisdiccional creada al efecto, la cual estará integrada en términos de la Ley Orgánica del Poder Legislativo, y el Reglamento del Congreso del Estado de San Luis Potosí.
 
 ###### ARTÍCULO 38.
 
@@ -518,7 +518,7 @@ SEGUNDO. Se derogan todas las disposiciones legales y reglamentarias que se opon
 
 P.O. DEL EDO. DEL 11 DE ABRIL DE 2025
 
-PRIMERO. Este Decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial del Estado "Plan de San Luis".
+PRIMERO. Este Decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial del Estado "Plan de San Luis".
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 

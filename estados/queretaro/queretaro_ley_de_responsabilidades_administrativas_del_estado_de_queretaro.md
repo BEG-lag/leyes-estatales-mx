@@ -434,7 +434,7 @@ La ejecución de las sanciones impuestas por la Secretaría, los órganos intern
 
 ###### Artículo 53.
 
-Las sanciones económicas impuestas por el Tribunal constituirán créditos fiscales a favor de la Hacienda Pública del Estado, de los municipios, o del patrimonio de los entes públicos, según corresponda y se harán efectivos mediante el procedimiento administrativo de ejecución, por la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro o la dependencia encargada de las finanzas públicas del municipio, según corresponda, a la que será́ notificada la resolución emitida por el Tribunal respectivo. (Ref. P.O. No. 87, 30-IX-2021)
+Las sanciones económicas impuestas por el Tribunal constituirán créditos fiscales a favor de la Hacienda Pública del Estado, de los municipios, o del patrimonio de los entes públicos, según corresponda y se harán efectivos mediante el procedimiento administrativo de ejecución, por la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro o la dependencia encargada de las finanzas públicas del municipio, según corresponda, a la que será notificada la resolución emitida por el Tribunal respectivo. (Ref. P.O. No. 87, 30-IX-2021)
 
 ###### Artículo 54.
 
@@ -484,7 +484,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS SEIS DÍAS DEL MES DE ABRIL DEL AÑO DOS MIL DIECISIETE.
 
-A T E N T A M E N T E QUINCUAGÉSIMA OCTAVA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE QUINCUAGÉSIMA OCTAVA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. MA. DEL CARMEN ZÚÑIGA HERNÁNDEZ PRESIDENTA Rúbrica
 

@@ -308,7 +308,7 @@ El C. Secretario General de Gobierno
 
 Lic. Raúl Octavio Espinoza Martínez
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27949/LXII/20
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27949/LXII/20**
 
 Único. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

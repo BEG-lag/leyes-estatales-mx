@@ -264,9 +264,9 @@ En la segunda semana de cada mes, los municipios recibirán el 25% por concepto 
 
 Para efectos del presente artículo no se considerarán dentro de los ingresos por control vehicular, aquellos recaudados por concepto de registro y baja al padrón vehicular, por consulta a otras entidades federativas sobre trámites y pagos efectuados, por cambio de propietario de motor, carrocería y corrección de datos.
 
-La Secretaria de Finanzas y Administración publicará en el Boletín Oficial del Estado el calendario de entrega, porcentaje, formulas y variables utilizadas, así́ como los montos estimados que recibirá́ cada Municipio de los Ingresos por Participaciones Estatales por Derechos para cada ejercicio fiscal a más tardar el 31 de enero del ejercicio de que se trate.
+La Secretaria de Finanzas y Administración publicará en el Boletín Oficial del Estado el calendario de entrega, porcentaje, formulas y variables utilizadas, así como los montos estimados que recibirá cada Municipio de los Ingresos por Participaciones Estatales por Derechos para cada ejercicio fiscal a más tardar el 31 de enero del ejercicio de que se trate.
 
-A más tardar dentro de los 60 días posteriores al cierre del ejercicio que realice la Secretaría de Finanzas y Administración para efectos contables, se determinarán los ingresos reales de los Ingresos por Participaciones Estatales por Derechos y se formulará de inmediato las liquidaciones que procedan.
+A más tardar dentro de los 60 días posteriores al cierre del ejercicio que realice la Secretaría de Finanzas y Administración para efectos contables, se determinarán los ingresos reales de los Ingresos por Participaciones Estatales por Derechos y se formulará de inmediato las liquidaciones que procedan.
 
 #### CAPITULO TERCERO · DEL CÁLCULO Y LIQUIDACION DE LAS PARTICIPACIONES
 
@@ -492,8 +492,6 @@ DEBE DECIR:
 
 IX.-…
 
-. . .
-
 a)…
 
 b)…
@@ -521,8 +519,6 @@ DEBE DECIR:
 I a VII.-…
 
 VIII.-Tener bajo su mando los cuerpos de Seguridad Pública, Policía Preventiva y Tránsito Municipales, en los términos que establezca el Reglamento respectivo y la Ley en la materia.
-
-. . .
 
 IX a XI.-…
 

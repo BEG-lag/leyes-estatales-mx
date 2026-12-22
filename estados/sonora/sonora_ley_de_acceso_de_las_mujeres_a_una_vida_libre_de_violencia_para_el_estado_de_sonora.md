@@ -908,25 +908,25 @@ ARTÍCULO SEXTO.- El Banco Estatal de Datos a que refiere la fracción II del ar
 
 ARTÍCULO SEPTIMO.- El Ejecutivo del Estado y los Municipios, en el ámbito de sus respectivas competencias, implementarán las reformas necesarias en su normatividad administrativa, dentro de un término de 6 meses, contado a partir de la entrada en vigor de la presente ley.
 
-TRANSITORIO DEL DECRETO 8
+**TRANSITORIO DEL DECRETO 8**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIO DEL DECRETO 54
+**TRANSITORIO DEL DECRETO 54**
 
-ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
 ARTÍCULO SEGUNDO.- A partir del día siguiente de la entrada en vigor del presente Decreto, la Procuraduría General de Justicia del Estado contará con un plazo de 60 días hábiles para la elaboración y publicación en el Boletín Oficial del Gobierno del Estado, del protocolo de actuación para la investigación en el delito de feminicidio con perspectiva de género para el Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 157
+**TRANSITORIO DEL DECRETO 157**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIO DEL DECRETO 19
+**TRANSITORIO DEL DECRETO 19**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al siguiente día de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 65
+**TRANSITORIOS DEL DECRETO 65**
 
 ARTÍCULO PRIMERO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -934,11 +934,11 @@ ARTÍCULO SEGUNDO.- El protocolo de actuación para atender los casos de Violenc
 
 ARTÍCULO TERCERO.- Los módulos de recepción de denuncias por casos de Violencia Obstétrica, a que se hace referencia en el artículo 18 BIS 7 del presente Decreto, deberá estar funcionando a más tardar dentro del plazo de 60 días naturales siguientes a la entrada en vigor del presente Decreto.
 
-TRANSITORIO DEL DECRETO 82
+**TRANSITORIO DEL DECRETO 82**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIOS DEL DECRETO 120
+**TRANSITORIOS DEL DECRETO 120**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Sonora.
 
@@ -948,23 +948,23 @@ Por lo que hace a las autoridades que no se renuevan mediante procesos electoral
 
 ARTÍCULO TERCERO.- La observancia del principio de alternancia en la elección de diputados locales a que se refiere este Decreto, será aplicable a quienes sean electos en el proceso electoral inmediato porterior al proceso electoral 2020-2021.
 
-TRANSITORIO DEL DECRETO 141
+**TRANSITORIO DEL DECRETO 141**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 96
+**TRANSITORIO DEL DECRETO 96**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 122
+**TRANSITORIO DEL DECRETO 122**
 
 ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 93
+**TRANSITORIO DEL DECRETO 93**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 120
+**TRANSITORIO DEL DECRETO 120**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -1000,7 +1000,7 @@ Decreto 93; B. O. 4, sección II, de fecha 13 de julio de 2023, que adiciona el 
 
 Decreto 120; B. O. 47, sección I, de fecha 11 de junio de 2026, Se reforma la fracción XIV del artículo 22 y se adiciona un Capítulo VIII al Título II y un artículo 18 BIS 8.
 
-I N D I C E
+INDICE
 
 L E Y 14
 
@@ -1106,4 +1106,4 @@ CAPÍTULO II 34
 
 DE LOS REFUGIOS PARA LAS VÍCTIMAS 34
 
-T R A N S I T O R I O S 36
+TRANSITORIOS 36

@@ -1581,7 +1581,7 @@ A P É N D I C E
 
 LEY 175; B. O. Número 11, Sección II; de fecha 06 de febrero de 2024.
 
-Í N D I C E
+ÍNDICE
 
 LEY 6
 

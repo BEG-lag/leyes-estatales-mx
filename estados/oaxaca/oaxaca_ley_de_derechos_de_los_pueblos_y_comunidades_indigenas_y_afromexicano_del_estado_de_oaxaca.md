@@ -22,7 +22,7 @@ La presente Ley es reglamentaria del artículo 16 de la Constitución Política 
 
 Las disposiciones de la presente Ley regirán supletoriamente en materia de derechos y obligaciones de los pueblos y comunidades indígenas y afromexicanoas; así como en las atribuciones correspondientes de los poderes del Estado en sus distintos niveles de gobierno, para todos los casos no previstos en otras leyes locales.
 
-*Artículo reformado mediante decreto número 2908, aprobado el 22 de octubre del 2021 y publicado en el*
+*Artículo reformado mediante decreto número 2908, aprobado el 22 de octubre del 2021 y publicado en el Periódico Oficial número 50 Octava Sección de fecha 11 de diciembre del 2021*
 
 ###### Artículo 2°.
 
@@ -217,6 +217,8 @@ El Estado, a través de sus instituciones competentes, vigilará y en su caso ej
 ###### Artículo 22.
 
 Los pueblos y comunidades indígenas y afromexicanas tienen el derecho al respeto pleno de la propiedad, control y protección de su patrimonio cultural e intelectual. El Estado, por medio de sus instituciones competentes y en consenso con los pueblos y comunidades indígenas y afromexicanas, dictará las medidas idóneas para la eficaz protección de sus ciencias, tecnologías y manifestaciones culturales, comprendidos los recursos humanos y biológicos, así como el conocimiento de las propiedades de la fauna y la flora, minerales, tradiciones orales, literaturas, diseños, artes visuales y dramáticas.
+
+*Artículo reformado mediante decreto número 2908, aprobado el 22 de octubre del 2021 y publicado en el Periódico Oficial número 50 Octava Sección de fecha 11 de diciembre del 2021*
 
 ###### Artículo 23.
 
@@ -444,7 +446,7 @@ El Estado garantizará los derechos individuales de las niñas, niños y adolesc
 
 Los pueblos y comunidades indígenas y afromexicano tendrán acceso a los recursos naturales de sus tierras y territorios en los términos del artículo 27 de la Constitución Política de los Estados Unidos Mexicanos y la normatividad vigente.
 
-*Artículo reformado mediante decreto número 2908, aprobado el 22 de octubre del 2021 y publicado en el*
+*Artículo reformado mediante decreto número 2908, aprobado el 22 de octubre del 2021 y publicado en el Periódico Oficial número 50 Octava Sección de fecha 11 de diciembre del 2021*
 
 ###### Artículo 52.
 

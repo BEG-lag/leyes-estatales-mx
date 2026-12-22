@@ -4,7 +4,7 @@ slug: coahuila_ley_de_poblacion_y_desarrollo_municipal_para_el_estado_de_coahuil
 kind: ley
 jurisdiction: Coahuila
 last_reform: '2020-10-27'
-articles: 39
+articles: 40
 source: https://congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa151.docx
 publisher: H. Congreso del Estado de Coahuila de Zaragoza
 captured: '2026-12-19'
@@ -523,7 +523,9 @@ Los coahuilenses radicados fuera del Estado podrán solicitar su inscripción y 
 
 La credencial de identificación estatal será valida y deberá aceptarse como identificación oficial por las dependencias y entidades de la Administración Pública del Estado, así como sus municipios.
 
-ARTÌCULO 37. Las dependencias y entidades de la Administración Pública del Estado promoverán el uso de la identificación estatal mediante el establecimiento de programas que permitan la simplificación de trámites y servicios públicos.
+###### ARTÍCULO 37.
+
+Las dependencias y entidades de la Administración Pública del Estado promoverán el uso de la identificación estatal mediante el establecimiento de programas que permitan la simplificación de trámites y servicios públicos.
 
 #### CAPÍTULO OCTAVO · DEL PERSONAL DE LA COORDINACIÓN DE POBLACIÓN Y DESARROLLO MUNICIPAL
 

@@ -14,6 +14,8 @@ audit_date: '2026-12-19'
 
 # Ley de Declaración Especial de Ausencia para Personas Desaparecidas en la Ciudad de México
 
+#### CAPÍTULO PRIMERO · Disposiciones Generales
+
 ###### Artículo 1.
 
 La presente Ley es de orden público e interés social en la Ciudad de México y tiene por objeto:
@@ -96,7 +98,7 @@ Todas las autoridades locales, en el ámbito de sus competencias, tienen la obli
 
 La validez y los efectos de la Declaración Especial de Ausencia serán exigibles ante cualquier autoridad local; así como ante los particulares cuando realicen actos equivalentes a los de autoridad que afecten los derechos de las Personas Desaparecidas o sus Familiares, en términos de esta Ley.
 
-C A P Í T U L O S E G U N D O D e l a S o l i c i t u d
+#### CAPÍTULO SEGUNDO · De la Solicitud
 
 ###### Artículo 7.
 
@@ -200,7 +202,7 @@ Al iniciar un procedimiento de Declaración Especial de Ausencia de una persona 
 
 Asimismo, una vez concluido el procedimiento, la Jueza o el Juez de lo Familiar deberá hacer llegar una copia certificada de la resolución de Declaración Especial de Ausencia a la Embajada, Consulado o Agregaduría del país de origen de la Persona Desaparecida.
 
-C A P Í T U L O T E R C E R O D e l P r o c e d i m i e n t o
+#### CAPÍTULO TERCERO · Del Procedimiento
 
 ###### Artículo 16.
 
@@ -248,7 +250,7 @@ La resolución que dicte la Jueza o el Juez de lo Familiar sobre la Declaración
 
 La Jueza o el Juez de lo Familiar ordenará a la secretaría del juzgado que corresponda la emisión de la certificación, a fin de que se haga la inscripción en el Registro Civil correspondiente, en un plazo no mayor de tres días hábiles y se ordenará que la Declaratoria Especial de Ausencia se publique en la Gaceta Oficial de la Ciudad de México, en las páginas electrónicas del Poder Judicial, de la Comisión de Búsqueda, de la Comisión de Víctimas y de la Comisión de los Derechos Humanos, la cual será realizada de manera gratuita.
 
-C A P Í T U L O C U A R T O D e l o s E f e c t o s
+#### CAPÍTULO CUARTO · De los Efectos
 
 ###### Artículo 23.
 

@@ -28,9 +28,9 @@ III. Establecer el procedimiento estatal para la emisión de la Declaración Esp
 
 ###### Artículo 2.
 
-La presente Ley se interpretará favoreciendo en todo tiempo la protección más amplia de los derechos de la Persona Desaparecida y sus familiares, de conformidad con los tratados en materia de derechos humanos en los que el Estado Mexicano sea parte, la Constitución Política de los Estados Unidos Mexicanos y la particular del Estado de Oaxaca; la Ley General de Víctimas, la Ley de Víctimas del Estado de Oaxaca, así como la legislación estatal en materia de desaparición de personas.
+La presente Ley se interpretará favoreciendo en todo tiempo la protección más amplia de los derechos de la Persona Desaparecida y sus familiares, de conformidad con los tratados en materia de derechos humanos en los que el Estado Mexicano sea parte, la Constitución Política de los Estados Unidos Mexicanos y la particular del Estado de Oaxaca; la Ley General de Víctimas, la Ley de Víctimas del Estado de Oaxaca, así como la legislación estatal en materia de desaparición de personas.
 
-A falta de disposición expresa en esta Ley, se aplicará supletoriamente la legislación civil del Estado de Oaxaca.
+A falta de disposición expresa en esta Ley, se aplicará supletoriamente la legislación civil del Estado de Oaxaca.
 
 ###### Artículo 3.
 
@@ -44,7 +44,7 @@ III. Comisión de Búsqueda: A la Comisión Estatal de Búsqueda de Personas Des
 
 IV. Declaración Especial de Ausencia: A la Declaración Especial de Ausencia por Desaparición de Personas del Estado de Oaxaca;
 
-V. Familiares: A las personas que, en términos de la legislación aplicable, tengan parentesco con la Persona Desaparecida por consanguinidad o afinidad, en línea recta ascendente y descendente sin limitación de grado; en línea colateral hasta el cuarto grado; él o la cónyuge, la concubina o concubinario o, en su caso, quienes estén sujetos al régimen de sociedad de convivencia u otras figuras jurídicas reconocidas por la ley; y el adoptante o adoptado con parentesco civil con la Persona Desaparecida. Asimismo, las personas que dependan económicamente de la Persona Desaparecida, que así́ lo acrediten ante la autoridad competente;
+V. Familiares: A las personas que, en términos de la legislación aplicable, tengan parentesco con la Persona Desaparecida por consanguinidad o afinidad, en línea recta ascendente y descendente sin limitación de grado; en línea colateral hasta el cuarto grado; él o la cónyuge, la concubina o concubinario o, en su caso, quienes estén sujetos al régimen de sociedad de convivencia u otras figuras jurídicas reconocidas por la ley; y el adoptante o adoptado con parentesco civil con la Persona Desaparecida. Asimismo, las personas que dependan económicamente de la Persona Desaparecida, que así lo acrediten ante la autoridad competente;
 
 VI. Fiscalía General: La Fiscalía General del Estado de Oaxaca;
 
@@ -66,7 +66,7 @@ II. Celeridad. El procedimiento de la Declaración Especial de Ausencia deberá 
 
 III. Debida Diligencia: Todas las autoridades en el ámbito de sus competencias, deberán utilizar los medios necesarios para realizar con prontitud aquellas actuaciones esenciales y oportunas dentro de un plazo razonable para lograr el objeto de esta Ley;
 
-IV. Derecho a la búsqueda y localización. El derecho de toda persona desaparecida y de sus familiares a que todas las autoridades, en el ámbito de sus respectivas competencias, ejecuten sin dilación alguna, todas las acciones necesarias para determinar la suerte o paradero de la persona reportada como desaparecida, bajo la presunción de que está viva, salvo que exista evidencia en contrario; en ese caso, el derecho a la búsqueda incluye la obligación por parte del Estado de desarrollar e implementar todos los mecanismos e instrumentos requeridos para encontrar, identificar y preservar los restos de las víctimas en condiciones de dignidad en tanto son entregados a sus familiares.
+IV. Derecho a la búsqueda y localización. El derecho de toda persona desaparecida y de sus familiares a que todas las autoridades, en el ámbito de sus respectivas competencias, ejecuten sin dilación alguna, todas las acciones necesarias para determinar la suerte o paradero de la persona reportada como desaparecida, bajo la presunción de que está viva, salvo que exista evidencia en contrario; en ese caso, el derecho a la búsqueda incluye la obligación por parte del Estado de desarrollar e implementar todos los mecanismos e instrumentos requeridos para encontrar, identificar y preservar los restos de las víctimas en condiciones de dignidad en tanto son entregados a sus familiares.
 
 V. Enfoque Diferencial y Especializado. Las autoridades que apliquen esta Ley, están obligadas, en el respectivo ámbito de sus competencias, a brindar una atención especializada y diferenciada, otorgar garantías especiales y medidas de protección a los grupos de población con características particulares o con mayor situación de vulnerabilidad en razón de su edad, género, identidad de género, orientación sexual, etnia, discapacidad; en consecuencia, se reconoce que ciertos daños requieren de una atención especializada que responda a las particularidades y grado de vulnerabilidad de las víctimas.
 
@@ -78,7 +78,7 @@ VII. Gratuidad. Todas las acciones, procedimientos y cualquier otro trámite rel
 
 VIII. Igualdad y no discriminación. En la aplicación de esta Ley las autoridades involucradas se conducirán sin distinción, exclusión o restricción motivada por origen étnico o nacional, sexo, discapacidad, condición social, económica o de salud, embarazo, lengua, religión, opinión, orientación sexual, identidad de género, estado civil o cualquier otra que tenga por efecto impedir, anular o menoscabar el reconocimiento o el ejercicio de los derechos humanos y la igualdad real de oportunidades;
 
-IX. Inmediatez. A partir de la solicitud de la Declaración Especial de Ausencia, el Juzgado de Primera Instancia que conocerá́ del procedimiento deberá estar en contacto directo con quien haga la solicitud, familiares y personas legitimadas por esta Ley;
+IX. Inmediatez. A partir de la solicitud de la Declaración Especial de Ausencia, el Juzgado de Primera Instancia que conocerá del procedimiento deberá estar en contacto directo con quien haga la solicitud, familiares y personas legitimadas por esta Ley;
 
 X. Interés superior de la niñez: La Declaración Especial de Ausencia deberá proteger y atender, de manera primordial, los derechos de niñas, niños y adolescentes, y velar que la protección que se les brinde sea armónica e integral, considerando su desarrollo evolutivo y cognitivo, de conformidad con marco jurídico aplicable;
 
@@ -86,7 +86,7 @@ XI. Máxima Protección: Las autoridades estatales y municipales en el ámbito d
 
 XII. Perspectiva de Género. Se deberá garantizar que la aplicación de esta Ley se realice libre de prejuicios, estereotipos y de cualquier otro elemento que, por cuestiones de sexo, género, identidad u orientación sexual de las personas, propicien situaciones de desventaja, discriminación o violencia contra las mujeres; y
 
-XIII. Presunción de vida. En las acciones, mecanismos y procedimientos para la emisión de la Declaración Especial de Ausencia, las autoridades involucradas en el procedimiento deben presumir que la Persona Desaparecida está con vida.
+XIII. Presunción de vida. En las acciones, mecanismos y procedimientos para la emisión de la Declaración Especial de Ausencia, las autoridades involucradas en el procedimiento deben presumir que la Persona Desaparecida está con vida.
 
 ###### Artículo 5.
 
@@ -124,9 +124,9 @@ La Fiscalía General, la Comisión Ejecutiva Estatal y la Comisión de Búsqueda
 
 A petición de las personas legitimadas en esta Ley, la Fiscalía General estará obligada, en un plazo no mayor a quince días hábiles contados a partir de la recepción de la petición, a solicitar al Juzgado de Primera Instancia competente, que se inicie el procedimiento de Declaración Especial de Ausencia y, en su caso, que ordene las medidas que resulten necesarias para proteger los derechos de la Persona Desaparecida y de sus familiares.
 
-Cuando así lo requieran los familiares u otra de las personas legitimadas en esta Ley, la Comisión Ejecutiva Estatal asignará a una Persona Asesora Jurídica adscrita a ese organismo para realizar la solicitud de Declaración Especial de Ausencia. La persona designada, llevará a cabo todos los trámites relacionados con la solicitud de Declaración Especial de Ausencia, en términos de la legislación aplicable.
+Cuando así lo requieran los familiares u otra de las personas legitimadas en esta Ley, la Comisión Ejecutiva Estatal asignará a una Persona Asesora Jurídica adscrita a ese organismo para realizar la solicitud de Declaración Especial de Ausencia. La persona designada, llevará a cabo todos los trámites relacionados con la solicitud de Declaración Especial de Ausencia, en términos de la legislación aplicable.
 
-La solicitud que la Fiscalía General o las Personas Asesoras Jurídicas de la Comisión Ejecutiva Estatal hagan al Juzgado de Primera Instancia competente, deberá considerar la información que se encuentre en posesión de otras autoridades que dé cuenta sobre las necesidades y elementos particulares de los familiares, de conformidad con los principios de perspectiva de género, interés superior de la niñez, y un enfoque diferencial y especializado.
+La solicitud que la Fiscalía General o las Personas Asesoras Jurídicas de la Comisión Ejecutiva Estatal hagan al Juzgado de Primera Instancia competente, deberá considerar la información que se encuentre en posesión de otras autoridades que dé cuenta sobre las necesidades y elementos particulares de los familiares, de conformidad con los principios de perspectiva de género, interés superior de la niñez, y un enfoque diferencial y especializado.
 
 ###### Artículo 10.
 
@@ -138,7 +138,7 @@ II. El nombre, fecha de nacimiento y el estado civil de la Persona Desaparecida;
 
 III. La denuncia presentada ante la Fiscalía General o el reporte ante la Comisión de Búsqueda, en donde se narren los hechos de la desaparición;
 
-IV. La fecha y lugar de los hechos relacionados con la desaparición; cuando no se tenga precisión sobre la fecha o el lugar, bastará con la presunción que se tenga de esta información;
+IV. La fecha y lugar de los hechos relacionados con la desaparición; cuando no se tenga precisión sobre la fecha o el lugar, bastará con la presunción que se tenga de esta información;
 
 V. El nombre y edad de los familiares o de aquellas personas que tengan una relación sentimental afectiva inmediata y cotidiana con la Persona Desaparecida;
 
@@ -166,7 +166,7 @@ Particularmente, se adoptarán las medidas que garanticen la comunicación como 
 
 ###### Artículo 12.
 
-Cuando el procedimiento de Declaración Especial de Ausencia verse sobre una Persona Desaparecida que sea migrante, el Juzgado de Primera Instancia competente dará aviso al Mecanismo de Apoyo Exterior o a la autoridad competente y solicitará su apoyo para garantizar el acceso de familiares o personas legitimadas por esta Ley al procedimiento, en términos de su competencia. Asimismo, el Juzgado de Primera Instancia dictará las medidas necesarias para la protección de la Persona Desaparecida, familiares y personas legitimadas por esta Ley.
+Cuando el procedimiento de Declaración Especial de Ausencia verse sobre una Persona Desaparecida que sea migrante, el Juzgado de Primera Instancia competente dará aviso al Mecanismo de Apoyo Exterior o a la autoridad competente y solicitará su apoyo para garantizar el acceso de familiares o personas legitimadas por esta Ley al procedimiento, en términos de su competencia. Asimismo, el Juzgado de Primera Instancia dictará las medidas necesarias para la protección de la Persona Desaparecida, familiares y personas legitimadas por esta Ley.
 
 ###### Artículo 13.
 
@@ -210,7 +210,7 @@ El Juzgado de Primera Instancia podrá, con posterioridad a la admisión, modifi
 
 ###### Artículo 18.
 
-El Juzgado de Primera Instancia ordenará que se publiquen los edictos en el Periódico Oficial del Gobierno del Estado. No se causará el pago de derechos de publicaciones a que se refiere este artículo.
+El Juzgado de Primera Instancia ordenará que se publiquen los edictos en el Periódico Oficial del Gobierno del Estado. No se causará el pago de derechos de publicaciones a que se refiere este artículo.
 
 Para privilegiar su difusión, los edictos podrán publicarse en las redes sociales y páginas oficiales del Gobierno del Estado de Oaxaca, de la Fiscalía General, de la Comisión de Búsqueda, de la Comisión Ejecutiva Estatal y del Poder Judicial del Estado de Oaxaca.
 
@@ -236,9 +236,9 @@ De igual manera, las personas con interés legítimo podrán impugnar la resoluc
 
 La resolución que dicte el Juzgado de Primera Instancia sobre la Declaración Especial de Ausencia incluirá los efectos y las medidas definitivas para garantizar la máxima protección a la Persona Desaparecida, Familiares, y personas legitimadas en esta Ley.
 
-Una vez que cause estado la resolución, el Juzgado de Primera Instancia ordenará la emisión de la certificación respectiva, a fin de que se haga la inscripción en el Registro Civil en un plazo no mayor de cinco días hábiles, lo que será realizado de manera gratuita. Asimismo, se ordenará la publicación de un extracto de la Declaración Especial de Ausencia en las redes sociales y páginas oficiales del Gobierno del Estado de Oaxaca, de la Fiscalía General, de la Comisión de Búsqueda, de la Comisión Ejecutiva Estatal y del Poder Judicial del Estado de Oaxaca.
+Una vez que cause estado la resolución, el Juzgado de Primera Instancia ordenará la emisión de la certificación respectiva, a fin de que se haga la inscripción en el Registro Civil en un plazo no mayor de cinco días hábiles, lo que será realizado de manera gratuita. Asimismo, se ordenará la publicación de un extracto de la Declaración Especial de Ausencia en las redes sociales y páginas oficiales del Gobierno del Estado de Oaxaca, de la Fiscalía General, de la Comisión de Búsqueda, de la Comisión Ejecutiva Estatal y del Poder Judicial del Estado de Oaxaca.
 
-En los casos en que el Juzgado de Primera Instancia haya determinado la publicación de edictos en los estrados de uno o más Ayuntamientos, de conformidad con lo dispuesto en el artículo 18 de esta Ley, se ordenará que en estos mismos medios se publique un extracto de la resolución correspondiente en español y en la lengua originaria del lugar.
+En los casos en que el Juzgado de Primera Instancia haya determinado la publicación de edictos en los estrados de uno o más Ayuntamientos, de conformidad con lo dispuesto en el artículo 18 de esta Ley, se ordenará que en estos mismos medios se publique un extracto de la resolución correspondiente en español y en la lengua originaria del lugar.
 
 #### CAPÍTULO IV · DE LOS EFECTOS
 
@@ -290,13 +290,13 @@ La persona designada como representante jurídico no recibirá remuneración eco
 
 ###### Artículo 25.
 
-La persona que funja como representante jurídico de la Persona Ausente por Desaparición, actuará conforme a las reglas del albacea en términos del Código Civil para el Estado de Oaxaca, y estará a cargo de elaborar el inventario de los bienes de la persona de cuya Declaración Especial de Ausencia se trate.
+La persona que funja como representante jurídico de la Persona Ausente por Desaparición, actuará conforme a las reglas del albacea en términos del Código Civil para el Estado de Oaxaca, y estará a cargo de elaborar el inventario de los bienes de la persona de cuya Declaración Especial de Ausencia se trate.
 
 Asimismo, dispondrá de los bienes y derechos necesarios para proveer a los familiares y personas legitimadas, de los recursos económicos necesarios para su digna subsistencia, rindiendo un informe trimestral al Juzgado de Primera Instancia que haya dictado la Declaración Especial de Ausencia, así como a los familiares y personas legitimadas por esta Ley.
 
-La persona que funja como representante jurídico deberá conducirse con apego a los principios contenidos en el artículo 4 de esta Ley. La inobservancia de lo anterior, facultará al Juzgado de Primera Instancia para revocar el nombramiento a solicitud presentada por alguna de las personas legitimadas en las fracciones I y II del artículo 7 de esta Ley.
+La persona que funja como representante jurídico deberá conducirse con apego a los principios contenidos en el artículo 4 de esta Ley. La inobservancia de lo anterior, facultará al Juzgado de Primera Instancia para revocar el nombramiento a solicitud presentada por alguna de las personas legitimadas en las fracciones I y II del artículo 7 de esta Ley.
 
-En caso de que la Persona Desaparecida sea localizada con vida, la persona que funja como representante jurídico le rendirá cuentas de su administración desde el momento en que tomó el encargo, ante el Juzgado de Primera Instancia correspondiente.
+En caso de que la Persona Desaparecida sea localizada con vida, la persona que funja como representante jurídico le rendirá cuentas de su administración desde el momento en que tomó el encargo, ante el Juzgado de Primera Instancia correspondiente.
 
 ###### Artículo 26.
 
@@ -320,7 +320,7 @@ Las personas desaparecidas que sean trabajadoras al servicio de los Poderes del 
 
 I. De no existir impedimento legal alguno, se le tendrá en situación de permiso sin goce de sueldo. En el supuesto de que la víctima fuera localizada con vida, el patrón deberá reinstalarla en el puesto que ocupaba en su centro de trabajo antes de la desaparición o liquidar su relación laboral conforme a la legislación aplicable, de preferirlo así la víctima;
 
-II. Si es localizada con vida, de preferirlo así, recuperará su posición, escalafón y derechos de antigüedad, de conformidad con la legislación aplicable;
+II. Si es localizada con vida, de preferirlo así, recuperará su posición, escalafón y derechos de antigüedad, de conformidad con la legislación aplicable;
 
 III. IA las personas beneficiarias en materia de seguridad social, se les reconocerán y conservarán los derechos y beneficios que establece el orden jurídico aplicable; y
 
@@ -334,7 +334,7 @@ Las personas beneficiarias de las personas desaparecidas que laboran al servicio
 
 ###### Artículo 28.
 
-En términos de la legislación federal y estatal aplicable, las obligaciones de carácter mercantil y fiscal a las que esté sujeta la persona desaparecida surtirán efectos suspensivos hasta en tanto sea localizada con o sin vida.
+En términos de la legislación federal y estatal aplicable, las obligaciones de carácter mercantil y fiscal a las que esté sujeta la persona desaparecida surtirán efectos suspensivos hasta en tanto sea localizada con o sin vida.
 
 ###### Artículo 29.
 
@@ -350,7 +350,7 @@ Cuando la solicitud de Declaración Especial de Ausencia sea sobre una persona q
 
 ###### Artículo 31.
 
-Si la Persona Desaparecida de la cual se emitió una Declaración Especial de Ausencia fuera localizada con vida o se prueba que sigue con vida, quedará sin efecto la Declaración Especial de Ausencia, pero persistirá la liquidación de la sociedad conyugal y recobrará sus bienes en el estado en el que se hallen, sin poder reclamar frutos ni rentas de los mismos. Lo anterior, sin perjuicio de las acciones legales conducentes si existen indicios de una acción deliberada de evasión de responsabilidades.
+Si la Persona Desaparecida de la cual se emitió una Declaración Especial de Ausencia fuera localizada con vida o se prueba que sigue con vida, quedará sin efecto la Declaración Especial de Ausencia, pero persistirá la liquidación de la sociedad conyugal y recobrará sus bienes en el estado en el que se hallen, sin poder reclamar frutos ni rentas de los mismos. Lo anterior, sin perjuicio de las acciones legales conducentes si existen indicios de una acción deliberada de evasión de responsabilidades.
 
 ###### Artículo 32.
 
@@ -372,25 +372,25 @@ La autoridad o la persona que tenga conocimiento del incumplimiento a lo estable
 
 Familiares y personas legitimadas por esta Ley, podrán presentar excitativa de justicia ante el Consejo de la Judicatura del Estado de Oaxaca, si el Juzgado de Primera Instancia competente no dicta las medidas cautelares o la resolución dentro de los plazos previstos en la presente Ley.
 
-Recibida dicha petición, el Consejo de la Judicatura recabará el informe del Juzgado de Primera Instancia competente, cuyo titular deberá rendirlo dentro del término de 48 horas.
+Recibida dicha petición, el Consejo de la Judicatura recabará el informe del Juzgado de Primera Instancia competente, cuyo titular deberá rendirlo dentro del término de 48 horas.
 
-Si se encuentra fundada la excitativa de justicia, el Consejo de la Judicatura otorgará al órgano jurisdiccional un plazo de 24 horas para que dicte la medida cautelar o resolución correspondiente.
+Si se encuentra fundada la excitativa de justicia, el Consejo de la Judicatura otorgará al órgano jurisdiccional un plazo de 24 horas para que dicte la medida cautelar o resolución correspondiente.
 
-#### CAPÍTULO V · TRANSPARENCIA Y ACCESO A LA INFORMACIÓN
+#### CAPÍTULO V · TRANSPARENCIA Y ACCESO A LA INFORMACIÓN
 
 ###### Artículo 36.
 
-El acceso y difusión de la información relacionada con esta ley, estará́ sujeta a lo que dispongan la Ley General de Transparencia y Acceso a la Información Pública; Ley de Acceso a la Información Pública, Transparencia y Buen Gobierno del Estado de Oaxaca; y demás disposiciones aplicables.
+El acceso y difusión de la información relacionada con esta ley, estará sujeta a lo que dispongan la Ley General de Transparencia y Acceso a la Información Pública; Ley de Acceso a la Información Pública, Transparencia y Buen Gobierno del Estado de Oaxaca; y demás disposiciones aplicables.
 
 ###### Artículo 37.
 
-Las autoridades intervinientes deberán establecer y mantener las medidas de seguridad de carácter administrativo, físico y técnico para la protección de los datos personales, que permitan protegerlos contra daño, pérdida, alteración, destrucción o su uso, acceso o tratamiento no autorizado, así́ como garantizar su confidencialidad, integridad y disponibilidad, en términos de la Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados.
+Las autoridades intervinientes deberán establecer y mantener las medidas de seguridad de carácter administrativo, físico y técnico para la protección de los datos personales, que permitan protegerlos contra daño, pérdida, alteración, destrucción o su uso, acceso o tratamiento no autorizado, así como garantizar su confidencialidad, integridad y disponibilidad, en términos de la Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados.
 
 ## TRANSITORIOS
 
 PRIMERO. Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado de Oaxaca.
 
-SEGUNDO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Oaxaca.
+SEGUNDO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Oaxaca.
 
 TERCERO. Se derogan todas las disposiciones que se opongan a la presente Ley.
 
@@ -402,4 +402,4 @@ SEXTO. El Congreso del Estado deberá otorgar suficiencia presupuestal a la Comi
 
 SÉPTIMO. En el caso de que las autoridades referidas en el artículo 18 de la presente Ley, no cuenten con redes sociales o páginas oficiales, deberán habilitarlas para realizar las publicaciones de los edictos referidos, en un plazo de treinta días naturales a partir de la entrada en vigor de esta Ley.
 
-OCTAVO. En todos aquellos casos denunciados con anterioridad a la entrada en vigor de la presente Ley, el Ministerio Público tendrá́ un plazo de noventa días para presentar la solicitud de Declaración Especial de Ausencia, contados a partir del inicio de la vigencia del presente ordenamiento.
+OCTAVO. En todos aquellos casos denunciados con anterioridad a la entrada en vigor de la presente Ley, el Ministerio Público tendrá un plazo de noventa días para presentar la solicitud de Declaración Especial de Ausencia, contados a partir del inicio de la vigencia del presente ordenamiento.

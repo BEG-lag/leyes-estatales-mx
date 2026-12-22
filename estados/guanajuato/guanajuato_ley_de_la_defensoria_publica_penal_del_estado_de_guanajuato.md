@@ -718,7 +718,7 @@ Garantía e impedimentos de la defensa
 
 Artículo Segundo. El contenido de los artículos 8 Bis y 17 Bis, entrarán en vigencia el 1 de junio de 2016.
 
-TRANSITORIOS DEL DECRETO
+**TRANSITORIOS DEL DECRETO**
 
 Inicio de vigencia
 

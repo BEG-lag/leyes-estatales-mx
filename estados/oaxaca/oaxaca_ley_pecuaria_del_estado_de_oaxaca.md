@@ -596,8 +596,6 @@ Cuando los verificadores pecuarios incurran en cualquiera de las conductas que p
 
 *Artículo reformado mediante decreto número 814, aprobado por la LXIV Legislatura del Estado el 14 de octubre de 2019 y publicado en el periódico oficial número 47 tercera sección del 23 de noviembre del 2019*
 
-.
-
 #### CAPÍTULO VI · DE LOS ESTABLECIMIENTOS
 
 ###### ARTÍCULO 20.

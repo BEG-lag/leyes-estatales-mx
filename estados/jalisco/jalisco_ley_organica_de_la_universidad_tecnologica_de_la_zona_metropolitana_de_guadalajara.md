@@ -416,7 +416,7 @@ TERCERO. Se abrogan las disposiciones que se opongan al presente decreto.
 
 CUARTO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-TRANSITORIOS DEL DECRETO 28401/LXII/21
+**TRANSITORIOS DEL DECRETO 28401/LXII/21**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 

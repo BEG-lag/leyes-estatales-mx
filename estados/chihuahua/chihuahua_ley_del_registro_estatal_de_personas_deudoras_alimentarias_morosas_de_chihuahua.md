@@ -201,7 +201,7 @@ ARTÍCULO PRIMERO.- Se REFORMAN los artículos 81, fracción VIII; 95, fracción
 
 ARTÍCULO SEGUNDO.- Se REFORMAN los artículos 1; 2; 3, fracciones II y V; 4; 5, fracción IV; 6, primer párrafo y fracción II; 9; 10; y 11, primer párrafo; y se ADICIONAN a los artículos 1, las fracciones I, II y III; y 10, un segundo párrafo, todos de la Ley del Registro Estatal de Personas Deudoras Alimentarias Morosas de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

@@ -14,6 +14,8 @@ audit_date: '2026-12-19'
 
 # Ley del Derecho al Bienestar e Igualdad Social para la Ciudad de México
 
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
 ###### Artículo 1.
 
 La presente ley es de orden público, interés social y observancia obligatoria en la Ciudad de México y tiene por objeto:
@@ -192,9 +194,9 @@ El uso de programas de igualdad y bienestar y las acciones sociales con fines el
 
 Toda persona tiene derecho a beneficiarse de manera directa de las políticas y programas de igualdad y bienestar, siempre que cumpla con lo estipulado en la normativa aplicable.
 
-T Í T U L O S E G U N D O S I S T E M A G E N E R A L D E B I E N E S T A R S O C I A L
+### TÍTULO SEGUNDO · SISTEMA GENERAL DE BIENESTAR SOCIAL
 
-C A P Í T U L O I P O L Í T I C A D E D E R E C H O A L B I E N E S T A R E I G U A L D A D S O C I A L
+#### CAPÍTULO I · POLÍTICA DE DERECHO AL BIENESTAR E IGUALDAD SOCIAL
 
 ###### Artículo 10.
 
@@ -254,7 +256,7 @@ VII. Acceder al sistema de salud público y recibir una atención médica integr
 
 VIII. Gozar de tiempo libre de calidad y al abatimiento progresivo de la pobreza de tiempo;
 
-IX. Contar con una buena administración pública de carácter receptivo, eficaz y eficiente, así́ como los servicios públicos de conformidad con los principios de generalidad, uniformidad, regularidad, continuidad, calidad y uso de las tecnologías de la información;
+IX. Contar con una buena administración pública de carácter receptivo, eficaz y eficiente, así como los servicios públicos de conformidad con los principios de generalidad, uniformidad, regularidad, continuidad, calidad y uso de las tecnologías de la información;
 
 X. Gozar de espacios públicos, sociales, culturales y comunitarios en condiciones de calidad, accesibilidad, pertinencia y proximidad;
 
@@ -376,7 +378,7 @@ XIII. Reforestación y medio ambiente; y
 
 XIV. Las demás necesarias para la atención emergente de otros grupos y/o personas.
 
-C A P Í T U L O I I F A C U L T A D E S Y A T R I B U C I O N E S D E L A S A U T O R I D A D E S E N M A T E R I A D E B I E N E S T A R E I G U A L D A D S O C I A L
+#### CAPÍTULO II · FACULTADES Y ATRIBUCIONES DE LAS AUTORIDADES EN MATERIA DE BIENESTAR E IGUALDAD SOCIAL
 
 ###### Artículo 29.
 
@@ -452,7 +454,7 @@ III. Realizar las evaluaciones externas de la política, los programas, estrateg
 
 IV. Emitir opiniones técnicas que le sean solicitadas sobre iniciativas de ley por el Congreso de la Ciudad o la persona titular de la Jefatura de Gobierno.
 
-C A P Í T U L O I I I C O M P O N E N T E S D E L S I S T E M A G E N E R A L D E B I E N E S T A R S O C I A L
+#### CAPÍTULO III · COMPONENTES DEL SISTEMA GENERAL DE BIENESTAR SOCIAL
 
 ###### Artículo 33.
 
@@ -480,7 +482,7 @@ VII. Enfoque de derechos económicos, sociales, culturales y ambientales.
 
 El Sistema de Bienestar se regirá bajo los principios de la normativa aplicable en materia de transparencia y protección de datos personales, por otro lado tendrá mecanismos para la concurrencia participativa y el aseguramiento de la responsabilidad social de los sectores público, privado y social.
 
-C A P Í T U L O I V C O M I S I Ó N C O O R D I N A D O R A D E L S I S T E M A G E N E R A L D E B I E N E S T A R S O C I A L
+#### CAPÍTULO IV · COMISIÓN COORDINADORA DEL SISTEMA GENERAL DE BIENESTAR SOCIAL
 
 ###### Artículo 36.
 
@@ -544,7 +546,7 @@ XIX. Emitir, en su caso, aprobaciones condicionadas, cuando la instancia solicit
 
 XX. Las demás que sean necesarias para el cumplimiento de esta Ley.
 
-C A P Í T U L O V C O N S E J O D E C O N S U L T A Y P A R T I C I P A C I Ó N E N M A T E R I A D E B I E N E S T A R
+#### CAPÍTULO V · CONSEJO DE CONSULTA Y PARTICIPACIÓN EN MATERIA DE BIENESTAR
 
 ###### Artículo 38.
 
@@ -570,9 +572,9 @@ II. La persona titular de la Secretaría de Bienestar e Igualdad Social de la Ci
 
 III. Diez personas representativas en materia de bienestar social provenientes de la academia, organizaciones sociales y comunitarias nombradas por la persona titular de la Jefatura de Gobierno por un período de tres años, quienes participarán de manera honorífica.
 
-T Í T U L O T E R C E R O P L A N E A C I Ó N Y P R O G R A M A C I Ó N D E L S I S T E M A G E N E R A L D E B I E N E S T A R S O C I A L
+### TÍTULO TERCERO · PLANEACIÓN Y PROGRAMACIÓN DEL SISTEMA GENERAL DE BIENESTAR SOCIAL
 
-C A P Í T U L O I P R O G R A M A E S P E C I A L D E B I E N E S T A R
+#### CAPÍTULO I · PROGRAMA ESPECIAL DE BIENESTAR
 
 ###### Artículo 41.
 
@@ -602,7 +604,7 @@ El Programa Especial guardará congruencia con el Plan General de Desarrollo de 
 
 Los criterios de ejecución del Programa Especial especificarán anualmente las estrategias para alcanzar sus objetivos, estrategias y metas, así como los plazos para alcanzarlas y servirán para la definición del presupuesto destinado a la igualdad y el bienestar.
 
-C A P Í T U L O I I P R O G R A M A S S O C I A L E S D E B I E N E S T A R Y L A S A C C I O N E S S O C I A L E S
+#### CAPÍTULO II · PROGRAMAS SOCIALES DE BIENESTAR Y LAS ACCIONES SOCIALES
 
 ###### Artículo 48.
 
@@ -768,7 +770,7 @@ Las dependencias, órganos y entidades, que operan los programas y acciones soci
 
 La Secretaría de las Mujeres, la Fiscalía General de Justicia, el Sistema para el Desarrollo Integral de la Familia, entre otras dependencias, órganos y entidades todas del Ciudad participarán en la elaboración de los lineamientos, metodología, materiales y todo lo relacionado a la capacitación, que en este artículo se menciona, bajo la coordinación de la dependencia que opere el programa.
 
-C A P Í T U L O I I I P A R T I C I P A C I Ó N S O C I A L
+#### CAPÍTULO III · PARTICIPACIÓN SOCIAL
 
 ###### Artículo 70.
 
@@ -796,7 +798,7 @@ II. La Secretaría coordinará acciones con la Agencia Digital de Innovación P�
 
 III. Incorporará a la Red de Contralorías Ciudadanas para vigilar y supervisar que el gasto público sea implementado de forma transparente, eficaz y eficiente.
 
-C A P Í T U L O I V D E N U N C I A C I U D A D A N A , C O N T R O L I N T E R N O Y A U D I T O R Í A S
+#### CAPÍTULO IV · DENUNCIA CIUDADANA, CONTROL INTERNO Y AUDITORÍAS
 
 ###### Artículo 75.
 
@@ -832,7 +834,7 @@ Las auditorías sólo podrán ser efectuadas por los órganos facultados para el
 
 Para efecto de actuar en cumplimiento a los principios de honestidad, transparencia y eficiencia en la aplicación de la política de igualdad y bienestar social, el Congreso, en uso de sus facultades, solicitará la realización de las auditorías a los programas que considere convenientes.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. Remítase el presente Decreto a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

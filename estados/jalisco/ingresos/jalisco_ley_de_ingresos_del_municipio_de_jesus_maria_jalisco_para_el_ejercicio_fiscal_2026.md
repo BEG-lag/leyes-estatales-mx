@@ -3064,8 +3064,6 @@ h) Por mezclar residuos sólidos urbanos y de manejo especial con residuos pelig
 
 De 20 a 5,000 veces el valor diario de la Unidad de Medida y Actualización.
 
-.
-
 i) Por depositar en los recipientes de almacenamiento de uso público o privado residuos que contengan sustancias tóxicas o peligrosas para la salud pública o aquellos que despidan olores desagradables:
 
 De 5,001 a 10,000 veces el valor diario de la Unidad de Medida y Actualización.

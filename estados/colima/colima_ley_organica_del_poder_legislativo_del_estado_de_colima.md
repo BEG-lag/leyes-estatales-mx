@@ -638,8 +638,6 @@ Los Diputados únicos, sin partido e independientes que no integre (sic) Grupo P
 
 Las y los diputados están obligados a destinar los recursos que se les otorguen para el cumplimiento de su encargo y hacer las comprobaciones legales correspondientes, conforme a la legislación de la materia y en plena observancia al artículo 42 de su Reglamento.
 
-.
-
 ###### Artículo 53.
 
 A los Diputados únicos, Diputados sin partido y los Diputados independientes se les guardarán las mismas consideraciones que a todos los legisladores y se les apoyará en la misma medida para que puedan desempeñar sus atribuciones de representación popular.

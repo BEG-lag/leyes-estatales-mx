@@ -4,7 +4,7 @@ slug: san_luis_potosi_ley_de_fiscalizacion_y_rendicion_de_cuentas_del_estado_de_
 kind: ley
 jurisdiction: San Luis Potosí
 last_reform: '2023-02-27'
-articles: 104
+articles: 105
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2023/09/Ley_de_Fiscalizacion_del_Estado_27_Febrero_2023.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
@@ -1141,7 +1141,9 @@ Corresponde a la Comisión de Vigilancia proponer al Pleno la ratificación del 
 
 *ADICIONADO, P.O. 27 FEBRERO DE 2020*
 
-ARTÍCULO 89 QUINQUE. Para ser titular del órgano interno de control, se requiere:
+###### ARTÍCULO 89 QUINQUE.
+
+Para ser titular del órgano interno de control, se requiere:
 
 I. Contar con título y cédula profesional con una antigüedad de por lo menos cinco años como Licenciado en Derecho o Abogado; Contador Público, Administrador Público, Economista, o cualquier otra relacionada con actividades de fiscalización;
 

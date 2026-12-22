@@ -654,11 +654,11 @@ La división territorial a que se refiere la presente Ley, no afecta en manera a
 
 ## TRANSITORIOS
 
-Art. 1o.- Esta Ley deroga todas las disposiciones que se opongan a ella.
+Artículo 1o.- Esta Ley deroga todas las disposiciones que se opongan a ella.
 
-Art. 2o.- Se autoriza al Ejecutivo del Estado para nombrar Concejos Municipales en los Municipios de Nueva Creación, en tanto se convoca a elecciones extraordinarias Constitucionales.
+Artículo 2o.- Se autoriza al Ejecutivo del Estado para nombrar Concejos Municipales en los Municipios de Nueva Creación, en tanto se convoca a elecciones extraordinarias Constitucionales.
 
-Art. 3o. Esta Ley surtirá sus efectos a partir de la fecha de su publicación en el Periódico Oficial del Estado.
+Artículo 3o. Esta Ley surtirá sus efectos a partir de la fecha de su publicación en el Periódico Oficial del Estado.
 
 Dado en el Salón de Sesiones del H. Poder Legislativo, a los dieciocho días del mes de diciembre de mil novecientos cuarenta y cuatro.- Diputado Presidente, Alberto Jaimes.- Diputado Secretario, Francisco Díaz y Díaz.- Diputado Secretario, Prof. Baltasar Calvo.- Rubricados.
 
@@ -696,9 +696,9 @@ DECRETO NUMERO 111, QUE REFORMA EL ARTICULO 8º FRACCION V; LA FRACCION I, PARRA
 
 P.O. NUMERO 5, DE FECHA 29 DE ENERO DE 1947.
 
-Art. 1º. Se derogan las disposiciones legales que se opongan al cumplimiento del presente Decreto.
+Artículo 1º. Se derogan las disposiciones legales que se opongan al cumplimiento del presente Decreto.
 
-Art. 2º. Este Decreto entrará en vigor a partir del día de su publicación en el Periódico Oficial del Estado.
+Artículo 2º. Este Decreto entrará en vigor a partir del día de su publicación en el Periódico Oficial del Estado.
 
 DECRETO NUMERO 53, QUE MODIFICA LA LEY NUMERO 59 ORGANICA DE DIVISION TERRITORIAL DEL ESTADO.
 

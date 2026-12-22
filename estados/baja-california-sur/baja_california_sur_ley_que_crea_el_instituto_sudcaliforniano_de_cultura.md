@@ -226,7 +226,7 @@ ARTÍCULO QUINTO.- La estructura orgánica y funcionamiento del Instituto Sudcal
 
 Dado en la Sala de Sesiones del Poder Legislativo; La Paz, Baja California Sur, a tres de mayo de mil novecientos noventa y cuatro. PRESIDENTE.- DIP. JOSE MANUEL ROJAS AGUILAR.- Rubrica. SECRETARIO.- DIP. PROFR. HECTOR JIMENEZ MARQUEZ.- Rubrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 1638
 

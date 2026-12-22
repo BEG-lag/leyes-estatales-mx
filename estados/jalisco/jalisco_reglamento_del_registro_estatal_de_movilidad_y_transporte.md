@@ -1209,7 +1209,7 @@ Secretario de Movilidad
 
 (rúbrica)
 
-ARTÍCULOS TRANSITORIOS DEL ACU DIGELAG/29 /2016.
+**ARTÍCULOS TRANSITORIOS DEL ACU DIGELAG/29 /2016.**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -1221,7 +1221,7 @@ CUARTO. Se derogan todas las disposiciones que se opongan al presente decreto.
 
 Así lo resolvió el Gobernador del Estado de Jalisco, Jorge Aristóteles Sandoval Díaz, ante los secretarios General de Gobierno, Roberto López Lara, y de Movilidad, Servando Sepúlveda Enríquez, quienes lo refrendan
 
-ARTÍCULOS TRANSITORIOS DEL ACU DIGELAG 63/2016
+**ARTÍCULOS TRANSITORIOS DEL ACU DIGELAG 63/2016**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
 

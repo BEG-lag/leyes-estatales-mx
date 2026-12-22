@@ -444,8 +444,6 @@ DIP. MARÍA LUISA GONZÁLEZ ACHEM, PRESIDENTE; DIP. ALICIA GARCÍA VALENZUELA, S
 
 DECRETO 262, LXVI LEGISLATURA, PERIÓDICO OFICIAL 95 BIS DE FECHA 27 DE NOVIEMBRE DE 2014.
 
-\-------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 62, LXVI LEGISLATURA, PERIODICO OFICIAL No. 19 DE FECHA 5 DE MARZO DE 2017.
 
 ARTÍCULO ÚNICO: Se reforma el primer párrafo del artículo 28 y el primer párrafo del artículo 29 ambos de la Ley Estatal para la Protección de Personas que Intervienen en el Procedimiento Penal, para quedar como sigue:

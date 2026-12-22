@@ -17,6 +17,8 @@ numbering_gaps:
 
 # Ley de Instituciones de Asistencia Privada para el Distrito Federal
 
+#### CAPÍTULO I · Disposiciones Generales
+
 ###### Artículo 1.
 
 Esta Ley es de orden público y tiene por objeto regular las instituciones de Asistencia Privada que son entidades con personalidad jurídica y patrimonio propio, sin propósito de lucro que, con bienes de propiedad particular ejecutan actos de asistencia social sin designar individualmente a los beneficiarios. Las instituciones de asistencia privada serán fundaciones o asociaciones.
@@ -87,7 +89,7 @@ No se considerará que la Administración Pública del Distrito Federal ocupa lo
 
 La denominación de cada Institución de Asistencia Privada se formará libremente, pero será distinto del nombre o denominación de cualquiera otra Institución de Asistencia Privada u organización que realice actividades de asistencia social, y al emplearlo irá siempre seguido de las palabras Institución de Asistencia Privada, o su abreviatura I. A. P.
 
-C A P Í T U L O I I C o n s t i t u c i ó n D e L a s I n s t i t u c i o n e s D e A s i s t e n c i a P r i v a d a
+#### CAPÍTULO II · Constitución De Las Instituciones De Asistencia Privada
 
 ###### Artículo 8.
 
@@ -181,9 +183,7 @@ En caso de que la Junta niegue la autorización a que se refiere este artículo,
 
 Los patronos de las fundaciones constituidas en la forma prevenida por este capítulo, estarán obligados a ejercitar oportunamente los derechos que correspondan a dichas fundaciones, de acuerdo con el Código Civil y el Código de Procedimientos Civiles para el Distrito Federal.
 
-C A P Í T U L O I I I
-
-D e L o s B i e n e s Q u e C o r r e s p o n d e n A L a A s i s t e n c i a P r i v a d a P o r D i s p o s i c i ó n T e s t a m e n t a r i a O D e L a L e y
+#### CAPÍTULO III · De Los Bienes Que Corresponden A La Asistencia Privada Por Disposición Testamentaria O De La Ley
 
 ###### Artículo 24.
 
@@ -195,9 +195,7 @@ Las disposiciones a favor de iglesias, sectas o instituciones religiosas no dete
 
 Cuando el testador deje todos o parte de sus bienes a una institución de asistencia privada, ésta se apersonará en el juicio sucesorio por medio de su representante legal, que tendrá las obligaciones a que se refiere el artículo 22, informando a la Junta sobre los bienes recibidos.
 
-C A P Í T U L O I V
-
-D o n a t i v o s H e c h o s A L a s I n s t i t u c i o n e s D e A s i s t e n c i a P r i v a d a
+#### CAPÍTULO IV · Donativos Hechos A Las Instituciones De Asistencia Privada
 
 ###### Artículo 26.
 
@@ -215,9 +213,7 @@ Una vez concedida la autorización a que se refiere el artículo 26 de esta Ley,
 
 Los donativos a favor de las Instituciones, hechos conforme a esta Ley, no podrán revocarse una vez perfeccionados. Sin embargo, se admitirá la reducción de las donaciones cuando perjudiquen la obligación del donante de ministrar alimentos a aquellas personas a quienes los deba conforme a la ley, en la proporción que señale el Juez competente atendiendo a las disposiciones del Código Civil. Las Instituciones podrán recibir apoyo de Voluntarios que, sin ánimo de lucro ni remuneración, realicen actividades de asistencia privada de acuerdo al objeto de la Institución de que se trate, la cual coordinará dichas actividades.
 
-C A P Í T U L O V
-
-D e L a s R e f o r m a s A L o s E s t a t u t o s , E x t i n c i ó n Y L i q u i d a c i ó n D e L a s I n s t i t u c i o n e s D e A s i s t e n c i a P r i v a d a
+#### CAPÍTULO V · De Las Reformas A Los Estatutos, Extinción Y Liquidación De Las Instituciones De Asistencia Privada
 
 ###### Artículo 29.
 
@@ -317,9 +313,7 @@ Todas las resoluciones y actos de los liquidadores serán de común acuerdo y lo
 
 Si hubiere remanentes de la liquidación, éstos se aplicarán con sujeción a lo dispuesto por el fundador o fundadores; pero si éstos no hubieren dictado una disposición expresa al respecto al constituirse la institución, los bienes pasarán a la institución o instituciones de asistencia privada del Distrito Federal que designe el Consejo Directivo, de preferencia entre las que tengan un objeto análogo a la extinta.
 
-C A P Í T U L O V I
-
-D e L a R e p r e s e n t a c i ó n Y A d m i n i s t r a c i ó n D e L a s I n s t i t u c i o n e s D e A s i s t e n c i a P r i v a d a
+#### CAPÍTULO VI · De La Representación Y Administración De Las Instituciones De Asistencia Privada
 
 ###### Artículo 40.
 
@@ -433,9 +427,7 @@ Los empleados de las instituciones, que manejen fondos, estarán obligados a con
 
 Los patronatos tendrán las facultades y obligaciones que establece esta Ley y los estatutos de la institución que representan y serán responsables por los actos y omisiones que cometan en el ejercicio de sus funciones.
 
-C A P Í T U L O V I I
-
-D e L o s P r o g r a m a s D e T r a b a j o Y E s t i m a c i o n D e P r e s u p u e s t o s D e L a s I n s t i t u c i o n e s
+#### CAPÍTULO VII · De Los Programas De Trabajo Y Estimacion De Presupuestos De Las Instituciones
 
 ###### Artículo 49.
 
@@ -463,7 +455,7 @@ Deberán de acompañarse al aviso a que se refiere el párrafo anterior, los doc
 
 Toda inversión o gasto no previsto en el presupuesto tendrá el carácter de extraordinario. Para que los patronatos puedan efectuar esa clase de gastos o inversiones, será necesaria, en todo caso, la autorización previa del Consejo Directivo de la Junta.
 
-C A P Í T U L O V I I I D e L a C o n t a b i l i d a d D e L a s I n s t i t u c i o n e s
+#### CAPÍTULO VIII · De La Contabilidad De Las Instituciones
 
 ###### Artículo 54.
 
@@ -497,7 +489,7 @@ Es obligación de los patronatos remitir a la Junta un duplicado de los contrato
 
 Los contratos y avisos deberán remitirse dentro los treinta días siguientes a la fecha en que se celebre el contrato o se consume la desocupación.
 
-C A P Í T U L O I X D e L a O b t e n c i ó n D e F o n d o s
+C A P Í T U L O I X De La Obtención De Fondos
 
 ###### Artículo 60.
 
@@ -561,7 +553,7 @@ Cuando se trate de colectas se estará a las reglas que para la celebración de 
 
 Cuando los patronatos de las instituciones deseen organizar alguna de las actividades de las que refiere el artículo 67 de esta Ley, deberán de cumplir con lo que al respecto establezca la legislación correspondiente. En todo caso, se cuidará que los productos se destinen al cumplimiento del objeto estatutario de la institución que organizó dicha actividad.
 
-C A P Í T U L O X D e L a J u n t a D e A s i s t e n c i a P r i v a d a D e l D i s t r i t o F e d e r a l
+C A P Í T U L O X De La Junta De Asistencia Privada Del Distrito Federal
 
 ###### Artículo 70.
 
@@ -849,7 +841,7 @@ Con base en lo anterior, la Junta elaborará y actualizará anualmente un direct
 
 C A P Í T U L O X I
 
-D e L a s V i s i t a s D e I n s p e c c i ó n Y S u p e r v i s i ó n A L a s I n s t i t u c i o n e s
+De Las Visitas De Inspección Y Supervisión A Las Instituciones
 
 ###### Artículo 88.
 
@@ -915,9 +907,7 @@ Desahogada la vista o cumplido el plazo, el Presidente dará cuenta al Consejo D
 
 Cuando los Patronos, funcionarios, representantes legales o empleados de alguna Institución, se resistan a que se practiquen las visitas de que trata esta Ley, o no proporcionen los datos requeridos se levantará un acta ante dos testigos, haciendo constar los hechos, mismos que se harán del conocimiento del Consejo Directivo para que se impongan las sanciones correspondientes.
 
-C A P Í T U L O X I I
-
-D e L o s A c t o s R e a l i z a d o s A n t e N o t a r i o s , J u e c e s Y D i r e c t o r e s D e R e g i s t r o s P ú b l i c o s
+#### CAPÍTULO XII · De Los Actos Realizados Ante Notarios, Jueces Y Directores De Registros Públicos
 
 ###### Artículo 96.
 
@@ -955,7 +945,7 @@ Los Jueces del Distrito Federal notificarán a la Junta de la radicación de los
 
 La Junta estará atenta a la radicación de las causas y los procesos de carácter penal, en los que alguna institución sea parte, a fin de constituirse en coadyuvante del Ministerio Público, así como en aquellos procesos judiciales y contenciosos administrativos en los términos del artículo 96 de esta Ley.
 
-C A P Í T U L O X I I I D e L a s S a n c i o n e s
+#### CAPÍTULO XIII · De Las Sanciones
 
 ###### Artículo 102.
 
@@ -1045,7 +1035,7 @@ Salón de sesiones de la Asamblea Legislativa del Distrito Federal, a diez de di
 
 En cumplimiento de los dispuesto en el artículo 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, y para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los once días del mes de diciembre de mil novecientos noventa y ocho.- El Jefe de Gobierno del Distrito Federal, Cuauhtémoc Cárdenas Solórzano.- Rúbrica.- La Secretaria de Gobierno, Rosario Robles Berlanga.- Rúbrica.- La Secretaria de Educación, Salud y Desarrollo Social, Clara Jusidman Rapoport.- Rúbrica.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE INSTITUCIONES DE ASISTENCIA PRIVADA PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 23 DE NOVIEMBRE DE 2010.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE INSTITUCIONES DE ASISTENCIA PRIVADA PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 23 DE NOVIEMBRE DE 2010.**
 
 PRIMERO. El presente decreto de modificaciones a la Ley de Instituciones de Asistencia Privada para el Distrito Federal, entrará en vigor el día siguiente al de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -1059,7 +1049,7 @@ QUINTO. El Jefe de Gobierno del Distrito Federal, podrá, al concluir el períod
 
 SEXTO. Túrnese al Jefe de Gobierno del Distrito Federal para su promulgación y publicación en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 
@@ -1069,7 +1059,7 @@ TERCERO.- Las reformas contenidas en el presente decreto no se aplicarán de man
 
 CUARTO.- Las referencias que se hagan del salario mínimo en las normas locales vigentes, incluso en aquellas pendientes de publicar o de entrar en vigor, se entenderán hechas a la Unidad de Cuenta de la Ciudad de México, a partir de la entrada en vigor del presente Decreto.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 79, EN SU PRIMER PÁRRAFO Y LA FRACCIÓN II; Y 80 EN SU PRIMER PÁRRAFO Y FRACCIÓN II DE LA LEY DE INSTITUCIONES DE ASISTENCIA PRIVADA PARA EL DISTRITO FEDERAL, PUBGLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 13 DE SEPTIEMBRE DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 79, EN SU PRIMER PÁRRAFO Y LA FRACCIÓN II; Y 80 EN SU PRIMER PÁRRAFO Y FRACCIÓN II DE LA LEY DE INSTITUCIONES DE ASISTENCIA PRIVADA PARA EL DISTRITO FEDERAL, PUBGLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 13 DE SEPTIEMBRE DE 2019.**
 
 PRIMERO. Publíquese en la Gaceta Oficial de la Ciudad de México.
 

@@ -1536,7 +1536,7 @@ Publicado en el Periódico Oficial del Estado No. 99 del 12 de diciembre de 2015
 
 ARTÍCULO ÚNICO.- Se reforma el segundo párrafo del artículo 16; y se adiciona al Título Quinto, un Capítulo V denominado “Del Sistema Estatal de Mitigación y Adaptación ante el Cambio Climático en el Sector Rural”, así como los artículos 96 Bis, 96 Ter, 96 Quáter, 96 Quinquies y 96 Sexies, todos de la Ley de Desarrollo Rural Integral Sustentable para el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1562,7 +1562,7 @@ Publicado en el P.O.E. No. 9 del 30 de enero de 2016
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 6, fracciones de la XXIV a XXXIV; 10, fracciones II, XI, XVI, XIX, XXII y XXIV; 22, fracción VII; 24; 30, párrafos primero y segundo; 93 y 94; se adicionan una fracción XXXV al artículo 6; una IV al 7; las fracciones XXV y XXVI al artículo 10; un artículo 10 Bis; siete fracciones al artículo 24; los párrafos tercero, cuarto y quinto al artículo 30; un artículo 30 Bis; un segundo párrafo al artículo 31 dejando subsistente su contenido actual en un tercer párrafo; un artículo 93 Bis; un artículo 93 Ter; un artículo 93 Quáter; y los párrafos segundo, tercero y cuarto al artículo 94, todos de la Ley de Desarrollo Rural Integral Sustentable del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1588,7 +1588,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO NOVENO.- Se reforma el artículo 22, fracción VIII de la Ley de Desarrollo Rural Integral Sustentable para el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -1646,7 +1646,7 @@ Publicado en el Periódico Oficial del Estado No. 15 del 22 de febrero de 2017
 
 ARTÍCULO TRIGÉSIMO SÉPTIMO.- Se reforma el artículo 94, párrafo tercero de la Ley de Desarrollo Rural Integral Sustentable para el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de conformidad a lo dispuesto por el último párrafo del artículo 202 de la Constitución Política del Estado de Chihuahua.
 
@@ -1672,7 +1672,7 @@ ARTÍCULO PRIMERO.- Se reforman los artículos 7, fracciones I y X; 60, fracció
 
 ARTÍCULO SEGUNDO.- Se adiciona al artículo 87, la fracción VIII, de la Ley de Desarrollo Rural Integral Sustentable para el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1746,8 +1746,8 @@ TRANSITORIOS DECRETO 998-15 I P.O. | DEL PRIMERO AL CUARTO
 
 TRANSITORIOS DECRETO No. 1007-2015 I P.O. | DEL PRIMERO AL CUARTO
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.E. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.E. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO No. LXVIII/RFLEY/0310/2025 I P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. LXVIII/RFLEY/0310/2025 I P.O. | PRIMERO Y SEGUNDO**

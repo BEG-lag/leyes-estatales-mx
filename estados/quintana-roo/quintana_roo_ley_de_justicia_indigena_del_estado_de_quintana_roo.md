@@ -360,7 +360,7 @@ Mario B. Ramírez Canul. Francisco J. Novelo Ordóñez.
 
 DECRETO 105 DE LA XI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUINTANA ROO EL 20 DE OCTUBRE DE 2006.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
@@ -372,7 +372,7 @@ Francisco A. Flota Medrano Eduardo R. Quián Alcocer.
 
 DECRETO 261 DE LA XI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUINTANA ROO EL 17 DE DICIEMBRE DE 2007.
 
-ARTÍCULO TRANSITORIO:
+**ARTÍCULO TRANSITORIO:**
 
 ÚNICO.- Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado de Quintana Roo.
 

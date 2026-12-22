@@ -2570,8 +2570,6 @@ DIP. RODOLFO BENITO GUERRERO GARCÍA, PRESIDENTE. .- DIP. SALVADOR CALDERÓN GUZ
 
 DECRETO 242, LXIII LEGISLATURA, PERIÓDICO OFICIAL No. 13, DE FECHA 13 DE AGOSTO DE 2006.
 
-\----------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 52, LXVI LEGISLATURA, PERIÓDICO OFICIAL No. 97, DE FECHA 5 DE DICIEMBRE DE 2013.
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 4, 6, 9, 11, 19, 24, 25, 26, 35, 36, 46, 77, 80, 89, 90, 91, 94, 96, 97, 98, 99, 101, 124, 128, 130, 187, 191, 192, 233, 242, 312 y 313; se derogan los artículos 34 y 127; se adicionan los artículos 192 BIS, 313 BIS, 313 BIS1, 315 BIS y 320 BIS de la Ley Ganadera para el Estado de Durango.
@@ -2587,8 +2585,6 @@ El Ciudadano Gobernador Constitucional del Estado sancionará, promulgará y dis
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (12) doce días del mes de noviembre del año (2013) dos mil trece).
 
 DIP. MARCO AURELIO ROSALES SARACCO, PRESIDENTE; DIP. PABLO CESAR AGUILAR PALACIO, SECRETARIO; DIP. ARTURO KAMPFNER DÍAZ, SECRETARIO. RÚBRICAS.
-
-\--------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 128, LXVI LEGISLATURA, PERIODICO OFICIAL No. 28 DE FECHA 6 DE ABRIL DE 2017.
 
@@ -2608,8 +2604,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 
 DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. MAR GRECIA OLIVA GUERRERO, SECRETARIA. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 72, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 22 DE FECHA 17 DE MARZO DE 2019
 
 ARTÍCULO ÚNICO. Se adiciona un segundo párrafo al artículo 296 de la Ley Ganadera para el Estado de Durango para quedar como sigue:
@@ -2627,8 +2621,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 DIP. LUIS IVÁN GURROLA VEGA, PRESIDENTE; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA.
 
 DIP. FRANCISCO JAVIER IBARRA JAQUEZ, SECRETARIA;
-
-\----------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 591, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 53 DE FECHA 4 DE JULIO DE 2021.
 
@@ -2648,8 +2640,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. PABLO CESAR AGUILAR PALACIO, PRESIDENTE; DIP. MARÍA ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. CINTHYA LETICIA MARTELL NEVÁREZ, SECRETARIA. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 276, LXX LEGISLATURA, PERIODICO OFICIAL No. 94 DE FECHA 23 DE NOVIEMBRE DE 2025.
 
 ARTÍCULO ÚNICO: Se reforma la fracción XXXIV, y se adicionan las fracciones XXXVIII y XXXIX, recorriéndose la anterior XXXVIII para pasar a ser fracción XL, del artículo 11 de la Ley Ganadera para el Estado de Durango.
@@ -2666,8 +2656,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GABRIELA VÁZQUEZ CHACÓN PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 515, LXX LEGISLATURA, PERIODICO OFICIAL No. 92 DE FECHA 15 DE NOVIEMBRE DE 2026.
 
 ARTÍCULO ÚNICO: Se reforma el artículo 323, de la Ley Ganadera para el Estado de Durango.
@@ -2683,8 +2671,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (28) veintiocho días del mes de octubre del año (2026) dos mil veintiséis.
 
 DIP. OTNIEL GARCÍA NAVARRO, PRESIDENTE. DIP. JULIÁN CÉSAR RIVAS B NEVÁREZ, SECRETARIO. DIP. IVÁN SOTO MENDÍA SECRETARIO.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 516, LXX LEGISLATURA, PERIODICO OFICIAL No. 92 DE FECHA 15 DE NOVIEMBRE DE 2026.
 

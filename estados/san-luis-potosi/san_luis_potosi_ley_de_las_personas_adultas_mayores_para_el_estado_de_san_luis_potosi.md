@@ -4,7 +4,7 @@ slug: san_luis_potosi_ley_de_las_personas_adultas_mayores_para_el_estado_de_san_
 kind: ley
 jurisdiction: San Luis Potosí
 last_reform: '2026-12-15'
-articles: 64
+articles: 65
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/12/Ley%20de%20las%20Personas%20Adultas%20Mayores%20del%20Estado%20%28al%2015%20de%20diciembre%20de%20%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
@@ -1298,7 +1298,9 @@ El incumplimiento de los preceptos establecidos por esta Ley, será sancionado c
 
 *ADICIONADO, P.O. 04 DE JULIO DE 2009*
 
-ARTICULO 60, En contra de las resoluciones que dicten Ias autoridades previstas en esta Ley, en su respectivo ámbito de competencia, procederá el recurso que establece la Ley de Procedimientos Administrativos del Estado y Municipios de San Luis Potosí.
+###### ARTICULO 60.
+
+En contra de las resoluciones que dicten Ias autoridades previstas en esta Ley, en su respectivo ámbito de competencia, procederá el recurso que establece la Ley de Procedimientos Administrativos del Estado y Municipios de San Luis Potosí.
 
 ## TRANSITORIOS
 

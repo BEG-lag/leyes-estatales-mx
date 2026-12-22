@@ -525,7 +525,7 @@ En la Ciudad de Chihuahua, Palacio de Gobierno del Estado, a los doce días del 
 
 EL GOBERNADOR CONSTITUCIONAL DEL ESTADO. LIC. JAVIER CORRAL JURADO. Rúbrica. EL SECRETARIO GENERAL DE GOBIERNO. MTRO. LUIS FERNANDO MESTA SOULÉ. Rúbrica.
 
-INDICE POR ARTÍCULOS INDICE No. ARTICULOS Capítulo I Disposiciones Generales Del 1 al 4 Capítulo II De las Acciones de Fomento y la Participación de las Organizaciones de la Sociedad Civil, Agrupaciones y Redes Del 5 al 9 Capítulo III Del Registro Estatal de las Organizaciones de la Sociedad Civil, Agrupaciones y Redes Del 10 al 14 Capítulo IV De los Derechos y Obligaciones de las Organizaciones de la Sociedad Civil, Agrupaciones y Redes 15 y 16 Capítulo V Del Consejo Estatal para el Fomento y Participación de las Organizaciones de la Sociedad Civil, Agrupaciones y Redes Del 17 al 28 Capítulo VI De las Infracciones, Sanciones y Medios de Impugnación Del 29 al 32 TRANSITORIOS DEL PRIMERO AL CUARTO |
+INDICE POR ARTÍCULOS |
 
 INDICE | No. ARTICULOS
 

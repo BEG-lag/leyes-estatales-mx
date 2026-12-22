@@ -4,7 +4,7 @@ slug: veracruz_ley_de_salud_del_estado_de_veracruz_de_ignacio_de_la_llave
 kind: ley
 jurisdiction: Veracruz
 last_reform: '2026-12-10'
-articles: 412
+articles: 422
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/LEYDESALUDDELESTADODEVERACRUZ10122026.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
@@ -1226,7 +1226,9 @@ Todos los documentos a que se refiere este Título se regirán de acuerdo a lo q
 
 *ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
-Artículo 73 Quinquidecies. Son obligaciones de las instituciones de salud:
+###### Artículo 73 Quinquidecies.
+
+Son obligaciones de las instituciones de salud:
 
 I. Garantizar el servicio y las instalaciones de calidad, tanto de internamiento como ambulatorias, para la atención debida a los enfermos en situación terminal y, en especial, para la prestación de los cuidados paliativos, llevados a cabo por especialistas;
 
@@ -1236,13 +1238,17 @@ III. Garantizar la capacitación y actualización permanentes de médicos y enfe
 
 *ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
-Artículo 73 Sexidecies. La Secretaría de Salud del Gobierno del Estado de Veracruz realizará las acciones necesarias para que los cuidados paliativos formen parte de los servicios básicos de salud que presten las instituciones, con el objetivo de garantizar atención médica integral a los enfermos.
+###### Artículo 73 Sexidecies.
+
+La Secretaría de Salud del Gobierno del Estado de Veracruz realizará las acciones necesarias para que los cuidados paliativos formen parte de los servicios básicos de salud que presten las instituciones, con el objetivo de garantizar atención médica integral a los enfermos.
 
 Asimismo diseñará programas e implementará acciones para fomentar en los ciudadanos la cultura de los cuidados paliativos.
 
 *ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
-Artículo 73 Septidecies. La Secretaría de Salud del Gobierno del Estado de Veracruz celebrará convenios con instituciones, asociaciones y organizaciones privadas para brindar Atención Pediátrica Especializada, en el cuidado y atención a niños, niñas y adolescentes enfermos en situación terminal.
+###### Artículo 73 Septidecies.
+
+La Secretaría de Salud del Gobierno del Estado de Veracruz celebrará convenios con instituciones, asociaciones y organizaciones privadas para brindar Atención Pediátrica Especializada, en el cuidado y atención a niños, niñas y adolescentes enfermos en situación terminal.
 
 *ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN; G.O. 9 DE NOVIEMBRE DE 2016*
 
@@ -1250,15 +1256,21 @@ Artículo 73 Septidecies. La Secretaría de Salud del Gobierno del Estado de Ver
 
 *ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
-Artículo 73 Octodecies. Los médicos tratantes y el equipo sanitario que preste los cuidados paliativos, para el mejor desempeño de sus servicios, deberán estar debidamente capacitados académica, humana y técnicamente por instituciones autorizadas para ello.
+###### Artículo 73 Octodecies.
+
+Los médicos tratantes y el equipo sanitario que preste los cuidados paliativos, para el mejor desempeño de sus servicios, deberán estar debidamente capacitados académica, humana y técnicamente por instituciones autorizadas para ello.
 
 *ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
-Artículo 73 Novodecies. Los médicos tratantes y el equipo sanitario responsables de otorgar los cuidados paliativos tendrán el derecho de recibir terapia psicológica cuantas veces se requiera, según la situación general en el centro de salud o el caso concreto.
+###### Artículo 73 Novodecies.
+
+Los médicos tratantes y el equipo sanitario responsables de otorgar los cuidados paliativos tendrán el derecho de recibir terapia psicológica cuantas veces se requiera, según la situación general en el centro de salud o el caso concreto.
 
 *ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
-Artículo 73 Vicies. Los médicos tratantes tendrán las siguientes obligaciones:
+###### Artículo 73 Vicies.
+
+Los médicos tratantes tendrán las siguientes obligaciones:
 
 I. Proporcionar toda la información necesaria para que el enfermo en situación terminal pueda tomar una decisión libre e informada sobre su atención, tratamiento y cuidados;
 
@@ -1282,7 +1294,9 @@ X. Las demás que señalen las leyes aplicables.
 
 *ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
-Artículo 73 Unvicies. Los médicos tratantes podrán administrar fármacos paliativos a un enfermo en situación terminal, con el objeto de aliviar el dolor u otros síntomas que presente el paciente durante el avance de su enfermedad.
+###### Artículo 73 Unvicies.
+
+Los médicos tratantes podrán administrar fármacos paliativos a un enfermo en situación terminal, con el objeto de aliviar el dolor u otros síntomas que presente el paciente durante el avance de su enfermedad.
 
 En estos casos será necesario el consentimiento del enfermo, su familia, tutor, representante legal o persona de su confianza.
 
@@ -1290,15 +1304,21 @@ En ningún evento se administrarán tales fármacos con la finalidad de acortar 
 
 *ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
-Artículo 73 Duovicies. El personal médico que deje de proporcionar los cuidados básicos a los pacientes en situación terminal, según el avance de la enfermedad, será sancionado conforme lo establecen las leyes aplicables.
+###### Artículo 73 Duovicies.
+
+El personal médico que deje de proporcionar los cuidados básicos a los pacientes en situación terminal, según el avance de la enfermedad, será sancionado conforme lo establecen las leyes aplicables.
 
 *ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
-Artículo 73 Tercivicies. El personal médico que, por decisión propia, deje de proporcionar el tratamiento o cuidado paliativo sin el consentimiento del enfermo en situación terminal, o en caso que esté impedido para expresar su voluntad, sin el de su familia o persona de confianza, será sancionado conforme lo establecen las leyes aplicables.
+###### Artículo 73 Tercivicies.
+
+El personal médico que, por decisión propia, deje de proporcionar el tratamiento o cuidado paliativo sin el consentimiento del enfermo en situación terminal, o en caso que esté impedido para expresar su voluntad, sin el de su familia o persona de confianza, será sancionado conforme lo establecen las leyes aplicables.
 
 *ADICIONADO, G.O. 9 DE NOVIEMBRE DE 2016*
 
-Artículo 73 Quatervicies. Queda prohibida la práctica de la eutanasia, entendida como homicidio por piedad, así como el suicidio asistido. En tal caso, se estará a lo que señalan las disposiciones penales aplicables.
+###### Artículo 73 Quatervicies.
+
+Queda prohibida la práctica de la eutanasia, entendida como homicidio por piedad, así como el suicidio asistido. En tal caso, se estará a lo que señalan las disposiciones penales aplicables.
 
 ### TITULO CUARTO · RECURSOS HUMANOS PARA LOS SERVICIOS DE SALUD
 

@@ -1001,7 +1001,7 @@ ARTÍCULO SEGUNDO.- Dentro de los 90 días siguientes a la precitada publicació
 
 ARTÍCULO TERCERO.- Se derogan todas las disposiciones que se opongan a la presente ley.
 
-TRANSITORIO DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -1011,7 +1011,7 @@ LEY No. 166, B. O. No.48, sección I, de fecha 15 de diciembre de 2005.
 
 DECRETO No. 148; B. O. No. 10, sección III, de fecha 03 de agosto de 2017, que reforma las fracciones I y II y el párrafo segundo del artículo 88.
 
-I N D I C E
+INDICE
 
 LEY DE FOMENTO PARA EL DESARROLLO FORESTAL, SUSTENTABLE PARA EL ESTADO DE SONORA……………………………………………………………………………………………….….6
 

@@ -116,7 +116,7 @@ Corresponde a la persona titular de la Presidencia del Honorable Tribunal Superi
 
 ## TRANSITORIOS
 
-(Del Decreto relativo a la Ley que crea el Fondo Adicional para el Mejoramiento de la Administración de Justicia en el Estado, publicado en el Periódico Oficial del Estado, el 11 de noviembre de 1980, Número 39, Tomo CCXXIV).
+**(Del Decreto relativo a la Ley que crea el Fondo Adicional para el Mejoramiento de la Administración de Justicia en el Estado, publicado en el Periódico Oficial del Estado, el 11 de noviembre de 1980, Número 39, Tomo CCXXIV).**
 
 Artículo primero. La presente Ley entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado.
 
@@ -130,7 +130,7 @@ Por tanto mando se imprima, publique y circule para sus efectos. Dado en el Pala
 
 **TRANSITORIO**
 
-(Del Decreto del H. Congreso del Estado, por el que, reforma y adiciona el artículo 16 de la Ley que creo el Fondo Adicional para el Mejoramiento de la Administración de Justicia en el Estado, publicado en el Periódico Oficial del Estado, el 08 de septiembre de 1987, Número 20, Tomo CCXXXVII).
+**(Del Decreto del H. Congreso del Estado, por el que, reforma y adiciona el artículo 16 de la Ley que creo el Fondo Adicional para el Mejoramiento de la Administración de Justicia en el Estado, publicado en el Periódico Oficial del Estado, el 08 de septiembre de 1987, Número 20, Tomo CCXXXVII).**
 
 UNICO. El presente Decreto entrará en vigor, al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -140,7 +140,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del Decreto del H. Congreso del Estado, que reforma el artículo 16 de la Ley que crea el Fondo Adicional para el Mejoramiento de la Administración de Justicia en el Estado, publicado en el Periódico Oficial, el 12 de marzo de 2001, Número 5, Tercera Sección, Tomo CCCXI).
+**(Del Decreto del H. Congreso del Estado, que reforma el artículo 16 de la Ley que crea el Fondo Adicional para el Mejoramiento de la Administración de Justicia en el Estado, publicado en el Periódico Oficial, el 12 de marzo de 2001, Número 5, Tercera Sección, Tomo CCCXI).**
 
 Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -152,7 +152,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma los artículos 5, 9,11, 13, 14, 16 y 17 de la Ley que Crea el Fondo Adicional para el Mejoramiento de la Administración de Justicia en el Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 2 de enero de 2024, Número 1, Tercera Sección, Tomo DLXXXV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma los artículos 5, 9,11, 13, 14, 16 y 17 de la Ley que Crea el Fondo Adicional para el Mejoramiento de la Administración de Justicia en el Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 2 de enero de 2024, Número 1, Tercera Sección, Tomo DLXXXV).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

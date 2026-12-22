@@ -206,7 +206,7 @@ IV. La propuesta de pregunta o preguntas a consultar a la ciudadanía para que �
 
 V. La exposición de las razones por las cuales se considera que el acto o decisión correspondiente debe sujetarse a un plebiscito.
 
-###### Artículo 17.
+###### ARTÍCULO 17.
 
 Las solicitudes de plebiscito que se presenten por los ciudadanos señalados en el artículo 14, fracción I y en los incisos b), c), d) y e), de la fracción II de la presente Ley, deberán contener:
 
@@ -686,7 +686,7 @@ C. FELIPE DE J. MANZANAREZ RODRÍGUEZ
 
 DIPUTADO SECRETARIO
 
-TRANSITORIOS DE LAS REFORMAS:
+**TRANSITORIOS DE LAS REFORMAS:**
 
 (Decreto No. 564, publicado en el P.O. “El Estado de Sinaloa” No. 103, de fecha 25 de agosto de 2023). NOTA: Las reformas y adiciones inherentes a la presente Ley se encuentran contenidas en el Artículo Segundo de contenido.
 

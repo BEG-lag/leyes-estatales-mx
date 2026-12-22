@@ -1227,7 +1227,7 @@ En caso de que el Instituto de Innovación y Competitividad deje de cumplir sus 
 
 En su caso, se podrá proponer al Congreso del Estado, mediante formal iniciativa, la fusión o escisión del Instituto de Innovación y Competitividad, cuando su actividad combinada o separada, según sea el caso, redunde en un incremento de eficiencia y productividad.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial del Estado.
 
@@ -1259,7 +1259,7 @@ Publicado en el Periódico Oficial del Estado No. 92 del 16 de noviembre de 2024
 
 ARTÍCULO ÚNICO.- Se REFORMAN los artículos 2, fracción XVIII; 7, fracción III; 22, párrafo segundo, fracción XVII; 32, fracciones V y VIII; 34, párrafo primero y fracción III; 36, párrafo primero y la fracción IV; se ADICIONAN a los artículos 2, la fracción XLVII; 19, la fracción V; 36, primer párrafo, los incisos a) y b) y un segundo párrafo; se DEROGAN los artículos 2, fracción XVII; 34, fracción I; y 35; todos de la Ley de Ciencia, Tecnología e Innovación del Estado de Chihuahua.
 
-## TRANSITORIOS
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1281,7 +1281,7 @@ Publicado en el Periódico Oficial del Estado No. 92 del 16 de noviembre de 2024
 
 ARTÍCULO ÚNICO.- Se REFORMA el artículo 36, párrafo segundo, fracciones II y III, inciso j; se ADICIONAN a los artículos 8, un párrafo tercero; 36, párrafo segundo, fracción III, el inciso k; ambos de la Ley de Ciencia, Tecnología e Innovación del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

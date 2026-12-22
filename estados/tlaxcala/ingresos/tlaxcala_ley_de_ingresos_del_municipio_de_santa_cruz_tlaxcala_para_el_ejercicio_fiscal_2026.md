@@ -731,8 +731,6 @@ b) Refrendo de la misma, 100.00 UMA.
 
 Se consideran establecimientos comerciales o de servicio con puntos de venta y/o distribución, las personas físicas o morales que aun no teniendo su domicilio fiscal dentro del territorio del Municipio comercien, distribuyan, otorguen, almacenen, promocionen o ejerzan la venta de productos y/o servicios dentro del mismo; ya sea directamente, a través de terceros, en unidades móviles, o por cualquier medio de trasporte. Quedando sujetas las ventas a través de medios electrónicos o de tecnologías de la información, y
 
-.
-
 X. Tratándose del comercio ambulante o móvil se otorgará un permiso provisional para el ejercicio del comercio en zonas que el Municipio destine para ésto, siempre que no afecten a terceros o a la vía
 
 pública, por lo que se estará a lo siguiente:

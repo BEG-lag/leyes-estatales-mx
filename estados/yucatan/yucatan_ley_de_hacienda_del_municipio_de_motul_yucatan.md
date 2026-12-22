@@ -2622,7 +2622,7 @@ Publicado el 27 de Diciembre de 2019
 
 ARTÍCULO CUARTO.- Se deroga la fracción X del artículo 40; se reforma el artículo 47; el artículo 48 y se adiciona una fracción XVIII al artículo 83, todos de la Ley de Hacienda para el Municipio de Motul, Yucatán, para quedar como sigue:
 
-**T R A N S I T O R I O S :**
+**TRANSITORIOS :**
 
 ARTÍCULO PRIMERO.- Este Decreto entrará en vigor el día primero de enero del año 2020, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -2798,7 +2798,7 @@ ARTÍCULO DÉCIMO SEXTO.- Se reforma la tabla relativa a predios rústicos conte
 
 ARTÍCULO DÉCIMO SÉPTIMO.- Se reforman la denominación de la Sección Segunda, Capitulo Segundo, Título Segundo y el artículo 74, ambos de la Ley de Hacienda del Municipio de Yaxcabá, Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo Primero.- Este decreto entrará en vigor el día siguiente de su publicación, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -2848,7 +2848,7 @@ Artículo Sexto.- Se reforman las fracciones XV y XVIII del artículo 91, y se a
 
 Artículo Séptimo.- Se reforma el numeral 37 del artículo 73; se reforma el artículo 91; se reforma el artículo 112; se adiciona el inciso a) a la fracción I, y se adiciona un último párrafo al artículo 123, y se adiciona el artículo 178 Bis, todos de la Ley de Hacienda para el Municipio de Valladolid, Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero. Este decreto entrará en vigor el día siguiente de su publicación, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -2878,7 +2878,7 @@ Publicado en el Diario Oficial del Gobierno del Estado de Yucatán
 
 el 30 de diciembre de 2024
 
-D E C R E T O
+DECRETO
 
 Por el que se reforman las Leyes de Hacienda de los Municipios de Hunucmá, Motul, Progreso, Tecoh, Tixpéual, Uayma, Yaxcabá y Yobaín, todas del Estado de Yucatán.
 
@@ -2896,7 +2896,7 @@ ARTÍCULO SEXTO.- Se reforman los artículos 47, 61; la fracción IV del artícu
 
 ARTÍCULO SÉPTIMO.- Se adiciona un párrafo segundo al Artículo 67; se reforma el artículo 68 y la fracción III del Artículo 69, y se adiciona un párrafo segundo al Artículo 70, todos de la Ley de Hacienda del Municipio de Yaxcabá, Yucatán, para quedar en los términos siguientes:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo Primero.- Este Decreto, entrará en vigor el primero de enero del año 2025, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -2948,7 +2948,7 @@ Artículo décimo primero. Se reforma la denominación de la Sección Segunda, d
 
 Artículo décimo segundo.- Se reforman los artículos 31, 32, 41, 67; se adiciona la Sección Décima Tercera denominada “Derechos para realizar Servicios de Labores Topográficas” conteniendo los artículos 120 BIS, 120 BIS 1, 120 BIS 2 y 120 BIS 3, se reforma el artículo 142, todos de la Ley de Hacienda del Municipio de Telchac Puerto, Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero.- Este decreto entrará en vigor el día primero de enero del año dos mil veintiséis, previa publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 

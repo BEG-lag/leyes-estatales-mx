@@ -14,6 +14,8 @@ audit_date: '2026-12-19'
 
 # Ley de Filmaciones de la Ciudad de México
 
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
 ###### Artículo 1.
 
 Las disposiciones de esta Ley son de orden público, interés social y de observancia general en el Distrito Federal; tienen por objeto regular las acciones que tiendan a desarrollar el sector audiovisual en sus diversas manifestaciones, así como mejorar los servicios públicos y agilizar los procedimientos administrativos vinculados con la planeación, filmación y producción de obras audiovisuales.
@@ -132,7 +134,7 @@ Todo acto de interpretación de las disposiciones de la presente Ley, deberá pr
 
 Son de aplicación supletoria a la presente Ley, la Ley del Procedimiento Administrativo del Distrito Federal, la Ley de Fomento Cultural del Distrito Federal, la Ley de Fomento para el Desarrollo Económico y la Ley de Fomento al Cine en el Distrito Federal.
 
-T Í T U L O S E G U N D O D E L A S A U T O R I D A D E S
+### TÍTULO SEGUNDO · DE LAS AUTORIDADES
 
 ###### Artículo 6.
 
@@ -236,9 +238,9 @@ IV. Acordar las medidas de simplificación administrativa que incentiven y facil
 
 V. Las demás que le otorgue esta Ley y otros ordenamientos jurídicos aplicables.
 
-T Í T U L O T E R C E R O D E L A C O M I S I O N D E F I L M A C I O N E S D E L A C I U D A D D E M É X I C O
+### TÍTULO TERCERO · DE LA COMISION DE FILMACIONES DE LA CIUDAD DE MÉXICO
 
-C A P Í T U L O I D I S P O S I C I O N E S G E N E R A L E S
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 12.
 
@@ -252,7 +254,7 @@ I. El Consejo Directivo; y
 
 II. La Dirección General.
 
-C A P Í T U L O I I D E L C O N S E J O D I R E C T I V O
+#### CAPÍTULO II · DEL CONSEJO DIRECTIVO
 
 ###### Artículo 14.
 
@@ -366,7 +368,7 @@ XV. Aprobar su Reglas de Operación; y
 
 XVI. Las demás que le atribuyan esta Ley, el Jefe de Gobierno, sus Reglas de Operación y los demás ordenamientos aplicables.
 
-C A P Í T U L O I I I D E L D I R E C T O R G E N E R A L
+#### CAPÍTULO III · DEL DIRECTOR GENERAL
 
 ###### Artículo 17.
 
@@ -448,9 +450,9 @@ XXII. Las demás que le atribuyan esta Ley y los demás ordenamientos aplicables
 
 *Fracción modificada y publicada en la GOCDMX el 19 de julio de 2024*
 
-T Í T U L O C U A R T O D E L A S F I L M A C I O N E S E N E L D I S T R I T O F E D E R A L
+### TÍTULO CUARTO · DE LAS FILMACIONES EN EL DISTRITO FEDERAL
 
-C A P Í T U L O I D I S P O S I C I O N E S G E N E R A L E S
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 20.
 
@@ -486,7 +488,7 @@ La presentación del Aviso o la expedición del Permiso no eximen a los producto
 
 Cuando por causas de fuerza mayor o caso fortuito se justifique la modificación de las condiciones establecidas en el Aviso o Permiso concedidos previamente por la Comisión, el titular de los mismos podrá solicitar a este órgano la autorización de las modificaciones conducentes, de acuerdo con el procedimiento previsto para tal efecto en el Reglamento.
 
-C A P Í T U L O I I D E L O S A V I S O S D E F I L M A C I Ó N E N E L D I S T R I T O F E D E R A L
+#### CAPÍTULO II · DE LOS AVISOS DE FILMACIÓN EN EL DISTRITO FEDERAL
 
 ###### Artículo 25.
 
@@ -520,7 +522,7 @@ Una vez presentado el Aviso, la Comisión deberá sellar el Formato Único de Av
 
 Se tendrá por no presentado el Aviso de Filmación y por lo tanto no surtirá efectos legales, cuando ocurra alguna de las causas previstas en el artículo 33, excepto la señalada en la fracción I.
 
-C A P Í T U L O I I I D E L O S P E R M I S O S D E F I L M A C I Ó N E N E L D I S T R I T O F E D E R A L
+#### CAPÍTULO III · DE LOS PERMISOS DE FILMACIÓN EN EL DISTRITO FEDERAL
 
 ###### Artículo 29.
 
@@ -578,7 +580,7 @@ La vigencia del Permiso de Filmación, podrá prorrogarse mediante la presentaci
 
 El procedimiento para conceder la prórroga se sustentará en las disposiciones aplicables en el otorgamiento del permiso, en tanto que el periodo de prórroga únicamente se referirá a la obra audiovisual contemplada en el Permiso objeto de la misma.
 
-C A P Í T U L O I V D E L O S P E R M I S O S U R G E N T E S D E F I L M A C I Ó N E N E L D I S T R I T O F E D E R A L
+#### CAPÍTULO IV · DE LOS PERMISOS URGENTES DE FILMACIÓN EN EL DISTRITO FEDERAL
 
 ###### Artículo 36.
 
@@ -596,13 +598,13 @@ Una vez presentada la solicitud de Permiso, la Comisión deberá comunicar a Seg
 
 En caso de ser otorgado el permiso, esta resolución deberá ser comunicada a Seguridad Pública y a la Delegación correspondiente, mediante los medios institucionales que garanticen a estas instancias el conocimiento previo de la filmación.
 
-C A P Í T U L O V D E L A S F I L M A C I O N E S E N E L C E N T R O H I S T Ó R I C O
+#### CAPÍTULO V · DE LAS FILMACIONES EN EL CENTRO HISTÓRICO
 
 ###### Artículo 39.
 
 El cumplimiento de los plazos y procedimientos previstos en esta Ley para la presentación de los Avisos y el otorgamiento de Permisos, Prórrogas y Modificaciones de Permiso, estarán supeditados a los horarios de circulación establecidos para el Centro Histórico y a los trámites que la Comisión deba gestionar ante las autoridades federales y locales competentes, para poder realizar la filmación solicitada dentro de este perímetro.
 
-C A P Í T U L O V I D E L A S C A U S A S D E N U L I D A D D E L O S A V I S O S Y R E V O C A C I Ó N D E L O S P E R M I S O S D E F I L M A C I Ó N
+#### CAPÍTULO VI · DE LAS CAUSAS DE NULIDAD DE LOS AVISOS Y REVOCACIÓN DE LOS PERMISOS DE FILMACIÓN
 
 ###### Artículo 40.
 
@@ -628,7 +630,7 @@ La revocación será dictada únicamente por la Comisión en términos de lo pre
 
 La Comisión podrá supervisar en cualquier momento, el cumplimiento de las disposiciones de esta Ley, así como las condiciones y actividades amparadas por el Aviso, Permiso, Permiso Urgente, Prorroga o Modificación de Permiso.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 ARTÍCULO PRIMERO. - La presente Ley entrará en vigor el 1 de abril de 2009. Para su mayor difusión, publíquese en el Diario Oficial de la Federación.
 
@@ -642,7 +644,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los once días del me
 
 En cumplimiento de lo dispuesto por los artículos 122, Apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49, 52 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, y para su debida publicación y observancia, expido el presente Decreto Promulgatorio, firmado en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los doce días del mes de febrero del año dos mil nueve.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ÁNGEL ÁVILA PÉREZ.- FIRMA.- EL SECRETARIO DE FINANZAS, MARIO M. DELGADO CARRILLO.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, MANUEL MONDRAGÓN Y KALB.- FIRMA.- LA SECRETARIA DE CULTURA, ELENA CEPEDA DE LEÓN. - FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE FILMACIONES DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 9 DE MAYO DE 2012.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE FILMACIONES DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 9 DE MAYO DE 2012.**
 
 PRIMERO. - Remítase al Jefe de Gobierno del Distrito Federal para su debida publicación en la Gaceta Oficial del Distrito Federal y para su mayor difusión en el Diario Oficial del la Federación.
 
@@ -654,7 +656,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veintidós días 
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los treinta días del mes de abril del año dos mil doce.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO DEL DISTRITO FEDERAL, HÉCTOR SERRANO CORTÉS.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, MANUEL MONDRAGÓN Y KALB.- FIRMA.- LA SECRETARIA DE CULTURA, ELENA CEPEDA DE LEÓN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA LA DENOMINACIÓN DE LEY, LAS FRACCIONES I, II, III, IV, V Y VI ASÍ COMO LOS INCISOS C Y D DE LA FRACCIÓN VI Y EL PÁRRAFO SEGUNDO DEL ARTÍCULO 14; LOS PÁRRAFOS SEGUNDO, TERCERO, CUARTO Y QUINTO DEL ARTÍCULO 15; LAS FRACCIONES III, IV, VIII, XVII Y XXI DEL ARTÍCULO 19; SE ADICIONAN LAS FRACCIONES I BIS Y IV BIS AL ARTÍCULO 4 Y UNA FRACCIÓN XXI BIS AL ARTÍCULO 19 Y SE DEROGAN LOS INCISOS F Y G DE LA FRACCIÓN VI DEL ARTÍCULO 14, DE LA LEY DE FILMACIONES DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 19 DE JULIO DE 2024.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA LA DENOMINACIÓN DE LEY, LAS FRACCIONES I, II, III, IV, V Y VI ASÍ COMO LOS INCISOS C Y D DE LA FRACCIÓN VI Y EL PÁRRAFO SEGUNDO DEL ARTÍCULO 14; LOS PÁRRAFOS SEGUNDO, TERCERO, CUARTO Y QUINTO DEL ARTÍCULO 15; LAS FRACCIONES III, IV, VIII, XVII Y XXI DEL ARTÍCULO 19; SE ADICIONAN LAS FRACCIONES I BIS Y IV BIS AL ARTÍCULO 4 Y UNA FRACCIÓN XXI BIS AL ARTÍCULO 19 Y SE DEROGAN LOS INCISOS F Y G DE LA FRACCIÓN VI DEL ARTÍCULO 14, DE LA LEY DE FILMACIONES DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 19 DE JULIO DE 2024.**
 
 Primero. Remítase a la persona titular de la Jefatura de Gobierno de la Ciudad de México, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

@@ -910,11 +910,11 @@ Artículo Segundo.- El titular del Poder Ejecutivo Estatal y los ayuntamientos c
 
 Artículo Tercero.- Se derogan todas aquellas disposiciones que contravengan la presente Ley.
 
-TRANSITORIO DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIO DEL DECRETO 180
+**TRANSITORIO DEL DECRETO 180**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -926,7 +926,7 @@ DECRETO No. 148; B. O. No. 10, sección III, de fecha 03 de agosto de 2017, que 
 
 DECRETO No. 180; B. O. No. 20, sección V, de fecha 11 de marzo de 2021, que reforman los artículos 13, fracciones XV y XX y 41 y se adiciona el artículo 65 BIS.
 
-I N D I C E
+INDICE
 
 LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS
 
@@ -981,8 +981,6 @@ DE ESPECTACULOS PUBLICOS………………………………………………�
 CAPÍTULO I………………………………………………………………………….………………….17
 
 DE LOS ESPECTÁCULOS DEPORTIVOS.………………………………………..………………..17
-
-.
 
 CAPÍTULO II………………………………………………………………………....…………………17
 

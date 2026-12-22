@@ -304,7 +304,7 @@ El Secretario de Desarrollo Económico
 
 ING. ERNESTO ORTEGÓN C.
 
-TRANSITORIOS DE LAS REFORMAS:
+**TRANSITORIOS DE LAS REFORMAS:**
 
 (Decreto No. 337, publicado en el P. O. No. 45, de fecha 14 de abril del 2000).
 
@@ -340,13 +340,13 @@ Sexto. Los Ayuntamientos, dentro de los 180 días siguientes a la publicación d
 
 Lo anterior, con excepción de aquellos titulares de los órganos internos de control de los organismos que ejercen recursos públicos que se encontraban en funciones a la entrada en vigor del Decreto por el que se reforman, adicionan, y derogan diversas disposiciones de la Constitución Política del Estado de Sinaloa, en materia de combate a la corrupción, publicado en el Periódico Oficial “El Estado de Sinaloa” el 17 de marzo de 2017, los cuales continuarán en su encargo en los términos en los que fueron nombrados.
 
-(Del Decreto No. 332, publicado en el Periódico Oficial No. 163, de fecha 27 de diciembre del 2017).
+**(Del Decreto No. 332, publicado en el Periódico Oficial No. 163, de fecha 27 de diciembre del 2017).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-(Del Decreto No. 827, publicado en el Periódico Oficial No. 115, de fecha 17 de septiembre del 2018).
+**(Del Decreto No. 827, publicado en el Periódico Oficial No. 115, de fecha 17 de septiembre del 2018).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 

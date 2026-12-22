@@ -50,7 +50,7 @@ VII. Sociedades de Proyecto: Significa cada una de las entidades a las que el Fi
 
 ###### Artículo 5.
 
-La organización, el funcionamiento y la operación administrativa del Fondo Soberano, se sujetará a esta Ley y a los Estatutos sociales, así como a los lineamientos, reglamentos, políticas y el contrato del FINN, siempre y cuando no se opongan a las disposiciones de la presente Ley.
+La organización, el funcionamiento y la operación administrativa del Fondo Soberano, se sujetará a esta Ley y a los Estatutos sociales, así como a los lineamientos, reglamentos, políticas y el contrato del FINN, siempre y cuando no se opongan a las disposiciones de la presente Ley.
 
 El Fondo Soberano tendrá las atribuciones siguientes:
 

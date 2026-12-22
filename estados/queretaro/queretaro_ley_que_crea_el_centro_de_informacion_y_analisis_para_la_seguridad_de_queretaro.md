@@ -112,7 +112,7 @@ XXV. Compartir la información, sobre seguridad pública que corresponda, a trav
 
 XXVI. Coordinar el Registro Público Vehicular en el Estado; (Ref. P. O. No. 42, 10-VI-22)
 
-XXVII. Establecer los lineamientos para la instalación de los arcos lectores de identificación por radiofrecuencias (RFID) y sistemas de lectura de matrículas (LPR), que se pretendan colocar y poner en funcionamiento en el estado de Querétaro; (Ref. P.O. No. 93, 27-IX-
+XXVII. Establecer los lineamientos para la instalación de los arcos lectores de identificación por radiofrecuencias (RFID) y sistemas de lectura de matrículas (LPR), que se pretendan colocar y poner en funcionamiento en el estado de Querétaro; (Ref. P.O. No. 93, 27-IX- 24)
 
 XXVIII. Promover la implementación y ejecución, en los términos de las disposiciones jurídicas aplicables y la suficiencia presupuestaria, el servicio profesional de carrera para el personal adscrito al Centro cuyas funciones sean de atención a las líneas de emergencia 9-1-1, 089, despacho, videovigilancia o cualquier otra semejante de gestión, atención y respuesta de emergencias. (Adición P.O. No. 93, 27-IX-24)
 

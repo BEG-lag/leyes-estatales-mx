@@ -4,7 +4,7 @@ slug: campeche_ley_de_agua_potable_y_alcantarillado_del_estado_de_campeche
 kind: ley
 jurisdiction: Campeche
 last_reform: '2017-06-05'
-articles: 127
+articles: 128
 source: https://legislacion.congresocam.gob.mx/~documents/leyes/ley-de-agua-potable-y-alcantarillado/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
@@ -16,6 +16,14 @@ numbering_gaps:
 ---
 
 # Ley de Agua Potable y Alcantarillado del Estado de Campeche
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO I · OBJETO DE LA LEY
+
+###### ARTÍCULO 1.
+
+Las disposiciones de esta ley son de orden público e interés social y regulan en el Estado Libre y Soberano de Campeche los servicios públicos de agua potable y alcantarillado.
 
 ###### ARTÍCULO 2.
 

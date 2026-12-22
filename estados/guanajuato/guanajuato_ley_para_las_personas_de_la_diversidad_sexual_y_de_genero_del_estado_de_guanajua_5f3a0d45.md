@@ -94,7 +94,7 @@ I. Accesibilidad universal. Se garantizará a las personas de la diversidad sexu
 
 II. Autonomía. Las acciones que se realicen en beneficio de las personas de la diversidad sexual y de género deberán orientarse a fortalecer su independencia y su desarrollo personal y comunitario;
 
-III. Complementariedad. Los derechos reconocidos en los diversos cuerpos jurídicos internacionales, nacionales y locales no se excluyen entre sí, se perfeccionan en su coexistencia;
+III. Complementariedad. Los derechos reconocidos en los diversos cuerpos jurídicos internacionales, nacionales y locales no se excluyen entre sí, se perfeccionan en su coexistencia;
 
 IV. Dignidad humana. Implica la comprensión de la persona como titular y sujeto de derechos;
 

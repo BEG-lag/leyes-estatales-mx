@@ -14,6 +14,10 @@ audit_date: '2026-12-19'
 
 # Ley de Protección a la Salud de los No Fumadores en el Distrito Federal
 
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO ÚNICO · Disposiciones Generales
+
 ###### Artículo 1.
 
 La presente Ley es de orden público e interés general y tiene por objeto:
@@ -100,9 +104,9 @@ XI. Productos de tabaco: considera los bienes preparados totalmente o en parte u
 
 XII. Patrocinio del tabaco: es toda forma de aportación o contribución directa o indirecta a cualquier acto, actividad o persona con el fin o efecto de promover un producto de tabaco.
 
-T Í T U L O S E G U N D O A T R I B U C I O N E S D E L A A U T O R I D A D
+### TÍTULO SEGUNDO · ATRIBUCIONES DE LA AUTORIDAD
 
-C A P Í T U L O P R I M E R O D e l a d i s t r i b u c i ó n d e c o m p e t e n c i a s y d e l a s a t r i b u c i o n e s
+#### CAPÍTULO PRIMERO · De la distribución de competencias y de las atribuciones
 
 ###### Artículo 6.
 
@@ -176,7 +180,7 @@ II. Aplicar las sanciones que se deriven del incumplimiento de esta Ley.
 
 Para el procedimiento de sanción, que sea competencia del Juez Cívico, se seguirá lo establecido en la Ley de Justicia Cívica para el Distrito Federal.
 
-C A P Í T U L O S E G U N D O P r o g r a m a c o n t r a e l t a b a q u i s m o
+#### CAPÍTULO SEGUNDO · Programa contra el tabaquismo
 
 ###### Artículo 9 Bis.
 
@@ -256,9 +260,9 @@ c) El conocimiento de los riesgos para la salud asociados al consumo de tabaco y
 
 La información a que se refiere el presente artículo deberá integrarse en el sistema de información sobre adicciones.
 
-T Í T U L O T E R C E R O M E D I D A S P A R A L A P R O T E C C I Ó N A L O S N O F U M A D O R E S
+### TÍTULO TERCERO · MEDIDAS PARA LA PROTECCIÓN A LOS NO FUMADORES
 
-C A P Í T U L O P R I M E R O P r o h i b i c i o n e s
+#### CAPÍTULO PRIMERO · Prohibiciones
 
 ###### Artículo 10.
 
@@ -310,7 +314,7 @@ La publicidad de tabaco que incluye espectaculares, murales, paradas y estacione
 
 Derogado.
 
-C A P Í T U L O S E G U N D O D e l a s o b l i g a c i o n e s
+#### CAPÍTULO SEGUNDO · De las obligaciones
 
 ###### Artículo 13.
 
@@ -370,7 +374,7 @@ Los alumnos, maestros, integrantes de las asociaciones de padres de familia de l
 
 En los locales cerrados y establecimientos en los que se expenden alimentos y bebidas para su consumo en el lugar, los propietarios, poseedores o responsables de la negociación deberán colocar dentro de los mismos en lugares visibles letreros y señalamientos relativos a la prohibición de fumar.
 
-C A P Í T U L O T E R C E R O D e l o s Ó r g a n o s d e G o b i e r n o d e l D i s t r i t o F e d e r a l
+#### CAPÍTULO TERCERO · De los Órganos de Gobierno del Distrito Federal
 
 ###### Artículo 21.
 
@@ -396,9 +400,9 @@ El Jefe de Gobierno del Distrito Federal deberá garantizar, que los recursos ec
 
 Los funcionarios y servidores públicos que violen lo dispuesto en la presente Ley serán sancionados por el órgano de control interno que les corresponda.
 
-T Í T U L O C U A R T O D E L A S S A N C I O N E S
+### TÍTULO CUARTO · DE LAS SANCIONES
 
-C A P Í T U L O P R I M E R O D e l o s t i p o s d e s a n c i o n e s
+#### CAPÍTULO PRIMERO · De los tipos de sanciones
 
 ###### Artículo 27.
 
@@ -430,7 +434,7 @@ IV. Arresto por 36 horas.
 
 En el caso de reincidencia, se aplicará el doble del monto de la sanción impuesta, en caso de repetir la conducta sancionada, procede arresto hasta por 36 horas.
 
-C A P Í T U L O S E G U N D O D e l m o n t o d e l a s s a n c i o n e s
+#### CAPÍTULO SEGUNDO · Del monto de las sanciones
 
 ###### Artículo 30.
 
@@ -448,7 +452,7 @@ Se sancionará con multa equivalente de treinta a cien veces la Unidad de Cuenta
 
 En los casos de reincidencia en el periodo de un año, se aplicará hasta el doble de la sanción originalmente impuesta; en caso de segunda reincidencia, procederá la revocación de la concesión o permiso.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 ARTÍCULO PRIMERO.- Túrnese al Jefe de Gobierno del Distrito Federal para su promulgación y publicación en la Gaceta Oficial del Distrito Federal y en el Diario Oficial de la Federación, para su mayor difusión.
 
@@ -468,7 +472,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los treinta días del
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67 fracción II, del Estatuto de Gobierno del Distrito Federal, y para su debida publicación y observancia, expido el presente Decreto Promulgatorio, en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los trece días del mes de enero de dos mil cuatro. EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, LIC. ANDRÉS MANUEL LÓPEZ OBRADOR.-FIRMA.- EL SECRETARIO DE GOBIERNO, ALEJANDRO ENCINAS RODRÍGUEZ.- FIRMA.- LA SECRETARIA DE SALUD, ASA EBBA CHRISTINA LAURELL.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA Y ADICIONA LA LEY DE PROTECCIÓN A LA SALUD DE LOS NO FUMADORES EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 1 DE NOVIEMBRE DE 2007.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA Y ADICIONA LA LEY DE PROTECCIÓN A LA SALUD DE LOS NO FUMADORES EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 1 DE NOVIEMBRE DE 2007.**
 
 PRIMERO.- La Asamblea Legislativa del Distrito Federal en un plazo no mayor a 60 días naturales, deberá realizar las adecuaciones legales correspondientes a la Ley para el Funcionamiento de Establecimientos Mercantiles del Distrito Federal, a fin de armonizar su contenido con las reformas de este decreto.
 
@@ -478,7 +482,7 @@ TERCERO.- El Gobierno del Distrito Federal deberá expedir el Reglamento corresp
 
 CUARTO.- La Asamblea Legislativa del Distrito Federal considerará en el Presupuesto de Egresos 2008, una partida presupuestal para promover la creación de los centros delegacionales contra el tabaquismo y para las clínicas y servicios para la atención de fumador, previstos en el artículo 7 fracciones VIII y IX de esta Ley.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA Y ADICIONA LA LEY PARA EL FUNCIONAMIENTO DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL Y SE REFORMA LA LEY DE PROTECCIÓN A LA SALUD DE LOS NO FUMADORES DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 11 DE ENERO DE 2008.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA Y ADICIONA LA LEY PARA EL FUNCIONAMIENTO DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL Y SE REFORMA LA LEY DE PROTECCIÓN A LA SALUD DE LOS NO FUMADORES DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 11 DE ENERO DE 2008.**
 
 PRIMERO. Publíquese en la Gaceta Oficial del Distrito Federal.
 
@@ -488,7 +492,7 @@ TERCERO. Publíquese para su mayor difusión en el Diario Oficial de la Federaci
 
 CUARTO. Los Titulares de los Establecimientos Mercantiles de coexistencia con fumadores, contarán con un plazo de seis meses a partir de que entre en vigor el presente decreto para hacer las modificaciones correspondientes. Una vez recibida la solicitud de acondicionamiento para llevar a cabo la separación física entre fumadores y no fumadores por parte del Titular del Establecimiento, las autoridades delegacionales deberán responder a la misma en un plazo máximo que no exceda de 48 horas. En caso de que el Titular del Establecimiento no sea notificado de la respuesta a su solicitud, se entenderá que la misma es procedente, sin mayor trámite.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN LA LEY DE PROTECCIÓN A LA SALUD DE LOS NO FUMADORES DEL DISTRITO FEDERAL Y LA LEY PARA EL FUNCIONAMIENTO DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 4 DE MARZO DE 2008.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN LA LEY DE PROTECCIÓN A LA SALUD DE LOS NO FUMADORES DEL DISTRITO FEDERAL Y LA LEY PARA EL FUNCIONAMIENTO DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 4 DE MARZO DE 2008.**
 
 PRIMERO.- Publíquese en el Gaceta Oficial del Distrito Federal y para su mayor difusión en el Diario Oficial de la Federación.
 
@@ -498,13 +502,13 @@ TERCERO.- Se deroga el Artículo Cuarto Transitorio del Decreto por el que se re
 
 CUARTO.- La Asamblea Legislativa del Distrito Federal y el Gobierno del Distrito Federal implementarán una campaña permanente para dar a conocer los derechos y obligaciones que se derivan por la entrada en vigor del presente Decreto. En dicha campaña no podrán emplearse colores partidistas y se pondrá énfasis para que los adultos no fumen dentro de un vehículo cuando vaya un menor adentro.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA Y ADICIONA LA LEY DE PROTECCIÓN A LA SALUD DE LOS NO FUMADORES EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 3 DE OCTUBRE DE 2008.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA Y ADICIONA LA LEY DE PROTECCIÓN A LA SALUD DE LOS NO FUMADORES EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 3 DE OCTUBRE DE 2008.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal y para mayor difusión en el Diario Oficial de la Federación.
 
 SEGUNDO.- El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 
@@ -514,7 +518,9 @@ TERCERO.- Las reformas contenidas en el presente decreto no se aplicarán de man
 
 CUARTO.- Las referencias que se hagan del salario mínimo en las normas locales vigentes, incluso en aquellas pendientes de publicar o de entrar en vigor, se entenderán hechas a la Unidad de Cuenta de la Ciudad de México, a partir de la entrada en vigor del presente Decreto.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA LA DENOMINACIÓN DE DIVERSAS DISPOSICIONES DE LA LEY DE PROTECCIÓN A LA SALUD DE LOS NO FUMADORES EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 17 DE DICIEMBRE DE Primero. Publíquese en la Gaceta Oficial de la Ciudad de México para su difusión.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA LA DENOMINACIÓN DE DIVERSAS DISPOSICIONES DE LA LEY DE PROTECCIÓN A LA SALUD DE LOS NO FUMADORES EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 17 DE DICIEMBRE DE 2019.**
+
+Primero. Publíquese en la Gaceta Oficial de la Ciudad de México para su difusión.
 
 Segundo. El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 

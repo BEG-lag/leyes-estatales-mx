@@ -1146,7 +1146,7 @@ Publicado en el Diario Oficial del Estado el 20 de diciembre de 2007
 
 ARTÍCULO ÚNICO.- Se reforman las fracciones I, IV, V, VI, XI y XII, se deroga la fracción II y se adicionan las fracciones XIII y XIV al artículo 3; se reforman los artículos 5, 7, 9, 20 y 24; se adiciona un Capítulo III denominado “De la Seguridad en las Vías Terrestres de Circulación” al Título Tercero, que comprende los artículos 29 BIS, 29 TER y 29 QUATER; se reforma la fracción IX del artículo 36, se reforman las fracciones b) y c), y se adiciona el inciso d) a la fracción III del artículo 43; se reforma la fracción VI del artículo 50; se reforma la fracción I y su inciso c) del artículo 67; la fracción V y se adicionan las fracciones VI, VII y VIII del artículo 73, todos de la Ley de Vías Terrestres del Estado de Yucatán, para quedar como siguen:
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 Artículo Primero.- Este Decreto entrará vigor el primer día hábil del mes de enero del año 2008, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -1194,7 +1194,7 @@ Publicado en el Diario Oficial del Gobierno del Estado
 
 el 04 de enero de 2021.
 
-D E C R E T O
+DECRETO
 
 Por el que se modifica la Ley de Mejora Regulatoria para el Estado de Yucatán, la Ley de Salud del Estado de Yucatán, la Ley de Vías Terrestres del Estado de Yucatán, la Ley de Actos y Procedimientos Administrativos del Estado de Yucatán, la Ley de Protección al Medio Ambiente del Estado de Yucatán, la Ley de Gestión Integral de los Residuos en el Estado de Yucatán y la Ley que crea el Instituto de Seguridad Jurídica Patrimonial del Estado de Yucatán, en materia de mejora regulatoria y simplificación administrativa.
 

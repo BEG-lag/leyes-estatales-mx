@@ -4,7 +4,7 @@ slug: queretaro_ley_de_la_agencia_de_movilidad_y_modalidades_de_transporte_publi
 kind: ley
 jurisdiction: Querétaro
 last_reform: '2025-12-30'
-articles: 288
+articles: 294
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-035.pdf
 publisher: Legislatura del Estado de Querétaro
 captured: '2026-12-19'
@@ -164,7 +164,7 @@ usuarias como de bienes y mercancías, optimizando los recursos ambientales y ec
 
 VI. Equidad. Reconocer condiciones y aspiraciones diferenciadas para lograr el ejercicio de iguales derechos y oportunidades, tanto para mujeres y hombres, así como otros grupos en situación de vulnerabilidad; (Ref. P. O. No. 88, 21-XII-22)
 
-VII. Habitabilidad. Generar condiciones para que las vías cumplan con las funciones de movilidad y creación de espacio público de calidad, a través de la interacción social, la diversidad de actividades y la articulación de servicios, equipamientos e infraestructura; (Ref. P. O. No. 88, 21-XII-
+VII. Habitabilidad. Generar condiciones para que las vías cumplan con las funciones de movilidad y creación de espacio público de calidad, a través de la interacción social, la diversidad de actividades y la articulación de servicios, equipamientos e infraestructura; (Ref. P. O. No. 88, 21-XII- 22)
 
 VIII. Inclusión e igualdad. El Estado atenderá de forma incluyente, igualitaria y sin discriminación las necesidades de todas las personas en sus desplazamientos en el espacio público, infraestructura, servicios, vehículos, transporte público y los sistemas de movilidad; (Ref. P. O. No. 88, 21-XII-22)
 
@@ -686,7 +686,7 @@ XV. Las demás que señalen las disposiciones legales aplicables; y (Ref. P. O. 
 
 XII-22)
 
-XVI. Aquellas facultades que no estén expresamente reservadas al Consejo o a sus miembros, se entenderán conferidas al Director General de la Agencia. (Ref. P. O. No. 88, 21-XII-
+XVI. Aquellas facultades que no estén expresamente reservadas al Consejo o a sus miembros, se entenderán conferidas al Director General de la Agencia. (Ref. P. O. No. 88, 21-XII- 22)
 
 ###### Artículo 27 Septies.
 
@@ -1568,7 +1568,7 @@ V. Tarjetón de identificación del operador, físico o electrónico vigente; y 
 
 21-XII-22)
 
-VI. Formatos expedidos por la Agencia debidamente integrados. (Ref. P. O. No. 88, 21-XII-
+VI. Formatos expedidos por la Agencia debidamente integrados. (Ref. P. O. No. 88, 21-XII- 22)
 
 La Agencia verificará la documentación presentada por el solicitante. En caso de no cumplir con los requisitos se rechazará su inscripción. (Ref. P. O. No. 88, 21-XII-22)
 
@@ -1734,11 +1734,11 @@ II. Clave Única de Registro de Población (CURP); (Adición P. O. No. 88, 21-XI
 
 III. Comprobante de domicilio en la Ciudad de Querétaro para oír y recibir notificaciones; (Adición P. O. No. 88, 21-XII-22)
 
-IV. Registro Federal de Contribuyentes o equivalente; (Adición P. O. No. 88, 21-XII-
+IV. Registro Federal de Contribuyentes o equivalente; (Adición P. O. No. 88, 21-XII- 22)
 
 V. Nombre de la plataforma tecnológica, su abreviatura y la descripción general de
 
-su funcionamiento; así como el dominio a registrar; (Adición P. O. No. 88, 21-XII-
+su funcionamiento; así como el dominio a registrar; (Adición P. O. No. 88, 21-XII- 22)
 
 VI. Documento suscrito por la persona que tenga la representación legal y capacidad para obligarse en nombre de la empresa solicitante, en el cual manifieste el interés en operar la plataforma tecnológica y el conocimiento de las obligaciones que de acuerdo con la Ley deben cumplir esta clase de empresas. (Adición P. O. No. 88, 21-XII-22)
 
@@ -1836,7 +1836,9 @@ La contribución a pagar será la que resulte de aplicar la tasa del 1.5% sobre 
 
 Los recursos obtenidos en términos de lo previsto en los artículos 121 septies, 121 octies, 121 nonies, 121 decies, 121 un decies y 121 duo decies de la Ley de la Agencia de Movilidad y Modalidades de Transporte Público para el Estado de Querétaro, serán destinados principalmente a obras, acciones y proyectos en materia de movilidad y transporte, relacionados con el objeto de dicha Ley. (Adición P. O. No. 88, 21-XII-22)
 
-Artículo 121 Un decies. De las declaraciones y pago de la contribución: (Adición P. O. No. 88, 21-XII-22)
+###### Artículo 121 Un decies.
+
+De las declaraciones y pago de la contribución: (Adición P. O. No. 88, 21-XII-22)
 
 I. La presentación de la declaración y, en su caso, el pago de la contribución deberá
 
@@ -1848,7 +1850,9 @@ electrónicos y en las formas aprobadas por la autoridad fiscal y en ellas se ex
 
 a) El monto total de las contraprestaciones efectivamente retenidas por la Empresa Especializada en Aplicaciones de Movilidad con motivo de la prestación del servicio de transporte a demanda. (Adición P. O. No. 88, 21-XII-22)
 
-Artículo 121 Duo decies. Otras obligaciones de los contribuyentes: (Adición P. O. No. 88, 21-
+###### Artículo 121 Duo decies.
+
+Otras obligaciones de los contribuyentes: (Adición P. O. No. 88, 21-
 
 XII-22)
 
@@ -1910,7 +1914,9 @@ Las empresas especializadas en aplicaciones de movilidad, serán responsables de
 
 En caso de hechos de tránsito, donde por motivo cualquiera los vehículos registrados en la empresa especializada en aplicaciones de movilidad, no cuenten con seguro vigente que cubra lo relativo a la responsabilidad civil, la empresa especializada en aplicaciones de movilidad actuará como obligado subsidiario del conductor y responderá en los términos que establece la legislación aplicable, hasta por el monto de la cobertura del seguro que debió haber contratado el conductor para tal riesgo. (Adición P. O. No. 88, 21-XII-22)
 
-Artículo 121 Vicies. Las empresas especializadas en aplicaciones de movilidad deberán garantizar que los vehículos particulares que se utilicen para prestar el servicio de transporte a demanda, cumplan con los siguientes requisitos mínimos: (Adición P. O. No. 88, 21-XII-22)
+###### Artículo 121 Vicies.
+
+Las empresas especializadas en aplicaciones de movilidad deberán garantizar que los vehículos particulares que se utilicen para prestar el servicio de transporte a demanda, cumplan con los siguientes requisitos mínimos: (Adición P. O. No. 88, 21-XII-22)
 
 I. Tener cuatro puertas, aire acondicionado, cinturones de seguridad para todos los
 
@@ -1940,11 +1946,17 @@ IV. Póliza de seguro de cobertura de responsabilidad civil de conductor vigente
 
 Artículo 121 Duo vicies. Las empresas especializadas en aplicaciones de movilidad, están obligadas a coadyuvar con la Agencia a fin de instrumentar, programas y campañas permanentes de cultura de movilidad. (Adición P. O. No. 88, 21-XII-22)
 
-Artículo 121 Ter vicies. Las empresas especializadas en aplicaciones de movilidad o sus empresas relacionadas que recaben datos personales a través de las Plataformas tecnológicas, deberán publicar su aviso de privacidad detallando la información que recaben y el uso y tratamiento que se da a la información recabada. (Adición P. O. No. 88, 21-XII-22)
+###### Artículo 121 Ter vicies.
 
-Artículo 121 Quáter vicies. Las empresas especializadas en aplicaciones de movilidad, deberán tomar las medidas de seguridad necesarias para proteger la información que recaben de los usuarios del servicio de transporte a demanda, a través de su Plataforma para prevenir filtraciones o un acceso indebido por terceros a dicha información. (Adición P. O. No. 88, 21-XII-22)
+Las empresas especializadas en aplicaciones de movilidad o sus empresas relacionadas que recaben datos personales a través de las Plataformas tecnológicas, deberán publicar su aviso de privacidad detallando la información que recaben y el uso y tratamiento que se da a la información recabada. (Adición P. O. No. 88, 21-XII-22)
 
-Artículo 121 Quinquies vicies. Las empresas especializadas en aplicaciones de movilidad estarán obligadas a cumplir con sus obligaciones en materia de privacidad y protección de datos conforme a la Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados y la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Querétaro. (Adición P. O. No. 88, 21-XII-22)
+###### Artículo 121 Quáter vicies.
+
+Las empresas especializadas en aplicaciones de movilidad, deberán tomar las medidas de seguridad necesarias para proteger la información que recaben de los usuarios del servicio de transporte a demanda, a través de su Plataforma para prevenir filtraciones o un acceso indebido por terceros a dicha información. (Adición P. O. No. 88, 21-XII-22)
+
+###### Artículo 121 Quinquies vicies.
+
+Las empresas especializadas en aplicaciones de movilidad estarán obligadas a cumplir con sus obligaciones en materia de privacidad y protección de datos conforme a la Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados y la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Querétaro. (Adición P. O. No. 88, 21-XII-22)
 
 ### Título Cuarto · De las concesiones y permisos (Ref. P. O. No. 31, 27-V-16)
 
@@ -2246,7 +2258,7 @@ administrativa, técnica y financiera;
 
 III. La Agencia evaluará la solicitud presentada y emitirá un dictamen sobre la factibilidad de la solicitud; (Ref. P. O. No. 88, 21-XII-22)
 
-IV. Con el dictamen referido en la fracción anterior, la Agencia emitirá la resolución correspondiente, debiendo notificar de manera personal al solicitante; y (Ref. P. O. No. 88, 21-XII-
+IV. Con el dictamen referido en la fracción anterior, la Agencia emitirá la resolución correspondiente, debiendo notificar de manera personal al solicitante; y (Ref. P. O. No. 88, 21-XII- 22)
 
 V. Si la resolución de la Agencia resulta favorable, se expedirá el permiso respectivo. (Ref.
 
@@ -2448,7 +2460,7 @@ VI. Análisis de la estructura de costos y tarifa para un vehículo de caracter�
 
 VII. Estudio de la inflación, en base al Índice Nacional de Precios al Consumidor, tomando como referencia los datos emitidos por el Instituto Nacional de Estadística y Geografía; (Ref. P. O. No. 110, 19-XII-18)
 
-VIII. Análisis del impacto en la tarifa por las variaciones de los principales componentes de la estructura de costos, tales como: demanda, costos, utilidad y descuentos; (Ref. P. O. No. 38, 11-V-
+VIII. Análisis del impacto en la tarifa por las variaciones de los principales componentes de la estructura de costos, tales como: demanda, costos, utilidad y descuentos; (Ref. P. O. No. 38, 11-V- 18)
 
 IX. Diagnóstico del servicio que incluya el análisis de la oferta, la demanda y la relación entre sí; (Ref. P. O. No. 38, 11-V-18)
 

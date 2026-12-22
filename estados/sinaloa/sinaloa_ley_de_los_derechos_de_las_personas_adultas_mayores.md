@@ -738,7 +738,7 @@ La Secretaria de Desarrollo Social
 
 ROSA ELENA MILLÁN BUENO
 
-ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS, ADICIONES O DEROGACIONES.
+**ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS, ADICIONES O DEROGACIONES.**
 
 (Decreto No. 665 de fecha 20 de agosto de 2021 y publicado en el P.O. No. 109, primera sección de fecha 08 de septiembre de 2021).
 

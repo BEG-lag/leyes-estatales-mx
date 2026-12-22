@@ -434,7 +434,7 @@ Dada en el salón de sesiones de la LIX Legislatura del Honorable Congreso del E
 
 Por tanto, en atención a lo dispuesto por los artículos 35 párrafo segundo y 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/0070, de los diputados presidente y secretario de la Quincuagésima Novena Legislatura del Honorable Congreso del Estado., mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los tres días del mes de febrero del año dos mil cuatro.
 
-A t e n t a m e n t e Sufragio efectivo. No reelección.
+Atentamente Sufragio efectivo. No reelección.
 
 Lic. Miguel Alemán Velazco, Gobernador del Estado.- Rúbrica.
 

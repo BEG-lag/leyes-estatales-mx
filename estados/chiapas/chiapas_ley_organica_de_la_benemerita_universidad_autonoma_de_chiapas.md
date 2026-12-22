@@ -74,6 +74,8 @@ III. Realizar sus planes y programas de desarrollo institucional y educativos, d
 
 IV. Promover planes y programas educativos con perspectiva de género y, en general, de derechos humanos, para la inclusión de grupos en situación de vulnerabilidad tales como: personas en contexto de movilidad humana, indígenas, afromexicanos, personas con discapacidad y personas en condiciones de pobreza; a fin de extender la cultura y garantizar la igualdad efectiva de oportunidades y de acceso al servicio educativo.
 
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
+
 V. Promover estrategias encaminadas al fortalecimiento de la responsabilidad y conciencia ciudadana mediante el fomento de la identidad universitaria, la libertad, la cultura de paz, el respeto por la naturaleza, la solidaridad y la internacionalización.
 
 (SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
@@ -94,9 +96,11 @@ IX. Establecer vínculos de cooperación académica con instituciones de educaci
 
 X. Otorgar reconocimiento oficial de validez, a los estudios realizados en planteles particulares previamente autorizados por la Universidad. Los planes y programas de estos planteles deberán ser compatibles o semejantes a los de la Universidad y cumplir las condiciones apropiadas para la enseñanza.
 
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
+
 XI. Promover la colaboración e intercambio en quienes son parte de la comunidad universitaria en los ámbitos técnico, científico y cultural con instituciones afines del país y del extranjero.
 
-XII. Crear personas jurídicas, entre otras de carácter civil, mercantil o de otra naturaleza para incrementar sus recursos, así́ como ampliar y diversificar sus fuentes de financiamiento.
+XII. Crear personas jurídicas, entre otras de carácter civil, mercantil o de otra naturaleza para incrementar sus recursos, así como ampliar y diversificar sus fuentes de financiamiento.
 
 XIII. Celebrar convenios, contratos y demás vínculos que sean necesarios con organismos públicos y dependencias de carácter particular.
 
@@ -140,7 +144,7 @@ Todo lo no previsto por esta ley será resuelto por la persona titular de Rector
 
 El Patrimonio Universitario se constituye con el conjunto de bienes, ingresos, derechos y obligaciones con que actualmente cuenta, y todo aquello que se integre bajo cualquier título y está destinado al cumplimiento de su objeto y fines, sin otra limitante que lo previsto en esta misma Ley.
 
-Los bienes inmuebles propiedad de la Universidad, serán destinados prioritariamente para actividades de docencia, investigación y extensión del conocimiento, y para todas aquellas análogas al cumplimiento de sus fines; las personas titulares o encargadas de las Unidades Académicas velarán por el cumplimiento de esta disposición.
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026) Los bienes inmuebles propiedad de la Universidad, serán destinados prioritariamente para actividades de docencia, investigación y extensión del conocimiento, y para todas aquellas análogas al cumplimiento de sus fines; las personas titulares o encargadas de las Unidades Académicas velarán por el cumplimiento de esta disposición.
 
 (SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026) La persona que atente en contra de lo establecido en el párrafo que antecede será sujeta a las sanciones establecidas en la normatividad universitaria correspondiente, sin perjuicio de aquellas que establezcan otros ordenamientos legales.
 
@@ -202,13 +206,15 @@ I. La persona titular de Rectoría, quien lo preside.
 
 II. Las personas que ocupen las direcciones de Escuelas, Facultades e Institutos.
 
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
+
 III. Tres personas profesoras representantes de cada Escuela, Facultad o Instituto; quienes serán dos de carrera y uno de asignatura.
 
 IV. Una persona estudiante regular representante de cada Escuela o Facultad, quien deberá haber cursado el 50% de los créditos académicos y ostentar un promedio igual o superior a 8.
 
 V. Una persona representante del personal administrativo de la Universidad.
 
-Para la integración del Consejo Universitario se deberá garantizar la inclusión de género, priorizando siempre la igualdad sustantiva. Las personas consejeras a que se refieren las fracciones III, IV y V, serán designadas mediante elecciones universitarias libres, auténticas y periódicas; los requisitos de elegibilidad, serán señalados en la normatividad reglamentaria.
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026) Para la integración del Consejo Universitario se deberá garantizar la inclusión de género, priorizando siempre la igualdad sustantiva. Las personas consejeras a que se refieren las fracciones III, IV y V, serán designadas mediante elecciones universitarias libres, auténticas y periódicas; los requisitos de elegibilidad, serán señalados en la normatividad reglamentaria.
 
 La persona titular de la Secretaría General, fungirá como Secretaria del Consejo Universitario, con voz pero sin voto.
 
@@ -299,6 +305,8 @@ III. Ejercer responsablemente el presupuesto general que éste autorice en los t
 IV. Conducir la vigilancia y control de la administración patrimonial y presupuestal de la Universidad, dictando las medidas conducentes para este propósito.
 
 V. Crear las secretarías de la rectoría y cuerpos colegiados de consulta según la capacidad presupuestal, con autorización del Comité Permanente de Finanzas.
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 VI. Expedir, en los términos de esta Ley, las disposiciones reglamentarias, los acuerdos relativos a la organización y el funcionamiento de la Universidad que no se refieran a temas exclusivamente académicos, auxiliándose de la Oficina de la Abogacía General.
 
@@ -408,6 +416,8 @@ La persona titular de la Oficina de la Abogacía General asistirá a las reunion
 
 #### Capítulo IV · De la Junta de Gobierno.
 
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
+
 ###### Artículo 27.
 
 La Junta de Gobierno estará integrada por cinco personas designadas por el Consejo Universitario, debiendo garantizar la inclusión de género en su conformación, priorizando siempre la igualdad sustantiva; las cuales deben ser miembros activos del personal académico de la Universidad. El cargo de integrante de la Junta de Gobierno será honorífico.
@@ -494,7 +504,11 @@ IV. Ser persona honorable, de reconocido prestigio profesional y no haber sido s
 
 Corresponderá al Comité Permanente de Finanzas:
 
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
+
 I. Administrar responsable y eficientemente el Patrimonio Universitario y sus recursos ordinarios y extraordinarios.
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 II. Autorizar el presupuesto general anual de ingresos y egresos de la Universidad, que le presente para su consideración la persona titular de Rectoría, así como las modificaciones a que haya lugar durante cada ejercicio.
 
@@ -529,6 +543,8 @@ X. Las demás que establezca la normatividad universitaria.
 El Comité Permanente de Finanzas contará para su funcionamiento con una Coordinación General de Finanzas, y su titular debe reunir los siguientes requisitos:
 
 I. Ser de nacionalidad mexicana y tener residencia en el Estado de por lo menos cinco años ininterrumpidos previos a la propuesta de la designación.
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 II. Tener al menos treinta y cinco años.
 
@@ -565,6 +581,8 @@ III. Poseer título universitario y cédula profesional a nivel de licenciatura 
 IV. Ser profesora o profesor adscrito a la Facultad, Escuela o Instituto del que se trate con una antigüedad mínima de tres años.
 
 ### Título Cuarto · De los Órganos Colegiados
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 #### Capítulo I · Consejos Técnico-Académicos
 
@@ -659,6 +677,8 @@ I. Investigar las quejas y denuncias de presuntas violaciones a derechos humanos
 (SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 II. Dictar las medidas precautorias y/o cautelares que se ameriten, así como, en los casos que se determine procedente, promover la mediación entre las partes en conflicto.
+
+(SE REFORMA MEDIANTE P. O. NÚM 096 DE FECHA 18 DE MARZO DEL 2026)
 
 III. Emitir recomendaciones, mismas que serán atendidas por las personas integrantes de la comunidad universitaria, conforme a lo establecido en la normatividad universitaria aplicable.
 

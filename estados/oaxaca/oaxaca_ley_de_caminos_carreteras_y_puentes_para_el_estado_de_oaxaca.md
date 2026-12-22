@@ -410,7 +410,7 @@ Para los efectos del presente Capítulo, se entiende por Unidad de Medida y Actu
 
 Los ingresos derivados por concepto de multas que se impongan en términos del presente Artículo, se destinarán a CABIEN para cubrir gastos de operación e inversión en tecnología y programas vinculados al transito en las vías estatales de comunicación.
 
-*Artículo reformado mediante decreto número 2761, aprobado por la LXIV Legislatura del Estado el 22 de septiembre del 2021 y publicado en el Periódico Oficial número 42 Quinta Sección de fecha 16 de octubre del*
+*Artículo reformado mediante decreto número 2761, aprobado por la LXIV Legislatura del Estado el 22 de septiembre del 2021 y publicado en el Periódico Oficial número 42 Quinta Sección de fecha 16 de octubre del 2021*
 
 *Artículo reformado mediante decreto número 682, aprobado por la LXVI Legislatura del Estado el 10 de junio del 2025, publicado en el Periódico Oficial número 28 Décimo quinta sección, de fecha 12 de julio del 2025*
 
@@ -454,7 +454,7 @@ Las sanciones que se señalan en este Capítulo se aplicarán sin perjuicio de l
 
 Para declarar la revocación de las concesiones y permisos, suspensión de servicios y la imposición de las sanciones, CABIEN se ajustara a lo que dispone la Ley de Procedimientos y Justicia Administrativa para el Estado de Oaxaca.
 
-*Artículo reformado mediante decreto número 2761, aprobado por la LXIV Legislatura del Estado el 22 de septiembre del 2021 y publicado en el Periódico Oficial número 42 Quinta Sección de fecha 16 de octubre del*
+*Artículo reformado mediante decreto número 2761, aprobado por la LXIV Legislatura del Estado el 22 de septiembre del 2021 y publicado en el Periódico Oficial número 42 Quinta Sección de fecha 16 de octubre del 2021*
 
 *Artículo reformado mediante decreto número 682, aprobado por la LXVI Legislatura del Estado el 10 de junio del 2025, publicado en el Periódico Oficial número 28 Décimo quinta sección, de fecha 12 de julio del 2025*
 

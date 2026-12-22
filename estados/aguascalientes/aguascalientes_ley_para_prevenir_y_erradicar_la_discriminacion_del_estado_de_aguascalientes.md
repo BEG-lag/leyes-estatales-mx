@@ -296,7 +296,7 @@ La Comisión Estatal de Derechos Humanos, para el caso de autoridades y servidor
 
 La Comisión deberá asistir al quejoso a fin de que presente la denuncia penal cuando aparezcan hechos que puedan ser adecuados en el Artículo 192 del Código Penal para el Estado de Aguascalientes.
 
-T R A N S I T O R I O S (SIC):
+## TRANSITORIOS
 
 ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 

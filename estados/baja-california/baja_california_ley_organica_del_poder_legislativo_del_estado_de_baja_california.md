@@ -4,7 +4,7 @@ slug: baja_california_ley_organica_del_poder_legislativo_del_estado_de_baja_cali
 kind: ley
 jurisdiction: Baja California
 last_reform: '2026-09-04'
-articles: 208
+articles: 212
 source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_I/20260827_LEYOCONG.DOC
 publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
@@ -204,7 +204,9 @@ II. De Eficiencia, para garantizar la mayor producción legislativa con el menor
 
 III. Democrático, para garantizar la participación equitativa de todos los Grupos Parlamentarios con representación en el Congreso del Estado en la toma de decisiones, y asegurar la inclusión de las demandas de la sociedad en la elaboración de la Agenda.
 
-ARTÍCULO 16 QUARTER. El Plan se elaborará, aprobará, controlará, evaluará y coordinará conforme a los siguientes procedimientos y plazos:
+###### ARTÍCULO 16 QUARTER.
+
+El Plan se elaborará, aprobará, controlará, evaluará y coordinará conforme a los siguientes procedimientos y plazos:
 
 I. La Junta de Coordinación Política, es el órgano de gobierno del
 
@@ -380,11 +382,11 @@ No se concederán licencias con goce de dietas, salvo el caso de incapacidad por
 
 Los Diputados con igual afiliación de partido, podrán organizarse en Grupos Parlamentarios para sostener los principios y lineamientos de sus respectivos partidos y para coadyuvar al mejor desarrollo del proceso legislativo por medio de la orientación de criterios comunes en las discusiones y deliberaciones.
 
-Las Diputadas y los Diputados que no deseen o dejen de pertenecer a un Grupo Parlamentario, se les guardarán las consideraciones que a las Diputadas y los Diputados coordinados, y apoyándolos en lo individual, conforme a las posibilidades y presupuesto del Congreso del Estado, para que puedan desempeñar sus funciones de representación popular.
+Las Diputadas y los Diputados que no deseen o dejen de pertenecer a un Grupo Parlamentario, se les guardarán las consideraciones que a las Diputadas y los Diputados coordinados, y apoyándolos en lo individual, conforme a las posibilidades y presupuesto del Congreso del Estado, para que puedan desempeñar sus funciones de representación popular.
 
 *Párrafo Reformado*
 
-El órgano de gobierno denominado Junta de Coordinación Política se integra, exclusivamente, con cada uno de las y los Diputados Coordinadores de los Grupos Parlamentarios de los Partidos Políticos con representación en el Congreso, así como por las y los Diputados pertenecientes a Partidos Políticos que cuenten con un solo escaño. La Junta de Coordinación Política expresa la pluralidad del Congreso del Estado y toma sus resoluciones por el voto ponderado de sus integrantes, quienes se constituyen en representantes de su Grupo Parlamentario, procurando el máximo consenso posible.
+El órgano de gobierno denominado Junta de Coordinación Política se integra, exclusivamente, con cada uno de las y los Diputados Coordinadores de los Grupos Parlamentarios de los Partidos Políticos con representación en el Congreso, así como por las y los Diputados pertenecientes a Partidos Políticos que cuenten con un solo escaño. La Junta de Coordinación Política expresa la pluralidad del Congreso del Estado y toma sus resoluciones por el voto ponderado de sus integrantes, quienes se constituyen en representantes de su Grupo Parlamentario, procurando el máximo consenso posible.
 
 *Párrafo Reformado*
 
@@ -1330,7 +1332,9 @@ La Dirección de Procesos Parlamentarios tiene como función el apoyo en el proc
 
 Artículo Adicionado y Reformado
 
-ARTÍCULO 77 QUARTER. Corresponde a la Dirección de Procesos Parlamentarios las atribuciones siguientes:
+###### ARTÍCULO 77 QUARTER.
+
+Corresponde a la Dirección de Procesos Parlamentarios las atribuciones siguientes:
 
 I. Informar trimestralmente a la Mesa Directiva en turno, sobre el estado que guarden los asuntos que por Ley se encuentran bajo su encargo;
 
@@ -1592,7 +1596,9 @@ El desempeño de las atribuciones de la Contraloría Interna estará bajo la vig
 
 *Artículo Reformado*
 
-ARTICULO 81 QUARTER. Derogado;
+###### ARTICULO 81 QUARTER.
+
+Derogado;
 
 *Artículo Derogado*
 
@@ -1824,7 +1830,9 @@ Derogado.
 
 *Artículo Derogado*
 
-ARTICULO 87 QUARTER. Derogado.
+###### ARTICULO 87 QUARTER.
+
+Derogado.
 
 *Artículo Derogado*
 
@@ -3470,7 +3478,7 @@ BERNARDO H. MARTINEZ AGUIRRE
 
 ARTICULO UNICO TRANSITORIO DEL DECRETO NO. 249, POR EL QUE SE REFORMAN LOS ARTICULOS 117 Y 118, PUBLICADO EN EL PERIODICO OFICIAL NO. 46, DE FECHA 03 DE NOVIEMBRE DE 2006, TOMO CXIII, EXPEDIDO POR LA H. XVIII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. EUGENIO ELORDUY WALTHER 2001-2007.
 
-**T R A N S I T O R I O**
+**TRANSITORIO**
 
 Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -3504,9 +3512,9 @@ BERNARDO H. MARTINEZ AGUIRRE
 
 (RÚBRICA)
 
-ARTICULOS TRANSITORIO DEL DECRETO No. 126, POR EL QUE SE APRUEBA REFORMA A LOS ARTÍCULOS 101 Y 107, PUBLICADO EN EL PERIODICO OFICIAL NO. 48, DE FECHA 30 DE SEPTIEMBRE DE 2008, TOMO CXV, EXPEDIDO POR LA H. XIX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSE GUADALUPE OSUNA MILLAN 2007-2013.
+**ARTICULOS TRANSITORIO DEL DECRETO No. 126, POR EL QUE SE APRUEBA REFORMA A LOS ARTÍCULOS 101 Y 107, PUBLICADO EN EL PERIODICO OFICIAL NO. 48, DE FECHA 30 DE SEPTIEMBRE DE 2008, TOMO CXV, EXPEDIDO POR LA H. XIX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSE GUADALUPE OSUNA MILLAN 2007-2013.**
 
-ARTÍCULO Transitorio
+**ARTÍCULO Transitorio**
 
 ÚNICO. Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -3808,7 +3816,7 @@ CUAUHTEMOC CARDONA BENAVIDES
 
 ARTICULO UNICO TRANSITORIO DEL DECRETO NO. 35, POR EL QUE SE REFORMA EL NUMERAL 9 DEL ARTÍCULO 56 Y EL INCISO F) PÁRRAFO TERCERO DEL ARTÍCULO 60, PUBLICADO EN EL PERIODICO OFICIAL NO. 12, TOMO CXVIII, SECCION I, DE FECHA 25 DE FEBRERO DE 2011, EXPEDIDO POR LA H. XX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSE GUADALUPE OSUNA MILLAN 2007-2013.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 PRIMERO. La presente Reforma entrará en vigor al día siguiente de su aprobación por el Pleno del Congreso.
 
@@ -3846,7 +3854,7 @@ CUAUHTEMOC CARDONA BENAVIDES
 
 ARTICULO PRIMERO TRANSITORIO DEL DECRETO NO. 52, POR EL QUE SE REFORMAN LOS ARTICULOS 11, 37, 55, 88 Y 117, PUBLICADO EN EL PERIODICO OFICIAL NO. 27, TOMO CXVIII, SECCION I, DE FECHA 03 DE JUNIO DE 2011, EXPEDIDO POR LA H. XX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSE GUADALUPE OSUNA MILLAN 2007-2013.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 PRIMERO. Se derogan las disposiciones que contravengan el presente Decreto.
 
@@ -3884,7 +3892,7 @@ CUAUHTEMOC CARDONA BENAVIDES
 
 ARTICULO SEGUNDO TRANSITORIO DEL DECRETO NO. 52, POR EL QUE SE DEROGA EL CAPÍTULO IV, DENOMINADO “DE LA COMISIÓN PERMANENTE”, DEL TÍTULO SEXTO, Y LOS ARTÍCULOS 84, 85, 86, 87, 87 BIS, 87 TER, 87 QUARTER, 87 QUINQUIES, PUBLICADO EN EL PERIODICO OFICIAL NO. 27, TOMO CXVIII, SECCION I, DE FECHA 03 DE JUNIO DE 2011, EXPEDIDO POR LA H. XX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSE GUADALUPE OSUNA MILLAN 2007-2013.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 PRIMERO. Se derogan las disposiciones que contravengan el presente Decreto.
 
@@ -3922,7 +3930,7 @@ CUAUHTEMOC CARDONA BENAVIDES
 
 ARTICULO UNICO TRANSITORIO DEL DECRETO No. 79, POR EL QUE SE APRUEBA LA REFORMA AL ARTÍCULO 74, PUBLICADO EN EL PERIODICO OFICIAL No. 34, TOMO CXVIII, DE FECHA 15 DE JULIO DE 2011, SECCION I, EXPEDIDO POR LA H. XX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSE GUADALUPE OSUNA MILLAN 2007-2013.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO. Las presentes reformas entrarán en vigor al momento de su aprobación por el Pleno del Congreso del Estado, se publicarán en la Gaceta del Poder Legislativo, enviándose al Poder Ejecutivo para su publicación en el Periódico Oficial del Estado de Baja California, "Órgano del Gobierno Constitucional del Estado de Baja California".
 
@@ -4160,7 +4168,7 @@ FRANCISCO ANTONIO GARCÍA BURGOS
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 259, POR EL QUE SE APRUEBA REFORMA QUE ADICIONA UN NUMERAL 15 AL ARTÍCULO 56 Y UN INCISO J) AL ARTÍCULO 60, PUBLICADO EN EL PERIÓDICO OFICIAL No. 38, TOMO CXIX, SECCIÓN I, DE FECHA 31 DE AGOSTO DE 2012, EXPEDIDO POR LA H. XX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSÉ GUADALUPE OSUNA MILLÁN 2007-2013.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO. La presente reforma entrará en vigor al momento de su aprobación por el Pleno del Congreso del Estado, se publicarán en la Gaceta del Poder Legislativo, enviándose al Poder Ejecutivo para su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -4196,7 +4204,7 @@ FRANCISCO ANTONIO GARCÍA BURGOS
 
 ARTÍCULO SEPTIMO TRANSITORIO DEL DECRETO No. 315, POR EL QUE SE REFORMA EL ARTICULO 50 FRACCIÓN XIII, PUBLICADO EN EL PERIÓDICO OFICIAL No. 9, TOMO CXX, DE FECHA 15 DE FEBRERO DE 2013, SECCION I, EXPEDIDO POR LA H. XX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSÉ GUADALUPE OSUNA MILLÁN 2007-2013.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO. Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -4232,7 +4240,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO UNICO TRANSITORIO DEL DECRETO No. 508, POR EL QUE SE ADICIONA UN TERCER PÁRRAFO AL ARTÍCULO 107, PUBLICADO EN EL PERIÓDICO OFICIAL No. 37, TOMO CXX, DE FECHA 23 DE AGOSTO DE 2013, EXPEDIDO POR LA H. XX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSÉ GUADALUPE OSUNA MILLÁN 2007-2013.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO. La presente reforma entrará en vigor al momento de su aprobación por el Pleno del Congreso del Estado, se publicará en la Gaceta del Poder Legislativo, enviándose al Poder Ejecutivo para su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -4290,7 +4298,7 @@ SECRETARIO
 
 ARTÍCULO UNICO TRANSITORIO DEL DECRETO No. 514, POR EL QUE SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 119, PUBLICADO EN EL PERIÓDICO OFICIAL No. 38, SECCION I, TOMO CXX, DE FECHA 30 DE AGOSTO DE 2013, EXPEDIDO POR LA H. XX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSÉ GUADALUPE OSUNA MILLÁN 2007-2013.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO. La presente reforma entrará en vigor al momento de su aprobación por el Pleno del Congreso del Estado, se publicará en la Gaceta del Poder Legislativo, enviándose al Poder Ejecutivo para su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -4478,7 +4486,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO UNICO TRANSITORIO DEL DECRETO No. 37, POR EL QUE SE REFORMA ARTÍCULO 73; PUBLICADO EN EL PERIÓDICO OFICIAL No. 7, TOMO CXXI, DE FECHA 07 DE FEBRERO DE 2014, EXPEDIDO POR LA H. XXI LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LA MADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 PRIMERO. La presente reforma entrará en vigor al día siguiente de su aprobación por el Pleno del Congreso, publíquese en la Gaceta Parlamentaria.
 
@@ -4516,7 +4524,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO UNICO TRANSITORIO DEL DECRETO No. 48, POR EL QUE SE REFORMAN LOS ARTÍCULOS 110, 114, 119, 126, 139, 145, LA ADICIÓN DE UN ARTÍCULO 145 BIS, 151 Y 171; PUBLICADO EN EL PERIÓDICO OFICIAL No. 29, SECCIÓN II, TOMO CXXI, DE FECHA 30 DE MAYO DE 2014, EXPEDIDO POR LA H. XXI LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LA MADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO: Las presentes reformas se publicarán en la Gaceta Parlamentaria del Poder Legislativo del Estado y entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -4612,7 +4620,7 @@ SECRETARIO
 
 ARTÍCULO UNICO TRANSITORIO DEL DECRETO No. 358, POR EL QUE SE REFORMA EL ARTÍCULO 77 Y SE ADICIONA EL ARTICULO 173 DEL TÍTULO DÉCIMO DE LAS PRÁCTICAS SUSTENTABLES; PUBLICADO EN EL PERIÓDICO OFICIAL No. 53, SECCIÓN I, TOMO CXXII, DE FECHA 20 DE NOVIEMBRE DE 2015, EXPEDIDO POR LA H. XXI LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-**T R A N S I T O R I O**
+**TRANSITORIO**
 
 ÚNICO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -4648,7 +4656,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO DÉCIMO SEGUNDO TRANSITORIO DEL DECRETO No. 359, POR EL QUE SE REFORMA EL ARTÍCULO 62; PUBLICADO EN EL PERIÓDICO OFICIAL No. 53, SECCIÓN I, TOMO CXXII, DE FECHA 20 DE NOVIEMBRE DE 2015, EXPEDIDO POR LA H. XXI LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LA MADRID 2013-2019.
 
-**T R A N S I T O R I O**
+**TRANSITORIO**
 
 ÚNICO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -4846,7 +4854,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 680, POR EL QUE SE REFORMA EL ARTÍCULO 28; PUBLICADO EN EL PERIÓDICO OFICIAL No. 47, SECCIÓN V, TOMO CXXIII, DE FECHA 21 DE OCTUBRE DE 2016, EXPEDIDO POR LA H. XXI LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ÚNICO: El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -4954,7 +4962,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 44, POR EL QUE SE REFORMA EL ARTÍCULO 60 Y SE DEROGA LA SECCIÓN CUARTA DENOMINADA DIRECCIÓN GENERAL DE ASUNTOS JURÍDICOS DEL CAPÍTULO TERCERO; ASÍ COMO EL ARTÍCULO 83; PUBLICADO EN EL PERIÓDICO OFICIAL No. 06, SECCIÓN I, TOMO CXXIV, DE FECHA 06 DE ENERO DE 2017, EXPEDIDO POR LA H. XXII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- Las presentes reformas deberán publicarse en la Gaceta del Poder Legislativo, y entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -4990,7 +4998,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 126, POR EL QUE SE APRUEBA LA ADICIÓN DE UN PÁRRAFO TERCERO AL ARTÍCULO 84, ASÍ COMO UN PÁRRAFO SEGUNDO AL ARTÍCULO 117; PUBLICADO EN EL PERIÓDICO OFICIAL No. 50, SECCIÓN III, TOMO CXXIV, DE FECHA 10 DE NOVIEMBRE DE 2017, EXPEDIDO POR LA H. XXII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- De conformidad con el artículo 34, párrafo H, de la Constitución Política del Estado de Baja California, las presentes reformas entrarán en vigor al día siguiente de su publicación en la Gaceta del Poder Legislativo.
 
@@ -5026,7 +5034,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 144, POR EL QUE SE APRUEBA LA REFORMA AL ARTÍCULO 77 BIS; PUBLICADO EN EL PERIÓDICO OFICIAL No. 50, SECCIÓN V, TOMO CXXIV, DE FECHA 10 DE NOVIEMBRE DE 2017, EXPEDIDO POR LA H. XXII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Parlamentaria del H. Congreso del Estado de Baja California, de acuerdo al Artículo 34 inciso H de la Constitución Política del Estado Libre y Soberano de Baja California.
 
@@ -5066,7 +5074,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 145, POR EL QUE SE APRUEBA LA REFORMA AL ARTÍCULO 9 Y 94; PUBLICADO EN EL PERIÓDICO OFICIAL No. 50, SECCIÓN V, TOMO CXXIV, DE FECHA 10 DE NOVIEMBRE DE 2017, EXPEDIDO POR LA H. XXII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- Las presentes reformas deberán publicarse en la Gaceta del Poder Legislativo, y entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -5102,7 +5110,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 199, POR EL QUE SE APRUEBA LA ADICIÓN DE UN SEGUNDO PÁRRAFO AL ARTÍCULO 146; PUBLICADO EN EL PERIÓDICO OFICIAL No. 10, SECCIÓN II, TOMO CXXV, DE FECHA 02 DE MARZO DE 2018, EXPEDIDO POR LA H. XXII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- La presente iniciativa entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -5138,7 +5146,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO SEXTO TRANSITORIO DEL DECRETO No. 244, POR EL QUE SE APRUEBA LA ADICIÓN DEL TÍTULO DÉCIMO PRIMERO DENOMINADO “DE LA OBLIGACIÓN DE IMPARCIALIDAD EN EL PROCESO ELECTORAL, ASÍ COMO LOS ARTÍCULOS 174, 175, 176, 177 Y 178; PUBLICADO EN EL PERIÓDICO OFICIAL No. 28, NÚMERO ESPECIAL, TOMO CXXV, DE FECHA 09 DE JUNIO DE 2018, EXPEDIDO POR LA H. XXII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -5174,7 +5182,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO SEXTO TRANSITORIO DEL DECRETO No. 294, POR EL QUE SE APRUEBA LA REFORMA QUE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 42; PUBLICADO EN EL PERIÓDICO OFICIAL No. 54, NÚMERO ESPECIAL, TOMO CXXV, DE FECHA 29 DE NOVIEMBRE DE 2018, EXPEDIDO POR LA H. XXII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -5210,7 +5218,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 261, POR EL QUE SE REFORMA EL ARTÍCULO 109; PUBLICADO EN EL PERIÓDICO OFICIAL No. 7, SECCIÓN III, TOMO CXXVI, DE FECHA 01 DE FEBRERO DE 2019, EXPEDIDO POR LA H. XXII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ARTÍCULO PRIMERO.- La presente reforma entrará en vigor al día siguiente de su aprobación por el Pleno de este Congreso, lo anterior de conformidad con lo establecido en el inciso H del artículo 34 de la Constitución Política del Estado de Baja California.
 
@@ -5250,7 +5258,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DE LA INICIATIVA, POR EL QUE SE SUPRIME LA ÚLTIMA PARTE DEL CUARTO PÁRRAFO DEL ARTÍCULO 27; PUBLICADO EN LA GACETA PARLAMENTARIA No. 02, ESPECIAL, DE FECHA 02 DE AGOSTO DE 2019, EXPEDIDO POR LA H. XXIII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- Toda vez que las presentes reformas solo implican modificaciones al régimen interno del Poder Legislativo, entrarán en vigor al momento de su aprobación por la mayoría calificada del Pleno de este Honorable Congreso del Estado y se publicarán en la Gaceta del Poder Legislativo.
 
@@ -5270,7 +5278,7 @@ SECRETARIA
 
 ARTÍCULO ÚNICO TRANSITORIO DE LA INICIATIVA, POR EL QUE SE REFORMA EL ARTÍCULO 9; PUBLICADA EN LA GACETA PARLAMENTARIA No. 47, DE FECHA 08 DE ABRIL DE 2020, EXPEDIDO POR LA H. XXIII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JAIME BONILLA VALDEZ 2019-2021.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- Toda vez que la presente reforma solo implica modificaciones al régimen interno del Poder Legislativo, entrarán en vigor al momento de su aprobación por la mayoría calificada del Pleno de este Honorable Congreso del Estado y se publicarán en la Gaceta del Poder Legislativo.
 
@@ -5290,7 +5298,7 @@ SECRETARIA
 
 ARTÍCULO ÚNICO TRANSITORIO DE LA INICIATIVA, POR EL QUE SE DEROGA LA FRACCIÓN XIII DEL ARTÍCULO 77 BIS; SE REFORMAN LAS FRACCIONES II, III, VI, VII Y XI DEL ARTÍCULO 77QUARTER; Y SE ADICIONA EL ARTÍCULO 77 QUINQUIES; PUBLICADA EN LA GACETA PARLAMENTARIA No. 111, DE FECHA 19 DE MAYO DE 2021; Y DECRETO No. 239, PUBLICADO EN EL PERIÓDICO OFICIAL No. 49, SECCIÓN IV, TOMO CXXVIII, DE FECHA 09 DE JULIO DE 2021 EXPEDIDO POR LA H. XXIII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JAIME BONILLA VALDEZ 2019-2021.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 PRIMERO.- Toda vez que las presentes reformas solo implican modificaciones al régimen interno del Poder Legislativo, entrarán en vigor al momento de su aprobación por la mayoría calificada del Pleno de este Honorable Congreso del Estado, las cuales se publicarán en la Gaceta Parlamentaria del Poder Legislativo y se remitirán al Poder Ejecutivo solo para su publicación.
 

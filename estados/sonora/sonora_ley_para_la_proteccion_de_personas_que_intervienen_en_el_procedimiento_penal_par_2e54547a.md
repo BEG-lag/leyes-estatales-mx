@@ -435,7 +435,7 @@ ARTÍCULO PRIMERO.- La presente Ley entrará en vigor, previa su publicación en
 
 SEGUNDO.- Se derogan todas las disposiciones que contravengan la presente Ley.
 
-TRANSITORIO DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -445,7 +445,7 @@ LEY 83.- B.O. Edición Especial, de fecha 11 de Diciembre de 2015.
 
 DECRETO No. 148; B. O. No. 10, sección III, de fecha 03 de agosto de 2017, que reforman los artículos 28, párrafo primero, y 29, párrafo primero.
 
-I N D I C E
+INDICE
 
 LEY PARA LA PROTECCIÓN DE PERSONAS
 

@@ -342,7 +342,7 @@ C.P. Gabriela Angulo Sauri. C. Eugenia Guadalupe Solís Salazar.
 
 DECRETO 293 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 31 DE DICIEMBRE DE 2018.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente decreto entrará en vigor a partir del 1° de enero de 2019, previa publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -360,7 +360,7 @@ Lic. Emiliano Vladimir Ramos Hernández Lic. Jesús Alberto Zetina Tejero.
 
 DECRETO 313 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 22 DE ABRIL DE 2019.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente decreto entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 

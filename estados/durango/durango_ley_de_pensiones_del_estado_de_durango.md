@@ -1613,8 +1613,6 @@ DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. ROSA MARIA TRIANA MARTINEZ, SECRE
 
 DECRETO 290, LXVII LEGISLATURA, PERIODICO OFICIAL No. 97 DE FECHA 3 DE DICIEMBRE DE 2017.
 
-\--------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 199, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 97 DE FECHA 5 DE DICEMBRE DE 2019.
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 59 y segundo párrafo del 92, ambos de la Ley de Pensiones del Estado de Durango.
@@ -1630,8 +1628,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (13) trece días del mes de noviembre del año (2019) dos mil diecinueve.
 
 DIP. GABRIELA HERNÁNDEZ LÓPEZ, PRESIDENTA; DIP. ELIA DEL CARMEN TOVAR VALERO, SECRETARIA; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA. RÚBRICAS.
-
-\--------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 612, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 66 BIS DE FECHA 19 DE AGOSOTO DE 2021.
 

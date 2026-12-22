@@ -614,8 +614,6 @@ III. Los demás que establezca el reglamento.
 
 Los nuevos creadores podrán percibir hasta tres veces el valor de la Unidad de Medida y Actualización mensual, durante un año calendario. Este apoyo podrá renovarse hasta por tres años. La asignación, entrega y prórroga de dichos estímulos estará sujeta a las condiciones establecidas por el reglamento respectivo, así como a la existencia y disponibilidad de recursos. Los creadores eméritos tendrán carácter honorífico y vitalicio.
 
-.
-
 ###### Artículo 33.
 
 El Consejo convocará en el mes de septiembre de cada año a los creadores artísticos y culturales para que presenten sus candidaturas en los términos que establezca la propia convocatoria. La distinción de creadores eméritos podrá adjudicarse sin que medie solicitud del candidato, previa deliberación y acuerdo del Consejo.
@@ -874,23 +872,23 @@ EL SECRETARIO GENERAL DE GOBIERNO
 
 LIC. FELIPE DE JESÚS PRECIADO CORONADO
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 23915/LIX/11
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 23915/LIX/11**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
 SEGUNDO. Los municipios deberán integrar su respectivo consejo municipal de la cultura en un plazo que no exceda de noventa días a partir de la entrada en vigor del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 23975/LIX/12
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 23975/LIX/12**
 
 PRIMERO. El presente decreto entrará en vigor al siguiente día de su publicación en el periódico oficial El Estado de Jalisco.
 
 SEGUNDO. El Poder Ejecutivo del Estado tendrá un plazo no mayor de seis meses para constituir el fideicomiso y su reglamento, a partir de la entrada de vigor de esta ley.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 26932/LXI/18
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 26932/LXI/18**
 
 ÚNICO. El presente decreto entrará en vigor el 01 de enero de 2019, previa su publicación en el periódico oficial “El Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28295/LXII/21
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28295/LXII/21**
 
 ARTÍCULO PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -908,7 +906,7 @@ ARTÍCULO SÉPTIMO. El Ejecutivo Estatal, a través de la Secretaría deberá ex
 
 ARTÍCULO OCTAVO. El Titular del Poder Ejecutivo del Estado, a través de la Secretaría deberá realizar las gestiones necesarias para que opere la ventanilla única de trámites conforme a la disponibilidad y suficiencia presupuestal.
 
-TRANSITORIOS DEL DECRETO 28292/LXII/21
+**TRANSITORIOS DEL DECRETO 28292/LXII/21**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

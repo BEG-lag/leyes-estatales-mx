@@ -4,7 +4,7 @@ slug: hidalgo_ley_de_turismo_sustentable_del_estado_de_hidalgo
 kind: ley
 jurisdiction: Hidalgo
 last_reform: '2026-10-22'
-articles: 104
+articles: 105
 source: https://www.congreso-hidalgo.gob.mx/biblioteca_legislativa/leyes_cintillo/Ley%20de%20Turismo%20Sustentable%20del%20Estado%20de%20Hidalgo.doc
 publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
@@ -224,7 +224,7 @@ II.- Agencias, subagencias, operadores, comisionistas y mayoristas de viajes, as
 
 III.- Guías de turistas, de acuerdo con la clasificación prevista por el Reglamento de la Ley General;
 
-IV.- Restaurantes, cafeterías, bares, centros nocturnos y establecimientos similares que se encuentren ubicados en los lugares señalados en la fracción I de este artículo, así́ como en aeropuertos, terminales de autobuses, estaciones de ferrocarril, museos, haciendas turísticas y zonas de atractivos naturales, arqueológicas o recreativas;
+IV.- Restaurantes, cafeterías, bares, centros nocturnos y establecimientos similares que se encuentren ubicados en los lugares señalados en la fracción I de este artículo, así como en aeropuertos, terminales de autobuses, estaciones de ferrocarril, museos, haciendas turísticas y zonas de atractivos naturales, arqueológicas o recreativas;
 
 *Fracción reformada, P.O. Alcance Cuatro del 21 de octubre de 2022.*
 
@@ -1260,7 +1260,9 @@ Las infracciones que los prestadores de servicios cometan a lo dispuesto en la L
 
 La imposición y ejecución de las sanciones, se realizará en los términos de la Ley Estatal del Procedimiento Administrativo para el Estado de Hidalgo.
 
-Artíiculo 84.- Los afectados por los actos, resoluciones o sanciones emitidos por la autoridad competente, con motivo de la aplicación de la presente Ley, podrán interponer en su caso, su inconformidad, conforme a lo previsto en la Ley Estatal del Procedimiento Administrativo para el Estado de Hidalgo, o bien, interponer el juicio de nulidad ante la autoridad correspondiente en el Estado.
+###### Artículo 84.
+
+Los afectados por los actos, resoluciones o sanciones emitidos por la autoridad competente, con motivo de la aplicación de la presente Ley, podrán interponer en su caso, su inconformidad, conforme a lo previsto en la Ley Estatal del Procedimiento Administrativo para el Estado de Hidalgo, o bien, interponer el juicio de nulidad ante la autoridad correspondiente en el Estado.
 
 ###### Artículo 85.
 

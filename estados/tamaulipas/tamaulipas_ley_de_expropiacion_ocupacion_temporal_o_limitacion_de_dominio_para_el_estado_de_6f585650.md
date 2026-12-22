@@ -282,7 +282,7 @@ Por tanto, mando se imprima, publique, circule y se le dé el debido cumplimient
 
 Dado en la residencia del Poder Ejecutivo, en Ciudad Victoria, Tamaulipas, a los veintidós días del mes de abril de mil novecientos noventa y dos. El Gobernador Constitucional del Estado, ING. AMÉRICO VILLARREAL GUERRA.- El Secretario General de Gobierno, LIC. ANIBAL PÉREZ VARGAS.- Rúbricas.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. 437, DEL 30 DE MAYO DE 2001 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 67, DEL 5 DE JUNIO DE 2001.
 

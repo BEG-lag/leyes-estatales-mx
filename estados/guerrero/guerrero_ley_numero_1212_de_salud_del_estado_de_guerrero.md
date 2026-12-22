@@ -4,7 +4,7 @@ slug: guerrero_ley_numero_1212_de_salud_del_estado_de_guerrero
 kind: ley
 jurisdiction: Guerrero
 last_reform: '2026-08-14'
-articles: 383
+articles: 385
 source: https://congresogro.gob.mx/legislacion/ordinarias/ARCHI/LEY-DE-SALUD-DEL-ESTADO-DE-GUERRERO-1212.pdf
 publisher: H. Congreso del Estado de Guerrero
 captured: '2026-12-19'
@@ -962,7 +962,11 @@ III. Curativas, que tienen como fin efectuar un diagnóstico temprano y proporci
 
 IV. De rehabilitación, que incluyen acciones tendientes a corregir las invalideces físicas y mentales.
 
-(REFORMADO, P.O. EDICIÓN No. 54 ALCANCE II, MARTES 07 DE JULIO DE 2026) D-540 ARTÍCULO 52. El Gobierno del Estado, a través de la Secretaría de Salud, establecerá políticas públicas dirigidas a fortalecer los servicios de primer nivel de atención, como son los centros de salud, hospitales básicos comunitarios, y servicios de telemedicina, fortaleciéndolos en su capacidad resolutiva, con la finalidad de atender de manera integral las demandas más frecuentes de la salud de la población.
+*REFORMADO, P.O. EDICIÓN No. 54 ALCANCE II, MARTES 07 DE JULIO DE 2026) D-540*
+
+###### ARTÍCULO 52.
+
+El Gobierno del Estado, a través de la Secretaría de Salud, establecerá políticas públicas dirigidas a fortalecer los servicios de primer nivel de atención, como son los centros de salud, hospitales básicos comunitarios, y servicios de telemedicina, fortaleciéndolos en su capacidad resolutiva, con la finalidad de atender de manera integral las demandas más frecuentes de la salud de la población.
 
 ###### ARTICULO 53.
 
@@ -1274,7 +1278,9 @@ Las instituciones públicas y privadas que presten servicios de salud, proceder�
 
 Las instituciones públicas de salud atenderán las solicitudes de interrupción del embarazo de manera gratuita a toda persona que lo solicite en los términos del artículo anterior, independientemente de ser o no derechohabiente o afiliada a algún servicio de salud.
 
-Artículo 88 Quinque. Los servicios de interrupción legal del embarazo comprenden:
+###### Artículo 88 Quinque.
+
+Los servicios de interrupción legal del embarazo comprenden:
 
 I. Los procedimientos médicos por los que se interrumpe el embarazo, de conformidad con las Normas Oficiales Mexicanas, la legislación aplicable, el Lineamiento Técnico para el Aborto Seguro y las guías y los protocolos de buenas prácticas emitidos por las autoridades sanitarias estatales, nacionales e internacionales. El personal médico, en apego a los criterios de eficiencia y seguridad, deberá priorizar los procedimientos menos invasivos o de menor afectación a la persona, según el momento en que se encuentre el proceso de gestación.
 

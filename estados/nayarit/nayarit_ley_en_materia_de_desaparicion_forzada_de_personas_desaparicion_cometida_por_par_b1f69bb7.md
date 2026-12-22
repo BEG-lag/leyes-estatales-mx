@@ -4,7 +4,7 @@ slug: nayarit_ley_en_materia_de_desaparicion_forzada_de_personas_desaparicion_co
 kind: ley
 jurisdiction: Nayarit
 last_reform: '2026-07-27'
-articles: 153
+articles: 154
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/desaparicion_forzada_de_personas_desaparicion_cometida_por_particulares_y_del_sistema_de_busqueda_de_personas_para_el_estado_de_nayarit_ley_en_materia_de.docx
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
@@ -1209,7 +1209,9 @@ VI. Actualizar el Registro Estatal y dar aviso al Registro Nacional que correspo
 
 Cuando alguna autoridad identifique a una persona que, por circunstancias ajenas a su voluntad, desconoce o no recuerda sus datos de parentesco, identidad y domicilio, debe dar aviso a la Comisión Nacional o la Comisión Local de Búsqueda correspondiente, a efecto de que se verifique si su desaparición o no localización fue reportada en el Registro Nacional. En caso de no existir Reporte o Denuncia, la Comisión Nacional o la Comisión Local de Búsqueda correspondiente deberá informar a la Fiscalía Especializada que corresponda para incorporar los datos respectivos al Registro Nacional en términos del artículo 106 de la Ley General.
 
-Artículos 91.- Las autoridades involucradas en la búsqueda y localización de Personas Desaparecidas o No Localizadas, en el ámbito de sus competencias, deben asegurar la cadena de custodia de la información e indicios, dando vista inmediata a la Fiscalía Especializada para su procesamiento, traslado, análisis y almacenamiento, conforme a lo previsto en el Código Nacional de Procedimientos Penales.
+###### Artículo 91.
+
+Las autoridades involucradas en la búsqueda y localización de Personas Desaparecidas o No Localizadas, en el ámbito de sus competencias, deben asegurar la cadena de custodia de la información e indicios, dando vista inmediata a la Fiscalía Especializada para su procesamiento, traslado, análisis y almacenamiento, conforme a lo previsto en el Código Nacional de Procedimientos Penales.
 
 La persona servidora pública que incumpla con lo dispuesto en el párrafo anterior, será sancionado conforme a la normativa correspondiente.
 

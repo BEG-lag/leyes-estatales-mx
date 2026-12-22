@@ -4,7 +4,7 @@ slug: veracruz_ley_de_adopciones_para_el_estado_de_veracruz_de_ignacio_de_la_lla
 kind: ley
 jurisdiction: Veracruz
 last_reform: '2020-07-03'
-articles: 45
+articles: 46
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/LADOPCIONES03072020.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
@@ -146,7 +146,11 @@ IX. Estigmatizar o discriminar a las mujeres por su toma de decisiones.
 
 En todas las adopciones se garantizará el derecho de secrecía, salvo mandato judicial.
 
-CAPÍTULO SEGUNDO DE LOS DERECHOS DE LOS NIÑOS, NIÑAS Y ADOLESCENTES ADOPTADOS ARTÍCULO 6. La adopción confiere al adoptado los apellidos de los adoptantes y los mismos derechos y obligaciones que el parentesco por consanguinidad, y extingue los vínculos jurídicos con la familia de origen, excepto en lo relativo a los impedimentos para el matrimonio.
+#### CAPÍTULO SEGUNDO · DE LOS DERECHOS DE LOS NIÑOS, NIÑAS Y ADOLESCENTES ADOPTADOS
+
+###### ARTÍCULO 6.
+
+La adopción confiere al adoptado los apellidos de los adoptantes y los mismos derechos y obligaciones que el parentesco por consanguinidad, y extingue los vínculos jurídicos con la familia de origen, excepto en lo relativo a los impedimentos para el matrimonio.
 
 ###### ARTÍCULO 7.
 
@@ -536,7 +540,7 @@ Eduardo Andrade Sánchez .- diputado presidente.- Rúbrica. Loth Melchisedec Seg
 
 Por lo tanto en atención a lo dispuesto por el artículo 49, fracción II de la constitución Política del Estado, y en cumplimiento del oficio SG/001177 de los diputados Presidente y Secretario de la Sexagésima Segunda Legislatura del Honorable congreso del Estado, mando se publique se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los trece días del mes de junio del año dos mil once.
 
-A t e n t a m e n t e Sufragio efectivo. No reelección.
+Atentamente Sufragio efectivo. No reelección.
 
 Dr. Javier Duarte de Ochoa Gobernador del Estado Rúbrica.
 
@@ -550,7 +554,9 @@ DECRETO 574 G.O. 3 DE JULIO DE 2020
 
 QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DEL CÓDIGO CIVIL, CÓDIGO DE PROCEDIMIENTOS CIVILES, ASÍ COMO DE LA LEY DE ADOPCIONES, TODOS PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE ARTÍCULO PRIMERO. Se reforman los artículos 331 y 373 fracción IV del Código Reforma Civil para el Estado de Veracruz de Ignacio de la Llave, para quedar como siguen: número ARTÍCULO SEGUNDO: Se adicionan un segundo y tercer párrafos a la fracción II del 1 artículo 720 del Código de Procedimientos Civiles para el Estado de Veracruz de Ignacio de la Llave, para quedar como sigue: … ARTÍCULO TERCERO. Se reforman el artículo 2, las fracciones XVI y XVII del artículo 3, las fracciones VII y VIII del artículo 4, las fracciones I, VI y VII del artículo 5, la fracción IV del artículo 9, la fracción III del párrafo primero del artículo 15, los incisos d) y e) de la fracción XI del artículo 20, el artículo 24; y, Se adicionan la fracción XVIII al artículo 3, la fracción IX al artículo 4, las fracciones VIII y IX al artículo 5, el artículo 5 Bis, los párrafos tercero y cuarto al artículo 15, el inciso f) a la fracción XI del artículo 20, el segundo párrafo al artículo 27 y los artículos 27 Bis, 32 Bis y 37 Bis; todos de la Ley de Adopciones para el Estado de Veracruz de Ignacio de la Llave, para quedar como sigue:
 
-TRANSITORIOS PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+**TRANSITORIOS**
+
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
 SEGUNDO. El Ejecutivo Estatal, dentro de los sesenta días posteriores a la entrada en vigor del presente Decreto, deberá actualizar el Reglamento de la Ley de Adopciones para el Estado de Veracruz de Ignacio de la Llave considerando en todo momento el interés superior de la niñez.
 

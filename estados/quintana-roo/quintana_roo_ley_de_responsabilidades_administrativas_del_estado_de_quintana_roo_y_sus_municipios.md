@@ -82,7 +82,7 @@ XIX. Fiscalía General: A la Fiscalía General del Estado de Quintana Roo;
 
 XX. Informe de Presunta Responsabilidad Administrativa: Al instrumento en el que las autoridades investigadoras describen los hechos relacionados con alguna de las Faltas señaladas en la presente Ley, exponiendo de forma documentada con las pruebas y fundamentos, los motivos y presunta responsabilidad de la persona servidora pública o de un particular en la comisión de Faltas administrativas;
 
-XXI. Ley: A la presente Ley de Responsabilidades Administrativas del Estado de
+XXI. Ley: A la presente Ley de Responsabilidades Administrativas del Estado de Quintana Roo y sus Municipios;
 
 XXII. Ley General: A la Ley General de Responsabilidades Administrativas;
 

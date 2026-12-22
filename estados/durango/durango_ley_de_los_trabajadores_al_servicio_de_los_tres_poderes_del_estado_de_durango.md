@@ -1406,19 +1406,13 @@ El Gobernador Constitucional Substituto del Estado Dr. Salvador Gámiz Fernánde
 
 DECRETO 203, 54 LEGISLATURA, PERIÓDICO OFICIAL 7, FECHA 1980/07/24.
 
-\--------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 301, 59 LEGISLATURA, PERIÓDICO OFICIAL 46, FECHA 1994/06/09.
 
 REFORMA LOS ARTÍCULOS 1, 2, 5, 7, 9, 14, 21, 23, 36, 55 FRACCIÓN I, PÁRRAFO TERCERO Y CUARTO, 58 FRACCIÓN III, 62 FRACCIÓN VI, 63 PÁRRAFO SEGUNDO, 64 PÁRRAFO PRIMERO, 74, 91, 94, 109, 129.
 
-\--------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 224, 62 LEGISLATURA. PERIÓDICO OFICIAL No. 10, FECHA 3 DE AGOSTO DE 2003
 
 SE REFORMA Y SE ADICIONAN DOS PÁRRAFOS AL ARTÍCULO 3 DEL CAPÍTULO ÚNICO, DEL TÍTULO PRIMERO.
-
-\-------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 495, LXV LEGISLATURA, PERIÓDICO OFICIAL No. 43, DE FECHA 30 DE MAYO DE 2013.
 
@@ -1435,8 +1429,6 @@ El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará y di
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (07) siete días del mes de mayo del año (2013) dos mil trece.
 
 DIP. KARLA ALEJANDRA ZAMORA GARCÍA.-PRESIDENTA, DIP. MARÍA DEL REFUGIO GALVÁN RODRÍGUEZ.- SECRETARIA, DIP. CECILIO CAMPOS JIMÉNEZ.- SECRETARIO. RÚBRICAS.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 105, LXVI LEGISLATURA, PERIODICO OFICIAL 101 BIS DE FECHA 19 DICIEMBRE DE 2013.
 
@@ -1460,13 +1452,11 @@ Sala de Comisiones del Honorable Congreso del Estado, en Victoria de Durango, Dg
 
 DIP. MANUEL HERRERA RUIZ, PRESIDENTE; DIP. RICARDO DEL RIVERO MARTÍNEZ, SECRETARIO; DIP. JOSÉ ALFREDO MARTÍNEZ NUÑEZ, SECRETARIO. RÚBRICAS.
 
-\--------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 103, LXVI LEGISLATURA, PERIODICO OFICIAL 102 DE FECHA 22 DE DICIEMBRE DE 2013.
 
 ARTÍCULO TERCERO.- Se reforman los artículos 39, 55 fracción IV,60 fracción IV, 63, 64 fracción II, 73, 83 fracción IV, 84, 86 fracciones I, II, III y IV, 91, 98, 105 fracción III, 107 fracción I, Denominación del Título Séptimo y Capítulo Tercero, 116, 117, 118, 119, 126,132, 37, 139, 140,141, 142, 145,146, 147, 150, y se derogan los artículos109, 110,111,112, 113, 114, 115 y 133 de la Ley de los Trabajadores al Servicio de los Tres Poderes del Estado de Durango, para quedar en los siguientes términos:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor el primero (01) de enero del año del año (2014)
 
@@ -1489,8 +1479,6 @@ El Ciudadano Gobernador Constitucional del Estado sancionará, promulgará y dis
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (19) diecinueve días del mes de Diciembre del año (2013) dos mil trece.
 
 DIP. MANUEL HERRERA RUIZ, PRESIDENTE; DIP. RICARDO DEL RIVERO MARTÍNEZ, SECRETARIO; DIP. JOSÉ ALFREDO MARTÍNEZ NUÑEZ, SECRETARIO. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 109, LXVI LEGISLATURA, PERIODICO OFICIAL 1 EXTRAORDINARIO DE FECHA 15 DE ENERO DE 2014.
 
@@ -1524,8 +1512,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. AGUSTIN BERNARDO BONILLA SAUCEDO, PRESIDENTE; DIP. ISRAEL SOTO PEÑA, SECRETARIO; DIP. JOSÉ ÁNGEL BELTRÁN FÉLIX, SECRETARIO. RÚBRICAS.
 
-\--------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 123, LXVI LEGISLATURA, PERIODICO OFICIAL 14 DE FECHA 16 DE FEBRERO DE 2014.
 
 ARTÍCULO ÚNICO.- Se reforman los artículos, 17 y 63 de la Ley de los Trabajadores al Servicio de los Tres Poderes del Estado de Durango, para quedar en los siguientes términos:
@@ -1541,8 +1527,6 @@ El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará y di
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (12) doce días del mes de febrero del año (2014) dos mil catorce.
 
 DIP. CARLOS MATUK LÓPEZ DE NAVA, PRESIDENTE; DIP. JUAN QUIÑONEZ RUIZ, SECRETARIO; DIP. JULIO RAMÍREZ FERNÁNDEZ, SECRETARIO. RÚBRICAS.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 177, LXVI LEGISLATURA, PERIODICO OFICIAL No. 51 DE FECHA 26 DE JUNIO DE 2014.
 
@@ -1560,8 +1544,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. eusebio cepeda solís, PRESIDENTE; DIP. Anavel Fernández martínez, SECRETARIa; DIP. felipe meraz silva, SECRETARIO. rúbricas.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 decreto 312, lxvi legislatura, periodico oficial 103 de fecha 25 de diciembre de 2014.
 
 ARTÍCULO ÚNICO.- Se reforma la fracción X del artículo 55 de la Ley de los Trabajadores al Servicio de los Tres Poderes del Estado de Durango; para quedar como sigue:
@@ -1577,8 +1559,6 @@ El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará, y d
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (16) dieciséis días del mes de diciembre del año (2014) dos mil catorce.
 
 DIP. ALICIA GUADALUPE GAMBOA MARTÍNEZ, PRESIDENTE: DIP. PABLO CESAR AGUILAR PALACIO, SECRETARIO; DIP. ISRAEL SOTO PEÑA, SECRETARIO. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 121, LXVI LEGISLATURA, PERIODICO OFICIAL No. 22 DE FECHA 16 DE MARZO DE 2017.
 
@@ -1600,8 +1580,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. MAR GRECIA OLIVA GUERRERO, SECRETARIA. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 228, LXIX LEGISLATURA, PERIODICO OFICIAL No. 85 DE FECHA 23 DE OCTUBRE DE 2022.
 
 ARTÍCULO ÚNICO. - Se reforma el artículo 30 de la Ley de los Trabajadores al Servicio de los Tres Poderes del Estado.
@@ -1617,8 +1595,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (12) doce días del mes de octubre del año (2022) dos mil veintidós.
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMÉNEZ DELGADO SECRETARIA
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 235, LXIX LEGISLATURA, PERIODICO OFICIAL No. 90 DE FECHA 10 DE NOVIEMBRE DE 2022.
 
@@ -1636,8 +1612,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 281, LXIX LEGISLATURA, PERIODICO OFICIAL No. 101 DE FECHA 18 DE DICIEMBRE DE 2022.
 
 ARTÍCULO ÚNICO. - Se reforma el artículo 59 de la Ley de los Trabajadores al Servicio de los Tres Poderes del Estado de Durango.
@@ -1653,8 +1627,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (30) treinta días del mes de noviembre del año (2022) dos mil veintidós.
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 349, LXIX LEGISLATURA, PERIODICO OFICIAL No. 30 DE FECHA 13 DE ABRIL DE 2023.
 
@@ -1672,8 +1644,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. SANDRA LUZ REYES RODRÍGUEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 350, LXIX LEGISLATURA, PERIODICO OFICIAL No. 32 DE FECHA 20 DE ABRIL DE 2023.
 
 ARTÍCULO ÚNICO. - Se adiciona un artículo 38 bis a la Ley de los Trabajadores al Servicio de los Tres Poderes del Estado de Durango.
@@ -1689,8 +1659,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (11.) once días del mes de abril del año (2023) dos mil veintitres.
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 481, LXIX LEGISLATURA, PERIODICO OFICIAL No. 99 DE FECHA 10 DE DICIEMBRE DE 2023.
 
@@ -1708,8 +1676,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. ricardo fidel pacheco rodríguez PRESIDENTe. DIP. MARISOL CARRILLO QUIROGA SECRETARIA. dip. francisco londres botello castro SECRETARIO.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 482, LXIX LEGISLATURA, PERIODICO OFICIAL No. 99 DE FECHA 10 DE DICIEMBRE DE 2023.
 
 ARTÍCULO ÚNICO. Se reforma la fracción III del artículo 65 de la Ley de los Trabajadores al Servicio de los Tres Poderes del Estado de Durango.
@@ -1726,13 +1692,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. ricardo fidel pacheco rodríguez PRESIDENTe. DIP. MARISOL CARRILLO QUIROGA SECRETARIA. dip. francisco londres botello castro SECRETARIO.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 434, LXX LEGISLATURA, PERIODICO OFICIAL No. 46 BIS DE FECHA 07 DE JUNIO DE 2026.
 
 ARTÍCULO ÚNICO. Se reforman los artículos 1, 2, 5, 7, 11 y 55 fracción XIII; se adiciona el artículo 124 Bis todos de la Ley de los Trabajadores al Servicio de los Tres Poderes del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -1760,8 +1724,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GABRIELA VÁZQUEZ CHACÓN, PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARÍA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 435, LXX LEGISLATURA, PERIODICO OFICIAL No. 46 BIS DE FECHA 07 DE JUNIO DE 2026.
 
 Artículo Único. - Se reforma la fracción XIV y se adiciona una fracción XV al artículo 55 de la Ley de los Trabajadores al Servicio de los Tres Poderes del Estado de Durango.
@@ -1777,8 +1739,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (29) veintinueve días del mes de mayo del año (2026) dos mil veintiséis.
 
 DIP. GABRIELA VÁZQUEZ CHACÓN, PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARÍA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 436, LXX LEGISLATURA, PERIODICO OFICIAL No. 46 BIS DE FECHA 07 DE JUNIO DE 2026.
 

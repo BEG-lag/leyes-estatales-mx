@@ -1247,7 +1247,7 @@ C.P. JOSÉ RAFAEL RÍOS MARTÍNEZ
 
 (RÚBRICA)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25878/LXI/16
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25878/LXI/16**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -1255,7 +1255,7 @@ SEGUNDO. El Ejecutivo del Estado deberá ajustar las disposiciones reglamentaria
 
 TERCERO. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27253/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27253/LXII/19**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

@@ -202,11 +202,11 @@ ARTÍCULO TERCERO.- Se abroga el Decreto número 120 que crea el Instituto de Me
 
 ARTÍCULO CUARTO.- Los recursos humanos, materiales y financieros del Instituto del Medio Ambiente y Desarrollo Sustentable del Estado de Sonora, pasaran a formar parte del nuevo organismo público descentralizado que se crea por virtud de esta Ley, respetándose los derechos laborales conforme a la legislación aplicable.
 
-TRANSITORIO DEL DECRETO No. 76
+**TRANSITORIO DEL DECRETO No. 76**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor a partir del día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO No. 83
+**TRANSITORIOS DEL DECRETO No. 83**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -226,7 +226,7 @@ DECRETO No. 76; B.O. 11, sección II, de fecha 08 de agosto de 2016, que reforma
 
 DECRETO No. 83; B.O. 5, sección I, de fecha 16 de enero de 2023, que reforma reforman las fracciones XIII y XIV, y se adicionan las fracciones XV y XVI, al artículo 3.
 
-I N D I C E
+INDICE
 
 LEY QUE CREA UN ORGANISMO PUBLICO DESCENTRALIZADO DENOMINADO
 

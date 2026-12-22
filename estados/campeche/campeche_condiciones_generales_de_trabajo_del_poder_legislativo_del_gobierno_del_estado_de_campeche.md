@@ -4,7 +4,7 @@ slug: campeche_condiciones_generales_de_trabajo_del_poder_legislativo_del_gobier
 kind: ley
 jurisdiction: Campeche
 last_reform: '1999-12-02'
-articles: 76
+articles: 77
 source: https://legislacion.congresocam.gob.mx/~documents/reglamentos-internos/condiciones-generales-de-trabajo-poder-legislativo-campeche/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
@@ -230,7 +230,9 @@ No obstante lo anterior, los titulares de las Unidades Administrativas tendrán 
 
 Las excepciones a que se hace referencia, no podrán implicar la asignación de un horario especial de labores.
 
-ARTÍCULO.- 29.- El registro de asistencia y puntualidad de los trabajadores se sujetará a las siguientes reglas:
+###### ARTÍCULO 29.
+
+El registro de asistencia y puntualidad de los trabajadores se sujetará a las siguientes reglas:
 
 I. Si el registro se efectúa entre el minuto uno y el cinco después de la hora de entrada, se considerará como retardo tolerable y se computará para efectos de los estímulos económicos a que se refiere el Reglamento de Asistencia, Puntualidad y Permanencia en el Trabajo;
 

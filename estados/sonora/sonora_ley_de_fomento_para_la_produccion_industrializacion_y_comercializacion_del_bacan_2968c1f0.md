@@ -445,7 +445,7 @@ ARTÍCULO TERCERO.- La marca Calidad Sonora y su holograma deberán ser desarrol
 
 ARTÍCULO CUARTO.- Los derechos de los trabajadores del Consejo serán respetados conforme a las disposiciones de la Ley del Servicio Civil del Estado de Sonora.
 
-TRANSITORIOS DEL DECRTO 182
+**TRANSITORIOS DEL DECRTO 182**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -469,7 +469,7 @@ Ley 176, B. O. No. 46 sección III, de fecha 8 de diciembre de 2008.
 
 Decreto 182, B. O. No. 32 sección III, de fecha 18 de octubre de 2012, que reforman los artículos 2º, fracciones II y VII; 3º; 4º, fracciones I y IV; 7º; 8º; 9º, fracciones I, III, IV, XIII y XIV; 15, fracción V, primer párrafo y sus incisos e) y f); 17; 19, fracciones IX, XI y XII; 25; 28; 43; 44; 45 y 46; la denominación del Título Segundo y la denominación del Capítulo III del Título Quinto; asimismo, se adicionan una fracción XV al artículo 9º; los incisos g) y h) a la fracción V del artículo 15 y una fracción XIII al artículo 19.
 
-I N D I C E
+INDICE
 
 L E Y DE FOMENTO PARA LA PRODUCCIÓN, INDUSTRIALIZACIÓN Y COMERCIALIZACIÓN DEL BACANORA DEL ESTADO DE SONORA 8
 
@@ -555,4 +555,4 @@ CAPÍTULO IV 17
 
 DEL PREMIO ESTATAL DEL BACANORA 17
 
-T R A N S I T O R I O S 18
+TRANSITORIOS 18

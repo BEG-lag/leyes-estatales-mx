@@ -822,6 +822,8 @@ No se tomarán en cuenta en la resolución del recurso, hechos, documentos o ale
 
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 143-2DA. SECCION DE FECHA 15 DE OCTUBRE DE 2014*
 
+*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
+
 ###### ARTÍCULO 101.
 
 Los juicios que se promuevan ante el Tribunal Administrativo del Poder Judicial del Estado de Chiapas, a los que alude este libro segundo, se regirán por las disposiciones de esta Ley. A falta de disposición expresa se aplicará supletoriamente el Código de Procedimientos Civiles para el Estado de Chiapas en lo que no contravenga las disposiciones que regulan el juicio contencioso administrativo que establece esta Ley.
@@ -1016,6 +1018,8 @@ Tratándose de las autoridades, las resoluciones que se dicten en los juicios qu
 
 Si el domicilio de la oficina principal de la autoridad se encuentra en el lugar de la sede del órgano jurisdiccional, un empleado hará la entrega, recabando la constancia de recibo correspondiente.
 
+*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
+
 ###### ARTÍCULO 114.
 
 Una vez emplazada la autoridad demandada, deberá señalar domicilio en cualquier parte del territorio del Estado, salvo cuando tenga su domicilio dentro de la jurisdicción del juzgado competente, en cuyo caso, el señalado para tal efecto deberá estar ubicado dentro de la circunscripción territorial de dicha jurisdicción en el que se le harán las notificaciones de los autos y resoluciones posteriores y, para el caso de incumplimiento a lo anterior, las notificaciones se le harán por medio de lista autorizada.
@@ -1192,6 +1196,8 @@ El sobreseimiento del juicio podrá ser total o parcial.
 
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 143-2DA. SECCION DE FECHA 15 DE OCTUBRE DE 2014*
 
+*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
+
 ###### ARTÍCULO 125.
 
 La demanda se presentará por escrito directamente ante la oficialía de partes común del Tribunal Administrativo del Poder Judicial del Estado de Chiapas, dentro de los plazos que a continuación se indican:
@@ -1351,6 +1357,8 @@ Deberá adjuntar a su escrito, el documento en que se acredite su personalidad c
 *Reformado mediante P.O. Núm. 299 de fecha 11 de Mayo 2011.*
 
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 143-2DA. SECCION DE FECHA 15 DE OCTUBRE DE 2014*
+
+*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
 
 ###### ARTÍCULO 131.
 
@@ -1635,6 +1643,8 @@ El Juez, en su caso, reabrirá la instrucción para los efectos señalados anter
 ###### ARTÍCULO 149.
 
 Las resoluciones y actos administrativos se presumirán legales. Sin embargo, las autoridades deberán probar los hechos que los motiven cuando el afectado los niegue lisa y llanamente, a menos que la negativa implique la afirmación de otro hecho.
+
+*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
 
 ###### ARTÍCULO 150.
 
@@ -2058,6 +2068,8 @@ g) Las que manden a reponer el procedimiento.
 
 (SE ADICIONA MEDIANTE P.O. NUM. 143-2DA. SECCION DE FECHA 15 DE OCTUBRE DE 2014)
 
+*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
+
 h) Las que puedan causar daño irreparable o de difícil reparación producidas durante la instrucción del procedimiento en el juicio; excepto en el procedimiento de ejecución de la sentencia, en el que no cabe recurso alguno.
 
 *Reformado mediante P.O. Núm. 299 de fecha 11 de Mayo 2011.*
@@ -2150,6 +2162,8 @@ III. Si considera infundada la causa de improcedencia expuesta por el Juzgador, 
 
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 143-2DA. SECCION DE FECHA 15 DE OCTUBRE DE 2014*
 
+*Reforma publicada mediante P.O. núm. 122, de fecha 19 de agosto de 2020, decreto 260*
+
 IV. Si en la revisión de una sentencia encontrare que se violaron las reglas fundamentales que norman el procedimiento en el juicio contencioso, o que el Juez incurrió en alguna omisión que hubiere dejado sin defensa al recurrente o pudiere influir en la sentencia que deba dictarse en definitiva, revocará la recurrida y mandará a reponer el procedimiento, así como cuando aparezca también que indebidamente no ha sido oída alguna de las partes que tenga derecho a intervenir en el juicio conforme a la ley.
 
 Tratándose de sentencias dictadas por la Sala de Revisión, y cuando la mayoría de los magistrados estén de acuerdo con el proyecto, el magistrado disidente podrá limitarse a expresar que vota total o parcialmente en contra del proyecto o formular voto particular o razonado, el que deberá presentar en un plazo que no exceda de cinco días. Si el proyecto no fue aceptado por los otros magistrados de la Sala, se designará al magistrado ponente que engrosará el fallo con los argumentos de la mayoría y el proyecto presentado quedará como voto particular.
@@ -2228,13 +2242,13 @@ De conformidad con la fracción I, del artículo 42 de la Constitución Polític
 
 Juan José Sabines Guerrero, Gobernador del Estado.- José Antonio Morales Messner, Secretario de Gobierno.- rubricas.
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo Primero.- El presente Decreto entrara en vigor al día siguiente en el periódico oficial.
 
 El Ejecutivo dispondrá se publique circule y se le dé el debido cumplimiento.
 
-**T R A N S I T O R I O**
+**TRANSITORIO**
 
 Artículo Único.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial.
 

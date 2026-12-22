@@ -3,7 +3,7 @@ title: Ley de Salud Mental del Estado de Querétaro
 slug: queretaro_ley_de_salud_mental_del_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
-articles: 49
+articles: 50
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-056.pdf
 publisher: Legislatura del Estado de Querétaro
 captured: '2026-12-19'
@@ -164,7 +164,11 @@ VIII. Coordinarse con autoridades en materia del trabajo, a efecto de establecer
 
 IX. Presentar ante el titular de la Secretaría de Salud, un informe anual sobre las políticas públicas implementadas en materia de salud mental, así como el estado de avance en el cumplimiento del Programa Estatal de Salud Mental y los diversos programas generados; y
 
-X. Las demás acciones que contribuyan a la promoción y fomento de la salud mental de la población. Artículo 10. Las Instituciones del sector público, privado y social que participen en programas y acciones en materia de salud mental, deberán remitir al CESAM para datos estadísticos, un informe anual sobre las estrategias implementadas y sus resultados. Capítulo Segundo Del personal de salud para la atención en salud mental
+X. Las demás acciones que contribuyan a la promoción y fomento de la salud mental de la población.
+
+###### Artículo 10.
+
+Las Instituciones del sector público, privado y social que participen en programas y acciones en materia de salud mental, deberán remitir al CESAM para datos estadísticos, un informe anual sobre las estrategias implementadas y sus resultados. Capítulo Segundo Del personal de salud para la atención en salud mental
 
 ###### Artículo 11.
 

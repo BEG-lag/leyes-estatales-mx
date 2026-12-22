@@ -732,8 +732,6 @@ El pago de los derechos a que se refiere esta sección deberá cubrirse con anti
 
 El cobro de derechos por el otorgamiento de nuevas licencias o permisos para el funcionamiento de establecimientos o locales, cuyos giros sean la venta de bebidas alcohólicas, se realizará con base en las siguientes tarifas:
 
-I. Vinatería o licorería en envase cerrado \$86,250.00 II. Expendio de cerveza en envase cerrado \$86,250.00 III. Supermercados con área de bebidas alcohólicas \$227,700.00 IV. Expendio de vinos, licores y cerveza \$86,250.00 V. Tiendas de autoservicio con venta de bebidas alcohólicas (conveniencia) \$184,000.00 VI. Bodegas o Distribuidora de Bebidas Alcohólicas \$138,000.00 VII. Súper exprés con área de bebidas alcohólicas \$200,000.00
-
 I. Vinatería o licorería en envase cerrado | \$86,250.00
 
 II. Expendio de cerveza en envase cerrado | \$86,250.00
@@ -1918,8 +1916,6 @@ Será base para el cobro de este derecho el número de días que cada vehículo 
 
 El cobro de derechos por el servicio de corralón que preste el Ayuntamiento, se realizará de conformidad con las siguientes tarifas diarias:
 
-I. Vehículos pesados II. Automóviles \$154.00 \$ 72.00 III. Motocicletas y motonetas \$ 46.00 IV. Triciclos y bicicletas \$ 18.00
-
 I. Vehículos pesados II. Automóviles | \$154.00
 
 \| \$ 72.00
@@ -2003,8 +1999,6 @@ El monto de la contribución se determinará, multiplicando la cuota unitaria qu
 ###### Artículo 152.
 
 Respecto de las obras de instalación de alumbrado público, introducción de agua potable, construcción de drenaje o alcantarillado público y electrificación en baja tensión, pagarán las contribuciones a que se refiere este capítulo, los propietarios, fideicomitentes, fideicomisarios o poseedores de los predios beneficiados, y ubicados en ambos costados de la vía pública, donde se hubiese realizado la obra, y se determinará su monto, multiplicando la cuota unitaria que corresponda, por el número de metros lineales de lindero con la obra de cada predio
-
-.
 
 En el caso de predios interiores beneficiados el importe de la cuota unitaria será determinado encada caso por la dirección de obras públicas o la dependencia municipal encargada de la realización de tales obras.
 

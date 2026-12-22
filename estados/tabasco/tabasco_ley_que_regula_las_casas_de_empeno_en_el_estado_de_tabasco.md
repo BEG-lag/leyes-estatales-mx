@@ -100,6 +100,8 @@ XXII.Secretaría.- La Secretaría de Administración y Finanzas del Estado de Ta
 
 XXIII.Venta con contrato.- Con el fin de darle al pignorante otra oportunidad de recuperar su prenda se le da la preferencia mediante la presentación de su contrato para que la adquiera.
 
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
+
 ###### ARTÍCULO 5.
 
 La casa de empeño, además de los libros auxiliares o fiscales que deben llevar de conformidad a las leyes aplicables, deberán incluir otros en los que asentarán por orden correlativo los números de los contratos de empeño emitidos, fecha del empeño, nombre del pignorante, detalle de los objetos dados en prenda, valor real de éstos, importe del préstamo, intereses y gastos cargados, vencimiento, fecha de cancelación o refrendo del préstamo y, en su caso, precio de la venta de los objetos.
@@ -131,6 +133,8 @@ La expedición, modificación y revalidación de la licencia a que se refiere el
 ###### ARTÍCULO 8.
 
 La expedición, revalidación o modificación de los permisos causará los derechos establecidos en la Ley de Hacienda del Estado correspondiente al ejercicio fiscal de que se trate.
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 ###### ARTÍCULO 9.
 
@@ -165,6 +169,8 @@ III Adjuntar copia simple del Registro Federal del Contribuyente;
 IV Adjuntar copia simple de la Clave Única de Registro Poblacional del peticionario o representante legal, en su caso;
 
 V Adjuntar copia del recibo fiscal de pago de los derechos correspondientes expedido por la Secretaria; y
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 VI Adjuntar copia simple del formato del contrato que utilizará para la celebración de los préstamos ofertados al público, registrado ante la Procuraduría Federal del Consumidor.
 
@@ -252,6 +258,8 @@ IX La obligación del licenciatario de revalidar la licencia en los términos qu
 
 X Vigencia de la licencia;
 
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
+
 XI Nombre y firma del servidor público autorizado para expedir la licencia; y
 
 XII Fecha y lugar de expedición.
@@ -302,9 +310,13 @@ III Los documentos idóneos que acrediten la causa invocada; y
 
 IV El recibo de pago de los derechos correspondientes.
 
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
+
 ###### ARTÍCULO 21.
 
 Recibida la solicitud de modificación de una licencia en los términos previstos en el artículo anterior, dentro de los treinta días hábiles siguientes, la Secretaría resolverá sobre la procedencia de la solicitud. Transcurrido dicho plazo sin que se emita la resolución que corresponda, la Secretaría podrá establecer una prórroga, hasta por un plazo igual, para emitir su resolución.
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 De resolverse favorable dicha petición, se expedirá una nueva licencia con las modificaciones solicitadas y se cancelará la anterior dejando constancia de ello en el expediente respectivo.
 
@@ -344,6 +356,8 @@ En caso de que la petición de revalidación del permiso sea en forma extemporá
 
 Recibida la solicitud de revalidación de la licencia en los términos previstos en el artículo anterior, deberá resolverse la petición en un plazo no mayor de quince días hábiles.
 
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
+
 De aprobarse, se expedirá la constancia de revalidación correspondiente y se hará la devolución de la licencia original, conservando copia de la constancia de revalidación en el expediente respectivo y se notificará al licenciatario en forma personal o por correo certificado con acuse de recibo. Transcurrido dicho plazo sin que se emita la resolución que corresponda, la Secretaría podrá establecer una prórroga, hasta por un plazo igual, para emitir su resolución.
 
 *REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
@@ -379,6 +393,8 @@ V. Identificación del pignorante con documento oficial y comprobante de domicil
 VI. Descripción de la cosa pignorada y en su caso, los datos que la individualicen;
 
 *REFORMADO P.O. 8793 12 DE DICIEMBRE DE 2026*
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 VII. Datos de la factura o documento que avale la propiedad de la prenda, para justificar su procedencia;
 
@@ -417,6 +433,8 @@ I. El contrato se rige por lo dispuesto en el Código Civil para el Estado de Ta
 *REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 II. El deudor prendario acepta el avalúo de la prenda practicado por la casa de empeño;
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 III. El Contrato es el único comprobante de la operación realizada. En caso de robo o extravío de éste, la casa de empeño establecerá los requisitos para el desempeño de la prenda, operación que podrá realizar únicamente el pignorante;
 
@@ -513,6 +531,8 @@ Además de las responsabilidades señaladas en esta Ley y demás disposiciones a
 ###### ARTÍCULO 38.
 
 No podrán concertarse operaciones con menores de edad o incapaces.
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 ###### ARTÍCULO 39.
 
@@ -664,11 +684,15 @@ Para sancionar al licenciatario por infracciones a las disposiciones de esta Ley
 
 I La infracción que se le imputa; y II El día, hora y lugar en que tendrá verificativo la audiencia de declaración y pruebas en relación a los hechos constitutivos de la infracción.
 
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
+
 ###### ARTÍCULO 50.
 
 Desahogada la audiencia a que se refiere la fracción II del artículo anterior, la Secretaría, dentro de los ocho días hábiles siguientes a su celebración, resolverá sobre la procedencia o improcedencia de la sanción y notificará al licenciatario la resolución.
 
 *Reformada P.O. 7808, de fecha 05-Julio-2017*
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 ###### ARTÍCULO 51.
 
@@ -709,6 +733,8 @@ Se impondrá clausura temporal a la casa de empeño hasta por sesenta días háb
 *REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 I Acumule dos multas por la misma causa dentro de un mismo ejercicio fiscal;
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 II No revalide en el plazo correspondiente;
 

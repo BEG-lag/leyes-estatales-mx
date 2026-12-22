@@ -186,6 +186,8 @@ A los mensajes de datos con la Firma Electrónica Avanzada les serán aplicables
 
 #### Capítulo IV · De las facultades de la Autoridad Certificadora
 
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
+
 ###### Artículo 18.
 
 La Autoridad Certificadora tendrá las siguientes facultades:
@@ -374,6 +376,8 @@ La Autoridad Certificadora deberá publicar en su página de internet las herram
 
 Todo Certificado Digital deberá ser reconocido por las autoridades certificadoras establecidas en la presente Ley, para efectos de que el Firmante cuente con una sola Firma Electrónica Avanzada en el Estado.
 
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
+
 ###### Artículo 34.
 
 Todo Certificado Digital expedido por una autoridad certificadora distinta a las que esta Ley les otorga competencia para ello, podrá ser homologado ante las autoridades certificadoras, para que produzca los mismos efectos jurídicos que un Certificado Digital expedido conforme a esta Ley.
@@ -418,6 +422,8 @@ Para efectos de dar cumplimiento a lo establecido en el artículo que antecede, 
 
 #### Capítulo X · De los Derechos y Obligaciones del Firmante
 
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
+
 ###### Artículo 38.
 
 Sin perjuicio de lo establecido por otras leyes, el firmante tendrá los siguientes derechos:
@@ -460,6 +466,8 @@ En contra de los actos o resoluciones de la Autoridad Certificadora o Agente Cer
 
 Los entes públicos, en sus reglamentos respectivos, establecerán las formalidades, modalidades, condiciones y diseño de los formatos que deben observar los particulares en la presentación del mensaje de datos con la Firma Electrónica Avanzada en términos de esta normatividad.
 
+*REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
+
 ###### Artículo 42.
 
 Las quejas y fallas técnicas respecto a la Firma Electrónica Avanzada, deberán reportarse ante la Autoridad Certificadora o el Agente Certificador correspondiente, para que determine lo conducente y de acuerdo a lo que establezca la normatividad en la materia.
@@ -500,7 +508,7 @@ Juan Sabines Guerrero, Gobernador del Estado.- Noé Castañón León, Secretario
 
 *REFORMA PUBLICADA MEDIANTE P.O. NÚMERO 402 DE FECHA 28 DE NOVIEMBRE DE 2012*
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo Primero.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial.
 

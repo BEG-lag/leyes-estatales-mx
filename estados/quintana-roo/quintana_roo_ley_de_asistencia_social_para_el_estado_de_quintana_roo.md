@@ -1460,7 +1460,7 @@ Jorge Mario López Sosa Israel Barbosa Heredia. ARTÍCULOS TRANSITORIOS DE DECRE
 
 DECRETO 414 DE LA XII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUINTANA ROO EL 10 DE FEBRERO DE 2011.
 
-ARTÍCULO TRANSITORIO:
+**ARTÍCULO TRANSITORIO:**
 
 ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 

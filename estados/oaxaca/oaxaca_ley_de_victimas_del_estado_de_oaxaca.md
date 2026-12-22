@@ -2254,7 +2254,7 @@ DÉCIMO PRIMERO. La Fiscalía General del Estado, deberá generar los protocolos
 
 N . d e l E
 
-A c o n t i n u a c i ó n s e t r a n s c r i b e n l o s d e c r e t o s d e r e f o r m a d e l a L e y d e V í c t i m a s d e l E s t a d o d e O a x a c a .
+A continuación se transcriben los decretos de reforma de la Ley de Víctimas del Estado de Oaxaca.
 
 DECRETO NÚMERO 1583 APROBADO POR LA LXIII LEGISLATURA EL 18 DE SEPTIEMBRE DEL 2018 PUBLICADO EN EL PERIÓDICO OFICIAL NÚMERO 45 OCTAVA SECCIÓN EL 10 DE NOVIEMBRE DEL 2018
 

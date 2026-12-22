@@ -4,7 +4,7 @@ slug: tamaulipas_ley_de_los_derechos_de_las_personas_con_discapacidad_del_estado
 kind: ley
 jurisdiction: Tamaulipas
 last_reform: '2026-04-14'
-articles: 75
+articles: 77
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20los%20Derechos%20de%20las%20Personas%20con%20Discapacidad%2014-04-2026.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
@@ -1082,7 +1082,9 @@ https://po.tamaulipas.gob.mx/wp-content/uploads/2022/04/cxlvii-41-060422F.pdf
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2022/04/cxlvii-41-060422F.pdf
 
-#### CAPÍTULO I · ARTÍCULO. 50 Quinquies.
+#### CAPÍTULO I
+
+###### ARTÍCULO 50 Quinquies.
 
 Todos los ayuntamientos deberán integrar, dentro de la estructura orgánica de la Secretaría del Ayuntamiento o de una instancia central del mismo, una oficina de implementación y coordinación.
 
@@ -1286,7 +1288,9 @@ Titulo añadido, P.O. No. 41, del 6 de abril de 2022.
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2022/04/cxlvii-41-060422F.pdf
 
-#### CAPÍTULO ÚNICO · ARTÍCULO. 50 Quindecies.
+#### CAPÍTULO ÚNICO
+
+###### ARTÍCULO 50 Quindecies.
 
 El encargado de la vigilancia y monitoreo de los derechos de las personas con discapacidad será la Comisión de Derechos Humanos del Estado de Tamaulipas, la cual tendrá las siguientes funciones:
 
@@ -1358,7 +1362,7 @@ Dado en la residencia del Poder Ejecutivo, en Victoria, Capital del Estado de Ta
 
 ATENTAMENTE.- SUFRAGIO EFECTIVO. NO REELECCIÓN.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- EGIDIO TORRE CANTÚ.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.- HERMINIO GARZA PALACIOS.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO NÚMERO LXIII-53, DEL 30 DE NOVIEMBRE DE 2016 Y PUBLICADO EN EL ANEXO AL PERIÓDICO OFICIAL NÚMERO 148, DEL 13 DE DICIEMBRE DE 2016.
 

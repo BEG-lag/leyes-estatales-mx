@@ -2048,7 +2048,7 @@ El Secretario de Seguridad Pública
 
 Humberto López Favela
 
-TRANSITORIOS DE LAS REFORMAS:
+**TRANSITORIOS DE LAS REFORMAS:**
 
 (Del Decreto No. 64, publicado en el P.O. No. 031 de 11 de Marzo de 2002)
 
@@ -2094,7 +2094,7 @@ SEGUNDO. Las disposiciones que contienen los principios del Sistema Penal Acusat
 
 TERCERO. El Ejecutivo del Estado deberá realizar las modificaciones reglamentarias necesarias para el cumplimiento del presente Decreto.
 
-(Del Decreto 101, de fecha 29 de mayo de 2014 y publicado en el Periódico Oficial No. 65 de fecha 30 de mayo de 2014).
+**(Del Decreto 101, de fecha 29 de mayo de 2014 y publicado en el Periódico Oficial No. 65 de fecha 30 de mayo de 2014).**
 
 QUINTO. Los ARTÍCULOS SEGUNDO, TERCERO, CUARTO, QUINTO Y SEXTO del presente Decreto entrarán en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 

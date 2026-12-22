@@ -56,7 +56,7 @@ VIII. Se deroga; (P.O. 25 DE JUNIO DE 2025)
 
 *RECORRIDA EN SU ORDEN, ANTES FRACCIÓN VIII, P.O. 02 DE JUNIO DE 2023*
 
-IX. Interculturalidad. El enfoque intercultural parte del reconocimiento y respeto de las diferencias culturales existentes, bajo la concepción de que las culturas pueden ser diferentes entre sí, pero igualmente válidas, no existiendo culturas superiores ni inferiores. Está orientado a abordar las particularidades de las mujeres de los pueblos indígenas, afrodescendientes y otros grupos étnicos diferenciados y su relación con la sociedad dominante, más allá de la coexistencia de culturas;
+IX. Interculturalidad. El enfoque intercultural parte del reconocimiento y respeto de las diferencias culturales existentes, bajo la concepción de que las culturas pueden ser diferentes entre sí, pero igualmente válidas, no existiendo culturas superiores ni inferiores. Está orientado a abordar las particularidades de las mujeres de los pueblos indígenas, afrodescendientes y otros grupos étnicos diferenciados y su relación con la sociedad dominante, más allá de la coexistencia de culturas;
 
 *RECORRIDA EN SU ORDEN, ANTES FRACCIÓN IX, P.O. 02 DE JUNIO DE 2023*
 

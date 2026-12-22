@@ -22,7 +22,7 @@ El suscrito, Javier Dagnino Escobosa, diputado del Grupo Parlamentario del Parti
 
 Para lo cual sustento la viabilidad de la presente, bajo la siguiente:
 
-EXPOSICIÓN DE MOTIVOS
+EXPOSICIÓN DE MOTIVOS
 
 Para Javier García Diego, investigador e historiador del Colegio de México, especialista en la Revolución Mexicana, la Revolución fue un amplio y complejo movimiento social, que determinó la evolución de México a lo largo del siglo XX.
 
@@ -54,11 +54,11 @@ La huelga de Cananea y la violencia de que fue objeto dejaban ver los síntomas 
 
 La huelga de Cananea se convirtió en un factor catalizador para aquellos opositores al gobierno de Porfirio Díaz. Les permitió retomar principios olvidados durante décadas de dictadura y que serían el común denominador de la lucha armada a partir de 1910: democracia, libertad de expresión y asociación, y justicia.
 
-Con esta iniciativa que hoy someto a su aprobación, se suma a la pretención de promover al municipio de Cananea como “PUEBLO MAGICO”, buscando con ello, sumar a los esfuerzos y pretenciones de lograr que sea un destino turistico con historia y tradiciones; Así como avanzar un paso más, reitero para su designación como “PUEBLO MAGICO”.
+Con esta iniciativa que hoy someto a su aprobación, se suma a la pretención de promover al municipio de Cananea como “PUEBLO MAGICO”, buscando con ello, sumar a los esfuerzos y pretenciones de lograr que sea un destino turistico con historia y tradiciones; Así como avanzar un paso más, reitero para su designación como “PUEBLO MAGICO”.
 
-Les informo, que mediante escrito presentado el 15 de Febrero del 2016, el municipio de Cananea presenta la solicitud a un servidor, señalada en párrafos anteriores, por lo que me permito solicitar su respaldo y apoyo decido, para lograr un mejor bienestar para el municipio de Cananea y su gente.
+Les informo, que mediante escrito presentado el 15 de Febrero del 2016, el municipio de Cananea presenta la solicitud a un servidor, señalada en párrafos anteriores, por lo que me permito solicitar su respaldo y apoyo decido, para lograr un mejor bienestar para el municipio de Cananea y su gente.
 
-En las apuntadas condiciones, con apoyo en lo dispuesto por el artículo 52 de la Constitución Política del Estado de Sonora someto a la consideración del Pleno el siguiente proyecto de:
+En las apuntadas condiciones, con apoyo en lo dispuesto por el artículo 52 de la Constitución Política del Estado de Sonora someto a la consideración del Pleno el siguiente proyecto de:
 
 NUMERO 52
 
@@ -74,7 +74,7 @@ QUE APRUEBA DENOMINAR AL MUNICIPIO DE CANANEA, SONORA,
 
 ## TRANSITORIOS
 
-ARTÍCULO UNICO. - El presente Decreto entrará en vigor el día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
+ARTÍCULO UNICO. - El presente Decreto entrará en vigor el día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
 A P E N D I C E
 

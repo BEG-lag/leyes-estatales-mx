@@ -400,13 +400,13 @@ ROBERTO LÓPEZ LARA
 
 (RÚBRICA)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28797/LXIII/22
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28797/LXIII/22**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. Para el correcto cumplimiento de lo dispuesto por el segundo párrafo del artículo 27, los municipios tendrán 90 días naturales para hacer las adecuaciones propias a sus leyes de ingresos, presupuestos y disposiciones reglamentarias aplicables.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 30170/LXIV/26
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 30170/LXIV/26**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -424,12 +424,8 @@ Ley de Protección, Conservación y Fomento de Arbolado y Áreas Verdes Urbanas
 
 del Estado de Jalisco y sus Municipios
 
-.
-
 APROBACIÓN: 18 de mayo de 2017
 
 PUBLICACIÓN: 6 de junio de 2017 sec. II.
 
 VIGENCIA: 7 de junio de 2017
-
-PAGE \\\* MERGEFORMAT 9

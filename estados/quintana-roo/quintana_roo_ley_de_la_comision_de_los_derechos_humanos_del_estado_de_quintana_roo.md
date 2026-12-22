@@ -52,6 +52,8 @@ V. Comisión: La Comisión de los Derechos Humanos del Estado de Quintana Roo;
 
 VI. La persona titular de la presidencia: Persona titular de la presidencia de la Comisión de los Derechos Humanos del Estado de Quintana Roo;
 
+*Fracción reformada POE 14-09-2021*
+
 VII. Consejo Consultivo: El Consejo Consultivo de la Comisión de los Derechos Humanos del Estado de Quintana Roo;
 
 VIII. Legislatura: La Legislatura del Estado de Quintana Roo;
@@ -124,7 +126,7 @@ La Comisión proporcionará la información que le sea requerida, relativa a los
 
 ###### Artículo 9.
 
-La Comisión, en el desempeño de sus funciones y en el carácter y ejercicio de su autonomía, no recibirá́ instrucciones o indicaciones de autoridad o persona servidora pública alguna.
+La Comisión, en el desempeño de sus funciones y en el carácter y ejercicio de su autonomía, no recibirá instrucciones o indicaciones de autoridad o persona servidora pública alguna.
 
 *Artículo reformado POE 14-09-2021*
 
@@ -140,7 +142,7 @@ La Comisión se integrará por:
 
 I. Un Consejo Consultivo;
 
-II. Una persona titular de la presidencia que será́ quien tenga la representación legal de la Comisión;
+II. Una persona titular de la presidencia que será quien tenga la representación legal de la Comisión;
 
 *Fracción reformada POE 14-09-2021*
 
@@ -169,6 +171,8 @@ La Comisión se auxiliará del personal profesional, técnico y administrativo n
 *Párrafo reformado POE 14-09-2021*
 
 La persona titular de la primera Visitaduría General desempeñará sus funciones en la sede de la Comisión.
+
+*Párrafo reformado POE 14-09-2021*
 
 *Artículo reformado POE 27-02-2014*
 
@@ -280,7 +284,7 @@ En los términos de esta Ley, sólo podrán admitirse o conocerse quejas o incon
 
 *Artículo reformado POE 06-09-2013*
 
-CAPÍTULO II Del Nombramiento y Facultades de la persona titular de la Presidencia de la Comisión.
+#### CAPÍTULO II · Del Nombramiento y Facultades de la persona titular de la Presidencia de la Comisión.
 
 *Denominación reformada POE 14-09-2021*
 
@@ -344,6 +348,8 @@ II. El plazo para la recepción de solicitudes de registro será de diez días n
 
 Las organizaciones de la sociedad civil legalmente constituidas en los términos de la legislación civil aplicable con una antigüedad mínima de dos años, cuyo objeto social se encuentre vinculado con la promoción y defensa de los derechos humanos, que acrediten haber participado u organizado por lo menos dos actividades en el año inmediato anterior al comienzo de este procedimiento podrán proponer a una persona aspirante al cargo de la Persona Titular de la Presidencia de la Comisión de los Derechos Humanos del Estado, mediante escrito ante la Oficialía de Partes del Poder Legislativo, conjuntamente con la documentación certificada que acredite el cumplimiento de la persona aspirante acerca de los requisitos que establece la ley, así como un escrito firmado por la persona aspirante, mediante el que manifieste su consentimiento para participar en el procedimiento, además de señalar domicilio para oír y recibir notificaciones en la ciudad de Chetumal, a falta de éste, las notificaciones se harán por estrados del Poder Legislativo. En caso de que, aun señalando domicilio para tales efectos, no se pueda llevar a cabo la notificación respectiva por no encontrarse persona representante que la reciba, la misma se hará mediante estrados del Poder Legislativo.
 
+*Párrafo reformado POE 08-12-2026*
+
 III. Vencido el plazo señalado en la fracción anterior, las propuestas se turnarán inmediatamente a la Comisión de Derechos Humanos de la Legislatura para que proceda a verificar el contenido de la documentación presentada, si de la verificación realizada se advierte que se omitió el cumplimiento de uno o varios requisitos o que la documentación no es correcta, se notificará a las organizaciones de la sociedad civil, para que a más tardar dentro de los dos días hábiles siguientes contados a partir de la notificación, anexen o corrijan la documentación respectiva. Cumplido este plazo, quienes no hayan subsanado los requisitos o la documentación observada, se tendrá por no presentada la propuesta;
 
 IV. La Comisión de Derechos Humanos de la Legislatura, dentro de los diez días hábiles siguientes, publicará en los estrados del Poder Legislativo del Estado y en su Página Web, la lista de personas aspirantes que hayan cumplido con los requisitos, y llevará a cabo las entrevistas a las mismas de manera pública;
@@ -368,7 +374,7 @@ VIII. La designación de la persona titular de la Presidencia se mandará a publ
 
 Las funciones de las personas titulares de la Presidencia, Visitadurías Generales y Secretaría Técnica, son incompatibles con el desempeño de cualquier otro cargo, empleo o comisión de la Federación, el Estado o municipios, en organismos privados, o con el desempeño de su profesión, exceptuando las actividades docentes, académicas o de investigación.
 
-La persona titular de la presidencia durante su encargo, no podrá́ participar en eventos proselitistas de algún partido político, ni desempeñar actividades electorales.
+La persona titular de la presidencia durante su encargo, no podrá participar en eventos proselitistas de algún partido político, ni desempeñar actividades electorales.
 
 *Artículo reformado POE 27-02-2014, 14-09-2021*
 
@@ -401,6 +407,8 @@ La Persona Titular de la Presidencia tendrá la representación legal de la Comi
 I. Promover, instrumentar y ejecutar programas y acciones tendentes a la adecuada aplicación de la política estatal en materia de derechos humanos;
 
 II. Vigilar la adecuada observancia, por parte de las personas integrantes de la Comisión y de las autoridades y personas servidoras públicas, de las disposiciones de esta Ley y, en general, de la legislación en materia de derechos humanos;
+
+*Fracción reformada POE 08-12-2026*
 
 III. Formular las propuestas generales conducentes a una mejor protección de los derechos humanos en el Estado;
 
@@ -528,6 +536,8 @@ IV. Conocer y opinar sobre el informe anual que la persona titular de la Preside
 
 V. Solicitar a la persona titular de la Presidencia, información adicional sobre los asuntos que se encuentren en trámite o haya resuelto la Comisión;
 
+*Fracción reformada POE 08-12-2026*
+
 VI. Asistir con su opinión a la persona titular de la Presidencia respecto a los asuntos que ésta le presente;
 
 *Fracción reformada POE 08-12-2026*
@@ -564,13 +574,13 @@ El Consejo Consultivo tomará sus decisiones por mayoría de votos de las person
 
 El Consejo Consultivo sesionará cuando menos una vez al mes de manera ordinaria y extraordinaria cuantas veces lo convoque la persona titular de la Presidencia, o mediante solicitud que a ésta persona formulen por lo menos tres personas integrantes del Consejo Consultivo, cuando se estime que hay razones de importancia para ello.
 
-CAPÍTULO IV Del Nombramiento y Facultades de la Secretaría Técnica.
+#### CAPÍTULO IV · Del Nombramiento y Facultades de la Secretaría Técnica.
 
 *Denominación reformada POE 14-09-2021*
 
 ###### Artículo 28.
 
-La persona titular de la Secretaría Técnica de la Comisión deberá́ para su designación, reunir los siguientes requisitos:
+La persona titular de la Secretaría Técnica de la Comisión deberá para su designación, reunir los siguientes requisitos:
 
 *Párrafo reformado POE 14-09-2021*
 
@@ -582,7 +592,7 @@ II. Tener una residencia en el Estado no menor de 5 años;
 
 III. Contar, por lo menos, con 25 años cumplidos el día de su designación;
 
-IV. Gozar de buena reputación y no haber recibido condena por delito intencional que amerite pena corporal de más de un año de prisión; pero si se tratare de robo, fraude, falsificación, abuso de confianza u otro que lastime seriamente la buena fama en el concepto público, inhabilitará para el cargo cualquiera que haya sido la pena;
+IV. Gozar de buena reputación y no haber recibido condena por delito intencional que amerite pena corporal de más de un año de prisión; pero si se tratare de robo, fraude, falsificación, abuso de confianza u otro que lastime seriamente la buena fama en el concepto público, inhabilitará para el cargo cualquiera que haya sido la pena;
 
 *Fracción reformada POE 14-09-2021*
 
@@ -607,6 +617,8 @@ I. Proponer al Consejo Consultivo y a la Persona Titular de la Presidencia, las 
 II. Promover y fortalecer las relaciones de la Comisión con autoridades e instituciones públicas, así como con organismos públicos, sociales y privados, locales, nacionales e internacionales, en materia de derechos humanos;
 
 III. Preparar los anteproyectos de iniciativas de leyes y reglamentos, o sus reformas, que la Comisión haya de sugerir a la Legislatura, a la Persona Titular del Poder Ejecutivo del Estado o a los Ayuntamientos;
+
+*Fracción reformada POE 08-12-2026*
 
 IV. Colaborar con la Persona Titular de la Presidencia en la elaboración de los informes anuales, así como en los especiales;
 
@@ -662,11 +674,13 @@ II. Tener una residencia en el Estado no menor de 5 años;
 
 III. Contar con 25 años de edad al día de su nombramiento;
 
+*Fracción reformada POE 14-09-2021*
+
 IV. Contar, al día de su nombramiento, con licenciatura en derecho y contar con la cedula profesional respectiva;
 
 *Fracción reformada POE 27-02-2014, 14-09-2021*
 
-V. Gozar de buena reputación y no haber recibido condena por delito intencional que amerite pena corporal de más de un año de prisión; pero si se tratare de robo, fraude, falsificación, abuso de confianza u otro que lastime seriamente la buena fama en el concepto público, inhabilitará para el cargo de cualquiera que haya sido la pena, y
+V. Gozar de buena reputación y no haber recibido condena por delito intencional que amerite pena corporal de más de un año de prisión; pero si se tratare de robo, fraude, falsificación, abuso de confianza u otro que lastime seriamente la buena fama en el concepto público, inhabilitará para el cargo de cualquiera que haya sido la pena, y
 
 *Fracción reformada POE 14-09-2021*
 
@@ -696,6 +710,8 @@ IV. Informar a la Persona Titular de la Presidencia de las quejas que sean recib
 
 V. Efectuar visitas periódicas a los establecimientos destinados a la detención preventiva, custodia y reinserción social, estatal y municipal para constatar que no se cometan violaciones a los derechos humanos y entregar un informe a la Persona Titular de la Presidencia dentro de los tres días siguientes a cada visita. En este caso las autoridades o personas servidoras públicas que desempeñen un empleo, cargo o comisión en la administración pública del Estado, en los órganos de procuración y de impartición de justicia otorgarán todas las facilidades que se requieran para el cumplimiento de la visita;
 
+*Fracción reformada POE 27-02-2014, 08-12-2026*
+
 VI. Proponer a la Persona Titular de la Presidencia los proyectos de Acuerdos, de Recomendación y Resoluciones;
 
 *Fracción adicionada POE 27-02-2014, 08-12-2026*
@@ -724,7 +740,7 @@ III. Contar con carta de pasante de la carrera o licenciatura en derecho o haber
 
 *Fracción reformada POE 08-12-2026*
 
-IV. Gozar de buena reputación y no haber recibido condena por delito intencional que amerite pena corporal de más de un año de prisión; pero si se tratare de robo, fraude, falsificación, abuso de confianza u otro que lastime seriamente la buena fama en el concepto público, inhabilitará para el cargo cualquiera que haya sido la pena.
+IV. Gozar de buena reputación y no haber recibido condena por delito intencional que amerite pena corporal de más de un año de prisión; pero si se tratare de robo, fraude, falsificación, abuso de confianza u otro que lastime seriamente la buena fama en el concepto público, inhabilitará para el cargo cualquiera que haya sido la pena.
 
 *Fracción reformada POE 14-09-2021*
 
@@ -738,7 +754,11 @@ I. Auxiliar a las Personas Visitadoras Generales en la recepción, admisión y t
 
 II. Auxiliar a las Personas Visitadoras Generales en las investigaciones y estudios que éstas realicen con motivo de las quejas presentadas;
 
+*Fracción reformada POE 08-12-2026*
+
 III. Auxiliar a las Personas Visitadoras Generales en las acciones de conciliación y de mediación; y
+
+*Fracción reformada POE 08-12-2026*
 
 IV. Las demás que les señalen esta Ley, su Reglamento y la Persona Titular de la Presidencia, necesarias para el mejor cumplimiento de sus funciones y de los objetivos de esta Ley.
 
@@ -776,6 +796,8 @@ I. Las que contempla la Ley General de Responsabilidades Administrativas y la Le
 
 II. Prevenir, corregir, investigar y calificar actos u omisiones que pudieran constituir responsabilidades administrativas de las personas servidoras públicas de la Comisión y de personas particulares vinculadas con faltas graves; para sancionar aquellas distintas a las que son competencia del Tribunal de Justicia Administrativa y Anticorrupción del Estado;
 
+*Fracción reformada POE 08-12-2026*
+
 III. Resolver sobre la responsabilidad de las personas servidoras públicas de la Comisión e imponer, en su caso, las sanciones administrativas que correspondan;
 
 *Fracción reformada POE 08-12-2026*
@@ -797,6 +819,8 @@ X. Evaluar los informes de avance de la gestión financiera respecto de los prog
 XI. Evaluar el cumplimiento de los objetivos y metas fijadas en los programas de naturaleza administrativa contenidos en el presupuesto de egresos de la Comisión, empleando la metodología que determine;
 
 XII. Recibir, tramitar, investigar y resolver, en su caso, las quejas, sugerencias y denuncias en contra de las personas servidoras públicas de la Comisión, conforme a las leyes aplicables;
+
+*Fracción reformada POE 08-12-2026*
 
 XIII. Solicitar la información y efectuar visitas a las áreas y órganos de la Comisión para el cumplimento de sus funciones;
 
@@ -902,6 +926,8 @@ La presidencia de la Mesa Directiva en funciones de la Legislatura turnará el e
 
 Dicha Comisión citará a la persona titular del Órgano Interno de Control a una audiencia, notificándole que deberá comparecer personalmente a rendir su declaración en torno a los hechos que se le imputen y que puedan ser causa de remoción en los términos de esta Ley, y demás disposiciones aplicables. La notificación deberá ser personal y expresar el lugar, día y hora en que tendrá verificativo la audiencia, los actos u omisiones que se le imputen y el derecho de esta persona a comparecer asistida de una persona defensora.
 
+*Párrafo reformado POE 09-10-2024, 08-12-2026*
+
 Entre la fecha de la citación y la de la audiencia deberá mediar un plazo no menor de diez ni mayor de quince días naturales.
 
 Concluida la audiencia, se concederá a la persona titular del Órgano Interno de Control sujeto al proceso de remoción un plazo de cinco días hábiles para que ofrezca los elementos de prueba que estime pertinentes y que tengan relación con los hechos que se le atribuyen, y una vez desahogadas las pruebas que fueren admitidas, la Comisión, dentro de los treinta días naturales siguientes someterá el dictamen con proyecto de resolución a la Legislatura quien resolverá la remoción. Aprobada la remoción, ésta quedará firme y será notificada al Consejo Consultivo de la Comisión para los efectos legales que correspondan y la Legislatura iniciará el procedimiento para la designación de la persona titular del Órgano Interno de Control.
@@ -961,6 +987,8 @@ La Comisión designará personal de guardia para recibir y atender las quejas o 
 ###### Artículo 40.
 
 La persona quejosa o denunciante, o en su caso la Comisión, integrará la queja con los siguientes datos:
+
+*Párrafo reformado POE 08-12-2026*
 
 I. El nombre, edad, sexo, nacionalidad, ocupación o profesión, domicilio, número telefónico en su caso, y firma de la persona que promueve. En caso de no saber firmar, la persona quejosa o denunciante estampará su huella digital; cuando la queja sea presentada por una persona distinta a la persona agraviada, se deberá indicar el nombre y demás datos que se tengan de esta última, los que se complementarán una vez que se lleve a cabo la ratificación de la queja.
 
@@ -1058,6 +1086,8 @@ IV. Citar a las autoridades o personas servidoras públicas y personas particula
 
 V. Efectuar todas las demás acciones que conforme a derecho juzgue convenientes para el mejor conocimiento del asunto, y
 
+*Fracción reformada POE 27-02-2014*
+
 VI. Recabar entrevistas, declaraciones o testimonios y asentarlo en el expediente respectivo.
 
 *Fracción adicionada POE 27-02-2014*
@@ -1094,7 +1124,7 @@ Las conclusiones del expediente, que serán la base de las recomendaciones, esta
 
 ###### Artículo 53.
 
-La Comisión podrá dictar acuerdos de trámite, que serán obligatorios para que las autoridades y las personas servidoras públicas comparezcan o aporten información y documentación. Su incumplimiento acarreará las sanciones y responsabilidades señaladas en el Título Cuarto, Capítulo II de la presente ley.
+La Comisión podrá dictar acuerdos de trámite, que serán obligatorios para que las autoridades y las personas servidoras públicas comparezcan o aporten información y documentación. Su incumplimiento acarreará las sanciones y responsabilidades señaladas en el Título Cuarto, Capítulo II de la presente ley.
 
 Asimismo, en estos casos, podrá turnarse el asunto a la Secretaría Anticorrupción y Buen Gobierno, o los Órganos Internos de Control, para efecto de aplicar las sanciones que establecen las leyes que en materia de responsabilidades correspondan.
 
@@ -1131,6 +1161,8 @@ Los proyectos antes referidos serán presentados a la persona titular de la Pres
 En caso de que no se comprueben las violaciones a los derechos humanos imputadas, la Comisión dictará acuerdo de no responsabilidad.
 
 De comprobarse las violaciones a los derechos humanos de las personas quejosas, se emitirá una recomendación a la autoridad o persona servidora pública respectiva para su exacto cumplimiento.
+
+*Párrafo reformado POE 08-12-2026*
 
 *Artículo reformado POE 06-09-2013*
 
@@ -1186,6 +1218,8 @@ d) Si persiste la negativa, la Comisión podrá denunciar ante el Ministerio Pú
 
 En contra de las recomendaciones, acuerdos o resoluciones definitivas de la Comisión, así como, por omisiones o inactividad del Organismo, solamente procede el recurso de inconformidad señalado en el Artículo 102 Apartado “B” de la Constitución Política de los Estados Unidos Mexicanos.
 
+*Artículo reformado POE 06-09-2013*
+
 ###### Artículo 58.
 
 Proceden los recursos de queja e impugnación, en los casos establecidos en la Ley de la Comisión Nacional.
@@ -1234,6 +1268,8 @@ El informe anual de labores y resultados comprenderá una descripción del núme
 
 Asimismo, el informe podrá contener proposiciones dirigidas a las autoridades y personas servidoras públicas competentes, tanto federales, como estatales y municipales, para promover la expedición o modificación de disposiciones legales y reglamentarias, así como para perfeccionar las prácticas administrativas correspondientes, con el objeto de tutelar de manera más efectiva los derechos humanos de las personas gobernadas y lograr una mayor eficiencia en la actuación de los personas servidoras públicas.
 
+*Párrafo reformado POE 08-12-2026*
+
 DEROGADO.
 
 *Párrafo derogado POE 08-06-2022*
@@ -1266,9 +1302,9 @@ Las autoridades y las personas servidoras públicas serán responsables penal y 
 
 ###### Artículo 69.
 
-La Comisión podrá́ rendir un informe especial cuando persistan actitudes u omisiones que impliquen conductas evasivas o de entorpecimiento por parte de las autoridades y personas servidoras públicas que deban intervenir o colaborar en sus investigaciones, no obstante los requerimientos que ésta les hubiere formulado. Este informe especial deberá́ ser difundido para el conocimiento de la sociedad quintanarroense.
+La Comisión podrá rendir un informe especial cuando persistan actitudes u omisiones que impliquen conductas evasivas o de entorpecimiento por parte de las autoridades y personas servidoras públicas que deban intervenir o colaborar en sus investigaciones, no obstante los requerimientos que ésta les hubiere formulado. Este informe especial deberá ser difundido para el conocimiento de la sociedad quintanarroense.
 
-La Comisión denunciará ante los órganos competentes los delitos o faltas que, independientemente de dichas conductas y actitudes, hubiesen cometido las autoridades o personas servidoras públicas de que se trate.
+La Comisión denunciará ante los órganos competentes los delitos o faltas que, independientemente de dichas conductas y actitudes, hubiesen cometido las autoridades o personas servidoras públicas de que se trate.
 
 Respecto a las personas particulares que durante los procedimientos de la Comisión incurran en faltas o delitos, la misma lo hará del conocimiento de las autoridades competentes para que sean sancionadas de acuerdo con las leyes de la materia.
 
@@ -1390,7 +1426,7 @@ Diputado Presidente: Diputada Secretaria:
 
 Prof. Ramón Javier Padilla Balam. C.P. Gabriela Angulo Sauri. DECRETO 140 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 21 DE DICIEMBRE DE 2017.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor el mismo día de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 

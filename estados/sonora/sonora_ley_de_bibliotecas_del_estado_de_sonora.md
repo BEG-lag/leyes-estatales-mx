@@ -230,7 +230,7 @@ A P E N D I C E
 
 LEY 98; B. O. No. 3, sección VII, de fecha 9 de enero de 2014.
 
-I N D I C E
+INDICE
 
 LEY DE BIBLIOTECAS DEL ESTADO DE SONORA…………………………………………………...5
 

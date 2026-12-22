@@ -2106,25 +2106,17 @@ El Gobernador Constitucional del Estado, Lic. José Ramírez Gamero.- El Secreta
 
 DECRETO 129, 57 LEGISLATURA, PERIÓDICO OFICIAL 23 BIS, FECHA 1988/03/20
 
-\-------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 43, 58 LEGISLATURA, PERIÓDICO OFICIAL 1 BIS, FECHA 1990/01/04.
 
 ESTABLECIENDO Y ADICIONANDO LOS ARTÍCULOS 16 BIS Y 16 BIS-1; MODIFICA EL ARTÍCULO 55 Y SE REFORMA LA FRACCIÓN IV DEL ARTICULO 60.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 222, 60 LEGISLATURA, PERIÓDICO OFICIAL 49, FECHA 1996/12/19.
 
 REFORMA EL ARTÍCULO 47.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 73, 60 LEGISLATURA, PERIÓDICO OFICIAL 18, FECHA 1999/03/04.
 
 REFORMA EL ARTÍCULO 62.
-
-\-----------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 10, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 53 BIS DE FECHA 30/12/2007.
 
@@ -2135,8 +2127,6 @@ SE REFORMAN LAS FRACCIONES I A IV Y SE ADICIONAN LAS FRACCIONES V A VII DEL ART�
 ARTÍCULO PRIMERO.- Una vez publicado en el Periódico Oficial del Gobierno Constitucional del Estado de Durango, el presente decreto entrará en vigor el día primero de enero de 2008.
 
 ARTÍCULO SEGUNDO.- Se derogan todas las disposiciones que contravengan al presente decreto.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 77, LXVII LEGISLATURA, PERIODICO OFICIAL No. 19 DE FECHA 5 DE MARZO DE 2017.
 
@@ -2157,8 +2147,6 @@ El ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo. a los (31) treinta y un días del mes de enero de (2017) dos mil diecisiete.
 
 DIP. JORGE ALEJANDRO SALUM DEL PALACIO, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. SILVIA PATRICIA JIMÉNEZ DELGADO, SECRETARIA. RÚBRICAS.
-
-\--------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 462, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 99 DE FECHA JUEVES 10 DE DICIEMBRE DE 2020.
 
@@ -2182,8 +2170,6 @@ Dado en el Salón de Sesiones del Congreso del Estado, en Victoria de Durango, D
 
 DIP. RIGOBERTO QUIÑONEZ SAMANIEGO, PRESIDENTE; DIP. CLAUDIA JULIETA DOMÍNGUEZ ESPINOZA, SECRETARIA; DIP. JOSÉ LUIS ROCHA MEDINA, SECRETARIO. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 08, LXIX LEGISLATURA, PERIODICO OFICIAL No. 100 DE FECHA 16 DE DICIEMBRE DE 2021.
 
 ARTÍCULO ÚNICO. Se adiciona el artículo 62 Bis al Código Fiscal Municipal.
@@ -2201,8 +2187,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Congreso del Estado, en Victoria de Durango, Dgo., a los (18) dieciocho días del mes de noviembre del año de (2021) dos mil veintiuno.
 
 DIP. GERARDO GALAVIZ MARTÍNEZ PRESIDENTE. DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ SECRETARIA. DIP. ALEJANDRA DEL VALLE RAMÍREZ SECRETARIA. RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 298, LXIX LEGISLATURA, PERIODICO OFICIAL No. 102 DE FECHA 22 DE DICIEMBRE DE 2022.
 

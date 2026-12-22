@@ -2251,7 +2251,7 @@ SEXTO. Los sujetos responsables deberán observar lo dispuesto en el Título Seg
 
 SÉPTIMO. Los sujetos responsables expedirán sus avisos de privacidad en los términos previstos en la presente Ley y demás disposiciones aplicables, a más tardar tres meses después de la entrada en vigor de este decreto.
 
-ARTÍCULO TRANSITORIO AL DECRETO 28379.
+**ARTÍCULO TRANSITORIO AL DECRETO 28379.**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco
 

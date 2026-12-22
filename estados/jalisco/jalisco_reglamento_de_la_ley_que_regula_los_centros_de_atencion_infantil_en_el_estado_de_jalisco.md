@@ -105,7 +105,9 @@ La observancia del presente Reglamento no exime del cumplimiento de las disposic
 
 Los Centros de Atención Infantil podrán otorgar sus servicios en dos modalidades:
 
-I. Centro de Desarrollo Infantil, cuando el establecimiento preste servicios educativos y asistenciales. Su rango de edad para servicio será de los 43 días a los seis años de edad, acorde a su modelo de atención.44
+I. Centro de Desarrollo Infantil, cuando el establecimiento preste servicios educativos y asistenciales. Su rango de edad para servicio será de los 43 días a los seis años de edad, acorde a su modelo de atención.
+
+4
 
 II. Estancia Infantil, cuando el establecimiento preste servicios exclusivamente asistenciales. Su rango de edad para el servicio será de uno a seis años de edad, acorde a su modelo de atención.
 
@@ -977,7 +979,9 @@ d) Debe instalarse una válvula de cierre de operación manual antes de la entra
 
 e) El diafragma de los reguladores de presión que reciban Gas L.P. proveniente de un vaporizador debe ser adecuado para resistir la temperatura a la cual el Gas L. P. sale del vaporizador;
 
-XVI. Ubicación de reguladores de presión:2828
+XVI. Ubicación de reguladores de presión:
+
+28
 
 a) Los reguladores de primera etapa y todos aquellos que no tengan conexión roscada para venteo, se deben ubicar a la intemperie;
 

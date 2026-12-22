@@ -858,6 +858,8 @@ Para efectos de revalidación de la certificación y el registro, seis meses ant
 
 #### CAPÍTULO IV · DE LAS PROMOCIONES
 
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
+
 *REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, DE FECHA 13 DE FEBRERO DEL 2025*
 
 ###### Artículo 44.
@@ -988,6 +990,8 @@ X. Gozar de los beneficios que establezcan las disposiciones aplicables una vez 
 
 XI. Los demás que establezcan las disposiciones aplicables.
 
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
+
 *REFORMA PUBLICADA MEDIANTE EL P.O. NUM. 020, DE FECHA 13 DE FEBRERO DEL 2025*
 
 Los Fiscales del Ministerio Público, Agentes de Investigación y Peritos de designación especial, participarán en los programas de capacitación, actualización y especialización, y gozarán de los derechos a que se refiere este artículo, salvo los contenidos en las fracciones V y X.
@@ -1029,6 +1033,8 @@ VIII. Abstenerse de dictar o ejercer órdenes cuya realización u omisión const
 IX. Conducirse en todo momento con apego al orden jurídico y respeto a los derechos humanos.
 
 X. Prestar auxilio a las personas amenazadas por algún peligro o que hayan sido víctimas de algún delito; así como brindar protección a sus bienes y derechos cuando resulte procedente. Su actuación será congruente, oportuna y proporcional al hecho.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 251 DE FECHA 02 DE NOVIEMBRE DE 2022*
 
 XI. Cumplir sus funciones con absoluta imparcialidad, sin discriminar a persona alguna por su origen étnico o nacionalidad, edad, religión, sexo, condición económica o social, preferencia sexual, ideología política o por algún otro motivo.
 

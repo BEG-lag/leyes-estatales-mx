@@ -349,7 +349,7 @@ Secretario General de Gobierno
 
 (RÚBRICA)
 
-ARTÍCULO TRANSITORIO DEL DECRETO 28731/LXII/22
+**ARTÍCULO TRANSITORIO DEL DECRETO 28731/LXII/22**
 
 ÚNICO. El presente decreto entrarán en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -364,5 +364,3 @@ APROBACIÓN: 5 de abril de 2019
 PUBLICACIÓN: 9 de abril de 2019 sec. VII
 
 VIGENCIA: 10 DE ABRIL DE 2019
-
-PAGE \\\* MERGEFORMAT 9

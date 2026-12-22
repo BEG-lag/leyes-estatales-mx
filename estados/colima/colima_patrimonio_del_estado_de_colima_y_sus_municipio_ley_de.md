@@ -1218,7 +1218,7 @@ CUARTO. En tanto se expiden los reglamentos, acuerdos, decretos, protocolos y li
 
 QUINTO. Las concesiones, autorizaciones o permisos que se encuentren en trámite a la fecha de entrada en vigor de la presente Ley, serán resueltos conforme a lo dispuesto por la Ley del Patrimonio del Estado de Colima o la Ley del Patrimonio Municipal para el Estado de Colima vigentes con anterioridad a la entrada en vigor de la presente Ley, respectivamente.
 
-**T R A N S I T O R I O**
+**TRANSITORIO**
 
 UNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Colima".
 

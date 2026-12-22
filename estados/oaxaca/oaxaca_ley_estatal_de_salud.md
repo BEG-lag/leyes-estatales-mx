@@ -284,7 +284,7 @@ XVIII.- Las demás atribuciones, afines a las anteriores que se requieran para e
 
 *Artículo reformado mediante decreto número 1551, aprobado por la LXV Legislatura del Estado el 20 de septiembre del 2023 y publicado en el Periódico Oficial número 40 Décimo Cuarta sección, de fecha 7 de octubre del 2023*
 
-*Artículo reformado mediante decreto número 1559, aprobado por la LXV Legislatura del Estado el 27 de septiembre del 2023 y publicado en el Periódico Oficial número 41 Octava sección, de fecha 14 de octubre del*
+*Artículo reformado mediante decreto número 1559, aprobado por la LXV Legislatura del Estado el 27 de septiembre del 2023 y publicado en el Periódico Oficial número 41 Octava sección, de fecha 14 de octubre del 2023*
 
 ###### ARTICULO 8.
 
@@ -482,7 +482,7 @@ XIV.- Las demás que establezcan otras disposiciones legales aplicables.
 
 *Artículo reformado mediante decreto número 2769, aprobado por la LXIV Legislatura del Estado el 22 de septiembre del 2021 y publicado en el periódico oficial número 42 cuarta sección del 16 de octubre del 2021*
 
-*Artículo reformado mediante decreto número 2821, aprobado por la LXIV Legislatura del Estado el 29 de septiembre del 2021 y publicado en el periódico oficial número 46 séptima sección del 13 de noviembre del*
+*Artículo reformado mediante decreto número 2821, aprobado por la LXIV Legislatura del Estado el 29 de septiembre del 2021 y publicado en el periódico oficial número 46 séptima sección del 13 de noviembre del 2021*
 
 *Artículo reformado mediante decreto número 1471, aprobado por la LXV Legislatura del Estado el 12 de julio del 2023 y publicado en el Periódico Oficial número 30 Novena Sección de fecha 29 de julio del 2023*
 
@@ -1502,7 +1502,7 @@ V.- Fomentar la cultura de la donación voluntaria y altruista de sangre, a trav
 
 VI.- Realizar programas de información y de educación sanitaria dirigidos a la población sobre las enfermedades transmisibles por virus para prevenir su contagio.
 
-*Artículo reformado mediante decreto número 688, aprobado por la LXV Legislatura del Estado el 21 de septiembre del 2022 y publicado en el Periódico Oficial número 42 Tercera Sección de fecha 15 de octubre del*
+*Artículo reformado mediante decreto número 688, aprobado por la LXV Legislatura del Estado el 21 de septiembre del 2022 y publicado en el Periódico Oficial número 42 Tercera Sección de fecha 15 de octubre del 2022*
 
 *Artículo reformado mediante decreto número 1472, aprobado por la LXV Legislatura del Estado el 12 de julio del 2023 y publicado en el Periódico Oficial número 30 Novena Sección, de fecha 29 de julio del 2023*
 
@@ -1728,7 +1728,7 @@ del 2021)
 
 La Secretaría de Salud del Estado, en coordinación con las autoridades sanitarias federales, elaborará y ejecutará programas o campañas, permanentes o temporales, para el control o erradicación de aquellas enfermedades transmisibles por vectores en el Estado.
 
-*Artículo adicionado mediante decreto número 2768, aprobado por la LXIV Legislatura del Estado el 22 de septiembre del 2021 y publicado en el Periódico Oficial número 43 Décima Sección, de fecha 23 de octubre del*
+*Artículo adicionado mediante decreto número 2768, aprobado por la LXIV Legislatura del Estado el 22 de septiembre del 2021 y publicado en el Periódico Oficial número 43 Décima Sección, de fecha 23 de octubre del 2021*
 
 ###### ARTÍCULO 120 Ter.
 
@@ -2080,7 +2080,7 @@ IV.- Promoverán y llevarán a cabo campañas permanentes de información y orie
 
 #### CAPITULO IV · PROGRAMAS CONTRA LA VIOLENCIA INTRAFAMILIAR
 
-###### Artículo 155-BIS.
+###### ARTICULO 155-BIS.
 
 Los Gobiernos Estatal y Municipales coordinarán la ejecución de un programa contra la violencia intrafamiliar con el fin de:
 
@@ -2730,7 +2730,7 @@ El certificado médico prenupcial será requerido por las autoridades del Regist
 
 Los certificados de defunción y de muerte fetal serán expedidos de forma gratuita, una vez comprobado el fallecimiento y determinadas sus causas, por profesionales de la medicina o personas autorizadas por la autoridad sanitaria correspondiente.
 
-*Artículo reformado mediante decreto número 2425, aprobado por la LXV Legislatura del Estado el 18 de septiembre el 2024 y publicado en el Periódico Oficial número 40 Séptima sección de fecha 5 de octubre del*
+*Artículo reformado mediante decreto número 2425, aprobado por la LXV Legislatura del Estado el 18 de septiembre el 2024 y publicado en el Periódico Oficial número 40 Séptima sección de fecha 5 de octubre del 2024*
 
 ###### ARTICULO 262 BIS.
 

@@ -409,7 +409,7 @@ Los Ayuntamientos del Estado al enviar a la Legislatura las iniciativas de Ley d
 
 La revisión y análisis que haga la Legislatura, de las cuentas públicas municipales, deberá además, enfocarse a la congruencia entre las acciones tomadas y los resultados obtenidos en la ejecución del Plan Municipal y sus programas.
 
-#### CAPITULO VI · C O O R D I N A C I O N .
+#### CAPITULO VI · COORDINACION.
 
 ###### ARTICULO 36.
 

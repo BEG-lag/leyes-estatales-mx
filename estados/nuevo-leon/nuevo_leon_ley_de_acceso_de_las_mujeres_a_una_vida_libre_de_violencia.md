@@ -2376,7 +2376,9 @@ SEGUNDO.- Las Autoridades Estatales y Municipales sujetas al cumplimiento del pr
 
 P.O. 23 DE JUNIO DE 2023. DEC. 394.
 
-TRANSITORIO ÚNICO.- El presente Decreto entrará en vigor al día siguiente al de su publicación.
+**TRANSITORIO**
+
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente al de su publicación.
 
 P.O. 25 DE OCTUBRE DE 2023. DEC. 424 ART. 10
 

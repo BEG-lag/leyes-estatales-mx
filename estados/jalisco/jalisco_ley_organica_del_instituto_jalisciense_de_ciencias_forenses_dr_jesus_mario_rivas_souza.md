@@ -531,13 +531,13 @@ El C. Secretario General de Gobierno
 
 Lic. Raúl Octavio Espinoza Martínez
 
-ARTICULOS TRANSITORIOS DEL DECRETO 20793
+**ARTICULOS TRANSITORIOS DEL DECRETO 20793**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO.- El personal que en la actualidad realice dictámenes forenses y no cumpla los requisitos señalados en el presente decreto, tendrá un plazo de tres años, contados a partir de la entrada en vigor del presente decreto, para acreditar la especialidad. Para este efecto el Instituto realizará las gestiones necesarias para proporcionar la capacitación especializada al personal que esté en este supuesto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 23989/LIX/12
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 23989/LIX/12**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
@@ -545,7 +545,7 @@ SEGUNDO. El Poder Ejecutivo realizará las modificaciones necesarias en el Presu
 
 TERCERO. El Instituto presentará al titular del Ejecutivo del Estado, para su aprobación y publicación en el periódico oficial El Estado de Jalisco, dentro de los ciento ochenta días naturales a la publicación del presente decreto, las normas, lineamientos, criterios técnicos y científicos, así como los reglamentos, normas y requisitos de acreditación del desempeño profesional, y las normas técnicas y requisitos aplicables para la validación y certificación de las diversas especialidades de las ciencias forenses de los peritos del Instituto.
 
-ARTICULOS TRANSITORIOS DEL DECRETO 25540/LX/15
+**ARTICULOS TRANSITORIOS DEL DECRETO 25540/LX/15**
 
 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
@@ -555,13 +555,13 @@ Tercero. El Instituto Jalisciense de Ciencias Forenses deberá instituir el Regi
 
 Cuarto. El Instituto Jalisciense de Ciencias Forenses, deberá proponer al titular del Ejecutivo del Estado, para su aprobación y publicación en el periódico oficial El Estado de Jalisco, las normas, lineamientos, criterios técnicos y científicos, así como los reglamentos y requisitos de certificación de competencias profesionales de los peritos oficiales, autorizados y particulares, así como las normas técnicas y requisitos aplicables para la acreditación y certificación de las diversas áreas especializadas de las ciencias forenses que opere el Instituto, dentro de los ciento veinte días posteriores a la entrada en vigor del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27279/LXI/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27279/LXI/19**
 
 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 Segundo. Se conformará una Comisión Especial integrada por la autora de la iniciativa, la Presidenta de la Comisión de Estudios Legislativos y Reglamentos y un integrante de cada Grupo Parlamentario para que en conjunto con las autoridades correspondientes se celebre un acto solemne en el cual se lleve a cabo la develación de las letras del Instituto Jalisciense de Ciencias Forenses, Dr. Jesús Mario Rivas Souza, donde las autoridades del mismo lo señalen.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29582/LXIII/24
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29582/LXIII/24**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
 

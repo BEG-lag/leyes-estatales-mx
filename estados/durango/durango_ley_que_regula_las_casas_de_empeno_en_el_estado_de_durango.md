@@ -668,8 +668,6 @@ DIP. MARCO AURELIO ROSALES SARACCO, PRESIDENTE., DIP. RENÉ CARREÓN GÓMEZ, SEC
 
 DECRETO N° 440 DE LA LXIV LEGISLATURA. PUBLICADA EN EL PERIÓDICO OFICIAL DEL GOBIERNOS EL ESTADO DE DURANGO No. 53 BIS DE FECHA 31 DE DICIEMBRE DE 2009.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 118, LXIX LEGISLATURA, PERIODICO OFICIAL NO. 28 DE FECHA 7 DE ABRIL DE 2022.
 
 ARTÍCULO ÚNICO. - Se reforma el artículo 32 de la Ley que Regula las Casas de Empeño en el Estado de Durango.

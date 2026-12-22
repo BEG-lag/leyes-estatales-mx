@@ -110,7 +110,7 @@ XVII. Déficit presupuestario: el financiamiento que cubre la diferencia entre l
 
 XVIII. Dependencias: Administración Pública Centralizada integrada por la Gubernatura, Secretarías de Despacho, Consejería Jurídica y Asistencia Legal del Estado y la Dirección General del Instituto de Planeación para el Bienestar, así como por los Órganos Auxiliares, las unidades administrativas que dependan directamente del Gobernador del Estado y los Órganos Desconcentrados.
 
-*Fracción reformada mediante decreto número 402, aprobado por la LXIV Legislatura el 23 de enero del 2019 y publicado en el Periódico Oficial número 11, Onceava sección, de fecha 16 de marzo del*
+*Fracción reformada mediante decreto número 402, aprobado por la LXIV Legislatura el 23 de enero del 2019 y publicado en el Periódico Oficial número 11, Onceava sección, de fecha 16 de marzo del 2019*
 
 *Fracción reformada mediante decreto número 885, aprobado por la LXIV Legislatura el 10 de diciembre de 2019 y publicado en el Periódico Oficial Extra de fecha 24 de diciembre de 2019*
 
@@ -148,7 +148,7 @@ XXXI. Gasto corriente: las erogaciones que no tienen como contrapartida la creac
 
 XXXII. Gasto etiquetado: Las erogaciones que realiza el Estado y los Municipios con cargo a las transferencias federales etiquetadas. En el caso de los Municipios, adicionalmente se incluyen las erogaciones que realizan con recursos del Estado con un destino específico;
 
-*Fracción reformada mediante decreto número 402, aprobado por la LXIV Legislatura el 23 de enero del 2019 y publicado en el Periódico Oficial número 11, Onceava sección, de fecha 16 de marzo del*
+*Fracción reformada mediante decreto número 402, aprobado por la LXIV Legislatura el 23 de enero del 2019 y publicado en el Periódico Oficial número 11, Onceava sección, de fecha 16 de marzo del 2019*
 
 XXXIII. Gasto no etiquetado: las erogaciones con cargo a los Ingresos de libre disposición y Financiamientos generados por el Estado y sus municipios. En el caso de los Municipios, se excluye el gasto que realicen con recursos del Estado con un destino específico;
 
@@ -268,7 +268,7 @@ LXX. Unidad responsable: Para efectos presupuestales los Poderes Legislativo y J
 
 Los conceptos utilizados en la presente Ley que requieran ser precisados y que no se encuentren incluidos en este apartado, deberán incluirse en el Reglamento.
 
-*Artículo reformado mediante decreto número 731, aprobado por la LXIII Legislatura Constitucional del Estado Libre y Soberano de Oaxaca el 30 de septiembre del 2017 y publicado en el Periódico Oficial Extra del 30 de noviembre de*
+*Artículo reformado mediante decreto número 731, aprobado por la LXIII Legislatura Constitucional del Estado Libre y Soberano de Oaxaca el 30 de septiembre del 2017 y publicado en el Periódico Oficial Extra del 30 de noviembre de 2017*
 
 *Artículo reformado mediante decreto número 1632, aprobado por la LXIV Legislatura del Estado el 19 de agosto del 2020 y publicado en el Periódico Oficial número 39 Séptima sección de fecha 26 de septiembre del 2020*
 
@@ -424,7 +424,7 @@ Dichas evaluaciones deberán publicarse a través de las páginas oficiales de i
 
 Sólo procederá hacer pagos con base al presupuesto de egresos autorizado y por los conceptos efectivamente devengados y ejercidos, siempre que se hubieren registrado y contabilizado debida y oportunamente las operaciones consideradas en este.
 
-*Fracción reformada mediante decreto número 402, aprobado por la LXIV Legislatura el 23 de enero del 2019 y publicado en el Periódico Oficial número 11, Onceava sección, de fecha 16 de marzo del*
+*Fracción reformada mediante decreto número 402, aprobado por la LXIV Legislatura el 23 de enero del 2019 y publicado en el Periódico Oficial número 11, Onceava sección, de fecha 16 de marzo del 2019*
 
 V. Los recursos para cubrir adeudos de ejercicio fiscal anterior, previstos en el proyecto de presupuesto de egresos, podrán ser hasta por el dos por ciento de los ingresos totales del Estado.
 
@@ -642,11 +642,11 @@ Cuando la entidad Federativa se clasifique en un nivel de endeudamiento sostenib
 
 Tratándose de Ingresos de libre disposición que se encuentren destinados a un fin específico en términos de las Leyes, no resultarán aplicables las disposiciones establecidas en el presente artículo
 
-*Artículo reformado mediante decreto número 731, aprobado por la LXIII Legislatura Constitucional del Estado Libre y Soberano de Oaxaca el 30 de septiembre del 2017 y publicado en el Periódico Oficial Extra del 30 de noviembre de*
+*Artículo reformado mediante decreto número 731, aprobado por la LXIII Legislatura Constitucional del Estado Libre y Soberano de Oaxaca el 30 de septiembre del 2017 y publicado en el Periódico Oficial Extra del 30 de noviembre de 2017*
 
 *Artículo reformado mediante decreto número 402, aprobado por la LXIV Legislatura el 23 de enero del 2019 y publicado en el Periódico Oficial número 11, Onceava sección, de fecha 16 de marzo del 2019*
 
-*Artículo reformado mediante decreto número 1811, aprobado por la LXIV Legislatura del Estado el 10 de diciembre del 2020 y publicado en el Periódico Oficial número 52 Segunda sección de fecha 26 de diciembre del*
+*Artículo reformado mediante decreto número 1811, aprobado por la LXIV Legislatura del Estado el 10 de diciembre del 2020 y publicado en el Periódico Oficial número 52 Segunda sección de fecha 26 de diciembre del 2020*
 
 *Artículo reformado mediante decreto número 1613, aprobado por la LXV Legislatura del Estado el 6 de diciembre del 2023 y publicado en el Periódico Oficial número 50 Sexta sección de fecha 16 de diciembre del 2023*
 
@@ -910,7 +910,7 @@ VII. Las demás que resulten aplicables en términos de esta ley, su Reglamento 
 
 *Artículo reformado mediante decreto número 885, aprobado por la LXIV Legislatura el 10 de diciembre de 2019 y publicado en el Periódico Oficial Extra de fecha 24 de diciembre de 2019*
 
-*Artículo reformado mediante decreto número 1613, aprobado por la LXV Legislatura del Estado el 6 de diciembre del 2023 y publicado en el Periódico Oficial número 50 Sexta sección de fecha 16 de diciembre del*
+*Artículo reformado mediante decreto número 1613, aprobado por la LXV Legislatura del Estado el 6 de diciembre del 2023 y publicado en el Periódico Oficial número 50 Sexta sección de fecha 16 de diciembre del 2023*
 
 ###### Artículo 32.
 
@@ -1482,7 +1482,7 @@ III. Las primas de los seguros que se contratan en favor de los servidores públ
 
 IV. Las obligaciones fiscales que generen los pagos a que se refieren las fracciones anteriores, conforme a las disposiciones generales aplicables.
 
-*Artículo reformado mediante decreto número 1632, aprobado por la LXIV Legislatura del Estado el 19 de agosto del 2020 y publicado en el Periódico Oficial número 39 Séptima sección de fecha 26 de septiembre del*
+*Artículo reformado mediante decreto número 1632, aprobado por la LXIV Legislatura del Estado el 19 de agosto del 2020 y publicado en el Periódico Oficial número 39 Séptima sección de fecha 26 de septiembre del 2020*
 
 ###### Artículo 61.
 
@@ -1964,7 +1964,7 @@ Serán responsables solidarios con los servidores públicos respectivos, las per
 
 Las responsabilidades se fincarán en primer término a quienes directamente hayan ejecutado los actos o incurran en las omisiones que las originaron y, subsidiariamente, a los que por la naturaleza de sus funciones, hayan omitido la revisión o autorizado tales actos por causas que impliquen dolo, culpa o negligencia por parte de los mismos. Serán responsables solidarios con los servidores públicos respectivos, las personas físicas o morales en los casos en que hayan participado y originen una responsabilidad.
 
-*Artículo reformado mediante decreto número 731, aprobado por la LXIII Legislatura Constitucional del Estado Libre y Soberano de Oaxaca el 30 de septiembre del 2017 y publicado en el Periódico Oficial Extra del 30 de noviembre de*
+*Artículo reformado mediante decreto número 731, aprobado por la LXIII Legislatura Constitucional del Estado Libre y Soberano de Oaxaca el 30 de septiembre del 2017 y publicado en el Periódico Oficial Extra del 30 de noviembre de 2017*
 
 ###### Artículo 90.
 

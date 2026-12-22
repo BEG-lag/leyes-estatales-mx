@@ -4,7 +4,7 @@ slug: baja_california_sur_ley_organica_de_la_procuraduria_general_de_justicia_de
 kind: ley
 jurisdiction: Baja California Sur
 last_reform: '2023-12-15'
-articles: 122
+articles: 124
 source: https://www.cbcs.gob.mx/LEYES-BCS/LOrgProcuraduriaJusticiaBCS.doc
 publisher: H. Congreso del Estado de Baja California Sur
 captured: '2026-12-19'
@@ -337,7 +337,9 @@ XVI. Las demás que establezcan las disposiciones aplicables.
 
 #### CAPÍTULO III · DEL PROCURADOR
 
-ARTIULO 19.- El Procurador será designado en términos de lo establecido en la Constitución Política del Estado Libre y Soberano de Baja California Sur, debiendo cumplir con los requisitos que al efecto ésta establece.
+###### ARTÍCULO 19.
+
+El Procurador será designado en términos de lo establecido en la Constitución Política del Estado Libre y Soberano de Baja California Sur, debiendo cumplir con los requisitos que al efecto ésta establece.
 
 *Fracción reformada BOGE 30-04-2016*
 
@@ -2199,7 +2201,9 @@ VI. Desistirse de la acción y de la pretensión respecto de ciertos bienes obje
 
 VII. Las demás que establezcan las disposiciones judiciales aplicables y el Procurador General de Justicia en el Estado de Baja California Sur.
 
-ARTÍCULO 81 SÉPTIES.- La Unidad Especializada en Inteligencia Patrimonial y Económica de la Procuraduría General de Justicia en el Estado de Baja California Sur, estará integrada por:
+###### ARTÍCULO 81 SÉPTIES.
+
+La Unidad Especializada en Inteligencia Patrimonial y Económica de la Procuraduría General de Justicia en el Estado de Baja California Sur, estará integrada por:
 
 I. El Titular de la Unidad;
 
@@ -2519,7 +2523,7 @@ ARTÍCULO OCTAVO. Se derogan las disposiciones que contravengan este Decreto.
 
 DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO, DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS VEINTICINCO DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL CATORCE. PRESIDENTA.- DIP. EDITH AGUILAR VILLAVICENCIO.- Rúbrica. SECRETARIA.- DIP. DORA ELDA OROPEZA VILLALEJO.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 2341
 

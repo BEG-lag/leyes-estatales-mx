@@ -1306,7 +1306,7 @@ El Secretario de Administración y Finanzas
 
 Lic. Quirino Ordaz Coppel
 
-ARTÍCULOS TRANSITORIOS DE LAS REFORMAS
+**ARTÍCULOS TRANSITORIOS DE LAS REFORMAS**
 
 (Decreto No. 93, publicado en el P.O. No. 017 Edición Vespertina del 03 de febrero de 2017).
 

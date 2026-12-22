@@ -54,7 +54,7 @@ IV. Declaración especial de ausencia: La declaración especial de ausencia para
 
 *REFORMADA, P.O. 12 DE NOVIEMBRE DE 2024*
 
-V. Familiares: Las personas que, en términos de la legislación aplicable, tengan parentesco con la persona desaparecida por consanguinidad, civil o afinidad, en línea recta ascendente y descendente hasta el cuarto grado; en línea transversal hasta el cuarto grado; la o el cónyuge, la concubina o concubinario o, en su caso, quienes estén sujetos al régimen del pacto civil de solidaridad o de sociedad en convivencia u otras figuras jurídicas análogas. Asimismo, las personas que dependan económicamente de la persona desaparecida, que así lo acrediten ante las autoridades competentes;
+V. Familiares: Las personas que, en términos de la legislación aplicable, tengan parentesco con la persona desaparecida por consanguinidad, civil o afinidad, en línea recta ascendente y descendente hasta el cuarto grado; en línea transversal hasta el cuarto grado; la o el cónyuge, la concubina o concubinario o, en su caso, quienes estén sujetos al régimen del pacto civil de solidaridad o de sociedad en convivencia u otras figuras jurídicas análogas. Asimismo, las personas que dependan económicamente de la persona desaparecida, que así lo acrediten ante las autoridades competentes;
 
 *REFORMADA, P.O. 12 DE NOVIEMBRE DE 2024*
 
@@ -62,7 +62,7 @@ VI. Víctimas: Aquellas víctimas directas, indirectas y potenciales, conforme l
 
 *REFORMADA, P.O. 12 DE NOVIEMBRE DE 2024*
 
-VII. Fiscalía de Personas Desaparecidas: La Fiscalía de Personas Desaparecidas adscrita a la Fiscalía General del Estado de Coahuila de Zaragoza;
+VII. Fiscalía de Personas Desaparecidas: La Fiscalía de Personas Desaparecidas adscrita a la Fiscalía General del Estado de Coahuila de Zaragoza;
 
 *REFORMADA, P.O. 12 DE NOVIEMBRE DE 2024*
 
@@ -70,7 +70,7 @@ VIII. Ley: La Ley de Declaración Especial de Ausencia para Personas Desaparecid
 
 *REFORMADA, P.O. 12 DE NOVIEMBRE DE 2024*
 
-IX. Mecanismo de Apoyo Exterior: El Mecanismo de Apoyo Exterior de Búsqueda e Investigación a que se refiere la fracción XIII del artículo 4 de la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas;
+IX. Mecanismo de Apoyo Exterior: El Mecanismo de Apoyo Exterior de Búsqueda e Investigación a que se refiere la fracción XIII del artículo 4 de la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas;
 
 X. Persona desaparecida: La persona cuyo paradero se desconoce y se presuma, a partir de cualquier indicio, que su ausencia se relaciona con la comisión de un delito; y
 

@@ -706,8 +706,6 @@ h).- Por el cambio de licencia de automovilista a chofer:
 
 i.- (DEROGADO, P.O. 31 DE DICIEMBRE DE 2021, ALCANCE TRECE)
 
-.
-
 II.- Por el arrastre y pensión de vehículos:
 
 a).- Por el arrastre de grúa en vialidades estatales se pagará por kilómetro………………………………………………………..…..0.19 u.m.a.’s;

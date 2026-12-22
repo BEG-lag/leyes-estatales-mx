@@ -24,7 +24,7 @@ Las disposiciones contenidas en la presente Ley son de orden público y de inter
 
 ###### Artículo 2.
 
-La presente Ley tiene por objeto propiciar la plena vigencia de los Derechos Humanos de todas las personas en el estado de Baja California Sur y establecer la integración, organización, competencia y atribuciones de la Comisión Estatal de los Derechos Humanos, de acuerdo a lo establecido en el artículo 102 apartado B de la Constitución Política de los Estados Unidos Mexicanos y 85 apartado B de la Constitución Política del Estado de Baja California Sur, así́ como los mecanismos para la defensa y protección de los derechos humanos en la entidad.
+La presente Ley tiene por objeto propiciar la plena vigencia de los Derechos Humanos de todas las personas en el estado de Baja California Sur y establecer la integración, organización, competencia y atribuciones de la Comisión Estatal de los Derechos Humanos, de acuerdo a lo establecido en el artículo 102 apartado B de la Constitución Política de los Estados Unidos Mexicanos y 85 apartado B de la Constitución Política del Estado de Baja California Sur, así como los mecanismos para la defensa y protección de los derechos humanos en la entidad.
 
 *Artículo reformado BOGE 29-02-2020*
 
@@ -96,13 +96,13 @@ La Comisión Estatal de los Derechos Humanos es competente para conocer de queja
 
 ###### Artículo 10.
 
-La Comisión Estatal de los Derechos Humanos podrá́ conocer de presuntas violaciones a los derechos humanos originadas por actos de particulares o algún otro agente social cuando alguna autoridad o servidor público la propicie o la tolere, o bien, cuando éstos se nieguen infundadamente a ejercer las atribuciones que legalmente les correspondan en relación con dichos ilícitos, particularmente tratándose de conductas que afecten la integridad de las personas.
+La Comisión Estatal de los Derechos Humanos podrá conocer de presuntas violaciones a los derechos humanos originadas por actos de particulares o algún otro agente social cuando alguna autoridad o servidor público la propicie o la tolere, o bien, cuando éstos se nieguen infundadamente a ejercer las atribuciones que legalmente les correspondan en relación con dichos ilícitos, particularmente tratándose de conductas que afecten la integridad de las personas.
 
 *Artículo reformado BOGE 29-02-2020*
 
 ###### Artículo 11.
 
-Cuando la Comisión Estatal de los Derechos Humanos reciba una queja o denuncia atribuibles a empleados del ámbito federal, orientará a la ciudadanía en la elaboración de dicha queja o denuncia y la remitirá́ de manera inmediata a la Comisión Nacional de los Derechos Humanos.
+Cuando la Comisión Estatal de los Derechos Humanos reciba una queja o denuncia atribuibles a empleados del ámbito federal, orientará a la ciudadanía en la elaboración de dicha queja o denuncia y la remitirá de manera inmediata a la Comisión Nacional de los Derechos Humanos.
 
 Cuando autoridades Federales, Estatales y Municipales en materia de derechos humanos intervengan en los mismos hechos, asumirán la rectoría de las investigaciones la Comisión Nacional de los Derechos Humanos en correspondencia a lo dispuesto en el artículo 3, párrafo segundo, de la Ley de la Comisión Nacional de los Derechos Humanos.
 
@@ -174,7 +174,7 @@ V.- Sugerir al superior jerárquico del servidor público infractor, la aplicaci
 
 VI.- Solicitar la intervención del Congreso del Estado, a fin de que analice las causas de incumplimiento de las autoridades que hayan recibido recomendaciones, de modo que su intervención asegure la efectividad y cumplimiento de las mismas;
 
-VII.- Formular propuestas de solución inmediata a quienes se desempeñen como servidores públicos cuando éstos sean señalados como responsables de actos u omisiones violatorios de los derechos humanos con el fin de que se restituya el goce y ejercicio de sus derechos a la parte agraviada. Esto solo podrá́ hacerlo a solicitud del quejoso y cuando la naturaleza del acto u omisión, lo permita;
+VII.- Formular propuestas de solución inmediata a quienes se desempeñen como servidores públicos cuando éstos sean señalados como responsables de actos u omisiones violatorios de los derechos humanos con el fin de que se restituya el goce y ejercicio de sus derechos a la parte agraviada. Esto solo podrá hacerlo a solicitud del quejoso y cuando la naturaleza del acto u omisión, lo permita;
 
 *Fracción reformada BOGE 29-02-2020*
 
@@ -190,7 +190,7 @@ X.- Acudir a cualquier dependencia u oficina de la administración pública esta
 
 XI.- Quien presida la Comisión Estatal de los Derechos Humanos u ocupe alguna Visitaduria de dicha Comisión, tendrán fe pública en sus actuaciones para certificar declaraciones y hechos que tengan lugar o estén aconteciendo en su presencia; para ello tales declaraciones y hechos deberán constar en las actas circunstanciadas respectivas, las que deberán contener al menos los elementos de tiempo, lugar, modo, y ocasión.
 
-Las actuaciones de la Comisión Estatal de los Derechos Humanos tendrán efectos plenos y serán consideradas como válidas por cualquier autoridad, bajo el principio de fe pública con el que actúan sus funcionarios en los términos del párrafo anterior;
+Las actuaciones de la Comisión Estatal de los Derechos Humanos tendrán efectos plenos y serán consideradas como válidas por cualquier autoridad, bajo el principio de fe pública con el que actúan sus funcionarios en los términos del párrafo anterior;
 
 *Fracción reformada BOGE 29-02-2020*
 
@@ -212,7 +212,7 @@ XVI.- Propiciar con el Congreso del Estado de Baja California Sur la actualizaci
 
 *Fracción reformada BOGE 29-02-2020*
 
-XVII.- Vigilar, propiciar y garantizar el cumplimiento de los tratados, convenciones y acuerdos internacionales ratificados por el Estado mexicano en materia de derechos de niñas, niños y adolescentes, así́ como, dar seguimiento a los acuerdos y recomendaciones emitidas por los organismos internacionales y nacionales de derechos humanos;
+XVII.- Vigilar, propiciar y garantizar el cumplimiento de los tratados, convenciones y acuerdos internacionales ratificados por el Estado mexicano en materia de derechos de niñas, niños y adolescentes, así como, dar seguimiento a los acuerdos y recomendaciones emitidas por los organismos internacionales y nacionales de derechos humanos;
 
 *Fracción reformada BOGE 29-02-2020*
 
@@ -228,7 +228,7 @@ XXI.- Realizar visitas a los Centros de reinserción social, detención o custod
 
 Realizar visitas a diversas instituciones cerradas o de internamiento para supervisar la plena observancia de los derechos humanos, tales como casa para migrantes, estaciones migratorias, Instituciones de internamiento, refugios, hospitales de psiquiatría, entre otros.
 
-El personal de la Comisión Estatal de los Derechos Humano dentro del ejercicio de sus funciones tendrá́ acceso inmediato e irrestricto a todos los Centros de detención, reinserción social, custodia o de cualquier otro, donde se apliquen medidas cautelares o precautorias del estado, ya sea que dependan de la Procuraduría General de Justicia del Estado, de los Ayuntamientos o cualquier otra autoridad local;
+El personal de la Comisión Estatal de los Derechos Humano dentro del ejercicio de sus funciones tendrá acceso inmediato e irrestricto a todos los Centros de detención, reinserción social, custodia o de cualquier otro, donde se apliquen medidas cautelares o precautorias del estado, ya sea que dependan de la Procuraduría General de Justicia del Estado, de los Ayuntamientos o cualquier otra autoridad local;
 
 *Fracción reformada BOGE 29-02-2020*
 
@@ -240,11 +240,11 @@ XXIV.- Prestar asesoría técnica a las dependencias públicas y municipales en 
 
 XXV.- Colaborar con la Comisión Nacional de los Derechos Humanos, el Consejo Nacional para Prevenir la Discriminación y los órganos de las demás entidades federativas encargados de la defensa de los derechos humanos mediante el acopio y remisión de información cuando así se lo soliciten;
 
-XXVI.- Establecer visitadurias especiales para víctimas de tortura, desaparición forzada, desplazamientos forzados, migrantes irregulares, trata de personas y otros grupos vulnerables, así́ como cuando se detecte cualquier actitud o actividad que lesione o pongan en condición de ser violentados de los derechos humanos de la ciudadanía. Estas visitadurías podrán ser organizadas por regiones o para la atención de problemáticas especificas según sea necesario; y
+XXVI.- Establecer visitadurias especiales para víctimas de tortura, desaparición forzada, desplazamientos forzados, migrantes irregulares, trata de personas y otros grupos vulnerables, así como cuando se detecte cualquier actitud o actividad que lesione o pongan en condición de ser violentados de los derechos humanos de la ciudadanía. Estas visitadurías podrán ser organizadas por regiones o para la atención de problemáticas especificas según sea necesario; y
 
 *Fracción reformada BOGE 29-02-2020*
 
-XXVII.- Solicitar la expedición de protocolos de actuación y atención de crisis, a las autoridades encargadas de instalaciones estratégicas ubicadas en el estado a fin de asegurar su preparación frente a riesgos sociales y criminales, previniendo así́ violaciones a derechos humanos que se presentaren en momentos críticos.
+XXVII.- Solicitar la expedición de protocolos de actuación y atención de crisis, a las autoridades encargadas de instalaciones estratégicas ubicadas en el estado a fin de asegurar su preparación frente a riesgos sociales y criminales, previniendo así violaciones a derechos humanos que se presentaren en momentos críticos.
 
 *Fracción adicionada BOGE 29-02-2020*
 
@@ -334,13 +334,13 @@ Dicha convocatoria será abierta y estará dirigida a organizaciones civiles leg
 
 ###### Artículo 19.
 
-La convocatoria deberá́ contener los requisitos que cubrirán quienes aspiren a ocupar el cargo, la fecha de cierre de la misma, la fecha en la que se dará́ a conocer la lista definitiva de registro de quienes aspiran y, día, lugar y hora en que se llevaran a cabo las comparecencias y la elección correspondiente.
+La convocatoria deberá contener los requisitos que cubrirán quienes aspiren a ocupar el cargo, la fecha de cierre de la misma, la fecha en la que se dará a conocer la lista definitiva de registro de quienes aspiran y, día, lugar y hora en que se llevaran a cabo las comparecencias y la elección correspondiente.
 
 *Artículo reformado BOGE 29-02-2020*
 
 ###### Artículo 20.
 
-El Congreso del Estado, a través de la Comisión permanente de Derechos Humanos y Asuntos Indígenas, dictaminará sobre la procedencia de las propuestas presentadas y las someterá́ al Pleno, para la elección correspondiente. Para llevar a cabo dicho proceso, será́ indispensable que quienes participen como aspirantes, comparezcan públicamente ante el Pleno; si en la primera ronda de votación no se lograra obtener la votación establecida requerida, inmediatamente se llevará a cabo una nueva votación hasta que se obtenga la votación requerida, ya sea en esa misma Sesión Publica Ordinaria o Extraordinaria, o en las subsecuentes.
+El Congreso del Estado, a través de la Comisión permanente de Derechos Humanos y Asuntos Indígenas, dictaminará sobre la procedencia de las propuestas presentadas y las someterá al Pleno, para la elección correspondiente. Para llevar a cabo dicho proceso, será indispensable que quienes participen como aspirantes, comparezcan públicamente ante el Pleno; si en la primera ronda de votación no se lograra obtener la votación establecida requerida, inmediatamente se llevará a cabo una nueva votación hasta que se obtenga la votación requerida, ya sea en esa misma Sesión Publica Ordinaria o Extraordinaria, o en las subsecuentes.
 
 Para la designación se requerirá la votación de las dos terceras partes de las diputadas y diputados presentes.
 
@@ -348,15 +348,15 @@ Para la designación se requerirá la votación de las dos terceras partes de la
 
 ###### Artículo 21.
 
-Quien presida la Comisión Estatal de los Derechos Humanos durará en su encargo cuatro años, con posibilidad de ser reelecto por un periodo igual, y solo podrá́ ser removido de su cargo por las faltas contempladas en la legislación de responsabilidades de los servidores públicos correspondiente.
+Quien presida la Comisión Estatal de los Derechos Humanos durará en su encargo cuatro años, con posibilidad de ser reelecto por un periodo igual, y solo podrá ser removido de su cargo por las faltas contempladas en la legislación de responsabilidades de los servidores públicos correspondiente.
 
-En ese supuesto o en el caso de renuncia o ausencia definitiva de quien presida la Comisión Estatal de los Derechos Humanos, le sustituirá́ en sus funciones y con todas las facultades de la ley quien ostente el cargo de la Visitaduría General, dándosele aviso de inmediato al Congreso del Estado.
+En ese supuesto o en el caso de renuncia o ausencia definitiva de quien presida la Comisión Estatal de los Derechos Humanos, le sustituirá en sus funciones y con todas las facultades de la ley quien ostente el cargo de la Visitaduría General, dándosele aviso de inmediato al Congreso del Estado.
 
 En cualquiera de los supuestos señalados en los párrafos anteriores, el Congreso del Estado deberá publicar la convocatoria en los términos respectivos de la presente ley, para iniciar con el proceso de elección de quien ocupará la Presidencia de la Comisión Estatal de los Derechos Humanos.
 
-Dentro de los 40 días posteriores a que quede vacante el cargo de la Presidencia de la Comisión Estatal de los Derechos Humanos por renuncia o ausencia definitiva de quien la ostento, el Congreso del Estado deberá́ publicar la convocatoria para iniciar el procedimiento de elección en los términos de esta ley.
+Dentro de los 40 días posteriores a que quede vacante el cargo de la Presidencia de la Comisión Estatal de los Derechos Humanos por renuncia o ausencia definitiva de quien la ostento, el Congreso del Estado deberá publicar la convocatoria para iniciar el procedimiento de elección en los términos de esta ley.
 
-Durante el plazo señalado en el párrafo anterior y en tanto se determina quien ocupara el cargo de la presidencia de la Comisión Estatal de los Derechos Humanos, este será́ ocupada interinamente por quien sea titular de la Visitaduría General, quien una vez que se determine dicha titularidad, deberá incorporarse a su cargo.
+Durante el plazo señalado en el párrafo anterior y en tanto se determina quien ocupara el cargo de la presidencia de la Comisión Estatal de los Derechos Humanos, este será ocupada interinamente por quien sea titular de la Visitaduría General, quien una vez que se determine dicha titularidad, deberá incorporarse a su cargo.
 
 Por motivos de ausencia temporal hasta por treinta días naturales de quien presida la Comisión Estatal de los Derechos Humanos, la funciones serán asumidas por quien sea titular de la Visitaduría General.
 
@@ -438,7 +438,7 @@ XXIV.- Las demás relacionadas con las obligaciones y atribuciones de la Comisi�
 
 ###### Artículo 23.
 
-El Consejo Consultivo es el órgano de representación ciudadana de la Comisión Estatal de los Derechos Humanos, que estará́ presidido por el titular de la Comisión Estatal e integrado por cinco personas de reconocido prestigio en la sociedad, que desempeñen funciones de opinión y análisis respecto de la situación que guardan los derechos humanos en la entidad, así́ como de la buena marcha de la propia Comisión.
+El Consejo Consultivo es el órgano de representación ciudadana de la Comisión Estatal de los Derechos Humanos, que estará presidido por el titular de la Comisión Estatal e integrado por cinco personas de reconocido prestigio en la sociedad, que desempeñen funciones de opinión y análisis respecto de la situación que guardan los derechos humanos en la entidad, así como de la buena marcha de la propia Comisión.
 
 Del número de integrantes del Consejo Consultivo al menos tres, deberán contar con título de Licenciatura en Derecho y se designarán respetando el principio de paridad de género.
 
@@ -582,7 +582,7 @@ Quien ocupe la Secretaría Ejecutiva de la Comisión Estatal de los Derechos Hum
 
 ###### Artículo 31.
 
-De manera extraordinaria quien ocupe la Visitaduría General de la Comisión Estatal de los Derechos Humanos sustituirá́ en las sesiones, a quien presida el Consejo Consultivo, en términos de lo dispuesto en el artículo 21, último párrafo de esta Ley.
+De manera extraordinaria quien ocupe la Visitaduría General de la Comisión Estatal de los Derechos Humanos sustituirá en las sesiones, a quien presida el Consejo Consultivo, en términos de lo dispuesto en el artículo 21, último párrafo de esta Ley.
 
 Para ello, quien presida la Comisión Estatal de los Derechos Humanos deberá de informar la determinación por escrito a quienes integran el Consejo, señalando las causas y el tiempo de su ausencia. Si la ausencia de quien ocupe la titularidad de la Comisión Estatal, fuera mayor a 15 días hábiles el Consejo deberá notificar tal condición al Congreso del Estado para que se proceda en términos del artículo 21, párrafo cuarto de esta Ley y el Consejo deberá aprobar la designación de quien habrá de cubrir tal vacante de manera interina.
 
@@ -650,7 +650,7 @@ Quienes integran el Consejo podrán también presentar propuestas de candidatura
 
 La Secretaría Ejecutiva tiene las siguientes facultades y obligaciones:
 
-I.- Proponer al Consejo Consultivo de la Comisión Estatal de los Derechos Humanos, las políticas generales y los programas que en materia de derechos humanos habrá́ de seguir la misma comisión
+I.- Proponer al Consejo Consultivo de la Comisión Estatal de los Derechos Humanos, las políticas generales y los programas que en materia de derechos humanos habrá de seguir la misma comisión
 
 *Fracción reformada BOGE 29-02-2020*
 
@@ -666,7 +666,7 @@ V.- Enriquecer y mantener la biblioteca y el acervo documental de la Comisión E
 
 VI.- Fungir como secretario de acuerdos en la sesiones del Consejo;
 
-VII.- Elaborar el proyecto de informe de quien ocupe la titularidad de la Comisión Estatal de los Derechos Humanos, el que deberá́ rendir anualmente al Congreso del Estado;
+VII.- Elaborar el proyecto de informe de quien ocupe la titularidad de la Comisión Estatal de los Derechos Humanos, el que deberá rendir anualmente al Congreso del Estado;
 
 *Fracción reformada BOGE 29-02-2020*
 
@@ -702,7 +702,7 @@ La Secretaría Ejecutiva podrá ser renovada cuando quien ocupe el cargo falte a
 
 ###### Artículo 39.
 
-Para llevar a cabo sus atribuciones de conocer e investigar presuntas violaciones a los derechos humanos, la Comisión Estatal de los Derechos Humanos contará al menos con tres visitadurías que llevaran a cabo dichas tareas, respetando el principio de paridad de género. Las visitadurías regionales existirán dependiendo de las necesidades de la entidad en materia de defensa de los derechos humanos.
+Para llevar a cabo sus atribuciones de conocer e investigar presuntas violaciones a los derechos humanos, la Comisión Estatal de los Derechos Humanos contará al menos con tres visitadurías que llevaran a cabo dichas tareas, respetando el principio de paridad de género. Las visitadurías regionales existirán dependiendo de las necesidades de la entidad en materia de defensa de los derechos humanos.
 
 *Artículo reformado BOGE 29-02-2020*
 
@@ -716,7 +716,7 @@ Como coordinación tendrá las atribuciones que los reglamentos y demás normati
 
 ###### Articulo 41.
 
-La Visitaduría General atenderá́ de forma indistinta todas las funciones que la Ley les establece; las Visitadurías Regionales serán designados para atender de manera específica al problemática que se presente en una circunscripción geográfica, esto podrá hacerse para dar solución o prevenir violaciones a los derechos humanos.
+La Visitaduría General atenderá de forma indistinta todas las funciones que la Ley les establece; las Visitadurías Regionales serán designados para atender de manera específica al problemática que se presente en una circunscripción geográfica, esto podrá hacerse para dar solución o prevenir violaciones a los derechos humanos.
 
 Si la capacidad de la Comisión Estatal de los Derechos Humanos lo permite, podrá haber más de una Visitaduría Regional por cada delimitación geográfica.
 
@@ -786,7 +786,7 @@ IX.- Las demás que le sean conferidas en otros ordenamientos legales, reglament
 
 ###### Artículo 44 Bis.
 
-El Órgano Interno de Control de la Comisión Estatal de los Derechos Humanos, es el órgano compuesto por una unidad de investigación, y una unidad de substanciación y resolución de faltas administrativas no graves, el cual está encargado de prevenir, corregir, investigar, calificar, y, en su caso, sancionar, actos u omisiones que pudieran constituir responsabilidades administrativas de servidores públicos de la Comisión Estatal de los Derechos Humanos, el cual contará con la estructura orgánica necesaria para realizar las funciones correspondientes a las autoridades investigadoras y substanciadoras, y garantizará la independencia entre ambas unidades para el ejercicio de sus funciones. Así mismo, el Órgano interno de control fungirá como autoridad garante de la Comisión Estatal de los Derechos Humanos, ejerciendo para tales efectos las funciones, competencias y atribuciones que en materia de transparencia, acceso a la información pública y protección de datos personales en posesión de sujetos obligados establece la legislación de la materia.
+El Órgano Interno de Control de la Comisión Estatal de los Derechos Humanos, es el órgano compuesto por una unidad de investigación, y una unidad de substanciación y resolución de faltas administrativas no graves, el cual está encargado de prevenir, corregir, investigar, calificar, y, en su caso, sancionar, actos u omisiones que pudieran constituir responsabilidades administrativas de servidores públicos de la Comisión Estatal de los Derechos Humanos, el cual contará con la estructura orgánica necesaria para realizar las funciones correspondientes a las autoridades investigadoras y substanciadoras, y garantizará la independencia entre ambas unidades para el ejercicio de sus funciones. Así mismo, el Órgano interno de control fungirá como autoridad garante de la Comisión Estatal de los Derechos Humanos, ejerciendo para tales efectos las funciones, competencias y atribuciones que en materia de transparencia, acceso a la información pública y protección de datos personales en posesión de sujetos obligados establece la legislación de la materia.
 
 *Párrafo reformado BOGE 21-11-2025*
 
@@ -794,7 +794,7 @@ A. La unidad de investigación tendrá las siguientes atribuciones:
 
 I.- Realizar revisiones y auditorias financieras y operacionales a los órganos y a las unidades administrativas de la Comisión Estatal de los Derechos Humanos; emitir las cedulas de observaciones y recomendaciones, con la finalidad de propiciar el cumplimiento de la normatividad y prevenir la recurrencia de las irregularidades detectadas;
 
-II.- Intervenir en los actos de entrega-recepción del cargo de servidores públicos de la Comisión Estatal de los Derechos Humanos, así como emitir los lineamientos, procedimientos y formatos conforme a los cuales se llevaran a cabo dichos actos;
+II.- Intervenir en los actos de entrega-recepción del cargo de servidores públicos de la Comisión Estatal de los Derechos Humanos, así como emitir los lineamientos, procedimientos y formatos conforme a los cuales se llevaran a cabo dichos actos;
 
 III.- Solicitar información y efectuar visitas a los órganos y a las unidades administrativas de la Comisión Estatal de los Derechos Humanos para verificar el cumplimento de sus funciones;
 
@@ -824,7 +824,7 @@ XV.- Dar seguimiento a las observaciones y recomendaciones que formule la Audito
 
 XVI.- Las demás que establezca la Ley de Responsabilidades Administrativas del Estado y Municipios de Baja California Sur y demás legislación aplicable.
 
-B. La unidad substanciadora y resolutora tendrá́ las siguientes atribuciones:
+B. La unidad substanciadora y resolutora tendrá las siguientes atribuciones:
 
 I.- Implantar el Sistema de Control Interno y de Gestión de Riesgos de la Comisión Estatal de los Derechos Humanos, así como proponer las normas, lineamientos, mecanismos y acciones en la materia;
 
@@ -832,7 +832,7 @@ II.- Substanciar los procedimientos administrativos disciplinarios respectivos, 
 
 III.- Abstenerse de iniciar el procedimiento de responsabilidad administrativa cuando de las investigaciones practicadas o derivado de la valoración de las pruebas aportadas en el procedimiento referido, adviertan que no existe daño ni perjuicio a la Hacienda Pública Estatal, municipal, o al patrimonio de los entes públicos, según lo dispuesto por la Ley de Responsabilidades Administrativas del Estado y Municipios de Baja California Sur;
 
-IV.- Presentar los informes previo y anual de resultados de su gestión y comparecer, cuando así́ lo requiera quien presida la Comisión Estatal de los Derechos Humanos;
+IV.- Presentar los informes previo y anual de resultados de su gestión y comparecer, cuando así lo requiera quien presida la Comisión Estatal de los Derechos Humanos;
 
 V.- Dirigir las audiencias que se realicen en el procedimiento de fincamiento de responsabilidad administrativa, para lo cual deberá mantener el buen orden y de exigir guardar el respeto y la consideración debidos, pudiendo tomar las medidas necesarias establecidas en la Ley, tendientes a prevenir o a sancionar cualquier acto contrario hacia estas;
 
@@ -878,7 +878,7 @@ IX.- No estar inhabilitado para desempeñar un empleo, cargo o comisión en el s
 
 ###### Artículo 44 Quinquies.
 
-Quien ocupe la titularidad del Órgano Interno de Control de la Comisión Estatal de los Derechos Humanos, durará en su encargo cuatro años y podrá ser designado por un periodo inmediato posterior al que se haya desempeñado, previa postulación y cumpliendo los requisitos previstos en esta Ley, y solo podrá ser removido de su cargo por las faltas contempladas en la legislación de Responsabilidades Administrativas de los Servidores Públicos.
+Quien ocupe la titularidad del Órgano Interno de Control de la Comisión Estatal de los Derechos Humanos, durará en su encargo cuatro años y podrá ser designado por un periodo inmediato posterior al que se haya desempeñado, previa postulación y cumpliendo los requisitos previstos en esta Ley, y solo podrá ser removido de su cargo por las faltas contempladas en la legislación de Responsabilidades Administrativas de los Servidores Públicos.
 
 Para la elección de quien ocupé la titularidad del órgano interno de control, se seguirá el mismo procedimiento que el señalado para la elección de quien ocupé la Presidencia de la Comisión Estatal de los Derechos Humanos.
 
@@ -920,7 +920,7 @@ Los procedimientos que se sigan ante la Comisión Estatal de los Derechos Humano
 
 ###### Artículo 46.
 
-Toda persona o colectivo social podrá́ denunciar y presentar una queja por presuntas violaciones a los derechos humanos ante la Comisión Estatal de los Derechos Humanos ya sea directamente o por medio de su representante.
+Toda persona o colectivo social podrá denunciar y presentar una queja por presuntas violaciones a los derechos humanos ante la Comisión Estatal de los Derechos Humanos ya sea directamente o por medio de su representante.
 
 *Artículo reformado BOGE 29-02-2020*
 
@@ -928,9 +928,9 @@ Toda persona o colectivo social podrá́ denunciar y presentar una queja por pre
 
 Podrán denunciar presuntas violaciones a los derechos humanos sin necesidad de representante las niñas, niños o personas con discapacidad, cuando se ponga en peligro su vida, libertad o integridad física o psicológica. Cuando no estén en aptitud para presentar personalmente la queja o denuncia, estas podrán ser presentadas por cualquier persona.
 
-En este caso la Comisión Estatal de los Derechos Humanos, de forma inmediata hará́ del conocimiento a las personas que ejerzan la patria potestad, tutela guarda o custodia de los menores, así como al agente del ministerio público y la procuraduría para la defensa del menor en el Estado, sobre las circunstancias en la que versa la queja o denuncia presentada para los efectos conducentes, a excepción cuando quien ejerza la patria potestad o tutela sea la persona a quien se denuncia, para este supuesto se dará́ vista solo a la autoridad correspondiente.
+En este caso la Comisión Estatal de los Derechos Humanos, de forma inmediata hará del conocimiento a las personas que ejerzan la patria potestad, tutela guarda o custodia de los menores, así como al agente del ministerio público y la procuraduría para la defensa del menor en el Estado, sobre las circunstancias en la que versa la queja o denuncia presentada para los efectos conducentes, a excepción cuando quien ejerza la patria potestad o tutela sea la persona a quien se denuncia, para este supuesto se dará vista solo a la autoridad correspondiente.
 
-En caso de que la Comisión Estatal de los Derechos Humanos tenga conocimiento de alguna de estas situaciones iniciará el procedimiento de oficio.
+En caso de que la Comisión Estatal de los Derechos Humanos tenga conocimiento de alguna de estas situaciones iniciará el procedimiento de oficio.
 
 *Artículo reformado BOGE 29-02-2020*
 
@@ -948,39 +948,39 @@ En casos de presuntas violaciones a los derechos a la vida, a la libertad y a la
 
 ###### Artículo 50.
 
-La Comisión Estatal de los Derechos Humanos garantizará el derecho a traducción o interpretación para personas con discapacidad auditiva, oral o visual cuando se requiera o cuando hablen otra lengua o idioma distinto al español.
+La Comisión Estatal de los Derechos Humanos garantizará el derecho a traducción o interpretación para personas con discapacidad auditiva, oral o visual cuando se requiera o cuando hablen otra lengua o idioma distinto al español.
 
 *Artículo reformado BOGE 29-02-2020*
 
 ###### Artículo 51.
 
-La Comisión Estatal de los Derechos Humanos garantizará a las personas con discapacidad la asistencia de personal calificado para seguir su trámite en condiciones de igualdad.
+La Comisión Estatal de los Derechos Humanos garantizará a las personas con discapacidad la asistencia de personal calificado para seguir su trámite en condiciones de igualdad.
 
 *Artículo reformado BOGE 29-02-2020*
 
 ###### Artículo 52.
 
-El personal de la Comisión Estatal de los Derechos Humanos manejará la información relativa a los asuntos de su competencia confidencialmente, protegiendo siempre los derechos de las y los ciudadanos, sin perjuicio de lo dispuesto en la normatividad relativa a la transparencia y acceso a la información pública y protección de datos personales.
+El personal de la Comisión Estatal de los Derechos Humanos manejará la información relativa a los asuntos de su competencia confidencialmente, protegiendo siempre los derechos de las y los ciudadanos, sin perjuicio de lo dispuesto en la normatividad relativa a la transparencia y acceso a la información pública y protección de datos personales.
 
 *Artículo reformado BOGE 29-02-2020*
 
 ###### Artículo 53.
 
-La Comisión Estatal de los Derechos Humanos no estará́ obligada a entregar ninguna de sus pruebas a la autoridad a la cual dirigió́ una Recomendación. Si dichas pruebas le son solicitadas, resolverá́ si son de entregarse o no, excepto en los casos en que el quejoso o sus familiares en línea ascendente o descendente en cualquier grado o colaterales hasta el segundo grado, ofrezcan como medio de convicción en un procedimiento jurisdiccional las pruebas o constancias que integraron la queja presentada ante la Comisión Estatal de los Derechos Humanos.
+La Comisión Estatal de los Derechos Humanos no estará obligada a entregar ninguna de sus pruebas a la autoridad a la cual dirigió una Recomendación. Si dichas pruebas le son solicitadas, resolverá si son de entregarse o no, excepto en los casos en que el quejoso o sus familiares en línea ascendente o descendente en cualquier grado o colaterales hasta el segundo grado, ofrezcan como medio de convicción en un procedimiento jurisdiccional las pruebas o constancias que integraron la queja presentada ante la Comisión Estatal de los Derechos Humanos.
 
 *Artículo reformado BOGE 29-02-2020*
 
 ###### Artículo 54.
 
-A partir del momento en que sea presentada la denuncia o queja, los procedimientos no podrán extenderse más allá́ de un plazo de tres meses contados a partir del momento en que sea presentada la denuncia o queja. En casos excepcionales, debido a la complejidad del asunto que se trate, quien ocupe la Titularidad de la Comisión Estatal de los Derechos Humanos podrá́ acordar que dicho plazo se extienda, en los términos establecidos en la presente Ley.
+A partir del momento en que sea presentada la denuncia o queja, los procedimientos no podrán extenderse más allá de un plazo de tres meses contados a partir del momento en que sea presentada la denuncia o queja. En casos excepcionales, debido a la complejidad del asunto que se trate, quien ocupe la Titularidad de la Comisión Estatal de los Derechos Humanos podrá acordar que dicho plazo se extienda, en los términos establecidos en la presente Ley.
 
-Se procurará que los procedimientos que se sigan ante la Comisión Estatal de los Derechos Humanos se desahoguen en las instancias más próximas al domicilio de los denunciantes con el fin de evitar su traslado.
+Se procurará que los procedimientos que se sigan ante la Comisión Estatal de los Derechos Humanos se desahoguen en las instancias más próximas al domicilio de los denunciantes con el fin de evitar su traslado.
 
 *Artículo reformado BOGE 29-02-2020*
 
 ###### Artículo 55.
 
-Para la presentación y atención de quejas y denuncias ante la Comisión Estatal de los Derechos Humanos, y en los casos que esta considere urgentes, todos los días y horas son hábiles. Para estos efectos, designará personal de guardia.
+Para la presentación y atención de quejas y denuncias ante la Comisión Estatal de los Derechos Humanos, y en los casos que esta considere urgentes, todos los días y horas son hábiles. Para estos efectos, designará personal de guardia.
 
 *Artículo reformado BOGE 29-02-2020*
 
@@ -1004,13 +1004,13 @@ Cuando la parte quejosa se encuentre privada de su libertad, sus escritos deber�
 
 ###### Artículo 58.
 
-La formulación de quejas y denuncias, así como los Acuerdos y Recomendaciones que emita la Comisión Estatal de los Derechos Humanos, no afectaran el ejercicio de otros derechos y medios de defensa de los quejosos, tampoco suspenderán ni interrumpirán los plazos de prescripción o de caducidad. Esta circunstancia deberá́ señalarse a los interesados en el acuerdo de admisión de la queja o denuncia.
+La formulación de quejas y denuncias, así como los Acuerdos y Recomendaciones que emita la Comisión Estatal de los Derechos Humanos, no afectaran el ejercicio de otros derechos y medios de defensa de los quejosos, tampoco suspenderán ni interrumpirán los plazos de prescripción o de caducidad. Esta circunstancia deberá señalarse a los interesados en el acuerdo de admisión de la queja o denuncia.
 
 *Artículo reformado BOGE 29-02-2020*
 
 ###### Artículo 59.
 
-Si durante la investigación se observan violaciones de derechos adicionales a las originalmente reclamadas, la Comisión Estatal de los Derechos Humanos las podrá́ integrar al expediente y podrán ser atendidas sin que sea necesaria una ampliación de la queja o denuncia ni tramite suplementario alguno.
+Si durante la investigación se observan violaciones de derechos adicionales a las originalmente reclamadas, la Comisión Estatal de los Derechos Humanos las podrá integrar al expediente y podrán ser atendidas sin que sea necesaria una ampliación de la queja o denuncia ni tramite suplementario alguno.
 
 La Comisión Estatal de los Derechos Humanos tiene todas las facultades para suplir y en su caso ampliar la queja o denuncia, siempre que de su ejercicio derive una mejor protección de los derechos humanos.
 
@@ -1018,9 +1018,9 @@ La Comisión Estatal de los Derechos Humanos tiene todas las facultades para sup
 
 ###### Artículo 60.
 
-La Comisión Estatal de los Derechos Humanos registrará las denuncias y las quejas que se presenten, expidiendo un acuse de recibo.
+La Comisión Estatal de los Derechos Humanos registrará las denuncias y las quejas que se presenten, expidiendo un acuse de recibo.
 
-Cuando la queja o denuncia sea inadmisible por ser manifiestamente infundada o los hechos que la motivaren no sean competencia de la Comisión Estatal, será́ rechazada, asesorando a quien la promueva sobre la instancia adecuada.
+Cuando la queja o denuncia sea inadmisible por ser manifiestamente infundada o los hechos que la motivaren no sean competencia de la Comisión Estatal, será rechazada, asesorando a quien la promueva sobre la instancia adecuada.
 
 *Artículo reformado BOGE 29-02-2020*
 
@@ -1032,15 +1032,15 @@ No se admitirán quejas o denuncias anónimas. Si llegasen a ser del conocimient
 
 ###### Artículo 62.
 
-Cuando la denuncia no sea competencia de la Comisión Estatal de los Derechos Humanos, la parte quejosa será́ orientada para que pueda acudir a la autoridad o servidor público al que corresponda resolver el asunto. En ese caso se remitirá́ un oficio a la autoridad competente, quien deberá́ contestar el resultado de su actuación a la Comisión Estatal de los Derechos Humanos dentro de un plazo máximo e improrrogable de quince días naturales.
+Cuando la denuncia no sea competencia de la Comisión Estatal de los Derechos Humanos, la parte quejosa será orientada para que pueda acudir a la autoridad o servidor público al que corresponda resolver el asunto. En ese caso se remitirá un oficio a la autoridad competente, quien deberá contestar el resultado de su actuación a la Comisión Estatal de los Derechos Humanos dentro de un plazo máximo e improrrogable de quince días naturales.
 
-Cuando el caso lo amerite, el personal de la Comisión Estatal de los Derechos Humanos podrá́ darle especial seguimiento, para efecto de constatar que el solicitante sea atendido en los términos más favorables a sus intereses, de acuerdo a la normatividad aplicable.
+Cuando el caso lo amerite, el personal de la Comisión Estatal de los Derechos Humanos podrá darle especial seguimiento, para efecto de constatar que el solicitante sea atendido en los términos más favorables a sus intereses, de acuerdo a la normatividad aplicable.
 
 *Artículo reformado BOGE 29-02-2020*
 
 ###### Artículo 63.
 
-La Comisión Estatal de los Derechos Humanos, de forma extraordinaria, a través de quien ocupe la titularidad de la misma, no podrá́ declinar conocer de un determinado caso, aun si éste considera lesionar su autoridad moral o autonomía institucional.
+La Comisión Estatal de los Derechos Humanos, de forma extraordinaria, a través de quien ocupe la titularidad de la misma, no podrá declinar conocer de un determinado caso, aun si éste considera lesionar su autoridad moral o autonomía institucional.
 
 *Artículo reformado BOGE 29-02-2020*
 
@@ -1062,7 +1062,7 @@ Una vez admitida la denuncia o queja, se hará del conocimiento de las autoridad
 
 En el transcurso de la investigación, cuando la Comisión Estatal de los Derechos Humanos lo considere conveniente para la mejor integración del expediente de queja o denuncia, a las autoridades involucradas se les solicitará un informe escrito sobre los actos u omisiones que se les atribuyan en la queja o denuncia, el cual será rendido en un plazo de hasta cinco días naturales, contados desde el momento de la notificación. Si a juicio de la Comisión Estatal de los Derechos Humanos la situación es urgente, dicho plazo podrá reducirse.
 
-Una vez admitida la instancia, deberá́ ponerse en conocimiento de las autoridades señaladas como responsables utilizando en casos de urgencia cualquier medio de comunicación electrónica. En la misma comunicación se solicitará a dichas autoridades o servidores públicos que rindan un informe sobre los actos, omisiones o resoluciones que se les atribuyan en la queja, mediante el cual deberán presentar dentro del mismo plazo señalado en el párrafo anterior y por los medios que sean convenientes, de acuerdo con el caso. En las situaciones que a juicio de la Comisión Estatal se consideren urgentes, dicho plazo podrá́ ser reducido hasta 48 horas.
+Una vez admitida la instancia, deberá ponerse en conocimiento de las autoridades señaladas como responsables utilizando en casos de urgencia cualquier medio de comunicación electrónica. En la misma comunicación se solicitará a dichas autoridades o servidores públicos que rindan un informe sobre los actos, omisiones o resoluciones que se les atribuyan en la queja, mediante el cual deberán presentar dentro del mismo plazo señalado en el párrafo anterior y por los medios que sean convenientes, de acuerdo con el caso. En las situaciones que a juicio de la Comisión Estatal se consideren urgentes, dicho plazo podrá ser reducido hasta 48 horas.
 
 *Artículo reformado BOGE 29-02-2020*
 
@@ -1074,7 +1074,7 @@ En el informe mencionado en el Artículo anterior, la autoridad señalada como p
 
 La falta de rendición del informe o de la documentación que lo apoya, así como el retraso injustificado en su presentación, además de la responsabilidad respectiva de la autoridad o servidor público involucrado, tendrá el efecto de que la Comisión presumirá como ciertos los hechos materia de la denuncia, salvo prueba en contrario.
 
-La Comisión Estatal de los Derechos Humanos deberá́ rendir un informe especial cuando persistan actitudes u omisiones que impliquen conductas evasivas o de entorpecimiento por parte de las autoridades y servidoras y servidores públicos que deban intervenir o colaborar en sus investigaciones, no obstante los requerimientos que esta les hubiere formulado.
+La Comisión Estatal de los Derechos Humanos deberá rendir un informe especial cuando persistan actitudes u omisiones que impliquen conductas evasivas o de entorpecimiento por parte de las autoridades y servidoras y servidores públicos que deban intervenir o colaborar en sus investigaciones, no obstante los requerimientos que esta les hubiere formulado.
 
 *Párrafo adicionado BOGE 29-02-2020*
 
@@ -1174,13 +1174,13 @@ La recomendación será pública y no tendrá carácter de imperativo para la au
 
 ###### Artículo 78.
 
-Al servidor o servidora pública o autoridad a quien se le haya dirigido la Recomendación, informará en los siguientes cinco días hábiles a partir de haber recibido la notificación, si la acepta o no; de ser aceptada entregará a la Comisión Estatal de los Derechos Humanos dentro de los diez días hábiles siguientes las pruebas correspondientes de que ha cumplido con dicha Recomendación. Este plazo podrá ampliarse de considerarse necesario solicitándolo la servidora o servidor público por escrito a la Comisión Estatal de los Derechos Humanos, quien determinará si la naturaleza del asunto requiere de dicha ampliación.
+Al servidor o servidora pública o autoridad a quien se le haya dirigido la Recomendación, informará en los siguientes cinco días hábiles a partir de haber recibido la notificación, si la acepta o no; de ser aceptada entregará a la Comisión Estatal de los Derechos Humanos dentro de los diez días hábiles siguientes las pruebas correspondientes de que ha cumplido con dicha Recomendación. Este plazo podrá ampliarse de considerarse necesario solicitándolo la servidora o servidor público por escrito a la Comisión Estatal de los Derechos Humanos, quien determinará si la naturaleza del asunto requiere de dicha ampliación.
 
 *Artículo reformado BOGE 29-02-2020, 23-05-2022*
 
 ###### Artículo 79.
 
-Cuando una autoridad o servidora o servidor público acepte una Recomendación, estará obligado a acatarla en todos sus términos, de lo contrario se considerará como incumplida.
+Cuando una autoridad o servidora o servidor público acepte una Recomendación, estará obligado a acatarla en todos sus términos, de lo contrario se considerará como incumplida.
 
 *Artículo reformado BOGE 29-02-2020*
 
@@ -1188,7 +1188,7 @@ Cuando una autoridad o servidora o servidor público acepte una Recomendación, 
 
 Cuando los quejosos o la autoridad a quien se ha dirigido una recomendación tengan dudas o consideren que algún concepto, razonamiento, hecho o cualquier aspecto de alguna resolución no es claro, les genera confusión o requiere de complementación, podrán solicitar dentro de un plazo de cinco días hábiles y de forma excepcional, que la Comisión Estatal de los Derechos Humanos precise el sentido y alcance de dicha recomendación.
 
-La Comisión Estatal de los Derechos Humanos contará con tres días hábiles para responder a dicha solicitud.
+La Comisión Estatal de los Derechos Humanos contará con tres días hábiles para responder a dicha solicitud.
 
 *Artículo reformado BOGE 29-02-2020*
 
@@ -1198,7 +1198,7 @@ Cuando de las recomendaciones emitidas por la Comisión Estatal de los Derechos 
 
 *Párrafo reformado BOGE 29-02-2020*
 
-La Comisión Estatal de los Derechos Humanos podrá́ denunciar ante el Ministerio Publico o la autoridad administrativa que corresponda la reiteración de las conductas cometidas por una misma autoridad o servidora o servidor público, que hayan sido materia de una recomendación previa que no hubiese sido aceptada o cumplida.
+La Comisión Estatal de los Derechos Humanos podrá denunciar ante el Ministerio Publico o la autoridad administrativa que corresponda la reiteración de las conductas cometidas por una misma autoridad o servidora o servidor público, que hayan sido materia de una recomendación previa que no hubiese sido aceptada o cumplida.
 
 *Párrafo adicionado BOGE 29-02-2020*
 
@@ -1230,7 +1230,7 @@ La Comisión Estatal de los Derechos Humanos deberá notificar inmediatamente y 
 
 *Párrafo reformado BOGE 29-02-2020*
 
-De presentarse una situación extraordinaria o especial que haga imposible la notificación durante el plazo concedido en el párrafo anterior, se deberá́ dejar constancia del hecho, levantando para tales efectos el acta circunstanciada correspondiente. En todo, caso la notificación se hará́ en cuanto sea materialmente posible.
+De presentarse una situación extraordinaria o especial que haga imposible la notificación durante el plazo concedido en el párrafo anterior, se deberá dejar constancia del hecho, levantando para tales efectos el acta circunstanciada correspondiente. En todo, caso la notificación se hará en cuanto sea materialmente posible.
 
 *Párrafo adicionado BOGE 29-02-2020*
 
@@ -1304,7 +1304,7 @@ Las autoridades o las personas servidoras públicas, serán responsables penal y
 
 Cuando persistan actitudes u omisiones que impliquen conductas evasivas o de entorpecimiento por parte de las servidoras y servidores públicos que deban intervenir o colaborar en las investigaciones de la Comisión Estatal de los Derechos Humanos, no obstante los requerimientos que esta les hubiere formulado, la Comisión Estatal podrá rendir un informe especial al respecto.
 
-La Comisión Estatal de los Derechos Humanos denunciará ante los órganos competentes los presuntos delitos o faltas que hubiesen cometido las autoridades o servidoras o servidores públicos de que se trate. Lo anterior también se aplicará en el caso de los particulares cuando así proceda.
+La Comisión Estatal de los Derechos Humanos denunciará ante los órganos competentes los presuntos delitos o faltas que hubiesen cometido las autoridades o servidoras o servidores públicos de que se trate. Lo anterior también se aplicará en el caso de los particulares cuando así proceda.
 
 *Artículo reformado BOGE 29-02-2020*
 
@@ -1312,7 +1312,7 @@ La Comisión Estatal de los Derechos Humanos denunciará ante los órganos comp
 
 La Comisión Estatal de los Derechos Humanos deberá poner en conocimiento de las autoridades superiores competentes, los actos u omisiones en que incurran autoridades y servidoras y servidores públicos, durante y con motivo de las investigaciones que realiza, para efectos de la aplicación de las sanciones administrativas que deban imponerse. La autoridad superior deberá informar a la Comisión Estatal sobre las medidas o sanciones disciplinarias impuestas.
 
-La Comisión Estatal de los Derechos Humanos solicitará al órgano interno de control correspondiente, en cualquier caso, el inicio del procedimiento de responsabilidades que deba instruirse en contra de la servidora o servidor público respectivo.
+La Comisión Estatal de los Derechos Humanos solicitará al órgano interno de control correspondiente, en cualquier caso, el inicio del procedimiento de responsabilidades que deba instruirse en contra de la servidora o servidor público respectivo.
 
 *Artículo reformado BOGE 29-02-2020*
 
@@ -1380,7 +1380,7 @@ Tercero.- Los procedimientos que se iniciaron con anterioridad a la entrada en v
 
 DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS VEINTISEIS DÍAS DEL MES DE SEPTIEMBRE DEL AÑO 2017. Presidenta.- Dip. Diana Victoria Von Borstel Luna.- Rúbrica. Secretaria.- Dip. Julia Honoria Davis Meza.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 2573
 

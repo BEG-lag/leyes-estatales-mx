@@ -704,7 +704,7 @@ Los productos que se generen por la enajenación de bienes muebles e inmuebles, 
 
 ###### Artículo 64.
 
-Efectuada la enajenación, las Oficialías Mayores procederán a la cancelación de registros e inventarios del bien mueble o inmueble de que se trate. (Ref. P. O. No. 22, 8-V-
+Efectuada la enajenación, las Oficialías Mayores procederán a la cancelación de registros e inventarios del bien mueble o inmueble de que se trate. (Ref. P. O. No. 22, 8-V- 15)
 
 ###### Artículo 65.
 
@@ -1002,7 +1002,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS TRECE DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL OCHO.
 
-A T E N T A M E N T E LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. MIGUEL MARTÍNEZ PEÑALOZA PRESIDENTE Rúbrica
 
@@ -1014,7 +1014,7 @@ Dado en el Palacio de la Corregidora, sede del Poder Ejecutivo del Estado de Que
 
 Lic. Francisco Garrido Patrón Gobernador Constitucional del Estado de Querétaro Rúbrica
 
-Lic. José Alfredo Botello Montes Secretario de Gobierno Rúbrica LEY DE ADQUISICIONES, ENAJENACIONES, ARRENDAMIENTOS Y CONTRATACIÓN DE SERVICIOS DEL ESTADO DE QUERÉTARO: PUBLICADA EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO “LA SOMBRA DE ARTEAGA”, EL 26 DE JUNIO DE 2009 (P. O. No.
+Lic. José Alfredo Botello Montes Secretario de Gobierno Rúbrica LEY DE ADQUISICIONES, ENAJENACIONES, ARRENDAMIENTOS Y CONTRATACIÓN DE SERVICIOS DEL ESTADO DE QUERÉTARO: PUBLICADA EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO “LA SOMBRA DE ARTEAGA”, EL 26 DE JUNIO DE 2009 (P. O. No. 45)
 
 REFORMA, ADICIONA Y DEROGA
 
@@ -1046,7 +1046,7 @@ adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Que
 
 • Ley que adiciona un artículo 22 Ter, a la Ley de Adquisiciones, Enajenaciones, Arrendamientos y Contratación de Servicios del Estado de Querétaro: publicada el 14 de mayo de 2019 (P. O. No. 41)
 
-• Ley que reforma los artículos cuarto y quinto de la Ley que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de Planeación del Estado de Querétaro, de la Ley que crea el Instituto de la Función Registral del Estado de Querétaro y de la Ley que expide la Ley que crea el Instituto de la Función Registral del Estado de Querétaro y reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley del Notariado del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de Hacienda de los Municipios del Estado de Querétaro, de la Ley de Archivos del Estado de Querétaro, del Código Civil del Estado de Querétaro, del Código Urbano del Estado de Querétaro y de la Ley que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley de Obra Pública del Estado de Querétaro, de la Ley de Adquisiciones, Enajenaciones, Arrendamientos y Contratación de Servicios del Estado de Querétaro, de la Ley de Deuda Pública del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de la Administración Pública Paraestatal del Estado de Querétaro y de la Ley para el Desarrollo de los Jóvenes del Estado de Querétaro, publicada en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”, de fecha 19 de diciembre de 2018: publicada el 30 de junio de 2019 (P. O. No.
+• Ley que reforma los artículos cuarto y quinto de la Ley que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de Planeación del Estado de Querétaro, de la Ley que crea el Instituto de la Función Registral del Estado de Querétaro y de la Ley que expide la Ley que crea el Instituto de la Función Registral del Estado de Querétaro y reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley del Notariado del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de Hacienda de los Municipios del Estado de Querétaro, de la Ley de Archivos del Estado de Querétaro, del Código Civil del Estado de Querétaro, del Código Urbano del Estado de Querétaro y de la Ley que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley de Obra Pública del Estado de Querétaro, de la Ley de Adquisiciones, Enajenaciones, Arrendamientos y Contratación de Servicios del Estado de Querétaro, de la Ley de Deuda Pública del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de la Administración Pública Paraestatal del Estado de Querétaro y de la Ley para el Desarrollo de los Jóvenes del Estado de Querétaro, publicada en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”, de fecha 19 de diciembre de 2018: publicada el 30 de junio de 2019 (P. O. No. 51)
 
 • Ley que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de Planeación del Estado de Querétaro, de la Ley para el Manejo de los Recursos Públicos del Estado de Querétaro, de la Ley de Adquisiciones, Enajenaciones, Arrendamientos y Contratación de Servicios del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley Orgánica Municipal del Estado de Querétaro, de la Ley de Cambio Climático para el Estado de Querétaro, y deroga diversas disposiciones de la Ley que expide la Ley que crea el Instituto de la Función Registral del Estado de Querétaro y reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley del Notariado del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de Hacienda de los Municipios del Estado de Querétaro, de la Ley de Archivos del Estado de Querétaro, del Código Civil del Estado de Querétaro, del Código Urbano del Estado de Querétaro y de la Ley que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley de Obra Pública del Estado de Querétaro, de la Ley de Adquisiciones, Enajenaciones, Arrendamientos y Contratación de Servicios del Estado de Querétaro, de la Ley de Deuda Pública del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de Administración Pública Paraestatal del Estado de Querétaro y de la Ley para el Desarrollo de los Jóvenes del Estado de Querétaro, publicada en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga” del 03 de octubre de 2018 y reformada mediante decretos publicados en el mismo órgano de difusión oficial en fechas 19 de diciembre de 2018 y 30 de junio de 2019: publicada el 22 de diciembre de 2019 (P. O. No. 91)
 
@@ -1968,7 +1968,7 @@ Febrero 2023 8 por ciento
 
 Marzo 2023 5 por ciento
 
-VII. Se faculta a las autoridades fiscales para emitir y autorizar programas estatales vinculados al Plan Estatal de Desarrollo Querétaro 2021-2027, de beneficios fiscales de reducciones de hasta el noventa y cinco por ciento de las contribuciones conforme a lo establecido en la Ley de Hacienda del Estado de Querétaro en el ejercicio fiscal
+VII. Se faculta a las autoridades fiscales para emitir y autorizar programas estatales vinculados al Plan Estatal de Desarrollo Querétaro 2021-2027, de beneficios fiscales de reducciones de hasta el noventa y cinco por ciento de las contribuciones conforme a lo establecido en la Ley de Hacienda del Estado de Querétaro en el ejercicio fiscal 2023;
 
 VIII. Se autoriza a las autoridades fiscales a realizar la cancelación de los créditos fiscales por incosteabilidad en el cobro durante el ejercicio fiscal 2023.
 

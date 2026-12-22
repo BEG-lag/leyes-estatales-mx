@@ -436,7 +436,7 @@ Este requisito no aplicará tratándose de los Municipios.
 
 ###### Artículo 28.
 
-Los prestadores de servicios estarán obligados a capacitar a su personal operativo. Dicha capacitación podrá́ llevarse a cabo en la Universidad de Ciencias de la Seguridad. El Reglamento establecerá́ los tiempos, formas y plazos para ello, otorgándose dicha capacitación como mínimo de forma trimestral.
+Los prestadores de servicios estarán obligados a capacitar a su personal operativo. Dicha capacitación podrá llevarse a cabo en la Universidad de Ciencias de la Seguridad. El Reglamento establecerá los tiempos, formas y plazos para ello, otorgándose dicha capacitación como mínimo de forma trimestral.
 
 Tratándose de los Municipios, su personal deberá formarse en sus Academias de Policía, con una capacitación diferenciada, de acuerdo a su función.
 

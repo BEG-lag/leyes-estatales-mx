@@ -92,8 +92,6 @@ IX.- Derogado.
 
 X.-Los demás que establezcan otras disposiciones aplicables o las autoridades estatales y municipales, en los ámbitos de sus respectivas competencias, los cuales, en todo caso, deberán sujetarse a los principios rectores previstos en el artículo 3 de esta ley.
 
-.
-
 ###### ARTÍCULO 5.
 
 La interpretación de las disposiciones de esta Ley se hará tomando en cuenta el objeto y los principios rectores de la participación ciudadana, y a falta de disposición expresa en esta Ley, se estará a lo dispuesto por la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado Libre y Soberano de Sonora, al Código y a los acuerdos que dicte el Consejo en el ámbito de su competencia y conforme a las bases y principios establecidos en la presente Ley.
@@ -1144,15 +1142,15 @@ ARTÍCULO PRIMERO.- La presente Ley entrará en vigor a partir del día siguient
 
 ARTÍCULO SEGUNDO.- Las disposiciones reglamentarias necesarias para la efectiva aplicación de esta Ley, deberán emitirse por las autoridades correspondientes dentro de un plazo no mayor a 180 días, contado a partir del día en que entre en vigor el presente ordenamiento jurídico.
 
-TRANSITORIO DEL DECRETO 151
+**TRANSITORIO DEL DECRETO 151**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día 01 de enero de 2015, previa su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-T R A N S I T O R I O DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-T R A N S I T O R I O DEL DECRETO 230
+**TRANSITORIO DEL DECRETO 230**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -1166,7 +1164,7 @@ DECRETO 148; B. O. No. 10, sección III, de fecha 03 de agosto de 2017, que refo
 
 DECRETO 230; B. O. No. 4, sección I, de fecha 12 de julio de 2018, que derogan la fracción IX del artículo 4, el Capítulo X y los artículos 116 Bis, 116 Bis 1, 116 Bis 2, 116 Bis 3 y 116 Bis 4
 
-I N D I C E
+INDICE
 
 LEY DE PARTICIPACIÓN CIUDADANA DEL ESTADO DE SONORA…………….11
 
@@ -1296,4 +1294,4 @@ CAPÍTULO ÚNICO………………………………………………………�
 
 DEL RECURSO DE APELACIÓN………………………………………………………..37
 
-T R A N S I T O R I O S……………………………………………………………………38
+TRANSITORIO S……………………………………………………………………38

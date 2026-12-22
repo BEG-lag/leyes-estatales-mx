@@ -370,7 +370,7 @@ Publicada en el Periódico Oficial del Estado No. 41 del 22 de mayo de 2021
 
 ARTÍCULO ÚNICO.- Se REFORMAN los artículos 20, fracción I; y 24, primer párrafo; y se ADICIONA al artículo 19, un párrafo segundo; todos de la Ley de Protección y Apoyo a Migrantes para el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -392,7 +392,7 @@ Publicado en el Periódico Oficial del Estado No. 50 del 24 de junio de 2023
 
 ARTÍCULO ÚNICO.- Se REFORMAN el Artículo Único, respecto a la denominación de la Ley de Protección y Apoyo a Migrantes para el Estado de Chihuahua, para quedar como “Ley de Protección y Apoyo a Migrantes y sus Familias para el Estado de Chihuahua”; los artículos 1; 2, fracciones I y III; 3, párrafo primero; 4; 6, fracciones I y III; 8; 9, fracciones III, IV, V, VI, VIII, IX y XII; 10; 12, párrafo primero, fracciones I, II y IV; 13, párrafos primero y segundo; 14, párrafo primero; 18, fracciones III y IV; y 20, fracciones I, II, III y V; y se ADICIONAN a los artículos 14, el párrafo segundo; 18, las fracciones V, VI y VII; 20, las fracciones VI y VII; el Capítulo Cuarto, para denominarse “De la Información Migratoria”, que contiene los artículos 26 y 27; y el Capítulo Quinto, para denominarse “De las Sanciones”, que contiene el artículo 28; todos de la Ley de Protección y Apoyo a Migrantes para el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

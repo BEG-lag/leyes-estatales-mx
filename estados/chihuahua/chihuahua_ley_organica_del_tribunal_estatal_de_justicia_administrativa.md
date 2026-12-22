@@ -836,7 +836,7 @@ Publicado en el Periódico Oficial del Estado No. 21 del 13 de marzo de 2019
 
 ARTÍCULO SEGUNDO.- Se reforma el Artículo Tercero Transitorio del Decreto No. LXV/EXLEY/0796/2018 XII P.E., mediante el cual se expide la Ley Orgánica del Tribunal Estatal de Justicia Administrativa.
 
-A R T Í C U L O S T R A N S I T O R I O S
+**ARTÍCULOS TRANSITORIOS**
 
 PRIMERO.- El presente Decreto entrará en vigor el día en que se emita la declaratoria de instalación del Tribunal Estatal de Justicia Administrativa.
 

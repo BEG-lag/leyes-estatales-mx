@@ -1554,7 +1554,7 @@ Cuando en los desarrollos inmobiliarios sea necesario generar una vialidad en pr
 
 ###### Artículo 148.
 
-El desarrollador será responsable del mantenimiento y conservación del desarrollo inmobiliario, así como de la prestación de servicios, en tanto se realiza la entrega y recepción de las obras de urbanización del mismo a la autoridad municipal correspondiente. (Ref. P. O. No. 38, 11-V-
+El desarrollador será responsable del mantenimiento y conservación del desarrollo inmobiliario, así como de la prestación de servicios, en tanto se realiza la entrega y recepción de las obras de urbanización del mismo a la autoridad municipal correspondiente. (Ref. P. O. No. 38, 11-V- 18)
 
 Por lo que corresponde al servicio de energía eléctrica, servicio hidrosanitario y de agua potable de cada vivienda o, en su caso, de cada unidad privativa, serán cubiertos por quien realice el consumo particular. (Ref. P. O. No. 38, 11-V-18) Cuando se trate de condominios se estará a lo establecido en el Capítulo Séptimo del Título Tercero del presente Código. (Ref. P. O. No. 38, 11-V-18)
 
@@ -1676,7 +1676,7 @@ El arroyo y dimensiones de la vialidad serán determinados según la carga vehic
 
 ###### Artículo 156.
 
-En todos los desarrollos inmobiliarios el desarrollador deberá transmitir gratuitamente al Municipio, el diez por ciento de la superficie total del predio para equipamiento urbano, mismo que deberá entregarse habilitado para su uso, según el destino que se asigne. (Ref. P. O. No. 26, 22-V-
+En todos los desarrollos inmobiliarios el desarrollador deberá transmitir gratuitamente al Municipio, el diez por ciento de la superficie total del predio para equipamiento urbano, mismo que deberá entregarse habilitado para su uso, según el destino que se asigne. (Ref. P. O. No. 26, 22-V- 15)
 
 La distribución de la superficie que conforma la transmisión para equipamiento urbano, deberá atender a la clasificación del desarrollo inmobiliario que corresponda, conforme a lo previsto en este Código. (Ref. P. O. No. 26, 22-V-15)
 
@@ -1892,7 +1892,7 @@ II. Plano del estado actual y propuesta de fusión o subdivisión de los predios
 
 No se autorizará la fusión de un predio a un desarrollo inmobiliario ya autorizado e inscrito en el Registro Público de la Propiedad y del Comercio, cuando se trate de un predio que no forma parte del predio de origen del desarrollo inmobiliario. (Ref. P. O. No. 26, 22-V-15) No se autorizará la fusión de lotes, unidades privativas o
 
-que pertenezcan a desarrollos inmobiliarios diferentes ya autorizados. (Adición P. O. No. 26, 22-V-
+que pertenezcan a desarrollos inmobiliarios diferentes ya autorizados. (Adición P. O. No. 26, 22-V- 15)
 
 Para el caso de ampliación de etapa de un desarrollo inmobiliario, en la modalidad de fraccionamiento en superficie colindante al desarrollo, se estará a lo dispuesto en el artículo 150 de este ordenamiento. (Adición P. O. No. 26, 22-V-15)
 
@@ -2668,7 +2668,7 @@ V. Los demás que establezca este Código. (Ref. P. O. No. 21, 16-III-18)
 
 Son obligaciones de los condóminos y poseedores: (Ref. P. O. No. 21, 16-III-18)
 
-I. Cumplir con los acuerdos que apruebe la Asamblea General; (Ref. P. O. No. 21, 16-III-
+I. Cumplir con los acuerdos que apruebe la Asamblea General; (Ref. P. O. No. 21, 16-III- 18)
 
 II. Respetar los derechos de los demás condóminos o poseedores; y (Ref. P. O. No. 21, 16-III-18)
 
@@ -4660,7 +4660,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS DIECISÉIS DÍAS DEL MES DE MAYO DEL AÑO DOS MIL DOCE.
 
-A T E N T A M E N T E QUINCUAGÉSIMA SEXTA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE QUINCUAGÉSIMA SEXTA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. HIRAM RUBIO GARCÍA PRESIDENTE Rúbrica
 

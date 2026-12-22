@@ -4528,7 +4528,7 @@ La Secretaria de Desarrollo Sustentable
 
 Martha Cecilia Robles Montijo
 
-ARTÍCULOS TRANSITORIOS DE LAS REFORMAS
+**ARTÍCULOS TRANSITORIOS DE LAS REFORMAS**
 
 (Decreto No. 443 de fecha 16 de enero de 2020 y publicado en el P.O. No. 099 de fecha 17 de agosto de 2020).
 

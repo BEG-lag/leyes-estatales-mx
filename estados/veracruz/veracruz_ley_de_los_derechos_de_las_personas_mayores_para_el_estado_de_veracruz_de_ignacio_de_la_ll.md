@@ -774,7 +774,7 @@ Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la
 
 Residencia del Poder Ejecutivo Estatal. A los catorce días del mes de mayo del año dos mil veinte.
 
-A t e n t a m e n t e
+Atentamente
 
 Cuitláhuac García Jiménez Gobernador del Estado
 

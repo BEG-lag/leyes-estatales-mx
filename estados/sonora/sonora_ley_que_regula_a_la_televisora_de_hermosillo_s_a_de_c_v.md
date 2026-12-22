@@ -495,7 +495,7 @@ A P E N D I C E
 
 LEY 187, B. O. No. 50, sección IV, de fecha 22 de diciembre de 2014.
 
-I N D I C E
+INDICE
 
 LEY QUE REGULA A LA TELEVISORA DE HERMOSILLO, S.A. DE C.V.
 

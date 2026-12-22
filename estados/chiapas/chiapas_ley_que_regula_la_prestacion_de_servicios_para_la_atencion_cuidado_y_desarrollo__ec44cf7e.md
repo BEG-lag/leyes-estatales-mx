@@ -68,7 +68,7 @@ X. Prestadores de servicios: Aquellas personas físicas o morales, instituciones
 
 XI. Programa Integral de Supervisión, Acompañamiento, Monitoreo y Evaluación del funcionamiento: Conjunto de acciones para lograr una vigilancia efectiva del cumplimiento de la presente Ley y garantizar el mejoramiento progresivo y fortalecimiento de los servicios de los Centros de Atención;
 
-XII. Programa Interno de Protección Civil: Es el instrumento de planeación y operación, circunscrito al ámbito de una dependencia, entidad, institución u organismos del sector público, privado o social; que se compone por el plan operativo para la Unidad Interna de Protección Civil, el Plan para la continuidad de operaciones y el plan de contingencias, y tiene como propósito mitigar los riesgos previamente identificados y definir acciones preventivas y de respuestas para estar en condiciones de atender la eventualidad de alguna emergencia o desastre;
+XII. Programa Interno de Protección Civil: Es el instrumento de planeación y operación, circunscrito al ámbito de una dependencia, entidad, institución u organismos del sector público, privado o social; que se compone por el plan operativo para la Unidad Interna de Protección Civil, el Plan para la continuidad de operaciones y el plan de contingencias, y tiene como propósito mitigar los riesgos previamente identificados y definir acciones preventivas y de respuestas para estar en condiciones de atender la eventualidad de alguna emergencia o desastre;
 
 XIII. Programa Interno de Vigilancia Sanitaria: Consiste en establecer una autoevaluación periódica y permanente del Centro de Atención, a través de la autoridad de salud competente, con el objetivo de verificar si se cumple con los ordenamientos en materia de salubridad;
 
@@ -208,9 +208,9 @@ III. Participación de niñas y niños en todos los asuntos que les atañen;
 
 IV. Equidad de género;
 
-V. Desarrollo integral de niñas y niños, en todos los aspectos de su vida, ya sean físicos, emocionales, psicosociales, cognitivos, sociales, educativos o culturales;
+V. Desarrollo integral de niñas y niños, en todos los aspectos de su vida, ya sean físicos, emocionales, psicosociales, cognitivos, sociales, educativos o culturales;
 
-VI. Proscripción de injerencias o afectaciones arbitrarias o ilegales en la vida privada de los niños, en su honra y en su reputación;
+VI. Proscripción de injerencias o afectaciones arbitrarias o ilegales en la vida privada de los niños, en su honra y en su reputación;
 
 VII. La protección de la organización y el desarrollo de la familia; y
 
@@ -222,21 +222,21 @@ VIII. Los demás que se desprendan de la Constitución Política de los Estados 
 
 El Ejecutivo Estatal tendrá las siguientes atribuciones en materia de prestación de Servicios de los Centros de Atención:
 
-I. Diseñar, conducir, ejecutar y evaluar la política pública estatal, en congruencia con la política nacional en la materia;
+I. Diseñar, conducir, ejecutar y evaluar la política pública estatal, en congruencia con la política nacional en la materia;
 
 II. Aprobar y ejecutar el Programa Estatal, de conformidad con la Ley General, la presente Ley y en concordancia con las directrices del Plan Nacional de Desarrollo, del Programa Nacional y de los fines del Consejo Nacional de Prestación para la Atención, Cuidado y Desarrollo Integral Infantil;
 
-III. Verificar, en su ámbito de competencia, que la prestación de los servicios cumpla con los estándares de calidad y seguridad que exige el principio de interés superior de la niñez y las disposiciones aplicables;
+III. Verificar, en su ámbito de competencia, que la prestación de los servicios cumpla con los estándares de calidad y seguridad que exige el principio de interés superior de la niñez y las disposiciones aplicables;
 
-IV. Suscribir convenios de coordinación con los demás órdenes de gobierno y convenios de concertación e inducción con los sectores privado y social, con el fin de cumplir con el objeto de la presente Ley;
+IV. Suscribir convenios de coordinación con los demás órdenes de gobierno y convenios de concertación e inducción con los sectores privado y social, con el fin de cumplir con el objeto de la presente Ley;
 
 V. Promover, realizar, incentivar y difundir estudios e investigaciones en la materia;
 
-VI. Vigilar, en el ámbito de su competencia, que los prestadores de servicios en cualquiera de sus modalidades y tipos, cumplan con las disposiciones de esta Ley y demás ordenamientos legales aplicables;
+VI. Vigilar, en el ámbito de su competencia, que los prestadores de servicios en cualquiera de sus modalidades y tipos, cumplan con las disposiciones de esta Ley y demás ordenamientos legales aplicables;
 
 VII. Decretar, en el ámbito de su competencia, las medidas precautorias o correctivas necesarias a los Centros de Atención;
 
-VIII. Imponer, en el ámbito de su competencia, las sanciones que correspondan por el incumplimiento a las disposiciones de esta Ley y de los demás ordenamientos aplicables;
+VIII. Imponer, en el ámbito de su competencia, las sanciones que correspondan por el incumplimiento a las disposiciones de esta Ley y de los demás ordenamientos aplicables;
 
 IX. Hacer del conocimiento de la autoridad competente toda aquella información que pueda constituir un hecho ilícito;
 
@@ -402,7 +402,7 @@ V.- Facilitar la supervisión e inspección de los Centros de Atención.
 
 ###### Artículo 26.
 
-El Registro Estatal deberá orientarse por los principios de máxima publicidad, transparencia y legalidad, cumpliendo con las disposiciones en materia de rendición de cuentas, sin perjuicio de las disposiciones aplicables en materia de acceso a la información pública gubernamental y protección de datos personales en posesión de particulares y de autoridades.
+El Registro Estatal deberá orientarse por los principios de máxima publicidad, transparencia y legalidad, cumpliendo con las disposiciones en materia de rendición de cuentas, sin perjuicio de las disposiciones aplicables en materia de acceso a la información pública gubernamental y protección de datos personales en posesión de particulares y de autoridades.
 
 ###### Artículo 27.
 
@@ -462,7 +462,7 @@ III. Tipo 3: Con capacidad instalada para dar servicio de 51 hasta 100 sujetos d
 
 IV. Tipo 4: Con capacidad instalada para dar servicio a más de 100 sujetos de atención; administrado por personal profesional y capacitado de acuerdo al tipo de servicio, tipo de inmueble: casa habitación, local comercial o inmueble con instalaciones específicamente diseñadas, construidas o habilitadas de acuerdo al tipo de servicio.
 
-La tipología anterior se ajustará a las normas de cada institución y al Reglamento de esta Ley.
+La tipología anterior se ajustará a las normas de cada institución y al Reglamento de esta Ley.
 
 #### CAPÍTULO II · DE LOS CENTROS DE ATENCIÓN PARA NIÑAS Y NIÑOS CON DISCAPACIDAD
 

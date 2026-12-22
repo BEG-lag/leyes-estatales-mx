@@ -1101,7 +1101,7 @@ ARTURO ZAMORA JIMÉNEZ
 
 (RÚBRICA)
 
-TRANSITORIOS DEL DECRETO 28805/LXIII/22
+**TRANSITORIOS DEL DECRETO 28805/LXIII/22**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

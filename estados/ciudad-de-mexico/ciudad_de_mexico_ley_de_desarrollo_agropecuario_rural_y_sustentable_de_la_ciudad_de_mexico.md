@@ -14,6 +14,8 @@ audit_date: '2026-12-19'
 
 # Ley de Desarrollo Agropecuario, Rural y Sustentable de la Ciudad de México
 
+#### CAPÍTULO I · DE LAS DISPOSICIONES GENERALES
+
 ###### Artículo 1º.
 
 La presente Ley es de orden público e interés general y tiene por objeto propiciar la integralidad y sustentabilidad del desarrollo agropecuario y rural de la Ciudad de México.
@@ -54,7 +56,7 @@ IX. Pueblo originario: Los descendientes de las poblaciones asentadas en el terr
 
 En el ámbito de competencia de la Ciudad de México, están sujetos a esta Ley los núcleos de población ejidal y comunal, así como sus integrantes; las pequeñas y los pequeños propietarios; las organizaciones o asociaciones de carácter nacional, regional, local o comunitario de productoras y productores, comerciantes, agroindustriales y, prestadoras y prestadores de servicios que inciden o se relacionan con el medio rural, incluso aquellas de carácter tradicional que se deriven de los sistemas normativos internos de los pueblos originarios y comunidades indígenas o que se constituyan o estén constituidas de conformidad con las leyes vigentes y, en general, las y los campesinos y toda persona física o moral que de manera individual o colectiva, realicen actividades relacionadas con el medio rural de la Ciudad de México.
 
-C A P Í T U L O I I D E L O S D E R E C H O S A L I M E N T A R I O S Y C A M P E S I N O S
+#### CAPÍTULO II · DE LOS DERECHOS ALIMENTARIOS Y CAMPESINOS
 
 ###### Artículo 4°.
 
@@ -228,7 +230,7 @@ d) A no ser criminalizados por sus demandas y por sus luchas; y
 
 e) Resistir contra la opresión y a recurrir a la acción pacífica directa para proteger sus derechos.
 
-C A P Í T U L O I I I D E L A C O M P E T E N C I A
+#### CAPÍTULO III · DE LA COMPETENCIA
 
 ###### Artículo 5º.
 
@@ -298,7 +300,7 @@ XXVII. Las demás que esta Ley y otros ordenamientos jurídicos le establezcan.
 
 El Reglamento establecerá las especificidades para el cumplimiento de estas atribuciones, en aquellas materias que no estén suficientemente reguladas en esta ley.
 
-C A P Í T U L O I V D E L A C O O R D I N A C I Ó N Y C O N S U L T A
+#### CAPÍTULO IV · DE LA COORDINACIÓN Y CONSULTA
 
 ###### Artículo 7.
 
@@ -348,7 +350,7 @@ El Consejo Rural conocerá y opinará sobre los asuntos que en materia concurren
 
 Para la evaluación y asignación de recursos la Secretaría contará con los comités que considere necesarios en los términos que el reglamento y demás disposiciones jurídicas señalen.
 
-C A P Í T U L O V D E L A P O L Í T I C A A G R O P E C U A R I A Y R U R A L
+#### CAPÍTULO V · DE LA POLÍTICA AGROPECUARIA Y RURAL
 
 ###### Artículo 15.
 
@@ -402,11 +404,9 @@ XXI. El impulso a los proyectos que sean altamente generadores de empleo, en esp
 
 *Fracción adicionada y publicada en la GOCDMX el 15 de junio de 2023*
 
-C A P Í T U L O V I
+#### CAPÍTULO VI · DE LOS INSTRUMENTOS DE LA POLÍTICA AGROPECUARIA Y RURAL
 
-D E L O S I N S T R U M E N T O S D E L A P O L Í T I C A A G R O P E C U A R I A Y R U R A L
-
-S e c c i ó n I D e l a P l a n i f i c a c i ó n
+##### Sección I · De la Planificación
 
 ###### Artículo 16.
 
@@ -446,7 +446,7 @@ La Secretaría podrá formular programas emergentes cuando ocurran contingencias
 
 \- La Secretaría, con la participación que corresponda del Consejo Rural, deberá elaborar y publicar un informe bianual sobre la situación que guarda el desarrollo agropecuario y rural de la Ciudad de México, que integre tanto la información interdependencial sobre la materia de la administración central como el de las alcaldías, para lo cual las dependencias, entidades y los órganos político administrativos deberán entregar a la Secretaría la información que le solicite.
 
-S e c c i ó n I I D e l S u e l o R u r a l
+##### Sección II · Del Suelo Rural
 
 ###### Artículo 23.
 
@@ -460,7 +460,7 @@ Las Secretarías de Desarrollo Urbano y Vivienda y del Medio Ambiente podrán so
 
 Las y los alcaldes de la Ciudad de México podrán consultar a la Secretaría cuando se trate del suelo rural, en la elaboración de sus proyectos de Programa General de Ordenamiento Territorial de cada demarcación.
 
-S e c c i ó n I I I D e L a E d u c a c i ó n , I n v e s t i g a c i ó n Y C a p a c i t a c i ó n
+##### Sección III · De La Educación, Investigación Y Capacitación
 
 ###### Artículo 26.
 
@@ -478,7 +478,7 @@ La Secretaría promoverá el desarrollo de la capacitación y adiestramiento en 
 
 La Secretaría, en coordinación con las autoridades competentes, fomentará investigaciones científicas y promoverán programas para el desarrollo de técnicas y procedimientos en las materias de esta Ley. Para ello, se podrán celebrar convenios con instituciones de educación superior, centros de investigación, instituciones del sector social y privado, investigadoras e investigadores, así como con las y los especialistas en la materia.
 
-S e c c i ó n I V D e L o s A p o y o s E c o n ó m i c o s
+##### Sección IV · De Los Apoyos Económicos
 
 ###### Artículo 29.
 
@@ -496,7 +496,7 @@ Tendrán preferencia los pequeños productores, los proyectos productivos rentab
 
 *Párrafo adicionado y publicado en la GOCDMX el 15 de junio de 2023*
 
-S e c c i ó n V D e l a I n f o r m a c i ó n E s t a d í s t i c a y G e o g r á f i c a
+##### Sección V · De la Información Estadística y Geográfica
 
 ###### Artículo 32.
 
@@ -520,7 +520,7 @@ V. Los demás que considere necesarios para cumplir con sus propósitos.
 
 La información que se integre se considera de interés público y general, por lo que es responsabilidad y obligación de la Ciudad de México el difundirla a través de la Secretaría. Para ello integrará un paquete básico de información a las productoras y los productores y demás personas del sector rural, que les permita fortalecer su autonomía en la toma de decisiones. Copia de toda la información estará siempre a disposición de los Organismos de Acceso a la Información Pública.
 
-C A P Í T U L O V I I D E L A C O N S E R V A C I Ó N R U R A L
+#### CAPÍTULO VII · DE LA CONSERVACIÓN RURAL
 
 ###### Artículo 35.
 
@@ -544,9 +544,7 @@ Los procedimientos de declaratorias de estos espacios se definirán en el Reglam
 
 En la recuperación de espacios rurales ocupados por asentamientos irregulares en tanto sea posible, se adoptarán estrategias para el desarrollo agropecuario y rural. Estos espacios serán zonas de producción de alimentos para los conglomerados humanos aledaños a los mismos mediante las disposiciones que establezca el Reglamento de esta Ley.
 
-C A P Í T U L O V I I I
-
-D E L O S R E C U R S O S G E N É T I C O S P A R A L A A G R I C U L T U R A Y L A A L I M E N T A C I Ó N
+#### CAPÍTULO VIII · DE LOS RECURSOS GENÉTICOS PARA LA AGRICULTURA Y LA ALIMENTACIÓN
 
 ###### Artículo 38.
 
@@ -592,7 +590,7 @@ La Secretaría enviará a la autoridad federal correspondiente las declaratorias
 
 C A P Í T U L O I X
 
-D E L A H E R B O L A R I A Y L A A G R I C U L T U R A S U S T E N T A B L E A P E Q U E Ñ A E S C A L A
+DE LA HERBOLARIA Y LA AGRICULTURA SUSTENTABLE A PEQUEÑA ESCALA
 
 ###### Artículo 41.
 
@@ -612,7 +610,7 @@ IV. Protección al suelo y al manto freático.
 
 Los proyectos que la Secretaría apoye en este sentido serán de carácter prioritario en el ejercicio de la población en su derecho a la alimentación.
 
-C A P Í T U L O X D E L A R E C O N V E R S I Ó N P R O D U C T I V A
+C A P Í T U L O X DE LA RECONVERSIÓN PRODUCTIVA
 
 ###### Artículo 43.
 
@@ -632,7 +630,7 @@ Además, se incentivará la reconversión productiva en esquemas de agricultura 
 
 C A P Í T U L O X I
 
-D E L A V I N C U L A C I Ó N C O M E R C I A L Y F E R I A S A G R O P E C U A R I A S
+DE LA VINCULACIÓN COMERCIAL Y FERIAS AGROPECUARIAS
 
 ###### Artículo 46.
 
@@ -706,7 +704,7 @@ Asimismo, brindará a las productoras y los productores rurales asistencia de as
 
 La Secretaría promoverá la participación de productoras y productores rurales en ferias y exposiciones para la comercialización de sus productos mediante ayudas sociales.
 
-C A P Í T U L O X I I D E L A O R G A N I Z A C I Ó N P R O D U C T I V A
+#### CAPÍTULO XII · DE LA ORGANIZACIÓN PRODUCTIVA
 
 ###### Artículo 55.
 
@@ -742,7 +740,7 @@ Las personas integrantes de las estructuras agrarias en condiciones de pobreza, 
 
 La Secretaría integrará un registro de organizaciones y beneficiarias y beneficiarios apoyados con recursos públicos y de los que a la fecha se encuentren en cartera vencida no justificada, a fin de evitar posteriores endeudamientos, mismo que se dará a conocer a las dependencias, entidades que realicen actividades del sector y al Consejo Rural.
 
-C A P Í T U L O X I I I D E L B I E N E S T A R S O C I A L
+#### CAPÍTULO XIII · DEL BIENESTAR SOCIAL
 
 ###### Artículo 60.
 
@@ -814,7 +812,7 @@ Se ejecutarán de manera específica las políticas sociales enfocadas a la prop
 
 La Secretaría impulsará programas para fomentar la cultura alimentaria encaminados a salvaguardar la soberanía alimentaria y apoyar los esfuerzos para una alimentación sana para la población en general.
 
-C A P Í T U L O X I V D E L A A D M I N I S T R A C I Ó N D E R I E S G O S Y D A Ñ O S
+#### CAPÍTULO XIV · DE LA ADMINISTRACIÓN DE RIESGOS Y DAÑOS
 
 ###### Artículo 67.
 
@@ -844,7 +842,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los dieciocho días d
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los siete días del mes de diciembre del año dos mil once.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ÁNGEL ÁVILA PÉREZ.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARTHA TERESA DELGADO PERALTA.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JESÚS VALDÉS PEÑA.- FIRMA.- LA SECRETARIA DE DESARROLLO ECONÓMICO, LAURA VELÁZQUEZ ALZÚA.- FIRMA.- LA SECRETARIA DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, MARÍA ROSA MÁRQUEZ CABRERA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES A LA LEY DE DESARROLLO AGROPECUARIO, RURAL Y SUSTENTABLE DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 09 DE ABRIL DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES A LA LEY DE DESARROLLO AGROPECUARIO, RURAL Y SUSTENTABLE DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 09 DE ABRIL DE 2014.**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -856,7 +854,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veintiocho días 
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los site días del mes de abril del año dos mil catorce.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- EL SECRETARIO DE GOBIERNO, HÉCTOR SERRANO CORTÉS.- FIRMA.- EL SECRETARIO DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, HEGEL CORTÉS MIRANDA.- FIRMA.- EL SECRETARIO DE FINANZAS, EDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE DESARROLLO AGROPECUARIO, RURAL Y SUSTENTABLE DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 09 DE JUNIO DE 2017.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE DESARROLLO AGROPECUARIO, RURAL Y SUSTENTABLE DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 09 DE JUNIO DE 2017.**
 
 PRIMERO.- El presente Decreto entrara en vigor el día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -868,7 +866,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los siete días del mes de junio del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, FELIPE DE JESÚS GUTIÉRREZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.- FIRMA.- LA SECRETARIA DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, ROSA ÍCELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE DESARROLLO AGROPECUARIO, RURAL Y SUSTENTABLE DEL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 26 DE FEBRERO DE 2018.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE DESARROLLO AGROPECUARIO, RURAL Y SUSTENTABLE DEL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 26 DE FEBRERO DE 2018.**
 
 PRIMERO.- El presente Decreto entrará en vigor el 17 de septiembre de 2018, en términos del Artículo Primero Transitorio del Decreto por el que se expide la Constitución Política de la Ciudad de México, publicado en el Diario Oficial de la Federación y en la Gaceta Oficial de la Ciudad de México el 05 de febrero de 2017.
 
@@ -878,7 +876,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los catorce días del
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los veintiún días del mes de febrero del año dos mil dieciocho.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- LA SECRETARIA DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, EVANGELINA HERNÁNDEZ DUARTE.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN LAS FRACCIONES X Y XI AL ARTÍCULO 47 DE LA LEY DE DESARROLLO AGROPECUARIO, RURAL Y SUSTENTABLE DE LA CIUDAD DE MÉXICO, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 09 DE DICIEMBRE DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN LAS FRACCIONES X Y XI AL ARTÍCULO 47 DE LA LEY DE DESARROLLO AGROPECUARIO, RURAL Y SUSTENTABLE DE LA CIUDAD DE MÉXICO, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 09 DE DICIEMBRE DE 2019.**
 
 PRIMERO. Publíquese el presente Decreto en la Gaceta Oficial de la Ciudad de México, y para su mayor difusión publíquese en el Diario Oficial de la Federación.
 
@@ -888,7 +886,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veinticuatro dí
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3, fracciones XVII y XVIII, 7 párrafo primero, 10 fracción 11, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los cuatro días del mes de octubre del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 4 FRACCIÓN I DE LA LEY DE DESARROLLO AGROPECUARIO, RURAL Y SUSTENTABLE DE LA CIUDAD DE MÉXICO, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 11 DE FEBRERO DE 2020.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 4 FRACCIÓN I DE LA LEY DE DESARROLLO AGROPECUARIO, RURAL Y SUSTENTABLE DE LA CIUDAD DE MÉXICO, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 11 DE FEBRERO DE 2020.**
 
 PRIMERO. Publíquese el presente Decreto en la Gaceta Oficial de la Ciudad de México, y para su mayor difusión publíquese en el Diario Oficial de la Federación.
 
@@ -898,7 +896,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los diecinueve días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintidós días del mes noviembre del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES A LA LEY DE DESARROLLO AGROPECUARIO, RURAL Y SUSTENTABLE DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 02 DE MARZO DE 2020.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES A LA LEY DE DESARROLLO AGROPECUARIO, RURAL Y SUSTENTABLE DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 02 DE MARZO DE 2020.**
 
 PRIMERO. Publíquese el presente Decreto en la Gaceta Oficial de la Ciudad de México, y para su mayor difusión publíquese en el Diario Oficial de la Federación.
 
@@ -906,7 +904,7 @@ SEGUNDO. El presente decreto entrará en vigor al día siguiente de su publicaci
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los trece días del mes de diciembre del año dos mil diecinueve .- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE DESARROLLO AGROPECUARIO, RURAL Y SUSTENTABLE DE LA CIUDAD DE MÉXICO, EN MATERIA DE VISIBILIZACIÓN Y EMPODERAMIENTO DE LAS MUJERES RURALES, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 16 DE ABRIL DE 2021.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE DESARROLLO AGROPECUARIO, RURAL Y SUSTENTABLE DE LA CIUDAD DE MÉXICO, EN MATERIA DE VISIBILIZACIÓN Y EMPODERAMIENTO DE LAS MUJERES RURALES, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 16 DE ABRIL DE 2021.**
 
 PRIMERO. Remítase el presente Decreto a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -916,7 +914,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los cuatro días del
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los quince días del mes de abril del año dos mil veintiuno.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUIZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID AURORA GÓMEZ SARACÍBAR.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LAURA ITA ANDEHUI RUIZ MONDRAGÓN.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE ADICIONAN LAS FRACCIONES III BIS Y V BIS AL ARTÍCULO 2, LA FRACCIÓN XXI AL ARTÍCULO 15, ASÍ COMO UN PÁRRAFO SEGUNDO AL ARTÍCULO 31; SE REFORMAN DIVERSAS FRACCIONES DEL ARTÍCULO 2 DE LA LEY DE DESARROLLO AGROPECUARIO, RURAL Y SUSTENTABLE DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 15 DE JUNIO DE 2023.
+**TRANSITORIO DEL DECRETO POR EL QUE SE ADICIONAN LAS FRACCIONES III BIS Y V BIS AL ARTÍCULO 2, LA FRACCIÓN XXI AL ARTÍCULO 15, ASÍ COMO UN PÁRRAFO SEGUNDO AL ARTÍCULO 31; SE REFORMAN DIVERSAS FRACCIONES DEL ARTÍCULO 2 DE LA LEY DE DESARROLLO AGROPECUARIO, RURAL Y SUSTENTABLE DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 15 DE JUNIO DE 2023.**
 
 PRIMERO. – Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta oficial de la Ciudad de México.
 

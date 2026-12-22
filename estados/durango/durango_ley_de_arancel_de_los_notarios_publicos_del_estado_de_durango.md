@@ -207,8 +207,6 @@ El Gobernador Constitucional del Estado. Lic. José Ramírez Gamero.- El Secreta
 
 DECRETO 145. 57 LEGISLATURA. PERIÓDICO OFICIAL 50 BIS, FECHA 1988/06/23.
 
-\--------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 373. 59 LEGISLATURA. PERIÓDICO OFICIAL 37, FECHA 1994/11/06.
 
 REFORMA EL ARTÍCULO 2 FRACCIÓN I.

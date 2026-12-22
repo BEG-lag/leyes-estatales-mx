@@ -1150,7 +1150,7 @@ En contra de los actos emitidos por el instituto, procederá juicio contencioso 
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide LA LEY PARA LA ADMINISTRACIÓN, ENAJENACIÓN Y DESTINO DE BIENES ASEGURADOS, ABANDONADOS, DECOMISADOS Y EXTINTOS DEL ESTADO LIBRE Y SOBERANO DE PUEBLA; publicado en el Periódico Oficial del Estado, el viernes 18 de septiembre de 2020, Número 13, Quinta Sección, Tomo DXLV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide LA LEY PARA LA ADMINISTRACIÓN, ENAJENACIÓN Y DESTINO DE BIENES ASEGURADOS, ABANDONADOS, DECOMISADOS Y EXTINTOS DEL ESTADO LIBRE Y SOBERANO DE PUEBLA; publicado en el Periódico Oficial del Estado, el viernes 18 de septiembre de 2020, Número 13, Quinta Sección, Tomo DXLV).**
 
 PRIMERO. La presente Ley entrará en vigor a los 60 días naturales de su publicación en el Periódico Oficial del Estado.
 
@@ -1168,7 +1168,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 95 de la Ley para la Administración, Enajenación y Destino de Bienes Asegurados, Abandonados, Decomisados y Extintos del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el jueves 25 de mayo de 2023, Número 17, Edición Vespertina, Tomo DLXXVII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 95 de la Ley para la Administración, Enajenación y Destino de Bienes Asegurados, Abandonados, Decomisados y Extintos del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el jueves 25 de mayo de 2023, Número 17, Edición Vespertina, Tomo DLXXVII).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.
 

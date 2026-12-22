@@ -432,7 +432,9 @@ Las sanciones se aplicarán sin perjuicio de las responsabilidades civiles, pena
 
 La Secretaría dará aviso, dentro de los quince días hábiles posteriores a la notificación de la imposición de una suspensión temporal o definitiva, a las autoridades que hayan otorgado beneficios en los términos establecidos en esta Ley a efecto de que resuelvan lo conducente.
 
-(Del DECRETO del Honorable Congreso del Estado, que expide la LEY DE FOMENTO A LAS ACTIVIDADES REALIZADAS POR ORGANIZACIONES DE LA SOCIEDAD CIVIL, para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 31 de diciembre de 2014, Número 22, Sexta Sección, Tomo CDLXXVI). PRIMERO. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+## TRANSITORIOS
+
+**(Del DECRETO del Honorable Congreso del Estado, que expide la LEY DE FOMENTO A LAS ACTIVIDADES REALIZADAS POR ORGANIZACIONES DE LA SOCIEDAD CIVIL, para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 31 de diciembre de 2014, Número 22, Sexta Sección, Tomo CDLXXVI). PRIMERO. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 SEGUNDO. La integración e instalación de la Comisión de Fomento a las Actividades de las Organizaciones de la Sociedad Civil deberá efectuarse dentro de los 180 días hábiles siguientes a la fecha de entrada en vigor de esta Ley.
 
@@ -448,7 +450,7 @@ SÉPTIMO. La Secretaría de Desarrollo Social, gestionará ante las instancias c
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los doce días del mes de diciembre de dos mil catorce. El Gobernador Constitucional del Estado. C. RAFAEL MORENO VALLE ROSAS. Rúbrica. El Secretario General de Gobierno. C. LUIS MALDONADO VENEGAS. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -460,7 +462,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 C. DIÓDORO HUMBERTO CARRASCO ALTAMIRANO. Rúbrica. El Encargado de Despacho de la Secretaría de Finanzas y Administración. C. ENRIQUE ROBLEDO RUBIO. Rúbrica. El Secretario de Competitividad, Trabajo y Desarrollo Económico. C. MICHEL CHAÍN CARRILLO. Rúbrica. El Secretario de Desarrollo Rural, Sustentabilidad y Ordenamiento Territorial. C. RODRIGO RIESTRA PIÑA. Rúbrica. El Secretario de Desarrollo Social. C. GERARDO ISLAS MALDONADO. Rúbrica. La Secretaria de Infraestructura, Movilidad y Transportes. C. MARTHA VÉLEZ XAXALPA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción IV del artículo 3 y el artículo 7 de la Ley de Fomento de las Actividades Realizadas por Organizaciones de la Sociedad Civil para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 9 de abril de 2021, Número 5, Quinta Sección, Tomo DLII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción IV del artículo 3 y el artículo 7 de la Ley de Fomento de las Actividades Realizadas por Organizaciones de la Sociedad Civil para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 9 de abril de 2021, Número 5, Quinta Sección, Tomo DLII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -472,7 +474,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 C. DIÓDORO HUMBERTO CARRASCO ALTAMIRANO. Rúbrica. El Encargado de Despacho de la Secretaría de Finanzas y Administración. C. ENRIQUE ROBLEDO RUBIO. Rúbrica. El Secretario de Competitividad, Trabajo y Desarrollo Económico. C. MICHEL CHAÍN CARRILLO. Rúbrica. El Secretario de Desarrollo Rural, Sustentabilidad y Ordenamiento Territorial. C. RODRIGO RIESTRA PIÑA. Rúbrica. El Secretario de Desarrollo Social. C. GERARDO ISLAS MALDONADO. Rúbrica. La Secretaria de Infraestructura, Movilidad y Transportes. C. MARTHA VÉLEZ XAXALPA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el primer párrafo del artículo 6, la fracción II del 8, la fracción I del 10, las fracciones I a VI del 12, el 14, el primer párrafo del 16 y la fracción II del 26, y adiciona la fracción V Bis al artículo 7, todos de la Ley de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 27 de julio de 2023, Número 19, Cuarta Edición Vespertina, Tomo DLXXIX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el primer párrafo del artículo 6, la fracción II del 8, la fracción I del 10, las fracciones I a VI del 12, el 14, el primer párrafo del 16 y la fracción II del 26, y adiciona la fracción V Bis al artículo 7, todos de la Ley de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 27 de julio de 2023, Número 19, Cuarta Edición Vespertina, Tomo DLXXIX).**
 
 PRIMERO. El presente Decreto entrará en vigor al día hábil siguiente de su publicación en el Periódico Oficial del Estado.
 

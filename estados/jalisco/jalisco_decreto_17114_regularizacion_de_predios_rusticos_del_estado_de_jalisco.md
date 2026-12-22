@@ -184,7 +184,7 @@ El C. Secretario General de Gobierno
 
 Lic. Raúl Octavio Espinoza Martínez
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29846/LXIV/25
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29846/LXIV/25**
 
 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco”.
 

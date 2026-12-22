@@ -4,7 +4,7 @@ slug: baja_california_ley_de_proteccion_al_ambiente_para_el_estado_de_baja_calif
 kind: ley
 jurisdiction: Baja California
 last_reform: '2026-11-27'
-articles: 238
+articles: 240
 source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_VII/20261127_LEYPROAMBIENTE.DOC
 publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
@@ -2006,7 +2006,9 @@ III. El diseño y operación de sistemas de agua potable, alcantarillado y trata
 
 IV. La restricción o suspensión de explotaciones y aprovechamientos en casos de contaminación de las fuentes de abastecimiento.
 
-ARTÍCULO. 124.- Las disposiciones contenidas en el presente capítulo, son aplicables a las descargas de aguas residuales que se viertan a los cuerpos de aguas nacionales asignadas al estado, a las aguas que en los términos de la Constitución Política de los Estados Unidos Mexicanos sean de jurisdicción local y a los sistemas de drenaje y alcantarillado de los centros de población.
+###### ARTÍCULO 124.
+
+Las disposiciones contenidas en el presente capítulo, son aplicables a las descargas de aguas residuales que se viertan a los cuerpos de aguas nacionales asignadas al estado, a las aguas que en los términos de la Constitución Política de los Estados Unidos Mexicanos sean de jurisdicción local y a los sistemas de drenaje y alcantarillado de los centros de población.
 
 ##### SECCIÓN II · Facultades
 
@@ -2058,7 +2060,9 @@ II. Interferencias en los procesos de tratamiento o depuración de las aguas; y
 
 III. Trastornos, alteraciones o impedimentos en los aprovechamientos, en el funcionamiento y en la capacidad de los sistemas hidráulicos y de drenaje y alcantarillado, así como en aquellos de tratamiento de aguas residuales y de riego agrícola.
 
-ARTÍCULO. 128.- No podrán descargarse o infiltrarse en cualquier cuerpo o corriente de agua de jurisdicción estatal o municipal o en el suelo, aguas residuales que contengan contaminantes, sin el previo tratamiento y sin contar con el permiso de descarga de la Secretaría, los municipios o los organismos municipales administradores de los sistemas de agua y alcantarillado, según corresponda.
+###### ARTÍCULO 128.
+
+No podrán descargarse o infiltrarse en cualquier cuerpo o corriente de agua de jurisdicción estatal o municipal o en el suelo, aguas residuales que contengan contaminantes, sin el previo tratamiento y sin contar con el permiso de descarga de la Secretaría, los municipios o los organismos municipales administradores de los sistemas de agua y alcantarillado, según corresponda.
 
 ###### ARTÍCULO 129.
 
@@ -3316,7 +3320,7 @@ BERNARDO H. MARTÍNEZ AGUIRRE
 
 (RÚBRICA)
 
-ARTICULO TRANSITORIO DEL DECRETO No. 145, DONDE SE REFORMA A LAS FRACCIONES VII Y VIII ASÍ COMO LA ADICIÓN DE LAS FRACCIONES IX Y X AL ARTÍCULO 18, PUBLICADO EN EL PERIODICO OFICIAL No. 56, DE FECHA 14 DE NOVIEMBRE DE 2008, TOMO CXV, EXPEDIDO POR LA HONORABLE XIX LEGISLATURA CONSTITUCIONAL, SIENDO GOBERNADOR DEL ESTADO EL C. LIC. JOSÉ GUADALUPE OSUNA MILLÁN, 2007-2013.
+**ARTICULO TRANSITORIO DEL DECRETO No. 145, DONDE SE REFORMA A LAS FRACCIONES VII Y VIII ASÍ COMO LA ADICIÓN DE LAS FRACCIONES IX Y X AL ARTÍCULO 18, PUBLICADO EN EL PERIODICO OFICIAL No. 56, DE FECHA 14 DE NOVIEMBRE DE 2008, TOMO CXV, EXPEDIDO POR LA HONORABLE XIX LEGISLATURA CONSTITUCIONAL, SIENDO GOBERNADOR DEL ESTADO EL C. LIC. JOSÉ GUADALUPE OSUNA MILLÁN, 2007-2013.**
 
 DADO en el Salón de Sesiones “Lic. Benito Juárez García” del H. Poder Legislativo del Estado de Baja California, en la Ciudad de Mexicali, B.C., a los veintitrés días del mes de octubre del año dos mil ocho.
 
@@ -3350,7 +3354,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTICULO PRIMERO TRANSITORIO DEL DECRETO No. 340, POR EL QUE SE APRUEBA LA REFORMA AL ARTÍCULO 141, DE FECHA 31 DE DICIEMBRE DE 2009, TOMO CXVI, SECCION IX, EXPEDIDO POR LA H. XIX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSÉ GUADALUPE OSUNA MILLÁN 2007-2013.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- En el ámbito territorial del Estado de Baja California, las personas físicas y morales que se dediquen al obsequio de bolsas de plástico construidos con materiales derivados del petróleo, contarán con un plazo de 365 días a efecto de sustituir estos artículos por otros materiales que faciliten su reuso, reciclado o de pronta biodegradación a fin de proteger el medio ambiente.
 
@@ -3390,7 +3394,7 @@ JOSÉ FRANCISCO BLAKE MORA
 
 (RÚBRICA)
 
-ARTICULO TRANSITORIO DEL DECRETO No. 339, POR EL QUE SE APRUEBA LA REFORMA A LOS ARTÍCULOS 1, 2, 8, 38, 120 Y 121, ASÍ COMO EL CAMBIO DE LA DENOMINACIÓN DE LA SECCIÓN V, POR EL DE PREVENCIÓN Y CONTROL DE LA CONTAMINACIÓN LUMÍNICA, DEL CAPÍTULO II, DEL TITULO CUARTO, DE FECHA 04 DE ENERO DE 2010, TOMO CXVII, EXPEDIDO POR LA H. XIX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSÉ GUADALUPE OSUNA MILLÁN 2007-2013.
+**ARTICULO TRANSITORIO DEL DECRETO No. 339, POR EL QUE SE APRUEBA LA REFORMA A LOS ARTÍCULOS 1, 2, 8, 38, 120 Y 121, ASÍ COMO EL CAMBIO DE LA DENOMINACIÓN DE LA SECCIÓN V, POR EL DE PREVENCIÓN Y CONTROL DE LA CONTAMINACIÓN LUMÍNICA, DEL CAPÍTULO II, DEL TITULO CUARTO, DE FECHA 04 DE ENERO DE 2010, TOMO CXVII, EXPEDIDO POR LA H. XIX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSÉ GUADALUPE OSUNA MILLÁN 2007-2013.**
 
 **TRANSITORIOS**
 
@@ -3622,7 +3626,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 398, POR EL QUE SE REFORMAN LAS FRACCIONES IX, X, Y LA ADICIÓN DE UNA FRACCIÓN XI AL ARTÍCULO 18, PUBLICADO EN EL PERIÓDICO OFICIAL No. 4, TOMO CXX, DE FECHA 18 DE ENERO DE 2013, EXPEDIDO POR LA H. XX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSÉ GUADALUPE OSUNA MILLÁN 2007-2013.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3776,7 +3780,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO No. 491, POR EL QUE SE REFORMA EL ARTÍCULO 3 FRACCIÓN VIII Y SE ADICIONA UNA FRACCIÓN IX, PUBLICADO EN EL PERIÓDICO OFICIAL No. 34, TOMO CXX, SECCION I, DE FECHA 02 DE AGOSTO DE 2013, EXPEDIDO POR LA H. XX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSÉ GUADALUPE OSUNA MILLÁN 2007-2013.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Baja California.
 
@@ -3812,7 +3816,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO UNICO TRANSITORIO DEL DECRETO No. 510, POR EL QUE SE REFORMA EL ARTÍCULO 2, PUBLICADO EN EL PERIÓDICO OFICIAL No. 39, TOMO CXX, DE FECHA 06 DE SEPTIEMBRE DE 2013, EXPEDIDO POR LA H. XX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSÉ GUADALUPE OSUNA MILLÁN 2007-2013.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -3932,7 +3936,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO No. 66, POR EL QUE SE REFORMAN LOS ARTICULOS 2, 9, 10, 38, 112 Y 113, PUBLICADO EN EL PERIÓDICO OFICIAL No. 39, SECCIÓN II, TOMO CXXI, DE FECHA 01 DE AGOSTO DE 2014, EXPEDIDO POR LA H. XXI LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LA MADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- Las presentes reformas entrarán en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
@@ -4082,7 +4086,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO UNICO TRANSITORIO DEL DECRETO No. 457, POR EL QUE SE REFORMA EL ARTÍCULO 141, PUBLICADO EN EL PERIÓDICO OFICIAL No. 13, SECCION IV, TOMO CXXIII, DE FECHA 11 DE MARZO DE 2016, EXPEDIDO POR LA H. XXI LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 UNICO.- La presente reforma entrará en vigor dentro de dieciocho meses, contados a partir del día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -4118,7 +4122,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO No. 458, POR EL QUE SE REFORMAN LOS ARTÍCULOS 8, 27, 29 Y 39, ASIMISMO SE ADICIONA UNA SECCIÓN IV AL TÍTULO TERCERO; PUBLICADO EN EL PERIÓDICO OFICIAL No. 14, SECCION V, TOMO CXXIII, DE FECHA 18 DE MARZO DE 2016, EXPEDIDO POR LA H. XXI LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO: La presente reforma a los artículos 8, 27, 29 y 39 y la adición de la Sección IV denominada Corredores Biológicos al Título Tercero a la Ley de Protección al Ambiente para el Estado de Baja California, entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado.
 
@@ -4154,7 +4158,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 508, POR EL QUE SE REFORMA LA FRACCIÓN XVI Y SE RECORRE LA SIGUIENTE FRACCIÓN XVII, AL ARTÍCULO 112 ; PUBLICADO EN EL PERIÓDICO OFICIAL No. 34, SECCIÓN VI, TOMO CXXIII, DE FECHA 29 DE JULIO DE 2016, EXPEDIDO POR LA H. XXI LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- El presente decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -4206,7 +4210,7 @@ y Soberano de Baja California
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 509, POR EL QUE SE ADICIONA EL ARTÍCULO 111 BIS ; PUBLICADO EN EL PERIÓDICO OFICIAL No. 34, SECCIÓN VI, TOMO CXXIII, DE FECHA 29 DE JULIO DE 2016, EXPEDIDO POR LA H. XXI LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -4258,7 +4262,7 @@ y Soberano de Baja California
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 627, POR EL QUE SE REFORMA EL ARTÍCULO 106 BIS; PUBLICADO EN EL PERIÓDICO OFICIAL No. 47, SECCIÓN V, TOMO CXXIII, DE FECHA 21 DE OCTUBRE DE 2016, EXPEDIDO POR LA H. XXI LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -4294,7 +4298,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 149, POR EL QUE SE ADICIONA UNA FRACCIÓN X AL ARTÍCULO 113 Y UNA FRACCIÓN IX AL ARTÍCULO 136; PUBLICADO EN EL PERIÓDICO OFICIAL No. 50, SECCIÓN III, TOMO CXXIV, DE FECHA 10 DE NOVIEMBRE DE 2017, EXPEDIDO POR LA H. XXII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 PRIMERO.- Las presentes reformas entraran en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -4332,7 +4336,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 150, POR EL QUE SE REFORMA EL ARTÍCULO 19; PUBLICADO EN EL PERIÓDICO OFICIAL No. 50, SECCIÓN III, TOMO CXXIV, DE FECHA 10 DE NOVIEMBRE DE 2017, EXPEDIDO POR LA H. XXII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 PRIMERO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -4370,7 +4374,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 203, POR EL QUE SE REFORMA EL ARTÍCULO 112 FRACCIÓN XVI; PUBLICADO EN EL PERIÓDICO OFICIAL No. 20, SECCIÓN VII, TOMO CXXV, DE FECHA 20 DE ABRIL DE 2018, EXPEDIDO POR LA H. XXII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -4406,7 +4410,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 254, POR EL QUE SE ADICIONAN LOS ARTÍCULOS 141 BIS Y 141 TER; PUBLICADO EN EL PERIÓDICO OFICIAL No. 7, SECCIÓN III, TOMO CXXVI, DE FECHA 01 DE FEBRERO DE 2019, EXPEDIDO POR LA H. XXII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- El presente decreto entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -4442,7 +4446,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 255, POR EL QUE SE APRUEBA LA REFORMA DE ADICIÓN AL ARTÍCULO 67; PUBLICADO EN EL PERIÓDICO OFICIAL No. 7, SECCIÓN III, TOMO CXXVI, DE FECHA 01 DE FEBRERO DE 2019, EXPEDIDO POR LA H. XXII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -4478,7 +4482,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 276, POR EL QUE SE APRUEBA LA REFORMA A LOS ARTÍCULOS 8 Y 141; PUBLICADO EN EL PERIÓDICO OFICIAL No. 10, SECCIÓN III, TOMO CXXVI, DE FECHA 22 DE FEBRERO DE 2019, EXPEDIDO POR LA H. XXII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 PRIMERO.- El presente decreto entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -4520,7 +4524,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 172, POR EL QUE SE APRUEBA LA REFORMA AL ARTÍCULO 2; PUBLICADO EN EL PERIÓDICO OFICIAL No. 10, ÍNDICE, TOMO CXXVIII, DE FECHA 12 DE FEBRERO DE 2021, EXPEDIDO POR LA H. XXIII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JAIME BONILLA VALDEZ 2019-2021.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 PRIMERO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -4556,7 +4560,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 281, POR EL QUE SE APRUEBA LA REFORMA AL ARTÍCULO 42; PUBLICADO EN EL PERIÓDICO OFICIAL No. 51, SECCIÓN IV, TOMO CXXVIII, DE FECHA 23 DE JULIO DE 2021, EXPEDIDO POR LA H. XXIII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JAIME BONILLA VALDEZ 2019-2021.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -4884,7 +4888,7 @@ DEL ESTADO DE BAJA CALIFORNIA
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 288, POR EL QUE SE APRUEBA LA REFORMA AL ARTÍCULO 110; PUBLICADO EN EL PERIÓDICO OFICIAL No. 36, ÍNDICE, DE FECHA 22 DE JUNIO DE 2026, TOMO CXXXIII; EXPEDIDO POR LA H. XXV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -4924,7 +4928,7 @@ DEL ESTADO DE BAJA CALIFORNIA
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 289, POR EL QUE SE APRUEBA LA REFORMA AL ARTÍCULO 108; PUBLICADO EN EL PERIÓDICO OFICIAL No. 36, ÍNDICE, DE FECHA 22 DE JUNIO DE 2026, TOMO CXXXIII; EXPEDIDO POR LA H. XXV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -4964,7 +4968,7 @@ DEL ESTADO DE BAJA CALIFORNIA
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 332, POR EL QUE SE APRUEBA LA REFORMA AL ARTÍCULO 171; PUBLICADO EN EL PERIÓDICO OFICIAL NO. 65, ÍNDICE, DE FECHA 27 DE NOVIEMBRE DE 2026, TOMO CXXXIII; EXPEDIDO POR LA H. XXV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 

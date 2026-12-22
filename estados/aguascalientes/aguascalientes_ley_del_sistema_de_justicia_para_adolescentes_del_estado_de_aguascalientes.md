@@ -4,7 +4,7 @@ slug: aguascalientes_ley_del_sistema_de_justicia_para_adolescentes_del_estado_de
 kind: ley
 jurisdiction: Aguascalientes
 last_reform: '2025-11-10'
-articles: 257
+articles: 258
 source: https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/274
 publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
@@ -2131,7 +2131,9 @@ IV. El resarcimiento de los perjuicios ocasionados.
 
 En atención a la finalidad de esta medida, se procurará que la reparación del daño consista en acuerdos restaurativos y no necesariamente en el pago de una suma de dinero, pero cuando ello sea inevitable, se procurará que éste provenga del propio patrimonio del adolescente, o el de los padres o tutores, o personas que ejerzan la patria potestad o la custodia.
 
-Artículo 193,- Las acciones de reparación del daño derivadas por el hecho punible típico que se impute al adolescente subsisten en cuanto a la responsabilidad del adolescente aun y cuando este adquiera la mayoría de edad.
+###### Artículo 193.
+
+Las acciones de reparación del daño derivadas por el hecho punible típico que se impute al adolescente subsisten en cuanto a la responsabilidad del adolescente aun y cuando este adquiera la mayoría de edad.
 
 ###### Artículo 194.
 

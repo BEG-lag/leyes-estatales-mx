@@ -484,7 +484,7 @@ Los Consejeros señalados en las fracciones I, II, III y IV, incisos a), b), c),
 
 Para que el Consejo sesione válidamente se requiere la presencia de la mitad más uno de los integrantes con derecho a voto, y sus determinaciones se tomarán por mayoría.
 
-TÍTULO TERCERO BIS DE LAS AUTORIDADES ESTATALES Y MUNICIPALES
+### TÍTULO TERCERO BIS · DE LAS AUTORIDADES ESTATALES Y MUNICIPALES
 
 #### CAPÍTULO ÚNICO · DE SUS ATRIBUCIONES
 
@@ -500,7 +500,7 @@ III. Impulsar a los jóvenes para que tengan una plena participación en la vida
 
 IV. Promover el respeto a sus derechos y cumplir con el objeto de esta Ley.
 
-El Poder Legislativo, en el ámbito de su competencia deberá́ revisar permanentemente la legislación que se relacione o afecte el ámbito de los jóvenes, con la finalidad de promover las iniciativas y reformas que correspondan, para garantizar el ejercicio de sus derechos; asegurar un adecuado presupuesto para el desarrollo de programas en su beneficio.
+El Poder Legislativo, en el ámbito de su competencia deberá revisar permanentemente la legislación que se relacione o afecte el ámbito de los jóvenes, con la finalidad de promover las iniciativas y reformas que correspondan, para garantizar el ejercicio de sus derechos; asegurar un adecuado presupuesto para el desarrollo de programas en su beneficio.
 
 Los Ayuntamientos, en el ámbito de sus respectivas competencias y de conformidad a sus recursos presupuestales, tendrán las obligaciones siguientes:
 

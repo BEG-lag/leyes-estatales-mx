@@ -1400,7 +1400,7 @@ Publicado en el Periódico Oficial del Estado No. 49 del 19 de junio de 2024
 
 ARTÍCULO ÚNICO.- Se REFORMAN los artículos 42, párrafo primero; 50, fracción XXI y 61; y se ADICIONAN a los artículos 3, la fracción VII Bis; 41, la fracción I Bis; 50, las fracciones XXII y XXIII; y el artículo 50 Bis; todos de la Ley de Turismo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1422,7 +1422,7 @@ Publicado en el Periódico Oficial del Estado No. 93 del 21 de noviembre de 2026
 
 ARTÍCULO ÚNICO.- Se REFORMA el artículo 9, fracción VI; y se ADICIONA al artículo 9, fracción VI, un segundo párrafo, y la fracción VII, de la Ley de Turismo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1444,7 +1444,7 @@ Publicado en el Periódico Oficial del Estado No. 93 del 21 de noviembre de 2026
 
 ARTÍCULO ÚNICO.- Se REFORMA el artículo 13; y se ADICIONAN al artículo 13, los párrafos segundo, tercero, cuarto y quinto, de la Ley de Turismo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1466,7 +1466,7 @@ Publicado en el Periódico Oficial del Estado No. 94 del 25 de noviembre de 2026
 
 ARTÍCULO ÚNICO.- Se REFORMAN los artículos 3, fracción VII Bis; 15, párrafo primero; 59; 60; 61; 62; 63; 64; el Capítulo XII en su denominación y contenido, así como el Capítulo XIII en su denominación y ubicación; se ADICIONAN al artículo 3, las fracciones I Ter, V Bis, V Ter, VII Ter y VII Quater; un Capítulo XIV; un Capítulo XV y sus artículos 65 y 66; un Capítulo XVI con su artículo 67; un Capítulo XVII, con sus artículos 68 y 69; un Capítulo XVIII, con sus artículos 70, 71, 72 y 73; un Capítulo XIX, con sus artículos 74, 75, 76 y 77; un Capítulo XX, con sus artículos 78, 79, 80, 81, 82, 83, 84 y 85; un Capítulo XXI, con sus artículos, 86, 87 y 88; un Capítulo XXII, con sus artículos 89, 90, 91, 92, 93, 94, 95, 96 y 97; y se DEROGAN del artículo 15, los párrafos segundo, tercero y cuarto; todos de la Ley de Turismo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Chihuahua.
 
@@ -1538,14 +1538,14 @@ CAPÍTULO XIII DE LOS RECURSOS | DEL 63 AL 64
 
 TRANSITORIOS | DEL PRIMERO AL TERCERO
 
-TRANSITORIOS DEL DECRETO LXVI/RFLEY/1057/2021 XIV P.E. | DEL PRIMERO AL DÉCIMO
+**TRANSITORIOS DEL DECRETO LXVI/RFLEY/1057/2021 XIV P.E. | DEL PRIMERO AL DÉCIMO**
 
-TRANSITORIOS DEL DECRETO LXVII/RFLEY/0250/2022 II P.O. | DEL PRIMERO AL OCTAVO
+**TRANSITORIOS DEL DECRETO LXVII/RFLEY/0250/2022 II P.O. | DEL PRIMERO AL OCTAVO**
 
-TRANSITORIOS DEL DECRETO LXVII/RFLEY/0866/2024 II P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO LXVII/RFLEY/0866/2024 II P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO LXVIII/RFLEY/0565/2026 I P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO LXVIII/RFLEY/0565/2026 I P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO LXVIIII/RFLEY/0566/2026 I P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO LXVIIII/RFLEY/0566/2026 I P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO LXVIII/RFLEY/0568/2026 I P.O. | DEL PRIMERO AL OCTAVO
+**TRANSITORIOS DEL DECRETO LXVIII/RFLEY/0568/2026 I P.O. | DEL PRIMERO AL OCTAVO**

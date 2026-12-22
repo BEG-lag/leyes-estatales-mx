@@ -476,8 +476,6 @@ DIP. BERNABÉ AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SEC
 
 DECRETO 366, LXIX LEGISLATURA, PERIODICO OFICIAL No. 39 DE FECHA 14 DE MAYO DE 2023.
 
-\----------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 243, LXX LEGISLATURA, PERIODICO OFICIAL No. 92 BIS DE FECHA 16 DE NOVIEMBRE DE 2025.
 
 ARTÍCULO ÚNICO. – Se adiciona una fracción XVI recorriéndose las siguientes de manera subsecuentes hasta concluir en la fracción XXII del artículo 8 de la Ley de Fomento y Cultura de la Paz para el Estado de Durango.

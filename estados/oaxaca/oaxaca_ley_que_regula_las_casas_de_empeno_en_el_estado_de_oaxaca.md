@@ -27,8 +27,6 @@ La presente Ley tiene por objeto regular la apertura, instalación y funcionamie
 
 Para efectos de la presente Ley, se entenderá por:
 
-(
-
 I. Casa de empeño : Establecim iento cuyo objeto sea ofrecer la celebración de contratos de mutuo con interés y garantía prendaria;
 
 II. Código: Código Fiscal para el Estado de Oaxaca;

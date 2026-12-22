@@ -4,7 +4,7 @@ slug: ciudad_de_mexico_ley_del_notariado_para_la_ciudad_de_mexico
 kind: ley
 jurisdiction: Ciudad de México
 last_reform: '2021-08-04'
-articles: 299
+articles: 307
 source: https://www.congresocdmx.gob.mx/archivo-ef679acbbf3f25f083e72a593437826b39d742c8.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
@@ -16,6 +16,12 @@ numbering_gaps:
 ---
 
 # Ley del Notariado para la Ciudad de México
+
+### TÍTULO PRIMERO · DE LA FUNCIÓN NOTARIAL Y DEL NOTARIADO DE LA CIUDAD DE MÉXICO
+
+#### CAPÍTULO I · El Notariado como Garantía Institucional
+
+##### Sección Primera · Disposiciones Generales
 
 ###### Artículo 1.
 
@@ -199,9 +205,7 @@ El Jefe de Gobierno podrá solicitar la opinión del Colegio para los efectos a 
 
 Los Notarios son auxiliares en la administración de justicia. El Congreso, la Administración, el Tribunal y el Colegio coadyuvarán en el desempeño de esta función.
 
-S e c c i ó n S e g u n d a
-
-G a r a n t í a s S o c i a l e s d e l a F u n c i ó n N o t a r i a l : P r e s t a c i o n e s y S e r v i c i o
+##### Sección Segunda · Garantías Sociales de la Función Notarial: Prestaciones y Servicio
 
 ###### Artículo 12.
 
@@ -303,9 +307,9 @@ Los expedientes a que se refieren estos Artículos están sometidos al secreto p
 
 Las personas de que se trate tendrán derecho de pedir se dé a conocer si conforme al Artículo 23 se ha formado algún expediente relativo y los términos respectivos.
 
-C A P Í T U L O I I D e L a F u n c i ó n N o t a r i a l y d e l N o t a r i a d o
+#### CAPÍTULO II · De La Función Notarial y del Notariado
 
-S e c c i ó n P r i m e r a D e l a F u n c i ó n N o t a r i a l
+##### Sección Primera · De la Función Notarial
 
 ###### Artículo 27.
 
@@ -427,7 +431,7 @@ La función Notarial podrá ejercerse en cualquier día, sea hábil o inhábil y
 
 Cada Notario deberá señalar el horario de trabajo de su oficina, anunciarlo al exterior de la misma y lo informará a las Autoridades Competentes y al Colegio, así como los cambios que hiciere al respecto.
 
-S e c c i ó n S e g u n d a D e l N o t a r i o
+##### Sección Segunda · Del Notario
 
 ###### Artículo 44.
 
@@ -491,11 +495,11 @@ Si el Notario designa su oficina Notarial para recibir notificaciones de los jui
 
 El Notario que deje de serlo, quedará impedido para intervenir como abogado en los litigios relacionados con la validez o nulidad de los instrumentos otorgados ante su fe o de sus asociados o suplentes que hayan autorizado el instrumento, salvo que se trate de derecho propio para actuar procesalmente.
 
-T Í T U L O S E G U N D O D E L E J E R C I C I O D E L A F U N C I Ó N N O T A R Í A L
+### TÍTULO SEGUNDO · DEL EJERCICIO DE LA FUNCIÓN NOTARÍAL
 
-C A P Í T U L O I D e l a C a r r e r a N o t a r i a l
+#### CAPÍTULO I · De la Carrera Notarial
 
-S e c c i ó n P r i m e r a D i s p o s i c i o n e s G e n e r a l e s
+##### Sección Primera · Disposiciones Generales
 
 ###### Artículo 49.
 
@@ -523,7 +527,7 @@ I. Desarrollar la carrera Notarial, guardar, cumplir y hacer cumplir la realizac
 
 II. Difundir los instrumentos informativos y formativos para el ejercicio imparcial del derecho preventivo y la dictaminación objetiva, en el desarrollo del Estado Constitucional de Derecho.
 
-S e c c i ó n S e g u n d a D e l o s E x á m e n e s
+##### Sección Segunda · De los Exámenes
 
 ###### Artículo 54.
 
@@ -699,9 +703,9 @@ Las patentes de aspirante y de Notario deberán registrarse ante la Autoridad Co
 
 Los Notarios son inamovibles de su cargo, salvo los casos previstos en esta Ley. Así mismo la patente de los aspirantes es definitiva y permanente.
 
-C A P Í T U L O I I D e l a A c t u a c i ó n N o t a r i a l
+#### CAPÍTULO II · De la Actuación Notarial
 
-S e c c i ó n P r i m e r a D e l I n i c i o d e l a A c t u a c i ó n N o t a r i a l
+##### Sección Primera · Del Inicio de la Actuación Notarial
 
 ###### Artículo 66.
 
@@ -745,11 +749,9 @@ En los casos previstos en la fracción II de este Artículo, la autoridad judici
 
 Las Autoridades Competentes remitirán el documento que acredite la constitución de la fianza a la Tesorería del Gobierno de la Ciudad de México, le solicitará se haga efectiva la misma, así como la aplicación de las cantidades que correspondan conforme a las fracciones anteriores.
 
-S e c c i ó n S e g u n d a
+##### Sección Segunda · De Los Elementos Notariales: Sello De Autorizar y Protocolo
 
-D e L o s E l e m e n t o s N o t a r i a l e s : S e l l o D e A u t o r i z a r y P r o t o c o l o
-
-A . S e l l o d e A u t o r i z a r
+A. Sello de Autorizar
 
 ###### Artículo 69.
 
@@ -1045,9 +1047,9 @@ Los libros de registro de cotejos se remitirán al Archivo para su guarda defini
 
 El Archivo únicamente recibirá para depósito definitivo los libros de registro de cotejos, a partir de ese momento tendrá disponibilidad y a su resguardo, de forma definitiva, el Apéndice Electrónico de Cotejos y del Índice Electrónico respectivos a través de credenciales de acceso del Sistema y en la plataforma que para tal efecto implemente la Administración Pública.
 
-S e c c i ó n S e g u n d a B i s D e l a A c t u a c i ó n D i g i t a l N o t a r i a l y d e l P r o t o c o l o D i g i t a l
+##### Sección Segunda Bis · De la Actuación Digital Notarial y del Protocolo Digital
 
-A . - D e l a A c t u a c i ó n D i g i t a l N o t a r i a l
+A.- De la Actuación Digital Notarial
 
 ###### Artículo 100 Bis.
 
@@ -1067,7 +1069,7 @@ El Colegio permitirá la interconexión a los Notarios que lo soliciten y cumpla
 
 El Notario que decida actuar en el entorno digital conservará su actuación en el protocolo ordinario.
 
-B . - D e l P r o t o c o l o D i g i t a l
+B.- Del Protocolo Digital
 
 ###### Artículo 100 Quinquies.
 
@@ -1113,7 +1115,9 @@ En caso de que se vulnere la confidencialidad, integridad o disponibilidad de lo
 
 El Notario y el Colegio deberán restaurar de inmediato la integridad y disponibilidad de los mensajes de datos vulnerados a través de los respaldos y redundancias respectivas.
 
-Artículo 100 Deudecies. Previo a cualquier actuación en el protocolo digital, se comunicarán a la Autoridad Competente los cambios de Notario.
+###### Artículo 100 Deudecies.
+
+Previo a cualquier actuación en el protocolo digital, se comunicarán a la Autoridad Competente los cambios de Notario.
 
 El Notario que actuará en el protocolo digital realizará las razones de su actuación en la sección del instrumento electrónico que corresponda, según lo señalado por el artículo 100 Sexies de esta Ley. En estos supuestos, la actuación del Notario en funciones sobre el protocolo digital, se hará a través de sus propias credenciales de acceso a la Red Integral Notarial.
 
@@ -1125,11 +1129,15 @@ La parte utilizable del texto del instrumento electrónico deberá aprovecharse 
 
 Las razones, menciones, certificaciones y demás notas que el Notario requiera adicionar a un instrumento electrónico después de haberse firmado electrónicamente por los comparecientes y autorizado preventiva o definitivamente, lo insertará mediante notas complementarias que firmará con su Firma Electrónica Notarial en el mensaje de datos vinculado.
 
-Artículo 100 Quinquiesdecies. El Notario podrá actuar en el instrumento electrónico durante cinco años contados a partir de la certificación de cierre del Archivo del Libro de Extractos respectivo a que se refiere el artículo 100 Septiesdecies. Durante ese plazo, el propio Notario, su suplente, asociado o quien le sustituya, podrá autorizarlo, adicionar razones y notas complementarias, expedir copias certificadas y testimonios.
+###### Artículo 100 Quinquiesdecies.
+
+El Notario podrá actuar en el instrumento electrónico durante cinco años contados a partir de la certificación de cierre del Archivo del Libro de Extractos respectivo a que se refiere el artículo 100 Septiesdecies. Durante ese plazo, el propio Notario, su suplente, asociado o quien le sustituya, podrá autorizarlo, adicionar razones y notas complementarias, expedir copias certificadas y testimonios.
 
 Expirado el plazo señalado, y una vez que el Archivo reciba el Libro de Extractos conforme a lo señalado en el artículo 100 Noviesdecies, dichas atribuciones pasarán al Archivo.
 
-Artículo 100 Sexiesdecies. Los Notarios tendrán obligación de elaborar un Índice Electrónico de todos los instrumentos electrónicos autorizados o con la mención de “No pasó”, en el que se expresará respecto de cada instrumento:
+###### Artículo 100 Sexiesdecies.
+
+Los Notarios tendrán obligación de elaborar un Índice Electrónico de todos los instrumentos electrónicos autorizados o con la mención de “No pasó”, en el que se expresará respecto de cada instrumento:
 
 I. El número progresivo de cada instrumento;
 
@@ -1149,7 +1157,9 @@ VIII. Los demás que la Autoridad Competente estime necesarios para el ejercicio
 
 El Índice se formará a medida que los instrumentos electrónicos se vayan alojando en forma progresiva en el protocolo digital y será capturado en las Notarías a través del Sistema Informático para construir una base de datos integral para las interconexiones que se realicen con las autoridades de la Administración Pública, los propios Notarios y el Colegio; en estricto apego a la transferencia regulada por la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.
 
-Artículo 100 Septiesdecies. El Libro de Extractos es el conjunto de los folios encuadernados en el que el Notario asienta a manera de extracto la información contenida en el índice a que se refiere el artículo anterior por cada uno de los instrumentos electrónicos que aloja en el protocolo digital.
+###### Artículo 100 Septiesdecies.
+
+El Libro de Extractos es el conjunto de los folios encuadernados en el que el Notario asienta a manera de extracto la información contenida en el índice a que se refiere el artículo anterior por cada uno de los instrumentos electrónicos que aloja en el protocolo digital.
 
 Cada asiento deberá contener una matriz de datos bidimensional o cualquier otra tecnología análoga existente o por existir, generada por el Sistema Informático y que permita su vinculación con el instrumento electrónico alojado en el mismo, así como su consulta por medios electrónicos.
 
@@ -1163,15 +1173,21 @@ III. Dentro de los treinta y cinco días hábiles siguientes al asiento del últ
 
 A partir de la fecha en que se asiente la razón de cierre, el Notario dispondrá de un plazo máximo de cuatro meses para encuadernar el libro y enviarlo al Archivo, el que revisará solamente la exactitud de la razón de cierre, debiendo devolver el libro al Notario dentro de los cinco días hábiles siguientes a la fecha de entrega, con la certificación de cierre del libro correspondiente, de lo que el Archivo informará al Colegio.
 
-Artículo 100 Octiesdecies. Para integrar el Libro de Extractos el Colegio, bajo su responsabilidad, proveerá a cada Notario y a costa de éste, de los folios necesarios, los cuales, además de tener elementos que los diferencien de los utilizados en el protocolo ordinario, deberán ir numerados progresivamente. El Colegio observará las medidas mínimas establecidas en el Reglamento para que en la fabricación de los folios se tomen las medidas de seguridad más adecuadas para procurar su inalterabilidad. El Colegio podrá abstenerse de proveer de folios a un Notario, cuando éste no se encuentra al corriente en el pago de las cuotas establecidas por dicho Colegio, el cual informará mensualmente a la Autoridad Competente de la entrega de folios que efectúe a los Notarios, en la forma que para ese efecto determine dicha autoridad.
+###### Artículo 100 Octiesdecies.
 
-Artículo 100 Noviesdecies. El Libro de Extractos se remitirá al Archivo para su guarda a los cinco años contados a partir de la fecha de su certificación de cierre.
+Para integrar el Libro de Extractos el Colegio, bajo su responsabilidad, proveerá a cada Notario y a costa de éste, de los folios necesarios, los cuales, además de tener elementos que los diferencien de los utilizados en el protocolo ordinario, deberán ir numerados progresivamente. El Colegio observará las medidas mínimas establecidas en el Reglamento para que en la fabricación de los folios se tomen las medidas de seguridad más adecuadas para procurar su inalterabilidad. El Colegio podrá abstenerse de proveer de folios a un Notario, cuando éste no se encuentra al corriente en el pago de las cuotas establecidas por dicho Colegio, el cual informará mensualmente a la Autoridad Competente de la entrega de folios que efectúe a los Notarios, en la forma que para ese efecto determine dicha autoridad.
+
+###### Artículo 100 Noviesdecies.
+
+El Libro de Extractos se remitirá al Archivo para su guarda a los cinco años contados a partir de la fecha de su certificación de cierre.
 
 En tanto el Archivo no reciba el libro respectivo, el Notario podrá seguir actuando en los instrumentos electrónicos que correspondan.
 
-Artículo 100 Vicies. En lo no previsto en esta sección y tomando en cuenta la naturaleza de la Actuación Digital Notarial aplicarán las disposiciones del protocolo ordinario y del Reglamento de esta Ley.
+###### Artículo 100 Vicies.
 
-S e c c i ó n T e r c e r a D e l a s A c t u a c i o n e s y D o c u m e n t o s N o t a r i a l e s
+En lo no previsto en esta sección y tomando en cuenta la naturaleza de la Actuación Digital Notarial aplicarán las disposiciones del protocolo ordinario y del Reglamento de esta Ley.
+
+##### Sección Tercera · De las Actuaciones y Documentos Notariales
 
 A . E s c r i t u r a s
 
@@ -1411,7 +1427,11 @@ Los Jueces y los Notarios ante quienes se tramite una sucesión, recabarán los 
 
 ###### Artículo 126.
 
-Cuando en un testamento público abierto se otorguen cláusulas que conforme a las leyes sean irrevocables, el Notario, sin revelar el contenido de dichas cláusulas, hará mención de ello en el aviso a que se refiere el Artículo 123, lo cual asentará el Archivo en el registro a que se refiere el Artículo 124. El Archivo, al contestar el informe que se solicite, deberá indicar el testamento o testamentos respecto de los cuales tenga asentado que existen dichas cláusulas irrevocables. Artículo 127 Siempre que ante un Notario se otorgue la designación de tutor cautelar en los términos del capítulo I Bis, del título noveno, del libro primero del Código Civil, éste dará aviso al Archivo dentro de los cinco días hábiles siguientes, en el que expresará el número de escritura, así como la fecha de su otorgamiento, el nombre y demás generales del otorgante, sin indicar la identidad de los designados, y recabará la constancia correspondiente.
+Cuando en un testamento público abierto se otorguen cláusulas que conforme a las leyes sean irrevocables, el Notario, sin revelar el contenido de dichas cláusulas, hará mención de ello en el aviso a que se refiere el Artículo 123, lo cual asentará el Archivo en el registro a que se refiere el Artículo 124. El Archivo, al contestar el informe que se solicite, deberá indicar el testamento o testamentos respecto de los cuales tenga asentado que existen dichas cláusulas irrevocables.
+
+###### Artículo 127.
+
+Siempre que ante un Notario se otorgue la designación de tutor cautelar en los términos del capítulo I Bis, del título noveno, del libro primero del Código Civil, éste dará aviso al Archivo dentro de los cinco días hábiles siguientes, en el que expresará el número de escritura, así como la fecha de su otorgamiento, el nombre y demás generales del otorgante, sin indicar la identidad de los designados, y recabará la constancia correspondiente.
 
 El Archivo llevará un registro especialmente destinado a asentar las inscripciones relativas a las designaciones de tutor cautelar con los datos que se mencionan en el párrafo anterior y entregará informes únicamente a Notarios y a jueces competentes para hacerlo. A ninguna otra autoridad, incluyendo las de jerarquía superior, se entregarán informes sobre dichos actos ni los servidores públicos encargados podrán proporcionar datos relativos a persona alguna fuera del supuesto que se señala al principio de este párrafo.
 
@@ -1525,7 +1545,7 @@ Para la práctica de cualquier diligencia de las previstas en el Artículo 131 d
 
 Aunque el requirente original deje de tener interés en los hechos para cuya constancia solicitó la intervención del Notario, este deberá permanecer en el lugar, y hacer constar los mismos, si otro interesado presente se lo solicita expresamente, y le cubre o acuerdan previamente el pago de los honorarios correspondientes.
 
-C . T e s t i m o n i o s , C o p i a s C e r t i f i c a d a s , C o p i a s C e r t i f i c a d a s E l e c t r ó n i c a s y C e r t i f i c a c i o n e s
+C . T e s t i m o n i o s , C o p i a s C e r t i f i c a d a s , C o p i a s C e r t i f i c a d a s Electrónicas y Certificaciones
 
 ###### Artículo 146.
 
@@ -1647,7 +1667,7 @@ IV. La razón de existencia de uno o varios documentos que se le exhiban, para a
 
 En los casos a que se refieren las fracciones II y III del Artículo 157, se deberá hacer constar, tanto en nota complementaria como en la razón de certificación respectiva, la autoridad que ordenó el informe o expedición de la copia, del expediente en que ella actúa y el número y fecha del oficio correspondiente. Igualmente, podrá hacer constar en nota complementaria y agregar al apéndice la copia de la comunicación mediante la cual haya sido enviada la copia certificada a la autoridad respectiva. Toda certificación será autorizada por el Notario con su firma y sello.
 
-C A P Í T U L O I I I D e l o s E f e c t o s , V a l o r y d e l a P r o t e c c i ó n d e E f e c t o s d e l I n s t r u m e n t o P u b l i c o N o t a r i a l
+#### CAPÍTULO III · De los Efectos, Valor y de la Protección de Efectos del Instrumento Publico Notarial
 
 ###### Artículo 167.
 
@@ -1735,11 +1755,11 @@ III. Siendo Notario en ejercicio de sus funciones, a sabiendas, haga constar hec
 
 La penalidad prevista se duplicará si quien comete el delito es Notario.
 
-C A P Í T U L O I V D e l a C o m p e t e n c i a p a r a R e a l i z a r F u n c i o n e s N o t a r i a l e s e n
+#### CAPÍTULO IV · De la Competencia para Realizar Funciones Notariales en
 
-A s u n t o s E x t r a j u d i c i a l e s y d e l a T r a m i t a c i ó n S u c e s o r i a a n t e N o t a r i o
+Asuntos Extrajudiciales y de la Tramitación Sucesoria ante Notario
 
-S e c c i ó n P r i m e r a D i s p o s i c i o n e s G e n e r a l e s
+##### Sección Primera · Disposiciones Generales
 
 ###### Artículo 178.
 
@@ -1759,7 +1779,7 @@ c) En las informaciones ad perpetuam, apeos y deslindes y demás diligencias, ex
 
 Las autorizaciones y habilitaciones especiales de sujetos a quienes falte capacidad jurídica se regirán por lo dispuesto en el Código Civil y en las demás normas correspondientes.
 
-S e c c i ó n S e g u n d a N o r m a s N o t a r i a l e s d e T r a m i t a c i ó n S u c e s o r i a
+##### Sección Segunda · Normas Notariales de Tramitación Sucesoria
 
 ###### Artículo 179.
 
@@ -1833,11 +1853,9 @@ Los herederos y albacea otorgarán las escrituras de partición y adjudicación 
 
 En caso de testamento público simplificado, los legatarios instituidos exhibirán al Notario el respectivo testimonio, junto al acta de defunción del testador, los títulos de propiedad y demás documentos del caso. El Notario, antes de redactar el instrumento, procederá a publicar que lleva a cabo el trámite sucesorio, mediante una sola publicación en un diario de los de mayor circulación nacional, en la que incluirá el nombre del testador y de los legatarios; recabará las constancias relativas del Archivo, del archivo judicial y, en su caso, las propias correspondientes de los archivos del último domicilio del testador, procediendo a solicitar las constancias relativas al último testamento y de los demás registrados o depositados en los archivos de que se trate.
 
-C A P Í T U L O V
+#### CAPÍTULO V · Suplencia, Asociación, Separación, Suspensión y Terminación de Funciones
 
-S u p l e n c i a , A s o c i a c i ó n , S e p a r a c i ó n , S u s p e n s i ó n y T e r m i n a c i ó n d e F u n c i o n e s
-
-S e c c i ó n P r i m e r a P e r m u t a d e N o t a r í a s , S u p l e n c i a s y A s o c i a c i o n e s
+##### Sección Primera · Permuta de Notarías, Suplencias y Asociaciones
 
 ###### Artículo 191.
 
@@ -1889,7 +1907,7 @@ Quienes reciban nuevas patentes deberán cambiar sus sellos e inutilizar los ant
 
 Las permutas autorizadas, los convenios de suplencia y de asociación, así como sus modificaciones y disolución se inscribirán ante las autoridades a que se refiere el Artículo 67, fracción II y ante el Colegio, se publicarán por una sola vez en la Gaceta Oficial de la Ciudad de México, con cargo a los Notarios.
 
-S e c c i ó n S e g u n d a S e p a r a c i ó n d e F u n c i o n e s
+##### Sección Segunda · Separación de Funciones
 
 ###### Artículo 202.
 
@@ -1915,7 +1933,7 @@ Sin perjuicio de lo de lo dispuesto en el Artículo anterior, salvo causa justif
 
 La Autoridad Competente concederá licencia, por el tiempo que dure en el ejercicio de su cargo, al Notario que resulte electo para ocupar un puesto de elección popular o designado para la judicatura o para desempeñar algún empleo, cargo o comisión públicos. El Notario formulará la solicitud correspondiente, exhibiendo constancia certificada expedida por la autoridad de que se trate, junto con el convenio de suplencia correspondiente. Si no presentare éste último, la autoridad, en un lapso no mayor de siete días hábiles y previa consulta que de estimarla conveniente haga al Colegio, procederá a designar al suplente en los términos previstos por el Artículo 194 de esta ley.
 
-S e c c i ó n T e r c e r a S u s p e n s i ó n y C e s a c i ó n d e F u n c i o n e s
+##### Sección Tercera · Suspensión y Cesación de Funciones
 
 ###### Artículo 206.
 
@@ -2013,13 +2031,11 @@ El Notario que vaya a actuar en el protocolo de una Notaría que haya quedado va
 
 Para su actuación en el protocolo digital, en su caso, el Colegio proveerá de su interconexión y credenciales de acceso al Sistema Informático a través de la Red Integral Notarial.
 
-T Í T U L O T E R C E R O
+### TÍTULO TERCERO · DEL RÉGIMEN DE RESPONSABILIDADES, DE LA VIGILANCIA Y DE LAS SANCIONES
 
-D E L R É G I M E N D E R E S P O N S A B I L I D A D E S , D E L A V I G I L A N C I A Y D E L A S S A N C I O N E S
+#### CAPÍTULO ÚNICO · Del Régimen De Responsabilidad
 
-C A P Í T U L O Ú N I C O D e l R é g i m e n D e R e s p o n s a b i l i d a d
-
-S e c c i ó n P r i m e r a D e L a V i g i l a n c i a
+##### Sección Primera · De La Vigilancia
 
 ###### Artículo 219.
 
@@ -2103,7 +2119,7 @@ El Notario podrá manifestar lo que a su derecho convenga en el acta de inspecci
 
 Cuando se trate de visitas que deban practicarse a Notarios asociados o suplentes, se observarán las mismas disposiciones señaladas en esta sección.
 
-S e c c i ó n S e g u n d a D e l a s R e s p o n s a b i l i d a d e s y S a n c i o n e s
+##### Sección Segunda · De las Responsabilidades y Sanciones
 
 ###### Artículo 234.
 
@@ -2225,13 +2241,13 @@ IV. Por permitir la suplantación de su persona, firma o sello.
 
 La resolución por la que un Notario sea cesado en sus funciones, será firmada por el Jefe de Gobierno, quien recibirá, tramitará y resolverá el recurso de inconformidad contra su propia resolución.
 
-S e c c i ó n T e r c e r a D e l P r o c e d i m i e n t o d e I m p o s i c i ó n d e S a n c i o n e s
+##### Sección Tercera · Del Procedimiento de Imposición de Sanciones
 
 ###### Artículo 242.
 
 Para la aplicación de las sanciones previstas en los artículos anteriores, se observará el siguiente procedimiento:
 
-P r i m e r a S e c c i ó n D e l P r o c e d i m i e n t o
+Primera Sección Del Procedimiento
 
 I.- Toda persona que acredite su calidad de quejoso, en términos del artículo 2° fracción XXXI de esta ley, podrá presentar por escrito ante la autoridad administrativa competente, queja en contra del notario que presumiblemente haya incurrido en violaciones a las obligaciones que le impone esta ley y a otras relacionadas directamente con su función, que ameriten sanción administrativa. El quejoso deberá presentar ante la Autoridad Competente un escrito que contenga lo siguiente:
 
@@ -2273,7 +2289,7 @@ Será de aplicación supletoria el Código de Procedimientos Civiles para La Ciu
 
 La queja en contra de notario se inicia a petición de parte, pudiendo la Autoridad competente iniciar el procedimiento de oficio.
 
-S e g u n d a S e c c i ó n C o n c l u s i ó n d e l P r o c e d i m i e n t o
+Segunda Sección Conclusión del Procedimiento
 
 Formas de terminación de la queja:
 
@@ -2291,7 +2307,7 @@ VI.- La caducidad operará de plano en cualquier etapa del procedimiento de impo
 
 En el caso de revocación de patente notarial por los supuestos previstos en el artículo 241, una vez que la resolución se encuentre firme, operará el sobreseimiento respecto de las quejas que estuviesen en trámite.
 
-T e r c e r a S e c c i ó n P r o c e d i m i e n t o D e O f i c i o
+Tercera Sección Procedimiento De Oficio
 
 Para los efectos de esta Ley, a la vista y al aviso que den las Autoridades y/o el Colegio a la Autoridad Competente, por violaciones a esta Ley y a otras relacionadas directamente con la función notarial, la Autoridad competente iniciará de oficio el procedimiento en contra del notario:
 
@@ -2371,17 +2387,15 @@ II. Revocar el acto impugnado; y
 
 III. Reconocer la validez del acto impugnado.
 
-T Í T U L O C U A R T O
+### TÍTULO CUARTO · DE LAS INSTITUCIONES QUE APOYAN LA FUNCIÓN NOTARÍAL
 
-D E L A S I N S T I T U C I O N E S Q U E A P O Y A N L A F U N C I Ó N N O T A R Í A L
-
-D I S P O S I C I O N E S G E N E R A L E S
+DISPOSICIONES GENERALES
 
 ###### Artículo 247.
 
 El Registro Público, el Archivo, el Colegio, el Decanato y el Registro Nacional de Avisos de Testamento, la Coordinación Especializada en Materia de Voluntad Anticipada, son instituciones que apoyan al Notariado de la Ciudad de México en beneficio de la seguridad y certeza jurídicas que impone el correcto ejercicio de la fe pública. Los notarios de la Ciudad de México podrán comunicarse oficialmente de manera ordinaria con estas instituciones a través del Sistema Informático o de la Red Integral Notarial haciendo uso de su Firma Electrónica Notarial en términos de esta ley, la cual tendrá equivalencia a la firma autógrafa y al sello de autorizar del notario. Las dependencias federales, locales, municipales y alcaldías podrán, en su interacción con los notarios de la Ciudad de México, utilizar la firma electrónica en los casos y términos que así lo determinen las leyes correspondientes.
 
-C A P Í T U L O I D e l A r c h i v o G e n e r a l d e N o t a r i a s d e l a C i u d a d D e M é x i c o
+#### CAPÍTULO I · Del Archivo General de Notarias de la Ciudad De México
 
 ###### Artículo 248.
 
@@ -2525,7 +2539,7 @@ El Archivo administrará y establecerá los lineamientos para el Registro de Not
 
 Dicho Registro será publicado en la página oficial de la Consejería Jurídica y de Servicios Legales y del Colegio.
 
-C A P Í T U L O I I D e l C o l e g i o d e N o t a r i o s d e l a C i u d a d d e M é x i c o
+#### CAPÍTULO II · Del Colegio de Notarios de la Ciudad de México
 
 ###### Artículo 259.
 
@@ -2677,7 +2691,7 @@ El Colegio podrá solicitar a la Autoridad Competente, ordene la visita a un Not
 
 Estas visitas se regirán en lo conducente, por los Artículos 219 al 233 de esta ley. Si de las visitas se llegan a detectar irregularidades y conductas que, en opinión del Colegio, deban ser sancionadas en los términos de la presente Ley, el Colegio lo hará del conocimiento de las Autoridades Competentes, las que procederán en términos del Artículo 235 de esta Ley. Si en opinión del Colegio hubiere elementos suficientes para suponer la posible responsabilidad del Notario y la autoridad no inicia el procedimiento correspondiente, cesará la obligación de afianzar del Colegio, en cuyo caso el Notario deberá caucionar su gestión mediante fianza otorgada por institución afianzadora autorizada por la ley.
 
-C A P Í T U L O I I I D e l D e c a n a t o d e l N o t a r i a d o d e l a C i u d a d d e M é x i c o
+#### CAPÍTULO III · Del Decanato del Notariado de la Ciudad de México
 
 ###### Artículo 267.
 
@@ -2787,7 +2801,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los treinta y un días del mes de mayo del año dos mil dieciocho.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, JOSÉ RAMÓN AMIEVA GÁLVEZ, FIRMA.- EL SECRETARIO DE GOBIERNO, GUILLERMO OROZCO LORETO.- FIRMA.
 
-TRANSITORIO DEL ACUERDO POR EL QUE SE PUBLICA LA ENTRADA EN VIGOR DE LOS ARTÍCULOS 76 ANTEPENÚLTIMO, PENÚLTIMO Y ÚLTIMO PÁRRAFOS, 88 ÚLTIMO PÁRRAFO, 89 ÚLTIMO PÁRRAFO, 97 ÚLTIMO PÁRRAFO, 98, 99 Y 100 DE LA LEY DEL NOTARIADO PARA LA CIUDAD DE MÉXICO, SEÑALADOS EN EL ARTÍCULO NOVENO TRANSITORIO DEL DECRETO QUE CONTIENE LAS OBSERVACIONES DEL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO RESPECTO DEL DIVERSO POR EL QUE SE ABROGA LA LEY DE NOTARIADO DEL DISTRITO FEDERAL Y SE EXPIDE LA LEY DEL
+**TRANSITORIO DEL ACUERDO POR EL QUE SE PUBLICA LA ENTRADA EN VIGOR DE LOS ARTÍCULOS 76 ANTEPENÚLTIMO, PENÚLTIMO Y ÚLTIMO PÁRRAFOS, 88 ÚLTIMO PÁRRAFO, 89 ÚLTIMO PÁRRAFO, 97 ÚLTIMO PÁRRAFO, 98, 99 Y 100 DE LA LEY DEL NOTARIADO PARA LA CIUDAD DE MÉXICO, SEÑALADOS EN EL ARTÍCULO NOVENO TRANSITORIO DEL DECRETO QUE CONTIENE LAS OBSERVACIONES DEL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO RESPECTO DEL DIVERSO POR EL QUE SE ABROGA LA LEY DE NOTARIADO DEL DISTRITO FEDERAL Y SE EXPIDE LA LEY DEL**
 
 NOTARIADO PARA LA CIUDAD DE MÉXICO PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 11 DE JUNIO DE 2018; ASÍ COMO EL TÍTULO SEXTO DEL REGLAMENTO DE LA LEY DEL NOTARIADO PARA LA CIUDAD DE MÉXICO, EN TODO LO RELATIVO AL “SISTEMA INFORMÁTICO”, “ARCHIVO ELECTRÓNICO”, “ÍNDICE ELECTRÓNICO” Y “APÉNDICE ELECTRÓNICO 20 GACETA OFICIAL DE LA CIUDAD DE MÉXICO 27 de diciembre de 2019 DE COTEJOS”, CONFORME A LO DISPUESTO POR LOS ARTÍCULOS QUINTO Y SEXTO TRANSITORIOS DEL DECRETO POR EL QUE SE EXPIDE EL REGLAMENTO DE LA LEY DEL NOTARIADO PARA LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 01 DE OCTUBRE DE 2018, PUBLICADA EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE DICIEMBRE DE 2019.
 
@@ -2799,7 +2813,7 @@ Dado en la Ciudad de México, el 26 de diciembre de 2019.
 
 EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, MTRO. NÉSTOR VARGAS SOLANO (Firma)
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL TÍTULO PRIMERO, CAPÍTULO I; LOS ARTÍCULOS 2, FRACCIÓN XIV Y XXV, RECORRIENDO LAS SUBSECUENTES; 3, PÁRRAFO SEGUNDO; 7 FRACCIÓN II; 10, FRACCIÓN II; 13;18;44 PRIMER PÁRRAFO; 57 PRIMER PÁRRAFO Y FRACCIÓN V; 60, FRACCIÓN I, IV Y VIII SEGUNDO PÁRRAFO; 63; 76 SEGUNDO Y SEXTO PÁRRAFO; 79; 84 PRIMER PÁRRAFO Y MODIFICANDO CONSECUTIVO EN LA FRACCIÓN V; 89 SEGUNDO PÁRRAFO; 90 SEGUNDO PÁRRAFO; 96 ÚLTIMO PÁRRAFO; 97 ÚLTIMO PÁRRAFO; 98, FRACCIÓN IV TERCER PÁRRAFO; 100; 103, FRACCIÓN VIII; 104, FRACCIÓN II; 119; 121; 122; 123; 166, FRACCIÓN II Y IV; 173, FRACCIÓN VIII; 177, PÁRRAFO PRIMERO; 189; 204; 205; 241, FRACCIÓN III; 248, FRACCIÓN IV Y 260, FRACCIÓN III; SE DEROGA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 88; SE ADICIONA EL ARTÍCULO 249 BIS, TODOS DE LA LEY DEL NOTARIADO PARA LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 08 DE JUNIO DE 2020
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL TÍTULO PRIMERO, CAPÍTULO I; LOS ARTÍCULOS 2, FRACCIÓN XIV Y XXV, RECORRIENDO LAS SUBSECUENTES; 3, PÁRRAFO SEGUNDO; 7 FRACCIÓN II; 10, FRACCIÓN II; 13;18;44 PRIMER PÁRRAFO; 57 PRIMER PÁRRAFO Y FRACCIÓN V; 60, FRACCIÓN I, IV Y VIII SEGUNDO PÁRRAFO; 63; 76 SEGUNDO Y SEXTO PÁRRAFO; 79; 84 PRIMER PÁRRAFO Y MODIFICANDO CONSECUTIVO EN LA FRACCIÓN V; 89 SEGUNDO PÁRRAFO; 90 SEGUNDO PÁRRAFO; 96 ÚLTIMO PÁRRAFO; 97 ÚLTIMO PÁRRAFO; 98, FRACCIÓN IV TERCER PÁRRAFO; 100; 103, FRACCIÓN VIII; 104, FRACCIÓN II; 119; 121; 122; 123; 166, FRACCIÓN II Y IV; 173, FRACCIÓN VIII; 177, PÁRRAFO PRIMERO; 189; 204; 205; 241, FRACCIÓN III; 248, FRACCIÓN IV Y 260, FRACCIÓN III; SE DEROGA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 88; SE ADICIONA EL ARTÍCULO 249 BIS, TODOS DE LA LEY DEL NOTARIADO PARA LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 08 DE JUNIO DE 2020**
 
 PRIMERO.- Publíquese en la Gaceta Oficial de la Ciudad de México.
 
@@ -2811,13 +2825,13 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los treinta y un dí
 
 Con fundamento en lo dispuesto por los artículos 122, Apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2, 3, fracciones XVII y XVIII, 7, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México a los cinco días del mes de mayo del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN LOS ARTÍCULOS 1392 BIS, 1520 BIS, 1520 TER; Y SE REFORMAN LOS ARTÍCULOS 1520, 1805, 1811, 1834, 2675, 2677 Y 2713 DEL CÓDIGO CIVIL PARA EL DISTRITO FEDERAL Y SE ADICIONAN FRACCIONES I BIS, II BIS, VIII BIS, XXI BIS, XXIII BIS, XXVIII BIS AL ARTÍCULO 2, SE ADICIONA EL ARTÍCULO 7 BIS, UN PÁRRAFO AL ARTÍCULO 32, UNA FRACCIÓN AL ARTÍCULO 36, LOS ARTÍCULOS 76 BIS, 76 TER, 76 QUATER, 76 QUINQUIES, 84 BIS,100 BIS AL 100 VICIES, UN PÁRRAFO AL ARTÍCULO 109, 114 BIS, UN PÁRRAFO AL ARTÍCULO 139, UN PÁRRAFO AL 146, UN PÁRRAFO AL ARTÍCULO 169, UN PÁRRAFO AL ARTÍCULO 218, LOS ARTÍCULOS 234 BIS, 234 TER Y 258 BIS. Y SE REFORMAN LOS ARTÍCULOS 2, 4, 5, 7, 35, 56, 67, 76, 77, 78, 79, 80, 82, 84, 92, 95, 96, 97, 98, 99, 100, 101, 102, 103, 105, 106, 110, 111, 112,113, 115, 117, 118, 119, 123, 128, 131, 138, 148, 151, 154, 157, 158, 160, 166, 173, 174, 175, 176, 214, 216, 238, 247, 249, 252, 260, 261, 262, 264 Y 268 DE LA LEY DEL NOTARIADO PARA LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 04 DE AGOSTO DE 2021.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN LOS ARTÍCULOS 1392 BIS, 1520 BIS, 1520 TER; Y SE REFORMAN LOS ARTÍCULOS 1520, 1805, 1811, 1834, 2675, 2677 Y 2713 DEL CÓDIGO CIVIL PARA EL DISTRITO FEDERAL Y SE ADICIONAN FRACCIONES I BIS, II BIS, VIII BIS, XXI BIS, XXIII BIS, XXVIII BIS AL ARTÍCULO 2, SE ADICIONA EL ARTÍCULO 7 BIS, UN PÁRRAFO AL ARTÍCULO 32, UNA FRACCIÓN AL ARTÍCULO 36, LOS ARTÍCULOS 76 BIS, 76 TER, 76 QUATER, 76 QUINQUIES, 84 BIS,100 BIS AL 100 VICIES, UN PÁRRAFO AL ARTÍCULO 109, 114 BIS, UN PÁRRAFO AL ARTÍCULO 139, UN PÁRRAFO AL 146, UN PÁRRAFO AL ARTÍCULO 169, UN PÁRRAFO AL ARTÍCULO 218, LOS ARTÍCULOS 234 BIS, 234 TER Y 258 BIS. Y SE REFORMAN LOS ARTÍCULOS 2, 4, 5, 7, 35, 56, 67, 76, 77, 78, 79, 80, 82, 84, 92, 95, 96, 97, 98, 99, 100, 101, 102, 103, 105, 106, 110, 111, 112,113, 115, 117, 118, 119, 123, 128, 131, 138, 148, 151, 154, 157, 158, 160, 166, 173, 174, 175, 176, 214, 216, 238, 247, 249, 252, 260, 261, 262, 264 Y 268 DE LA LEY DEL NOTARIADO PARA LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 04 DE AGOSTO DE 2021.**
 
 PRIMERO.- Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
 SEGUNDO.- El presente Decreto entrará en vigor al día siguiente de su publicación, con excepción de lo dispuesto en el Transitorio Tercero.
 
-TERCERO.- Las disposiciones que se reforman y adicionan relacionadas con la Actuación Digital Notarial y conceptos correlativos tales como Protocolo Digital, Instrumento Electrónico, Apéndice del Instrumento Electrónico, Libro de Extractos, Firma Electrónica para la Actuación Digital Notarial y cualquier otro análogo o relacionado con dicha actuación contenidas en los artículos 1520 y el último párrafo del artículo 1834 del Código Civil para el Distrito Federal en lo relativo al protocolo digital, así́ como en los artículos 2°, 7°, 7 bis, 35, 76, 76 bis, 79, 80, 84, 96, 100 bis al 100 vicies, 101, 102, 103, 105, 109, 114 bis, 115, 117, 118, 119, 128, 131, 139, 146, 169, 173, 174, 176, 214, 216, 218 y 260 en sus fracciones XIV, XXXV y XXXVI bis, de la Ley del Notariado para la Ciudad de México entraran en vigor a los dos años a partir de la fecha de su publicación en la Gaceta Oficial de la Ciudad de México.
+TERCERO.- Las disposiciones que se reforman y adicionan relacionadas con la Actuación Digital Notarial y conceptos correlativos tales como Protocolo Digital, Instrumento Electrónico, Apéndice del Instrumento Electrónico, Libro de Extractos, Firma Electrónica para la Actuación Digital Notarial y cualquier otro análogo o relacionado con dicha actuación contenidas en los artículos 1520 y el último párrafo del artículo 1834 del Código Civil para el Distrito Federal en lo relativo al protocolo digital, así como en los artículos 2°, 7°, 7 bis, 35, 76, 76 bis, 79, 80, 84, 96, 100 bis al 100 vicies, 101, 102, 103, 105, 109, 114 bis, 115, 117, 118, 119, 128, 131, 139, 146, 169, 173, 174, 176, 214, 216, 218 y 260 en sus fracciones XIV, XXXV y XXXVI bis, de la Ley del Notariado para la Ciudad de México entraran en vigor a los dos años a partir de la fecha de su publicación en la Gaceta Oficial de la Ciudad de México.
 
 CUARTO.- La Agencia Digital de Innovación Pública contará con un plazo de hasta dos años, contados a partir de la publicación de la presente Ley, a efecto de realizar las adecuaciones técnicas para el desarrollo de las herramientas tecnológicas previstas en la presente Ley.
 

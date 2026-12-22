@@ -1758,7 +1758,7 @@ A P E N D I C E
 
 LEY No. 159.- B.O. No. 47, Sección I, de fecha 11 de junio de 2026.
 
-I N D I C E
+INDICE
 
 LEY 10
 

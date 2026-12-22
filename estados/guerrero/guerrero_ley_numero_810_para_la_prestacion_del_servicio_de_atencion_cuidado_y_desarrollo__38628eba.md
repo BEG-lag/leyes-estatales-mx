@@ -4,7 +4,7 @@ slug: guerrero_ley_numero_810_para_la_prestacion_del_servicio_de_atencion_cuidad
 kind: ley
 jurisdiction: Guerrero
 last_reform: '2024-03-12'
-articles: 88
+articles: 89
 source: https://congresogro.gob.mx/legislacion/ordinarias/ARCHI/LEY-PARA-LA-PRESTACION-DEL-SERVICIO-DE-ATENCION-CUIDADO-Y-DESARROLLO-INTEGRAL-INFANTIL-PARA-EL-ESTADO-DE-GUERRERO-810-2024-03-12.pdf
 publisher: H. Congreso del Estado de Guerrero
 captured: '2026-12-19'
@@ -417,7 +417,11 @@ El Presidente del Consejo Estatal deberá entregar un informe por escrito y de f
 
 ###### Artículo 33.
 
-El Consejo Estatal podrá integrar temporal o permanentemente según se requiera, siempre con la finalidad de mejorar el servicio a los titulares de otras dependencias que presten el servicio de atención, cuidado y desarrollo integral infantil, o cuyo ámbito de atribuciones esté vinculado con estos servicios, así como a los representantes de los Municipios y a los que presten el servicio de atención, cuidado y desarrollo integral infantil. Artículo 34 El Consejo Estatal contará con una Secretaría Técnica de entre los integrantes del Consejo, que será responsable de coordinar las acciones objeto del mismo y . cuya designación será rotativa bianual y estará sujeta a las disposiciones de su reglamento.
+El Consejo Estatal podrá integrar temporal o permanentemente según se requiera, siempre con la finalidad de mejorar el servicio a los titulares de otras dependencias que presten el servicio de atención, cuidado y desarrollo integral infantil, o cuyo ámbito de atribuciones esté vinculado con estos servicios, así como a los representantes de los Municipios y a los que presten el servicio de atención, cuidado y desarrollo integral infantil.
+
+###### Artículo 34.
+
+El Consejo Estatal contará con una Secretaría Técnica de entre los integrantes del Consejo, que será responsable de coordinar las acciones objeto del mismo y . cuya designación será rotativa bianual y estará sujeta a las disposiciones de su reglamento.
 
 ###### Artículo 35.
 

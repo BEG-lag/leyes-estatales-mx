@@ -188,7 +188,7 @@ ARTÍCULO TERCERO.- El Consejo contará con un plazo de 60 días hábiles, conta
 
 ARTÍCULO CUARTO.- El Consejo contará con un plazo de 90 días hábiles, contado a partir de su instalación, para elaborar el manual de procedimientos y funciones.
 
-TRANSITORIOS DEL DECRETO 102
+**TRANSITORIOS DEL DECRETO 102**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -198,7 +198,7 @@ LEY 82, B. O. No. 51, sección IX, de fecha 27 de junio de 2013.
 
 Decreto 102, B. O. No. 50, sección II, de fecha 22 de diciembre de 2016, que adicionan los artículos 8 Bis 1 y 8 Bis 2.
 
-I N D I C E
+INDICE
 
 LEY DE PREVENCIÓN, ATENCIÓN Y COMBATE A LOS PROBLEMAS DE OBESIDAD
 

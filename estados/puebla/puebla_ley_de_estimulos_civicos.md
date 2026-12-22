@@ -96,7 +96,7 @@ Orden Jurídico Poblano
 
 ## TRANSITORIOS
 
-(Del Decreto del H. Congreso del Estado por el que se aprueba la iniciativa de LEY DE ESTIMULOS CIVICOS, publicado en el Periódico Oficial el día viernes 17 de abril de 1987, Número 31, Segunda sección, Tomo CCXXXVI).
+**(Del Decreto del H. Congreso del Estado por el que se aprueba la iniciativa de LEY DE ESTIMULOS CIVICOS, publicado en el Periódico Oficial el día viernes 17 de abril de 1987, Número 31, Segunda sección, Tomo CCXXXVI).**
 
 Artículo primero. Se abroga la Ley de Estímulos y Premios Cívicos “5 de Mayo” y “18 de Noviembre”, publicada en el Periódico Oficial de fecha 19 de noviembre de 1976.
 

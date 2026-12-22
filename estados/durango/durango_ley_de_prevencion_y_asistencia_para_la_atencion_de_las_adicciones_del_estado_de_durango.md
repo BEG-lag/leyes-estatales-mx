@@ -800,13 +800,11 @@ DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ.-PRESIDENTE, DIP. OTNIEL GARCÍA NAVARRO
 
 DECRETO No. 91, LXV LEGISLATURA, PERIÓDICO OFICIAL No. 31, DEL 17 DE ABRIL DE 2011.
 
-\----------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 409, LXVI LEGISLATURA, PERIÓDICO OFICIAL No. 92, DEL 15 DE NOVIEMBRE DE 2015.
 
 ARTÍCULO ÚNICO. Se reforman los artículos 1 fracciones XI y XII; 2, fracciones X, XVII, XXII y XXIII; 13, 26, 27 fracción IX; 28 fracción VI; se modifica el nombre del Capítulo VI, así como el artículo 31; y se adicionan la fracción XIII del artículo 1; fracción XXIV del artículo 2; y un segundo párrafo al artículo 26, todos de la Ley de Prevención y Asistencia para la Atención de las Adicciones del Estado de Durango, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- Esta Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
@@ -817,8 +815,6 @@ El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará y di
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (17) diecisiete días del mes de septiembre del año (2015) dos mil quince.
 
 DIP. JOSÉ ÁNGEL BELTRÁN FÉLIX, PRESIDENTE; DIP. RICARDO DEL RIVERO MARTÍNEZ, SECRETARIO; DIP. ALICÍA GARCÍA VALENZUELA, SECRETARIA.
-
-\----------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 107, LXVII LEGISLATURA, PERIODICO OFICIAL No. 23 DE FECHA 19 DE MARZO DE 2017.
 
@@ -839,8 +835,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo. a los (31) treinta y un días del mes de enero de (2017) dos mil diecisiete.
 
 DIP. JORGE ALEJANDRO SALUM DEL PALACIO, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. SILVIA PATRICIA JIMÉNEZ DELGADO, SECRETARIA. RÚBRICAS.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 295, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 36 DE FECHA 3 DE MAYO DE 2020.
 

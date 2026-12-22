@@ -982,7 +982,7 @@ Artículo Primero. - Para poder percibir aprovechamientos vía infracciones por 
 
 Artículo Segundo.- El monto de las aportaciones establecidas en las leyes de Ingresos contenidas en este Decreto, será ajustado de conformidad con el Acuerdo que publique el Poder Ejecutivo del Estado en el Diario Oficial del Gobierno del Estado, por el que se dará a conocer la fórmula, metodología, justificación de cada elemento, monto y calendario de ministraciones relativos a la distribución de los recursos del Fondo de Aportaciones para la Infraestructura Social Municipal y el monto y calendario de ministraciones del Fondo de Aportaciones para el Fortalecimiento de los Municipios y de las demarcaciones territoriales del Distrito Federal, entre los ayuntamientos del Estado de Yucatán para el Ejercicio Fiscal 2024.
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero. Este decreto y las leyes contenidas en él, entrarán en vigor el día primero de enero del año dos mil veintiséis, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán, y tendrán vigencia hasta el treinta y uno de diciembre del mismo año.
 

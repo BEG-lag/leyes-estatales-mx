@@ -2784,7 +2784,7 @@ En los períodos de receso del Congreso, las protestas que deban rendir quien en
 
 La información relacionada con las declaraciones de situación patrimonial, de declaración de intereses y constancia de presentación de declaración fiscal de las y los servidores públicos del Congreso, deberá presentarse a través de la Plataforma Digital Nacional, de conformidad con lo establecido en la Ley General de Responsabilidades Administrativas.
 
-###### Artículos 235 al 241.
+###### Artículos 235. al 241.
 
 Se derogan.
 
@@ -2884,7 +2884,7 @@ Publicado en el Periódico Oficial del Estado No. 103 del 24 de diciembre de 201
 
 ARTÍCULO PRIMERO.- Se reforma el artículo 96 de la Ley Orgánica del Poder Legislativo del Estado, a efecto de adicionar una fracción XXV a su segundo párrafo.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2906,7 +2906,7 @@ Publicado en el Periódico Oficial del Estado No. 15 del 22 de febrero de 2017
 
 ARTÍCULO QUINCUAGÉSIMO SÉPTIMO.- Se reforman los artículos 237, primer párrafo, y 239 de la Ley Orgánica del Poder Legislativo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de conformidad a lo dispuesto por el último párrafo del artículo 202 de la Constitución Política del Estado de Chihuahua.
 
@@ -2930,7 +2930,7 @@ Publicado en el Periódico Oficial del Estado No. 15 del 22 de febrero de 2017
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 66, fracción X; 123, fracción II; 126, fracción I; y se adiciona al artículo 124, la fracción VIII; al 128, fracción III, un inciso b), y al TÍTULO SEXTO, un CAPÍTULO IX denominado “DE LA DIRECCIÓN DE ARCHIVOS” que contiene el artículo 145 Bis, todos de la Ley Orgánica del Poder Legislativo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- La Junta de Coordinación Política pondrá a consideración del Pleno, para su aprobación, la propuesta de quien ocupará la titularidad de la Dirección de Archivos por lo que respecta al periodo de ejercicio constitucional de la presente Legislatura, treinta días después de la publicación del presente Decreto.
 
@@ -2954,7 +2954,7 @@ Publicado en el Periódico Oficial del Estado No. 93 del 22 de noviembre de 2017
 
 ARTÍCULO PRIMERO.- Se reforman los artículos 87, segundo párrafo; 105; 106, primer párrafo; 107, y 128, fracción III e inciso b); se adiciona a los artículos 106, párrafo tercero una fracción VII; y 128, fracción III, un inciso c), todos de la Ley Orgánica del Poder Legislativo del Estado de Chihuahua.
 
-A R T Í C U L O S T R A N S I T O R I O S
+**ARTÍCULOS TRANSITORIOS**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2978,7 +2978,7 @@ ARTÍCULO PRIMERO.- Se REFORMAN los artículos 66, fracción X; 125; 128, segund
 
 ARTÍCULO SEGUNDO.- Se REFORMA el artículo 8, primer párrafo; y se DEROGAN los artículos 8, segundo párrafo; 9 y 10 de la Ley de Auditoría Superior del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3024,7 +3024,7 @@ Publicado en el Periódico Oficial del Estado No. 77 del 26 de septiembre de 201
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 126, fracción III; 130, fracción XIX; 139, primer párrafo; 140, fracción VI; 141, párrafo primero y fracción V; 142 y 220; se adicionan a los artículos 130, la fracción XX; y 141, con un segundo párrafo; se deroga del artículo 140, la fracción III, todos de la Ley Orgánica del Poder Legislativo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3048,7 +3048,7 @@ Publicado en el Periódico Oficial del Estado No. 78 del 29 de septiembre de 201
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 118; 128, fracción III, sus incisos a) y c); se adiciona al artículo 129, la fracción XXIII; y se derogan del artículo 128, las fracciones II y V; todos de la Ley Orgánica del Poder Legislativo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su aprobación.
 
@@ -3070,7 +3070,7 @@ Publicado en el Periódico Oficial del Estado No. 8 del 26 de enero de 2019
 
 ARTÍCULO PRIMERO.- Se reforman los artículos 62, párrafos tercero y cuarto; 66, fracción X; 79, fracción XI; 101, fracciones IV y VII; 102, 112; 124, fracción II; 128, fracción III, inciso a); 129, fracción XXIII; del Título Sexto, la denominación del Capítulo III; 130, su párrafo primero, y fracciones X, XIV, XVIII y XX; 138; 139, párrafo primero; 140, fracción VI; 143, párrafo primero; 145 Bis, párrafo primero; 168; 181, fracción II; 196, párrafo segundo; 219, 220; 235, fracción III; y 242. Se adicionan a los artículos 129, las fracciones XXIV a la XXVII; y al 130, las fracciones XXI a la XXX. Se derogan de los artículos 124, su fracción III; del Título Sexto, el Capítulo IV; y el 131, todos de la Ley Orgánica del Poder Legislativo del Estado de Chihuahua.
 
-A R T Í C U L O S T R A N S I T O R I O S
+**ARTÍCULOS TRANSITORIOS**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3104,7 +3104,7 @@ Publicado en el Periódico Oficial del Estado No. 21 del 13 de marzo de 2019
 
 ARTÍCULO SÉPTIMO.- Se REFORMA el artículo 222 de la Ley Orgánica del Poder Legislativo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3124,7 +3124,7 @@ DECRETO No. LXVI/RFLEY/0333/2019 II P.O., por medio del cual se reforman y adici
 
 ARTÍCULO PRIMERO.- Se reforman los artículos 94, fracción III; 98, párrafo segundo; del Título Quinto, la denominación de su Capítulo IV y 115. Se adiciona al artículo 97, un tercer párrafo, y un artículo 115 bis, todos de la Ley Orgánica del Poder Legislativo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3148,7 +3148,7 @@ ARTÍCULO PRIMERO.- Se REFORMAN los artículos 119 y 120, primer párrafo; y se 
 
 ARTÍCULO SEGUNDO.- Se REFORMAN los artículos 13, fracción III, y 70; y se ADICIONA el artículo 55, con un tercer párrafo, todos del Reglamento Interior y de Prácticas Parlamentarias del Poder Legislativo.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3170,7 +3170,7 @@ Publicado en el Periódico Oficial No. 72 del 7 de septiembre de 2019
 
 ARTÍCULO SEGUNDO.- Se REFORMAN las fracciones II a XI y se DEROGAN las fracciones XII y XIII del artículo 114 de la Ley Orgánica del Poder Legislativo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, sin perjuicio de lo previsto en los transitorios siguientes.
 
@@ -3206,7 +3206,7 @@ Publicado en el Periódico Oficial del Estado No. 13 del 12 de febrero de 2020
 
 ARTÍCULO ÚNICO.- Se REFORMA del Título Decimocuarto, la denominación de su Capítulo I, y el artículo 234; y se DEROGAN los artículos del 235 al 241, todos de la Ley Orgánica del Poder Legislativo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3228,7 +3228,7 @@ Publicado en el Periódico Oficial del Estado No. 40 del 19 de mayo de 2021
 
 ARTÍCULO ÚNICO.- Se derogan del Título Undécimo, el Capítulo II y los artículos 219 y 220, así como del Título Decimocuarto, el Capítulo II y los artículos 242, 243 y 244, todos de la Ley Orgánica del Poder Legislativo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3252,7 +3252,7 @@ ARTÍCULO PRIMERO.- Se REFORMA el artículo 168; se ADICIONAN a los artículos 1
 
 ARTÍCULO SEGUNDO.- Se REFORMA del artículo 77, fracción III, y el segundo párrafo; se ADICIONAN al Título Cuarto, un Capítulo III, y el artículo 74 BIS; y al artículo 77, la fracción IV; todos del Reglamento Interior y de Prácticas Parlamentarias del Poder Legislativo.
 
-**T R A N S I T O R I O**
+**TRANSITORIO**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor a los 90 días después de su publicación en el Periódico Oficial del Estado.
 
@@ -3350,7 +3350,7 @@ ARTÍCULO PRIMERO.- Se ADICIONA al artículo 147, un párrafo segundo, de la Ley
 
 ARTÍCULO SEGUNDO.- Se REFORMA el artículo 56, párrafo primero; y se ADICIONAN al artículo 90, un párrafo tercero que comprende los apartados A y B, que en el primer caso incluye las fracciones I a la IV y en el segundo, las fracciones I a la XII, ambos del Reglamento Interior y de Prácticas Parlamentarias del Poder Legislativo.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3422,7 +3422,7 @@ Publicado en el Periódico Oficial del Estado No. 93 del 21 de noviembre de 2026
 
 ARTÍCULO ÚNICO.- Se adiciona al artículo 96, segundo párrafo, una fracción XXXV, de la Ley Orgánica del Poder Legislativo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -3544,46 +3544,46 @@ TÍTULO DECIMOQUINTO DEL RÉGIMEN PATRIMONIAL DEL CONGRESO CAPÍTULO ÚNICO DISP
 
 ARTÍCULOS TRANSITORIOS | DEL PRIMERO AL QUINTO
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0024/2016 I P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0024/2016 I P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.E. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.E. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0331/2017 II P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0331/2017 II P.O. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0416/2017 I P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0416/2017 I P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0797/2018 XII P.E. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0797/2018 XII P.E. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0851/2018 XVI P.E. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0851/2018 XVI P.E. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0872/2018 XVII P.E. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0872/2018 XVII P.E. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0009/2018 I P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0009/2018 I P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0271/2019 I P.E. | DEL PRIMERO AL SEXTO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0271/2019 I P.E. | DEL PRIMERO AL SEXTO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0032/2018 I P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0032/2018 I P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0333/2019 II P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0333/2019 II P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0367/2019 II P.E. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0367/2019 II P.E. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/EXLEY/0379/2019 I P.O. | DEL PRIMERO AL OCTAVO
+**TRANSITORIOS DEL DECRETO No. LXVI/EXLEY/0379/2019 I P.O. | DEL PRIMERO AL OCTAVO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0670/2020 III P.E. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0670/2020 III P.E. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/1015/2021 II P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/1015/2021 II P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0190/2022 I P.E. | ÚNICO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0190/2022 I P.E. | ÚNICO**
 
-TRANSITORIOS DEL DECRETO No. LXVII/RFLEY/0279/2022 III P.E. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXVII/RFLEY/0279/2022 III P.E. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO LXVII/RFLYC/0650/2023 /2023 I P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO LXVII/RFLYC/0650/2023 /2023 I P.O. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO LXVII/RFLEY/0912/2024 XIV P.E. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO LXVII/RFLEY/0912/2024 XIV P.E. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO LXVII/RFLEY/0915/2024 XIV P.E. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO LXVII/RFLEY/0915/2024 XIV P.E. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO LXVIII/RFLEY/001582024 I P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO LXVIII/RFLEY/001582024 I P.O. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIO DEL DECRETO LXVIII/RFLEY/0580/2026 I P.O | DEL PRIMERO AL TERCERO
+**TRANSITORIO DEL DECRETO LXVIII/RFLEY/0580/2026 I P.O | DEL PRIMERO AL TERCERO**

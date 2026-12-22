@@ -542,9 +542,7 @@ EL SECRETARIO GENERAL DE GOBIERNO
 
 LIC. DIEGO VALADÉS
 
-\- - - - - - - - -
-
-TRANSITORIOS DE LAS REFORMAS:
+**TRANSITORIOS DE LAS REFORMAS:**
 
 (Del Decreto No. 156, publicado en el P.O. No. 099 de 16 de Agosto de 2002).
 
@@ -579,5 +577,3 @@ e) Si existieran menores de doce años privados de su libertad, se ordenará su 
 (Del Decreto No. 408, publicado en el P.O. No. 053 de 27 de abril de 2018).
 
 ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
-
-\- - - - - - - - - - - -

@@ -440,7 +440,7 @@ IV.- El arresto hasta por treinta y seis horas.
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE LA PROCURADURÍA DE PROTECCIÓN DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el viernes 31 de agosto de 2018, Número 23, Octava Sección, Tomo DXX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE LA PROCURADURÍA DE PROTECCIÓN DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el viernes 31 de agosto de 2018, Número 23, Octava Sección, Tomo DXX).**
 
 PRIMERO.- El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.
 

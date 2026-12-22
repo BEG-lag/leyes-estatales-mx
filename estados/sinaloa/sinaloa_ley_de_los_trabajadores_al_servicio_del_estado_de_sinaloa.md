@@ -1696,13 +1696,13 @@ LIC. ELEUTERIO RÍOS ESPINOZA
 
 \------OoOoOoO----
 
-TRANSITORIOS DE LAS REFORMAS
+**TRANSITORIOS DE LAS REFORMAS**
 
-(Del Decreto 262, publicado en el Periódico Oficial. No. 015 del 04 de febrero del 2009).
+**(Del Decreto 262, publicado en el Periódico Oficial. No. 015 del 04 de febrero del 2009).**
 
 ARTÍCULO ÚNICO.- El presente decreto iniciará su vigencia un día después de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
 
-(Del Decreto No. 442 publicado en el Periódico Oficial No. 151 del 18 de diciembre del 2015).
+**(Del Decreto No. 442 publicado en el Periódico Oficial No. 151 del 18 de diciembre del 2015).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 

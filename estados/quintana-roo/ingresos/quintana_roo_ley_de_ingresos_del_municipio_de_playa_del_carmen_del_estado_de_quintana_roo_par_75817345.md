@@ -286,7 +286,19 @@ Aprovechamientos no Comprendidos en la Ley de Ingresos
 
 Pendientes de Liquidación o Pago
 
-INGRESOS POR VENTA DE BIENES, PRESTACIÓN DE SERVICIOS Y OTROS INGRESOS Ingresos por Venta de Bienes y Prestación de Servicios de Instituciones Públicas de Seguridad Social Ingresos por Venta de Bienes y Prestación de Servicios de Empresas Públicas del Estado
+INGRESOS POR VENTA DE BIENES, PRESTACIÓN DE
+
+7 0
+
+SERVICIOS Y OTROS INGRESOS Ingresos por Venta de Bienes y Prestación de Servicios de
+
+71 0
+
+Instituciones Públicas de Seguridad Social Ingresos por Venta de Bienes y Prestación de Servicios de
+
+72 0
+
+Empresas Públicas del Estado
 
 Ingresos por Venta de Bienes y Prestación de Servicios de
 

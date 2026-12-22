@@ -4,7 +4,7 @@ slug: yucatan_ley_de_salud_del_estado_de_yucatan
 kind: ley
 jurisdiction: Yucatán
 last_reform: '2026-06-29'
-articles: 427
+articles: 429
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/75f0e9_Ley%20de%20Salud%20del%20Estado%20de%20Yucat%C3%A1n%20(%C3%BAlt%20ref%2029-junio-2026).doc
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
@@ -362,7 +362,9 @@ Los ingresos que obtenga el Estado por la prestación de los servicios en materi
 
 El Gobierno del Estado y los Municipios, en los términos de los convenios que se celebren, darán prioridad a los problemas de salud pública que se presenten en la entidad.
 
-Artículo 7- Ñ.- El Estado podrá celebrar convenios de coordinación y cooperación sanitaria con los Gobiernos de los Estados circunvecinos, sobre aquellas materias que sean de interés común.
+###### Artículo 7- Ñ.
+
+El Estado podrá celebrar convenios de coordinación y cooperación sanitaria con los Gobiernos de los Estados circunvecinos, sobre aquellas materias que sean de interés común.
 
 ###### Artículo 7-O.
 
@@ -2608,7 +2610,9 @@ Las demás dependencias y entidades públicas en el Estado, coadyuvarán a la vi
 
 El acto u omisión contrario a los preceptos de esta Ley y a las disposiciones que de ella emanen, podrá ser objeto de orientación y educación de los infractores con independencia de que se apliquen, si procediere, las medidas de seguridad y sanciones correspondientes en estos casos.
 
-Artículo 275 – Ñ.- La vigilancia sanitaria se llevará a cabo mediante visitas de verificación, a cargo del personal expresamente autorizado por la autoridad sanitaria estatal, quien deberá verificar físicamente el cumplimiento de ésta Ley y demás disposiciones legales aplicables, de conformidad con las prescripciones de las mismas.
+###### Artículo 275 – Ñ.
+
+La vigilancia sanitaria se llevará a cabo mediante visitas de verificación, a cargo del personal expresamente autorizado por la autoridad sanitaria estatal, quien deberá verificar físicamente el cumplimiento de ésta Ley y demás disposiciones legales aplicables, de conformidad con las prescripciones de las mismas.
 
 ###### Artículo 275 – O.
 
@@ -3146,7 +3150,7 @@ Publicado en el Diario Oficial el 9 de Julio de 2007
 
 ARTÍCULO ÚNICO.- Se reforma y se le adiciona denominación al Capítulo Único del Título Primero; se reforma el artículo 1; se adiciona una fracción al artículo 2 y se reforman las fracciones II, III, IV, V, VI y VII; se reforma la fracción V del artículo 3; se reforma y adiciona un párrafo al artículo 5; se reforma el artículo 7 en sus fracciones XVIII, XIX, y XX del Apartado A, y las fracciones XVIII y XIX del Apartado B, adicionándole una fracción XX; se adiciona un Capítulo II al Título Primero, denominado “Del Sistema de Salud”, comprendiendo los artículos del 7-A al 7-G; se adiciona un Capítulo III al Título Primero, denominado “De la Coordinación y Competencias”, que contiene los artículos del 7-H al 7-R; se derogan los artículos del 8 al 26; se modifica la denominación del Capítulo I y del Título Tercero; se reforma el artículo 27; se adiciona un artículo 28-A; se derogan los artículos 36 y 37; se modifica la denominación del Capítulo III, del Título Tercero; se reforman las fracciones I, II, III y IV del artículo 38; se modifica la denominación del Capítulo IV del Título Tercero y se reestructura, dividiéndose el capítulo en dos partes, comprendiendo del artículo 49 al 55, el Capítulo IV y los numerales del 56 al 61 en el Capítulo V, denominado de la “De la Participación Comunitaria”; se reforma el artículo 49 y 54; asimismo, el actual Capítulo V, se convierte en el Capítulo VI, recorriéndose en su orden los subsecuentes, para quedar con 8 Capítulos dicho Título; se reforman los artículos 56, 57 en su fracción II y 59; se modifica la denominación del Capítulo VII del Título Tercero; se reforman los artículos 76 y 86; se modifica la denominación del Título Quinto y se reforma y se le adiciona denominación al Capítulo Único; se reforma el artículo 91; se adiciona un Capítulo II al Título Quinto, conteniendo los artículos 95-A y 95-B; se derogan los artículos 96 y 97; se reforma la denominación del Capítulo I y del Título Séptimo; se reforma el artículo 98 y 99; se derogan los artículos 134 y 135, del 137 al 140, del 142 al 144, 146 y 147, 152, del 154 al 178; se modifica la denominación del Capítulo I y V del Título Décimo Segundo; se reforman los artículos 202 y 204; se adiciona un Capítulo XIX al Título Décimo Segundo, conteniendo los artículos del 253-A al 253-F; se modifica la denominación del Capítulo I dividiéndose en Secciones Primera, Segunda y Tercera, del Título Décimo Tercero; se adiciona un tercer párrafo al artículo 255; se reforma el artículo 259; se adiciona el artículo 259-A; se reforma el artículo 272 y 273; se crea un Capítulo II al Título Décimo Tercero, conteniendo los artículos del 275-A al 275-K; se crea un Capítulo III al mismo Título, conteniendo los artículos del 275-L al 275-V; se derogan los artículos del 276 al 287; se reforma la fracción V del artículo 310; se reforman los artículos 313, 315, 317 y 321; todos de la Ley de Salud del Estado de Yucatán, para quedar como sigue:
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 ARTÍCULO PRIMERO.- Este Decreto entrará en vigor, el día siguiente al de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -3178,7 +3182,7 @@ ARTÍCULO PRIMERO.- Se reforma la fracción XX, del apartado B, del artículo 41
 
 ARTICULO SEGUNDO.- Se adiciona un último párrafo al artículo 275-G de la Ley de Salud del Estado de Yucatán, para quedar como sigue:
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 ARTÍCULO PRIMERO.- Este Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -3218,7 +3222,7 @@ ARTÍCULO TERCERO.- Se reforma el primer párrafo y la fracción XII del artícu
 
 ARTÍCULO CUARTO.- Se reforma la fracción XI del artículo 7 y la fracción III del artículo 62, ambos de la Ley de Salud del Estado de Yucatán, para quedar de la siguiente manera:
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 ARTÍCULO PRIMERO.- Este Decreto entrará en vigor el 1 de enero del año 2012, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -3252,7 +3256,7 @@ ARTÍCULO PRIMERO.- Se expide la Ley para la Prevención, Combate y Erradicació
 
 ARTÍCULO SEGUNDO.- Se reforma la fracción IV y se adiciona la fracción V del artículo 73; así como la fracción III del artículo 100, ambos de la Ley de Salud del Estado de Yucatán, para quedar como sigue:
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 Artículo Primero.- El presente Decreto entrará en vigor a los 120 días posteriores a su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -3736,7 +3740,7 @@ Por el que se modifica la Ley de Salud del Estado de Yucatán, en materia de est
 
 Artículo único. Se adiciona un párrafo segundo al artículo 253-A, y se reforma el párrafo primero del artículo 275-G todos de la Ley de Salud del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s:**
+**Transitorio s:**
 
 Artículo primero. Entrada en vigor.
 
@@ -3814,7 +3818,7 @@ Publicado en el Diario Oficial del Gobierno del Estado
 
 el 09 de diciembre de 2020.
 
-D E C R E T O
+DECRETO
 
 Por el que se modifica la Ley de Salud, la Ley de Educación y la Ley de Nutrición y Combate a la Obesidad, todas del Estado de Yucatán, en materia de combate a la obesidad
 
@@ -3824,7 +3828,7 @@ Artículo segundo. Se adiciona la fracción XL al artículo 33 de la Ley de Educ
 
 Artículo tercero. Se adiciona la fracción XXII Bis al artículo 4; se reforma el párrafo segundo del artículo 17; se adiciona la fracción XIV Bis al artículo 18, y se reforma la fracción XXIV, se adicionan las fracciones XXV, XXVI y XVII, recorriéndose la actual fracción XXV para pasar a ser XXVIII del artículo 34, todos de la Ley de Nutrición y Combate a la Obesidad del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Vigencia
 
@@ -3862,7 +3866,7 @@ Publicado en el Diario Oficial del Gobierno del Estado
 
 el 09 de diciembre de 2020.
 
-D E C R E T O
+DECRETO
 
 Por el que se reforma la Ley de Salud y la Ley de Educación, ambas del Estado de Yucatán, en materia de salud bucodental.
 
@@ -3898,7 +3902,7 @@ Publicado en el Diario Oficial del Gobierno del Estado
 
 el 04 de enero de 2021.
 
-D E C R E T O
+DECRETO
 
 Por el que se modifica la Ley de Mejora Regulatoria para el Estado de Yucatán, la Ley de Salud del Estado de Yucatán, la Ley de Vías Terrestres del Estado de Yucatán, la Ley de Actos y Procedimientos Administrativos del Estado de Yucatán, la Ley de Protección al Medio Ambiente del Estado de Yucatán, la Ley de Gestión Integral de los Residuos en el Estado de Yucatán y la Ley que crea el Instituto de Seguridad Jurídica Patrimonial del Estado de Yucatán, en materia de mejora regulatoria y simplificación administrativa.
 
@@ -4210,9 +4214,19 @@ DADO EN LA SEDE DEL RECINTO DEL PODER LEGISLATIVO EN LA CIUDAD DE MÉRIDA, YUCAT
 
 Y, por tanto, mando se imprima, publique y circule para su conocimiento y debido cumplimiento.
 
-Se expide este decreto en la sede del Poder Ejecutivo, en Mérida, Yucatán, a 29 de mayo de 2024. (RÚBRICA)Abog. María Dolores Fritz SierraEncargada del Despacho del Gobernador, conforme a los artículos 50, párrafo tercero, y 61, párrafo segundo, de la Constitución Política del Estado de Yucatán y 18, y 30, fracción VI, del Código de la Administración Pública de Yucatán(RÚBRICA)Abog. María Dolores Fritz SierraEncargada del Despacho del Gobernador, conforme a los artículos 50, párrafo tercero, y 61, párrafo segundo, de la Constitución Política del Estado de Yucatán y 18, y 30, fracción VI, del Código de la Administración Pública de Yucatán
+Se expide este decreto en la sede del Poder Ejecutivo, en Mérida, Yucatán, a 29 de mayo de 2024.
 
-(RÚBRICA)Ing. Roberto Eduardo Suárez Coldwell Secretario de Administración y Finanzas en ejercicio de las funciones que le corresponden a la secretaria general de Gobierno, conforme al artículo 60 y 61, párrafo segundo, de la Constitución Política del Estado de Yucatán y 31, fracción I, del Código de la Administración Pública de Yucatán(RÚBRICA)Ing. Roberto Eduardo Suárez Coldwell Secretario de Administración y Finanzas en ejercicio de las funciones que le corresponden a la secretaria general de Gobierno, conforme al artículo 60 y 61, párrafo segundo, de la Constitución Política del Estado de Yucatán y 31, fracción I, del Código de la Administración Pública de Yucatán
+(RÚBRICA)
+
+Abog. María Dolores Fritz Sierra
+
+Encargada del Despacho del Gobernador, conforme a los artículos 50, párrafo tercero, y 61, párrafo segundo, de la Constitución Política del Estado de Yucatán y 18, y 30, fracción VI, del Código de la Administración Pública de Yucatán
+
+(RÚBRICA)
+
+Ing. Roberto Eduardo Suárez Coldwell
+
+Secretario de Administración y Finanzas en ejercicio de las funciones que le corresponden a la secretaria general de Gobierno, conforme al artículo 60 y 61, párrafo segundo, de la Constitución Política del Estado de Yucatán y 31, fracción I, del Código de la Administración Pública de Yucatán
 
 Decreto 174/2026
 
@@ -4228,7 +4242,7 @@ Artículo segundo. Se reforman el párrafo primero del artículo 11, y las fracc
 
 Artículo tercero. Se reforman las fracciones I y XIV del artículo 36 de la Ley de Nutrición y Combate a la Obesidad para el Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 

@@ -4,7 +4,7 @@ slug: durango_ley_para_la_prevencion_y_gestion_integral_de_residuos_del_estado_d
 kind: ley
 jurisdiction: Durango
 last_reform: '2021-12-26'
-articles: 145
+articles: 148
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20PARA%20LA%20PREVENCION%20Y%20GESTION%20DE%20RESIDUOS.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
@@ -742,11 +742,15 @@ La limpieza o barrido de áreas y vialidades públicas, así como la recolecció
 
 *ADICIONADO POR DEC. 65, P.O. 103 BIS DEL 26 DE DICIEMBRE DE 2021.*
 
-ARTÍCULO 37 SÉXIES. La recolección de residuos sólidos urbanos se realizará de acuerdo a las disposiciones administrativas que expidan las autoridades municipales, las que deberán establecer la periodicidad con la que ocurrirá, los horarios y días en los que tendrá lugar, así como las rutas que se seguirán y los puntos en los que tendrá lugar.
+###### ARTÍCULO 37 SÉXIES.
+
+La recolección de residuos sólidos urbanos se realizará de acuerdo a las disposiciones administrativas que expidan las autoridades municipales, las que deberán establecer la periodicidad con la que ocurrirá, los horarios y días en los que tendrá lugar, así como las rutas que se seguirán y los puntos en los que tendrá lugar.
 
 *ADICIONADO POR DEC. 65, P.O. 103 BIS DEL 26 DE DICIEMBRE DE 2021.*
 
-ARTÍCULO 37 SÉPTIES. La recolección de residuos de manejo especial es obligación de sus generadores, quienes podrán contratar a una empresa de servicio de manejo, autorizada por la Secretaría; para la realización de esta etapa.
+###### ARTÍCULO 37 SÉPTIES.
+
+La recolección de residuos de manejo especial es obligación de sus generadores, quienes podrán contratar a una empresa de servicio de manejo, autorizada por la Secretaría; para la realización de esta etapa.
 
 *ADICIONADO POR DEC. 65, P.O. 103 BIS DEL 26 DE DICIEMBRE DE 2021.*
 
@@ -1270,7 +1274,9 @@ El almacenamiento de neumáticos desechados deberá realizarse separando por tam
 
 Los almacenadores o plantas de transformación de neumáticos desechados deberán de contar con las autorizaciones correspondientes. La Secretaría deberá de llevar un control y listado actualizado de los almacenadores o plantas de transformación.
 
-ARTÍCULO 82 SÉXIES. Se deroga.
+###### ARTÍCULO 82 SÉXIES.
+
+Se deroga.
 
 *DEROGADO POR DEC. 65, P.O. 103 BIS DEL 26 DE DICIEMBRE DE 2021.*
 
@@ -1842,8 +1848,6 @@ DIP. SALVADOR CALDERÓN GUZMÁN, PRESIDENTE., DIP. LORENZO MARTÍNEZ DELGADILLO,
 
 DECRETO 390, 63 LEGISLATURA, PERIÓDICO OFICIAL 4 DE FECHA 12/07/2007
 
-\-------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No.129, LXVI LEGISLATURA, PERIÓDICO OFICIAL No. 20 BIS DE FECHA 9 DE MARZO DE 2014.
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 1 y 5 fracción I de la Ley para la Prevención y Gestión de Residuos del Estado de Durango para quedar como sigue:
@@ -1859,8 +1863,6 @@ El Ciudadano Gobernador Constitucional del Estado sancionará, promulgará y dis
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (06) seis días del mes de Marzo del año (2014) dos mil catorce.
 
 Dip. Carlos Emilio contreras Galindo, Presidente; Dip. Ricardo del rivero Martínez, SECRETARIO; DIP. LUIS IVÁN GURROLA VEGA, SECRETARIO. RÚBRICAS.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 157, LXVII LEGISLATURA, PERIODICO OFICIAL No. 51 DE FECHA 25 DE JUNIO DE 2017.
 
@@ -1879,8 +1881,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de
 Durango, Dgo. a los (25) veinticinco días del mes de mayo de (2017) dos mil diecisiete.
 
 DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ, PRESIDENTA; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. MAR GRECIA OLIVA GUERRERO, SECRETARIA. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 145, LXVIII LEGISLATURA, PERIODICO OFICIAL 28 EXT. DE FECHA 15 DE OCTUBRE DE 2019.
 
@@ -1902,8 +1902,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GABRIELA HERNÁNDEZ LÓPEZ, PRESIDENTA; DIP. ALEJANDRO JURADO FLORES, SECRETARIO; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 191, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 92 DE FECHA 17 DE NOVIEMBRE DE 2019.
 
 ARTÍCULO ÚNICO.- Se reforman las fracciones XVIII y XIX, y se adiciona la fracción XX del artículo 10 de la Ley para la Prevención y Gestión de Residuos del Estado de Durango.
@@ -1919,8 +1917,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (23) veintitrés días del mes de octubre del año (2019) dos mil diecinueve.
 
 DIP. GABRIELA HERNÁNDEZ LÓPEZ, PRESIDENTA; DIP. ELIA DEL CARMEN TOVAR VALERO, SECRETARIA; DIP. MARIA ELENA GONZALEZ RIVERA, SECRETARIA. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 366, LXVIII LEGILATURA, PERIODICO OFICIAL No. 93 DE FECHA 19 DE NOVIEMBRE DE 2020.
 
@@ -1940,8 +1936,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. RIGOBERTO QUIÑONEZ SAMANIEGO, PRESIDENTE; DIP. FRANCISCO JAVIER IBARRA JAQUEZ, SECRETARIO; DIP. JOSÉ LUIS ROCHA MEDINA, SECRETARIO. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 525, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 40 DE FECHA 20 DE MAYO DE 2021.
 
 SEGUNDO: Que reforma las fracciones VIII y IX y adiciona la fracción X al artículo 20 de la Ley para la Prevención y Gestión Integral de los Residuos del Estado de Durango.
@@ -1957,8 +1951,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (22) veintidós días del mes de abril del año (2021) dos mil veintiuno.
 
 DIP. MARÍA ELENA GONZÁLEZ RIVERA, PRESIDENTE; DIP. LUIS GREGORIO MORENO MORALES, SECRETARIO; DIP. NANCI CAROLINA VÁSQUEZ LUNA, SECRETARIA. RÚBRICAS.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 526, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 40 DE FECHA 20 DE MAYO DE 2021.
 
@@ -1980,7 +1972,7 @@ DIP. MARÍA ELENA GONZÁLEZ RIVERA, PRESIDENTE; DIP. LUIS GREGORIO MORENO MORALE
 
 ÚNICO: Se Reforma la fracción XV del artículo 3, las fracciones IV, X y XXIII del artículo 5, el primer párrafo del artículo 6, las fracciones VI y VIII del artículo 7, el primer párrafo del artículo 8 BIS, la fracción XIII del artículo 9, 38, 41, 49, la fracción V del articulo 82 TER, primer párrafo y las fracciones III, VII y VIII del artículo 85, 88, 89, 91, primer párrafo y fracción IV del artículo 92, primer párrafo del artículo 93, 94, 96, tercer párrafo del artículo 97, 102, 103, 108, tercer párrafo del artículo 109, segundo y tercer párrafo del artículo 110, 111, 112 y 113; Se Adiciona la fracción XLVI al artículo 3, los artículos 37 BIS, 37 TER, 37 QUATER, 37 QUINQUIES, 37 SEXIES, 37 SEPTIES, 37 OCTIES, 37 NONIES, 37 DECIES, 40 BIS, el Titulo Noveno denominado DE LOS PLANES DE MANEJO, así como los artículos del 114 al 131; Se Derogan la fracción XLIV del artículo 3, la fracción X del artículo 7, la fracción IV del artículo 8, , el articulo 82 SEXIES todos de la Ley para la Prevención y Gestión Integral de Residuos del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -1995,8 +1987,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Congreso del Estado, en Victoria de Durango, Dgo., a los 14 (catorce) días del mes de diciembre del año de 2021 (dos mil veintiuno).
 
 DIP. GERARDO GALAVIZ MARTÍNEZ, PRESIDENTE; DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ, SECRETARIA; DIP. ALEJANDRA DEL VALLE RAMÍREZ, secretaria. RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 449, LXX LEGISLATURA, PERIODICO OFICIAL No. 87 BIS DE FECHA 29 DE OCTUBRE DE 2026.
 

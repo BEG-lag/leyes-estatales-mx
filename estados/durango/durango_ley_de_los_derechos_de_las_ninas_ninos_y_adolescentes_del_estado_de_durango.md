@@ -1988,8 +1988,6 @@ DIP. CARLOS EMILIO CONTRERAS GALINDO, PRESIDENTE; DIP. OCTAVIO CARRETE CARRETE, 
 
 DECRETO 336, LXVI LEGISLATURA, PERIODICO OFICIAL 21 BIS DE FECHA 12 DE MARZO DE 2015.
 
-\------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 286, LXVII LEGISLATURA, PERIODICO OFICIAL No. 98 DE FECHA 7 DE DICIEMBRE DE 2017.
 
 ARTÍCULO ÚNICO.- Se reforman la fracción XIV del artículo 37, y las fracciones III, IV, V, y el último párrafo del artículo 78; y se adicionan la fracción IX del artículo 5 recorriéndose las demás fracciones en lo subsecuente, un segundo párrafo a la fracción III del artículo 37, y la fracción VI del artículo 78, todos de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Durango.
@@ -2006,13 +2004,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. ROSA MARÍA TRIANA MARTÍNEZ, SECRETARIA; DIP. ELIA ESTRADA MACÍAS, SECRETARIA. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 71, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 22 DE FECHA 17 DE MARZO DE 2019.
 
 ARTÍCULO ÚNICO.- Se reforma la fracción III del artículo 1; se adiciona una fracción XXIV al artículo 5 recorriéndose el orden de las fracciones subsecuentes y se reforma la fracción XXVI antes XXV del mismo artículo; se reforma el tercer párrafo del artículo 18; se reforma la fracción IV del artículo 63; se modifica la denominación del inciso a, apartado D del artículo 80, para quedar como fracción I, y se reforma el tercer párrafo del mismo artículo; se reforma el primer y segundo párrafo del artículo 82, y se adicionan al mismo las fracciones I, III, XI, XVI, XVII, XVIII y XIX, recorriéndose de forma subsecuente las fracciones anteriores para ocupar el lugar que les corresponde, asimismo se reforman las fracciones II, IV, VI, VII, VIII, XII, XIII, XIV y XX antes I, II, IV, V, VI, IX, X, XI y XIII respectivamente, igualmente se adicionan a dicho artículo dos últimos párrafos; se adicionan un segundo y tercer párrafo al artículo 83; se adicionan los artículos 83 BIS, 83 BIS 1, 83 BIS 2, 83 BIS 3 y 83 BIS 4, todos de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Durango, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -2030,8 +2026,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. LUIS IVÁN GURROLA VEGA, PRESIDENTE; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. FRANCISCO JAVIER IBARRA JAQUEZ, SECRETARIO. RÚBRICAS.
 
-\-------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 319, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 36 DE FECHA 3 DE MAYO DE 2020.
 
 ARTÍCULO ÚNICO. Se adicionan la fracción XXIX al artículo 5 y la fracción XIII al artículo 52 de la Ley de los Derechos de las Niñas, Niños y Adolescentes del Estado de Durango.
@@ -2047,8 +2041,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (05) cinco días del mes de mayo del año (2020) dos mil veinte.
 
 DIP. MARIA ELENA GONZÁLEZ RIVERA, PRESIDENTA; DIP. NANCI CAROLINA VASQUEZ LUNA, SECRETARIA; DIP. ALEJANDRO JURADO FLORES, SECRETARIO. RÚBRICAS.
-
-\-------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 320, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 36 DE FECHA 4 DE MAYO DE 2020.
 
@@ -2066,8 +2058,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MARIA ELENA GONZÁLEZ RIVERA, PRESIDENTA; DIP. NANCI CAROLINA VASQUEZ LUNA, SECRETARIA; DIP. ALEJANDRO JURADO FLORES, SECRETARIO. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 318, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 38 DEL 10 DE MAYO DE 2020.
 
 ARTÍCULO ÚNICO. Se adiciona fracción XXI y se reforma el último párrafo del artículo 10, de la Ley de los Derechos de las Niñas, Niños y Adolescentes del Estado de Durango.
@@ -2083,8 +2073,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (05) cinco días del mes de mayo del año (2020) dos mil veinte.
 
 DIP. MARIA ELENA GONZÁLEZ RIVERA, PRESIDENTA; DIP. NANCI CAROLINA VASQUEZ LUNA, SECRETARIA; DIP. ALEJANDRO JURADO FLORES, SECRETARIO. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------
 
 DEC. 394, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 93 DE FECHA 19 DE NOVIEMBRE DE 2020.
 
@@ -2102,8 +2090,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. RIGOBERTO QUIÑONEZ SAMANIEGO, PRESIDENTE; DIP. CINTHYA LETICIA MARTELL NEVÁREZ, SECRETARIA; DIP. JOSÉ LUIS ROCHA MEDINA, SECRETARIO. RÚBRICAS.
 
-\--------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 500, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 28 DE FECHA 8 DE ABRIL DE 2021.
 
 ARTÍCULO ÚNICO. Se reforman las fracciones XXIX del artículo 5; XII y XIII del artículo 37; III del artículo 39; III del artículo 71; y se adicionan la fracción VI al artículo 32; y un cuarto párrafo al artículo 43, todos de la Ley de los Derechos de las Niñas, Niños y Adolescentes del Estado de Durango.
@@ -2120,13 +2106,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTA; DIP. MARÍA ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. CINTHYA LETICIA MARTELL NEVAREZ, SECRETARIA. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 501, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 28 DE FECHA 8 DE ABRIL DE 2021.
 
 ARTÍCULO ÚNICO: Se adiciona la fracción XXII al artículo 37, reformándose las fracciones XX y XXI del mismo, de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. - El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -2137,14 +2121,12 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (03) tres días del mes de marzo del año (2021) dos mil veintiuno.
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTA; DIP. MARIA ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. CINTHYA LETICIA MARTELL NEVÁREZ, SECRETARIA. RÚBRICAS.
-
-\-------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 502, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 28 DE FECHA 8 DE ABRIL DE 2021.
 
 ARTÍCULO ÚNICO: Se reforman los artículos 4 y 41 y se le adiciona un último párrafo a este mismo, ambos de la Ley de los Derechos de las Niñas, Niños y Adolescentes del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. - El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -2155,8 +2137,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (03) tres días del mes de marzo del año (2021) dos mil veintiuno.
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTA; DIP. MARIA ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. CINTHYA LETICIA MARTELL NEVÁREZ, SECRETARIA. RÚBRICAS.
-
-\--------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 503, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 28 DE FECHA 8 DE ABRIL DE 2021.
 
@@ -2174,8 +2154,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTA; DIP. MARÍA ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. CINTHYA LETICIA MARTELL NEVÁREZ, SECRETARIA. RÚBRICAS.
 
-\--------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 510, LXVIII LEGISLATURA, PERIODICO OFICIAL 28 DE FECHA 8 DE ABRIL DE 2021.
 
 ARTÍCULO ÚNICO. Se reforma la fracción XIX del artículo 37 de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Durango.
@@ -2191,8 +2169,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (23) veintitrés días del mes de marzo del año (2021) dos mil veintiuno.
 
 DIP. OTNIEL GARCÍA NAVARRO, PRESIDENTE; DIP. MARÍA ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. CINTHYA LETICIA MARTELL NEVAREZ, SECRETARIA. RÚBRICAS.
-
-\--------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 473, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 92 BIS DE FECHA 15 DE NOVIEMBRE DE 2020.
 
@@ -2248,8 +2224,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. RIGOBERTO QUIÑONEZ SAMANIEGO, PRESIDENTE; DIP. CLAUDIA JULIETA DOMÍNGUEZ ESPINOZA, SECRETARIA; DIP. JOSÉ LUIS ROCHA MEDINA, SECRETARIO. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 534, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 17 EXTRAORDINARIO DE FECHA 25 DE MAYO DE 2021.
 
 ARTÍCULO ÚNICO. Se reforman el cuarto párrafo del artículo 29 y la fracción V del artículo 63; se adicionan las fracciones V, VI, XII del artículo 5, recorriéndose las anteriores de manera subsecuente para ocupar el lugar correspondiente; la fracción X del artículo 63; la fracción VI del artículo 71, las fracciones XVIII y XIX, recorriéndose la anterior para pasar a ser XX del artículo 79; todas de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Durango.
@@ -2265,8 +2239,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (27) veintisiete días del mes de abril del año (2021) dos mil veintiuno.
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTE; DIP. MARIA ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. RAMON ROMÁN VÁSQUEZ, SECRETARIO. RÚBRICAS.
-
-\--------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 538, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 17 EXTRAORDINARIO DE FECHA 25 DE MAYO DE 2021.
 
@@ -2284,8 +2256,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTE; DIP. MARIA ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. NANCI CAROLINA VÁSQUEZ LUNA, SECRETARIA. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 539, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 25 DE FECHA 25 DE MAYO DE 2021.
 
 ARTÍCULO ÚNICO. Se adiciona al Título Segundo intitulado “De los Derechos de Niñas, Niños y Adolescentes” un Capítulo Vigésimo Primero denominado “Derecho de Acceso a las Tecnologías de la Información y Comunicación”, así como los artículos 60 BIS, 60 BIS 1, 60 BIS 2, y 60 BIS 3 de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Durango.
@@ -2301,8 +2271,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (29) veintinueve días del mes de abril del año (2021) dos mil veintiuno.
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTE; DIP. MARIA ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. NANCI CAROLINA VÁSQUEZ LUNA, SECRETARIA. RÚBRICAS.
-
-\--------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 542, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 40 BIS DE FECHA 20 DE MAYO DE 2021.
 
@@ -2320,8 +2288,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTE; DIP. MARIA ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. NANCI CAROLINA VÁSQUEZ LUNA, SECRETARIA. RÚBRICAS.
 
-\--------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 540, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 17 EXTRAORDINARIO DE FECHA 25 DE MAYO DE 2021.
 
 ARTÍCULO ÚNICO. - Se reforman las fracciones IV y V del artículo 63 de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Durango.
@@ -2337,8 +2303,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (29) veintinueve días del mes de abril del año (2021) dos mil veintiuno.
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTE; DIP. MARIA ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. NANCI CAROLINA VÁSQUEZ LUNA, SECRETARIA. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 541, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 17 EXTRAORDINARIO DE FECHA 25 DE MAYO DE 2021.
 
@@ -2358,8 +2322,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTE; DIP. MARIA ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. NANCI CAROLINA VÁSQUEZ LUNA, SECRETARIA. RÚBRICAS.
 
-\-------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 543, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 17 EXTRAORDINARIO DE FECHA 25 DE MAYO DE 2021.
 
 ARTÍCULO ÚNICO. Se adiciona un tercer párrafo al artículo 29 y se recorren de manera subsecuente los siguientes párrafos para ocupar el lugar correspondiente, de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Durango.
@@ -2375,8 +2337,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (29) veintinueve días del mes de abril del año (2021) dos mil veintiuno.
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTE; DIP. MARIA ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. NANCI CAROLINA VÁSQUEZ LUNA, SECRETARIA. RÚBRICAS.
-
-\--------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 557, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 48 BIS DE FECHA 17 DE JUNIO DE 2021.
 
@@ -2394,8 +2354,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTE; DIP. MARIA ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. RAMÓN ROMÁN VÁZQUEZ, SECRETARIO. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 29, LXIX LEGISLATURA, PERIODICO OFICIAL No. 102 DE FECHA 23 DE DICIEMBRE DE 2021.
 
 ARTÍCULO ÚNICO. - Se reforma el artículo 36 de la Ley de los Derechos de las Niñas, Niños y Adolescentes del Estado de Durango.
@@ -2411,8 +2369,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Congreso del Estado, en Victoria de Durango, Dgo., a los (30) treinta días del mes de noviembre del año de (2021) dos mil veintiuno.
 
 DIP. GERARDO GALAVIZ MARTÍNEZ PRESIDENTE. DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ SECRETARIA. DIP. ALEJANDRA DEL VALLE RAMÍREZ SECRETARIA. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 57, LXIX LEGISLATURA, PERIODICO OFICIAL No. 103 BIS DE FECHA 26 DE DICIEMBRE DE 2021.
 
@@ -2430,8 +2386,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GERARDO GALAVIZ MARTÍNEZ, PRESIDENTE; DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ, SECRETARIA; DIP. ALEJANDRA DEL VALLE RAMÍREZ, secretaria. RÚBRICAS.
 
-\--------------------------------------------------------------------------------------------------------------------------------------
-
 DEC. 58, LXIX LEGISLATURA, PERIODICO OFICIAL No. 103 BIS DE FECHA 26 DE DICIEMBRE DE 2021.
 
 ARTÍCULO ÚNICO: Se adiciona un sexto párrafo, recorriéndose el subsecuente, así mismo se reforma el séptimo párrafo del artículo 17; se adiciona una fracción VI al artículo 32; y se adiciona una fracción XV, así mismo se reforma el último párrafo del artículo 33 de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Durango.
@@ -2448,13 +2402,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GERARDO GALAVIZ MARTÍNEZ, PRESIDENTE; DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ, SECRETARIA; DIP. ALEJANDRA DEL VALLE RAMÍREZ, secretaria. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------
-
 DEC. 59, LXIX LEGISLATURA, PERIODICO OFICIAL No. 103 BIS DE FECHA 26 DE DICIEMBRE DE 2021.
 
 Artículo Único. - Se reforman los artículos 72 y 73 de la Ley de los Derechos de las Niñas, Niños y Adolescentes del Estado de Durango.
 
-ARTÍCULO TRANSITORIOS
+**ARTÍCULO TRANSITORIOS**
 
 PRIMERO. - El presente decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -2465,8 +2417,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (09) nueve días del mes de diciembre del año (2021) dos mil veintiuno.
 
 DIP. GERARDO GALAVIZ MARTÍNEZ, PRESIDENTE; DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ, SECRETARIA; DIP. ALEJANDRA DEL VALLE RAMÍREZ, secretaria. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------
 
 DEC. 60, LXIX LEGISLATURA, PERIODICO OFICIAL No. 103 BIS DE FECHA 26 DE DICIEMBRE DE 2021.
 
@@ -2484,8 +2434,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GERARDO GALAVIZ MARTÍNEZ, PRESIDENTE; DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ, SECRETARIA.; DIP. ALEJANDRA DEL VALLE RAMÍREZ, secretaria. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 73, LXIX LEGISLATURA, PERIODICO OFICIAL No. 103 BIS DE FECHA 26 DE DICIEMBRE DE 2021.
 
 ARTÍCULO ÚNICO. - Se adiciona una fracción XXII al artículo 10, recorriéndose el último párrafo, y se adiciona un Capítulo Vigésimo Segundo denominado “Derecho a la Alimentación” que contiene los artículos 60 BIS 4 y 60 BIS 5 todos de la Ley de los Derechos de las Niñas, Niños y Adolescentes del Estado de Durango.
@@ -2502,13 +2450,11 @@ Dado en el Salón de Sesiones del Congreso del Estado, en Victoria de Durango, D
 
 DIP. GERARDO GALAVIZ MARTÍNEZ, PRESIDENTE; DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ, SECRETARIA; DIP. ALEJANDRA DEL VALLE RAMÍREZ, SECRETARIA. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 253, LXIX LEGISLATURA, PERIODICO OFICIAL No. 93 DE FECHA 20 DE NOVIEMBRE DE 2022.
 
 ARTÍCULO ÚNICO. Se reforman las fracciones VI y VII y se adiciona la fracción VIII al artículo 32 de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Durango,
 
-A R T I C U L O S T R A N S I T O R I O S
+**ARTICULOS TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -2520,13 +2466,11 @@ Dado en el Salón de Sesiones del Congreso del Estado, en Victoria de Durango, D
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 267, LXIX LEGISLATURA, PERIODICO OFICIAL No. 97 DE FECHA 04 DE DICIEMBRE DE 2022.
 
 ARTÍCULO ÚNICO: Se adiciona la fracción XXI al artículo 5, recorriéndose de manera subsecuente las anteriores para ocupar el lugar correspondiente; se adiciona la fracción XXIII al artículo 10; y se adiciona al Título Segundo “De Los Derechos de Niñas, Niños y Adolescentes”, el Capitulo Vigésimo Tercero denominado “Derecho a la Protección de la Primera Infancia” que contiene el artículo 60 Ter, de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Durango.
 
-A R T Í C U L O S T R A N S I T O R I O S
+**ARTÍCULOS TRANSITORIOS**
 
 PRIMERO. - El presente decreto entrará en vigor en día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
@@ -2538,13 +2482,11 @@ Dado en el Salón de Sesiones del Congreso del Estado, en Victoria de Durango, D
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\-------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 299, LXIX LEGISLATURA, PERIODICO OFICIAL No. 102 DE FECHA 22 DE DICIEMBRE DE 2022.
 
 ARTÍCULO PRIMERO. Se reforman la fracción V y VI del artículo 5; el último párrafo del artículo 29; las fracciones XVII y XVIII del artículo 37; el CAPÍTULO ÚNICO “DE QUIENES EJERCEN LA PATRIA POTESTAD, TUTELA, GUARDA Y CUSTODIA DE NIÑAS, NIÑOS Y ADOLESCENTES” para pasar a ser “CAPÍTULO PRIMERO”; el articulo 64 y las fracciones V y VI del articulo 71; se adicionan EL TÍTULO TERCERO, el CAPÍTULO SEGUNDO, “DE LA REPRESENTACIÓN DE NIÑAS, NIÑOS Y ADOLESCENTES”, DISPOSICIONES GENERALES; artículos 64 BIS, 64 TER, 64 QUÁRTER, 64 QUINQUIES, 64 SEXIES, 64 SEPTIES, 64 OCTIES, 64 NONIES, 64 DECIES, 64 UNDECIES, todos de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Durango.
 
-A R T Í C U L O S T R A N S I T O R I O S
+**ARTÍCULOS TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -2555,8 +2497,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (07) siete días del mes de diciembre del año (2022) dos mil veintidós.
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 357, LXIX LEGISLATURA, PERIODICO OFICIAL No. 37 DE FECHA 7 DE MAYO DE 2023.
 
@@ -2574,8 +2514,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABÉ AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\---------------------------------------------------------------------------------------------------------------------
-
 DECRETO 358, LXIX LEGISLATURA, PERIODICO OFICIAL No. 37 DE FECHA 7 DE MAYO DE 2023.
 
 UNICO. – Se reforma el artículo 37, de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Durango.
@@ -2591,8 +2529,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (25.) veinticinco días del mes de abril del año (2023) dos mil veintitrés.
 
 DIP. BERNABÉ AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 359, LXIX LEGISLATURA, PERIODICO OFICIAL No. 37 DE FECHA 7 DE MAYO DE 2023.
 
@@ -2610,8 +2546,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABÉ AGUILAR CARRILLO NABÉ AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 360, LXIX LEGISLATURA, PERIODICO OFICIAL No. 37 DE FECHA 7 DE MAYO DE 2023.
 
 ARTÍCULO ÚNICO: Se reforma la fracción VII del artículo 33 de la Ley de los Derechos de Niños, Niñas y Adolescentes del Estado de Durango.
@@ -2627,8 +2561,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (25.) veinticinco días del mes de abril del año (2023) dos mil veintitrés.
 
 DIP. BERNABÉ AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 510, LXIX LEGISLATURA, PERIODICO OFICIAL No. 20 EXT. DE FECHA 19 DE DICIEMBRE DE 2023.
 
@@ -2646,8 +2578,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SUSY CAROLINA TORRECILLAS SALAZAR PRESIDENTA. DIP. ALEJANDRA DEL VALLE RAMÍREZ SECRETARIA. DIP. VERÓNICA PÉREZ HERRERA SECRETARIA.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 511, LXIX LEGISLATURA, PERIODICO OFICIAL No. 20 EXT. DE FECHA 19 DE DICIEMBRE DE 2023.
 
 ARTÍCULO ÚNICO. Se reforma el artículo 37 de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Durango.
@@ -2663,8 +2593,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (28) veintiocho días del mes de noviembre del año (2023) dos mil veintitrés.
 
 DIP. SUSY CAROLINA TORRECILLAS SALAZAR PRESIDENTA. DIP. ALEJANDRA DEL VALLE RAMÍREZ SECRETARIA. DIP. VERÓNICA PÉREZ HERRERA SECRETARIA.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 512, LXIX LEGISLATURA, PERIODICO OFICIAL No. 20 EXT. DE FECHA 19 DE DICIEMBRE DE 2023.
 
@@ -2682,8 +2610,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SUSY CAROLINA TORRECILLAS SALAZAR PRESIDENTA. DIP. ALEJANDRA DEL VALLE RAMÍREZ SECRETARIA. DIP. VERÓNICA PÉREZ HERRERA SECRETARIA.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 582, LXIX LEGISLATURA, PERIODICO OFICIAL No. 50 DE FECHA 23 DE JUNIO DE 2024.
 
 Artículo Único. Se reforman los artículos 19, 33 Bis, 50, 55, 57, 60 Bis 5, 74 y 80 de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Durango.
@@ -2699,8 +2625,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (31) treinta y un días del mes de mayo del año (2024) dos mil veinticuatro.
 
 DIP. RICARDO FIDEL PACHECO RODRÍGUEZ PRESIDENTE. DIP. MARISOL CARRILLO QUIROGA SECRETARIA. DIP. FRANCISCO LONDRES BOTELLO CASTRO SECRETARIO.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 583, LXIX LEGISLATURA, PERIODICO OFICIAL No. 50 DE FECHA 23 DE JUNIO DE 2024.
 
@@ -2718,8 +2642,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. RICARDO FIDEL PACHECO RODRÍGUEZ PRESIDENTE. DIP. MARISOL CARRILLO QUIROGA SECRETARIA. DIP. FRANCISCO LONDRES BOTELLO CASTRO SECRETARIO.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 584, LXIX LEGISLATURA, PERIODICO OFICIAL No. 50 DE FECHA 23 DE JUNIO DE 2024.
 
 ARTÍCULO ÚNICO.- Se reforma el artículo 56 y se adiciona el artículo 56 bis, de la Ley de los Derechos de las Niñas, Niños y Adolescentes.
@@ -2735,8 +2657,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (31) treinta y un días del mes de mayo del año (2024) dos mil veinticuatro.
 
 DIP. RICARDO FIDEL PACHECO RODRÍGUEZ PRESIDENTE. DIP. MARISOL CARRILLO QUIROGA SECRETARIA. DIP. FRANCISCO LONDRES BOTELLO CASTRO SECRETARIO.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 151, LXX LEGISLATURA, PERIODICO OFICIAL No. 28 DE FECHA 6 DE ABRIL DE 2025.
 
@@ -2754,8 +2674,6 @@ Dado en el Salón de Sesiones del H Congreso del Estado de Durango, en Victoria 
 
 DIP. MARÍA DEL ROCÍO REBOLLO MENDOZA PRESIDENTA. DIP. DELIA LETICIA ENRÍQUEZ ARRIAGA SECRETARIA. DIP. VERÓNICA GONZÁLEZ OLGUÍN SECRETARIA.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 202, LXX LEGISLATURA, PERIODICO OFICIAL No. 85 DE FECHA 23 DE OCTUBRE DE 2025.
 
 ARTÍCULO ÚNICO. – Se adicionan las fracciones XIII y XIV al artículo 63 de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Durango.
@@ -2771,8 +2689,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del H Congreso del Estado de Durango, en Victoria de Durango, Dgo.; a los (07) siete días del mes octubre del año (2025) dos mil veinticinco.
 
 DIP. GABRIELA VÁZQUEZ CHACÓN PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO SECRETARIO.
-
-\--------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 203, LXX LEGISLATURA, PERIODICO OFICIAL No. 86 DE FECHA 26 DE OCTUBRE DE 2025.
 
@@ -2790,8 +2706,6 @@ Dado en el Salón de Sesiones del H Congreso del Estado de Durango, en Victoria 
 
 DIP. GABRIELA VÁZQUEZ CHACÓN PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO SECRETARIO.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 236, LXX LEGISLATURA, PERIODICO OFICIAL No. 92 BIS DE FECHA 16 DE NOVIEMBRE DE 2025.
 
 ARTÍCULO ÚNICO: Se reforman la fracción I y el último párrafo del artículo 54, así como las fracciones V y VI del artículo 71, y se adiciona una fracción VII al artículo 71, todas de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Durango.
@@ -2807,8 +2721,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del H Congreso del Estado de Durango, en Victoria de Durango, Dgo.; a los (14) catorce días del mes octubre del año (2025) dos mil veinticinco.
 
 DIP. GABRIELA VÁZQUEZ CHACÓN PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO SECRETARIO.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 238, LXX LEGISLATURA, PERIODICO OFICIAL No. 92 BIS DE FECHA 16 DE NOVIEMBRE DE 2025.
 
@@ -2842,8 +2754,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GABRIELA VÁZQUEZ CHACÓN PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO SECRETARIO.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 385, LXX LEGISLATURA, PERIODICO OFICIAL No. 34 DE FECHA 26 DE ABRIL DE 2026.
 
 ARTÍCULO ÚNICO: Se reforman las fracciones XIV, XV y XVI al artículo 33 y se adicionan un último párrafo al artículo 31 y una fracción XVII al artículo 33 de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Durango.
@@ -2876,8 +2786,6 @@ Dado en la sala de Sesiones del H. Congreso del Estado de Durango, en Victoria d
 
 DIP. GABRIELA VÁZQUEZ CHACÓN PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO SECRETARIO.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 412, LXX LEGISLATURA, PERIODICO OFICIAL No. 46 BIS DE FECHA 07 DE JUNIO DE 2026.
 
 ARTÍCULO ÚNICO: Se adiciona la fracción XX al artículo 5, así mismo se recorren en su orden las fracciones subsecuentes, de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Durango.
@@ -2893,8 +2801,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en la sala de Sesiones del H. Congreso del Estado de Durango, en Victoria de Durango, Dgo., a los (26) veintiséis días del mes de mayo del año (2026) dos mil veintiséis.
 
 DIP. GABRIELA VÁZQUEZ CHACÓN PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO SECRETARIO.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 413, LXX LEGISLATURA, PERIODICO OFICIAL No. 46 BIS DE FECHA 07 DE JUNIO DE 2026.
 
@@ -2912,8 +2818,6 @@ Dado en la sala de Sesiones del H. Congreso del Estado de Durango, en Victoria d
 
 DIP. GABRIELA VÁZQUEZ CHACÓN PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO SECRETARIO.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 414, LXX LEGISLATURA, PERIODICO OFICIAL No. 46 BIS DE FECHA 07 DE JUNIO DE 2026.
 
 ÚNICO. Se reforma el párrafo cuarto del artículo 31 de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado De Durango.
@@ -2930,8 +2834,6 @@ Dado en la sala de Sesiones del H. Congreso del Estado de Durango, en Victoria d
 
 DIP. GABRIELA VÁZQUEZ CHACÓN PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO SECRETARIO.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 523, LXX LEGISLATURA, PERIODICO OFICIAL No. 93 DE FECHA 19 DE NOVIEMBRE DE 2026.
 
 ARTÍCULO ÚNICO: Se reforman la fracción IX del artículo 33, el artículo 34 y la fracción VI del artículo 37; y se adicionan un segundo párrafo a la fracción IX del artículo 33 y un segundo párrafo a la fracción VI del artículo 37, de la Ley de Los Derechos de Niñas, Niños y Adolescentes del Estado de Durango.
@@ -2947,8 +2849,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (04) cuatro días del mes de noviembre del año (2026) dos mil veintiséis.
 
 DIP. OTNIEL GARCÍA NAVARRO, PRESIDENTE. DIP. VERÓNICA GONZÁLEZ OLGUÍN SECRETARÍA. DIP. IVÁN SOTO MENDÍA, SECRETARIO.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 524, LXX LEGISLATURA, PERIODICO OFICIAL No. 93 DE FECHA 19 DE NOVIEMBRE DE 2026.
 

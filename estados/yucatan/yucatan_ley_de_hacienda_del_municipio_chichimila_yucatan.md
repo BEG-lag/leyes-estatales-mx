@@ -2060,7 +2060,7 @@ Artículo segundo.- El cobro de los derechos, así como las tasas, cuotas y tari
 
 Artículo tercero.- En el caso, que el Ayuntamiento de Chichimilá no cuente con reglamentos y demás normativas, se aplicará supletoriamente lo establecido en los reglamentos y leyes estatales para los cobros correspondientes.
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 

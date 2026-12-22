@@ -850,11 +850,11 @@ Diputado Presidente. Diputado Secretario.
 
 Carlos Gutiérrez García. Pablo De J. Rivero Arceo.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 245 DE LA XIV LEGISLATURA CONSTITUCIONAL, PUBLICADO EN EL PERIODICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUINTANA ROO, EL 19 DE DICIEMBRE DE 2014.
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 

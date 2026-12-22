@@ -298,8 +298,6 @@ VIII. La adecuada promoción turística en los ámbitos local, nacional e intern
 
 La Secretaría podrá emitir opinión técnica de los programas municipales en materia turística o sugerir mejoras a los mismos, cuando éstos se lo soliciten.
 
-.
-
 #### CAPÍTULO II · DE LAS RUTAS TURÍSTICAS
 
 ###### Artículo 14.
@@ -871,5 +869,3 @@ PUBLICACIÓN: 5 de junio de 2018 sec. VI.
 VIGENCIA: 6 de junio de 2018
 
 PAGE 1
-
-PAGE \\\* MERGEFORMAT 2

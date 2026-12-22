@@ -132,7 +132,7 @@ Artículo Segundo.- Los Ayuntamientos del Estado de Baja California Sur cuentan 
 
 DADO EN LA SALA DE SESIONES DEL PODER LEGISLATIVO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS DIECISEIS DÍAS DEL MES DE JUNIO DEL AÑO 2011. Presidente.- Dip. Luis Martín Pérez Murrieta.- Rúbrica. Secretaria.- Dip. Adela González Moreno.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 2088
 

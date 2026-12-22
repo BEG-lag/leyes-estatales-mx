@@ -478,7 +478,7 @@ Arturo Zamora Jiménez
 
 (rúbrica)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28329/LXII/21
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28329/LXII/21**
 
 PRIMERO. El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 

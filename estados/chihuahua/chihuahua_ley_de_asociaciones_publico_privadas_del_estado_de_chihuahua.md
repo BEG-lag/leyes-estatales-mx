@@ -1704,7 +1704,7 @@ V. Las partes podrán convenir un procedimiento arbitral, según lo dispuesto en
 
 a) La rescisión y la terminación anticipada de los contratos no podrán ser objeto de arbitraje en ningún caso.
 
-b) El lugar del arbitraje será dentro del territorio del Estado de Chihuahua, y el idioma que se utilizará para efectos del procedimiento será el español.
+b) El lugar del arbitraje será dentro del territorio del Estado de Chihuahua, y el idioma que se utilizará para efectos del procedimiento será el español.
 
 c) El laudo arbitral se ejecutará por las autoridades competentes conforme a la legislación aplicable.
 

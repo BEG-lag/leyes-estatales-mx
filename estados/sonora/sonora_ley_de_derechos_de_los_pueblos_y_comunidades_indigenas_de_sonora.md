@@ -28,7 +28,7 @@ El Estado de Sonora tiene una composición multi étnica y pluri cultural, suste
 
 ###### ARTÍCULO 3.
 
-Esta Ley reconoce los derechos colectivos de los pueblos konkaak (seri), hiak (yaqui), kickapoo (kikapú), kuapá (cucapá), macurawe (guarijío), o ́ob (pima), tohono o’otham (pápago), yorem maayo(mayo), Apaches Lipan (Apaches Chiricahua, Coyotero) y n'dee o n'nee o ndé, así como a las demás etnias indígenas que, provenientes de otros Estados, residen en forma temporal o permanente dentro del territorio del Estado de Sonora, y que tienen derecho a conservar y desarrollar su lengua, costumbres, usos, tradiciones, religión, indumentaria y en general todos aquellos rasgos culturales que los distingan, de conformidad con los principios que establece esta Ley.
+Esta Ley reconoce los derechos colectivos de los pueblos konkaak (seri), hiak (yaqui), kickapoo (kikapú), kuapá (cucapá), macurawe (guarijío), o ob (pima), tohono o’otham (pápago), yorem maayo(mayo), Apaches Lipan (Apaches Chiricahua, Coyotero) y n'dee o n'nee o ndé, así como a las demás etnias indígenas que, provenientes de otros Estados, residen en forma temporal o permanente dentro del territorio del Estado de Sonora, y que tienen derecho a conservar y desarrollar su lengua, costumbres, usos, tradiciones, religión, indumentaria y en general todos aquellos rasgos culturales que los distingan, de conformidad con los principios que establece esta Ley.
 
 ###### ARTÍCULO 4.
 
@@ -706,11 +706,11 @@ ARTÍCULO NOVENO.- En todas aquellas disposiciones normativas en las cuales se h
 
 ARTÍCULO DÉCIMO.- Se derogan todas aquellas disposiciones que se opongan a la presente Ley.
 
-TRANSITORIO DEL DECRETO 95
+**TRANSITORIO DEL DECRETO 95**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 111
+**TRANSITORIO DEL DECRETO 111**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -724,7 +724,7 @@ Decreto No. 111, B. O. No. 27, sección I, de fecha 02 de octubre de 2023, que r
 
 Oficio de la Diputación Permanente mediante el cual se solicita corrección del Decreto No. 111, B. O. No. 27, sección V, de fecha 02 de octubre de 2023, que reforma artículo 3.
 
-I N D I C E
+INDICE
 
 DISPOSICIONES GENERALES………………………………………………………………………10
 

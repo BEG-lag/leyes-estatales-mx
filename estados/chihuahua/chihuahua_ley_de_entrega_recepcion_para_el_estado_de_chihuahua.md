@@ -306,7 +306,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO DÉCIMO SEGUNDO.- Se reforma el artículo 6, fracción VIII, de la Ley de Entrega Recepción para el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -372,4 +372,4 @@ CAPÍTULO CUARTO DE LAS ACLARACIONES Y RESPONSABILIDADES | DEL 25 AL 31
 
 TRANSITORIOS | PRIMERO Y SEGUNDO
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO**

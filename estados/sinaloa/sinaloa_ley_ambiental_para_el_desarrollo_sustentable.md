@@ -3272,7 +3272,7 @@ Secretario de Desarrollo Social y Humano
 
 C. Juan Ernesto Millán Pietsch
 
-TRANSITORIOS DE LAS REFORMAS:
+**TRANSITORIOS DE LAS REFORMAS:**
 
 (Del Decreto No. 554 publicado en el P.O. No. 068 de fecha 06 de Junio de 2016).
 
@@ -3334,7 +3334,7 @@ TERCERO. El Estado y los Municipios en el ámbito de sus respectivas competencia
 
 CUARTO. Se derogan todas aquellas disposiciones que contravengan el contenido del presente Decreto.
 
-(Del Decreto 470, de fecha 02 de julio de 2020 y publicado en el Periódico Oficial “El Estado de Sinaloa”, No. 098 de fecha 14 de agosto de 2020).
+**(Del Decreto 470, de fecha 02 de julio de 2020 y publicado en el Periódico Oficial “El Estado de Sinaloa”, No. 098 de fecha 14 de agosto de 2020).**
 
 NOTA: Las derogaciones referentes a la presente Ley se encuentran incluidas en el artículo segundo de contenido.
 

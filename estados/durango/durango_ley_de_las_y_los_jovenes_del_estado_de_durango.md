@@ -625,8 +625,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DECRETO 195, 62 LEGISLATURA, PERIÓDICO OFICIAL 19, FECHA 6/03/03
 
-\---------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 201. LXIII LEGISLATURA, PERIÓDICO OFICIAL No. 51, FECHA 25 DE DICIEMBRE DE 2005.
 
 SE REFORMAN LOS ARTÍCULOS 1; 2 FRACCIONES III, IV, V, VI, VII; 13; 14 FRACCIÓN V; 17 FRACCIONES I Y IV; 18; 24; 25 PRIMER PÁRRAFO; 26; 29; 30 Y 33. Y SE ADICIONAN LOS ARTÍCULOS 2 FRACCIONES VIII, IX Y X; 11 BIS, 14 FRACCIÓN VI; 17 FRACCIONES VII Y VIII; 20 FRACCIONES VI Y VII; 25 SEGUNDO Y TERCER PÁRRAFO; CAPÍTULO VIII DENOMINADO DEL RÉGIMEN DE TRABAJO.
@@ -647,8 +645,6 @@ DIP. SERGIO URIBE RODRÍGUEZ.- PRESIDENTE, DIP. DAVID AVITIA TORRES.-SECRETARIO.
 
 DIP. GLORIA GUADALUPE MARTÍNEZ CASTAÑOLA.-SECRETARIA. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 125, LXVI LEGISLATURA, PERIODICO OFICIAL 4 EXTRAORDINARIO DE FECHA MARTES 18 DE MARZO DE 2014.
 
 ARTÍCULO ÚNICO.- Se adicionan siete fracciones de la XXI a XXVII y la denominada XXI pasa a ser XXVIII del artículo 26 de la Ley de las y los jóvenes del Estado de Durango, para quedar como sigue:
@@ -665,13 +661,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. CARLOS MATUK LÓPEZ DE NAVA, PRESIDENTE; DIP. JUAN QUIÑONEZ RUIZ, SECRETARIO; DIP. FERNANDO BARRAGÁN GUTIERREZ, SECRETARIO. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 535, LXVI LEGISLATURA, PERIODICO OFICIAL 102 BIS, DE FECHA 20 DE DICIEMBRE DE 2015.
 
 ARTICULO ÚNICO.- Se reforman, derogan y adicionan diversas disposiciones.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -682,8 +676,6 @@ El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará y di
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (15) quince días del mes de diciembre del año (2015) dos mil quince.
 
 DIP. RAUL VARGA MARTINEZ, PRESIDENTE; DIP. FELIPE FRANCISCO AGUILAR OVIEDO, SECRETARIO; DIP. AGUSTIN BERNARDO BONILLA SAUCEDO, SECRETARIO. RÚBRICAS.
-
-\--------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 217, LXVII LEGISLATURA, PERIODICO OFICIAL No. 92 DE FECHA 16 DE NOVIEMBRE DE 2017.
 

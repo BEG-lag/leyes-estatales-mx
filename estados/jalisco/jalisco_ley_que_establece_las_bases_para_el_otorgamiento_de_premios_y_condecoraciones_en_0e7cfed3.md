@@ -359,19 +359,19 @@ Lic. Héctor Pérez Plazola
 
 (rúbrica)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28334/LXII/21
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28334/LXII/21**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
 SEGUNDO. A partir de la entrada en vigor del presente decreto, el Poder Ejecutivo del Estado de Jalisco contará con un terminó de 90 días hábiles para realizar las adecuaciones a los reglamentos y disposiciones administrativas que resulten aplicables, para dar cumplimiento con este decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29520/LXIII/24
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29520/LXIII/24**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO: El premio materia del presente decreto se instituirá a partir de la edición El Premio Estatal a la Juventud Jalisco 2023.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 30125/LXIV/26
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 30125/LXIV/26**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico oficial “El Estado de Jalisco”.
 

@@ -4,7 +4,7 @@ slug: tlaxcala_ley_de_voluntad_anticipada_del_estado_de_tlaxcala
 kind: ley
 jurisdiction: Tlaxcala
 last_reform: '2016-12-27'
-articles: 34
+articles: 35
 source: https://congresodetlaxcala.gob.mx/archivo/leyes2020/doc/87_Ley_de_voluntad.docx
 publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
@@ -16,6 +16,12 @@ numbering_gaps:
 ---
 
 # Ley de Voluntad Anticipada del Estado de Tlaxcala
+
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+###### Artículo 1.
+
+La presente Ley es de orden público, interés social y de aplicación obligatoria en el Territorio del Estado de Tlaxcala.
 
 ###### Artículo 2.
 

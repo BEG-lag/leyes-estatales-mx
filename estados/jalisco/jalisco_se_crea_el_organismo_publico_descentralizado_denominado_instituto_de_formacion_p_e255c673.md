@@ -449,7 +449,7 @@ El Secretario General de Gobierno
 
 Lic. Fernando Antonio Guzmán Pérez Peláez
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 23029/LVIII/09
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 23029/LVIII/09**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -459,7 +459,7 @@ TERCERO. Los contratos y nombramientos de los trabajadores del Instituto de Form
 
 Las relaciones laborales entre el Instituto y su personal académico, técnico de apoyo y administrativo, que se establezcan con posterioridad a la entrada en vigor del presente decreto, se regirán completamente por las leyes y disposiciones laborales derivadas del apartado A del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29250/LXIII/23
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29250/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

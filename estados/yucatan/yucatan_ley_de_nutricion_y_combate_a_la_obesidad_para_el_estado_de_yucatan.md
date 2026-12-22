@@ -344,7 +344,7 @@ Los integrantes del Consejo tendrán carácter honorario y contarán con derecho
 
 Las sesiones del Consejo tendrán el carácter de ordinarias y extraordinarias y serán válidas con la concurrencia de la mitad más uno del número total de sus integrantes, los acuerdos se adoptarán por mayoría simple de votos y en caso de empate, el Presidente del Consejo tendrá voto de calidad. Estas sesiones deberán celebrarse en la fecha y hora que previamente fueren convocadas por el Presidente del Consejo, a través del Secretario Técnico, y durarán el tiempo necesario para resolver todos los asuntos en cartera.
 
-Las sesiones ordinarias del Consejo deberán realizarse cuando menos una vez de manera bimestral, y las extraordinarias podrán efectuarse las veces que se estime necesario.
+Las sesiones ordinarias del Consejo deberán realizarse cuando menos una vez de manera bimestral, y las extraordinarias podrán efectuarse las veces que se estime necesario.
 
 *Párrafo reformado D.O. 09-12-2020*
 
@@ -1072,7 +1072,7 @@ III. La atención del niño y la vigilancia de su crecimiento y desarrollo físi
 
 IV. …
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 ARTÍCULO PRIMERO.- Este Decreto entrará en vigor el 1 de enero del año 2012, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -1332,7 +1332,7 @@ Artículo cuadragésimo tercero. Se reforma el inciso d) y se adiciona el inciso
 
 Artículo cuadragésimo cuarto. Se deroga el inciso c) de la fracción IV del artículo 25 de la Ley de Salud Mental del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s:**
+**Transitorio s:**
 
 Artículo primero. Entrada en vigor
 
@@ -1378,7 +1378,7 @@ Artículo segundo. Se adiciona la fracción XL al artículo 33 de la Ley de Educ
 
 Artículo tercero. Se adiciona la fracción XXII Bis al artículo 4; se reforma el párrafo segundo del artículo 17; se adiciona la fracción XIV Bis al artículo 18, y se reforma la fracción XXIV, se adicionan las fracciones XXV, XXVI y XVII, recorriéndose la actual fracción XXV para pasar a ser XXVIII del artículo 34, todos de la Ley de Nutrición y Combate a la Obesidad del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Vigencia
 
@@ -1424,7 +1424,7 @@ Artículo segundo. Se reforman el párrafo primero del artículo 11, y las fracc
 
 Artículo tercero. Se reforman las fracciones I y XIV del artículo 36 de la Ley de Nutrición y Combate a la Obesidad para el Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 
@@ -1462,7 +1462,7 @@ Por el que se modifica la Ley de Nutrición y Combate a la Obesidad para el Esta
 
 Artículo único. Se adiciona la fracción I recorriendo las actuales de manera subsecuentes y se reforma la fracción II del artículo 2; se adiciona la fracción XXIV Bis y XXVII Bis del artículo 4; se reforma el primer párrafo y la fracción I del artículo 5; se reforma el primer párrafo, las fracciones I, IV y V, y se adicionan las fracciones VI, VII y VIII del artículo 7; se reforman las fracciones XX y XXI del artículo 18; se reforman el primer párrafo, las fracciones I, II, y III del artículo 37; se reforma la fracción V y se adiciona la fracción VI recorriéndose la actual para quedar como VII del artículo 44, todos de la Ley de Nutrición y Combate a la Obesidad para el Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 

@@ -280,6 +280,8 @@ IV. Elaborar los programas permanentes de capacitación, especialización y actu
 
 V. Expedir, reformar y derogar el Reglamento Interior del Tribunal, así como demás normatividad administrativa para su organización y funcionamiento;
 
+*REFORMADA, G.O. 20 DE DICIEMBRE DE 2022*
+
 VI. Designar al Secretario General y Secretarios de Acuerdos de Salas Regionales, a propuesta del Presidente;
 
 VII. Cada tres años, presentar el diagnóstico cualitativo y cuantitativo sobre el trabajo del Tribunal, el cual deberá ser remitido para su consideración al Comité Coordinador del Sistema Estatal Anticorrupción, por conducto de su secretario ejecutivo, a efecto de que el citado Comité, emita recomen daciones sobre el funcionamiento del Tribunal;
@@ -306,9 +308,13 @@ XIII. Autorizar los programas permanentes de capacitación, especialización y a
 
 XIV. Nombrar, remover, suspender y resolver todas las cuestiones que se relacionen con los servidores públicos de la carrera profesional de justicia administrativa, en los términos de las disposiciones aplicables;
 
+*REFORMADA, G.O. 20 DE DICIEMBRE DE 2022*
+
 XV. Nombrar, a propuesta del Presidente, a los titulares de las Unidades Administrativas del Tribunal y removerlos de acuerdo con las disposiciones reglamentarias aplicables;
 
 XVI. Nombrar y remover, a propuesta del presidente, los servidores públicos del Tribunal no comprendidos en el artículo 27;
+
+*REFORMADA, G.O. 20 DE DICIEMBRE DE 2022*
 
 XVII. Conceder licencias sin goce de sueldo a las personas titulares de las magistraturas, la persona titular del Órgano Interno de Control, Secretario General, Secretarios de Acuerdos, y titulares de las Unidades Administrativas, hasta por dos meses;
 
@@ -389,6 +395,8 @@ X. Resolver el incidente de aclaración de sentencia, la queja relacionada con e
 *REFORMADA, G.O. 20 DE DICIEMBRE DE 2022*
 
 XI. Ordenar a la Sala Regional Unitaria de origen que se reabra la instrucción y la consecuente devolución de los autos que integran el expediente de los juicios en que se advierta una violación sustancial al procedimiento o las circunstancias así lo ameriten, a fin de que éste sea debidamente repuesto;
+
+*REFORMADA, G.O. 20 DE DICIEMBRE DE 2022*
 
 XII. Girar mandamientos a las Salas Regionales Unitarias, en el ámbito de su competencia, para encomendarles la realización de alguna diligencia para mejor proveer;
 
@@ -1160,6 +1168,8 @@ XII. Admitir, desechar, tramitar y en su caso resolver los incidentes y recursos
 
 XIII. Dictar los acuerdos o providencias de trámite, ante la fe del Secretario de Acuerdos, necesarios para instruir el juicio, incluyendo la imposición de las medidas de apremio necesarias para hacer cumplir sus determinaciones, acordar las promociones de las partes y los informes de las autoridades y atender la correspondencia necesaria, autorizándola con su firma;
 
+*REFORMADA, G.O. 20 DE DICIEMBRE DE 2022*
+
 XIV. Dictar sentencias definitivas en los expedientes que les sean turnados para su atención resolución, proveyendo en su caso respecto del cumplimiento de ejecutorias de aquellas;
 
 XV. Dictar los acuerdos y providencias relativas a las medidas cautelares provisionales en los términos del Código de Procedimientos Administrativos, así como proponer a la Sala Superior el proyecto de resolución correspondiente a la medida cautelar definitiva que se estime procedente;
@@ -1324,6 +1334,8 @@ V. Digitalizar los documentos y actuaciones que deban notificarse a través de m
 
 VI. Proyectar los autos y las resoluciones que les indique el Magistrado de la Sala Regional Unitaria a la cual esté adscrito;
 
+*REFORMADA, G.O. 20 DE DICIEMBRE DE 2022*
+
 VII. Efectuar las diligencias que les encomiende el Magistrado de la Sala Regional Unitaria cuando éstas deban practicarse fuera del local;
 
 VIII. Engrosar las sentencias, conforme a los razonamientos jurídicos de los magistrados de la Sala Regional Unitaria donde estén adscritos;
@@ -1370,9 +1382,13 @@ III. Realizar el proyecto de resolución de las acciones de responsabilidad que 
 
 IV. Formular el proyecto de resolución correspondiente que indique el Magistrado de la Sala Regional Unitaria al que esté adscrito, el cual incluya la imposición de las sanciones administrativas que correspondan al servidor público que haya cometido faltas administrativas graves y, en su caso, a los particulares que hayan incurrido en las mismas;
 
+*REFORMADA, G.O. 20 DE DICIEMBRE DE 2022*
+
 V. Elaborar los proyectos de sentencias definitivas e interlocutorias y engrosarlas, en su caso, de acuerdo con las instrucciones que reciban del Magistrado al que esté adscrito;
 
 VI. Elaborar proyectos para el cumplimiento de ejecutorias de amparo concedidos contra las sentencias definitivas que indique el Magistrado al que esté adscrito;
+
+*REFORMADA, G.O. 20 DE DICIEMBRE DE 2022*
 
 VII. Digitalizar la documentación y actuaciones que requiera incorporar un expediente tramitado en línea que indique el Magistrado al que esté adscrito, así como imprimir las constancias de los expedientes electrónicos y las reproducciones en medios electrónicos de dichas actuaciones;
 
@@ -1548,7 +1564,7 @@ Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la
 
 Residencia del Poder Ejecutivo Estatal, a los dieciocho días del mes de diciembre del año dos mil diecisiete.
 
-A t e n t a m e n t e Miguel Ángel Yunes Linares Gobernador del Estado Rúbrica.
+Atentamente Miguel Ángel Yunes Linares Gobernador del Estado Rúbrica.
 
 folio 1661 NOTA DEL EDITOR:
 
@@ -1570,7 +1586,9 @@ Artículo quinto. Se reforma el artículo 44, y se adiciona un artículo 44 Bis,
 
 Artículo sexto a séptimo: ..
 
-TRANSITORIOS Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+**TRANSITORIOS**
+
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
 Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
@@ -1584,7 +1602,9 @@ Artículo primero a cuarto: … Artículo quinto. Se reforma el artículo 44 de 
 
 Artículo sexto a noveno: …
 
-TRANSITORIOS Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave. Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+**TRANSITORIOS**
+
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave. Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 Tercero. El titular del Poder Ejecutivo, el Congreso del Estado, los Ayuntamientos de la entidad, el Instituto Electoral Veracruzano y los organismos autónomos del Estado a los que se refiere el presente Decreto realizarán, dentro de los sesenta días naturales al inicio de vigencia de éste, las adecuaciones necesarias a los reglamentos respectivos, conforme a lo dispuesto en esta resolución.
 
@@ -1648,7 +1668,9 @@ DECRETO G.O. 19 DE JULIO DE 2023
 
 QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA FISCALÍA GENERAL DEL ESTADO; DE LA LEY DE FISCALIZACIÓN SUPERIOR Y RENDICIÓN DE CUENTAS; DE LA LEY DE LA COMISIÓN ESTATAL PARA LA ATENCIÓN Y PROTECCIÓN DE LOS PERIODISTAS; DE LA LEY Reforma ORGÁNICA DEL TRIBUNAL DE JUSTICIA ADMINISTRATIVA DEL ESTADO DE número VERACRUZ; Y DE LA LEY ORGÁNICA DEL PODER LEGISLATIVO, ORDENAMIENTOS TODOS DEL ESTADO DE VERACRUZ DE IGNACIO DE LA 4 LLAVE ARTÍCULO PRIMERO A TERCERO. … ARTICULO CUARTO Se reforma el párrafo cuarto del artículo 26 Sexies de la Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Veracruz, para quedar como sigue:
 
-TRANSITORIOS PRIMERO. El presente Decreto iniciará su vigencia el día de su publicación en la Gaceta Oficial del Estado.
+**TRANSITORIOS**
+
+PRIMERO. El presente Decreto iniciará su vigencia el día de su publicación en la Gaceta Oficial del Estado.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 

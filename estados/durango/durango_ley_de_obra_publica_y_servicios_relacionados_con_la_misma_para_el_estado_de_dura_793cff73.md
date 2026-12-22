@@ -1517,8 +1517,6 @@ DIP. BERNABÉ AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SEC
 
 DECRETO 382, LXIX LEGISLATURA, PERIODICO OFICIAL No. 45 DE FECHA 04 DE JUNIO DE 2023.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 181, LXX LEGISLATURA, PERIODICO OFICIAL No. 54 DE FECHA 06 DE JULIO DE 2025.
 
 ARTÍCULO ÚNICO. Se reforma fracción VIII del artículo 27, de la Ley de Obra Pública y Servicios Relacionados con la Misma para el Estado de Durango y sus Municipios.

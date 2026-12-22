@@ -4,7 +4,7 @@ slug: chiapas_ley_de_mecanismos_alternativos_de_solucion_de_controversias_para_e
 kind: ley
 jurisdiction: Chiapas
 last_reform: '2026-05-06'
-articles: 150
+articles: 154
 source: https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0043.pdf?v=Nw==
 publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
@@ -28,7 +28,7 @@ En todo lo no previsto por esta Ley, será aplicable la Ley General de Mecanismo
 
 En el Estado de Chiapas todas las personas tienen el derecho de resolver sus controversias a través de vías distintas a la jurisdiccional en las que se privilegie el dialogo. El Estado tiene el deber de proporcionar y promover los mecanismos para que dichas controversias se resuelvan pacíficamente conforme a los principios y disposiciones establecidas en esta Ley.
 
-Tratándose de personas integrantes de pueblos y comunidades indígenas y afromexicanas, en su calidad de sujetos de derecho público con personalidad jurídica, las instancias competentes deberán proveer lo necesario para garantizar a este sector de la población, los principios y derechos previstos en la presente Ley, con respeto a sus usos y costumbres de conformidad con la libre autodeterminación y autonomía, dispuesta por los artículos 2 de la Constitución Política de los Estados Unidos Mexicanos, y 7 de la Constitución Política del Estado Libre y Soberano de Chiapas.
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026) Tratándose de personas integrantes de pueblos y comunidades indígenas y afromexicanas, en su calidad de sujetos de derecho público con personalidad jurídica, las instancias competentes deberán proveer lo necesario para garantizar a este sector de la población, los principios y derechos previstos en la presente Ley, con respeto a sus usos y costumbres de conformidad con la libre autodeterminación y autonomía, dispuesta por los artículos 2 de la Constitución Política de los Estados Unidos Mexicanos, y 7 de la Constitución Política del Estado Libre y Soberano de Chiapas.
 
 ###### Artículo 3.
 
@@ -498,7 +498,7 @@ V. No ser declarada como persona deudora alimentaria morosa, ni estar inscrita e
 
 VI. Aprobar las evaluaciones que al efecto determine el Poder Judicial.
 
-Para el caso de personas facilitadores en mediación comunitaria que pertenezcan a los pueblos y comunidades indígenas y afromexicanas, deberán cumplir con lo dispuesto en el artículo 88 del Código de Organización del Poder Judicial del Estado de Chiapas; no obstante, el requisito previsto en la fracción I del presente artículo, podrá dispensarse por el Consejo de la Judicatura atendiendo los usos, costumbres y tradiciones de conformidad con la libre autodeterminación y autonomía del municipio.
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026) Para el caso de personas facilitadores en mediación comunitaria que pertenezcan a los pueblos y comunidades indígenas y afromexicanas, deberán cumplir con lo dispuesto en el artículo 88 del Código de Organización del Poder Judicial del Estado de Chiapas; no obstante, el requisito previsto en la fracción I del presente artículo, podrá dispensarse por el Consejo de la Judicatura atendiendo los usos, costumbres y tradiciones de conformidad con la libre autodeterminación y autonomía del municipio.
 
 ###### Artículo 35.
 
@@ -990,7 +990,7 @@ Los Convenios objeto de Suscripción, que cumplan con los principios, requisitos
 
 Los Convenios y los actos que deriven de ellos, deberán cumplir con las obligaciones establecidas en la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita.
 
-Lo previsto en este artículo no será aplicable a los convenios derivados de la Mediación Comunitaria celebrados ante los Juzgados de Paz y Conciliación, Juzgados de Paz y Conciliación Indígena, y Juzgados Municipales, los cuales deberán cumplir con los requisitos previstos en el Capítulo VII de la Mediación Comunitaria; sin embargo, no estarán sujetos a la validación por la Dirección General del Centro Estatal ni a la inscripción en el Sistema de Convenios, en virtud de que producirán sus efectos jurídicos a partir de su suscripción, conforme a lo dispuesto en el Código Nacional de Procedimientos Civiles y Familiares, y otras disposiciones legales aplicables.
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026) Lo previsto en este artículo no será aplicable a los convenios derivados de la Mediación Comunitaria celebrados ante los Juzgados de Paz y Conciliación, Juzgados de Paz y Conciliación Indígena, y Juzgados Municipales, los cuales deberán cumplir con los requisitos previstos en el Capítulo VII de la Mediación Comunitaria; sin embargo, no estarán sujetos a la validación por la Dirección General del Centro Estatal ni a la inscripción en el Sistema de Convenios, en virtud de que producirán sus efectos jurídicos a partir de su suscripción, conforme a lo dispuesto en el Código Nacional de Procedimientos Civiles y Familiares, y otras disposiciones legales aplicables.
 
 ###### Artículo 92.
 
@@ -1088,6 +1088,8 @@ Se determinará la procedencia de la aplicación de la Mediación Comunitaria si
 
 En los municipios donde tengan población indígena o afromexicana, conforme a los usos, costumbres y tradiciones del lugar, se podrán escuchar a las autoridades tradicionales en el procedimiento de Mediación Comunitaria. Las autoridades o instituciones deberán responder en la lengua materna de la persona indígena o afromexicana si así lo solicita.
 
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
+
 ###### Artículo 107 Ter.
 
 Las personas tienen derecho a solucionar sus controversias o conflictos a través de la Mediación Comunitaria, en los términos previstos en la presente Ley y demás disposiciones legales aplicables. Los convenios que se celebren con motivo de la Mediación Comunitaria producirán los efectos jurídicos previstos en el Código Nacional de Procedimientos Civiles y Familiares, así como en la legislación aplicable.
@@ -1174,6 +1176,8 @@ La petición de inicio del procedimiento de Mediación Comunitaria podrá plante
 
 La información que conste en la tramitación de Mediación Comunitaria será tratada de conformidad con lo dispuesto en las disposiciones contenidas en la normativa en materia de transparencia y protección de datos personales.
 
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
+
 ###### Artículo 107 Decies.
 
 La petición de inicio deberá contener cuando menos los siguientes datos:
@@ -1212,6 +1216,8 @@ Cuando la petición se formule por escrito, esta deberá ser recibida por el Juz
 
 La persona facilitadora del Juzgado respectivo analizará el planteamiento de la controversia, y de ser procedente, admitirá la petición, en el caso que se advierta que el asunto no es susceptible de ventilarse a través del procedimiento de Mediación Comunitaria; se notificará esta determinación a la persona solicitante con la asesoría o en su caso la orientación correspondiente, asignándole el número de asesoría.
 
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
+
 ###### Artículo 107 Quaterdecies.
 
 Admitido el asunto, la persona facilitadora del Juzgado respectivo asignará el número de solicitud a la petición, hará de conocimiento a la persona solicitante y procederá a invitar a la otra parte involucrada de la fecha y hora para celebrar la sesión de orientación, en la que explicará a las partes la naturaleza y fines de la Mediación Comunitaria.
@@ -1224,19 +1230,33 @@ La sesión de orientación deberá llevarse a cabo en un tiempo que no exceda de
 
 La invitación deberá ser elaborada y entregada por la persona habilitada para realizarla del Juzgado respectivo o por la autoridad de la localidad; por motivo de distancia podrá hacerla vía telefónica, electrónica, o por cualquier otro medio disponible.
 
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026) Artículo 107 Sexdecies. La invitación deberá expresar el motivo por el cual se requiere su participación, el lugar en que se realizará la sesión de orientación, el nombre del destinatario, la fecha y hora de celebración, el nombre de la persona peticionaria del servicio, el nombre de la persona facilitadora del Juzgado respectivo que conducirá la sesión, la posibilidad de ser acompañado por persona de su confianza, y que puede presentar la documentación que considere necesaria para el desahogo de la sesión.
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
+
+###### Artículo 107 Sexdecies.
+
+La invitación deberá expresar el motivo por el cual se requiere su participación, el lugar en que se realizará la sesión de orientación, el nombre del destinatario, la fecha y hora de celebración, el nombre de la persona peticionaria del servicio, el nombre de la persona facilitadora del Juzgado respectivo que conducirá la sesión, la posibilidad de ser acompañado por persona de su confianza, y que puede presentar la documentación que considere necesaria para el desahogo de la sesión.
 
 Se entiende que hay negativa a participar en el procedimiento por la persona destinataria, cuando no atienda a dos invitaciones consecutivas para la sesión o se niega expresa o tácitamente a someterse al procedimiento de Mediación Comunitaria.
 
 Si a la persona peticionaria no comparece el día y hora que se fije, y no justifica su incomparecencia o retira su petición, se razonará y se archivará el expediente correspondiente. Dejando salvo sus derechos para hacerlo valer en la vía y forma que le convenga.
 
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026) Artículo 107 Septidecies. De persistir el interés de la persona peticionaria, cuando ésta hubiese faltado a la sesión de orientación sin causa justificada, deberá presentar una nueva petición para renovar el procedimiento de Mediación Comunitaria.
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
 
-(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026) Artículo 107 Octiesdecies. Las personas pueden asistir por sí solas a las sesiones de Mediación Comunitaria, o hacerse acompañar por persona de su confianza para conocer y en su caso solucionar la controversia.
+###### Artículo 107 Septidecies.
 
-Artículo 107 Noniesdecies. Cuando la persona facilitadora del Juzgado respectivo advierta la probable afectación de derechos de terceros, suspenderá el procedimiento y exhortará a las partes para que autoricen que se invite al tercero a intervenir en el procedimiento de Mediación Comunitaria.
+De persistir el interés de la persona peticionaria, cuando ésta hubiese faltado a la sesión de orientación sin causa justificada, deberá presentar una nueva petición para renovar el procedimiento de Mediación Comunitaria.
 
-Artículo 107 Vigesies. La persona facilitadora del Juzgado respectivo se encargará de realizar las sesiones necesarias para que las partes puedan llegar a un acuerdo que ponga fin a la controversia.
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026)
+
+###### Artículo 107 Octiesdecies.
+
+Las personas pueden asistir por sí solas a las sesiones de Mediación Comunitaria, o hacerse acompañar por persona de su confianza para conocer y en su caso solucionar la controversia.
+
+###### Artículo 107 Noniesdecies.
+
+Cuando la persona facilitadora del Juzgado respectivo advierta la probable afectación de derechos de terceros, suspenderá el procedimiento y exhortará a las partes para que autoricen que se invite al tercero a intervenir en el procedimiento de Mediación Comunitaria.
+
+(ADICIÓN PUBLICADA MEDIANTE P.O. NÚM. 104 DE FECHA 06 DE MAYO DE 2026) Artículo 107 Vigesies. La persona facilitadora del Juzgado respectivo se encargará de realizar las sesiones necesarias para que las partes puedan llegar a un acuerdo que ponga fin a la controversia.
 
 La persona facilitadora del Juzgado respectivo deberá devolver los documentos originales que hubieren presentado las partes, anexando únicamente copias de estos, las cuales agregará al expediente correspondiente.
 

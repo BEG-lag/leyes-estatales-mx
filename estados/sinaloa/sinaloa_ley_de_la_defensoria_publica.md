@@ -720,7 +720,7 @@ El Procurador General de Justicia del Estado de Sinaloa
 
 Marco Antonio Higuera Gómez
 
-(Del Decreto 971, de fecha 21 de noviembre de 2013 y publicado en el Periódico Oficial No. 144 de fecha 29 de noviembre de 2013).
+**(Del Decreto 971, de fecha 21 de noviembre de 2013 y publicado en el Periódico Oficial No. 144 de fecha 29 de noviembre de 2013).**
 
 NOVENO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
@@ -728,13 +728,13 @@ DÉCIMO. Los artículos SEGUNDO, TERCERO Y CUARTO del presente Decreto entrarán
 
 DÉCIMO PRIMERO. Publíquese el presente Decreto en el Periódico Oficial “El Estado de Sinaloa”.
 
-(Del Decreto 101, de fecha 29 de mayo de 2014 y publicado en el Periódico Oficial No. 65 de fecha 30 de mayo de 2014).
+**(Del Decreto 101, de fecha 29 de mayo de 2014 y publicado en el Periódico Oficial No. 65 de fecha 30 de mayo de 2014).**
 
 QUINTO. Los ARTÍCULOS SEGUNDO, TERCERO, CUARTO, QUINTO Y SEXTO del presente Decreto entrarán en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
 SEXTO. Publíquese el presente Decreto en el Periódico Oficial "El Estado de Sinaloa".
 
-(Del Decreto 149, de fecha 24 de julio de 2014 y publicado en el Periódico Oficial “El Estado de Sinaloa”, No. 096 de fecha 08 de agosto de 2014).
+**(Del Decreto 149, de fecha 24 de julio de 2014 y publicado en el Periódico Oficial “El Estado de Sinaloa”, No. 096 de fecha 08 de agosto de 2014).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
 

@@ -4,7 +4,7 @@ slug: veracruz_codigo_hacendario_para_el_municipio_de_veracruz_estado_de_veracru
 kind: codigo
 jurisdiction: Veracruz
 last_reform: '2023-12-28'
-articles: 490
+articles: 491
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/CHMPIOVERACRUZ28122023.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
@@ -1293,7 +1293,9 @@ La persona condenada por delitos fiscales gozará de los beneficios que establec
 
 Cuando en la comisión de delitos fiscales intervengan o participen auditores, notificadores, técnicos fiscales, contadores, economistas, abogados o peritos, o de alguna otra profesión, o personas que tengan el carácter de autoridad fiscal, independientemente de las penas que les correspondan conforme al delito de que se trate en este Código, se les inhabilitará para ejercer su profesión o actividad, hasta por tres años, o definitivamente, según lo resuelva el Juez, conforme a las reglas generales establecidas en el Código Penal para el Estado de Veracruz.
 
-Artículo.102.-Los servidores públicos a quienes se impute la comisión de un delito fiscal y estén sujetos a proceso, serán suspendidos en sus derechos laborales, a partir del momento en que se les dicte auto de formal prisión. Emitida la resolución del proceso penal y que haya causado estado, el superior jerárquico del inculpado procederá a:
+###### Artículo 102.
+
+Los servidores públicos a quienes se impute la comisión de un delito fiscal y estén sujetos a proceso, serán suspendidos en sus derechos laborales, a partir del momento en que se les dicte auto de formal prisión. Emitida la resolución del proceso penal y que haya causado estado, el superior jerárquico del inculpado procederá a:
 
 I. Si resultare inocente, ordenar la restitución de sus derechos; o
 

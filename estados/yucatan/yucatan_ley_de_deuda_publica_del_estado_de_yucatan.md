@@ -424,7 +424,7 @@ Por el que se modifica la Ley de Deuda Pública del Estado de Yucatán
 
 Artículo único. Se reforma el artículo 11 de la Ley de Deuda Pública del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 

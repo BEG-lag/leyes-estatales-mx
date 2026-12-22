@@ -4,7 +4,7 @@ slug: veracruz_ley_de_premios_del_estado_de_veracruz_de_ignacio_de_la_llave
 kind: ley
 jurisdiction: Veracruz
 last_reform: '2026-11-06'
-articles: 43
+articles: 46
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/LEYDEPREMIOS05112026.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
@@ -378,7 +378,9 @@ Esta medalla la concederá el Congreso del Estado anualmente, será entregada a 
 
 *ADICIONADO, G.O. 27 DE FEBRERO DE 2020*
 
-Artículo 23 Sexdecies. Para el otorgamiento de la Medalla al Mérito por la Defensa y Mejora del Medio Ambiente, se seguirá el procedimiento siguiente:
+###### Artículo 23 Sexdecies.
+
+Para el otorgamiento de la Medalla al Mérito por la Defensa y Mejora del Medio Ambiente, se seguirá el procedimiento siguiente:
 
 I. El Congreso del Estado en la primera semana del mes de abril de cada año, a través de la Comisión Permanente de Medio Ambiente, Recursos Naturales y Cambio Climático, emitirá la convocatoria para que se proponga a persona, ya sea física o moral, que se considere merecedora de la distinción;
 
@@ -392,13 +394,17 @@ Para efectos de complementariedad, los conceptos previstos en este artículo, se
 
 *ADICIONADO, G.O. 27 DE FEBRERO DE 2020*
 
-Artículo 23 Septendecies. La Medalla al Mérito por la Defensa y Mejora del Medio Ambiente será entregada cada año en sesión solemne del Congreso del Estado a celebrarse el 5 de junio, con la presencia del Titular del Ejecutivo del Estado y del Presidente del Tribunal Superior de Justicia del Estado.
+###### Artículo 23 Septendecies.
+
+La Medalla al Mérito por la Defensa y Mejora del Medio Ambiente será entregada cada año en sesión solemne del Congreso del Estado a celebrarse el 5 de junio, con la presencia del Titular del Ejecutivo del Estado y del Presidente del Tribunal Superior de Justicia del Estado.
 
 Asimismo, se entregará al merecedor de la Medalla un Diploma en el que se expresen las razones por las cuales se confiere esta distinción.
 
 *ADICIONADO, G.O. 27 DE FEBRERO DE 2020*
 
-Artículo 23 Octadecies. La Medalla al Mérito por la Defensa y Mejora del Medio Ambiente deberá ser fabricada con materiales reciclados y tendrá las características siguientes:
+###### Artículo 23 Octadecies.
+
+La Medalla al Mérito por la Defensa y Mejora del Medio Ambiente deberá ser fabricada con materiales reciclados y tendrá las características siguientes:
 
 I. En el anverso, al centro, el Escudo del Estado de Veracruz de Ignacio de la Llave con la leyenda en el encabezado “Estado Libre y Soberano de Veracruz de Ignacio de la Llave”;
 
@@ -446,7 +452,7 @@ Armando José Raúl Ramos Vicarte, diputado presidente.—Rúbrica. José Luis S
 
 Por lo tanto, en atención a lo dispuesto por los artículos 35, párrafo segundo, y 49, fracción II, de la Constitución Política del Estado, y en cumplimiento del oficio número 003439, de los diputados presidente y secretario de la Quincuagésima Novena Legislatura del Honorable Congreso del Estado, mando se publique, y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los once días del mes de octubre del año dos mil uno.
 
-A t e n t a m e n t e
+Atentamente
 
 Sufragio efectivo. No reelección.
 
@@ -495,8 +501,6 @@ ARTÍCULO ÚNICO. Se reforman los artículos 1 y 12; y se adiciona u Capítulo Q
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
 
 SEGUNDO. Se abrogan el Decreto por el que se crea la Condecoración a la Excelencia Naval Militar “General Ignacio de la Llave”, publicado en la Gaceta Oficial del Estado el día dieciocho de junio de dos mil dos, así como el Decreto por el que se crea la Condecoración al Mérito Deportivo “General Ignacio de la Llave”, publicado en la Gaceta Oficial del Estado el día dieciocho de junio de dos mil tres; y se derogan todas las disposiciones que se opongan al presente Decreto
-
-.
 
 DECRETO 620 G.O. 03 DE ENERO DE 2007
 

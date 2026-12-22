@@ -40,7 +40,7 @@ V. Premio Nacional Guerrero en Participación Social de la Mujer;
 
 VI. Premio Nacional Guerrero en Sector Social de la Economía, y
 
-H. Congreso del Estado de Guerrero
+1 H. Congreso del Estado de Guerrero
 
 CAYET/egsc LLEEYY DDEE PPRREEMMIIOOSS NNAACCIIOONNAALLEESS GGUUEERRRREERROO
 
@@ -84,7 +84,7 @@ El Premio Nacional Guerrero en Salud Pública se podrá conferir a personas fís
 
 El Premio Nacional Guerrero en Derechos Humanos podrá otorgarse a las personas físicas o morales que hayan destacado en la defensa de los derechos humanos, sobre todo, los de carácter político.
 
-H. Congreso del Estado de Guerrero
+2 H. Congreso del Estado de Guerrero
 
 CAYET/egsc LLEEYY DDEE PPRREEMMIIOOSS NNAACCIIOONNAALLEESS GGUUEERRRREERROO
 
@@ -130,7 +130,7 @@ Diputada Presidente.
 
 C. GLORIA DE LA PEÑA Y CASTILLO.
 
-H. Congreso del Estado de Guerrero
+3 H. Congreso del Estado de Guerrero
 
 CAYET/egsc LLEEYY DDEE PPRREEMMIIOOSS NNAACCIIOONNAALLEESS GGUUEERRRREERROO
 
@@ -166,6 +166,6 @@ P.O. No. 33 ALCANCE, DE FECHA MARTES 21 DE ABRIL DE 1992.
 
 UNICO.- El Presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-H. Congreso del Estado de Guerrero
+4 H. Congreso del Estado de Guerrero
 
 CAYET/egsc

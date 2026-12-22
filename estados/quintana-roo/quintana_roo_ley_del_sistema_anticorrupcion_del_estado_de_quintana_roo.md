@@ -146,6 +146,8 @@ I. Elaborar su programa de trabajo anual;
 
 II. Establecer las bases y principios para la efectiva coordinación entre las personas integrantes;
 
+*Fracción reformada POE 23-06-2026*
+
 III. El diseño, la aprobación y la promoción de la política estatal en materia de prevención y combate a la corrupción, así como su evaluación periódica, ajuste y modificación. Esta política deberá atender por lo menos la prevención, el fomento a la cultura de la legalidad, la debida administración de los recursos públicos, la adecuada administración de riesgos y la promoción de la cultura de integridad en el servicio público;
 
 IV. Aprobar la metodología de los indicadores para la evaluación a que se refiere la fracción anterior, con base en la propuesta que le someta a consideración la Secretaría Ejecutiva;
@@ -188,7 +190,11 @@ Son integrantes del Comité Coordinador Estatal:
 
 I. Una persona representante del Comité de Participación Ciudadana, quien presidirá este Comité;
 
+*Fracción reformada POE 29-05-2021, 23-06-2026*
+
 II. La persona titular de la Auditoría Superior del Estado;
+
+*Fracción reformada POE 23-06-2026*
 
 III. La persona titular de la Fiscalía Especializada en Combate a la Corrupción del Estado;
 
@@ -239,6 +245,8 @@ VI. Proponer al Órgano de Gobierno, el nombramiento de la persona titular de la
 *Fracción reformada POE 23-06-2026*
 
 VII. Informar a las personas integrantes del Comité Coordinador Estatal sobre el seguimiento de los acuerdos y recomendaciones adoptados en las sesiones;
+
+*Fracción reformada POE 23-06-2026*
 
 VIII. Presentar para su aprobación y publicar, el informe anual de resultados del Comité Coordinador Estatal;
 
@@ -491,6 +499,8 @@ XV. Proponer al Comité Coordinador Estatal, a través de su participación en l
 XVI. Promover la colaboración con instituciones en la materia, con el propósito de elaborar investigaciones sobre las políticas públicas para la prevención, detección y combate de hechos de corrupción o faltas administrativas;
 
 XVII. Dar seguimiento al funcionamiento del Sistema Estatal;
+
+*Fracción reformada POE 08-06-2022*
 
 XVIII. Proponer al Comité Coordinador Estatal mecanismos para facilitar el funcionamiento de las instancias de contraloría social existentes, así como para recibir directamente información generada por esas instancias y formas de participación ciudadana;
 
@@ -808,6 +818,8 @@ V. Poseer al día de la designación, una antigüedad mínima de cinco años con
 
 VI. Gozar de buena reputación y no tener sentencia firme por la comisión intencional de algún delito;
 
+*Fracción reformada POE 23-06-2026*
+
 VII. Presentar sus declaraciones de intereses, patrimonial y fiscal, de forma previa a su nombramiento;
 
 VIII. Presentar carta compromiso en la que se manifieste que, en caso de designación, no se ocupará otro empleo, cargo o comisión, ni se realizarán actividades que limiten el ejercicio de sus funciones;
@@ -847,6 +859,8 @@ La persona titular de la Secretaría Ejecutiva contará con las facultades previ
 Adicionalmente tendrá las funciones siguientes:
 
 I. Fungir como persona secretaria del Comité Coordinador Estatal y del Órgano de Gobierno;
+
+*Fracción reformada POE 23-06-2026*
 
 II. Ejecutar y dar seguimiento a los acuerdos y resoluciones del Comité Coordinador Estatal y del Órgano de Gobierno;
 
@@ -1014,7 +1028,7 @@ Diputado Presidente: Diputada Secretaria:
 
 Profr. Ramón Javier Padilla Balam. C.P. Gabriela Angulo Sauri.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 115 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 29 DE MAYO DE 2021.
 

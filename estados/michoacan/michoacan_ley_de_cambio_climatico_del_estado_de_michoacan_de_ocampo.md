@@ -4,7 +4,7 @@ slug: michoacan_ley_de_cambio_climatico_del_estado_de_michoacan_de_ocampo
 kind: ley
 jurisdiction: Michoacán
 last_reform: '2017-11-07'
-articles: 88
+articles: 89
 source: http://congresomich.gob.mx/file/LEY-DE-CAMBIO-CLIMATICO-REF-07-NOV-2017.pdf
 publisher: H. Congreso del Estado de Michoacán
 captured: '2026-12-19'
@@ -261,7 +261,9 @@ XVII. Las demás que le señale esta Ley y otras disposiciones jurídicas.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 7 DE NOVIEMBRE DE 2017*
 
-ARTÍCULO 9°, Corresponde a los Gobiernos Municipales, las siguientes atribuciones:
+###### ARTÍCULO 9°.
+
+Corresponde a los Gobiernos Municipales, las siguientes atribuciones:
 
 I. Formular, conducir y evaluar la política municipal en materia de cambio climático en concordancia con la política nacional y estatal;
 

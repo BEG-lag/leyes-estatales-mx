@@ -1176,7 +1176,7 @@ El C. Secretario General de Gobierno
 
 Lic. Raúl Octavio Espinoza Martínez
 
-TRANSITORIOS DEL DECRETO 18348
+**TRANSITORIOS DEL DECRETO 18348**
 
 Primero. El presente decreto entrará en vigor el 01 de febrero del año 2001, previa publicación en el Periódico Oficial “El Estado de Jalisco”. No obstante la entrada en vigor de este decreto, para efectos fiscales, se aplicará a partir del 1º. de enero del año 2002.
 
@@ -1186,7 +1186,7 @@ Tercero. La modificación que se hace en este decreto al artículo 81 fracción 
 
 Cuarto. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-TRANSITORIOS DEL DECRETO 27589/LXI/19
+**TRANSITORIOS DEL DECRETO 27589/LXI/19**
 
 Primero.- El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -1206,13 +1206,13 @@ Octavo.- La integración de las auditorías archivísticas en el programa anual 
 
 Noveno.- Para aquellos sujetos obligados que a la entrada en vigor del presente decreto no cuenten con un portal electrónico al que se refiere el artículo 65 de la Ley de Archivos del Estado de Jalisco y sus Municipios que se expide a través de este decreto, la publicación de los expedientes de disposición documental y transferencia secundaria se realizará a través del portal del Archivo General del Estado en los términos de las disposiciones legales aplicables.
 
-TRANSITORIOS DEL DECRETO 28413/LXII/21
+**TRANSITORIOS DEL DECRETO 28413/LXII/21**
 
 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 Segundo. Los ayuntamientos del Estado de Jalisco, antes del 31 de diciembre de 2021, deberán realizarlas adecuaciones reglamentarias, normativas y administrativas necesarias para la implementación del presente decreto.
 
-TRANSITORIOS DEL DECRETO 29519/LXIII/24
+**TRANSITORIOS DEL DECRETO 29519/LXIII/24**
 
 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 

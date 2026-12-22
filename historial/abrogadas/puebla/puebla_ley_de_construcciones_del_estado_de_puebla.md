@@ -43,7 +43,7 @@ Orden Jurídico Poblano
 
 ## TRANSITORIOS
 
-(Del DECRETO de la Secretaria del H. Congreso Local, expide la Ley de Construcciones del Estado de Puebla., publicado en el periódico oficial el día martes 18 de junio de 1935, número 49, Tomo CXXXIV). Artículo único. Esta Ley comenzará a regir a partir de la fecha en que entre en vigor el Reglamento respectivo.
+**(Del DECRETO de la Secretaria del H. Congreso Local, expide la Ley de Construcciones del Estado de Puebla., publicado en el periódico oficial el día martes 18 de junio de 1935, número 49, Tomo CXXXIV). Artículo único. Esta Ley comenzará a regir a partir de la fecha en que entre en vigor el Reglamento respectivo.**
 
 El Gobernador hará publicar y cumplir la presente disposición. Dada en el Palacio del Departamento Legislativo, en Puebla de Zaragoza, a los quince días del mes de abril de 1935. Graciano H. Tenorio, D. P. Armando Colombres, D. S. Adán M. Vázquez, D.S. Rúbricas.
 

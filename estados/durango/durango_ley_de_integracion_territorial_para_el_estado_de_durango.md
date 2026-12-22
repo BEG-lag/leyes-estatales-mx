@@ -681,8 +681,6 @@ DIP. JORGE HERRERA DELGADO, PRESIDENTE.- DIP. SONIA CATALINA MERCADO GALLEGOS, S
 
 DECRETO 462, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 27, DE FECHA 4 DE ABRIL DE 2010.
 
-\--------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 348, LXVI LEGISLATURA, PERIODICO OFICIAL No. 37, DE FECHA 7 DE MAYO DE 2015.
 
 ARTICULO PRIMERO.- SE REFORMAN LOS ARTICULO 2, 4, 6 Y 33 EN SU FRACCION IV Y 36 EN SU FRACCION III DE LA LEY DE INTEGRACION TERRITORIAL PARA EL ESTADO DE DURANGO, PERA QUEDAR COMO SIGUE:
@@ -705,13 +703,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP.ALICIA GARCIA VALENZUELA, PRESIDENTE.- DIP. RICARDO DEL RIVERO MARTINEZ, SECRETARIA.- DIP. JUAN CUITLAHUAC AVALOS MENDEZ, SECRETARIO.- RÚBRICAS
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 68, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 22 DE FECHA 17 DE MARZO DE 2019.
 
 ARTÍCULO ÚNICO: Se adiciona el artículo 13 fracción I de la Ley de Integración Territorial para el Estado de Durango, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -726,8 +722,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo. a los (19) diecinueve días del mes de Febrero de (2019) dos mil diecinueve.
 
 DIP. luis ivan gurrola vega, PRESIDENTE; DIP. ma. elena gonzález rivera, SECRETARIA; DIP. francisco javier ibarra jaquez, SECRETARIO. RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 136, LXIX LEGISLATURA, PERIODICO OFICIAL No. 44 DE FECHA 02 DE JUNIO DE 2022.
 

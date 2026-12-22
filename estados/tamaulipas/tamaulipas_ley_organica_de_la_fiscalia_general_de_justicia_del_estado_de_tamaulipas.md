@@ -2000,9 +2000,7 @@ En la investigación de los delitos, la policía actuará bajo la conducción y 
 
 Las y los auxiliares del Ministerio Público informarán inmediatamente a éste, respecto de los casos en que intervengan, haciendo de su conocimiento los elementos reunidos con motivo de su actuación, tanto como primeros respondientes como en cualquier otra etapa del procedimiento.
 
-CAPÍTULO VI
-
-DE LOS PERITOS
+#### CAPÍTULO VI · DE LOS PERITOS
 
 ###### Artículo 50.
 
@@ -2164,7 +2162,7 @@ La persona propuesta para cubrir la vacante generada, durará en el cargo a part
 
 ###### Artículo 60.
 
-El Consejo de Participación Ciudadana, sesionará de manera ordinaria trimestralmente y en forma extraordinaria a convocatoria del Fiscal General cuando deba conocer de un tema para su opinión y visto bueno y estará́ presidido por uno de los integrantes, de acuerdo con el Reglamento de esta Ley.
+El Consejo de Participación Ciudadana, sesionará de manera ordinaria trimestralmente y en forma extraordinaria a convocatoria del Fiscal General cuando deba conocer de un tema para su opinión y visto bueno y estará presidido por uno de los integrantes, de acuerdo con el Reglamento de esta Ley.
 
 Para sesionar válidamente se requerirá un quórum de la mayoría de sus integrantes; sus decisiones se tomarán por mayoría de votos de los miembros presentes y, en caso de empate, el Presidente tendrá el voto de calidad.
 
@@ -2356,7 +2354,7 @@ XXI. Las demás que le señalen las leyes, reglamentos y otras disposiciones jur
 
 ###### Artículo 74.
 
-La Dirección General de Formación y Servicio Profesional de Carrera tendrá́ las siguientes facultades:
+La Dirección General de Formación y Servicio Profesional de Carrera tendrá las siguientes facultades:
 
 I. Coadyuvar en el diseño de las políticas y criterios institucionales del Sistema del Servicio de Carrera;
 
@@ -2400,17 +2398,15 @@ IX. Administrar, supervisar y verificar el adecuado funcionamiento de los canale
 
 X. Las demás que le señalen las leyes, reglamentos y otras disposiciones jurídicas, así como las que le encomiende la persona titular de la Fiscalía General.
 
-CAPÍTULO III
-
-DEL SERVICIO DE CARRERA
+#### CAPÍTULO III · DEL SERVICIO DE CARRERA
 
 ###### Artículo 76.
 
-El Servicio de Carrera será el sistema integral de regulación y capacitación del servicio público de todo el personal sustantivo que preste servicios en la Fiscalía General, que garantizará la igualdad de oportunidades, idoneidad y mérito para el ingreso y reclutamiento, ascensos, estímulos y recompensas.
+El Servicio de Carrera será el sistema integral de regulación y capacitación del servicio público de todo el personal sustantivo que preste servicios en la Fiscalía General, que garantizará la igualdad de oportunidades, idoneidad y mérito para el ingreso y reclutamiento, ascensos, estímulos y recompensas.
 
-El Sistema Integral del Servicio Profesional de Carrera estará́ a cargo de la rectoría del Consejo de Fiscales a través de la Dirección General de Formación y Servicio Profesional de Carrera. Su estructura, procedimientos y gestión estarán regulados en el Reglamento correspondiente y lineamientos que emita el Consejo de Fiscales.
+El Sistema Integral del Servicio Profesional de Carrera estará a cargo de la rectoría del Consejo de Fiscales a través de la Dirección General de Formación y Servicio Profesional de Carrera. Su estructura, procedimientos y gestión estarán regulados en el Reglamento correspondiente y lineamientos que emita el Consejo de Fiscales.
 
-El Servicio de Carrera será́ organizado con la finalidad de estimular el profesionalismo, la rectitud, la independencia técnica; fomentar la iniciativa, innovación y la eficiencia institucional; y prevenir las violaciones a derechos humanos, así́ como los actos de corrupción.
+El Servicio de Carrera será organizado con la finalidad de estimular el profesionalismo, la rectitud, la independencia técnica; fomentar la iniciativa, innovación y la eficiencia institucional; y prevenir las violaciones a derechos humanos, así como los actos de corrupción.
 
 ###### Artículo 77.
 
@@ -2426,13 +2422,13 @@ II. Desarrollo: Comprende el entrenamiento y fortalecimiento continuo y progresi
 
 III. Evaluación: El sistema de gestión del desempeño, comprenderá la construcción y aplicación de lineamientos, instrumentos e indicadores de evaluación del desempeño, orientados a valorar las cualidades individuales y colectivas del personal sustantivo, estableciendo la periodicidad y los mecanismos de recolección y análisis de la información. Tendrán como objetivo, la profesionalización y eficiencia en el desempeño de funciones, implementación de programas estratégicos de mejora, transparencia y rendición de cuentas.
 
-IV. Promoción: El sistema de ascensos se regirá́ por la evaluación formal, objetiva y periódica del desempeño de cada servidor público.
+IV. Promoción: El sistema de ascensos se regirá por la evaluación formal, objetiva y periódica del desempeño de cada servidor público.
 
 Los ascensos y promociones comprenden la dirección y rectoría de todos los concursos que tengan por objeto ocupar un cargo vacante o de reciente creación sujetos al Servicio de Carrera. Estos procesos se regirán por los principios de excelencia, profesionalismo, objetividad, imparcialidad e independencia, equidad de capacidades y la erradicación de la violencia contra las mujeres al interior de la institución.
 
-V. Separación: El personal de la Fiscalía General será́ inamovible, salvo casos de responsabilidad en los términos establecidos en esta Ley y su Reglamento, así́ como por razones técnicas que afecten al funcionamiento de la institución y que sean acreditadas, o no cumplir con alguno de los requisitos de permanencia.
+V. Separación: El personal de la Fiscalía General será inamovible, salvo casos de responsabilidad en los términos establecidos en esta Ley y su Reglamento, así como por razones técnicas que afecten al funcionamiento de la institución y que sean acreditadas, o no cumplir con alguno de los requisitos de permanencia.
 
-VI. Reincorporación: La reincorporación comprenderá́ las acciones y mecanismos que tome la Fiscalía General para el reingreso del personal que previamente se haya separado de manera voluntaria o suspendido temporalmente en términos de la normatividad correspondiente.
+VI. Reincorporación: La reincorporación comprenderá las acciones y mecanismos que tome la Fiscalía General para el reingreso del personal que previamente se haya separado de manera voluntaria o suspendido temporalmente en términos de la normatividad correspondiente.
 
 Todos estos subsistemas se desarrollarán de manera pública y de acuerdo con el Reglamento correspondiente al Servicio de Carrera y los lineamientos emitidos por el Consejo de Fiscales.
 
@@ -2444,7 +2440,7 @@ Todos estos subsistemas se desarrollarán de manera pública y de acuerdo con el
 
 Las y los servidores públicos de la Fiscalía General están sujetos al régimen de responsabilidades a que se refiere la Ley General de Responsabilidades Administrativas, de conformidad con lo dispuesto en el Título Cuarto de la Constitución General, la Constitución del Estado, la Ley de Responsabilidades Administrativas del Estado y la presente Ley.
 
-El personal de la Fiscalía General en el desempeño de sus funciones deberá actuar con estricto apego al Código de Ética institucional, por lo que cualquier incumplimiento constituirá́ una falta administrativa no grave en los términos de la Ley General de Responsabilidades Administrativas, la Ley de Responsabilidades Administrativas del Estado de Tamaulipas y demás normatividad en la materia.
+El personal de la Fiscalía General en el desempeño de sus funciones deberá actuar con estricto apego al Código de Ética institucional, por lo que cualquier incumplimiento constituirá una falta administrativa no grave en los términos de la Ley General de Responsabilidades Administrativas, la Ley de Responsabilidades Administrativas del Estado de Tamaulipas y demás normatividad en la materia.
 
 ###### Artículo 79.
 
@@ -2472,9 +2468,9 @@ Todas y todos los servidores públicos de la Fiscalía General podrán ser remov
 
 Las y los servidores públicos de la Fiscalía General, a partir del nivel de Jefe de Departamento, entregarán al término de su empleo, cargo o comisión, los recursos humanos, materiales y financieros que les hayan sido asignados, a quienes los sustituyan o al personal designado para tal efecto, observando, las formalidades que la legislación aplicable determine.
 
-### TÍTULO SÉPTIMO · DEL PATRIMONIO Y PRESUPUESTO DE LA FISCALÍA GENERAL
+### TÍTULO SÉPTIMO · DEL PATRIMONIO Y PRESUPUESTO DE LA FISCALÍA GENERAL
 
-#### CAPÍTULO I · DEL PATRIMONIO Y PRESUPUESTO DE LA FISCALÍA GENERAL
+#### CAPÍTULO I · DEL PATRIMONIO Y PRESUPUESTO DE LA FISCALÍA GENERAL
 
 ###### Artículo 82.
 
@@ -2720,15 +2716,15 @@ https://po.tamaulipas.gob.mx/wp-content/uploads/2022/07/cxlvii-Ext.No\_.11-01072
 
 ## TRANSITORIOS
 
-ARTÍCULO PRIMERO. La presente Ley entrará en vigor a los noventa días siguientes al de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO PRIMERO. La presente Ley entrará en vigor a los noventa días siguientes al de su publicación en el Periódico Oficial del Estado.
 
-ARTÍCULO SEGUNDO. Se instruye a la Procuraduría General de Justicia, Contraloría Gubernamental, Secretaría de Finanzas y a la Secretaría de Administración, realizar las adecuaciones presupuestales, financieras y de recursos humanos, a efecto de dar cumplimiento a lo establecido en el presente decreto.
+ARTÍCULO SEGUNDO. Se instruye a la Procuraduría General de Justicia, Contraloría Gubernamental, Secretaría de Finanzas y a la Secretaría de Administración, realizar las adecuaciones presupuestales, financieras y de recursos humanos, a efecto de dar cumplimiento a lo establecido en el presente decreto.
 
-ARTÍCULO TERCERO. Una vez entrada en vigor la presente Ley, se abroga la Ley Orgánica de la Procuraduría General de Justicia del Estado de Tamaulipas, expedida mediante Decreto LX-117 del 1° de septiembre de 2010, publicado en el Periódico Oficial del Estado número 105, de fecha 2 de septiembre del mismo año.
+ARTÍCULO TERCERO. Una vez entrada en vigor la presente Ley, se abroga la Ley Orgánica de la Procuraduría General de Justicia del Estado de Tamaulipas, expedida mediante Decreto LX-117 del 1° de septiembre de 2010, publicado en el Periódico Oficial del Estado número 105, de fecha 2 de septiembre del mismo año.
 
-ARTÍCULO CUARTO. El Congreso del Estado Libre y Soberano de Tamaulipas, en un plazo no mayor a treinta días posteriores a la entrada en vigor del presente Decreto, deberá emitir la convocatoria pública para la elección del Titular del Órgano Interno de Control de la Fiscalía General de Justicia del Estado de Tamaulipas.
+ARTÍCULO CUARTO. El Congreso del Estado Libre y Soberano de Tamaulipas, en un plazo no mayor a treinta días posteriores a la entrada en vigor del presente Decreto, deberá emitir la convocatoria pública para la elección del Titular del Órgano Interno de Control de la Fiscalía General de Justicia del Estado de Tamaulipas.
 
-ARTÍCULO QUINTO. A los treinta días de la entrada en vigor de este Decreto, deberá constituirse una Unidad Técnica para la implementación del nuevo modelo de procuración de justicia, en la cual deberán estar representadas la Fiscalía General de Justicia del Estado de Tamaulipas, la Secretaría General de Gobierno, la Secretaría de Finanzas, la Secretaría de Administración, la Contraloría Gubernamental, el Secretariado Ejecutivo del Sistema Estatal de Seguridad Pública, cuyos representantes deberán tener por lo menos el rango de subsecretarios y los tres Consejeros designados en el artículo segundo del decreto número LXIII-776 del Congreso del Estado Libre y Soberano de Tamaulipas.
+ARTÍCULO QUINTO. A los treinta días de la entrada en vigor de este Decreto, deberá constituirse una Unidad Técnica para la implementación del nuevo modelo de procuración de justicia, en la cual deberán estar representadas la Fiscalía General de Justicia del Estado de Tamaulipas, la Secretaría General de Gobierno, la Secretaría de Finanzas, la Secretaría de Administración, la Contraloría Gubernamental, el Secretariado Ejecutivo del Sistema Estatal de Seguridad Pública, cuyos representantes deberán tener por lo menos el rango de subsecretarios y los tres Consejeros designados en el artículo segundo del decreto número LXIII-776 del Congreso del Estado Libre y Soberano de Tamaulipas.
 
 ARTÍCULO SEXTO. A efecto de constituir la Unidad Técnica, el titular del Ejecutivo estatal, en un plazo no mayor a diez días posteriores a la entrada en vigor de este Decreto, remitirá al Poder Legislativo del Estado la propuesta del titular, que será designado por las dos terceras partes de los miembros presentes del Congreso del Estado Libre y Soberano de Tamaulipas, y deberá acreditar los siguientes requisitos:
 
@@ -2804,7 +2800,7 @@ Dado en la residencia del Poder Ejecutivo, en Victoria, Capital del Estado de Ta
 
 ATENTAMENTE.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- FRANCISCO JAVIER GARCÍA CABEZA DE VACA.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.- CÉSAR AUGUSTO VERÁSTEGUI OSTOS.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. LXIV-120, DEL 30 DE JUNIO DE 2020 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 82, DEL 8 DE JULIO DE 2020.
 
@@ -2854,15 +2850,15 @@ ARTÍCULO TERCERO. A la entrada en vigor del presente Decreto, la Fiscalía Gene
 
 ARTÍCULO CUARTO. Se instruye a la Fiscalía General de Justicia del Estado de Tamaulipas, Secretaría General de Gobierno, Contraloría Gubernamental, Secretaría de Finanzas y a la Secretaría de Administración, realizar las adecuaciones presupuestales, financieras y de recursos humanos, a efecto de dar cumplimiento a lo establecido en el presente decreto.
 
-ARTÍCULO QUINTO. Los recursos humanos, materiales y financieros que estaban adscritos a la Comisión Estatal de Búsqueda de Personas Organo Desconcentrado de la Fiscalía General de Justicia del Estado, se transferirán a la Secretaría General de Gobierno para que ésta, a su vez, los asigne conforme a la naturaleza de sus funciones a las unidades administrativas del órgano desconcentrado creado mediante el presente Decreto.
+ARTÍCULO QUINTO. Los recursos humanos, materiales y financieros que estaban adscritos a la Comisión Estatal de Búsqueda de Personas Organo Desconcentrado de la Fiscalía General de Justicia del Estado, se transferirán a la Secretaría General de Gobierno para que ésta, a su vez, los asigne conforme a la naturaleza de sus funciones a las unidades administrativas del órgano desconcentrado creado mediante el presente Decreto.
 
-ARTÍCULO SEXTO. En tanto no se emita la normatividad indispensable para el funcionamiento de la Comisión Estatal de Búsqueda de Personas, se seguirán aplicando las disposiciones legales y administrativas vigentes de la Fiscalía General de Justicia del Estado al momento de la entrada en vigor del presente Decreto, en lo que no se opongan a la misma.
+ARTÍCULO SEXTO. En tanto no se emita la normatividad indispensable para el funcionamiento de la Comisión Estatal de Búsqueda de Personas, se seguirán aplicando las disposiciones legales y administrativas vigentes de la Fiscalía General de Justicia del Estado al momento de la entrada en vigor del presente Decreto, en lo que no se opongan a la misma.
 
-ARTÍCULO SÉPTIMO. Los procedimientos de responsabilidad administrativa, de separación y remoción de cargo, iniciados con antelación a la entrada en vigor del presente Decreto, sustanciados por la Fiscalía General de Justicia del Estado o su Órgano Interno de Control serán resueltos en términos de las disposiciones legales con los que se les dio inicio.
+ARTÍCULO SÉPTIMO. Los procedimientos de responsabilidad administrativa, de separación y remoción de cargo, iniciados con antelación a la entrada en vigor del presente Decreto, sustanciados por la Fiscalía General de Justicia del Estado o su Órgano Interno de Control serán resueltos en términos de las disposiciones legales con los que se les dio inicio.
 
-ARTÍCULO OCTAVO. El Titular de la Comisión Estatal de Búsqueda de Personas designado mediante Decreto LXIV-154, publicado en el Periódico Oficial del Estado Número 129 de fecha 27 de octubre de 2020, continuará en su cargo hasta concluir el periodo para el cual fue designado.
+ARTÍCULO OCTAVO. El Titular de la Comisión Estatal de Búsqueda de Personas designado mediante Decreto LXIV-154, publicado en el Periódico Oficial del Estado Número 129 de fecha 27 de octubre de 2020, continuará en su cargo hasta concluir el periodo para el cual fue designado.
 
-ARTÍCULO NOVENO. Las personas integrantes del Consejo Estatal Ciudadano de la Comisión Estatal de Búsqueda de Personas designadas mediante Decreto LXIII- 797, publicado en el Periódico Oficial del Estado Número 55 de fecha 7 de mayo de 2019, continuarán en su cargo hasta concluir el periodo para el cual fueron designados.
+ARTÍCULO NOVENO. Las personas integrantes del Consejo Estatal Ciudadano de la Comisión Estatal de Búsqueda de Personas designadas mediante Decreto LXIII- 797, publicado en el Periódico Oficial del Estado Número 55 de fecha 7 de mayo de 2019, continuarán en su cargo hasta concluir el periodo para el cual fueron designados.
 
 8\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. 65-145, DEL 1 DE MARZO DE 2022 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 41, DEL 4 DE ABRIL DE 2022.
 
@@ -3058,9 +3054,9 @@ Anexo al P.O. No. 100, del 20 de agosto de 2019.
 
 Sus artículos primero, tercero, octavo, décimo sexto y vigésimo primero transitorios establecen lo siguiente:
 
-“ARTÍCULO PRIMERO. La presente Ley entrará en vigor a los noventa días siguientes al de su publicación en el Periódico Oficial del Estado.”
+“ARTÍCULO PRIMERO. La presente Ley entrará en vigor a los noventa días siguientes al de su publicación en el Periódico Oficial del Estado.”
 
-“ARTÍCULO TERCERO. Una vez entrada en vigor la presente Ley, se abroga la Ley Orgánica de la Procuraduría General de Justicia del Estado de Tamaulipas, expedida mediante Decreto LX-117 del 1° de septiembre de 2010, publicado en el Periódico Oficial del Estado número 105, de fecha 2 de septiembre del mismo año.”
+“ARTÍCULO TERCERO. Una vez entrada en vigor la presente Ley, se abroga la Ley Orgánica de la Procuraduría General de Justicia del Estado de Tamaulipas, expedida mediante Decreto LX-117 del 1° de septiembre de 2010, publicado en el Periódico Oficial del Estado número 105, de fecha 2 de septiembre del mismo año.”
 
 “ARTÍCULO OCTAVO. La Unidad Técnica deberá presentar al Fiscal General y al Consejo de Fiscales, en un plazo no mayor de ciento cuarenta días a partir de su constitución, el proyecto de Reglamento de la presente Ley Orgánica, quienes contarán con un plazo no mayor a treinta días para su revisión, aprobación y remisión al Poder Ejecutivo para su publicación en el Periódico Oficial del Estado, en un plazo no mayor a diez días a partir de su recepción.”
 
@@ -3118,7 +3114,7 @@ Se reforma el artículo 71, párrafos primero, fracción III y segundo.
 
 P.O. No. 124, del 19 de octubre de 2021.
 
-ARTÍCULO SEGUNDO. Se deroga el inciso a) del último párrafo del artículo 10 y el Capítulo I del Título Octavo denominado "De la Comisión Estatal de Búsqueda de Personas" y los artículos 84; 85; 86; 87; 88; 89; 90; 91; 92 y 93.
+ARTÍCULO SEGUNDO. Se deroga el inciso a) del último párrafo del artículo 10 y el Capítulo I del Título Octavo denominado "De la Comisión Estatal de Búsqueda de Personas" y los artículos 84; 85; 86; 87; 88; 89; 90; 91; 92 y 93.
 
 8\. Decreto No. 65-145, del 1 de marzo de 2022.
 

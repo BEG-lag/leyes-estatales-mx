@@ -866,7 +866,7 @@ XVI. El Instituto de Migración y Enlace Internacional del Estado, en coordinaci
 
 *REFORMADA EN EL P.O. DEL EDO. EL 23 DE JUNIO 2025*
 
-XVII. La Secretaría de las Mujeres e Igualdad Sustantiva, se encargará de la protección y atención psicológica y acompañamiento de las mujeres victimas del delito de trata de personas antes, durante y después del proceso, cuidando que sus necesidades especiales sean satisfechas en los albergues para víctimas de los referidos delitos; asimismo impulsará la transversalidad de la perspectiva de género en el diseño, implementación y evaluación de las políticas públicas, que garanticen el pleno ejercicio de los derechos de las mujeres desde un enfoque intercultural que impida que estas sean victimizadas por la comisión de los delitos de trata de personas;
+XVII. La Secretaría de las Mujeres e Igualdad Sustantiva, se encargará de la protección y atención psicológica y acompañamiento de las mujeres victimas del delito de trata de personas antes, durante y después del proceso, cuidando que sus necesidades especiales sean satisfechas en los albergues para víctimas de los referidos delitos; asimismo impulsará la transversalidad de la perspectiva de género en el diseño, implementación y evaluación de las políticas públicas, que garanticen el pleno ejercicio de los derechos de las mujeres desde un enfoque intercultural que impida que estas sean victimizadas por la comisión de los delitos de trata de personas;
 
 XVIII. El Instituto Potosino de la Juventud, llevará a cabo campañas y actividades tendientes al conocimiento y la prevención de los delitos de trata de personas entre las y los jóvenes de todos el Estado, con contenidos que tomen en cuenta la cultura y estado socioeconómico de las regiones de la Entidad, para su mayor penetración e impacto;
 
@@ -1164,6 +1164,6 @@ SEGUNDO. Se derogan las disposiciones que se opongan al presente Decreto.
 
 P.O. DEL 23 JUNIO DE 2025
 
-PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto

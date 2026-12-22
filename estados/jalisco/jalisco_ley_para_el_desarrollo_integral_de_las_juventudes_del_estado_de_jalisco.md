@@ -785,7 +785,7 @@ Juan Enrique Ibarra Pedroza
 
 Secretario General de Gobierno
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28388/LXII/21
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28388/LXII/21**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

@@ -14,6 +14,10 @@ audit_date: '2026-12-19'
 
 # Ley Orgánica del Poder Judicial de la Ciudad de México
 
+### TÍTULO PRIMERO · DE LA FUNCIÓN JURISDICCIONAL
+
+#### CAPÍTULO ÚNICO · DISPOSICIONES GENERALES
+
 ###### Artículo 1.
 
 La presente Ley es de orden público e interés general y tiene por objeto regular la organización y funcionamiento del Tribunal Superior de Justicia y del Consejo de la Judicatura ambos de la Ciudad de México, así como a los órganos judiciales, con base en lo dispuesto la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política de la Ciudad de México y demás ordenamientos que regulan el funcionamiento de los órganos que integran el Poder Judicial.
@@ -154,11 +158,9 @@ La persona Titular de la Jefatura de Gobierno de la Ciudad de México facilitar�
 
 Para los efectos de esta Ley, habrá un sólo partido judicial con la extensión y límites que para la Ciudad de México señale la Ley Orgánica de la Administración Pública correspondiente.
 
-T Í T U L O S E G U N D O
+### TÍTULO SEGUNDO · DE LAS CONDICIONES Y PROHIBICIONES PARA EJERCER FUNCIONES JUDICIALES
 
-D E L A S C O N D I C I O N E S Y P R O H I B I C I O N E S P A R A E J E R C E R F U N C I O N E S J U D I C I A L E S
-
-C A P Í T U L O I D E L A D E S I G N A C I Ó N
+#### CAPÍTULO I · DE LA DESIGNACIÓN
 
 ###### Artículo 10.
 
@@ -224,7 +226,7 @@ Tratándose de personas servidoras públicas de la administración de justicia q
 
 Las relaciones de trabajo entre el personal y el Tribunal Superior de Justicia se regirán por la Ley Federal de los Trabajadores al Servicio del Estado, reglamentaria del apartado B del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, así como por las carreras judicial y administrativa y las condiciones generales de trabajo.
 
-C A P Í T U L O I I D E L O S R E Q U I S I T O S
+#### CAPÍTULO II · DE LOS REQUISITOS
 
 ###### Artículo 21.
 
@@ -312,7 +314,7 @@ Para ser Secretaria o Secretario Proyectista de Juzgado, Conciliador, Auxiliar d
 
 Las personas servidoras públicas a que se refieren los artículos 24, 25 y 26 de esta Ley, deberán, además, aprobar los exámenes que el Instituto de Estudios Judiciales habrá de aplicar, para cada caso, en los términos de esta Ley.
 
-C A P Í T U L O I I I D E L A S I N C O M P A T I B I L I D A D E S E I N C A P A C I D A D E S
+#### CAPÍTULO III · DE LAS INCOMPATIBILIDADES E INCAPACIDADES
 
 ###### Artículo 28.
 
@@ -334,7 +336,7 @@ Las y los Jueces, Magistrados y Consejeros no podrán actuar como patronos, abog
 
 ###### Artículo 31.
 
-El retiro de las y los Jueces y las y los Magistrados se producirá́, por sobrevenir incapacidad física o mental que imposibilite el adecuado desempeño del cargo, o al cumplir setenta y cinco años de edad.
+El retiro de las y los Jueces y las y los Magistrados se producirá, por sobrevenir incapacidad física o mental que imposibilite el adecuado desempeño del cargo, o al cumplir setenta y cinco años de edad.
 
 *Párrafo modificado y publicado en la GOCDMX el 01 de agosto de 2024*
 
@@ -368,11 +370,9 @@ Las y los Magistrados aportarán el equivalente al 8% de su percepción mensual 
 
 El Consejo de la Judicatura a propuesta del Pleno del Tribunal, establecerá por medio de acuerdos conducentes, las reglas para la administración del Fondo, sin afectar las economías y funciones jurisdiccionales propias del Tribunal Superior de Justicia.
 
-T Í T U L O T E R C E R O D E L A O R G A N I Z A C I Ó N D E L T R I B U N A L
+### TÍTULO TERCERO · DE LA ORGANIZACIÓN DEL TRIBUNAL
 
-C A P Í T U L O I
-
-D E L T R I B U N A L S U P E R I O R D E J U S T I C I A D E L A C I U D A D D E M É X I C O
+#### CAPÍTULO I · DEL TRIBUNAL SUPERIOR DE JUSTICIA DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 32.
 
@@ -456,9 +456,7 @@ XXII. Designar en sesiones abiertas y transparentes las Magistradas y Magistrado
 
 XXIII. Las demás que expresamente le confieran esta Ley y otras disposiciones aplicables.
 
-C A P Í T U L O I I
-
-D E L A P R E S I D E N C I A D E L T R I B U N A L S U P E R I O R D E J U S T I C I A D E L A C I U D A D D E M É X I C O
+#### CAPÍTULO II · DE LA PRESIDENCIA DEL TRIBUNAL SUPERIOR DE JUSTICIA DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 38.
 
@@ -542,7 +540,7 @@ X. Aprobar la formalización de acuerdos y convenios de colaboración teórico�
 
 XI. Las demás que expresamente le confiera esta Ley y otras disposiciones aplicables.
 
-C A P Í T U L O I I I D E L A S S A L A S D E L T R I B U N A L
+#### CAPÍTULO III · DE LAS SALAS DEL TRIBUNAL
 
 ###### Artículo 43.
 
@@ -716,11 +714,9 @@ Para el desempeño de los asuntos encomendados, cada Sala tendrá cuando menos u
 
 Las y los Secretarios de Acuerdos y las y los Secretarios Auxiliares de Salas, tendrán en lo conducente, las mismas atribuciones que las Secretarías de Acuerdos de los Juzgados de Primera Instancia.
 
-T Í T U L O C U A R T O
+### TÍTULO CUARTO · DE LOS JUZGADOS DEL TRIBUNAL SUPERIOR DE JUSTICIA DE LA CIUDAD DE MÉXICO
 
-D E L O S J U Z G A D O S D E L T R I B U N A L S U P E R I O R D E J U S T I C I A D E L A C I U D A D D E M É X I C O
-
-C A P Í T U L O I D E S U I N T E G R A C I Ó N Y F U N C I O N A M I E N T O
+#### CAPÍTULO I · DE SU INTEGRACIÓN Y FUNCIONAMIENTO
 
 ###### Artículo 58.
 
@@ -972,9 +968,7 @@ I. Los Tribunales Laborales para Conflictos Individuales conocerán: De los conf
 
 II. Los Tribunales Laborales para Conflictos Colectivos conocerán de todos aquellos conflictos que el artículo 123, apartado A, fracción XXXI, de la Constitución Política de los Estados Unidos Mexicanos no tenga reservados como competencia del Poder Judicial de la Federación, que sea la competencia local en la Ciudad de México y que constituya un conflicto colectivo.
 
-C A P Í T U L O I I
-
-D E L A O R G A N I Z A C I Ó N I N T E R N A D E L O S J U Z G A D O S Y Ó R G A N O S J U R I S D I C C I O N A L E S O R A L E S
+#### CAPÍTULO II · DE LA ORGANIZACIÓN INTERNA DE LOS JUZGADOS Y ÓRGANOS JURISDICCIONALES ORALES
 
 ###### Artículo 79.
 
@@ -1112,7 +1106,7 @@ Para los efectos de esta Ley, el Consejo de la Judicatura, con base en los estud
 
 Las y los Jueces podrán facultar a las y los pasantes de derecho que laboren en el juzgado respectivo, para practicar notificaciones personales a excepción del emplazamiento.
 
-C A P Í T U L O I I I E L P R O C E S O O R A L E N M A T E R I A F A M I L I A R
+#### CAPÍTULO III · EL PROCESO ORAL EN MATERIA FAMILIAR
 
 ###### Artículo 89.
 
@@ -1286,9 +1280,7 @@ IV. Entregar a las partes, al inicio de la audiencia en la que se discutan medid
 
 V. Las demás que determine la Ley o demás disposiciones aplicables.
 
-C A P Í T U L O I V
-
-D E L A O R G A N I Z A C I Ó N I N T E R N A D E L O S Ó R G A N O S J U R I S D I C C I O N A L E S D E L S I S T E M A P E N A L A C U S A T O R I O
+#### CAPÍTULO IV · DE LA ORGANIZACIÓN INTERNA DE LOS ÓRGANOS JURISDICCIONALES DEL SISTEMA PENAL ACUSATORIO
 
 ###### Artículo 98.
 
@@ -1312,7 +1304,7 @@ III. Guardar el debido secreto en su colaboración en los escritos que se hacen 
 
 IV. Las demás que deriven de la ley y los acuerdos para el efecto emita el Consejo de la Judicatura de la Ciudad de México.
 
-C A P Í T U L O V D E L S I S T E M A P E N A L A C U S A T O R I O O R A L
+#### CAPÍTULO V · DEL SISTEMA PENAL ACUSATORIO ORAL
 
 ###### Artículo 100.
 
@@ -1356,9 +1348,7 @@ IV. De los demás asuntos que determinen las leyes.
 
 El Tribunal de Alzada resolverá de manera colegiada, respecto a las sentencias dictadas por el Tribunal de Enjuiciamiento, en las que se haya impuesto pena de prisión mayor de cinco años o cuando alguna de las Magistradas o Magistrados lo determine en razón del precedente u otra circunstancia. En todos los demás casos, las resoluciones se dictarán en forma unitaria conforme al turno correspondiente.
 
-C A P Í T U L O V I
-
-D E L A J U S T I C I A C I V I L D E C U A N T Í A M E N O R , D E L P R O C E S O O R A L C I V I L Y P E N A L
+#### CAPÍTULO VI · DE LA JUSTICIA CIVIL DE CUANTÍA MENOR, DEL PROCESO ORAL CIVIL Y PENAL
 
 ###### Artículo 104.
 
@@ -1400,13 +1390,9 @@ Los Juzgados a que se refieren este Capítulo, para el despacho de los negocios,
 
 Asimismo, conforme a las disposiciones que emita el Consejo de la Judicatura y atendiendo a la disponibilidad presupuestal, para el apoyo de las funciones jurisdiccionales los Juzgados Civiles de Proceso Oral, podrán contar con una Unidad de Gestión Judicial para Juzgados Orales Civiles, dependiente de la Dirección General de Gestión Judicial, cuya persona titular contará con fe pública en la emisión de actos de su competencia.
 
-T Í T U L O Q U I N T O
+### TÍTULO QUINTO · DEL PROCEDIMIENTO PARA SUPLIR AUSENCIAS DE LAS PERSONAS SERVIDORAS PÚBLICAS DE LA ADMINISTRACIÓN DE JUSTICIA
 
-D E L P R O C E D I M I E N T O P A R A S U P L I R A U S E N C I A S D E L A S P E R S O N A S S E R V I D O R A S P Ú B L I C A S D E L A A D M I N I S T R A C I Ó N D E J U S T I C I A
-
-C A P Í T U L O I
-
-D E L A S A U S E N C I A S D E L A S M A G I S T R A D A S Y L O S M A G I S T R A D O S
+#### CAPÍTULO I · DE LAS AUSENCIAS DE LAS MAGISTRADAS Y LOS MAGISTRADOS
 
 ###### Artículo 108.
 
@@ -1430,9 +1416,7 @@ Si por defunción, renuncia o incapacidad faltare alguna Magistrada o Magistrado
 
 En todo caso y mientras se hace la designación, la ausencia será suplida en los términos ya previstos.
 
-C A P Í T U L O I I
-
-D E L A S Y L O S J U E C E S Y P E R S O N A S S E R V I D O R A S P Ú B L I C A S D E L A A D M I N I S T R A C I Ó N D E J U S T I C I A
+#### CAPÍTULO II · DE LAS Y LOS JUECES Y PERSONAS SERVIDORAS PÚBLICAS DE LA ADMINISTRACIÓN DE JUSTICIA
 
 ###### Artículo 111.
 
@@ -1464,11 +1448,9 @@ Las ausencias de las demás personas servidoras públicas de la administración 
 
 En todo caso y cuando las ausencias no excedan de quince días las personas servidoras públicas suplentes seguirán percibiendo los sueldos correspondientes a sus puestos de planta; cuando excedan de este término percibirán el sueldo correspondiente al puesto que desempeñen como substitutos.
 
-T Í T U L O S E X T O
+### TÍTULO SEXTO · DE LAS PERSONAS AUXILIARES DE LA ADMINISTRACIÓN DE JUSTICIA
 
-D E L A S P E R S O N A S A U X I L I A R E S D E L A A D M I N I S T R A C I Ó N D E J U S T I C I A
-
-C A P Í T U L O I D E L O S S Í N D I C O S
+#### CAPÍTULO I · DE LOS SÍNDICOS
 
 ###### Artículo 116.
 
@@ -1542,7 +1524,7 @@ El Síndico que faltare al cumplimiento de las obligaciones que le impone esta L
 
 Los daños y perjuicios que se ocasionaren al concurso por culpa o negligencia del Síndico en el ejercicio de sus funciones, serán a cargo de éste en beneficio de los acreedores, procediéndose a retener la garantía que haya dado sin perjuicio de que se ejercite, por quienes corresponda, la acción o acciones procedentes a fin de asegurar debidamente los intereses del concurso, independientemente de la acción penal en que hubiere incurrido en fraude de acreedores. A este efecto, la garantía respectiva no será cancelada sino cuando hubiere concluido totalmente el procedimiento, aun cuando el Síndico hubiere renunciado o sido removido. Cuando hubiere habido dos o más síndicos, la garantía que cada uno hubiere otorgado responderá en su respectivo ejercicio.
 
-C A P Í T U L O I I D E L O S I N T E R V E N T O R E S , A L B A C E A S , T U T O R E S , C U R A D O R E S Y D E P O S I T A R I O S
+#### CAPÍTULO II · DE LOS INTERVENTORES, ALBACEAS, TUTORES, CURADORES Y DEPOSITARIOS
 
 ###### Artículo 130.
 
@@ -1572,7 +1554,7 @@ Asimismo, será causa de remoción del Interventor, no dar aviso oportuno al Juz
 
 Los que se desempeñen como Albaceas, Tutores, Curadores, Depositarios, así como Interventores diversos a los de concurso, ya sean provisionales o definitivos, designados por los Juzgadores, deberán llenar todos los requisitos establecidos en este título para los Síndicos, en aquello que sea compatible con su carácter y función.
 
-C A P Í T U L O I I I D E L O S P E R I T O S
+#### CAPÍTULO III · DE LOS PERITOS
 
 ###### Artículo 136.
 
@@ -1600,9 +1582,9 @@ Sólo en el caso de que no existiere lista de peritos en el arte o ciencia de qu
 
 Los honorarios de las y los Peritos designados por el Juzgador, la o el Magistrado serán cubiertos de acuerdo con el arancel que al efecto fije esta Ley, sin perjuicio de lo que disponga la sentencia definitiva respecto a la condenación en costas.
 
-T Í T U L O S É P T I M O D E L A S C O S T A S Y D E L O S A R A N C E L E S
+### TÍTULO SÉPTIMO · DE LAS COSTAS Y DE LOS ARANCELES
 
-C A P Í T U L O I D E L A S C O S T A S
+#### CAPÍTULO I · DE LAS COSTAS
 
 ###### Artículo 142.
 
@@ -1670,17 +1652,15 @@ Si en un juicio civil o mercantil hubiere condenación en costas y los escritos 
 
 Las y los abogados que intervengan en juicios civiles o mercantiles por derecho propio, cobrarán las costas que fija el presente arancel, aun cuando no sean patrocinados por otro abogado.
 
-C A P Í T U L O I I D E L O S A R A N C E L E S
+#### CAPÍTULO II · DE LOS ARANCELES
 
-S e c c i ó n P r i m e r a
-
-D e q u i e n e s E j e r z a n C o m o I n t e r v e n t o r e s Y A l b a c e a s J u d i c i a l e s
+##### Sección Primera · De quienes Ejerzan Como Interventores Y Albaceas Judiciales
 
 ###### Artículo 148.
 
 En los juicios sucesorios, las y los interventores y albaceas judiciales cobrarán el 4% del importe de los bienes, si no exceden de ocho mil veces la Unidad de Cuenta de la Ciudad de México vigente, si exceden de esta suma, pero no del equivalente a veinticuatro mil veces la Unidad de Cuenta de la Ciudad de México vigente, cobrará además el 2% sobre el exceso; si excediere del equivalente a veinticuatro mil veces la Unidad de Medida y Actualización cobrará además el 1% sobre la cantidad excedente.
 
-S e c c i ó n S e g u n d a D e l a s P e r s o n a s D e p o s i t a r i a s
+##### Sección Segunda · De las Personas Depositarias
 
 ###### Artículo 149.
 
@@ -1706,7 +1686,7 @@ Las personas depositarias de fincas rústicas percibirán como honorarios los qu
 
 Cuando el secuestro recaiga sobre créditos, el depositario, además de los honorarios a que se refiere el artículo 149, cobrará el 5% sobre el importe de los réditos o pensiones que recaude.
 
-S e c c i ó n T e r c e r a D e L a s P e r s o n a s I n t é r p r e t e s Y T r a d u c t o r e s
+##### Sección Tercera · De Las Personas Intérpretes Y Traductores
 
 ###### Artículo 155.
 
@@ -1718,7 +1698,7 @@ II. Por traducción de cualquier documento, por hoja, el equivalente a dos veces
 
 III. A los intérpretes de Lengua de Señas Mexicanas por cada hora o fracción, el equivalente a cinco veces la Unidad de Medida y Actualización.
 
-S e c c i ó n C u a r t a D e L o s P e r i t o s
+##### Sección Cuarta · De Los Peritos
 
 ###### Artículo 156.
 
@@ -1730,7 +1710,7 @@ II. En exámenes de grafoscopía, dactiloscopía y de cualquier otra técnica, v
 
 III. En los negocios de cuantía indeterminada, los peritos cobrarán hasta doscientos cuarenta veces la Unidad de Medida y Actualización, cantidad que se determinará por el Juzgador, tomando en cuenta la naturaleza del negocio y la complejidad de la materia sobre la que verse el peritaje. Dicha cantidad se actualizará en términos de lo dispuesto por el último párrafo del artículo anterior.
 
-S e c c i ó n Q u i n t a D e l A r b i t r a j e
+##### Sección Quinta · Del Arbitraje
 
 ###### Artículo 157.
 
@@ -1766,13 +1746,9 @@ En los negocios cuya cuantía sea indeterminada, el árbitro cobrará doscientos
 
 Para regular la cuota anterior, se atenderá a la importancia del negocio, a las dificultades técnicas que presente y a las posibilidades pecuniarias de las partes.
 
-T Í T U L O O C T A V O
+### TÍTULO OCTAVO · DE LAS DEPENDENCIAS DEL TRIBUNAL SUPERIOR DE JUSTICIA DE LA CIUDAD DE MÉXICO
 
-D E L A S D E P E N D E N C I A S D E L T R I B U N A L S U P E R I O R D E J U S T I C I A D E L A C I U D A D D E M É X I C O
-
-C A P Í T U L O I
-
-D E L A R C H I V O J U D I C I A L D E L A C I U D A D D E M É X I C O Y D E L R E G I S T R O P Ú B L I C O D E A V I S O S J U D I C I A L E S
+#### CAPÍTULO I · DEL ARCHIVO JUDICIAL DE LA CIUDAD DE MÉXICO Y DEL REGISTRO PÚBLICO DE AVISOS JUDICIALES
 
 ###### Artículo 165.
 
@@ -1856,9 +1832,7 @@ Cualquier interesado, previo pago de los derechos correspondientes, podrá publi
 
 Se llevará un registro histórico de los avisos publicados, para facilitar la investigación y consulta de los mismos.
 
-C A P Í T U L O I I
-
-D E L A D I R E C C I Ó N G E N E R A L D E L O S A N A L E S D E J U R I S P R U D E N C I A Y B O L E T Í N J U D I C I A L
+#### CAPÍTULO II · DE LA DIRECCIÓN GENERAL DE LOS ANALES DE JURISPRUDENCIA Y BOLETÍN JUDICIAL
 
 ###### Artículo 177.
 
@@ -1886,9 +1860,7 @@ Los edictos, convocatorias y demás avisos judiciales que deban insertarse en el
 
 Queda a cargo de la propia Dirección la publicación de las resoluciones que se dicten por el Pleno del Tribunal en los casos a que se refiere la fracción III del artículo 37 de esta Ley, la Jurisprudencia y tesis sobresalientes de los Tribunales Federales entre Jueces y Magistrados, mediante la consulta respectiva que se haga del Semanario Judicial de la Federación.
 
-C A P Í T U L O I I I
-
-D E L A U N I D A D D E T R A B A J O S O C I A L , D E L S E R V I C I O D E I N F O R M Á T I C A Y B I B L I O T E C A Y D E L C E N T R O D E C O N V I V E N C I A F A M I L I A R S U P E R V I S A D A
+#### CAPÍTULO III · DE LA UNIDAD DE TRABAJO SOCIAL, DEL SERVICIO DE INFORMÁTICA Y BIBLIOTECA Y DEL CENTRO DE CONVIVENCIA FAMILIAR SUPERVISADA
 
 ###### Artículo 183.
 
@@ -1916,7 +1888,7 @@ El Centro de Convivencia Familiar Supervisada estará integrado por una estructu
 
 Para ser Titular de la Dirección del Centro de Convivencia Familiar deberá reunir los requisitos señalados por las fracciones I, II, IV y V del artículo 22 de esta Ley, además deberá poseer título con antigüedad de cinco años a nivel licenciatura en: Pedagogía, Psicología, Sociología, Trabajo Social o su equivalente, y acreditar la experiencia y capacidad indispensables para el desempeño del cargo.
 
-C A P Í T U L O I V D E L A D I R E C C I Ó N G E N E R A L D E P R O C E D I M I E N T O S J U D I C I A L E S
+#### CAPÍTULO IV · DE LA DIRECCIÓN GENERAL DE PROCEDIMIENTOS JUDICIALES
 
 ###### Artículo 186.
 
@@ -1950,9 +1922,7 @@ La Oficialía de Partes estará a cargo de una Directora o Director, que deberá
 
 La Oficialía permanecerá abierta durante las horas hábiles que establezca el Código de Procedimientos Civiles vigente en la Ciudad de México.
 
-C A P Í T U L O V
-
-D E L A D I R E C C I Ó N D E C O N S I G N A C I O N E S C I V I L E S Y D E L A O F I C I A L Í A D E P A R T E S C O M Ú N P A R A L O S J U Z G A D O S
+#### CAPÍTULO V · DE LA DIRECCIÓN DE CONSIGNACIONES CIVILES Y DE LA OFICIALÍA DE PARTES COMÚN PARA LOS JUZGADOS
 
 ###### Artículo 188.
 
@@ -1970,9 +1940,7 @@ Esta Dirección estará a cargo de una persona Directora, que deberá satisfacer
 
 Para los Juzgados del Ramo Civil, de Extinción de Dominio y Familiares, se contará con una Oficialía de Partes Común, que estará a cargo de un Titular de la Dirección, el que deberá reunir los requisitos que se señalan en las fracciones I a IV y VI del artículo 22 de esta Ley.
 
-C A P Í T U L O V I
-
-D E L A D I R E C C I Ó N D E T U R N O D E C O N S I G N A C I O N E S P E N A L E S Y D E J U S T I C I A P A R A A D O L E S C E N T E S
+#### CAPÍTULO VI · DE LA DIRECCIÓN DE TURNO DE CONSIGNACIONES PENALES Y DE JUSTICIA PARA ADOLESCENTES
 
 ###### Artículo 190.
 
@@ -1990,7 +1958,7 @@ Quien ejerza la Titularidad de la Dirección deberá reunir los requisitos seña
 
 La Dirección estará en servicio en los días y horarios que señalen las reglas de turno de los jueces penales.
 
-C A P Í T U L O V I I D E L A D I R E C C I Ó N J U R Í D I C A
+#### CAPÍTULO VII · DE LA DIRECCIÓN JURÍDICA
 
 ###### Artículo 194.
 
@@ -1998,7 +1966,7 @@ Corresponde a la Dirección Jurídica asesorar y desahogar consultas a los órga
 
 La Dirección Jurídica contará con una persona Titular de la Dirección y las demás personas servidoras públicas que requiera para el desarrollo de sus funciones, el cual deberá cumplir con los requisitos establecidos en el artículo 22 de esta Ley, con la salvedad de lo indicado en las fracciones VI y VII.
 
-C A P Í T U L O V I I I L A C O O R D I N A C I Ó N D E R E L A C I O N E S I N S T I T U C I O N A L E S
+#### CAPÍTULO VIII · LA COORDINACIÓN DE RELACIONES INSTITUCIONALES
 
 ###### Artículo 195.
 
@@ -2008,7 +1976,7 @@ La Coordinación de Relaciones Institucionales contará con un Coordinador y los
 
 La persona Titular de la Coordinación de Relaciones Institucionales deberá cumplir con los requisitos del artículo 22 de esta Ley, con excepción de lo establecido por las fracciones VI y VII, además deberá contar con los conocimientos necesarios en las áreas administrativa y legislativa.
 
-C A P Í T U L O I X D E L A D I R E C C I Ó N D E O R I E N T A C I Ó N C I U D A D A N A Y D E R E C H O S H U M A N O S
+C A P Í T U L O I X DE LA DIRECCIÓN DE ORIENTACIÓN CIUDADANA Y DERECHOS HUMANOS
 
 ###### Artículo 196.
 
@@ -2022,7 +1990,7 @@ La Dirección de Orientación Ciudadana y Derechos Humanos contará con un Direc
 
 La o el Director deberá cumplir con los requisitos del artículo 22 de esta Ley, salvo lo establecido en la fracción V.
 
-C A P Í T U L O X D E L A C O O R D I N A C I Ó N D E C O M U N I C A C I Ó N S O C I A L
+C A P Í T U L O X DE LA COORDINACIÓN DE COMUNICACIÓN SOCIAL
 
 ###### Artículo 197.
 
@@ -2038,7 +2006,7 @@ III. Contar con experiencia mínima de cinco años y la capacidad indispensables
 
 IV. Gozar de buena reputación y no haber sido condenado por delito que amerite pena privativa de libertad de más de un año de prisión, pero si se tratare de robo, fraude, falsificación, abuso de confianza u otro que lastime seriamente la buena fama en el concepto público, inhabilitará para el cargo cualquiera que haya sido la pena.
 
-C A P Í T U L O X I D E L C E N T R O D E J U S T I C I A A L T E R N A T I V A
+C A P Í T U L O X I DEL CENTRO DE JUSTICIA ALTERNATIVA
 
 ###### Artículo 198.
 
@@ -2132,9 +2100,7 @@ VIII. Acreditar con al menos 75%, las evaluaciones que para el efecto prepare y 
 
 El Titular de la Dirección General, los que ejerzan en las Direcciones y Subdirecciones de Mediación del Centro de Justicia Alternativa del Tribunal Superior de Justicia, estarán facultados para expedir copias certificadas de los documentos que obren en los archivos del mismo, y para efectuar los registros e inscripciones que previene la legislación correspondiente.
 
-C A P Í T U L O X I I
-
-D E L O S S E R V I C I O S D E M E D I A C I Ó N , C O N C I L I A C I Ó N Y A R B I T R A J E S P R I V A D O S
+#### CAPÍTULO XII · DE LOS SERVICIOS DE MEDIACIÓN, CONCILIACIÓN Y ARBITRAJES PRIVADOS
 
 ###### Artículo 204.
 
@@ -2166,9 +2132,11 @@ Sin perjuicio de las responsabilidades legales en que pudiera incurrir el mediad
 
 ###### Artículo 207.
 
-Los honorarios de los mediadores, conciliadores y árbitros privados que atiendan los casos que les remita algún Juzgador, en los términos de la Ley de Justicia Alternativa del Poder Judicial de la Ciudad de México, serán cubiertos por las partes, conforme lo establezcan las disposiciones aplicables. T Í T U L O N O V E N O D E L C O N S E J O D E L A J U D I C A T U R A D E L A C I U D A D D E M É X I C O
+Los honorarios de los mediadores, conciliadores y árbitros privados que atiendan los casos que les remita algún Juzgador, en los términos de la Ley de Justicia Alternativa del Poder Judicial de la Ciudad de México, serán cubiertos por las partes, conforme lo establezcan las disposiciones aplicables.
 
-C A P Í T U L O I D E N O M I N A C I Ó N , O B J E T O , I N T E G R A C I Ó N Y F U N C I O N A M I E N T O
+### TÍTULO NOVENO · DEL CONSEJO DE LA JUDICATURA DE LA CIUDAD DE MÉXICO
+
+#### CAPÍTULO I · DENOMINACIÓN, OBJETO, INTEGRACIÓN Y FUNCIONAMIENTO
 
 ###### Artículo 208.
 
@@ -2258,9 +2226,7 @@ Los actos y decisiones del Consejo de la Judicatura, en ningún caso, podrán mo
 
 Las decisiones del Consejo de la Judicatura serán definitivas e inatacables y, por lo tanto, no procederá juicio ni recurso alguno en contra de las mismas, salvo las que se refieran a la designación, adscripción o de ratificación a que se contrae el artículo 284 de esta Ley, así como la remoción de Magistradas, Magistrados y Juzgadores, las cuales podrán ser revisadas por el Pleno del Tribunal Superior de Justicia, únicamente para verificar que hayan sido adoptadas conforme a las reglas que establece esta Ley.
 
-C A P Í T U L O I I
-
-F A C U L T A D E S Y O B L I G A C I O N E S D E L C O N S E J O D E L A J U D I C A T U R A D E L A C I U D A D D E M É X I C O
+#### CAPÍTULO II · FACULTADES Y OBLIGACIONES DEL CONSEJO DE LA JUDICATURA DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 218.
 
@@ -2378,9 +2344,9 @@ XII. Presentar propuestas de acuerdos Generales, lineamientos y demás disposici
 
 XIII. Las demás que determinen las leyes y el Reglamento Interior del Consejo.
 
-T Í T U L O D É C I M O D E L A V I S I T A D U R Í A J U D I C I A L
+### TÍTULO DÉCIMO · DE LA VISITADURÍA JUDICIAL
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 220.
 
@@ -2616,9 +2582,9 @@ III. Tener dos años de práctica profesional contados desde la fecha de expedic
 
 IV. No haber sido condenado por delito doloso.
 
-T Í T U L O D É C I M O P R I M E R O
+### TÍTULO DÉCIMO PRIMERO
 
-C A P Í T U L O I D E L A O F I C I A L Í A M A Y O R
+#### CAPÍTULO I · DE LA OFICIALÍA MAYOR
 
 ###### Artículo 235.
 
@@ -2912,9 +2878,7 @@ XIII. Proponer el nombramiento a la o al director de Gestión Judicial de la lis
 
 XIV. Las demás que le confieran leyes, reglamentos, acuerdos y demás disposiciones jurídicas.
 
-C A P Í T U L O I I
-
-D E L I N S T I T U T O D E S E R V I C I O S P E R I C I A L E S Y C I E N C I A S F O R E N S E S
+#### CAPÍTULO II · DEL INSTITUTO DE SERVICIOS PERICIALES Y CIENCIAS FORENSES
 
 ###### Artículo 250.
 
@@ -3166,7 +3130,7 @@ Las y los médicos adscritos a los reclusorios preventivos, de ejecución de sen
 
 A los auxiliares de la administración de justicia a que se refiere este título, les serán aplicables las reglas establecidas en la presente Ley, en lo que fuere compatible, para los efectos de su designación, remoción y atribuciones.
 
-C A P Í T U L O I I I D E L I N S T I T U T O D E E S T U D I O S J U D I C I A L E S
+#### CAPÍTULO III · DEL INSTITUTO DE ESTUDIOS JUDICIALES
 
 ###### Artículo 272.
 
@@ -3204,9 +3168,9 @@ VII. Promover intercambios académicos con instituciones de educación superior.
 
 El Instituto de Estudios Judiciales llevará a cabo cursos de preparación para los exámenes correspondientes a las distintas categorías que componen la Carrera Judicial.
 
-T Í T U L O D É C I M O S E G U N D O D E L S E R V I C I O C I V I L D E L A C A R R E R A J U D I C I A L
+### TÍTULO DÉCIMO SEGUNDO · DEL SERVICIO CIVIL DE LA CARRERA JUDICIAL
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 276.
 
@@ -3304,9 +3268,7 @@ V. Los demás que estime pertinentes, siempre que consten en acuerdos generales 
 
 VI. Aquellos elementos que presente el evaluado por escrito.
 
-T Í T U L O D É C I M O T E R C E R O
-
-D E L A S U S T I T U C I Ó N E N C A S O D E I M P E D I M E N T O S , R E C U S A C I O N E S Y E X C U S A S C A P Í T U L O Ú N I C O
+### TÍTULO DÉCIMO TERCERO · DE LA SUSTITUCIÓN EN CASO DE IMPEDIMENTOS, RECUSACIONES Y EXCUSAS CAPÍTULO ÚNICO
 
 ###### Artículo 284.
 
@@ -3324,9 +3286,9 @@ Cuando los tres Magistrados que integran una Sala estuvieren impedidos de conoce
 
 Si todas las Salas o Magistrados del ramo estuvieren impedidos de conocer, pasará el asunto al conocimiento de las Salas de otro ramo, por el orden indicado y si también éstas se agotaren, se integrará una Sala que conozca del asunto con Juzgadores penales, civiles, familiares, de justicia para adolescentes, de extinción de dominio, según corresponda, designados por el Tribunal Superior de Justicia en Pleno que al efecto se reunirá inmediatamente y sin perjuicio de sus demás labores y funciones.
 
-T Í T U L O D É C I M O C U A R T O D E L A S R E S P O N S A B I L I D A D E S O F I C I A L E S
+### TÍTULO DÉCIMO CUARTO · DE LAS RESPONSABILIDADES OFICIALES
 
-C A P Í T U L O I D E L A S R E S P O N S A B I L I D A D E S D E L A S P E R S O N A S S E R V I D O R A S P Ú B L I C A S D E L A A D M I N I S T R A C I Ó N D E J U S T I C I A
+#### CAPÍTULO I · DE LAS RESPONSABILIDADES DE LAS PERSONAS SERVIDORAS PÚBLICAS DE LA ADMINISTRACIÓN DE JUSTICIA
 
 ###### Artículo 287.
 
@@ -3776,7 +3738,7 @@ Es facultad del Pleno del Tribunal Superior de Justicia supervisar cuando así l
 
 La declaración de responsabilidad por faltas producirá el efecto de impedir a la persona servidora pública de que se trate, tenga conocimiento del negocio en el que se hubieren cometido.
 
-C A P Í T U L O I I D E L A S F A L T A S
+#### CAPÍTULO II · DE LAS FALTAS
 
 ###### Artículo 344.
 
@@ -4012,7 +3974,9 @@ Las personas Secretarias Judiciales, así como las Auxiliares de Juzgado de Proc
 
 Por su parte, las faltas de las personas Oficiales Notificadores se sujetarán a lo dispuesto en el artículo 352 de esta Ley.
 
-Las personas servidoras públicas adscritas a la Unidad de Gestión Administrativa, a la Unidad de Apoyo Tecnológico y a la Central de Comunicaciones Procesales, cometerán falta si incurren en alguno de los supuestos previstos en las fracciones I, VI, VII y VIII del artículo 350; de la fracción III del artículo 351, de las fracciones II y III del artículo 352; así como los supuestos establecidos en el artículo 354 de la presente Ley. C A P Í T U L O I I I D E L A S S A N C I O N E S
+Las personas servidoras públicas adscritas a la Unidad de Gestión Administrativa, a la Unidad de Apoyo Tecnológico y a la Central de Comunicaciones Procesales, cometerán falta si incurren en alguno de los supuestos previstos en las fracciones I, VI, VII y VIII del artículo 350; de la fracción III del artículo 351, de las fracciones II y III del artículo 352; así como los supuestos establecidos en el artículo 354 de la presente Ley.
+
+#### CAPÍTULO III · DE LAS SANCIONES
 
 ###### Artículo 356.
 
@@ -4116,7 +4080,7 @@ f) Una vez hecho lo anterior, se presentará el proyecto a la aprobación del Pl
 
 g) Una vez dictada la resolución de separación del cargo, se turnará a la Secretaría Técnica de la Comisión de Disciplina Judicial para su ejecución inmediata.
 
-C A P Í T U L O I V D E L O S Ó R G A N O S Y S I S T E M A S P A R A L A I M P O S I C I Ó N D E L A S S A N C I O N E S A D M I N I S T R A T I V A S
+#### CAPÍTULO IV · DE LOS ÓRGANOS Y SISTEMAS PARA LA IMPOSICIÓN DE LAS SANCIONES ADMINISTRATIVAS
 
 ###### Artículo 364.
 
@@ -4146,7 +4110,7 @@ El asunto se discutirá y votará en una sola sesión del órgano que correspond
 
 Siendo facultad del órgano que corresponda imponer las sanciones administrativas el resolver y calificar de plano, las excusas o impedimentos de sus miembros; si una u otra se presentare para el caso de la primera instancia por más de un integrante de la Comisión de Disciplina Judicial, ésta será calificada por el Pleno del Consejo de la Judicatura, y de resultar fundada, el o los Consejeros en que proceda, serán sustituidos en cuanto a la integración de dicho órgano y exclusivamente para los efectos del asunto en particular, por las Consejeras o Consejeros que se designen mediante el turno que para tal efecto lleve la Presidencia del Consejo de la Judicatura.
 
-C A P Í T U L O V D E L R E C U R S O D E R E V I S I Ó N A D M I N I S T R A T I V A
+#### CAPÍTULO V · DEL RECURSO DE REVISIÓN ADMINISTRATIVA
 
 ###### Artículo 368.
 
@@ -4188,9 +4152,9 @@ La nulidad del acto que se reclame no producirá la invalidez de las actuaciones
 
 La interposición del recurso de revisión administrativa no interrumpirá en ningún caso, los efectos de la resolución impugnada.
 
-T Í T U L O D É C I M O Q U I N T O D E L S E R V I C I O C I V I L D E C A R R E R A A D M I N I S T R A T I V A
+### TÍTULO DÉCIMO QUINTO · DEL SERVICIO CIVIL DE CARRERA ADMINISTRATIVA
 
-C A P Í T U L O I D E L A C A R R E R A A D M I N I S T R A T I V A
+#### CAPÍTULO I · DE LA CARRERA ADMINISTRATIVA
 
 ###### Artículo 375.
 
@@ -4246,7 +4210,7 @@ II. Promover el desarrollo del personal del Servicio Civil de Carrera Administra
 
 III. Implementar la evaluación del desempeño conforme a lo establecido en el Reglamento que se apruebe.
 
-C A P Í T U L O I I D E L C O M I T É D E L S E R V I C I O C I V I L D E C A R R E R A
+#### CAPÍTULO II · DEL COMITÉ DEL SERVICIO CIVIL DE CARRERA
 
 ###### Artículo 383.
 
@@ -4316,7 +4280,7 @@ VII. Las demás que determine quien presida al Tribunal Superior de Justicia o a
 
 Los Reglamentos que al efecto aprueben quienes presidan al Tribunal Superior de Justicia o al Consejo de la Judicatura, según correspondan, regularán los aspectos relacionados con las atribuciones de los Comités, designación de sus integrantes, funciones del secretariado técnico, de asesoría y de observación permanente; así como el quórum, votación, sesiones y trámite de asuntos.
 
-C A P Í T U L O I I I D E L A S E L E C C I Ó N , I N G R E S O P A R I T A R I O Y P R O M O C I Ó N
+#### CAPÍTULO III · DE LA SELECCIÓN, INGRESO PARITARIO Y PROMOCIÓN
 
 ###### Artículo 386.
 
@@ -4344,9 +4308,7 @@ El proceso de reclutamiento y selección se realizará de conformidad con el reg
 
 Los términos, requisitos y forma de difusión de las convocatorias se establecerán en el reglamento.
 
-C A P Í T U L O I V
-
-D E L A C A P A C I T A C I Ó N Y P R O F E S I O N A L I Z A C I Ó N D E L P E R S O N A L
+#### CAPÍTULO IV · DE LA CAPACITACIÓN Y PROFESIONALIZACIÓN DEL PERSONAL
 
 ###### Artículo 390.
 
@@ -4378,7 +4340,7 @@ En los programas de capacitación deberán incluirse los relacionados con la int
 
 El programa de capacitación será obligatorio para el personal del Servicio Civil de Carrera Administrativa, por lo que las y los Titulares otorgarán todas las facilidades para que asistan a las capacitaciones que les correspondan.
 
-C A P Í T U L O V D E L A E V A L U A C I Ó N D E L D E S E M P E Ñ O Y C E R T I F I C A C I Ó N D E C O M P E T E N C I A S
+#### CAPÍTULO V · DE LA EVALUACIÓN DEL DESEMPEÑO Y CERTIFICACIÓN DE COMPETENCIAS
 
 ###### Artículo 396.
 
@@ -4414,9 +4376,7 @@ El comité podrá incorporar las mejores prácticas nacionales e internacionales
 
 Los reconocimientos se podrán otorgar con motivo del resultado sobresaliente tanto en la capacitación como en la evaluación del desempeño y dependerá de la información obtenida durante el procedimiento de evaluación global. El Consejo de la Judicatura, a propuesta del Comité, definirá los criterios.
 
-C A P Í T U L O V I
-
-D E L A S E P A R A C I Ó N D E L P E R S O N A L D E L S E R V I C I O C I V I L D E C A R R E R A A D M I N I S T R A T I V A
+#### CAPÍTULO VI · DE LA SEPARACIÓN DEL PERSONAL DEL SERVICIO CIVIL DE CARRERA ADMINISTRATIVA
 
 ###### Artículo 403.
 
@@ -4440,9 +4400,9 @@ V. Destitución o inhabilitación por resolución firme que así lo determine.
 
 El proceso de substanciación para la separación del personal del Servicio Civil de Carrera Administrativa será definido por el Comité del Servicio Civil de Carrera Administrativa, con la aprobación del Consejo de la Judicatura, respetando en todo momento los Derechos Humanos y sus garantías.
 
-T Í T U L O D É C I M O S E X T O D E L A C O N T R A L O R Í A
+### TÍTULO DÉCIMO SEXTO · DE LA CONTRALORÍA
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 406.
 
@@ -4564,7 +4524,7 @@ XLV. Celebrar convenios de coordinación, con la Auditoría Superior de la Ciuda
 
 XLVI. Las demás que con tal carácter le atribuyan expresamente las disposiciones legales y reglamentarias.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. - Remítase al Jefe de Gobierno del Distrito Federal para efectos de su promulgación y publicación.
 
@@ -4604,7 +4564,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los tres días del mes de mayo del año dos mil dieciocho. EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, JOSÉ RAMÓN AMIEVA GÁLVEZ. - FIRMA. - EL SECRETARIO DE GOBIERNO, GUILLERMO OROZCO LORETO. - FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 66 DE LA LEY ORGÁNICA DEL PODER JUDICIAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 08 DE FEBRERO 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 66 DE LA LEY ORGÁNICA DEL PODER JUDICIAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 08 DE FEBRERO 2019.**
 
 PRIMERO. - El presente decreto entrará en vigor de conformidad con lo dispuesto en el Artículo Décimo Primero Transitorio de la Constitución Política de la Ciudad de México.
 
@@ -4612,7 +4572,7 @@ SEGUNDO. - Remítase al Jefe de Gobierno del Distrito Federal para su publicaci�
 
 Palacio Legislativo del Congreso de la Ciudad de México, a los veinte días del mes de diciembre del año dos mil dieciocho. - POR LA MESA DIRECTIVA. - DIPUTADO JOSÉ DE JESÚS MARTÍN DEL CAMPO CASTAÑEDA, PRESIDENTE. - DIPUTADA ISABELA ROSALES HERRERA, SECRETARIA. - DIPUTADA ANA PATRICIA BAEZ GUERRERO. - SECRETARIA. - (Firmas) Con fundamento en lo dispuesto por los artículos 122, Apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2, 3, fracciones XVII y XVIII, 7, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintinueve días del mes de enero del año dos mil diecinueve. LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO. - FIRMA. - LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ. - FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUESE REFORMAN LOS ARTÍCULOS TRANSITORIOS TERCERO Y CUARTO DE LA LEY ORGÁNICA DEL PODER JUDICIAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 26 DE ABRIL DE 2019
+**TRANSITORIOS DEL DECRETO POR EL QUESE REFORMAN LOS ARTÍCULOS TRANSITORIOS TERCERO Y CUARTO DE LA LEY ORGÁNICA DEL PODER JUDICIAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 26 DE ABRIL DE 2019**
 
 PRIMERO. Publíquese en la Gaceta Oficial de la Ciudad de México.
 
@@ -4624,7 +4584,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los catorce días de
 
 Con fundamento en lo dispuesto por los artículos 122, Apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7, 10 fracción II, 16 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintiséis días del mes de marzo del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 38, 209, 210, 213, LA FRACCIÓN IX DEL ARTÍCULO 218 Y EL ARTÍCULO TERCERO TRANSITORIO DE LA LEY ORGÁNICA DEL PODER JUDICIAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 10 DE DICIEMBRE DE 2019
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 38, 209, 210, 213, LA FRACCIÓN IX DEL ARTÍCULO 218 Y EL ARTÍCULO TERCERO TRANSITORIO DE LA LEY ORGÁNICA DEL PODER JUDICIAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 10 DE DICIEMBRE DE 2019**
 
 PRIMERO. - El presente Decreto entrará en vigor el día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -4634,7 +4594,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los cinco días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3, fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los nueve días del mes de diciembre del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 52 PÁRRAFO SEGUNDO Y TERCERO, 61 PÁRRAFO SEPTIMO, 102 PÁRRAFO TERCERO Y 103 ÚLTIMO PÁRRAFO DE LA LEY ORGÁNICA DEL PODER JUDICIAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 24 DE DICIEMBRE DE 2019
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 52 PÁRRAFO SEGUNDO Y TERCERO, 61 PÁRRAFO SEPTIMO, 102 PÁRRAFO TERCERO Y 103 ÚLTIMO PÁRRAFO DE LA LEY ORGÁNICA DEL PODER JUDICIAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 24 DE DICIEMBRE DE 2019**
 
 PRIMERO. – El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -4644,7 +4604,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los trece días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintitrés días del mes diciembre del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 218 DE LA LEY ORGÁNICA DEL PODER JUDICIAL DE LA CIUDAD DE MÉXICO, ADICIONANDO UNA NUEVA FRACCIÓN XXXI. EL ACTUAL CONTENIDO DE LA FRACCIÓN XXX, SE TRASLADA DE FORMA ÍNTEGRA Y PASA A FORMAR PARTE DE LA NUEVA FRACCIÓN XXXI
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 218 DE LA LEY ORGÁNICA DEL PODER JUDICIAL DE LA CIUDAD DE MÉXICO, ADICIONANDO UNA NUEVA FRACCIÓN XXXI. EL ACTUAL CONTENIDO DE LA FRACCIÓN XXX, SE TRASLADA DE FORMA ÍNTEGRA Y PASA A FORMAR PARTE DE LA NUEVA FRACCIÓN XXXI**
 
 Primero: El presente decreto entrará en vigor, al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -4654,7 +4614,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los siete días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintiún días del mes de julio del año dos mil veintiuno.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE MODIFICA LA DENOMINACIÓN DEL CAPÍTULO VI DEL TÍTULO CUARTO; SE REFORMAN Y MODIFICAN LAS FRACCIONES II, III, IV, VI, VIII, IX, X, XI, XII, XIII, XV, XVI, XVIII, XIX, Y XX DEL ARTÍCULO 5; SE MODIFICA EL ÚLTIMO PÁRRAFO DEL ARTÍCULO 6, ASÍ COMO LOS ARTÍCULOS 7, 11, 12, 13 Y 14; SE DEROGAN LA FRACCIÓN IX DEL ARTÍCULO 21, ASÍ COMO EL ARTÍCULO 23; SE MODIFICAN LOS ARTÍCULOS 32, ASÍ COMO LAS FRACCIONES V, VI, VII, XI, Y XV DEL ARTÍCULO 37; SE REFORMAN LOS ARTÍCULOS 39, LA FRACCIÓN II DEL ARTÍCULO 41 Y 49; SE MODIFICAN LAS FRACCIONES VI, VII; Y VIII DEL ARTÍCULO 50 Y 58; SE REFORMAN EL PRIMER PÁRRAFO, ASÍ COMO LAS FRACCIONES II, III, V, VI, X, XI, XII, XIII, XIV Y XV, Y SE AGREGA UN ÚLTIMO PÁRRAFO, AL ARTÍCULO 59; SE REFORMAN EL PÁRRAFO TERCERO DEL ARTÍCULO 60 Y EL PÁRRAFO SÉPTIMO DEL ARTÍCULO 61; SE REFORMAN LOS ARTÍCULOS 89, 94, 100, 101; SE DEROGA EL ARTÍCULO 104; SE MODIFICAN LAS FRACCIONES I, V, VI Y VII, Y SE AGREGA UN ÚLTIMO PÁRRAFO AL ARTÍCULO 105; SE REFORMAN EL SEGUNDO PÁRRAFO DEL ARTÍCULO 107 Y EL PRIMER PÁRRAFO DEL ARTÍCULO 179; SE MODIFICA EL PRIMER PÁRRAFO DEL ARTÍCULO 198; SE MODIFICA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 200; SE REFORMAN LOS ARTÍCULO 217, 218, ASÍ COMO LAS FRACCIONES XV, XXX, XXXI, XXXII Y XXXIII DEL ARTÍCULO 219; SE MODIFICAN EL ARTÍCULO 230, ASÍ COMO EL PRIMER PÁRRAFO, Y LOS INCISOS C) Y E) DE LA FRACCIÓN V DEL ARTÍCULO 235; SE REFORMAN LAS FRACCIONES I, II Y III DEL ARTÍCULO 236, ASÍ COMO LOS ARTÍCULOS 237, 240, 241, 242, 246, 247, PRIMER PÁRRAFO DEL ARTÍCULO 250, 260 Y 272 DE LA LEY ORGÁNICA DEL PODER JUDICIAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 02 DE SEPTIEMBRE DE 2021.
+**TRANSITORIO DEL DECRETO POR EL QUE SE MODIFICA LA DENOMINACIÓN DEL CAPÍTULO VI DEL TÍTULO CUARTO; SE REFORMAN Y MODIFICAN LAS FRACCIONES II, III, IV, VI, VIII, IX, X, XI, XII, XIII, XV, XVI, XVIII, XIX, Y XX DEL ARTÍCULO 5; SE MODIFICA EL ÚLTIMO PÁRRAFO DEL ARTÍCULO 6, ASÍ COMO LOS ARTÍCULOS 7, 11, 12, 13 Y 14; SE DEROGAN LA FRACCIÓN IX DEL ARTÍCULO 21, ASÍ COMO EL ARTÍCULO 23; SE MODIFICAN LOS ARTÍCULOS 32, ASÍ COMO LAS FRACCIONES V, VI, VII, XI, Y XV DEL ARTÍCULO 37; SE REFORMAN LOS ARTÍCULOS 39, LA FRACCIÓN II DEL ARTÍCULO 41 Y 49; SE MODIFICAN LAS FRACCIONES VI, VII; Y VIII DEL ARTÍCULO 50 Y 58; SE REFORMAN EL PRIMER PÁRRAFO, ASÍ COMO LAS FRACCIONES II, III, V, VI, X, XI, XII, XIII, XIV Y XV, Y SE AGREGA UN ÚLTIMO PÁRRAFO, AL ARTÍCULO 59; SE REFORMAN EL PÁRRAFO TERCERO DEL ARTÍCULO 60 Y EL PÁRRAFO SÉPTIMO DEL ARTÍCULO 61; SE REFORMAN LOS ARTÍCULOS 89, 94, 100, 101; SE DEROGA EL ARTÍCULO 104; SE MODIFICAN LAS FRACCIONES I, V, VI Y VII, Y SE AGREGA UN ÚLTIMO PÁRRAFO AL ARTÍCULO 105; SE REFORMAN EL SEGUNDO PÁRRAFO DEL ARTÍCULO 107 Y EL PRIMER PÁRRAFO DEL ARTÍCULO 179; SE MODIFICA EL PRIMER PÁRRAFO DEL ARTÍCULO 198; SE MODIFICA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 200; SE REFORMAN LOS ARTÍCULO 217, 218, ASÍ COMO LAS FRACCIONES XV, XXX, XXXI, XXXII Y XXXIII DEL ARTÍCULO 219; SE MODIFICAN EL ARTÍCULO 230, ASÍ COMO EL PRIMER PÁRRAFO, Y LOS INCISOS C) Y E) DE LA FRACCIÓN V DEL ARTÍCULO 235; SE REFORMAN LAS FRACCIONES I, II Y III DEL ARTÍCULO 236, ASÍ COMO LOS ARTÍCULOS 237, 240, 241, 242, 246, 247, PRIMER PÁRRAFO DEL ARTÍCULO 250, 260 Y 272 DE LA LEY ORGÁNICA DEL PODER JUDICIAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 02 DE SEPTIEMBRE DE 2021.**
 
 PRIMERO. - Remítase a la Jefa de Gobierno de la Ciudad de México para efectos de su promulgación y publicación.
 
@@ -4672,7 +4632,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los treinta días de
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los treinta y un días del mes de agosto del año dos mil veintiuno.-LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN XXX Y SE RECORREN LAS FRACCIONES SUBSECUENTES DEL ARTÍCULO 218 DE LA LEY ORGÁNICA DEL PODER JUDICIAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 29 DE NOVIEMBRE DE 2021.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN XXX Y SE RECORREN LAS FRACCIONES SUBSECUENTES DEL ARTÍCULO 218 DE LA LEY ORGÁNICA DEL PODER JUDICIAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 29 DE NOVIEMBRE DE 2021.**
 
 Primero. Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -4682,7 +4642,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veinticinco día
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintiséis días del mes de noviembre del año dos mil veintiuno.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 24, PRIMER PÁRRAFO Y SU FRACCIÓN II, 56, 78, 79 PÁRRAFO PRIMERO Y SU FRACCIÓN II, 80, 81 PÁRRAFO PRIMERO; SE REFORMAN LAS FRACCIONES V Y VI DEL ARTÍCULO 84; SE REFORMAN LOS ARTÍCULOS, 85 PÁRRAFO PRIMERO Y SU FRACCIÓN II, 111 PÁRRAFOS PRIMERO Y CUARTO, 167; SE ADICIONA LA FRACCIÓN XI BIS DEL ARTÍCULO 277; Y SE REFORMA EL PRIMER PÁRRAFO Y LA FRACCIÓN II DEL ARTÍCULO 350, TODOS DE LA LEY ORGÁNICA DEL PODER JUDICIAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 29 DE ABRIL DE 2022
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 24, PRIMER PÁRRAFO Y SU FRACCIÓN II, 56, 78, 79 PÁRRAFO PRIMERO Y SU FRACCIÓN II, 80, 81 PÁRRAFO PRIMERO; SE REFORMAN LAS FRACCIONES V Y VI DEL ARTÍCULO 84; SE REFORMAN LOS ARTÍCULOS, 85 PÁRRAFO PRIMERO Y SU FRACCIÓN II, 111 PÁRRAFOS PRIMERO Y CUARTO, 167; SE ADICIONA LA FRACCIÓN XI BIS DEL ARTÍCULO 277; Y SE REFORMA EL PRIMER PÁRRAFO Y LA FRACCIÓN II DEL ARTÍCULO 350, TODOS DE LA LEY ORGÁNICA DEL PODER JUDICIAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 29 DE ABRIL DE 2022**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -4694,7 +4654,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintiocho días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintiocho días del mes de abril del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTI BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO, JOSÉ LUIS RODRÍGUEZ DÍAZ DE LEÓN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 13, FRACCIÓN XL Y 133, PÁRRAFOS PRIMERO, SEGUNDO Y CUARTO, DE LA LEY ORGÁNICA DEL CONGRESO DE LA CIUDAD DE MÉXICO; ASI COMO LOS ARTÍCULOS 218, FRACCIÓN II, 283, PÁRRAFO PRIMERO Y 368 PÁRRAFO PRIMERO DE LA LEY ORGÁNICA DEL PODER JUDICIAL DE LA CIUDAD DE MÉXICO EL DÍA 15 DE JUNIO DE 2022
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 13, FRACCIÓN XL Y 133, PÁRRAFOS PRIMERO, SEGUNDO Y CUARTO, DE LA LEY ORGÁNICA DEL CONGRESO DE LA CIUDAD DE MÉXICO; ASI COMO LOS ARTÍCULOS 218, FRACCIÓN II, 283, PÁRRAFO PRIMERO Y 368 PÁRRAFO PRIMERO DE LA LEY ORGÁNICA DEL PODER JUDICIAL DE LA CIUDAD DE MÉXICO EL DÍA 15 DE JUNIO DE 2022**
 
 PRIMERO. - El presente Decreto entrará en vigor al día siguiente de su publicación.
 
@@ -4704,7 +4664,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los nueve días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los catorce días del mes de junio del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA
 
-A R T Í C U L O S T R A N S I T O R I O S
+**ARTÍCULOS TRANSITORIOS**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -4718,7 +4678,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los dieciséis días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veinticuatro días del mes de febrero del año dos mil veintitrés.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- LA SECRETARIA DE CULTURA, CLAUDIA STELLA CURIEL DE ICAZA.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, CARLOS ALBERTO ULLOA PÉREZ.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, JESÚS OFELIA ANGULO GUERRERO.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID GÓMEZ SARACÍBAR.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JESÚS ANTONIO ESTEVA MEDINA.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LAURA ITA ANDEHUI RUIZ MONDRAGÓN.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO, JOSÉ LUIS RODRÍGUEZ DÍAZ DE LEÓN.- FIRMA.- LA SECRETARÍA DE TURISMO, NATHALIE VERONIQUE DESPLAS PUEL.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 35 APARTADO B, NUMERALES 3, PÁRRAFO TERCERO Y 4, PÁRRAFO TERCERO DE LA CONSTITUCIÓN POLÍTICA DE LA CIUDAD DE MÉXICO; Y SE REFORMAN LOS ARTÍCULOS 17, PÁRRAFO SEGUNDO, Y 31, PÁRRAFO PRIMERO; AMBOS DE LA LEY ORGÁNICA DEL PODER JUDICIAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 01 DE AGOSTO DE 2024.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 35 APARTADO B, NUMERALES 3, PÁRRAFO TERCERO Y 4, PÁRRAFO TERCERO DE LA CONSTITUCIÓN POLÍTICA DE LA CIUDAD DE MÉXICO; Y SE REFORMAN LOS ARTÍCULOS 17, PÁRRAFO SEGUNDO, Y 31, PÁRRAFO PRIMERO; AMBOS DE LA LEY ORGÁNICA DEL PODER JUDICIAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 01 DE AGOSTO DE 2024.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

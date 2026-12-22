@@ -34,7 +34,9 @@ Se utilizará el valor diario de la Unidad de Medida y Actualización, de manera
 
 El monto de la Unidad de Medida y Actualización para cada ejercicio fiscal, será el que se establezca conforme a las disposiciones señaladas en la fracción I del artículo 2 de esta Ley. De no calcularse o darse a conocer el valor diario de la Unidad de Medida y Actualización para un ejercicio fiscal específico, mantendrá su vigencia el último monto publicado en el Diario Oficial de la Federación. (Ref. P. O. No. 69, 16-XII-16)
 
-TRANSITORIOS DE LA LEY Artículo Primero. La presente Ley entrará en vigor el 1º de enero de 2016.
+## TRANSITORIOS
+
+**TRANSITORIOS DE LA LEY Artículo Primero. La presente Ley entrará en vigor el 1º de enero de 2016.**
 
 Artículo Segundo. Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
 
@@ -44,7 +46,7 @@ Artículo Cuarto. Durante el ejercicio fiscal 2016, sólo será aplicable la pre
 
 Artículo Quinto. Los órganos constitucionales autónomos y demás entidades públicas, deberán tomar las medidas necesarias para sustituir, en el ámbito de su competencia, las referencias al salario mínimo vigente en el Estado de Querétaro por el Factor de Cálculo.
 
-## TRANSITORIOS
+**TRANSITORIOS**
 
 Artículo Primero. La presente Ley entrará en vigor el 1º de enero de 2016.
 
@@ -166,7 +168,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL TEATRO METROPOLITANO, DECLARADO RECINTO OFICIAL DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS DIEZ DÍAS DEL MES DE DICIEMBRE DEL AÑO DOS MIL QUINCE.
 
-A T E N T A M E N T E QUINCUAGÉSIMA OCTAVA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE QUINCUAGÉSIMA OCTAVA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. ROBERTO CARLOS CABRERA VALENCIA PRESIDENTE Rúbrica
 

@@ -22,7 +22,7 @@ audit_date: '2026-12-19'
 
 #### CAPÍTULO XI · Ausencias y Suplencias
 
-T R A N S I T O R I O S
+TRANSITORIOS
 
 LEY DEL INSTITUTO DE EDUCACIÓN DE AGUASCALIENTES
 

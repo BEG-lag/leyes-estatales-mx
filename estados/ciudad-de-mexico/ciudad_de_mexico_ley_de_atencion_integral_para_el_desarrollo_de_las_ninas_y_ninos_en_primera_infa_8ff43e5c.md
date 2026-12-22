@@ -14,6 +14,10 @@ audit_date: '2026-12-19'
 
 # Ley de Atención Integral para el Desarrollo de las Niñas y Niños en Primera Infancia en el Distrito Federal
 
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO ÚNICO
+
 ###### Artículo 1.
 
 Las disposiciones contenidas en la presente ley son de orden público, de interés social y de observancia general en el Distrito Federal y tiene por objeto proteger, reconocer y garantizar el desarrollo físico, mental, emocional y social de las niñas y los niños en primera infancia, a fin de propiciar su pleno e integral desarrollo, que les permita una mayor movilidad en el aspecto social, económico, político y cultural, contribuyendo a una mejor calidad de vida.
@@ -116,9 +120,9 @@ La Administración Pública del Distrito Federal, a través de las acciones inst
 
 La atención integral deberá incluir los ejes siguientes: desarrollo físico, salud, nutrición, desarrollo cognitivo psicosocial, protección y cuidado, los cuales tendrán como objetivo promover el desarrollo de las niñas y los niños durante la primera infancia y se articulará por medio de la política pública en la materia.
 
-T Í T U L O S E G U N D O D E L O S D E R E C H O S D E L A S N I Ñ A S Y L O S N I Ñ O S E N P R I M E R A I N F A N C I A
+### TÍTULO SEGUNDO · DE LOS DERECHOS DE LAS NIÑAS Y LOS NIÑOSEN PRIMERA INFANCIA
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 5.
 
@@ -158,7 +162,9 @@ Los padres, ascendientes, tutores y toda persona que tenga bajo su cuidado o res
 
 Lo anterior sin que implique la creación, reconocimiento o extinción de derechos, situaciones jurídicas o acciones relacionadas con la patria potestad, guardia y custodia previstas en la legislación ordinaria respecto a las niñas y niños en primera infancia,
 
-T Í T U L O T E R C E R O D E L A S F A C U L T A D E S Y O B L I G A C I O N E S D E L O S Ó R G A N O S D E G O B I E R N O D E L D I S T R I T O F E D E R A L C A P Í T U L O I D e l a A d m i n i s t r a c i ó n P ú b l i c a d e l D i s t r i t o F e d e r a l
+### TÍTULO TERCERO · DE LAS FACULTADES Y OBLIGACIONES DE LOS ÓRGANOS DE GOBIERNO DEL DISTRITO FEDERAL
+
+#### CAPÍTULO I · De la Administración Pública del Distrito Federal
 
 ###### Artículo 7.
 
@@ -176,7 +182,7 @@ Las acciones, programas y servicios a que se refiere esta ley se sujetarán a la
 
 La Administración Pública podrá convocar a los sectores público, académico, social y privado, a colaborar en el cumplimiento de la presente ley mediante convenios o acuerdos de colaboración que permitan un enfoque de atención integral a la primera infancia en los diferentes escenarios donde se desarrollan las niñas y los niños en el Distrito Federal.
 
-C A P Í T U L O I I D e l a A s a m b l e a L e g i s l a t i v a d e l D i s t r i t o F e d e r a l
+#### CAPÍTULO II · De la Asamblea Legislativa del Distrito Federal
 
 ###### Artículo 8.
 
@@ -186,7 +192,7 @@ I.- Mantener actualizado y adecuar el marco normativo del Distrito Federal en at
 
 II.- Destinar, en forma anual y de manera obligatoria recursos públicos para las políticas, programas y servicios de atención a las niñas y los niños en su primera infancia.
 
-C A P Í T U L O I I I D e l T r i b u n a l S u p e r i o r d e J u s t i c i a y e l C o n s e j o d e l a J u d i c a t u r a d e l D i s t r i t o F e d e r a l
+#### CAPÍTULO III · Del Tribunal Superior de Justicia y el Consejo de la Judicatura del Distrito Federal
 
 ###### Artículo 9.
 
@@ -196,15 +202,15 @@ I.- Garantizar la protección más amplia en los derechos de las niñas y los ni
 
 II.- Capacitar a su personal, de manera particular en cuanto a las necesidades, requerimientos y condiciones especiales de las niñas y los niños en primera infancia con el objetivo de que las resoluciones que emitan ese órgano jurisdiccional protejan, garanticen y potencialicen los derechos reconocidos en esta ley.
 
-C A P Í T U L O I V R e s p o n s a b i l i d a d e s
+#### CAPÍTULO IV · Responsabilidades
 
 ###### Artículo 10.
 
 Los servidores públicos están obligados a dar cumplimiento a lo establecido en la presente Ley, quedando sujetos, en caso de incumplimiento, al procedimiento que derive de la Ley Federal de Responsabilidades de los Servidores Públicos.
 
-T Í T U L O C U A R T O D E L A P O L Í T I C A D E A T E N C I Ó N I N T E G R A L P A R A E L D E S A R R O L L O D E L A S N I Ñ A S Y L O S N I Ñ O S E N P R I M E R A I N F A N C I A E N E L D I S T R I T O F E D E R A L
+### TÍTULO CUARTO · DE LA POLÍTICA DE ATENCIÓN INTEGRAL PARA EL DESARROLLO DE LAS NIÑAS Y LOS NIÑOS EN PRIMERA INFANCIA EN EL DISTRITO FEDERAL
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 11.
 
@@ -260,9 +266,9 @@ c) Promover el uso de la cartilla de servicios, y
 
 d) Prevención del maltrato, el abuso y la explotación sexual.
 
-T Í T U L O Q U I N T O D E L A I N F O R M A C I Ó N P A R A L A F O R M U L A C I Ó N D E P O L Í T I C A S P Ú B L I C A S D I R I G I D A S A L A P R I M E R A I N F A N C I A
+### TÍTULO QUINTO · DE LA INFORMACIÓN PARALA FORMULACIÓN DE POLÍTICAS PÚBLICAS DIRIGIDAS A LA PRIMERA INFANCIA
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 12.
 
@@ -274,9 +280,9 @@ La SEDESO, SEDESA y SSPDF deberán publicar en la Gaceta Oficial y en medios de 
 
 El DIF-DF dará a conocer en los CADI y en los CACI los derechos y servicios derivados del programa a fin de garantizar su universalidad.
 
-T Í T U L O S E X T O D E L A C A R T I L L A D E S E R V I C I O S
+### TÍTULO SEXTO · DE LA CARTILLA DE SERVICIOS
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 14.
 

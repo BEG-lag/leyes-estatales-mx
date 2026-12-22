@@ -502,7 +502,7 @@ RICARDO MADRID PÉREZ
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_-
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, ADICIONES Y ADICIONES
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, ADICIONES Y ADICIONES**
 
 (Decreto No. 3, publicado en el P.O. No. 131, Primera Sección, del 29 de Octubre de 2021) NOTA: Las reformas y adición inherentes a la presente Ley se encuentran contenidas en el Artículo Séptimo de contenido.
 

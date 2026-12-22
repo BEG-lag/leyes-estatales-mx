@@ -844,17 +844,17 @@ ARTÍCULO QUINTO.- El Consejo Estatal tendrá un plazo de 180 días naturales, c
 
 ARTÍCULO SEXTO.- Las acciones que, en su caso, deban realizar las dependencias y entidades de la administración pública estatal y de los Municipios, conforme a su competencia, deberán solventarse de manera progresiva y sujetos a la disponibilidad de sus respectivos presupuestos aprobados por el Congreso del Estado para el ejercicio fiscal correspondiente.
 
-TRANSITORIOS DEL DECRETO 53
+**TRANSITORIOS DEL DECRETO 53**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
 ARTÍCULO SEGUNDO.- Los Centros de Desarrollo Integral Infantil actualmente en funcionamiento, dentro del plazo de tres meses contados a partir de la entrada en vigor del presente decreto, deberán de sustituir sus instalaciones de gas por instalaciones eléctricas.
 
-TRANSITORIO DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIOS DEL DECRETO 157
+**TRANSITORIOS DEL DECRETO 157**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -874,7 +874,7 @@ DECRETO No. 148; B. O. No. 10, sección III, de fecha 03 de agosto de 2017, que 
 
 DECRETO No. 157; B. O. No. 50, sección VI, de fecha 21 de diciembre de 2020, que reforman los artículos 39, fracciones XIII y XIV y 74, fracciones VII y VIII y se adicionan una fracción XV al artículo 39, un artículo 72 Bis y una fracción IX al artículo 74.
 
-I N D I C E
+INDICE
 
 LEY “5 DE JUNIO” QUE REGULA LA PRESTACIÓN DE SERVICIOS PARA LA ATENCIÓN,
 

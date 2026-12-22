@@ -4,7 +4,7 @@ slug: nuevo_leon_ley_de_fomento_a_la_micro_pequena_y_mediana_empresa_para_el_est
 kind: ley
 jurisdiction: Nuevo León
 last_reform: '2025-11-02'
-articles: 48
+articles: 49
 source: https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY%20DE%20FOMENTO%20A%20LA%20MICRO%20PEQUENA%20Y%20MEDIANA%20EMPRESA%20PARA%20EL%20ESTADO%20DE%20NUEVO%20LEON.doc
 publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
@@ -640,7 +640,7 @@ Cuando el Titular del Poder Ejecutivo asista a las sesiones del Consejo, fungir�
 
 ###### Artículo 27.
 
-De toda empresa que reciba algún tipo de apoyo de los estipulados en la presente Ley, o de aquellos que deriven de los programas o acciones de fomento a las MIPYMES en el estado, se llevará un registro ante la Secretaría, en el formato que establezca el reglamento de la presente Ley.
+De toda empresa que reciba algún tipo de apoyo de los estipulados en la presente Ley, o de aquellos que deriven de los programas o acciones de fomento a las MIPYMES en el estado, se llevará un registro ante la Secretaría, en el formato que establezca el reglamento de la presente Ley.
 
 *ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 09 DE OCTUBRE DE 2019*
 
@@ -762,7 +762,9 @@ La Secretaria podrá otorgar el Distintivo de Producción Local de manera oficia
 
 *ADICIONADO, P.O. 02 DE NOVIEMBRE DE 2025*
 
-Articula 27 Bis 12. El Distintivo de Producción Local podrá ser implementado mediante programas institucionales ya existentes o por crearse, su operación estará sujeta a lineamientos emitidos por la secretaria, aprobados por el Consejo Estatal.
+###### Artículo 27 Bis 12.
+
+El Distintivo de Producción Local podrá ser implementado mediante programas institucionales ya existentes o por crearse, su operación estará sujeta a lineamientos emitidos por la secretaria, aprobados por el Consejo Estatal.
 
 *ADICIONADO, P.O. 02 DE NOVIEMBRE DE 2025*
 

@@ -3792,7 +3792,9 @@ Estación de Tepetongo; y
 
 Comunidades Agrarias de Tlalpujahua y El Encino.
 
-TRANSITORIOS 1o. Se autoriza al C. Gobernador del Estado, al Supremo Tribunal de Justicia y al H. Ayuntamiento respectivo, para que determinen el plazo y forma como debe hacerse el cambio de sus respectivas dependencias; en la inteligencia de que el plazo no debe exceder de 30 días a contar de la fecha de la publicación de la presente Ley.
+**TRANSITORIOS**
+
+1o. Se autoriza al C. Gobernador del Estado, al Supremo Tribunal de Justicia y al H. Ayuntamiento respectivo, para que determinen el plazo y forma como debe hacerse el cambio de sus respectivas dependencias; en la inteligencia de que el plazo no debe exceder de 30 días a contar de la fecha de la publicación de la presente Ley.
 
 2o. Esta Ley empezará a regir a desde la fecha de su publicación, quedando reformada en el sentido que se indica la Ley de División Territorial del Estado.
 
@@ -7840,7 +7842,7 @@ Artículo 2o. Este Decreto entrará en vigor a los quince días siguientes al de
 
 El Ejecutivo del Estado dispondrá se publique y observe.
 
-Palacio del Poder Legislativo, Morelia, Michoacán de Ocampo, a 14 de octubre de
+Palacio del Poder Legislativo, Morelia, Michoacán de Ocampo, a 14 de octubre de 1982.
 
 DIPUTADA PRESIDENTA MA. HERMINIA YOLANDA MOLINA C.; DIPUTADO SECRETARIO LIC. JERJES AGUIRRE AVELLANEDA; DIPUTADO SECRETARIO RAUL TOVAR ORTIZ. (Firmados).
 
@@ -8544,7 +8546,7 @@ ARTICULO PRIMERO. Se eleva a la categoría de Tenencia la encargatura del Orden 
 
 ARTICULO SEGUNDO. Se modifica en lo conducente la Ley Orgánica de División Territorial del Estado.
 
-**T R A N S I T O R I O S.**
+**TRANSITORIOS.**
 
 ARTICULO PRIMERO. El H. Supremo Tribunal de Justicia del Estado y el H. Ayuntamiento de Yurécuaro, expedirán en su oportunidad, los nombramientos de las autoridades que sean de sus competencias.
 
@@ -8784,7 +8786,9 @@ NUMERO 187
 
 ARTICULO UNICO. Se eleva a la categoría de ciudad la Villa de Yurécuaro, Michoacán , en mérito a la importancia de su densidad demográfica y relevancia en el orden social, económico y cultural.
 
-TRANSITORIOS ARTICULO PRIMERO. Este Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado.
+**TRANSITORIOS**
+
+ARTICULO PRIMERO. Este Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado.
 
 ARTICULO SEGUNDO. Se modifica en lo relativo la ley Orgánica de División Territorial de Michoacán.
 

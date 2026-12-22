@@ -1998,7 +1998,7 @@ P.O. 3 DE JUNIO DE 2019
 
 ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
 
-I N D I C E
+INDICE
 
 LEY DE VÍCTIMAS PARA EL ESTADO DE NAYARIT
 

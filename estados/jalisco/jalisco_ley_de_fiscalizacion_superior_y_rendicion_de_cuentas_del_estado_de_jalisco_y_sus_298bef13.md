@@ -1422,13 +1422,13 @@ ROBERTO LÓPEZ LARA
 
 (Rubrica)
 
-TRANSITORIOS DEL DECRETO 28413/LXII/21
+**TRANSITORIOS DEL DECRETO 28413/LXII/21**
 
 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 Segundo. Los ayuntamientos del Estado de Jalisco, antes del 31 de diciembre de 2021, deberán realizarlas adecuaciones reglamentarias, normativas y administrativas necesarias para la implementación del presente decreto.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 30230/LXIV/26
+**ARTÍCULO TRANSITORIO DEL DECRETO 30230/LXIV/26**
 
 ÚNICO. El presente entrará en vigor de conformidad con la declaratoria de incorporación del Código Nacional de Procedimientos Civiles y Familiares al orden jurídico del Estado de Jalisco que al efecto emita el Congreso del Estado de Jalisco, previa su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

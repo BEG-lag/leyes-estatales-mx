@@ -4,7 +4,7 @@ slug: san_luis_potosi_ley_de_salud_del_estado_de_san_luis_potosi
 kind: ley
 jurisdiction: San Luis Potosí
 last_reform: '2026-12-15'
-articles: 458
+articles: 468
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/12/Ley%20de%20Salud%20del%20Estado%20de%20San%20Luis%20Potosi%20%28al%20%2015%20de%20diciembre%20de%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
@@ -856,7 +856,9 @@ VII. Las demás que establezcan la presente Ley, el Reglamento Interior del Cons
 
 *ADICIONADO, P.O. 10 DE ENERO DE 2015*
 
-ARTICULO 20 QUINQUE. A las sesiones podrán asistir expertos invitados en materia de salud de los sectores, publico, social y privado que el pleno considere, para emitir opiniones, aportar información, o apoyar acciones sobre el tema que el Consejo defina.
+###### ARTICULO 20 QUINQUE.
+
+A las sesiones podrán asistir expertos invitados en materia de salud de los sectores, publico, social y privado que el pleno considere, para emitir opiniones, aportar información, o apoyar acciones sobre el tema que el Consejo defina.
 
 *ADICIONADO, P.O. 10 DE ENERO DE 2015*
 
@@ -1162,7 +1164,9 @@ IV. Los demás que garanticen su integridad, su dignidad, su bienestar y su plen
 
 *ADICIONADO, P.O. 28 DE FEBRERO DE 2017*
 
-ARTICULO 28 QUINQUE. Para la atención y preservación de los derechos de las personas con la condición del espectro autista, queda estrictamente prohibido llevar a cabo todas aquellas acciones que atenten o pretendan desvirtuar lo dispuesto en la Ley General para la Atención y Protección a Personas con la Condición del Espectro Autista, y los demás ordenamientos estatales aplicables.
+###### ARTICULO 28 QUINQUE.
+
+Para la atención y preservación de los derechos de las personas con la condición del espectro autista, queda estrictamente prohibido llevar a cabo todas aquellas acciones que atenten o pretendan desvirtuar lo dispuesto en la Ley General para la Atención y Protección a Personas con la Condición del Espectro Autista, y los demás ordenamientos estatales aplicables.
 
 #### CAPITULO IV · Prestadores de Servicios de Salud
 
@@ -1278,11 +1282,15 @@ Las personas usuarias tienen derecho a decidir libremente sobre la aplicación d
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2017*
 
-ARTICULO 39 QUARTER. Las quejas que las personas usuarias presten por la atención médica recibida, deberán ser atendidas y resueltas en forma oportuna, efectiva y eficiente por los prestadores de servicios de salud, o por las instancias que las instituciones de salud tengan definidas para tal fin cuando la solución corresponda a su ámbito de competencia.
+###### ARTICULO 39 QUARTER.
+
+Las quejas que las personas usuarias presten por la atención médica recibida, deberán ser atendidas y resueltas en forma oportuna, efectiva y eficiente por los prestadores de servicios de salud, o por las instancias que las instituciones de salud tengan definidas para tal fin cuando la solución corresponda a su ámbito de competencia.
 
 *ADICIONADO, P.O. 10 DE ENERO DE 2015*
 
-ARTÍCULO 39 QUINQUE. El Estado garantizara a las personas usuarias de los servicios públicos de salud, que las intervenciones quirúrgicas que realice, serán efectuadas por especialistas acreditados en la materia de que se trate, en los términos de la Ley General de Profesiones; salvo las circunstancias en las que la omisión de la prestación del servicio médico, implique inminentemente la pérdida de la vida.
+###### ARTÍCULO 39 QUINQUE.
+
+El Estado garantizara a las personas usuarias de los servicios públicos de salud, que las intervenciones quirúrgicas que realice, serán efectuadas por especialistas acreditados en la materia de que se trate, en los términos de la Ley General de Profesiones; salvo las circunstancias en las que la omisión de la prestación del servicio médico, implique inminentemente la pérdida de la vida.
 
 ###### ARTICULO 40.
 
@@ -1618,15 +1626,17 @@ VIII. El desarrollo de programas en materia de salud dirigidos específicamente 
 
 *ARTICULO ADICIONADO EN EL P.O. DEL EDO. EL 27 DE MAYO DE 2025*
 
-ARTÍCULO 58 BIS. El Sistema Público de Salud proporcionará los servicios necesarios para la interrupción del embarazo, en forma gratuita y en condiciones de calidad, en cumplimiento a las Normas Oficiales Mexicanas o las disposiciones aplicables en materia de salud reproductiva, cuando la mujer o la persona gestante lo soliciten.
+###### ARTÍCULO 58 BIS.
 
-Con la finalidad de que la mujer o persona gestante esté en condiciones de decidir sobre su maternidad de manera libre y voluntaria; informada, autónoma y responsable, las instituciones de salud pública pondrán a su disposición servicios de atención médica de calidad, psicológica y social, con información objetiva, veraz, suficiente y oportuna de las opciones, alternativas y apoyos con que cuentan las mujeres y personas gestantes; así́ como de los procedimientos, riesgos, consecuencias y efectos de la interrupción del embarazo, siempre que esta sea solicitada dentro de las primeras doce semanas de gestación.
+El Sistema Público de Salud proporcionará los servicios necesarios para la interrupción del embarazo, en forma gratuita y en condiciones de calidad, en cumplimiento a las Normas Oficiales Mexicanas o las disposiciones aplicables en materia de salud reproductiva, cuando la mujer o la persona gestante lo soliciten.
+
+Con la finalidad de que la mujer o persona gestante esté en condiciones de decidir sobre su maternidad de manera libre y voluntaria; informada, autónoma y responsable, las instituciones de salud pública pondrán a su disposición servicios de atención médica de calidad, psicológica y social, con información objetiva, veraz, suficiente y oportuna de las opciones, alternativas y apoyos con que cuentan las mujeres y personas gestantes; así como de los procedimientos, riesgos, consecuencias y efectos de la interrupción del embarazo, siempre que esta sea solicitada dentro de las primeras doce semanas de gestación.
 
 Cuando la mujer o persona gestante decida practicarse la interrupción del embarazo, las instituciones de salud pública habrán de efectuarla de manera oportuna, debiendo cumplir con los requisitos establecidos en las disposiciones aplicables.
 
-Las instituciones de salud pública atenderán las solicitudes de interrupción del embarazo a todas las mujeres y personas gestantes solicitantes. El servicio tendrá́ carácter universal, gratuito y sin condicionamiento alguno.
+Las instituciones de salud pública atenderán las solicitudes de interrupción del embarazo a todas las mujeres y personas gestantes solicitantes. El servicio tendrá carácter universal, gratuito y sin condicionamiento alguno.
 
-La interrupción del embarazo se llevará a cabo con base en lo dispuesto los protocolos y lineamientos emitidos por la Organización Mundial de la Salud, las Normas Oficiales Mexicanas y las disposiciones aplicables, con relación a la práctica clínica para un aborto seguro.
+La interrupción del embarazo se llevará a cabo con base en lo dispuesto los protocolos y lineamientos emitidos por la Organización Mundial de la Salud, las Normas Oficiales Mexicanas y las disposiciones aplicables, con relación a la práctica clínica para un aborto seguro.
 
 En la práctica clínica para la interrupción del embarazo, las instituciones de salud pública deberán promover, garantizar, respetar y proteger la no discriminación, la confidencialidad y privacidad de las mujeres y personas gestantes solicitantes.
 
@@ -1634,7 +1644,9 @@ Las instituciones de salud pública deberán ofrecer servicios de salud sexual, 
 
 *ARTICULO ADICIONADO EN EL P.O. DEL EDO. EL 27 DE MAYO DE 2025*
 
-ARTÍCULO 58 TER. Es obligación de las instituciones públicas de salud garantizar la oportuna prestación de los servicios y la permanente disponibilidad de personal de salud.
+###### ARTÍCULO 58 TER.
+
+Es obligación de las instituciones públicas de salud garantizar la oportuna prestación de los servicios y la permanente disponibilidad de personal de salud.
 
 Las instituciones de salud pública, en el ámbito de sus competencias, promoverán políticas públicas relacionadas con el ejercicio del aborto seguro, y la educación integral en sexualidad, en plena observancia con los derechos humanos.
 
@@ -1770,7 +1782,9 @@ En los hospitales generales y regionales del Estado que traten población indíg
 
 *ADICIONADO, P.O. 18 DE DICIEMBRE DE 2008*
 
-ARTICULO 67 QUINQUE. El Estado promoverá acciones conjuntas con las comunidades indígenas, para el desarrollo de los conocimientos tradicionales de medicina y herbolaria. Asimismo, fortalecerá los procesos organizativos para preservar y difundir las prácticas de la medicina tradicional indígena, y propiciar una interrelación entre ésta y la medicina alópata
+###### ARTICULO 67 QUINQUE.
+
+El Estado promoverá acciones conjuntas con las comunidades indígenas, para el desarrollo de los conocimientos tradicionales de medicina y herbolaria. Asimismo, fortalecerá los procesos organizativos para preservar y difundir las prácticas de la medicina tradicional indígena, y propiciar una interrelación entre ésta y la medicina alópata
 
 *REFORMADO, P.O. 25 DE AGOSTO DE 2012*
 
@@ -1894,7 +1908,9 @@ Para efectos de la validez a que alude la fracción IV, debe acreditarse la rece
 
 *ADICIONADO, P.O. 17 DE SEPTIEMBRE DE 2016*
 
-ARTICULO 71 QUINQUE. Las personas que ejerzan en forma pública y/o privada la enfermería, deberán contar con certificación vigente otorgada por organismos debidamente reconocidos por la autoridad en materia de educación superior, así como por las autoridades federales y estatales sanitarias, en los términos que correspondan.
+###### ARTICULO 71 QUINQUE.
+
+Las personas que ejerzan en forma pública y/o privada la enfermería, deberán contar con certificación vigente otorgada por organismos debidamente reconocidos por la autoridad en materia de educación superior, así como por las autoridades federales y estatales sanitarias, en los términos que correspondan.
 
 *ADICIONADO, P.O. 12 DE MARZO DE 2024*
 
@@ -2918,7 +2934,9 @@ XI. Tratamiento: conjunto de acciones que tienen por objeto conseguir la abstine
 
 *ADICIONADO, P.O. 10 DE NOVIEMBRE DE 2011*
 
-ARTICULO 146 QUINQUE. En materia de prevención se ofrecerá a la población un modelo de intervención temprana que considere, la prevención; promoción de una vida saludable, y el tratamiento ambulatorio de calidad de la farmacodependencia.
+###### ARTICULO 146 QUINQUE.
+
+En materia de prevención se ofrecerá a la población un modelo de intervención temprana que considere, la prevención; promoción de una vida saludable, y el tratamiento ambulatorio de calidad de la farmacodependencia.
 
 El Programa Nacional para la Prevención y Tratamiento de la Farmacodependencia fortalecerá la responsabilidad del Estado, principalmente de la Secretaría de Salud, ofreciendo una visión integral y objetiva del problema para:
 
@@ -3922,7 +3940,9 @@ La Secretaría de salud deberá llevar a cabo un registro de dichos establecimie
 
 *REFORMADO, P.O. 25 DE FEBRERO DE 2022*
 
-ARTÍCULO 304 QUINQUE. Queda prohibido realizar tatuajes, micropigmentaciones, escarificaciones y/o perforaciones a personas menores de 18 años de edad, así como aquellas que no se encuentren en pleno goce de sus facultades mentales. Sólo podrá exceptuarse lo anterior cuando los mayores de 16 años estén acompañados de alguno de sus padres o tutores, previa acreditación de tal carácter.
+###### ARTÍCULO 304 QUINQUE.
+
+Queda prohibido realizar tatuajes, micropigmentaciones, escarificaciones y/o perforaciones a personas menores de 18 años de edad, así como aquellas que no se encuentren en pleno goce de sus facultades mentales. Sólo podrá exceptuarse lo anterior cuando los mayores de 16 años estén acompañados de alguno de sus padres o tutores, previa acreditación de tal carácter.
 
 La violación de esta disposición se sancionará en los términos previstos en el artículo 382 de esta Ley, y conllevará a la revocación definitiva de la autorización respectiva.
 
@@ -5316,9 +5336,9 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 P.O. DEL 27 DE MAYO DE 2025
 
-PRIMERO- Este Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado "Plan de San Luis".
+PRIMERO- Este Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado "Plan de San Luis".
 
-SEGUNDO. Los ayuntamientos tendrán un plazo no mayor de dos meses para pronunciarse a favor o en contra de la reforma y adición que les es enviada por el Congreso del Estado; este plazo comenzará a partir de la recepción de la misma. En el entendido que, de no pronunciarse en el plazo estipulado, se les tendrá́ por conformes con los términos y, por tanto, aprobadas las
+SEGUNDO. Los ayuntamientos tendrán un plazo no mayor de dos meses para pronunciarse a favor o en contra de la reforma y adición que les es enviada por el Congreso del Estado; este plazo comenzará a partir de la recepción de la misma. En el entendido que, de no pronunciarse en el plazo estipulado, se les tendrá por conformes con los términos y, por tanto, aprobadas las
 
 *adiciones y reformas enviadas por el Congreso del Estado.*
 

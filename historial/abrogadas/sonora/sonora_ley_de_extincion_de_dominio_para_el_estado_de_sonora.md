@@ -80,7 +80,7 @@ IV.- En los aspectos relativos a la regulación de bienes, obligaciones y derech
 
 Disposiciones Generales
 
-Durante el procedimiento, el Juez deberá́ dictar de oficio las providencias encaminadas a que la justicia sea pronta y expedita. Para este fin, las partes podrán solicitar la orientación del Juez sobre el procedimiento que ante éste se desarrolla, como cómputos, plazos y circunstancias para la promoción y el desahogo de pruebas, y otras cuestiones que aseguren, con plena información para los participantes, la debida marcha del procedimiento, sin abordar cuestiones de fondo que la autoridad judicial deba resolver en los autos o en la sentencia. La información la dará el Juez en audiencia pública con la presencia de las partes.
+Durante el procedimiento, el Juez deberá dictar de oficio las providencias encaminadas a que la justicia sea pronta y expedita. Para este fin, las partes podrán solicitar la orientación del Juez sobre el procedimiento que ante éste se desarrolla, como cómputos, plazos y circunstancias para la promoción y el desahogo de pruebas, y otras cuestiones que aseguren, con plena información para los participantes, la debida marcha del procedimiento, sin abordar cuestiones de fondo que la autoridad judicial deba resolver en los autos o en la sentencia. La información la dará el Juez en audiencia pública con la presencia de las partes.
 
 La autoridad judicial, y en su caso, el Ministerio Público, podrán imponer correcciones disciplinarias o medidas de apremio, en términos de la ley que supletoriamente corresponda.
 
@@ -96,7 +96,7 @@ II.- La falta o defecto de notificación prevista en el artículo 10 de esta Ley
 
 ###### ARTÍCULO 7.
 
-Las publicaciones en el Boletín Oficial del Gobierno del Estado, así́ como las anotaciones y las inscripciones en el Registro Público de la Propiedad que ordenen la autoridad judicial o el Ministerio Público con motivo de la aplicación de la presente Ley, estarán exentas del pago de los derechos y productos estatales correspondientes.
+Las publicaciones en el Boletín Oficial del Gobierno del Estado, así como las anotaciones y las inscripciones en el Registro Público de la Propiedad que ordenen la autoridad judicial o el Ministerio Público con motivo de la aplicación de la presente Ley, estarán exentas del pago de los derechos y productos estatales correspondientes.
 
 #### CAPITULO II · EXTINCIÓN DE DOMINIO
 
@@ -198,7 +198,7 @@ X.- Las demás que señala esta Ley, el Código Nacional de Procedimientos Penal
 
 Prescripción de la acción
 
-La acción de extinción de dominio prescribirá en veinte años, los cuales comenzarán a correr de conformidad con las reglas establecidas en el Código Penal del Estado de Sonora, para la prescripción de la acción penal, excepto cuando se trate de bienes que sean adquiridos con el instrumento, objeto o producto del delito, caso en el cual el cómputo iniciará a partir de que dicha adquisición se genere.
+La acción de extinción de dominio prescribirá en veinte años, los cuales comenzarán a correr de conformidad con las reglas establecidas en el Código Penal del Estado de Sonora, para la prescripción de la acción penal, excepto cuando se trate de bienes que sean adquiridos con el instrumento, objeto o producto del delito, caso en el cual el cómputo iniciará a partir de que dicha adquisición se genere.
 
 La prescripción se interrumpe con el ejercicio de la acción de extinción de dominio, a través de la presentación de la demanda respectiva.
 
@@ -332,7 +332,7 @@ Sólo el Juez especializado tendrá acceso a los datos de identificación del de
 
 ###### ARTÍCULO 28.
 
-En caso de que el Agente especializado, determine ejercer la acción de extinción de dominio, formulará por escrito la demanda, la cual deberá contener, cuando menos:
+En caso de que el Agente especializado, determine ejercer la acción de extinción de dominio, formulará por escrito la demanda, la cual deberá contener, cuando menos:
 
 I.- La mención del Juez especializado a quien se dirige;
 
@@ -350,7 +350,7 @@ VII.- La solicitud, en su caso, de las providencias cautelares sobre los bienes 
 
 VIII.- La relación de los hechos en que el actor funda su acción y de los razonamientos lógicos jurídicos con los que se establezca que el hecho ilícito sucedió y que los bienes se ubican en alguno de los supuestos a que se refiere esta ley; y
 
-IX.- Las pruebas que se ofrezcan. El Agente especializado deberá acompañar a la demanda las documentales que tenga en su poder o señalar el archivo en donde se encuentren y precisará los elementos para la preparación y desahogo de los otros medios de prueba.
+IX.- Las pruebas que se ofrezcan. El Agente especializado deberá acompañar a la demanda las documentales que tenga en su poder o señalar el archivo en donde se encuentren y precisará los elementos para la preparación y desahogo de los otros medios de prueba.
 
 A la demanda se acompañarán las copias de la misma y de los documentos anexos, para correr traslado a las partes.
 
@@ -364,31 +364,31 @@ El Agente especializado podrá desistirse de la acción de extinción de dominio
 
 Admisión o desechamiento de la demanda
 
-Una vez presentada la demanda con los documentos y demás pruebas que ofrezca el Agente especializado, el Juez especializado contará con un plazo de tres días hábiles para resolver sobre la admisión de la demanda.
+Una vez presentada la demanda con los documentos y demás pruebas que ofrezca el Agente especializado, el Juez especializado contará con un plazo de tres días hábiles para resolver sobre la admisión de la demanda.
 
-Si la demanda fuere obscura o irregular, el Juez especializado prevendrá́ por una sola vez al Agente especializado para que subsane las irregularidades de que se trate, las que señalará con toda precisión en el mismo auto, otorgándole para tal efecto el plazo de tres días hábiles contados a partir de que surta efectos la notificación del auto que lo ordene.
+Si la demanda fuere obscura o irregular, el Juez especializado prevendrá por una sola vez al Agente especializado para que subsane las irregularidades de que se trate, las que señalará con toda precisión en el mismo auto, otorgándole para tal efecto el plazo de tres días hábiles contados a partir de que surta efectos la notificación del auto que lo ordene.
 
-En caso de que el Agente especializado no desahogue dentro del plazo señalado las prevenciones, el Juez especializado desechará la demanda y ordenará devolver al actor todos los documentos originales y copias que haya exhibido, con excepción de la demanda, la cual deberá conservarse en el expediente.
+En caso de que el Agente especializado no desahogue dentro del plazo señalado las prevenciones, el Juez especializado desechará la demanda y ordenará devolver al actor todos los documentos originales y copias que haya exhibido, con excepción de la demanda, la cual deberá conservarse en el expediente.
 
 Si en el plazo concedido se aclara la demanda o se subsanan las irregularidades prevenidas, el Juez especializado le dará el curso correspondiente.
 
-Si la demanda es notoriamente improcedente, el Juez especializado la desechará de plano. El auto que admita la demanda es irrecurrible.
+Si la demanda es notoriamente improcedente, el Juez especializado la desechará de plano. El auto que admita la demanda es irrecurrible.
 
 ###### ARTÍCULO 31.
 
 Auto de admisión
 
-En el auto de admisión el Juez especializado acordará:
+En el auto de admisión el Juez especializado acordará:
 
-I.- El emplazamiento, para que dentro de los quince días hábiles siguientes, contados a partir del día siguiente al en que surta efectos la notificación, comparezcan por escrito, por sí o a través de representante legal, contesten la demanda y ofrezcan pruebas; con el apercibimiento de que de no comparecer y no ofrecer pruebas en el plazo concedido, precluirá su derecho para hacerlo, salvo lo previsto en el Código Civil para el Estado de Sonora.
+I.- El emplazamiento, para que dentro de los quince días hábiles siguientes, contados a partir del día siguiente al en que surta efectos la notificación, comparezcan por escrito, por sí o a través de representante legal, contesten la demanda y ofrezcan pruebas; con el apercibimiento de que de no comparecer y no ofrecer pruebas en el plazo concedido, precluirá su derecho para hacerlo, salvo lo previsto en el Código Civil para el Estado de Sonora.
 
-Si los documentos con los que se corriere traslado excedieren de quinientas fojas, por cada cien de exceso o fracción que exceda de la mitad, se aumentará un día más de plazo para contestar la demanda, sin que pueda exceder de treinta días hábiles;
+Si los documentos con los que se corriere traslado excedieren de quinientas fojas, por cada cien de exceso o fracción que exceda de la mitad, se aumentará un día más de plazo para contestar la demanda, sin que pueda exceder de treinta días hábiles;
 
 II.- Lo relativo a las pruebas ofrecidas;
 
 III.- La orden de publicación del auto admisorio;
 
-IV.- Mandará inscribir la demanda en el Registro Público de la Propiedad del lugar del procedimiento y en el de la ubicación de los inmuebles materia de extinción de dominio. El Registrador Público hará las inscripciones de inmediato; y
+IV.- Mandará inscribir la demanda en el Registro Público de la Propiedad del lugar del procedimiento y en el de la ubicación de los inmuebles materia de extinción de dominio. El Registrador Público hará las inscripciones de inmediato; y
 
 V.- Las demás determinaciones que considere pertinentes.
 
@@ -404,7 +404,7 @@ Intervención del Tercerista
 
 Todo tercerista que no fuere notificado y que considere tener interés jurídico sobre los bienes materia de la acción de extinción de dominio, deberá comparecer dentro de los diez días hábiles siguientes, contados a partir de aquel en que haya tenido conocimiento del procedimiento de extinción de dominio, a fin de acreditar su interés jurídico y expresar lo que a su derecho convenga, antes del dictado de la sentencia definitiva.
 
-El Juez especializado resolverá dentro del plazo de tres días hábiles, contados a partir de la comparecencia, respecto a la legitimación del tercerista que se hubiere apersonado y, en su caso, ordenará su emplazamiento en términos del artículo 10 de esta ley.
+El Juez especializado resolverá dentro del plazo de tres días hábiles, contados a partir de la comparecencia, respecto a la legitimación del tercerista que se hubiere apersonado y, en su caso, ordenará su emplazamiento en términos del artículo 10 de esta ley.
 
 De acuerdo a la etapa procedimental, el Juez especializado podrá ordenar la suspensión del procedimiento con motivo del emplazamiento al tercerista.
 
@@ -436,7 +436,7 @@ En todo lo relativo a las pruebas y durante el desarrollo de las audiencias, deb
 
 Ofrecimiento de pruebas diversas a las del escrito inicial
 
-Una vez contestada la demanda, el Agente especializado podrá ofrecer pruebas diversas a las de su escrito inicial, para lo cual contará con el plazo de cinco días hábiles, contados a partir del siguiente al que surta efectos la notificación del auto que tenga por admitida la última contestación de los emplazados o bien, por fenecido el plazo para hacerlo. En su caso, se dará vista a las demás partes mediante notificación personal, por un plazo de cinco días hábiles, a fin de que manifiesten lo que a su derecho convenga.
+Una vez contestada la demanda, el Agente especializado podrá ofrecer pruebas diversas a las de su escrito inicial, para lo cual contará con el plazo de cinco días hábiles, contados a partir del siguiente al que surta efectos la notificación del auto que tenga por admitida la última contestación de los emplazados o bien, por fenecido el plazo para hacerlo. En su caso, se dará vista a las demás partes mediante notificación personal, por un plazo de cinco días hábiles, a fin de que manifiesten lo que a su derecho convenga.
 
 La regla contenida en el párrafo anterior aplica del mismo modo para las demás partes, en los mismos plazos y con la obligación de dar vista con ellas al Agente especializado y a las demás partes, en su caso.
 
@@ -450,15 +450,15 @@ El Agente especializado no podrá ocultar ni reservar prueba de descargo alguna 
 
 Se admitirán todos los medios de prueba que señale el Titulo Sexto Capítulo Primero del Código de Procedimientos Penales para el Estado de Sonora.
 
-Tratándose de la prueba pericial, si hubiere discrepancia entre los dictámenes, se nombrará perito tercero preferentemente de los que aparezcan en la lista autorizada de la Procuraduría General de Justicia del Estado de Sonora.
+Tratándose de la prueba pericial, si hubiere discrepancia entre los dictámenes, se nombrará perito tercero preferentemente de los que aparezcan en la lista autorizada de la Procuraduría General de Justicia del Estado de Sonora.
 
 ###### ARTÍCULO 39.
 
 Ofrecimiento de documentos en poder de las autoridades
 
-Cuando el demandado o el tercerista ofrezcan como prueba constancias de alguna investigación o proceso penal o información documentada que tenga otra autoridad, el Juez especializado las solicitará a la autoridad para que las remita en el plazo de cinco días hábiles, a costa del oferente.
+Cuando el demandado o el tercerista ofrezcan como prueba constancias de alguna investigación o proceso penal o información documentada que tenga otra autoridad, el Juez especializado las solicitará a la autoridad para que las remita en el plazo de cinco días hábiles, a costa del oferente.
 
-El Juez especializado se cerciorará de que las constancias ofrecidas por el demandado, el tercerista o el Ministerio Público tengan relación con los hechos materia de la acción de extinción de dominio y verificará que su exhibición no ponga en riesgo el secreto de la investigación. El juez ordenará que las constancias de la investigación penal o de otro proceso que admita como prueba sean resguardadas en el secreto del juzgado, con el fin de reservar su contenido, sin que en ningún caso pueda restringirse el derecho de las partes de tener acceso a dichas constancias.
+El Juez especializado se cerciorará de que las constancias ofrecidas por el demandado, el tercerista o el Ministerio Público tengan relación con los hechos materia de la acción de extinción de dominio y verificará que su exhibición no ponga en riesgo el secreto de la investigación. El juez ordenará que las constancias de la investigación penal o de otro proceso que admita como prueba sean resguardadas en el secreto del juzgado, con el fin de reservar su contenido, sin que en ningún caso pueda restringirse el derecho de las partes de tener acceso a dichas constancias.
 
 ###### ARTÍCULO 40.
 
@@ -476,13 +476,13 @@ Cuando haya transcurrido el término del emplazamiento, sin haber sido contestad
 
 Auto para fijar la fecha de la audiencia
 
-Concluido el plazo para contestar la demanda y en su caso, el de ofrecimiento de pruebas, el Juez especializado dictará dentro de los tres días hábiles siguientes, auto de citación a audiencia, donde acordará:
+Concluido el plazo para contestar la demanda y en su caso, el de ofrecimiento de pruebas, el Juez especializado dictará dentro de los tres días hábiles siguientes, auto de citación a audiencia, donde acordará:
 
 I.- La admisión o desechamiento de las pruebas que se hayan ofrecido;
 
 II.- Las providencias para el desahogo de las pruebas admitidas y formulación de alegatos;
 
-III.- La fecha y hora de la audiencia de desahogo de pruebas y formulación de alegatos, la cual se celebrará dentro de los quince días hábiles siguientes; y
+III.- La fecha y hora de la audiencia de desahogo de pruebas y formulación de alegatos, la cual se celebrará dentro de los quince días hábiles siguientes; y
 
 IV.- Las demás determinaciones que considere pertinentes.
 
@@ -490,7 +490,7 @@ IV.- Las demás determinaciones que considere pertinentes.
 
 Falta del tercerista o demandado en la audiencia
 
-Si el tercerista o demandado no comparecen a la audiencia de desahogo de pruebas y formulación de alegatos, la misma no podrá celebrarse. En consecuencia el Juez citará de nueva cuenta las partes y fijará una nueva fecha de audiencia, apercibiéndolos de que en caso de ausencia la audiencia se llevará a cabo, y se impondrá́ una multa de hasta cien unidades de medida y actualización. El Ministerio Público siempre deberá estar presente en las audiencias.
+Si el tercerista o demandado no comparecen a la audiencia de desahogo de pruebas y formulación de alegatos, la misma no podrá celebrarse. En consecuencia el Juez citará de nueva cuenta las partes y fijará una nueva fecha de audiencia, apercibiéndolos de que en caso de ausencia la audiencia se llevará a cabo, y se impondrá una multa de hasta cien unidades de medida y actualización. El Ministerio Público siempre deberá estar presente en las audiencias.
 
 ###### ARTÍCULO 44.
 
@@ -502,7 +502,7 @@ Todas las pruebas cuya naturaleza lo permita, se verificarán en la audiencia de
 
 Valoración de las pruebas
 
-El Juez especializado valorará las pruebas desahogadas en los términos que establece el Código de Procedimientos Civiles para el Estado de Sonora.
+El Juez especializado valorará las pruebas desahogadas en los términos que establece el Código de Procedimientos Civiles para el Estado de Sonora.
 
 ###### ARTÍCULO 46.
 
@@ -598,11 +598,11 @@ Alegatos
 
 En la misma audiencia, concluido el desahogo de pruebas, las partes presentarán sus alegatos, los cuales podrán ser verbales o por escrito. En el primer supuesto se observarán las siguientes reglas:
 
-I.- Alegará primero el Agente especializado y a continuación las demás partes que comparezcan;
+I.- Alegará primero el Agente especializado y a continuación las demás partes que comparezcan;
 
 II.- Se concederá el uso de la palabra hasta por dos veces a cada una de las partes, quienes podrán alegar tanto sobre la cuestión de fondo, como sobre las circunstancias que se hayan presentado en el procedimiento de extinción de dominio;
 
-III.- En los casos en los que las partes estén representadas por varios abogados, sólo hablará uno de ellos, en cada tiempo que le corresponda;
+III.- En los casos en los que las partes estén representadas por varios abogados, sólo hablará uno de ellos, en cada tiempo que le corresponda;
 
 IV.- En sus alegatos, las partes procurarán la mayor brevedad y concisión; y
 
@@ -640,7 +640,7 @@ Enseguida, el juez declarará el asunto visto y fijará fecha de audiencia para 
 
 Terminación de la audiencia
 
-Terminada la audiencia de desahogo de pruebas y formulación de alegatos, el Juez especializado citará para sentencia dentro del plazo de quince días hábiles, el cual podrá duplicarse por una única vez cuando el expediente exceda de más de dos mil fojas.
+Terminada la audiencia de desahogo de pruebas y formulación de alegatos, el Juez especializado citará para sentencia dentro del plazo de quince días hábiles, el cual podrá duplicarse por una única vez cuando el expediente exceda de más de dos mil fojas.
 
 #### CAPITULO VIII · DE LA SENTENCIA
 
@@ -714,7 +714,7 @@ El auto en que se aclare la sentencia de extinción de dominio se considerará p
 
 Al aclarar la sentencia, el juez no podrá variar el sentido de lo resuelto, alterar su parte sustancial, ni vulnerar derechos fundamentales.
 
-Cuando haya contradicción entre dos o más sentencias, prevalecerá́ la sentencia que se dicte en el procedimiento de extinción de dominio, siempre que haya identidad en los bienes.
+Cuando haya contradicción entre dos o más sentencias, prevalecerá la sentencia que se dicte en el procedimiento de extinción de dominio, siempre que haya identidad en los bienes.
 
 ###### ARTÍCULO 67.
 
@@ -738,7 +738,7 @@ III.- No suspenderán la ejecución de la determinación impugnada;
 
 IV.- Las resoluciones judiciales serán recurribles solo por los medios y en los casos expresamente establecidos;
 
-V.- El derecho de recurrir corresponderá́ sólo a quien le sea expresamente otorgado y pueda resultar afectado por la determinación;
+V.- El derecho de recurrir corresponderá sólo a quien le sea expresamente otorgado y pueda resultar afectado por la determinación;
 
 VI.- Se interpondrán en las condiciones de tiempo y forma que se determinan en esta ley, con indicación específica de la parte impugnada de la resolución recurrida;
 
@@ -748,7 +748,7 @@ VIII.- Deberán sustentarse en el reproche de los defectos que causan la afectac
 
 IX.- Las partes podrán desistirse de los recursos interpuestos; y
 
-X.- La resolución impugnada no podrá́ modificarse en perjuicio de su recurrente.
+X.- La resolución impugnada no podrá modificarse en perjuicio de su recurrente.
 
 ###### ARTÍCULO 69.
 
@@ -880,7 +880,7 @@ ARTÍCULO PRIMERO.- La presente Ley entrará en vigor, previa su publicación en
 
 ARTÍCULO SEGUNDO.- Se abrogan todas las disposiciones que contravengan la presente Ley.
 
-TRANSITORIO DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -890,7 +890,7 @@ Ley 6; B. O. No. 49 sección II, de fecha 17 de Diciembre de 2015.
 
 DECRETO No. 148; B. O. No. 10, sección III, de fecha 03 de agosto de 2017, que reforma el artículo 43.
 
-Í N D I C E
+ÍNDICE
 
 LEY DE EXTINCIÓN DE DOMINIO PARA EL ESTADO DE SONORA………………………………………6
 

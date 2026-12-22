@@ -32,8 +32,6 @@ I. Auditor Superior: Auditor Superior del Estado de Hidalgo;
 
 *FRACCIÓN ADICIONADA, P.O. ALCANCE DEL 12 DE JUNIO DE 2023.*
 
-.
-
 II. Comisión Inspectora: La Comisión Inspectora de la Auditoría Superior del Estado de Hidalgo, encargada de coordinar las relaciones entre el Congreso del Estado Libre y Soberano de Hidalgo y la Auditoría Superior del Estado de Hidalgo.
 
 *FRACCIÓN ADICIONADA, P.O. ALCANCE DEL 03 DE JULIO DE 2023.*

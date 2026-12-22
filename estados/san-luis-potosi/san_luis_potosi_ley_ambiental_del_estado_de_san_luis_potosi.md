@@ -4,7 +4,7 @@ slug: san_luis_potosi_ley_ambiental_del_estado_de_san_luis_potosi
 kind: ley
 jurisdiction: San Luis Potosí
 last_reform: '2026-12-03'
-articles: 218
+articles: 219
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/12/Ley%20Ambiental%20del%20Estado%20%28al%2003%20de%20diciembre%20de%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
@@ -1186,7 +1186,9 @@ VII. La prevención, atención y coadyuvancia en la prevención y combate de inc
 
 (DEROGADO, P.O. 28 DE ABRIL DE 2016)
 
-ARTICULO 44 QUINQUE. (DEROGADO, P.O. 28 DE ABRIL DE 2016)
+###### ARTICULO 44 QUINQUE.
+
+(DEROGADO, P.O. 28 DE ABRIL DE 2016)
 
 ###### ARTICULO 44 SEXTIES.
 

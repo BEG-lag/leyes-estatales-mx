@@ -2052,7 +2052,7 @@ ARTÍCULO CUARTO.- El Ejecutivo del Estado expedirá la reglamentación necesari
 
 ARTÍCULO QUINTO.- El Congreso del Estado establecerá en el presupuesto de egresos los recursos suficientes que permitan dar cumplimiento a la totalidad de las acciones establecidas por la presente Ley y los ayuntamientos harán lo propio en sus respectivos presupuestos.
 
-TRANSITORIOS DEL DECRETO 151
+**TRANSITORIOS DEL DECRETO 151**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor en un plazo de 365 días naturales contado a partir de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -2060,25 +2060,25 @@ ARTÍCULO SEGUNDO.- Las autoridades aludidas por el presente decreto deberán ca
 
 ARTÍCULO TERCERO.- Las pruebas de control de confianza deberán aplicarse en un lapso no mayor a 60 días naturales a partir de la entrada en vigor del presente Decreto.
 
-TRANSITORIOS DEL DECRETO 27
+**TRANSITORIOS DEL DECRETO 27**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 72
+**TRANSITORIOS DEL DECRETO 72**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 104
+**TRANSITORIOS DEL DECRETO 104**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado.
 
 ARTICULO SEGUNDO.- El Ejecutivo del Estado contará con 180 días naturales, a partir de la entrada en vigor del presente Decreto, para integrar los Registros a que se hace referencia en el mismo.
 
-TRANSITORIO DEL DECRETO 195
+**TRANSITORIO DEL DECRETO 195**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 77
+**TRANSITORIOS DEL DECRETO 77**
 
 ARTÍCULO PRIMERO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -2086,13 +2086,13 @@ ARTÍCULO SEGUNDO.- Por lo que se refiere al pago de salario del cincuenta por c
 
 ARTÍCULO TERCERO.- De conformidad con lo señalado en el tercer párrafo el artículo 26 del presente Decreto, será requisito indispensable que la mujer trabajadora que decida regresar a laborar tiempo completo dentro de los primeros seis meses de vida de la o el recién nacido, dé aviso previo a la dependencia o institución en la que labora, a fin de que ejerza plenamente los derechos relacionados con la lactancia y amamantamiento dentro de su lugar de trabajo.
 
-TRANSITORIOS DEL DECRETO 101
+**TRANSITORIOS DEL DECRETO 101**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
 ARTÍCULO SEGUNDO.- El Poder Judicial del Estado de Sonora contará con un plazo de 60 días naturales para emitir los Lineamientos para la Implementación y Funcionamiento del Registro Nacional de Obligaciones Alimentarias en el Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 119
+**TRANSITORIOS DEL DECRETO 119**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -2116,7 +2116,7 @@ DECRETO 101; B. O. No. 38, sección III, de fecha 11 de mayo de 2026, que reform
 
 DECRETO 119; B. O. No. 50, sección I, de fecha 22 de junio de 2026, que se adicionan las fracciones XXIX BIS y XXX BIS al artículo 5; y las fracciones XVI y XVII al artículo 7.
 
-Í N D I C E
+ÍNDICE
 
 LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES
 

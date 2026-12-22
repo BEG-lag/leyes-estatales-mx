@@ -28,7 +28,7 @@ Para el cumplimiento de las obligaciones que establece esta Ley, los Ayuntamient
 
 I. Las conductas mínimas que deben constituir infracciones administrativas de competencia Municipal y las sanciones correspondientes;
 
-II. Los procedimientos para su imposición, así́ como las bases para la actuación de las y los servidores públicos responsables de la aplicación de la Justicia Cívica;
+II. Los procedimientos para su imposición, así como las bases para la actuación de las y los servidores públicos responsables de la aplicación de la Justicia Cívica;
 
 III. Las reglas para solucionar conflictos comunitarios a través de los mecanismos alternativos de solución de controversias;
 
@@ -38,7 +38,7 @@ V. Los mecanismos para la prevención del delito y mejorar la convivencia social
 
 ###### ARTÍCULO 3.
 
-Para los efectos de esta Ley, se entenderá́ por:
+Para los efectos de esta Ley, se entenderá por:
 
 I. Acuerdo de conciliación: El acuerdo celebrado entre las personas que pone fin a la controversia total o parcialmente y surte los efectos que establece esta Ley;
 
@@ -118,7 +118,7 @@ I. Las personas mayores de dieciocho años de edad que sean señaladas como prob
 
 II. Las personas morales que sean señaladas como probables responsables de una infracción o falta administrativa determinada en esta Ley o en los Reglamentos Municipales.
 
-Cuando se trate de personas morales será el o la representante legal quien deberá́ ser citada a comparecer en los términos de la presente Ley y de los Reglamentos Municipales, en caso de desacato serán subsidiariamente responsables las y los socios, asociados o accionistas.
+Cuando se trate de personas morales será el o la representante legal quien deberá ser citada a comparecer en los términos de la presente Ley y de los Reglamentos Municipales, en caso de desacato serán subsidiariamente responsables las y los socios, asociados o accionistas.
 
 ### TÍTULO SEGUNDO · INFRACCIONES Y SANCIONES
 
@@ -314,7 +314,7 @@ Si la o el infractor es una persona con discapacidad mental, se dispondrá de in
 
 Las personas que padezcan de alguna discapacidad mental no serán responsables de las infracciones que cometan, por lo que la responsabilidad legal recae sobre las personas que los tengan bajo su custodia.
 
-Las personas con discapacidad visual, auditiva y demás discapacidades, solo serán sancionadas por las infracciones que cometan si su insuficiencia no influyó de manera determinante sobre su responsabilidad en los hechos.
+Las personas con discapacidad visual, auditiva y demás discapacidades, solo serán sancionadas por las infracciones que cometan si su insuficiencia no influyó de manera determinante sobre su responsabilidad en los hechos.
 
 Las y los probables infractores en condición de indigencia o vagancia consuetudinaria no serán sancionados y deberán ser canalizados a las instituciones de servicio social correspondiente.
 
@@ -324,9 +324,9 @@ En la determinación de la sanción, la o el Juez deberá tomar en cuenta las si
 
 I. La gravedad de la infracción;
 
-II. Si se causó́ daño a algún servicio o edificio público;
+II. Si se causó daño a algún servicio o edificio público;
 
-III. Si hubo oposición o amenazas en contra de la autoridad municipal que ejecutó la detención;
+III. Si hubo oposición o amenazas en contra de la autoridad municipal que ejecutó la detención;
 
 IV. Si se puso en peligro la integridad de alguna persona o los bienes de terceros;
 
@@ -338,7 +338,7 @@ VII. Las circunstancias de modo, tiempo y lugar en la ejecución de la falta.
 
 Será causa agravante, el ostentarse, acreditándolo o no, como funcionaria o funcionario público municipal, estatal o federal, pretendiendo evitar la detención y presentación ante la o el Juez.
 
-En caso de que la persona infractora fuese reincidente, se le impondrá́ la sanción máxima prevista para el tipo de falta de que se trate. Se considerará reincidente a la persona que haya cometido la misma falta en dos ocasiones dentro de un lapso de seis meses.
+En caso de que la persona infractora fuese reincidente, se le impondrá la sanción máxima prevista para el tipo de falta de que se trate. Se considerará reincidente a la persona que haya cometido la misma falta en dos ocasiones dentro de un lapso de seis meses.
 
 En todos los casos y, para efectos de la individualización de la sanción, la o el Juez considerará como agravante el estado de ebriedad de la persona infractora o su intoxicación por el consumo de estupefacientes, psicotrópicos o sustancias tóxicas al momento de la comisión de la infracción; pudiéndose aumentar la sanción hasta en una mitad sin exceder el máximo constitucional y legal establecido para el caso de la multa.
 
@@ -346,17 +346,17 @@ Cuando la persona molestada u ofendida sea niño, niña, adolescente, adulto may
 
 Cuando con una sola conducta se cometan varias infracciones, la o el Juez aplicará la sanción máxima y cuando con diversas conductas se cometan varias infracciones, acumulará las sanciones aplicables, sin exceder los límites máximos previstos en esta Ley.
 
-Cuando una infracción se ejecute con la participación de dos o más personas, aun cuando la forma de participación no constare, a cada una se le aplicará la sanción que para la infracción señala esta Ley. La o el Juez podrá́ aumentar la sanción sin rebasar el límite máximo señalado en el caso concreto, si apareciere que las o los infractores se ampararon en la fuerza o anonimato del grupo para cometer la infracción.
+Cuando una infracción se ejecute con la participación de dos o más personas, aun cuando la forma de participación no constare, a cada una se le aplicará la sanción que para la infracción señala esta Ley. La o el Juez podrá aumentar la sanción sin rebasar el límite máximo señalado en el caso concreto, si apareciere que las o los infractores se ampararon en la fuerza o anonimato del grupo para cometer la infracción.
 
 ###### ARTÍCULO 22.
 
 En todos los casos la o el Juez le propondrá a la persona infractora la alternativa de conmutar el arresto por el trabajo en favor de la comunidad, de acuerdo a los programas que previamente estén autorizados y registrados.
 
-En caso de aceptar, la o el Juez pondrá́ a la persona infractora a disposición de la o del funcionario o la institución encargada de llevar a cabo el programa.
+En caso de aceptar, la o el Juez pondrá a la persona infractora a disposición de la o del funcionario o la institución encargada de llevar a cabo el programa.
 
 Las y los funcionarios o instituciones encargadas de implementar los programas de trabajo en favor de la comunidad deberán llevar un registro de las horas que la o el Infractor ha cumplido en dicho programa e informar a la o el Juez una vez que se haya cumplido el número de horas establecido para concluir el asunto.
 
-Si la persona infractora no cumple el número de horas establecido por el programa, la o el funcionario o institución informará a la o el Juez para que decrete el arresto correspondiente, el cual será́ inconmutable.
+Si la persona infractora no cumple el número de horas establecido por el programa, la o el funcionario o institución informará a la o el Juez para que decrete el arresto correspondiente, el cual será inconmutable.
 
 Las personas morales que resulten responsables de infracciones contenidas en esta Ley responderán a través de su representante legal, administradora o administrador único, consejo de administración o cualquier órgano que en sus estatutos sea representado debiendo, en su caso, cumplir la sanción correspondiente.
 
@@ -372,7 +372,7 @@ Las actividades de trabajo en favor a la comunidad se desarrollarán por un laps
 
 ###### ARTÍCULO 25.
 
-La o el Juez, valorando las circunstancias personales de la o del infractor, podrá́ acordar la suspensión de la sanción impuesta y señalar los días, horas y lugares en que se llevarán a cabo las actividades de trabajo en favor de la comunidad y, sólo hasta la ejecución de las mismas cancelará la sanción de que se trate.
+La o el Juez, valorando las circunstancias personales de la o del infractor, podrá acordar la suspensión de la sanción impuesta y señalar los días, horas y lugares en que se llevarán a cabo las actividades de trabajo en favor de la comunidad y, sólo hasta la ejecución de las mismas cancelará la sanción de que se trate.
 
 ###### ARTÍCULO 26.
 
@@ -384,7 +384,7 @@ Las actividades de trabajo en favor de la comunidad se llevarán a cabo bajo la 
 
 ###### ARTÍCULO 28.
 
-En el supuesto de que la o el infractor no realice las actividades de trabajo en favor de la comunidad, la o el Juez emitirá́ la orden de presentación a efecto de que el arresto sea ejecutado de inmediato.
+En el supuesto de que la o el infractor no realice las actividades de trabajo en favor de la comunidad, la o el Juez emitirá la orden de presentación a efecto de que el arresto sea ejecutado de inmediato.
 
 ### TÍTULO TERCERO · DEL PROCEDIMIENTO
 
@@ -404,7 +404,7 @@ Los procedimientos que se realicen ante el Juzgado, se iniciarán con la present
 
 Se entenderá que la o el probable infractor es sorprendido en flagrancia, cuando un elemento de la policía o cualquier persona presencie la comisión de la infracción, o cuando inmediatamente después de ejecutada ésta, es perseguido material e ininterrumpidamente. En caso de ser un particular quien por circunstancias especiales y de forma excepcional realice la detención en flagrancia, deberá dar aviso inmediatamente a las y los oficiales de policía para su presentación a la o el Juez, o a la autoridad más cercana.
 
-En el caso de las infracciones derivadas de tránsito de vehículos o que causen daños a un bien mueble o inmueble de forma culposa, si las partes involucradas no se ponen de acuerdo en la forma de la reparación del daño, el personal policial remitirá́ el o los vehículos involucrados al depósito y notificará de los hechos a la o el Juez. Cuando las partes lleguen a un acuerdo sobre la reparación de los daños antes del inicio del procedimiento, la o el Juez liberará los vehículos dejando constancia de la voluntad de las partes.
+En el caso de las infracciones derivadas de tránsito de vehículos o que causen daños a un bien mueble o inmueble de forma culposa, si las partes involucradas no se ponen de acuerdo en la forma de la reparación del daño, el personal policial remitirá el o los vehículos involucrados al depósito y notificará de los hechos a la o el Juez. Cuando las partes lleguen a un acuerdo sobre la reparación de los daños antes del inicio del procedimiento, la o el Juez liberará los vehículos dejando constancia de la voluntad de las partes.
 
 Fuera de los casos previstos en el artículo 50 de la presente Ley, la o el oficial de policía procederá a la entrega de un citatorio a la o el probable infractor, para que éste comparezca dentro de las siguientes 72 horas hábiles ante la o el Juez.
 
@@ -528,27 +528,27 @@ Cuando las o los Jueces cívicos conozcan de un hecho posiblemente constitutivo 
 
 ###### ARTÍCULO 49.
 
-La acción para el inicio del procedimiento es pública y su ejercicio corresponde al Ayuntamiento por conducto de los Oficiales de la Policía, así́ como de los elementos de seguridad de los distintos órdenes de Gobierno.
+La acción para el inicio del procedimiento es pública y su ejercicio corresponde al Ayuntamiento por conducto de los Oficiales de la Policía, así como de los elementos de seguridad de los distintos órdenes de Gobierno.
 
 ###### ARTÍCULO 50.
 
 Cuando la o el policía presencie la comisión de alguna infracción amonestará verbalmente a la o el presunto infractor y lo conminará al orden. En caso de desacato o tratándose de los supuestos previstos en los artículos 9 fracciones I, III, V, VI y XI, 10 fracciones IV, V y VII, 11 fracciones II, V, VI, VII y IX, 12, 13 fracción IV y 14 fracciones II y V, la o el policía arrestará y presentará a la o el probable infractor inmediatamente ante la o el Juez.
 
-También procederá́ a la presentación inmediata cuando sean informados de la comisión de una infracción inmediatamente después de que hubiese sido realizada, o se encuentre en su poder el objeto o instrumento, huellas o indicios que hagan presumir fundadamente su participación en la infracción.
+También procederá a la presentación inmediata cuando sean informados de la comisión de una infracción inmediatamente después de que hubiese sido realizada, o se encuentre en su poder el objeto o instrumento, huellas o indicios que hagan presumir fundadamente su participación en la infracción.
 
 ###### ARTÍCULO 51.
 
-La detención y presentación de la o el probable infractor ante la o el Juez, constará en el Informe Policial Homologado en términos de la legislación de la materia, la cual contendrá́ por lo menos los siguientes datos:
+La detención y presentación de la o el probable infractor ante la o el Juez, constará en el Informe Policial Homologado en términos de la legislación de la materia, la cual contendrá por lo menos los siguientes datos:
 
-I. Nombre, edad y domicilio de la o el probable infractor, así́ como los datos de los documentos con que los acredite;
+I. Nombre, edad y domicilio de la o el probable infractor, así como los datos de los documentos con que los acredite;
 
-II. Una relación de los hechos que motivaron la detención, describiendo las circunstancias de tiempo, modo, lugar, así́ como cualquier dato que pudiera contribuir para los fines del procedimiento;
+II. Una relación de los hechos que motivaron la detención, describiendo las circunstancias de tiempo, modo, lugar, así como cualquier dato que pudiera contribuir para los fines del procedimiento;
 
-III. Nombre, domicilio de la o el ofendido o de la persona que hubiere informado de la comisión de la infracción, si fuere el caso, y datos del documento con que los acredite. Si la detención es por queja, deberán constar las circunstancias de comisión de la infracción y en tal caso no será́ necesario que el quejoso o quejosa acuda al Juzgado;
+III. Nombre, domicilio de la o el ofendido o de la persona que hubiere informado de la comisión de la infracción, si fuere el caso, y datos del documento con que los acredite. Si la detención es por queja, deberán constar las circunstancias de comisión de la infracción y en tal caso no será necesario que el quejoso o quejosa acuda al Juzgado;
 
 IV. En su caso, la lista de objetos recogidos, que tuvieren relación con la probable infracción;
 
-V. Nombre, número de placa o jerarquía, unidad de adscripción y firma de la o el policía que hace la presentación, así́ como en su caso número de vehículo; y
+V. Nombre, número de placa o jerarquía, unidad de adscripción y firma de la o el policía que hace la presentación, así como en su caso número de vehículo; y
 
 VI. El juzgado al que hará la presentación de la o el probable infractor, domicilio y número telefónico. La o el policía proporcionará al quejoso o quejosa, cuando lo hubiere, una copia del acta policial e informará inmediatamente a su superior jerárquico de la detención de la o el probable infractor.
 
@@ -568,7 +568,7 @@ V. Acordará la admisión de las pruebas y las desahogará de inmediato. En el c
 
 VI. Resolverá sobre la responsabilidad de la o el probable infractor.
 
-Cuando se actualice la conducta prevista en la fracción VIII del artículo 10 y después de concluido el procedimiento establecido, la o el Juez ordenará la devolución del vehículo conducido por quien resulte responsable de los daños causados, únicamente cuando se firme el acuerdo respectivo o quede suficientemente garantizada su reparación; y en caso contrario, pondrá́ a disposición del Ministerio Público el vehículo.
+Cuando se actualice la conducta prevista en la fracción VIII del artículo 10 y después de concluido el procedimiento establecido, la o el Juez ordenará la devolución del vehículo conducido por quien resulte responsable de los daños causados, únicamente cuando se firme el acuerdo respectivo o quede suficientemente garantizada su reparación; y en caso contrario, pondrá a disposición del Ministerio Público el vehículo.
 
 ###### ARTÍCULO 53.
 
@@ -588,11 +588,11 @@ Tratándose de personas probables infractores que por su estado físico o mental
 
 Cuando comparezca la o el probable infractor ante el Juez, éste le informará del derecho que tiene a comunicarse con una persona para que le asista y defienda.
 
-En todo caso la o el probable infractor tendrá́ derecho a comparecer con una persona de su confianza.
+En todo caso la o el probable infractor tendrá derecho a comparecer con una persona de su confianza.
 
 ###### ARTÍCULO 57.
 
-Si la o el probable infractor solicita comunicarse con una persona que le asista y defienda, el Juez suspenderá́ el procedimiento, dándole dentro del juzgado las facilidades necesarias, y le concederá́ un plazo que no excederá́ de dos horas para que se presente la o el defensor o persona que le asista. Si éste no se presenta, la o el Juez le nombrará un defensor público, o, a solicitud de la o del probable infractor, éste podrá́ defenderse por sí mismo.
+Si la o el probable infractor solicita comunicarse con una persona que le asista y defienda, el Juez suspenderá el procedimiento, dándole dentro del juzgado las facilidades necesarias, y le concederá un plazo que no excederá de dos horas para que se presente la o el defensor o persona que le asista. Si éste no se presenta, la o el Juez le nombrará un defensor público, o, a solicitud de la o del probable infractor, éste podrá defenderse por sí mismo.
 
 #### CAPÍTULO III · DEL PROCEDIMIENTO POR QUEJA
 
@@ -602,7 +602,7 @@ Las personas particulares podrán presentar quejas orales o por escrito ante la 
 
 ###### ARTÍCULO 59.
 
-La queja deberá contener nombre y domicilio de las partes, relación de los hechos motivo de la queja y firma del quejoso o quejosa; asimismo cuando éste lo considere relevante podrá́ presentar fotografías o videograbaciones relacionadas a la probable infracción, las cuales calificará la o el Juez y tendrán valor probatorio.
+La queja deberá contener nombre y domicilio de las partes, relación de los hechos motivo de la queja y firma del quejoso o quejosa; asimismo cuando éste lo considere relevante podrá presentar fotografías o videograbaciones relacionadas a la probable infracción, las cuales calificará la o el Juez y tendrán valor probatorio.
 
 ###### ARTÍCULO 60.
 
@@ -630,13 +630,13 @@ VII. Nombre de la o el Juez que emite el citatorio;
 
 VIII. Nombre, cargo y firma de quien notifique;
 
-IX. Se requerirá́ a las partes a fin de que aporten los medios de convicción que estimen pertinentes desahogar en la audiencia; y
+IX. Se requerirá a las partes a fin de que aporten los medios de convicción que estimen pertinentes desahogar en la audiencia; y
 
 X. El contenido del último párrafo del artículo 64 de esta Ley.
 
 La o el notificador recabará el nombre y firma de la persona que reciba el citatorio o la razón correspondiente.
 
-Si la o el probable infractor se negase a firmar el citatorio, se levantará acta circunstanciada, haciendo constar tal circunstancia. Hecho lo anterior, se dejará instructivo fijado en la puerta del domicilio, para que en el término de dos días acuda al juzgado correspondiente a notificarse, pasado ese tiempo, se notificará por estrados del Juzgado la cual durará tres días en el mismo, fenecido el término se tendrá́ por notificado y se continuará con el proceso.
+Si la o el probable infractor se negase a firmar el citatorio, se levantará acta circunstanciada, haciendo constar tal circunstancia. Hecho lo anterior, se dejará instructivo fijado en la puerta del domicilio, para que en el término de dos días acuda al juzgado correspondiente a notificarse, pasado ese tiempo, se notificará por estrados del Juzgado la cual durará tres días en el mismo, fenecido el término se tendrá por notificado y se continuará con el proceso.
 
 ###### ARTÍCULO 62.
 
@@ -678,13 +678,13 @@ El incumplimiento a acuerdos de conciliación establecidos se considerará como 
 
 ###### ARTÍCULO 68.
 
-En el caso de que las partes manifestaran su voluntad de no conciliar, se dará́ por concluido el procedimiento de conciliación y se iniciará la audiencia sobre la responsabilidad del citado, en la cual el Juez, en presencia del quejoso o quejosa y de la o el probable infractor, llevará a cabo las siguientes actuaciones:
+En el caso de que las partes manifestaran su voluntad de no conciliar, se dará por concluido el procedimiento de conciliación y se iniciará la audiencia sobre la responsabilidad del citado, en la cual el Juez, en presencia del quejoso o quejosa y de la o el probable infractor, llevará a cabo las siguientes actuaciones:
 
-I. Presentará́ los hechos consignados en la queja, la cual podrá́ ser ampliada por el quejoso o quejosa;
+I. Presentará los hechos consignados en la queja, la cual podrá ser ampliada por el quejoso o quejosa;
 
-II. Otorgará́ el uso de la palabra al quejoso o quejosa para que ofrezca las pruebas respectivas;
+II. Otorgará el uso de la palabra al quejoso o quejosa para que ofrezca las pruebas respectivas;
 
-III. Otorgará́ el uso de la palabra la o el probable infractor, o a su representante legal, para que formule las manifestaciones que estime convenientes y ofrezca pruebas en su descargo;
+III. Otorgará el uso de la palabra la o el probable infractor, o a su representante legal, para que formule las manifestaciones que estime convenientes y ofrezca pruebas en su descargo;
 
 IV. Acordará la admisión de las pruebas y las desahogará de inmediato; y
 
@@ -694,7 +694,7 @@ Se admitirán como pruebas las testimoniales, las fotografías, las videograbaci
 
 Para el caso de las fotografías y videograbaciones, quienes las presenten deberán proporcionar a la o el Juez los medios para su reproducción al momento del desahogo de la prueba, en caso contrario estas serán desechadas.
 
-En el caso de que el quejoso o quejosa o, la o el probable infractor no presentaren en la audiencia las pruebas ofrecidas, serán desechadas en el mismo acto. Cuando la presentación de las pruebas ofrecidas dependiera del acto de alguna autoridad, la o el Juez suspenderá́ la audiencia y señalará́ día y hora para la presentación y desahogo de las mismas.
+En el caso de que el quejoso o quejosa o, la o el probable infractor no presentaren en la audiencia las pruebas ofrecidas, serán desechadas en el mismo acto. Cuando la presentación de las pruebas ofrecidas dependiera del acto de alguna autoridad, la o el Juez suspenderá la audiencia y señalará día y hora para la presentación y desahogo de las mismas.
 
 Tratándose de daños causados con motivo del tránsito de vehículos, la o el Juez deberá ordenar en todos los casos la intervención de los peritos o técnicos en la materia que tuvieron conocimiento de los hechos.
 
@@ -702,7 +702,7 @@ Tratándose de daños causados con motivo del tránsito de vehículos, la o el J
 
 En el supuesto de que se libre orden de presentación a la o el probable infractor y el día de la audiencia no estuviere presente el quejoso o quejosa, se llevará a cabo el procedimiento previsto en el artículo 52, y si se encuentra el quejoso o quejosa, se llevará cabo el procedimiento por queja.
 
-Para el trámite de asuntos relacionados con infracciones de tránsito, ante el Juzgado Cívico Municipal, se estará́ a lo indicado en el procedimiento por queja.
+Para el trámite de asuntos relacionados con infracciones de tránsito, ante el Juzgado Cívico Municipal, se estará a lo indicado en el procedimiento por queja.
 
 ###### ARTÍCULO 70.
 
@@ -774,7 +774,7 @@ Los juzgados actuarán las 24 horas los 365 días del año en los turnos y con l
 
 ###### ARTÍCULO 82.
 
-La o el Juez tomará las medidas necesarias para que los asuntos sometidos a la consideración del Juzgado durante su turno se terminen dentro del mismo y solamente dejará pendientes de resolución aquellos que por causas ajenas al Juzgado no pueda concluir, lo cual se hará́ constar en el registro.
+La o el Juez tomará las medidas necesarias para que los asuntos sometidos a la consideración del Juzgado durante su turno se terminen dentro del mismo y solamente dejará pendientes de resolución aquellos que por causas ajenas al Juzgado no pueda concluir, lo cual se hará constar en el registro.
 
 ###### ARTÍCULO 83.
 
@@ -782,7 +782,7 @@ Las y los jueces podrán solicitar a las y los servidores públicos los datos, i
 
 ###### ARTÍCULO 84.
 
-La o el Juez, dentro del ámbito de su competencia y bajo su estricta responsabilidad, cuidará que se respeten la dignidad y los derechos humanos y, por tanto, impedirá́ todo maltrato o abuso físico o verbal, cualquier tipo de incomunicación, exacción o coacción moral en agravio de las personas presentadas o que comparezcan al Juzgado.
+La o el Juez, dentro del ámbito de su competencia y bajo su estricta responsabilidad, cuidará que se respeten la dignidad y los derechos humanos y, por tanto, impedirá todo maltrato o abuso físico o verbal, cualquier tipo de incomunicación, exacción o coacción moral en agravio de las personas presentadas o que comparezcan al Juzgado.
 
 ###### ARTÍCULO 85.
 
@@ -886,7 +886,7 @@ I. Prevenir la comisión de infracciones, mantener la seguridad, el orden públi
 
 II. Detener y presentar ante la o el Juez, a las y los infractores flagrantes, en los términos de esta Ley;
 
-III. Extender y notificar citatorios, así́ como ejecutar ordenes de presentación que se dicten con motivo del procedimiento que establece en esta Ley;
+III. Extender y notificar citatorios, así como ejecutar ordenes de presentación que se dicten con motivo del procedimiento que establece en esta Ley;
 
 IV. Trasladar y custodiar a las o los infractores a los lugares destinados al cumplimiento de arrestos;
 
@@ -896,7 +896,7 @@ VI. Incluir en los programas de actualización policial, la materia de Justicia 
 
 ###### ARTÍCULO 96.
 
-Los Ayuntamientos tendrán a su cargo el ejercicio de la Justicia Cívica, de conformidad con el inciso h) de la fracción III del artículo 115 de la Constitución Política de los Estados Unidos Mexicanos. Cuando algún Ayuntamiento esté imposibilitado para prestarla, por razones económicas o administrativas, podrán celebrar Convenios para que el Estado asuma la prestación total temporal de la Justicia Cívica, de manera directa o a través de la Secretaría, Dependencia o Entidad correspondiente; o bien, podrán celebrar el Convenio en el que se pacte la prestación coordinada de la Justicia Cívica por el Estado y el Municipio.
+Los Ayuntamientos tendrán a su cargo el ejercicio de la Justicia Cívica, de conformidad con el inciso h) de la fracción III del artículo 115 de la Constitución Política de los Estados Unidos Mexicanos. Cuando algún Ayuntamiento esté imposibilitado para prestarla, por razones económicas o administrativas, podrán celebrar Convenios para que el Estado asuma la prestación total temporal de la Justicia Cívica, de manera directa o a través de la Secretaría, Dependencia o Entidad correspondiente; o bien, podrán celebrar el Convenio en el que se pacte la prestación coordinada de la Justicia Cívica por el Estado y el Municipio.
 
 #### CAPÍTULO III · DE LOS CENTROS DE DETENCIÓN MUNICIPAL
 
@@ -926,7 +926,7 @@ Las secciones mencionadas en las fracciones II y III, contarán con departamento
 
 ###### ARTÍCULO 100.
 
-La seguridad del Centro de Detención Municipal será́ garantizada por elementos de la Policía Municipal o Estatal.
+La seguridad del Centro de Detención Municipal será garantizada por elementos de la Policía Municipal o Estatal.
 
 #### CAPÍTULO IV · DE LA CULTURA CÍVICA Y DE LA PARTICIPACIÓN VECINAL
 

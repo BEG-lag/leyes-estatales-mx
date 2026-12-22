@@ -5539,7 +5539,7 @@ Y para que llegue al conocimiento de todos y se le dé el debido cumplimiento, m
 
 DADO en el Despacho del Poder Ejecutivo del Estado, el día veinticuatro del mes de Agosto del año dos mil siete. ATENTAMENTE. «EL TRABAJO TODO LO VENCE». LA GOBERNADORA DEL ESTADO DE ZACATECAS.- AMALIA D. GARCÍA MEDINA; EL SECRETARIO GENERAL DE GOBIERNO.- LUIS GERARDO ROMO FONSECA.- Rúbricas.
 
-ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMA AL PRESENTE ORDENAMIENTO.
+**ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMA AL PRESENTE ORDENAMIENTO.**
 
 PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (15 DE SEPTIEMBRE DE 2007). PUBLICACIÓN ORIGINAL.
 
@@ -5631,7 +5631,7 @@ I. A las cero horas del día cinco de enero de dos mil quince, para los Distrito
 
 II. A las cero horas del día cuatro de enero de dos mil dieciséis, para los Distritos Judiciales de Pinos, Loreto, Sombrerete y Fresnillo.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo primero.- Publíquese la presente Declaratoria en el Periódico Oficial, Órgano del Gobierno del Estado, sesenta días naturales anteriores a la entrada en vigor en esta entidad federativa, del Código Nacional de Procedimientos Penales.
 

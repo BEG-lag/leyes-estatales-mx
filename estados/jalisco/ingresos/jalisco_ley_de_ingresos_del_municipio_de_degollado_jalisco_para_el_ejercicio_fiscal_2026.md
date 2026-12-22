@@ -3018,8 +3018,6 @@ n) Por el confinamiento o depósito final de residuos en estado líquido o con c
 
 o) Realizar procesos de tratamiento de residuos sólidos urbanos sin cumplir con las disposiciones que establecen las normas oficiales mexicanas y las normas ambientales estatales en esta materia; 10,001 a 15,000 veces el valor diario de la Unidad de Medida y Actualización.
 
-,
-
 p) Por la incineración de residuos en condiciones contrarias a las establecidas en las disposiciones legales correspondientes, y sin el permiso de las autoridades competentes 15,001 a 20,000 veces el valor diario de la Unidad de Medida y Actualización .
 
 q) Por la dilución o mezcla de residuos sólidos urbanos o de manejo especial con líquidos para su vertimiento al sistema de alcantarillado, a cualquier cuerpo de agua o sobre suelos con o sin cubierta vegetal; 15,001 a 20,000 veces el valor diario de la Unidad de Medida y Actualización.

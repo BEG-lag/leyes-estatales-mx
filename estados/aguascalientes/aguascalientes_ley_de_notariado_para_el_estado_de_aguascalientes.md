@@ -4,7 +4,7 @@ slug: aguascalientes_ley_de_notariado_para_el_estado_de_aguascalientes
 kind: ley
 jurisdiction: Aguascalientes
 last_reform: '2024-07-01'
-articles: 149
+articles: 160
 source: https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/2508
 publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
@@ -268,27 +268,51 @@ No pueden desglosarse los documentos del apéndice, de los cuales el notario só
 
 *DEROGADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 16 DE ABRIL DE 2007*
 
-#### CAPITULO SEGUNDO BIS · ARTICULO 31- 1.- (DEROGADO, P.O. 16 DE ABRIL DE 2007)
+#### CAPITULO SEGUNDO BIS
 
-ARTICULO 31- 2.- (DEROGADO, P.O. 16 DE ABRIL DE 2007)
+###### ARTICULO 31- 1.
 
-ARTICULO 31- 3.- (DEROGADO, P.O. 16 DE ABRIL DE 2007)
+(DEROGADO, P.O. 16 DE ABRIL DE 2007)
 
-ARTICULO 31- 4.- (DEROGADO, P.O. 16 DE ABRIL DE 2007)
+###### ARTICULO 31- 2.
 
-ARTICULO 31- 5.- (DEROGADO, P.O. 16 DE ABRIL DE 2007)
+(DEROGADO, P.O. 16 DE ABRIL DE 2007)
 
-ARTICULO 31- 6.- (DEROGADO, P.O. 16 DE ABRIL DE 2007)
+###### ARTICULO 31- 3.
 
-ARTICULO 31- 7.- (DEROGADO, P.O. 16 DE ABRIL DE 2007)
+(DEROGADO, P.O. 16 DE ABRIL DE 2007)
 
-ARTICULO 31- 8.- (DEROGADO, P.O. 16 DE ABRIL DE 2007)
+###### ARTICULO 31- 4.
 
-ARTICULO 31- 9.- (DEROGADO, P.O. 16 DE ABRIL DE 2007)
+(DEROGADO, P.O. 16 DE ABRIL DE 2007)
 
-ARTICULO 31- 10.- (DEROGADO, P.O. 16 DE ABRIL DE 2007)
+###### ARTICULO 31- 5.
 
-ARTICULO 31- 11.- (DEROGADO, P.O. 16 DE ABRIL DE 2007)
+(DEROGADO, P.O. 16 DE ABRIL DE 2007)
+
+###### ARTICULO 31- 6.
+
+(DEROGADO, P.O. 16 DE ABRIL DE 2007)
+
+###### ARTICULO 31- 7.
+
+(DEROGADO, P.O. 16 DE ABRIL DE 2007)
+
+###### ARTICULO 31- 8.
+
+(DEROGADO, P.O. 16 DE ABRIL DE 2007)
+
+###### ARTICULO 31- 9.
+
+(DEROGADO, P.O. 16 DE ABRIL DE 2007)
+
+###### ARTICULO 31- 10.
+
+(DEROGADO, P.O. 16 DE ABRIL DE 2007)
+
+###### ARTICULO 31- 11.
+
+(DEROGADO, P.O. 16 DE ABRIL DE 2007)
 
 #### CAPITULO TERCERO · DE LAS ESCRITURAS
 

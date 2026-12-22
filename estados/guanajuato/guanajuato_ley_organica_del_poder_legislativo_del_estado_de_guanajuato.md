@@ -3616,7 +3616,7 @@ Diputado José Salvador Tovar Vargas | Diputada Rocío Cervantes Barba
 
 Primer secretario | Segunda secretaria
 
-TRANSITORIOS DE REFORMAS
+**TRANSITORIOS DE REFORMAS**
 
 09 de Octubre del 2025
 

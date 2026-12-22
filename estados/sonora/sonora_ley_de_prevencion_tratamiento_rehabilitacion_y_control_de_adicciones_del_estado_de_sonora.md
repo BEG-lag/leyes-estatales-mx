@@ -728,7 +728,7 @@ ARTÍCULO SEGUNDO.- Se abroga la Ley para Prevenir, Tratar y Controlar la Adicci
 
 ARTÍCULO TERCERO.- El reglamento de esta ley deberá ser expedido a más tardar en ciento veinte días naturales contados a partir de la entrada en vigor del presente ordenamiento. Los lineamientos deberán emitirse treinta días naturales a partir de la entrada en vigor del reglamento.
 
-TRANSITORIOS DEL DECRETO 27
+**TRANSITORIOS DEL DECRETO 27**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -740,11 +740,11 @@ ARTÍCULO TERCERO.- Los ayuntamientos del Estado deberán adecuar su reglamentac
 
 ARTICULO CUARTO.- Hasta en tanto los ayuntamientos no cuenten con lo señalado en el artículo anterior, deberán ceñir su actuación de manera supletoria a las disposiciones emanadas del presente Decreto.
 
-TRANSITORIO DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIO DEL DECRETO 38
+**TRANSITORIO DEL DECRETO 38**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día 01 de enero de 2020, previa su publicación en el Boletín Oficial del Estado de Sonora.
 
@@ -760,7 +760,7 @@ DECRETO No. 148; B. O. No. 10, sección III, de fecha 03 de agosto de 2017, que 
 
 DECRETO No. 38; B. O. Edición Especial, de fecha 19 de junio de 2019, que reforman los artículos 28, fracción VIII y 29, fracción IV y se adiciona un artículo 28 BIS.
 
-I N D I C E
+INDICE
 
 LEY DE PREVENCIÓN, TRATAMIENTO, REHABILITACIÓN Y CONTROL DE ADICCIONES DEL
 

@@ -193,7 +193,9 @@ El Comité deberá sesionar por lo menos dos veces al año, previa convocatoria 
 
 La persona titular de la Secretaría Ejecutiva levantará un acta de los acuerdos y el seguimiento a los mismos, que se hayan sometido al Comité.
 
-TRANSITORIOS Artículo Primero. El presente Código entrará en vigor el día siguiente de su aprobación en el Pleno de la Quincuagésima Novena Legislatura del Estado de Querétaro.
+## TRANSITORIOS
+
+Artículo Primero. El presente Código entrará en vigor el día siguiente de su aprobación en el Pleno de la Quincuagésima Novena Legislatura del Estado de Querétaro.
 
 Artículo Segundo. Deberá crearse el Comité de Ética del Poder Legislativo del Estado de Querétaro, como un cuerpo colegiado encargado de vigilar el cumplimiento del presente Código, dentro los siguientes 30 días a partir de su aprobación
 

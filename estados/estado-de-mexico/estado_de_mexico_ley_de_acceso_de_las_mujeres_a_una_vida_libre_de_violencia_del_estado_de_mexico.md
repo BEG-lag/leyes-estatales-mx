@@ -4,7 +4,7 @@ slug: estado_de_mexico_ley_de_acceso_de_las_mujeres_a_una_vida_libre_de_violenci
 kind: ley
 jurisdiction: Estado de México
 last_reform: '2026-11-09'
-articles: 113
+articles: 114
 source: https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/doc/leyvig139.doc
 publisher: Legislatura del Estado de México
 captured: '2026-12-19'
@@ -562,7 +562,7 @@ b) La verificación de los hechos y la publicidad de la verdad.
 
 ###### Artículo 27 Bis.
 
-La violencia obstétrica se configura por parte del personal médico, paramédico, de enfermería y administrativo de las instituciones de salud públicas o privadas, cuando se dañe o denigre a la mujer durante el embarazo, el parto, puerperio, post parto o en emergencias obstétricas, vulnerando sus derechos mediante tratos crueles, inhumanos o degradantes. Asimismo, se configura violencia obstétrica cuando se niegue a la mujer el acceso a tratamientos en caso de infertilidad o el uso de métodos anticonceptivos.
+La violencia obstétrica se configura por parte del personal médico, paramédico, de enfermería y administrativo de las instituciones de salud públicas o privadas, cuando se dañe o denigre a la mujer durante el embarazo, el parto, puerperio, post parto o en emergencias obstétricas, vulnerando sus derechos mediante tratos crueles, inhumanos o degradantes. Asimismo, se configura violencia obstétrica cuando se niegue a la mujer el acceso a tratamientos en caso de infertilidad o el uso de métodos anticonceptivos.
 
 ###### Artículo 27 Ter.
 
@@ -928,7 +928,9 @@ Las órdenes de protección deberán ser registradas en el Banco de Datos e Info
 
 La Procuraduría de Protección de Niñas Niños y Adolescentes del Sistema Para el Desarrollo Integral de la Familia del Estado de México y la Secretaría de las Mujeres del Estado de México en el ámbito de sus competencias deberán solicitar las medidas de protección a las autoridades correspondientes de manera oficiosa de conformidad con las disposiciones normativas aplicables.
 
-Artículo 32 Quinquiesdecies.- El personal de salud que atienda a personas con lesiones producidas por agentes químicos o corrosivos estará obligado a:
+###### Artículo 32 Quinquiesdecies.
+
+El personal de salud que atienda a personas con lesiones producidas por agentes químicos o corrosivos estará obligado a:
 
 a) Prestar atención médica inmediata y prioritaria;
 

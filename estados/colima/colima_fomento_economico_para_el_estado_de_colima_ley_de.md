@@ -723,7 +723,7 @@ TERCERO.- El Ejecutivo Estatal expedirá el Reglamento de la Ley, en un término
 
 CUARTO.- El Consejo se integrará dentro de los sesenta días siguientes a la entrada en vigor de esta Ley.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ÚNICO.- El presente Decreto entrará en vigor el 1º. de enero de 2005, previa su publicación en el Periódico Oficial “El Estado de Colima”.
 
@@ -758,5 +758,3 @@ DECRETO | APROBACIÓN | PUBLICACIÓN
 262 | APROBADO 15 FEBRERO 2017 Se reforma la fracción XXIV del artículo 5°; y la fracción XVlll del artículo 23. Asimismo, se adiciona la fracción XXV y se hace el corrimiento de la actual fracción XXV al artículo 5°; y la fracción XlX haciéndose el corrimiento de la actual fracción XlX al artículo 23, todos de la Ley de Fomento Económico para el Estado de Colima. | P.O. 22, SUP. 3, 01 ABRIL 2017 ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Colima”.
 
 356 | APROBADO 30 AGOSTO 2017. Se adiciona un segundo párrafo al artículo 18, así como una fracción XVIII al artículo 23 haciéndose el corrimiento respectivo de las demás fracciones, de la Ley de Fomento Económico del Estado de Colima. | P.O. 64, 07 DE OCTUBRE DE 2017 ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Colima"
-
-.

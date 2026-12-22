@@ -4,7 +4,7 @@ slug: campeche_ley_de_procedimiento_administrativo_para_el_estado_y_los_municipi
 kind: ley
 jurisdiction: Campeche
 last_reform: '2008-03-05'
-articles: 95
+articles: 96
 source: https://legislacion.congresocam.gob.mx/~documents/leyes/ley-de-procedimiento-administrativo-para-el-estado-y-los-municipios-de-campeche/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
@@ -319,7 +319,9 @@ Tratándose de resoluciones de carácter definitivo siempre se notificarán conf
 
 Las notificaciones por edictos se realizarán publicando por dos veces, en el Periódico Oficial del Estado, el texto íntegro del acto que se notifique. Entre la primera y segunda publicación deberá mediar el término de tres días.
 
-Art.- 37.- Las notificaciones personales se harán en el domicilio del interesado o en su caso, en el último domicilio señalado ante el órgano administrativo en el procedimiento administrativo de que se trate. En todo caso, el notificador deberá cerciorarse del domicilio del interesado y deberá entregar copia del acto que se notifique y señalar la fecha y hora en que la notificación se efectúa, recabando el nombre y firma de la persona con quien se entienda la diligencia. Si ésta se niega, se hará constar en el acta de notificación, sin que ello afecte su validez.
+###### Artículo 37.
+
+Las notificaciones personales se harán en el domicilio del interesado o en su caso, en el último domicilio señalado ante el órgano administrativo en el procedimiento administrativo de que se trate. En todo caso, el notificador deberá cerciorarse del domicilio del interesado y deberá entregar copia del acto que se notifique y señalar la fecha y hora en que la notificación se efectúa, recabando el nombre y firma de la persona con quien se entienda la diligencia. Si ésta se niega, se hará constar en el acta de notificación, sin que ello afecte su validez.
 
 Las notificaciones personales, se entenderán con la persona que deba ser notificada o su representante legal; a falta de ambos, el notificador dejará citatorio con cualquiera persona que se encuentre en el domicilio, para que el interesado espere al notificador a una hora fija del día hábil siguiente. Si el domicilio se encontrare cerrado, el citatorio se dejará con el vecino más inmediato.
 

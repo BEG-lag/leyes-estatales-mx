@@ -238,7 +238,7 @@ Artículo 7.- Fue reformado por Decreto No. 440, publicado en el Periódico Ofic
 
 ARTÍCULO UNICO TRANSITORIO DEL DECRETO No. 440, POR EL QUE SE REFORMA EL ARTÍCULO 7, PUBLICADO EN EL PERIÓDICO OFICIAL No. 20, TOMO CXX, DE FECHA 26 DE ABRIL DE 2013, EXPEDIDO POR LA H. XX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSÉ GUADALUPE OSUNA MILLÁN 2007-2013.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

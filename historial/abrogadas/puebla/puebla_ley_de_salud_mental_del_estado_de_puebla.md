@@ -15,6 +15,10 @@ audit_note: 'Abrogada por: Ley de Salud Mental y Adicciones para el Estado de Pu
 
 # Ley de Salud Mental del Estado de Puebla
 
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO I · DISPOSICIONES GENERALES
+
 ###### ARTÍCULO 1.
 
 La presente Ley es de orden público, de interés social y tiene por objeto:
@@ -29,7 +33,7 @@ IV. Garantizar y promover el respeto y la protección efectiva de los Derechos H
 
 ###### ARTÍCULO 2.
 
-Para efectos de la presente Ley, se entenderá́ por:
+Para efectos de la presente Ley, se entenderá por:
 
 I. Acciones para la atención de la salud mental: las estrategias necesarias para proporcionar a la persona con trastorno mental y del comportamiento una atención integral en salud mental, a través de la sensibilización, promoción, prevención de riesgos, la evaluación, diagnóstico, tratamiento, rehabilitación y seguimiento, en los términos previstos en la presente Ley;
 
@@ -59,7 +63,7 @@ Todas las personas tienen derecho a la salud mental; corresponde a las autoridad
 
 ###### ARTÍCULO 4.
 
-El núcleo familiar desempeña una función esencial en el desarrollo de las potencialidades de las personas con algún trastorno mental y del comportamiento, para ello podrá́:
+El núcleo familiar desempeña una función esencial en el desarrollo de las potencialidades de las personas con algún trastorno mental y del comportamiento, para ello podrá:
 
 I. Proporcionar apoyo, cuidados, educación, protección a la salud, alimentación suficiente y adecuada;
 
@@ -119,11 +123,11 @@ III. Recibir un tratamiento conforme a los principios médicos científicamente 
 
 IV. Contar con un representante que cuide en todo momento sus intereses;
 
-V. Consentimiento informado de la persona o su representante, en relación al tratamiento a recibir. Sólo se exceptuará en el caso de internamiento involuntario, cuando se trate de caso urgente o se compruebe que el tratamiento es el más indicado para atender las necesidades del paciente;
+V. Consentimiento informado de la persona o su representante, en relación al tratamiento a recibir. Sólo se exceptuará en el caso de internamiento involuntario, cuando se trate de caso urgente o se compruebe que el tratamiento es el más indicado para atender las necesidades del paciente;
 
-VI. A que le sean impuestas únicamente las restricciones necesarias para garantizar su protección y la de terceros. En todo momento, se deberá́ procurar que el internamiento sea lo menos restrictivo posible y que el tratamiento a recibir sea lo menos agresivo posible;
+VI. A que le sean impuestas únicamente las restricciones necesarias para garantizar su protección y la de terceros. En todo momento, se deberá procurar que el internamiento sea lo menos restrictivo posible y que el tratamiento a recibir sea lo menos agresivo posible;
 
-VII. A que el tratamiento que reciba esté basado en un plan prescrito individualmente con historial clínico y revisado periódicamente;
+VII. A que el tratamiento que reciba esté basado en un plan prescrito individualmente con historial clínico y revisado periódicamente;
 
 VIII. A no ser sometido a tratamientos irreversibles o que modifiquen la integridad de la persona;
 
@@ -131,15 +135,13 @@ IX. A ser tratado y atendido en su comunidad o lo más cerca posible al lugar en
 
 X. A la confidencialidad de la información sobre su persona.
 
-### TÍTULO SEGUNDO · DE LAS AUTORIDADES Y PERSONAL DE ATENCIÓN DE LA SALUD MENTAL
+### TÍTULO SEGUNDO · DE LAS AUTORIDADES Y PERSONAL DE ATENCIÓN DE LA SALUD MENTAL
 
-CAPÍTULO I
-
-DEL CENTRO ESTATAL DE SALUD MENTAL
+#### CAPÍTULO I · DEL CENTRO ESTATAL DE SALUD MENTAL
 
 ###### ARTÍCULO 8.
 
-El CESAM tendrá́ las funciones que le sean otorgadas por la presente Ley, su reglamento interno y las demás disposiciones jurídicas aplicables; las autoridades estatales y municipales coadyuvarán para el cumplimiento de los objetivos de la presente Ley en el ámbito de sus respectivas competencias.
+El CESAM tendrá las funciones que le sean otorgadas por la presente Ley, su reglamento interno y las demás disposiciones jurídicas aplicables; las autoridades estatales y municipales coadyuvarán para el cumplimiento de los objetivos de la presente Ley en el ámbito de sus respectivas competencias.
 
 ###### ARTÍCULO 9.
 
@@ -161,7 +163,7 @@ VII. Implementar estrategias de coordinación de índole institucional con los p
 
 VIII. Coordinarse con autoridades en materia del trabajo, a efecto de establecer acciones para que las personas con trastornos mentales y del comportamiento, puedan ser incluidos como parte de la plantilla laboral de las empresas e instituciones de públicas y privadas;
 
-IX. Presentar ante la persona titular de la Secretaría de Salud, un informe anual sobre las políticas públicas implementadas en materia de salud mental, así́ como el estado de avance en el cumplimiento del Programa Estatal de Salud Mental y los diversos programas generados;
+IX. Presentar ante la persona titular de la Secretaría de Salud, un informe anual sobre las políticas públicas implementadas en materia de salud mental, así como el estado de avance en el cumplimiento del Programa Estatal de Salud Mental y los diversos programas generados;
 
 X. Poner a disposición de la población, mecanismos de atención a través de plataformas digitales, que logren la atención oportuna, la difusión de información sobre el contenido de la presente Ley y la promoción de la salud mental, y
 
@@ -175,25 +177,23 @@ Las Instituciones del sector público, privado y social que participen en progra
 
 Los servicios de salud mental en el Estado de Puebla deben incluir los tratamientos apropiados de las enfermedades, incluidos los servicios preventivos, curativos y de rehabilitación, el suministro de medicamentos esenciales y el tratamiento y atención apropiados de la salud mental.
 
-CAPÍTULO II
-
-DEL PERSONAL DE SALUD PARA LA ATENCIÓN EN SALUD MENTAL
+#### CAPÍTULO II · DEL PERSONAL DE SALUD PARA LA ATENCIÓN EN SALUD MENTAL
 
 ###### ARTÍCULO 12.
 
-Para la prevención y atención de los trastornos mentales y del comportamiento, el CESAM contará con la estructura orgánica administrativa necesaria para garantizar la atención oportuna y expedita tomando como base el presupuesto que para tal efecto se le asigne para dar cumplimiento al Programa Estatal de Salud Mental y demás disposiciones aplicables.
+Para la prevención y atención de los trastornos mentales y del comportamiento, el CESAM contará con la estructura orgánica administrativa necesaria para garantizar la atención oportuna y expedita tomando como base el presupuesto que para tal efecto se le asigne para dar cumplimiento al Programa Estatal de Salud Mental y demás disposiciones aplicables.
 
 ###### ARTÍCULO 13.
 
-La atención que preste el personal de salud mental, público, social y privado, se dispensará siempre con arreglo a esta Ley y a las normas aplicables a los servicios y las personas profesionistas de salud mental. En ningún caso se hará́ uso indebido de los conocimientos y las técnicas terapéuticas.
+La atención que preste el personal de salud mental, público, social y privado, se dispensará siempre con arreglo a esta Ley y a las normas aplicables a los servicios y las personas profesionistas de salud mental. En ningún caso se hará uso indebido de los conocimientos y las técnicas terapéuticas.
 
 ###### ARTÍCULO 14.
 
-Para efectos de contratación del personal necesario y considerando la prioridad de atención de salud mental en la población, el CESAM propondrá́ los criterios para el cumplimiento de los objetivos de la presente Ley.
+Para efectos de contratación del personal necesario y considerando la prioridad de atención de salud mental en la población, el CESAM propondrá los criterios para el cumplimiento de los objetivos de la presente Ley.
 
 ###### ARTÍCULO 15.
 
-Se procurará que las personas profesionistas de servicios de salud mental, que tenga acercamiento o contacto con personas que tengan un trastorno mental y del comportamiento, para la orientación, detección, tratamiento y rehabilitación del mismo, reciba capacitación al respecto, la cual se realizará de acuerdo con las necesidades del personal prestador de servicios, de manera continua y sistemática, programada y gestionada por el CESAM.
+Se procurará que las personas profesionistas de servicios de salud mental, que tenga acercamiento o contacto con personas que tengan un trastorno mental y del comportamiento, para la orientación, detección, tratamiento y rehabilitación del mismo, reciba capacitación al respecto, la cual se realizará de acuerdo con las necesidades del personal prestador de servicios, de manera continua y sistemática, programada y gestionada por el CESAM.
 
 ###### ARTÍCULO 16.
 
@@ -203,9 +203,7 @@ La formación profesional en materia de prevención de factores de riesgos en sa
 
 La capacitación en materia de prevención de factores de riesgos en salud mental, comprende el acceso al conocimiento sobre los avances científicos de los padecimientos crónicos, deterioro de la calidad de vida y posibles riesgos ante situaciones críticas o de desastres naturales, así como actualización en los distintos tipos de seguimiento y sus consecuencias.
 
-CAPÍTULO III
-
-DE LOS PRESTADORES DE SERVICIOS
+#### CAPÍTULO III · DE LOS PRESTADORES DE SERVICIOS
 
 ###### ARTÍCULO 18.
 
@@ -213,15 +211,15 @@ Toda persona profesional de servicios de salud mental de carácter público, soc
 
 ###### ARTÍCULO 19.
 
-El Poder Judicial deberá́ contar con peritos en psiquiatría y psicología con la finalidad de no afectar las actividades encomendadas a los servicios de prevención, atención y rehabilitación en el CESAM. Cuando el Poder Judicial no disponga de peritos en el área de salud mental el CESAM organizará la asignación de peritos de acuerdo a la disponibilidad de recursos o en otras instituciones de salud.
+El Poder Judicial deberá contar con peritos en psiquiatría y psicología con la finalidad de no afectar las actividades encomendadas a los servicios de prevención, atención y rehabilitación en el CESAM. Cuando el Poder Judicial no disponga de peritos en el área de salud mental el CESAM organizará la asignación de peritos de acuerdo a la disponibilidad de recursos o en otras instituciones de salud.
 
 ###### ARTÍCULO 20.
 
-La atención que proporcionen las personas prestadoras de servicio de salud mental deberá́ incluir la prevención, promoción, protección y procurará restaurar al máximo posible la salud física y mental a través del tratamiento, rehabilitación o referencia a instancias especializadas.
+La atención que proporcionen las personas prestadoras de servicio de salud mental deberá incluir la prevención, promoción, protección y procurará restaurar al máximo posible la salud física y mental a través del tratamiento, rehabilitación o referencia a instancias especializadas.
 
 ###### ARTÍCULO 21.
 
-La persona profesional de salud mental tiene la obligación de estar debidamente acreditada para ejercer sus funciones, para lo cual deberá́ contar con Cédula Profesional y Título Profesional como Médica, Médico, Psicóloga o Psicólogo, Psiquiatras y, en su caso, certificados de especialización vigente en materia de salud mental, expedidos y registrados por las autoridades educativas competentes, mismas que deberán estar a la vista con la finalidad de que el usuario corrobore que es un especialista en la materia de salud mental.
+La persona profesional de salud mental tiene la obligación de estar debidamente acreditada para ejercer sus funciones, para lo cual deberá contar con Cédula Profesional y Título Profesional como Médica, Médico, Psicóloga o Psicólogo, Psiquiatras y, en su caso, certificados de especialización vigente en materia de salud mental, expedidos y registrados por las autoridades educativas competentes, mismas que deberán estar a la vista con la finalidad de que el usuario corrobore que es un especialista en la materia de salud mental.
 
 ###### ARTÍCULO 22.
 
@@ -233,9 +231,9 @@ II. Coordinarse con las autoridades sanitarias para fomentar la suscripción de 
 
 III. Participar en la difusión y publicación en los diversos medios de comunicación sobre la importancia de la detección temprana de los trastornos mentales y del comportamiento y las alternativas para su atención en los sectores público, social y privado, y
 
-IV. Llevar a cabo cursos de capacitación para la población en general a efecto de crear condiciones para la detección oportuna de los trastornos mentales y del comportamiento, conforme a los lineamientos que dicten las autoridades sanitarias competentes. CAPÍTULO IV
+IV. Llevar a cabo cursos de capacitación para la población en general a efecto de crear condiciones para la detección oportuna de los trastornos mentales y del comportamiento, conforme a los lineamientos que dicten las autoridades sanitarias competentes.
 
-DE LA PREVENCIÓN
+#### CAPÍTULO IV · DE LA PREVENCIÓN
 
 ###### ARTÍCULO 23.
 
@@ -243,7 +241,7 @@ Corresponde al CESAM la promoción, prevención, evaluación, diagnóstico, trat
 
 ###### ARTÍCULO 24.
 
-Para la promoción de la salud mental, el CESAM deberá́:
+Para la promoción de la salud mental, el CESAM deberá:
 
 I. Dar a conocer las acciones que procuran una vida saludable a través de actividades educativas, recreativas y cívicas;
 
@@ -259,7 +257,7 @@ VI. Instrumentar acciones de participación a través de plataformas digítales 
 
 ###### ARTÍCULO 25.
 
-Para la prevención de factores de riesgo en materia de salud mental, el CESAM deberá́ diseñar e implementar acciones para:
+Para la prevención de factores de riesgo en materia de salud mental, el CESAM deberá diseñar e implementar acciones para:
 
 I. Detectar y atender de manera oportuna conflictos en la convivencia en el núcleo familiar, así como en otros espacios cotidianos;
 
@@ -271,23 +269,19 @@ IV. Identificar al familiar o familiares en riesgo o en contacto con actividades
 
 V. Detectar y atender de manera inmediata a personas que practiquen actividades que pongan en riesgo su vida.
 
-TÍTULO TERCERO
-
-DE LA ORGANIZACIÓN Y LAS ACCIONES PARA LA ATENCIÓN
+### TÍTULO TERCERO · DE LA ORGANIZACIÓN Y LAS ACCIONES PARA LA ATENCIÓN
 
 DE LA SALUD MENTAL
 
-CAPÍTULO I
-
-DE LA EVALUACIÓN CLÍNICA Y EL TRATAMIENTO
+#### CAPÍTULO I · DE LA EVALUACIÓN CLÍNICA Y EL TRATAMIENTO
 
 ###### ARTÍCULO 26.
 
-La prevención de factores de riesgos en salud mental debe ser accesible y disponible a cualquier población y pondrá́ especial atención a padecimientos crónicos donde la calidad de vida del paciente esté involucrada, de tal manera que dichos programas tengan una orientación psicoeducativa.
+La prevención de factores de riesgos en salud mental debe ser accesible y disponible a cualquier población y pondrá especial atención a padecimientos crónicos donde la calidad de vida del paciente esté involucrada, de tal manera que dichos programas tengan una orientación psicoeducativa.
 
 ###### ARTÍCULO 27.
 
-La evaluación psiquiátrica y psicológica se realiza mediante la aplicación de diversos procedimientos que, dependiendo del caso, incluyen desde entrevistas, pruebas psicométricas e instrumentos de medida y auxiliares de diagnóstico; dicha evaluación se realizará a efecto de:
+La evaluación psiquiátrica y psicológica se realiza mediante la aplicación de diversos procedimientos que, dependiendo del caso, incluyen desde entrevistas, pruebas psicométricas e instrumentos de medida y auxiliares de diagnóstico; dicha evaluación se realizará a efecto de:
 
 I. Elaborar un diagnóstico diferencial que conduzca a la prevención, tratamiento y rehabilitación para conocer el perfil cognoscitivo, conductual y emocional de las personas, y
 
@@ -295,7 +289,7 @@ II. Contar con elementos con fines diagnósticos, ya sea de carácter clínico, 
 
 ###### ARTÍCULO 28.
 
-El diagnóstico psiquiátrico y psicológico deberá́ incluir el análisis e interpretación de los resultados obtenidos de las distintas medidas personales o de grupo, con el objetivo de detectar los síntomas que interfieren en su adaptación o que podrían desencadenar algún tipo de alteración, detectar disfunciones mentales, conocer el perfil de habilidades, aptitudes o personalidad, así́ como ubicar la evolución y constitución de grupos que alteren su estabilidad social, de acuerdo a la normatividad aplicable.
+El diagnóstico psiquiátrico y psicológico deberá incluir el análisis e interpretación de los resultados obtenidos de las distintas medidas personales o de grupo, con el objetivo de detectar los síntomas que interfieren en su adaptación o que podrían desencadenar algún tipo de alteración, detectar disfunciones mentales, conocer el perfil de habilidades, aptitudes o personalidad, así como ubicar la evolución y constitución de grupos que alteren su estabilidad social, de acuerdo a la normatividad aplicable.
 
 ###### ARTÍCULO 29.
 
@@ -303,7 +297,7 @@ Los servicios psicológicos y psiquiátricos que proporcione el CESAM se realiza
 
 ###### ARTÍCULO 30.
 
-Para el ejercicio de los servicios psicológicos y psiquiátricos se requerirá́ un espacio físico, virtual o telefónico, que garantice los aspectos de confidencialidad, privacidad, aislamiento y suficiente comodidad.
+Para el ejercicio de los servicios psicológicos y psiquiátricos se requerirá un espacio físico, virtual o telefónico, que garantice los aspectos de confidencialidad, privacidad, aislamiento y suficiente comodidad.
 
 ###### ARTÍCULO 31.
 
@@ -311,19 +305,17 @@ Los prestadores de servicios de salud mental deberán diseñar materiales y prog
 
 ###### ARTÍCULO 32.
 
-Cuando el caso lo requiera, la persona usuaria será́ canalizada a la institución o nivel que le corresponda y en los casos que ameriten internamiento en Hospital Psiquiátrico, atención de servicio médico de otra especialidad o bien por necesitar un servicio distinto al del sector salud.
+Cuando el caso lo requiera, la persona usuaria será canalizada a la institución o nivel que le corresponda y en los casos que ameriten internamiento en Hospital Psiquiátrico, atención de servicio médico de otra especialidad o bien por necesitar un servicio distinto al del sector salud.
 
 ###### ARTÍCULO 33.
 
-Las personas profesionistas de servicios de salud mental, debe proporcionar información clara y precisa a la persona usuaria y a su familiar responsable o representante legal en términos de las normas oficiales vigentes, respecto al tratamiento que se pretenda aplicar a la persona usuaria, el cual podrá́ iniciarse al proporcionar con exhaustividad la información al respecto así como haber sido aceptadas con firma autógrafa en los formatos elaborados para tal fin, donde se especifiquen las responsabilidades y compromisos que implica la aplicación del tratamiento.
+Las personas profesionistas de servicios de salud mental, debe proporcionar información clara y precisa a la persona usuaria y a su familiar responsable o representante legal en términos de las normas oficiales vigentes, respecto al tratamiento que se pretenda aplicar a la persona usuaria, el cual podrá iniciarse al proporcionar con exhaustividad la información al respecto así como haber sido aceptadas con firma autógrafa en los formatos elaborados para tal fin, donde se especifiquen las responsabilidades y compromisos que implica la aplicación del tratamiento.
 
 ###### ARTÍCULO 34.
 
-Con la finalidad de dar seguimiento a las personas usuarias de los servicios de salud mental, se deberá́ concertar citas subsecuentes de acuerdo a las necesidades del caso y posibilidades del paciente y, cuando el caso lo amerite, se realizará visita y/o tratamiento domiciliario. Se pondrá́ especial atención a la recuperación de pacientes con baja adherencia terapéutica.
+Con la finalidad de dar seguimiento a las personas usuarias de los servicios de salud mental, se deberá concertar citas subsecuentes de acuerdo a las necesidades del caso y posibilidades del paciente y, cuando el caso lo amerite, se realizará visita y/o tratamiento domiciliario. Se pondrá especial atención a la recuperación de pacientes con baja adherencia terapéutica.
 
-CAPÍTULO II
-
-DE LA ATENCIÓN EN SALUD MENTAL POR GRUPO DE EDAD Y VULNERABILIDAD
+#### CAPÍTULO II · DE LA ATENCIÓN EN SALUD MENTAL POR GRUPO DE EDAD Y VULNERABILIDAD
 
 ###### ARTÍCULO 35.
 
@@ -331,7 +323,7 @@ En el Estado de Puebla se garantizará el derecho de acceso a los centros, biene
 
 ###### ARTÍCULO 36.
 
-Para la atención de aquellos trastornos mentales y del comportamiento que requieran una atención prioritaria por su frecuencia o la gravedad de sus consecuencias, se deberá́ considerar lo siguiente:
+Para la atención de aquellos trastornos mentales y del comportamiento que requieran una atención prioritaria por su frecuencia o la gravedad de sus consecuencias, se deberá considerar lo siguiente:
 
 I. Acciones para la sensibilización, promoción, prevención, diagnóstico oportuno, tratamiento y rehabilitación de las enfermedades mentales, particularizando cada una de ellas;
 
@@ -357,17 +349,15 @@ Las autoridades educativas, deberán realizar las acciones pertinentes para que 
 
 El CESAM deberá llevar a cabo acciones de coordinación para la promoción integral de la salud mental en poblaciones adolescentes y juveniles, especialmente para prevenir el suicidio, la ansiedad y la depresión.
 
-CAPÍTULO III
-
-DEL SISTEMA DE INFORMACIÓN, VIGILANCIA Y EVALUACIÓN EN SALUD MENTAL
+#### CAPÍTULO III · DEL SISTEMA DE INFORMACIÓN, VIGILANCIA Y EVALUACIÓN EN SALUD MENTAL
 
 ###### ARTÍCULO 41.
 
-El Sistema de Información, Vigilancia y Evaluación en Salud Mental, funcionará como un servicio de información técnico, permanente y estratégico de consulta, dependiente del CESAM, cuyo objetivo principal será́ el llevar a cabo estudios científicos en materia de salud mental, dirigido hacia la población del Estado de Puebla.
+El Sistema de Información, Vigilancia y Evaluación en Salud Mental, funcionará como un servicio de información técnico, permanente y estratégico de consulta, dependiente del CESAM, cuyo objetivo principal será el llevar a cabo estudios científicos en materia de salud mental, dirigido hacia la población del Estado de Puebla.
 
 ###### ARTÍCULO 42.
 
-El Sistema de Información, Vigilancia y Evaluación en Salud Mental tendrá́ las siguientes funciones:
+El Sistema de Información, Vigilancia y Evaluación en Salud Mental tendrá las siguientes funciones:
 
 I. Elaborar y desarrollar los métodos científicos de información e investigación sobre los trastornos mentales y del comportamiento en el Estado de Puebla, con la finalidad de fortalecer las acciones para la atención de la salud mental;
 
@@ -381,21 +371,19 @@ V. Elaborar y difundir encuestas, estudios, investigaciones, informes y demás t
 
 VI. Establecer mecanismos de evaluación y seguimiento con base en el principio constitucional de máxima publicidad, y
 
-VII. Las demás que le confiera la presente Ley y su Reglamento. CAPÍTULO IV
+VII. Las demás que le confiera la presente Ley y su Reglamento.
 
-DE LA RED ESTATAL DE SALUD MENTAL
+#### CAPÍTULO IV · DE LA RED ESTATAL DE SALUD MENTAL
 
 ###### ARTÍCULO 43.
 
-La Red Estatal de Salud Mental estará́ integrada por el primer y segundo nivel de atención. Las especificaciones de su conformación, funcionamiento y supervisión estarán mencionadas dentro del Programa Estatal de Salud Mental que realice el Centro Estatal de Salud Mental.
+La Red Estatal de Salud Mental estará integrada por el primer y segundo nivel de atención. Las especificaciones de su conformación, funcionamiento y supervisión estarán mencionadas dentro del Programa Estatal de Salud Mental que realice el Centro Estatal de Salud Mental.
 
 ###### ARTÍCULO 44.
 
 Para la correcta operación de la Red Estatal de Salud Mental, las autoridades sanitarias fomentaran la implementación de unidades de psiquiatría en Hospital General y en su caso un servicio de Hospital de Día.
 
-CAPÍTULO V
-
-DE LA PRESTACIÓN DEL SERVICIO DE SALUD MENTAL
+#### CAPÍTULO V · DE LA PRESTACIÓN DEL SERVICIO DE SALUD MENTAL
 
 ###### ARTÍCULO 45.
 
@@ -403,9 +391,9 @@ La prestación de los servicios de salud mental público, social y privado, así
 
 ###### ARTÍCULO 46.
 
-La atención médica y psicológica especializada a que se refiere el artículo anterior, debe ser proporcionada conforme a lo establecido en la presente Ley, las leyes y normas aplicables a la prevención, promoción, protección y rehabilitación de las personas con trastornos mentales y del comportamiento, buscando restaurar su salud física, psicológica y social, aplicando medidas médicas y psicológicas cuando sea necesario, de acuerdo a la prescripción del profesional tratante. CAPÍTULO VI
+La atención médica y psicológica especializada a que se refiere el artículo anterior, debe ser proporcionada conforme a lo establecido en la presente Ley, las leyes y normas aplicables a la prevención, promoción, protección y rehabilitación de las personas con trastornos mentales y del comportamiento, buscando restaurar su salud física, psicológica y social, aplicando medidas médicas y psicológicas cuando sea necesario, de acuerdo a la prescripción del profesional tratante.
 
-DEL INTERNAMIENTO
+#### CAPÍTULO VI · DEL INTERNAMIENTO
 
 ###### ARTÍCULO 47.
 
@@ -417,11 +405,11 @@ Sólo puede recurrirse al internamiento de una persona usuaria, cuando el tratam
 
 ###### ARTÍCULO 49.
 
-El ingreso de las personas usuarias a las unidades que prestan servicios de atención integral hospitalaria médico-psiquiátrica podrá́ ser voluntario, de emergencia o por orden de autoridad competente y se ajustará a los procedimientos siguientes:
+El ingreso de las personas usuarias a las unidades que prestan servicios de atención integral hospitalaria médico-psiquiátrica podrá ser voluntario, de emergencia o por orden de autoridad competente y se ajustará a los procedimientos siguientes:
 
 I. El ingreso voluntario requiere de la indicación del médico tratante y de la autorización de la persona usuaria, ambas por escrito, informando a sus familiares o a su representante legal;
 
-II. El ingreso de emergencia se presenta en el caso de personas con trastornos mentales y del comportamiento severos que requieran atención urgente o representen un riesgo inmediato para sí mismos o para los demás, requiere la indicación de un médico psiquiatra y la autorización de un familiar responsable, tutor o representante legal, ambas por escrito. En caso necesario, la persona usuaria puede ingresar por indicación escrita del médico a cargo del servicio de admisión de la Unidad Hospitalaria. En cuanto las condiciones de la persona usuaria lo permitan, deberá́ ser informado de su situación de internamiento, para que, en su caso, su condición cambie a la de ingreso voluntario, y
+II. El ingreso de emergencia se presenta en el caso de personas con trastornos mentales y del comportamiento severos que requieran atención urgente o representen un riesgo inmediato para sí mismos o para los demás, requiere la indicación de un médico psiquiatra y la autorización de un familiar responsable, tutor o representante legal, ambas por escrito. En caso necesario, la persona usuaria puede ingresar por indicación escrita del médico a cargo del servicio de admisión de la Unidad Hospitalaria. En cuanto las condiciones de la persona usuaria lo permitan, deberá ser informado de su situación de internamiento, para que, en su caso, su condición cambie a la de ingreso voluntario, y
 
 III. El ingreso por orden de autoridad se lleva a cabo cuando lo solicita una Autoridad Judicial siempre y cuando el usuario lo amerite de acuerdo con el examen médico psiquiátrico.
 
@@ -433,15 +421,15 @@ I. Abstenerse de todo tipo de discriminación sobre la base de la discapacidad, 
 
 II. Evitar el aislamiento de la persona usuaria, permitiendo en todo momento la visita de sus familiares o persona que ejerza la legítima representación, previa autorización del médico tratante;
 
-III. Contar con personal necesario, capacitado y especializado para proporcionar de manera eficiente atención integral médico- psiquiátrica de las personas con algún trastorno mental y del comportamiento de acuerdo con la enfermedad específica que padezcan y el grado de avance que contengan;
+III. Contar con personal necesario, capacitado y especializado para proporcionar de manera eficiente atención integral médico- psiquiátrica de las personas con algún trastorno mental y del comportamiento de acuerdo con la enfermedad específica que padezcan y el grado de avance que contengan;
 
-IV. Especificar el tipo de tratamiento que se le proporcionará a la persona usuaria y los métodos para aplicarlo, y
+IV. Especificar el tipo de tratamiento que se le proporcionará a la persona usuaria y los métodos para aplicarlo, y
 
 V. Deberán contar con los insumos, espacios, y equipo necesario para garantizar la rehabilitación de las personas usuarias de los servicios de salud mental.
 
 ###### ARTÍCULO 51.
 
-Para los internamientos voluntarios, de emergencia o por orden de autoridad, los establecimientos deberán, dentro de las 24 horas siguientes a la admisión de la persona usuaria, iniciar la evaluación correspondiente para establecer el diagnóstico presuntivo, de situación y el plan de tratamiento. Será emitido un informe firmado por la persona médica psiquiatra precisando si están dadas las condiciones para continuar con el internamiento.
+Para los internamientos voluntarios, de emergencia o por orden de autoridad, los establecimientos deberán, dentro de las 24 horas siguientes a la admisión de la persona usuaria, iniciar la evaluación correspondiente para establecer el diagnóstico presuntivo, de situación y el plan de tratamiento. Será emitido un informe firmado por la persona médica psiquiatra precisando si están dadas las condiciones para continuar con el internamiento.
 
 ###### ARTÍCULO 52.
 
@@ -453,11 +441,11 @@ El internamiento involuntario será revisado por la autoridad judicial a petici�
 
 ###### ARTÍCULO 53.
 
-Todo internamiento debe ser comunicado por la persona directiva, responsable o encargada del establecimiento sea público, social o privado a los familiares de la persona o representante legal si los tuviere, y al juez de la causa si correspondiere, así como a otra persona que el paciente indique. En caso de que sea un menor de edad o el internamiento sea por orden de autoridad, además se deberá́ informar de oficio a la Fiscalía General del Estado de Puebla.
+Todo internamiento debe ser comunicado por la persona directiva, responsable o encargada del establecimiento sea público, social o privado a los familiares de la persona o representante legal si los tuviere, y al juez de la causa si correspondiere, así como a otra persona que el paciente indique. En caso de que sea un menor de edad o el internamiento sea por orden de autoridad, además se deberá informar de oficio a la Fiscalía General del Estado de Puebla.
 
 ###### ARTÍCULO 54.
 
-En todo internamiento se deberá́ de contar con expediente clínico del usuario, el que, además de la información prevista en las disposiciones legales aplicables, deberá́ contar con la siguiente información:
+En todo internamiento se deberá de contar con expediente clínico del usuario, el que, además de la información prevista en las disposiciones legales aplicables, deberá contar con la siguiente información:
 
 I. Evaluación y diagnóstico de las condiciones de la persona internada;
 
@@ -473,16 +461,16 @@ Los establecimientos de salud mental deberán garantizar la información exhaust
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE SALUD MENTAL DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el martes 12 de octubre de 2021, Número 8, Sexta Sección, Tomo DLVIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE SALUD MENTAL DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el martes 12 de octubre de 2021, Número 8, Sexta Sección, Tomo DLVIII).**
 
-PRIMERO. La presente Ley entrará en vigor a los noventa días siguientes de su publicación en el Periódico Oficial del Estado.
+PRIMERO. La presente Ley entrará en vigor a los noventa días siguientes de su publicación en el Periódico Oficial del Estado.
 
 SEGUNDO. Se derogan todas las disposiciones de igual o menor jerarquía que se opongan a la presente Ley.
 
-TERCERO. Para la instalación del Sistema de Información, Vigilancia y Evaluación en Salud Mental, el CESAM contará con un plazo de ciento ochenta días contados a partir de la entrada en vigor de la presente Ley.
+TERCERO. Para la instalación del Sistema de Información, Vigilancia y Evaluación en Salud Mental, el CESAM contará con un plazo de ciento ochenta días contados a partir de la entrada en vigor de la presente Ley.
 
-CUARTO. La Secretaría de Salud del Gobierno del Estado de Puebla contará con ciento ochenta días contados a partir de la entrada en vigor de la presente Ley, para emitir el Programa Estatal de Salud Mental que corresponda.
+CUARTO. La Secretaría de Salud del Gobierno del Estado de Puebla contará con ciento ochenta días contados a partir de la entrada en vigor de la presente Ley, para emitir el Programa Estatal de Salud Mental que corresponda.
 
-QUINTO. El Poder Ejecutivo Estatal procurará en la respectiva Iniciativa de Presupuesto de Egresos recursos suficientes para la consecución de los fines de la presente Ley, de acuerdo a la disponibilidad presupuestal con que cuente la autoridad sanitaria. EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los quince días del mes de julio de dos mil veintiuno. Diputada Presidenta. ALEJANDRA GUADALUPE ESQUITÍN LASTIRI. Rúbrica. Diputado Vicepresidente. RAÚL ESPINOSA MARTÍNEZ. Rúbrica. Diputado Vicepresidente. JUAN PABLO KURI CARBALLO. Rúbrica. Diputada Secretaria. BÁRBARA DIMPNA MORÁN AÑORVE. Rúbrica. Diputada Secretaria. MARÍA DEL ROCIÓ GARCÍA OLMEDO. Rúbrica.
+QUINTO. El Poder Ejecutivo Estatal procurará en la respectiva Iniciativa de Presupuesto de Egresos recursos suficientes para la consecución de los fines de la presente Ley, de acuerdo a la disponibilidad presupuestal con que cuente la autoridad sanitaria. EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los quince días del mes de julio de dos mil veintiuno. Diputada Presidenta. ALEJANDRA GUADALUPE ESQUITÍN LASTIRI. Rúbrica. Diputado Vicepresidente. RAÚL ESPINOSA MARTÍNEZ. Rúbrica. Diputado Vicepresidente. JUAN PABLO KURI CARBALLO. Rúbrica. Diputada Secretaria. BÁRBARA DIMPNA MORÁN AÑORVE. Rúbrica. Diputada Secretaria. MARÍA DEL ROCIÓ GARCÍA OLMEDO. Rúbrica.
 
 Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza a los veinte días del mes de julio de dos mil veintiuno. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. La Secretaria de Gobernación. CIUDADANA ANA LUCÍA HILL MAYORAL. Rúbrica. El Secretario de Salud. CIUDADANO JOSÉ ANTONIO MARTÍNEZ GARCÍA. Rúbrica.

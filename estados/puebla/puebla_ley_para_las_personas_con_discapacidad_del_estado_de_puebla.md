@@ -330,6 +330,8 @@ I.- Intervenir en la definición, instrumentación y promoción de una política
 
 *Artículo reformado el 06/dic/2019 y derogado el 10/sep/2024.*
 
+*Artículo reformado el 06/dic/2019 y el 10/sep/2024.*
+
 *Artículo adicionado el 06/dic/2019.*
 
 *Párrafo reformado el 10/sep/2024.*
@@ -906,7 +908,9 @@ II.- Beneficios económicos y reconocimiento oficial a las personas con discapac
 
 Las instituciones privadas que proporcionen asistencia médica, psicológica, educativa, rehabilitatoria o de capacitación en forma gratuita a personas con discapacidad, podrán ser apoyadas por el Ejecutivo del Estado, para tramitar ante las autoridades competentes la autorización para la obtención de estímulos fiscales.
 
-(Del Decreto del H. Congreso del Estado, que expide la Ley para las Personas con Discapacidad del Estado de Puebla, publicado en el Periódico Oficial del Estado, el día lunes 12 de enero de 2009, Número 5, Tercera Sección, Tomo CDV).
+## TRANSITORIOS
+
+**(Del Decreto del H. Congreso del Estado, que expide la Ley para las Personas con Discapacidad del Estado de Puebla, publicado en el Periódico Oficial del Estado, el día lunes 12 de enero de 2009, Número 5, Tercera Sección, Tomo CDV).**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

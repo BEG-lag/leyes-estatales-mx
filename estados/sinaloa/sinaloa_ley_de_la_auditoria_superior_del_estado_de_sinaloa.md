@@ -2003,9 +2003,9 @@ El Secretario de Administración y Finanzas
 
 Lic. Óscar J. Lara Aréchiga.
 
-TRANSITORIOS DE LAS REFORMAS:
+**TRANSITORIOS DE LAS REFORMAS:**
 
-(Del Decreto No. 219 del 14 de junio de 2011 y publicado en el P.O. No. 81
+**(Del Decreto No. 219 del 14 de junio de 2011 y publicado en el P.O. No. 81**
 
 Del 8 de julio de 2011)
 
@@ -2023,9 +2023,7 @@ ARTÍCULO CUARTO.- Para el ejercicio de las atribuciones que tiene conferidas la
 
 ARTÍCULO QUINTO.- Para efectos de lo anterior, la Comisión de Fiscalización, expedirá dentro de los 90 días siguientes, contados a partir de la entrada en vigencia del presente Decreto, el Reglamento Interior de la Unidad Técnica de Evaluación de la Auditoría Superior del Estado; cuya estructura y organización se realizará conforme a los principios de transparencia, austeridad, racionalidad y disciplina del gasto público.
 
-\- - - - - -
-
-(Del Decreto No. 789 del 26 de febrero de 2013 y publicado en el P.O. No. 048 del 19 de abril de 2013)
+**(Del Decreto No. 789 del 26 de febrero de 2013 y publicado en el P.O. No. 048 del 19 de abril de 2013)**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
@@ -2073,7 +2071,7 @@ PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicaci
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-(Del Decreto No. 484 del 30 de julio de 2020 y publicado en el P.O. No. 108 del 07 de septiembre de septiembre de 2020).
+**(Del Decreto No. 484 del 30 de julio de 2020 y publicado en el P.O. No. 108 del 07 de septiembre de septiembre de 2020).**
 
 Primero. El Presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 

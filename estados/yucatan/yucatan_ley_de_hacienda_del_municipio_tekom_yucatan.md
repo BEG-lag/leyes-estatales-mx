@@ -2397,7 +2397,7 @@ Los gastos de ejecución mencionados en los artículos 118 y 119 serán recaudad
 
 Artículo único.- El cobro de los derechos, así como las tasas, cuotas y tarifas aplicables a los servicios de la dirección de catastro municipal de Tekom, que a la fecha de la publicación de la presente Ley, no hayan sido transferido formalmente al Ayuntamiento por el Gobierno del Estado, entrará en vigor hasta la celebración del convenio respectivo.
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 

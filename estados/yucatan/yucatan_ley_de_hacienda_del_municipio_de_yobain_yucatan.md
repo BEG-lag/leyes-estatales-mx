@@ -1642,7 +1642,7 @@ ARTÍCULO SÉPTIMO.- Se adiciona un párrafo segundo al Artículo 67; se reforma
 
 ARTÍCULO OCTAVO.- Se reforma los artículos 7 en su párrafo segundo, 40 en su fracción IX, y 46; y adiciona el artículo 37 Bis, todos de la Ley de Hacienda del Municipio de Yobaín Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo Primero.- - Este Decreto, entrará en vigor el primero de enero del año 2025, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 

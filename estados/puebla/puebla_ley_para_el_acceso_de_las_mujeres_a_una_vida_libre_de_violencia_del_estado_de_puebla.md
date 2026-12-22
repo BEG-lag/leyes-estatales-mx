@@ -976,6 +976,8 @@ XV.- El Poder Legislativo del Estado, a través de la Presidencia de la Comisió
 
 *Fracción reformada el 6/dic/2019 y el 5/ago/2024.*
 
+*Fracción reformada el 6/dic/2019.*
+
 *Fracción reformada el 13/abr/2018 y el 6/dic/2019.*
 
 *Fracción reformada el 13/abr/2018 y el 6/dic/2019.*
@@ -1114,6 +1116,10 @@ XIV.- Rendir un informe anual sobre los avances de los programas locales;
 
 XV.- Promover investigaciones sobre las causas y las consecuencias de la violencia contra las mujeres;
 
+*Fracción reformada el 31/ago/2018.*
+
+*Fracción reformada el 6/dic/2019.*
+
 *Fracción reformada el 24/jul/2019.*
 
 *Fracción reformada el 6/dic/2019 y el 9/nov/2020.*
@@ -1163,6 +1169,8 @@ VII.- Promover la formación y especialización continua y de calidad de todo su
 *Fracción reformada el 6/dic/2019.*
 
 *Fracción reformada el 31/ago/2018 y el 6/dic/2019.*
+
+*Fracción reformada el 6/dic/2019.*
 
 *Fracción adicionada el 5/ago/2024.*
 
@@ -1223,6 +1231,8 @@ c) Incorporación de la perspectiva de género en los servicios periciales;
 d) Eliminación de estereotipos sobre el rol social de las mujeres, entre otros;
 
 II.- Proporcionar a las víctimas orientación y asesoría para su eficaz atención y protección, de conformidad con los ordenamientos legales aplicables;
+
+*Fracción reformada el 6/dic/2019.*
 
 *Fracción reformada el 6/dic/2019.*
 
@@ -1396,6 +1406,10 @@ II.- Asesorar y dar opiniones dentro de los programas educativos de la Secretar�
 
 *Fracción reformada el 31/ago/2018 y el 24/abr/2026.*
 
+*Fracción reformada el 10/ago/2026.*
+
+*Fracción reformada el 10/ago/2026.*
+
 *Fracción adicionada el 10/ago/2026.*
 
 *Artículo reformado el 6/dic/2019.*
@@ -1554,6 +1568,8 @@ IV.- Colaborar con las Dependencias y Entidades de la Administración Pública y
 
 Acápite reformado el 6/dic/2019.
 
+*Fracción reformada el 6/dic/2019.*
+
 *Fracción adicionada el 6/dic/2019.*
 
 *Fracción reformada el 13/abr/2018, el 6/dic/2019 y el 5/ago/2024.*
@@ -1586,7 +1602,11 @@ XIII.- Operar y administrar albergues y refugios del Estado destinados para la a
 
 *Fracción reformada el 31/ago/2018.*
 
+*Fracción reformada el 31/ago/2018.*
+
 *Fracción reformada el 13/abr/2018 y el 31/ago/2018.*
+
+*Fracción reformada el 6/dic/2019.*
 
 *Fracción adicionada el 6/dic/2019 y reformada el 5/ago/2024.*
 
@@ -1652,6 +1672,12 @@ Corresponde al Instituto Electoral del Estado y al Tribunal Electoral del Estado
 
 I.- Promover el uso del lenguaje inclusivo en materia electoral, así como la cultura de la no violencia en el marco del ejercicio de los derechos político - electorales de las mujeres;
 
+*Fracción reformada el 31/ago/2018.*
+
+*Fracción reformada el 31/ago/2018.*
+
+*Fracción reformada el 31/ago/2018.*
+
 *Artículo reformado el 29/jul/2020 y el 5/ago/2024.*
 
 *Artículo adicionado el 29/jul/2020.*
@@ -1707,6 +1733,8 @@ X.- Suscribir convenios de coordinación, colaboración y concertación en la ma
 XI.- Instalar Centros de Reeducación para Agresores con el objetivo de transformar los patrones de conducta violenta, y de educación para prevenir
 
 *Fracción adicionada el 5/ago/2024.*
+
+*Fracción reformada el 31/ago/2018.*
 
 *Fracción reformada el 6/dic/2019 y el 9/nov/2020.*
 
@@ -1806,6 +1834,8 @@ Acápite reformado el 31/ago/2018.
 
 *Fracción reformada el 31/ago/2018 y el 6/dic/2019.*
 
+*Fracción reformada el 6/dic/2019.*
+
 *Fracción adicionada el 6/dic/2019.*
 
 *Fracción adicionada el 6/dic/2019.*
@@ -1875,6 +1905,10 @@ En las Instituciones Públicas y Privadas, los albergues, casas de medio camino 
 *Artículo reformado el 31/ago/2018, el 6/dic/2019 y el 31/dic/2020.*
 
 Acápite reformado el 31/ago/2018 y el 6/dic/2019.
+
+*Fracción reformada el 6/dic/2019.*
+
+*Fracción reformada el 6/dic/2019.*
 
 *Fracción adicionada el 6/dic/2019.*
 
@@ -2004,7 +2038,9 @@ La responsabilidad de las personas servidoras públicas; será sancionada por lo
 
 *Artículo adicionado el 28/oct/2021.*
 
-(Del DECRETO del H. Congreso del Estado, que expide la LEY PARA EL ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el lunes 26 de noviembre de 2007, Número 8, Segunda Sección, Tomo CCCXCI).
+## TRANSITORIOS
+
+**(Del DECRETO del H. Congreso del Estado, que expide la LEY PARA EL ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el lunes 26 de noviembre de 2007, Número 8, Segunda Sección, Tomo CCCXCI).**
 
 ARTÍCULO PRIMERO. - El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2118,7 +2154,7 @@ EL GOBERNADOR INTERINO hará publicar y cumplir la presente Disposición. Dada e
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los doce días del mes de marzo de dos mil diecinueve. El Gobernador Interino del Estado Libre y Soberano de Puebla. C. GUILLERMO PACHECO PULIDO. Rúbrica. El Secretario General de Gobierno. C. FERNANDO LUIS MANZANILLA PRIETO. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción IX del artículo 38 y adiciona la fracción X Bis al artículo 6 de la Ley para el Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 24 de julio de 2019, Número 18, Tercera Sección, Tomo DXXXI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción IX del artículo 38 y adiciona la fracción X Bis al artículo 6 de la Ley para el Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 24 de julio de 2019, Número 18, Tercera Sección, Tomo DXXXI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2128,7 +2164,7 @@ EL GOBERNADOR INTERINO hará publicar y cumplir la presente disposición. Dada e
 
 Por lo tanto, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veinticuatro días del mes de junio de dos mil diecinueve. El Gobernador Interino del Estado Libre y Soberano de Puebla. C. GUILLERMO PACHECO PULIDO. Rúbrica. El Secretario General de Gobierno. C. FERNANDO LUIS MANZANILLA PRIETO. Rúbrica. El Secretario de Finanzas y Administración. C. CHARBEL JORGE ESTEFAN CHIDIAC. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones I, II, III, IV y V, y adiciona la fracción VI al artículo 5 de la Ley para el Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Puebla; publicado en el Periódico Oficial del Estado, el Lunes 29 de julio de 2019, Número 21, Tercera Sección, Tomo DXXXI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones I, II, III, IV y V, y adiciona la fracción VI al artículo 5 de la Ley para el Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Puebla; publicado en el Periódico Oficial del Estado, el Lunes 29 de julio de 2019, Número 21, Tercera Sección, Tomo DXXXI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2216,7 +2252,7 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los seis días del mes de octubre de dos mil veinte. Diputada Presidenta. NORA YESSICA MERINO ESCAMILLA. Rúbrica. Diputado Vicepresidente. NIBARDO HERNÁNDEZ SÁNCHEZ. Rúbrica. Diputado Vicepresidente. RAYMUNDO ATANACIO LUNA. Rúbrica. Diputada Secretaria. NANCY JIMÉNEZ MORALES. Diputada Secretaria. LILIANA LUNA AGUIRRE. Rúbrica. Por lo tanto, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los doce días del mes de octubre de dos mil veinte. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. El Secretario de Gobernación. CIUDADANO DAVID MÉNDEZ MÁRQUEZ. Rúbrica. La Secretaria de Igualdad Sustantiva. CIUDADANA MÓNICA AUGUSTA DÍAZ DE RIVERA ÁLVAREZ. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones VI y VII del artículo 12, la fracción XII del 38, la fracción VI del 45 el primer párrafo y las fracciones V, XI y XII del 49, y adiciona la fracción VIII al artículo 12 y la fracción XIII al 49, todos de la Ley Para el Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 9 de noviembre de 2020, Número 5, Cuarta Sección, Tomo DXLVII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones VI y VII del artículo 12, la fracción XII del 38, la fracción VI del 45 el primer párrafo y las fracciones V, XI y XII del 49, y adiciona la fracción VIII al artículo 12 y la fracción XIII al 49, todos de la Ley Para el Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 9 de noviembre de 2020, Número 5, Cuarta Sección, Tomo DXLVII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2306,7 +2342,7 @@ SEGUNDO. Se derogan todas aquellas disposiciones que se opongan al presente Decr
 
 EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los quince días del mes de julio de dos mil veintidós. Diputada Presidenta. AURORA GUADALUPE SIERRA RODRÍGUEZ. Rúbrica. Diputado Vicepresidente. EDUARDO CASTILLO LÓPEZ. Rúbrica. Diputado Vicepresidente. JUAN ENRIQUE RIVERA REYES. Rúbrica. Diputada Secretaria. MÓNICA SILVA RUÍZ. Rúbrica. Diputada Secretaria. AZUCENA ROSAS TAPIA. Rúbrica. Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los quince días del mes de julio de dos mil veintidós. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. La Secretaria de Gobernación. CIUDADANA ANA LUCÍA HILL MAYORAL. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones II a VII del artículo 10 y adiciona la fracción VIII al artículo 10 de la Ley para el Acceso de la Mujeres a una Libre de Violencia del Estado de Puebla; y adiciona un párrafo al artículo 338 Quinquies del Código Penal del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 8 de marzo de 2023, Número 6, Tercera Sección, Tomo DLXXV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones II a VII del artículo 10 y adiciona la fracción VIII al artículo 10 de la Ley para el Acceso de la Mujeres a una Libre de Violencia del Estado de Puebla; y adiciona un párrafo al artículo 338 Quinquies del Código Penal del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 8 de marzo de 2023, Número 6, Tercera Sección, Tomo DLXXV).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2358,7 +2394,7 @@ EL GOBERNADOR SUBSTITUTO hará publicar y cumplir la presente disposición. Dada
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los trece días del mes de junio de dos mil veintitrés. El Gobernador Substituto del Estado Libre y Soberano de Puebla. LICENCIADO SERGIO SALOMÓN CÉSPEDES PEREGRINA. Rúbrica. El Secretario de Gobernación. CIUDADANO JAVIER AQUINO LIMÓN. Rúbrica. La Secretaria de Turismo. CIUDADANA MARTA TERESA ORNELAS GUERRERO. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el párrafo primero del artículo 18 Bis de la Ley para el Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 2 de abril de 2025, Número 2, Tercera Sección, Tomo DC).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el párrafo primero del artículo 18 Bis de la Ley para el Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 2 de abril de 2025, Número 2, Tercera Sección, Tomo DC).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2378,7 +2414,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los diecinueve días del mes de agosto de dos mil veinticinco. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. CIUDADANO ALEJANDRO ARMENTA MIER. Rúbrica. El Secretario de Gobernación. CIUDADANO JOSÉ SAMUEL AGUILAR PALA. Rúbrica. El Secretario de Desarrollo Económico y Trabajo. CIUDADANO VICTOR GERARDO GABRIEL CHEDRAUI. Rúbrica. La Secretaria de Las Mujeres. CIUDADANA YADIRA LIRA NAVARRO. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que Se reforma la fracción IX del artículo 43 y se adiciona un segundo párrafo al artículo 13 de la Ley para el Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 24 de abril de 2026, Número 16, Segunda Sección, Tomo DCXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que Se reforma la fracción IX del artículo 43 y se adiciona un segundo párrafo al artículo 13 de la Ley para el Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 24 de abril de 2026, Número 16, Segunda Sección, Tomo DCXII).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor el día siguiente de su publicación.
 
@@ -2394,7 +2430,7 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintiún días del mes de mayo de dos mil veintiséis. Diputado Presidente. MARCOS CASTRO MARTÍNEZ. Rúbrica. Diputada Vicepresidenta. ELISA LIMON BALDERRABANO. Rúbrica. Diputada Vicepresidenta. KATHYA SÁNCHEZ RODRÍGUEZ. Rúbrica. Diputada Secretaria. XEL ARIANNA HERNÁNDEZ GARCÍA. Rúbrica. Diputado Secretario. ROBERTO ZATARÁIN LEAL. Rúbrica. Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, se instruye se publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintiún días del mes de mayo de dos mil veintiséis. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. CIUDADANO ALEJANDRO ARMENTA MIER. Rúbrica. El Secretario de Gobernación. CIUDADANO JOSÉ SAMUEL AGUILAR PALA. Rúbrica. La Secretaria de las Mujeres. CIUDADANA YADIRA LIRA NAVARRO. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que se adiciona el artículo 25 Bis de la Ley para el Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 10 de agosto de 2026, Número 6, Segunda Edición Vespertina, Tomo DCXVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que se adiciona el artículo 25 Bis de la Ley para el Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 10 de agosto de 2026, Número 6, Segunda Edición Vespertina, Tomo DCXVI).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor el día siguiente de su publicación.
 
@@ -2402,7 +2438,7 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los once días del mes de junio de dos mil veintiséis. Diputado Presidente. MARCOS CASTRO MARTÍNEZ. Rúbrica. Diputada Vicepresidenta. ELISA LIMON BALDERRABANO. Rúbrica. Diputado Vicepresidente. ROBERTO ZATARÁIN LEAL. Rúbrica. Diputada Secretaria. XEL ARIANNA HERNÁNDEZ GARCÍA. Rúbrica. Diputado Secretario. ELPIDIO DÍAZ ESCOBAR. Rúbrica. Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, se instruye se publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los once días del mes de junio de dos mil veintiséis. El Gobernador Constitucional del Estado Libre y Soberano de Puebla CIUDADANO ALEJANDRO ARMENTA MIER. Rúbrica. El Secretario de Gobernación. CIUDADANO JOSÉ SAMUEL AGUILAR PALA. Rúbrica. La Secretaria de las Mujeres. CIUDADANA YADIRA LIRA NAVARRO. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que Se reforman los artículos 22 y 22 Bis de la Ley para el Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 10 de agosto de 2026, Número 6, Tercera Edición Vespertina, Tomo DCXVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que Se reforman los artículos 22 y 22 Bis de la Ley para el Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 10 de agosto de 2026, Número 6, Tercera Edición Vespertina, Tomo DCXVI).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor el día siguiente de su publicación.
 
@@ -2410,7 +2446,7 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintiún días del mes de mayo de dos mil veintiséis. Diputado Presidente. MARCOS CASTRO MARTÍNEZ. Rúbrica. Diputada Vicepresidenta. ELISA LIMON BALDERRABANO. Rúbrica. Diputada Vicepresidenta. KATHYA SÁNCHEZ RODRÍGUEZ. Rúbrica. Diputada Secretaria. XEL ARIANNA HERNÁNDEZ GARCÍA. Rúbrica. Diputado Secretario. ROBERTO ZATARÁIN LEAL. Rúbrica. Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, se instruye se publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintiún días del mes de mayo de dos mil veintiséis. El Gobernador Constitucional del Estado Libre y Soberano de Puebla CIUDADANO ALEJANDRO ARMENTA MIER. Rúbrica. El Secretario de Gobernación. CIUDADANO JOSÉ SAMUEL AGUILAR PALA. Rúbrica. La Secretaria de las Mujeres. CIUDADANA YADIRA LIRA NAVARRO. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que se reforma la fracción XVII del artículo 6, las fracciones XIV y XV del 41, las fracciones X y XI del 42, las fracciones XVII y XVIII del 46; y se adicionan un tercer párrafo al artículo 2, la fracción XXVII Bis al 6, la fracción XVI al 41, las fracciones XII, XIII y XIV al 42 y la fracción XIX al 46; todos de la Ley para el Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 1 de octubre de 2026, Número 1, Quinta Edición Vespertina, Tomo DCXVI ).
+**(Del DECRETO del Honorable Congreso del Estado, por el que se reforma la fracción XVII del artículo 6, las fracciones XIV y XV del 41, las fracciones X y XI del 42, las fracciones XVII y XVIII del 46; y se adicionan un tercer párrafo al artículo 2, la fracción XXVII Bis al 6, la fracción XVI al 41, las fracciones XII, XIII y XIV al 42 y la fracción XIX al 46; todos de la Ley para el Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 1 de octubre de 2026, Número 1, Quinta Edición Vespertina, Tomo DCXVI ).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor el día siguiente de su publicación.
 

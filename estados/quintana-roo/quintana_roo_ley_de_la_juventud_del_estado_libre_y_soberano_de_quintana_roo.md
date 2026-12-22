@@ -224,6 +224,8 @@ IV. Disfrutar y ejercer plenamente su sexualidad, para mantener una conducta sex
 
 V. Acceder a actividades cívicas, deportivas y culturales que coadyuven en su lucha contra el alcoholismo, especialmente en zonas rurales y en los grupos de población considerados de alto riesgo.
 
+*Artículo adicionado POE 30-10-2015*
+
 ##### SECCIÓN V · Del Derecho a un Medio Ambiente Sano y Sustentable
 
 ###### Artículo 13.
@@ -428,6 +430,8 @@ Asimismo, tienen derecho a la decisión consciente e informada respecto al momen
 
 Los programas incluirán lineamientos y acciones que permitan generar y divulgar información referente a la salud reproductiva, ejercicio responsable y educación en la sexualidad, enfermedades de transmisión sexual, embarazo en adolescentes, maternidad y paternidad responsable, entre otros.
 
+*Artículo adicionado POE 30-10-2015*
+
 ##### SECCION XV · Del Derecho a Fortalecer las Identidades Juveniles
 
 *Sección adicionada POE 30-10-2015*
@@ -622,6 +626,8 @@ El Instituto tendrá su sede en la ciudad de Chetumal, Quintana Roo, y podrá co
 
 Para el cumplimiento de su objeto y el ejercicio de las atribuciones, el Instituto Quintanarroense de la Juventud, en todo momento estará sujeto a las normas, lineamientos, directrices y mecanismos de coordinación, control y evaluación que determine la Secretaría de Desarrollo Social, en su calidad de coordinadora de sector del mismo.
 
+*Artículo adicionado POE 28-06-2017*
+
 ##### SECCIÓN SEGUNDA · De los Órganos de Gobierno
 
 *Sección adicionada POE 28-06-2017*
@@ -664,6 +670,8 @@ Por cada uno de los miembros propietarios se nombrará un suplente, quien tendr�
 
 Podrán integrarse a la Junta Directiva, con carácter de invitados y solo con derecho a voz, los servidores públicos de la Administración Pública Federal, Estatal y Municipal que tengan a su cargo acciones relacionadas con el objeto del Instituto.
 
+*Artículo adicionado POE 28-06-2017*
+
 ###### Artículo 42-E.
 
 La Junta Directiva tendrá las siguientes facultades y obligaciones:
@@ -691,6 +699,8 @@ X. Aprobar y el modificar el proyecto de los derechos por los servicios que pres
 XI. Aprobar la propuesta del Director General para la creación de unidades administrativas en los municipios, zonas o regiones de la entidad, para apoyar la programación estratégica y la supervisión de la marcha normal del Instituto, atender los problemas de administración y organización, así como para el cumplimiento de sus fines y que permitan elevar la productividad y eficiencia; y
 
 XII. Las demás que le confieran su órgano de gobierno u otras disposiciones legales.
+
+*Artículo adicionado POE 28-06-2017*
 
 ###### Artículo 42-F.
 
@@ -912,6 +922,8 @@ El Instituto proporcionará al Consejo, las instalaciones, materiales, herramien
 
 La COJUDEQ deberá presentar trimestralmente al Consejo y a la Legislatura del Estado un informe detallado por escrito sobre el avance de metas y de los programas a la fecha en que presente el informe.
 
+*Artículo adicionado POE 30-10-2015*
+
 #### CAPÍTULO II · De los Consejos Municipales de la Juventud
 
 ###### Artículo 49.
@@ -1126,7 +1138,7 @@ Diputado Presidente: Diputada Secretaria:
 
 Profr. Juan Carlos Huchin Serralta Lic. Suemy Graciela Fuentes Manrique DECRETO 061 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUINTANA ROO EL 28 DE JUNIO DE 2017.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -1212,7 +1224,7 @@ Diputado Presidente: Diputada Secretaria:
 
 Profr. Hernán Villatoro Barrios Lic. Kira Iris San
 
-DECRETO 153 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 08 DE DICIEMBRE DE
+DECRETO 153 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 08 DE DICIEMBRE DE 2021.
 
 **TRANSITORIOS**
 
@@ -1244,9 +1256,9 @@ Diputada Presidenta: Diputada Secretaria:
 
 L.A.E. Euterpe Alicia Gutiérrez Valasis Lic. Kira Iris San
 
-DECRETO 169 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 08 DE DICIEMBRE DE
+DECRETO 169 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 08 DE DICIEMBRE DE 2021.
 
-ARTÍCULO TRANSITORIO:
+**ARTÍCULO TRANSITORIO:**
 
 ÚNICO. El presente Decreto se turnará para su publicación en el Periódico Oficial del Estado de Quintana Roo, y entrará en vigor al mismo tiempo o una vez que esté vigente el Decreto Número 153 de la XVI Legislatura del Estado.
 

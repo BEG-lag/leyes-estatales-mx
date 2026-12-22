@@ -167,11 +167,11 @@ Corresponde a la Secretaría del Trabajo:
 
 I.- Promover y desarrollar programas de capacitación a emprendimientos juveniles para el manejo de las relaciones obrero-patronales y cultura laboral, fiscal y jurídico administrativa;
 
-II.- Promover la creación de emprendimientos juveniles en mercados laborales suburbanos y rurales;
+II.- Promover la creación de emprendimientos juveniles en mercados laborales suburbanos y rurales;
 
-III.- Impulsar la aplicación de modelos de calidad y asesorar a los emprendedores juveniles para aumentar la competitividad, la productividad y los empleos;
+III.- Impulsar la aplicación de modelos de calidad y asesorar a los emprendedores juveniles para aumentar la competitividad, la productividad y los empleos;
 
-IV.- Promover y llevar a cabo la certificación de competencias laborales para emprendimiento juveniles, sin perjuicio de las atribuciones que en dicha materia corresponden a la Secretaría de Educación y Cultura;
+IV.- Promover y llevar a cabo la certificación de competencias laborales para emprendimiento juveniles, sin perjuicio de las atribuciones que en dicha materia corresponden a la Secretaría de Educación y Cultura;
 
 V.- Las demás que establezca la presente Ley y demás disposiciones jurídicas aplicables.
 
@@ -293,7 +293,7 @@ A P E N D I C E
 
 LEY 161. - B. O. No. 19, Sección II; de fecha 05 de Marzo de 2020.
 
-Í N D I C E
+ÍNDICE
 
 LEY 5
 

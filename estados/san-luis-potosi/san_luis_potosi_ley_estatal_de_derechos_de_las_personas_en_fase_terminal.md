@@ -4,7 +4,7 @@ slug: san_luis_potosi_ley_estatal_de_derechos_de_las_personas_en_fase_terminal
 kind: ley
 jurisdiction: San Luis Potosí
 last_reform: '2023-05-29'
-articles: 40
+articles: 42
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2023/06/Ley_Estatal_de_Derechos_de_las_Personas_en_Fase_Terminal_29_May_2023.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
@@ -141,7 +141,9 @@ La suspensión voluntaria del tratamiento curativo supone la cancelación de tod
 
 En este caso, el médico tratante interrumpe, suspende o no inicia el tratamiento, la administración de medicamentos, el uso de instrumentos o cualquier procedimiento que contribuya a la prolongación de la vida de la persona en fase termínal, dejando que su padecimiento evolucione naturalmente.
 
-ARTICULO 9·. El paciente en fase terminal que esté recibiendo los cuidados paliativos, podrá solicitar recibir nuevamente el tratamiento curativo, ratificando su decisión por escrito ante el personal médico correspondiente.
+###### ARTÍCULO 9.
+
+·. El paciente en fase terminal que esté recibiendo los cuidados paliativos, podrá solicitar recibir nuevamente el tratamiento curativo, ratificando su decisión por escrito ante el personal médico correspondiente.
 
 *REFORMADO P.O. 27 DE FEBRERO DE 2023*
 
@@ -421,7 +423,9 @@ En caso de que existan dos o más documentos de disposiciones premortem, será v
 
 *ADICIONADO P.O. 29 DE MAYO DE 2023*
 
-ARTÍCULO 26 QUINQUE. La persona autora o su representante legal deberán entregar el documento de disposiciones premortem al personal de salud encargado de implementar el tratamiento respectivo para su integración al expediente clínico y para el cumplimiento de las disposiciones establecidas en él.
+###### ARTÍCULO 26 QUINQUE.
+
+La persona autora o su representante legal deberán entregar el documento de disposiciones premortem al personal de salud encargado de implementar el tratamiento respectivo para su integración al expediente clínico y para el cumplimiento de las disposiciones establecidas en él.
 
 Al momento en que el personal de salud dé inicio al cumplimiento de los términos contenidos en el documento de disposiciones premortem, deberá asentar en el historial clínico del paciente en fase terminal toda la información que haga constar dicha circunstancia hasta su conclusión, incluyendo lo relativo a la práctica de cuidados paliativos, en los términos de la normatividad correspondiente.
 

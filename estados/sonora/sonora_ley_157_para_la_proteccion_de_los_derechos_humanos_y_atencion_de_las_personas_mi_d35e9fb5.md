@@ -392,7 +392,7 @@ A P E N D I C E
 
 LEY No. 157.- B.O. No. 43, Sección I, de fecha 28 de mayo de 2026.
 
-I N D I C E
+INDICE
 
 LEY 10
 

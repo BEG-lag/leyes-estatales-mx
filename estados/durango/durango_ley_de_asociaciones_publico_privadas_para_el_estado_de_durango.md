@@ -1037,9 +1037,9 @@ III.- La personalidad de los representantes legales de las partes;
 
 IV.- El objeto del contrato;
 
-V.- La vigencia del contrato; el plazo para el inicio y la conclusión de los activos que deban ser desarrollados para prestar el servicio contratado, y el plazo para dar inicio a la prestación del servicio contratado, así́ como el régimen para prorrogarlos;
+V.- La vigencia del contrato; el plazo para el inicio y la conclusión de los activos que deban ser desarrollados para prestar el servicio contratado, y el plazo para dar inicio a la prestación del servicio contratado, así como el régimen para prorrogarlos;
 
-VI.- La descripción del servicio contratado y de las actividades que deberá́ realizar el Desarrollador para poder prestarlo, identificando las características, especificaciones y estándares técnicos que deberán observarse;
+VI.- La descripción del servicio contratado y de las actividades que deberá realizar el Desarrollador para poder prestarlo, identificando las características, especificaciones y estándares técnicos que deberán observarse;
 
 VII.- La contraprestación que tendrá derecho a recibir el Desarrollador por la prestación del servicio contratado, para lo cual será necesario establecer:
 
@@ -1047,7 +1047,7 @@ VII.- La contraprestación que tendrá derecho a recibir el Desarrollador por la
 
 2\. Los niveles de desempeño que se utilizarán para evaluar los resultados y la calidad del servicio efectivamente prestado.
 
-3\. El régimen de deducciones y penalizaciones que se utilizará para determinar el monto de las contraprestaciones periódicas.
+3\. El régimen de deducciones y penalizaciones que se utilizará para determinar el monto de las contraprestaciones periódicas.
 
 4\. La fuente de pago de las contraprestaciones periódicas y las garantías o fuentes alternas que en su caso hayan sido otorgadas o constituidas para ello.
 
@@ -1059,7 +1059,7 @@ VIII.- La relación de los bienes y derechos necesarios para la realización del
 
 IX.- El régimen de distribución de los riesgos inherentes al proyecto. El Ente Público Contratante no podrá garantizar al Desarrollador ningún pago por concepto de riesgos distintos de los establecidos en el contrato o bien establecidos por mecanismos diferentes de los señalados por la presente ley y su reglamento;
 
-X.- Los términos y condiciones a los cuales, en caso de incumplimiento del Desarrollador, el Ente Público Contratante autorizará la transferencia temporal del control del Desarrollador a los acreedores de éste;
+X.- Los términos y condiciones a los cuales, en caso de incumplimiento del Desarrollador, el Ente Público Contratante autorizará la transferencia temporal del control del Desarrollador a los acreedores de éste;
 
 XI.- Los demás derechos y obligaciones de las partes;
 
@@ -1133,7 +1133,7 @@ No estarán sujetos a la Ley de Adquisiciones, Arrendamientos y Servicios y a la
 
 Subcontratación.
 
-La subcontratación de actividades para desarrollar los activos necesarios para prestar el servicio contratado y, en su caso, para proveer los servicios auxiliares que se requieran para el mismo, sólo podrá́ realizarse en los términos y condiciones establecidos en el propio contrato. En todo caso, el Desarrollador será el único responsable ante el Ente Público Contratante respecto a esos activos y servicios auxiliares.
+La subcontratación de actividades para desarrollar los activos necesarios para prestar el servicio contratado y, en su caso, para proveer los servicios auxiliares que se requieran para el mismo, sólo podrá realizarse en los términos y condiciones establecidos en el propio contrato. En todo caso, el Desarrollador será el único responsable ante el Ente Público Contratante respecto a esos activos y servicios auxiliares.
 
 #### CAPÍTULO III · DE LOS ACTIVOS NECESARIOS PARA PRESTAR EL SERVICIO
 
@@ -1153,7 +1153,7 @@ En el supuesto de que los activos desarrollados para prestar el servicio contrat
 
 El contrato deberá prever si esos activos serán adquiridos o no por el Ente Público Contratante o por algún otro ente del sector público; si esa adquisición será forzosa u opcional para el Ente Público Contratante; deberá cubrirse un precio por ella o sin contraprestación alguna, y cuáles serán los términos y condiciones aplicables, incluyendo el precio o la fórmula para determinarlo.
 
-La adquisición correspondiente quedará sujeta a las disposiciones legales y presupuestales aplicables.
+La adquisición correspondiente quedará sujeta a las disposiciones legales y presupuestales aplicables.
 
 ###### Artículo 83.
 
@@ -1271,9 +1271,9 @@ Cuando las modificaciones no requieran contraprestación adicional, ni impliquen
 
 En los demás casos se cumplirá con lo siguiente:
 
-I.- Se acreditará la actualización del o de los supuestos señalados en el artículo inmediato anterior, la necesidad y los beneficios de las modificaciones, y el importe de la compensación adicional o de la disminución de obligaciones;
+I.- Se acreditará la actualización del o de los supuestos señalados en el artículo inmediato anterior, la necesidad y los beneficios de las modificaciones, y el importe de la compensación adicional o de la disminución de obligaciones;
 
-II.- Se contará con la previa autorización de Finanzas o del ayuntamiento, según corresponda,
+II.- Se contará con la previa autorización de Finanzas o del ayuntamiento, según corresponda,
 
 III.- Durante los dos primeros años de vigencia del contrato, el importe de las modificaciones no podrá ser superior del equivalente al veinte por ciento del costo de inversión pactado, y
 
@@ -1297,7 +1297,7 @@ II.- No haya sido posible preverlo al preparar el proyecto y adjudicar el contra
 
 III.- Represente un cambio a las disposiciones aplicables al desarrollo del proyecto.
 
-El Ente Público Contratante llevará a cabo los ajustes a los términos y condiciones del contrato que se justifiquen por las nuevas condiciones derivadas del acto de autoridad de que se trate. También procederá la revisión del contrato cuando sobrevenga un desequilibrio económico del mismo, que implique un rendimiento para el Desarrollador mayor al previsto en su proposición, cotización o en el propio contrato.
+El Ente Público Contratante llevará a cabo los ajustes a los términos y condiciones del contrato que se justifiquen por las nuevas condiciones derivadas del acto de autoridad de que se trate. También procederá la revisión del contrato cuando sobrevenga un desequilibrio económico del mismo, que implique un rendimiento para el Desarrollador mayor al previsto en su proposición, cotización o en el propio contrato.
 
 Para la aplicación de lo previsto en el presente artículo, se requiere aprobación de Finanzas o del ayuntamiento correspondiente, en el caso de los Municipios, que solicitará al Ente Público.
 
@@ -1329,7 +1329,7 @@ En dicho plazo también podrán solicitarse las ampliaciones de plazo o prórrog
 
 Intervención en los contratos.
 
-En los contratos podrá pactarse la posibilidad de que el Ente Público Contratante, o los acreedores que hayan financiado total o parcialmente el proyecto, puedan ejercer derechos de intervención en la ejecución del contrato en cualquiera de sus etapas cuando el Desarrollador incumpla con sus obligaciones, por causas imputables al mismo, o cuando ponga en peligro grave el desarrollo del proyecto.
+En los contratos podrá pactarse la posibilidad de que el Ente Público Contratante, o los acreedores que hayan financiado total o parcialmente el proyecto, puedan ejercer derechos de intervención en la ejecución del contrato en cualquiera de sus etapas cuando el Desarrollador incumpla con sus obligaciones, por causas imputables al mismo, o cuando ponga en peligro grave el desarrollo del proyecto.
 
 La intervención sólo podrá decretarse una vez que se haya seguido el procedimiento previsto en el contrato y habiendo acreditado el incumplimiento reiterado y continuo de parte del Desarrollador respecto de sus obligaciones contractuales.
 
@@ -1373,7 +1373,7 @@ Corresponde exclusivamente al Ente Público Contratante y a los demás entes com
 
 La Contraloría o el órgano interno de control municipal, no serán responsables de supervisar los aspectos exclusivamente de naturaleza técnica de los proyectos. Estos aspectos serán analizados por Finanzas o por el ayuntamiento según corresponda.
 
-La supervisión de los permisos, licencias y concesiones otorgadas al Desarrollador, corresponderá́ a las autoridades que los otorgaron.
+La supervisión de los permisos, licencias y concesiones otorgadas al Desarrollador, corresponderá a las autoridades que los otorgaron.
 
 ###### Artículo 100.
 
@@ -1395,7 +1395,7 @@ Los Licitantes o Desarrolladores que infrinjan las disposiciones de la presente 
 
 Inhabilitación de participación en procedimientos de adjudicación.
 
-Además de la sanción a que se refiere el artículo anterior, la Contraloría o los órganos internos de control municipales, podrán inhabilitar temporalmente para participar de manera directa o por interpósita persona en procedimientos de adjudicación regulados por la presente ley, a quienes se encuentren en cualquiera de los siguientes supuestos:
+Además de la sanción a que se refiere el artículo anterior, la Contraloría o los órganos internos de control municipales, podrán inhabilitar temporalmente para participar de manera directa o por interpósita persona en procedimientos de adjudicación regulados por la presente ley, a quienes se encuentren en cualquiera de los siguientes supuestos:
 
 I.- Los Licitantes que por causas imputables a ellos mismos no celebren el contrato;
 
@@ -1403,15 +1403,15 @@ II.- Las personas a las que se les haya rescindido un contrato en dos o más ent
 
 III.- Los Desarrolladores que incumplan con sus obligaciones por causas imputables a ellos mismos y que dichos incumplimientos generen daños o perjuicios graves al Ente Público Contratante de que se trate;
 
-IV.- Las personas que contraten servicios de asesoría o consultoría de cualquier tipo de persona, si se comprueba que todo o parte de las contraprestaciones pagadas al prestador de servicios, a su vez, son recibidas por servidores públicos por sí o por interpósita persona;
+IV.- Las personas que contraten servicios de asesoría o consultoría de cualquier tipo de persona, si se comprueba que todo o parte de las contraprestaciones pagadas al prestador de servicios, a su vez, son recibidas por servidores públicos por sí o por interpósita persona;
 
 V.- Las personas que proporcionen información falsa o aquellos que actúen con dolo o mala fe durante algún procedimiento de adjudicación regulado por la presente ley; y
 
 VI.- Las personas que hayan interpuesto la inconformidad con el propósito de retrasar o entorpecer la contratación.
 
-La inhabilitación no será menor a seis meses, ni mayor a cinco años. Dicho plazo comenzará a correr a partir del día siguiente a aquel en que se lleve a cabo la publicación respectiva en el Periódico Oficial del Gobierno del Estado de Durango. Si la persona sancionada no ha pagado la multa al vencimiento de su inhabilitación, ésta continuará hasta en tanto no realice dicho pago.
+La inhabilitación no será menor a seis meses, ni mayor a cinco años. Dicho plazo comenzará a correr a partir del día siguiente a aquel en que se lleve a cabo la publicación respectiva en el Periódico Oficial del Gobierno del Estado de Durango. Si la persona sancionada no ha pagado la multa al vencimiento de su inhabilitación, ésta continuará hasta en tanto no realice dicho pago.
 
-No se impondrán sanciones cuando se haya incurrido en la infracción por causa de fuerza mayor o de caso fortuito, o cuando se observe en forma espontánea el precepto que se hubiere dejado de cumplir, no se considerará que el cumplimiento es espontáneo cuando la omisión sea descubierta por las autoridades competentes.
+No se impondrán sanciones cuando se haya incurrido en la infracción por causa de fuerza mayor o de caso fortuito, o cuando se observe en forma espontánea el precepto que se hubiere dejado de cumplir, no se considerará que el cumplimiento es espontáneo cuando la omisión sea descubierta por las autoridades competentes.
 
 ###### Artículo 103.
 
@@ -1419,11 +1419,11 @@ Reglas para la aplicación de sanciones.
 
 En el procedimiento para la aplicación de las sanciones a que se refiere este Capítulo, se observarán las siguientes reglas:
 
-I.- Se comunicará al presunto infractor los hechos constitutivos de la infracción, para que dentro del término que para tal efecto se señale que no podrá́ ser menor de diez días hábiles exponga lo que a su derecho convenga y aporte las pruebas que estime pertinentes;
+I.- Se comunicará al presunto infractor los hechos constitutivos de la infracción, para que dentro del término que para tal efecto se señale que no podrá ser menor de diez días hábiles exponga lo que a su derecho convenga y aporte las pruebas que estime pertinentes;
 
 II.- Transcurrido ese término, se procederá al desahogo de la pruebas aportadas, hecho lo anterior y dentro de los quince días hábiles siguientes se resolverá considerando los argumentos y pruebas que se hubieren hecho valer; y
 
-III.- La resolución será debidamente fundada y motivada, así mismo se comunicará por escrito para los efectos a que haya lugar en un plazo que no exceda de diez días hábiles.
+III.- La resolución será debidamente fundada y motivada, así mismo se comunicará por escrito para los efectos a que haya lugar en un plazo que no exceda de diez días hábiles.
 
 ###### Artículo 104.
 
@@ -1463,7 +1463,7 @@ Manifestaciones que deberán contener la inconformidad.
 
 En la inconformidad que se presente en los términos a que se refiere a este capítulo, el promovente deberá manifestar, bajo protesta de decir verdad, los hechos que le consten relativos al acto o actos que aduce son irregulares, y acompañar la documentación que sustente su petición.
 
-La manifestación de hechos falsos se sancionará conforme a las disposiciones de la presente ley y de las demás que resulten aplicables.
+La manifestación de hechos falsos se sancionará conforme a las disposiciones de la presente ley y de las demás que resulten aplicables.
 
 Cuando una inconformidad se resuelva como no favorable al promovente por resultar notoriamente improcedente y se advierta que se hizo con el único propósito de retrasar y entorpecer la continuación del procedimiento de contratación, se le impondrá sanción conforme lo establece la fracción VI del artículo 102 de la presente ley.
 
@@ -1485,7 +1485,7 @@ Con la presentación de la inconformidad se podrá solicitar la suspensión del 
 
 I.- Que la solicite expresamente el agraviado; y
 
-II.- Que no se afecte el interés social, ni se contravengan disposiciones de orden público. Se entenderá́ que se dan dichas afectaciones o contravenciones cuando:
+II.- Que no se afecte el interés social, ni se contravengan disposiciones de orden público. Se entenderá que se dan dichas afectaciones o contravenciones cuando:
 
 1\. El proyecto involucre la prestación de un servicio público de necesidad inminente; o
 
@@ -1501,11 +1501,11 @@ I.- Conceder o negar provisionalmente la suspensión. En caso de que se conceda,
 
 II.- Dentro de los tres días hábiles siguientes a aquel en que haya recibido el informe previo de la Convocante, resolverá lo relativo a la suspensión definitiva.
 
-El acuerdo en el que se otorgue la suspensión definitiva deberá señalar la situación en que deberán quedar las cosas para conservar la materia del asunto. El solicitante deberá garantizar los posibles daños y perjuicios de conformidad con lo dispuesto por el reglamento, dentro de los tres días hábiles siguientes a aquel en que surta efectos la notificación de que se concedió la suspensión. Si no lo hace, la suspensión dejará de tener efectos legales.
+El acuerdo en el que se otorgue la suspensión definitiva deberá señalar la situación en que deberán quedar las cosas para conservar la materia del asunto. El solicitante deberá garantizar los posibles daños y perjuicios de conformidad con lo dispuesto por el reglamento, dentro de los tres días hábiles siguientes a aquel en que surta efectos la notificación de que se concedió la suspensión. Si no lo hace, la suspensión dejará de tener efectos legales.
 
 La garantía que deberá otorgar el solicitante no deberá ser menor al diez, ni mayor al treinta por ciento, del monto de la proposición económica.
 
-En cualquier caso, el tercer interesado podrá otorgar una contragarantía equivalente a la presentada por el inconforme, lo cual dejará sin efectos la suspensión.
+En cualquier caso, el tercer interesado podrá otorgar una contragarantía equivalente a la presentada por el inconforme, lo cual dejará sin efectos la suspensión.
 
 ###### Artículo 111.
 
@@ -1533,11 +1533,11 @@ I.- Las controversias de naturaleza técnica y económica podrán ser sometidas 
 
 II.- Los Desarrolladores tendrán derecho a acudir ante la Contraloría o el órgano interno de control municipal, según corresponda, a presentar quejas con motivo del incumplimiento de las obligaciones asumidas en los contratos por parte del Ente Público Contratante, a fin de iniciar el procedimiento de conciliación.
 
-Una vez que la Contraloría o el órgano interno de control municipal, reciban la queja, señalará día y hora para llevar a cabo la audiencia de conciliación y citará a las partes.
+Una vez que la Contraloría o el órgano interno de control municipal, reciban la queja, señalará día y hora para llevar a cabo la audiencia de conciliación y citará a las partes.
 
-Dicha audiencia se celebrará dentro de los quince días hábiles siguientes a la fecha de presentación de la queja, la asistencia será obligatoria para ambas partes, por lo que si el Desarrollador no asiste, se considerará que se desiste de la queja.
+Dicha audiencia se celebrará dentro de los quince días hábiles siguientes a la fecha de presentación de la queja, la asistencia será obligatoria para ambas partes, por lo que si el Desarrollador no asiste, se considerará que se desiste de la queja.
 
-En la audiencia de conciliación la Contraloría o el órgano interno de control municipal, según corresponda, determinará los elementos comunes y los puntos de controversia, y exhortará a las partes para conciliar sus intereses sin prejuzgar sobre el conflicto planteado. Cuando sea necesario, la audiencia se podrá realizar en varias sesiones. Sin embargo, el procedimiento deberá concluir en un plazo no mayor de treinta días hábiles contados a partir de la fecha en que se haya celebrado la primera sesión. De toda diligencia se levantará un acta circunstanciada en la que consten los resultados de las actuaciones.
+En la audiencia de conciliación la Contraloría o el órgano interno de control municipal, según corresponda, determinará los elementos comunes y los puntos de controversia, y exhortará a las partes para conciliar sus intereses sin prejuzgar sobre el conflicto planteado. Cuando sea necesario, la audiencia se podrá realizar en varias sesiones. Sin embargo, el procedimiento deberá concluir en un plazo no mayor de treinta días hábiles contados a partir de la fecha en que se haya celebrado la primera sesión. De toda diligencia se levantará un acta circunstanciada en la que consten los resultados de las actuaciones.
 
 En caso de que las partes resuelvan las diferencias objeto de la conciliación, el convenio respectivo tendrá la misma fuerza y alcance legal que el contrato y será aplicable exclusivamente respecto de los puntos de controversia resueltos, su cumplimiento podrá ser demandado por la vía judicial correspondiente.
 
@@ -1545,9 +1545,9 @@ III.- Las partes podrán convenir un procedimiento arbitral según lo dispuesto 
 
 1\. La rescisión y la terminación anticipada de los contratos no podrán ser objeto de arbitraje en ningún caso;
 
-2\. El lugar del arbitraje será dentro del territorio de los Estados Unidos Mexicanos y el idioma que se utilizará para efectos del procedimiento será el español; y
+2\. El lugar del arbitraje será dentro del territorio de los Estados Unidos Mexicanos y el idioma que se utilizará para efectos del procedimiento será el español; y
 
-3\. El laudo arbitral se ejecutará por las autoridades competentes conforme a la legislación aplicable.
+3\. El laudo arbitral se ejecutará por las autoridades competentes conforme a la legislación aplicable.
 
 IV.- Las controversias que puedan ser objeto de arbitraje, podrán someterse a cualquier otro procedimiento de mediación o conciliación no previsto en la presente ley, siempre y cuando el mismo no sea vinculante, con independencia de que las partes acuerden que sea necesario sustanciarlo antes de acudir al arbitraje o a las instancias jurisdiccionales.
 
@@ -1568,8 +1568,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 DIP. SERGIO URIBE RODRIGUEZ, PRESIDENTE; DIP. ROSA MARIA TRIANA MARTINEZ, SECRETARIO; DIP. ELIA ESTRADA MACIAS SECRETARIO.- RUBRICAS.
 
 DECRETO 292, LXVII LEGISLATURA, PERIODICO OFICIAL No. 94 DE FECHA 23 DE NOVIEMBRE DE 2017.
-
-\----------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 160, LXIX LEGISLATURA, PERIODICO OFICIAL No. 66 DE FECHA 18 DE AGOSTO DE 2022.
 

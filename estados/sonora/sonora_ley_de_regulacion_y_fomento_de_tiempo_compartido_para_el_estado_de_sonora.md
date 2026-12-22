@@ -781,7 +781,7 @@ ARTICULO CUARTO.- Se derogan todas aquellas disposiciones que se opongan a la ap
 
 ARTICULO QUINTO.- Se abroga la Ley de Fomento Turístico, publicada el 20 de mayo de 1970, en el Boletín Oficial del Gobierno del Estado y su reforma publicada el 17 de abril de 1974.
 
-TRANSITORIO DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -791,7 +791,7 @@ LEY 308.- B.O. No. 3, Sección I, de 8 de Julio de 1991.
 
 DECRETO No. 148; B. O. No. 10, sección III, de fecha 03 de agosto de 2017, que reforma el artículo 38, párrafo 4, inciso b), numeral 2.
 
-I N D I C E
+INDICE
 
 LEY DE REGULACION Y FOMENTO DE TIEMPO COMPARTIDO PARA EL ESTADO DE SONORA. 1
 

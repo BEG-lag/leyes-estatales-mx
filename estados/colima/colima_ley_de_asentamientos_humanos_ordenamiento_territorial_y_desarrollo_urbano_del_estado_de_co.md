@@ -778,7 +778,7 @@ I. Fomentar, impulsar, estimular, ordenar y regular el desarrollo de la movilida
 
 II. Opinar sobre los criterios y lineamientos que permitan dar unidad y congruencia a los programas y acciones en materia de movilidad e infraestructura vial relacionada con el Sistema de Movilidad, incluyendo el servicio público y especial de transporte;
 
-III. Participar y brindar asesoría técnica a las dependencias y entidades estatales y municipales, relacionadas con la planeación del desarrollo urbano y la obra pública para el mejoramiento de la movilidad, así́ como del servicio público y especial de transporte;
+III. Participar y brindar asesoría técnica a las dependencias y entidades estatales y municipales, relacionadas con la planeación del desarrollo urbano y la obra pública para el mejoramiento de la movilidad, así como del servicio público y especial de transporte;
 
 IV. Fungir como consultor técnico de la Administración Pública Estatal sobre los asuntos vinculados a la movilidad y al servicio público y especial de transporte, realizando los diagnósticos, análisis, estudios técnicos y propuestas correspondientes;
 

@@ -252,13 +252,9 @@ El Gobernador Constitucional del Estado, Lic. Maximiliano Silerio Esparza.- El S
 
 DECRETO 229, 59 LEGISLATURA, PERIÓDICO OFICIAL 43, FECHA 1993/11/25.
 
-\--------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 339, 60 LEGISLATURA, PERIÓDICO OFICIAL 29, FECHA 1997/10/09.
 
 REFORMA LOS ARTÍCULOS 4, 6, 7, 10, 12, 13, 14, 15, 19 Y 21.
-
-\-------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 362, LXIII LEGISLATURA, PERIÓDICO OFICIAL No. 36, DE FECHA 6 DE MAYO DE 2007.
 

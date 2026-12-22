@@ -1060,7 +1060,7 @@ III. Evaluar el impacto de la participación en las políticas públicas y accio
 
 *Nota: Se reformó mediante decreto 139 de la LXV Legislatura, publicado en el P.O. del Estado No. 2510 Tercera Sección de fecha 9 de octubre de 2025.*
 
-*Nota: Se reformó mediante decreto 237 de la LXV Legislatura, publicado en el P.O. del Estado No. 2666 Sexta Sección de fecha 4 de junio de*
+*Nota: Se reformó mediante decreto 237 de la LXV Legislatura, publicado en el P.O. del Estado No. 2666 Sexta Sección de fecha 4 de junio de 2026.*
 
 #### CAPÍTULO DÉCIMO SEXTO · DEL DERECHO DE ASOCIACIÓN Y REUNIÓN
 
@@ -2294,7 +2294,7 @@ C. Leonor Elena Piña Sabido, Diputada Presidenta.- C. Óscar Eduardo Uc Dzul, D
 
 DECRETO 50, QUE REFORMÓ EL ARTÍCULO 126 Y ADICIONÓ LOS ARTÍCULOS 126 BIS Y 126 TER; TODOS DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 1669, SEGUNDA SECCIÓN, DE FECHA 28 DE ABRIL DE 2022.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2354,7 +2354,7 @@ C. José Héctor Hernán Malavé Gamboa, Diputado Presidente.- C. Landy María V
 
 DECRETO 149, QUE ADICIONÓ UNA FRACCIÓN XXII AL ARTÍCULO 56, DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 1818 SEGUNDA SECCIÓN DE FECHA 5 DE DICIEMBRE DE 2022.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

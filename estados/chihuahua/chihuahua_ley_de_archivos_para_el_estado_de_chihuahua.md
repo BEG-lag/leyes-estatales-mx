@@ -940,7 +940,7 @@ El Consejo Estatal, con base en las determinaciones que emita el Consejo Naciona
 
 El Consejo Estatal sesionará de manera ordinaria y extraordinaria, en los siguientes términos:
 
-I. Las sesiones ordinarias se verificarán dos veces al año y serán convocadas por quien lo presida, a través del Secretario Técnico, que será́ nombrado y removido por quien presida el Consejo.
+I. Las sesiones ordinarias se verificarán dos veces al año y serán convocadas por quien lo presida, a través del Secretario Técnico, que será nombrado y removido por quien presida el Consejo.
 
 II. Las convocatorias a las sesiones ordinarias se efectuarán con quince días hábiles de anticipación, a través de los medios que resulten idóneos, incluyendo los medios electrónicos, y contendrán, cuando menos, el lugar, fecha y hora de la celebración de la sesión, el orden del día y, en su caso, los documentos que serán analizados.
 
@@ -1464,7 +1464,7 @@ Se considera grave el incumplimiento a las fracciones I, II, III, V y VI, del ar
 
 ###### Artículo 124.
 
-Será sancionado con pena de tres a diez años de prisión y de tres mil a cinco mil días multa a la persona que:
+Será sancionado con pena de tres a diez años de prisión y de tres mil a cinco mil días multa a la persona que:
 
 I. Sustraiga, oculte, altere, mutile, destruya o inutilice, total o parcialmente, información y documentos de los archivos que se encuentren bajo su resguardo, salvo en los casos que no exista responsabilidad determinada en esta Ley.
 
@@ -1550,7 +1550,7 @@ ARTÍCULO DÉCIMO.- Se autoriza al Poder Ejecutivo del Estado de Chihuahua a sus
 
 ARTÍCULO UNDÉCIMO.- Realícense las gestiones, trámites y suscripción de documentos a que hubiera lugar y registros que fueran necesarios, en el ámbito competencial de las instancias respectivas, siguiendo las formalidades necesarias y tendientes al cumplimiento del objeto del presente Decreto.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- Las disposiciones previstas en el presente Decreto entrarán en vigor a partir de su publicación en el Periódico Oficial del Estado.
 
@@ -1624,4 +1624,4 @@ CAPÍTULO II DE LOS DELITOS CONTRA LOS ARCHIVOS | DEL 124 AL 126
 
 TRANSITORIOS | DEL PRIMERO AL ÚNDECIMO
 
-TRANSITORIOS DEL DECRETO No. EXLEY/0281/2022 III P.E. | DEL PRIMERO DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO No. EXLEY/0281/2022 III P.E. | DEL PRIMERO DEL PRIMERO AL CUARTO**

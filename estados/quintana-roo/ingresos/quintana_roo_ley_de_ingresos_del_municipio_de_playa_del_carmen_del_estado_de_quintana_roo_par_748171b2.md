@@ -76,7 +76,7 @@ Transacciones
 
 Impuestos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de
 
-Liquidación o Pago
+19 Liquidación o Pago 0
 
 2 CUOTAS Y APORTACIONES DE SEGURIDAD SOCIAL 0
 
@@ -186,6 +186,8 @@ disposición final de residuos sólidos y urbanos 172,206,666
 
 Servicios en materia de ecología y protección al ambiente,
 
+22
+
 protección y Bienestar Ambiental 40,922,984
 
 23 De los servicios en materia de protección civil 99,197,996
@@ -271,6 +273,8 @@ Liquidación o Pago 0
 62 Aprovechamientos Patrimoniales 0
 
 Venta o Explotación de Bienes Muebles e Inmuebles propiedad
+
+1
 
 del Municipio 0
 
@@ -359,6 +363,8 @@ FONDOS DISTINTOS DE APORTACIONES
 6 Fondo del Impuesto Sobre la Renta 74,677,706
 
 Del Impuesto a la Venta Final de Bebidas con Contenido
+
+7
 
 Alcohólico en Envase Cerrado 5,499,264
 

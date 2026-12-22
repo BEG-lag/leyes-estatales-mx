@@ -1414,13 +1414,13 @@ ARTÍCULO SEXTO.- Los contratos de adquisiciones, arrendamientos y prestación d
 
 ARTÍCULO SÉPTIMO.- Se derogan todas las disposiciones legales o administrativas que se opongan a la presente iniciativa.
 
-TRANSITORIOS DEL DECRETO 162
+**TRANSITORIOS DEL DECRETO 162**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
 ARTÍCULO SEGUNDO.- Los Procedimientos iniciados por las autoridades con anterioridad a la entrada en vigor de este decreto, serán concluidos conforme a las disposiciones aplicables a su inicio.
 
-TRANSITORIOS DEL DECRETO 18
+**TRANSITORIOS DEL DECRETO 18**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -1442,7 +1442,7 @@ Decreto 162; B.O Edición Especial, de fecha 31 de enero de 2024, que reforma el
 
 Decreto 18; B.O 53, sección IV; de fecha 30 de diciembre de 2024, que Se reforman los párrafos tercero, séptimo y octavo del artículo 1; párrafo segundo de la fracción II del artículo 2; fracción IX del artículo 3; artículo 6; párrafo primero del artículo 14; primer párrafo del artículo 17; párrafo segundo del artículo 20; fracción IV del artículo 21; párrafos segundo, tercero y cuarto del artículo 23; primer párrafo, fracciones I, II, primer párrafo e inciso g) de la fracción III, incisos a) y c) de la fracción IV del artículo 30; párrafos primero, segundo y tercero del artículo 31; la fracción I y el párrafo quinto del artículo 32; fracción XIV del artículo 33; párrafos primero y tercero del artículo 38; párrafo cuarto del artículo 44; párrafo segundo del artículo 50; último párrafo del artículo 51; párrafo segundo del artículo 54; fracciones II y IV del artículo 56; artículo 62; párrafo primero y segundo del artículo 65; artículo 67; primer párrafo del artículo 68; primer párrafo del artículo 69; párrafos primero, segundo, cuarto y quinto del artículo 70; párrafo primero y segundo del artículo 71; artículo 72; párrafo primero del artículo 75; párrafos primero, segundo y séptimo del artículo 76; último párrafo del artículo 79; penúltimo párrafo del artículo 85; párrafos primero y segundo del artículo 86; párrafos primero y segundo del artículo 87; 88 y párrafo primero del artículo 89.
 
-Í N D I C E
+ÍNDICE
 
 LEY 7
 
@@ -1524,4 +1524,4 @@ DEL ARBITRAJE, OTROS MECANISMOS DE SOLUCIÓN 50
 
 DE CONTROVERSIAS Y COMPETENCIA JUDICIAL 50
 
-T R A N S I T O R I O S 51
+TRANSITORIOS 51

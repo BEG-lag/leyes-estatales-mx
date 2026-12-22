@@ -1926,7 +1926,7 @@ Artículo Primero.- Se adiciona el artículo 17 Bis; se reforman la fracción VI
 
 Artículo Segundo.- Se reforma el artículo 39, se adiciona el artículo 69 Bis, se reforma el segundo párrafo y se adiciona un segundo párrafo, recorriéndose el actual segundo para quedar como tercero del artículo 74; y se adiciona un segundo párrafo a la fracción VI del artículo 82, todos del Reglamento de la Ley de Gobierno del Poder Legislativo del Estado de Yucatán, para quedar como sigue:
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 ARTÍCULO PRIMERO. La presente reforma, entrará en vigor al día siguiente de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -2236,7 +2236,7 @@ Publicado en el Diario Oficial del Gobierno del Estado
 
 el 22 de abril de 2022.
 
-D E C R E T O
+DECRETO
 
 Por el que se modifica la Ley de Gobierno del Poder Legislativo del Estado de Yucatán, en materia de comisiones permanentes.
 
@@ -2422,7 +2422,7 @@ Artículo cuarto. Se reforma la fracción X y se adiciona la fracción XI, recor
 
 Artículo quinto. Se reforman el párrafo primero del inciso a), el párrafo primero del inciso b), el párrafo primero del inciso c) y el párrafo primero del inciso d) y se adiciona un último párrafo, al artículo único del Decreto 169/2026, que determina el número de regidurías que integrarán los 106 ayuntamientos de los municipios del estado de Yucatán, para el ejercicio constitucional 2027-2030, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 

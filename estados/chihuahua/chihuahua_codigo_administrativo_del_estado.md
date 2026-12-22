@@ -4,7 +4,7 @@ slug: chihuahua_codigo_administrativo_del_estado
 kind: codigo
 jurisdiction: Chihuahua
 last_reform: '2024-12-04'
-articles: 452
+articles: 453
 source: https://www.congresochihuahua2.gob.mx/biblioteca/codigos/archivosCodigos/66.docx
 publisher: H. Congreso del Estado de Chihuahua
 captured: '2026-12-19'
@@ -2168,7 +2168,7 @@ NECESITAN TITULO PARA SU EJERCICIO
 
 El Ejecutivo del Estado cuidará de la exacta aplicación de la Ley Federal del Trabajo reglamentaria del artículo 123 de la Constitución General de la República.
 
-###### Artículos 935 al 940.
+###### Artículos 935. al 940.
 
 Derogados
 
@@ -2738,7 +2738,7 @@ DECIMA PRIMERA PARTE
 
 #### CAPITULO I · DISPOSICIONES GENERALES
 
-###### Artículos 1548 al 1604.
+###### Artículos 1548. al 1604.
 
 Derogados.
 
@@ -2994,7 +2994,9 @@ lll. Por cancelación.
 
 Bajo ninguna circunstancia se permitirá el depósito de vehículos que transporten materiales, residuos, remanentes y desechos peligrosos. Quedan exceptuados de esta disposición los vehículos que los transporten en envases y embalajes, así como en tanques portátiles que puedan ser transvasados y/o transbordados a otros vehículos.
 
-ARTÍCULO 1637-ñ. Al momento de recibir un vehículo en depósito, el permisionario recibirá del servidor público responsable de la puesta a disposición, o del operador de la grúa responsable del traslado, un acuse del bien depositado, que indique:
+###### ARTÍCULO 1637-ñ.
+
+Al momento de recibir un vehículo en depósito, el permisionario recibirá del servidor público responsable de la puesta a disposición, o del operador de la grúa responsable del traslado, un acuse del bien depositado, que indique:
 
 l. El nombre de quien entrega el vehículo;
 
@@ -3690,7 +3692,7 @@ Decreto publicado en el Periódico Oficial del Estado No. 86 del 28 de octubre d
 
 ARTÌCULO CUARTO.- Se derogan los artículos 1119 al 1203 y del 1212 al 1267, todos del Código Administrativo del Estado.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el primer día del mes de enero del año dos mil diez, con las modalidades que se señalan en los artículos subsecuentes.
 
@@ -3752,7 +3754,7 @@ Decreto publicado en el Periódico Oficial del Estado No. 51 del 26 de junio de 
 
 ARTÍCULO TERCERO.- Se deroga el Libro Segundo, inclusive su Título Único, intitulado “Del Registro Único de la Propiedad”, sus Capítulos l al Xlll y los artículos 271 al 338, todos del Código Administrativo del Estado.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3776,7 +3778,7 @@ Decreto publicado el 25 de septiembre de 2010 en el P.O.E. No. 77
 
 ARTÍCULO DUODÉCIMO.- Se reforma el inciso b) de la fracción lll del artículo 75; los artículos 688, 699, 703, 706, 708; párrafo primero del 709, 715; fracción lV del 722; fracción lll del 724 y el 733, todos ellos del Código Administrativo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- La reforma prevista en el presente Decreto, entrará en vigor el día cinco de octubre de dos mil diez, previa su publicación en el Periódico Oficial del Estado.
 
@@ -3812,7 +3814,7 @@ Decreto publicado en el Periódico Oficial del Estado No. 77 del 25 de septiembr
 
 ARTÍCULO TERCERO.- Se derogan los artículos 935 al 940 del Código Administrativo del Estado.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- Una vez que el presente Decreto se publique en el Periódico Oficial del Estado, el mismo entrará en vigor el día 4 de octubre de 2010.
 
@@ -3938,7 +3940,7 @@ Publicado en el Periódico Oficial del Estado No. 13 del 12 de febrero de 2020
 
 ARTÍCULO SEGUNDO.- Se DEROGAN de la Décima Cuarta Parte, Libro Único, el Título Primero, junto con sus Capítulos I al V; así como los artículos 1648 al 1700, todos del Código Administrativo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -4078,7 +4080,7 @@ ARTÍCULO SEGUNDO.- Se REFORMA el artículo 131, párrafo primero y fracción IV
 
 ARTÍCULO TERCERO.- Se ADICIONA al artículo 105, la fracción XIV, del Código Administrativo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -4314,34 +4316,34 @@ TITULO SEGUNDO CAPITULO UNICO DE LAS EXPROPIACIONES | DEL 1701 AL 1730
 
 TRANSITORIOS | DEL PRIMERO AL SEPTIMO
 
-TRANSITORIOS DEL DECRETO No. 671-00 I P.O. | DEL PRIMERO AL SEXTO
+**TRANSITORIOS DEL DECRETO No. 671-00 I P.O. | DEL PRIMERO AL SEXTO**
 
-TRANSITORIOS DEL DECRETO No. 841-01 II P.O. | DEL PRIMERO AL SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 841-01 II P.O. | DEL PRIMERO AL SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. 239-02 II P.O. | DEL PRIMERO AL SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 239-02 II P.O. | DEL PRIMERO AL SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. 573-02 | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. 573-02 | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO No. 965-07 II P.O. | DEL PRIMERO AL SEXTO
+**TRANSITORIOS DEL DECRETO No. 965-07 II P.O. | DEL PRIMERO AL SEXTO**
 
-TRANSITORIOS DEL DECRETO No. 209-08 ll P.O. | DEL PRIMERO AL SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 209-08 ll P.O. | DEL PRIMERO AL SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. 644-09 II P.O. | DEL PRIMERO AL DÉCIMO CUARTO.
+**TRANSITORIOS DEL DECRETO No. 644-09 II P.O. | DEL PRIMERO AL DÉCIMO CUARTO.**
 
-TRANSITORIOS DEL DECRETO No. 1077-10 ll P.O. | DEL PRIMERO AL TECERO.
+**TRANSITORIOS DEL DECRETO No. 1077-10 ll P.O. | DEL PRIMERO AL TECERO.**
 
-TRANSITORIOS DEL DECRETO No. 1142-2010 Xll P.E. | DEL PRIMERO AL NOVENO.
+**TRANSITORIOS DEL DECRETO No. 1142-2010 Xll P.E. | DEL PRIMERO AL NOVENO.**
 
-TRANSITORIOS DEL DECRETO No. 1143-2010 Xll P.E. | DEL PRIMERO AL VIGÉSIMO QUINTO
+**TRANSITORIOS DEL DECRETO No. 1143-2010 Xll P.E. | DEL PRIMERO AL VIGÉSIMO QUINTO**
 
-TRANSITORIOS DEL DECRETO No. 492-2011 I P.O. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO No. 492-2011 I P.O. | DEL PRIMERO AL CUARTO**
 
-TRANSITORIOS DEL DECRETO No.1198-2013 X P.E. | DEL PRIMERO AL SEXTO
+**TRANSITORIOS DEL DECRETO No.1198-2013 X P.E. | DEL PRIMERO AL SEXTO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/EXLEY/0583/2019 I P.O. | DEL PRIMERO AL SÉPTIMO
+**TRANSITORIOS DEL DECRETO No. LXVI/EXLEY/0583/2019 I P.O. | DEL PRIMERO AL SÉPTIMO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/EXLEY/0708/2020 II P.O. | DEL PRIMERO AL DECIMOQUINTO
+**TRANSITORIOS DEL DECRETO No. LXVI/EXLEY/0708/2020 II P.O. | DEL PRIMERO AL DECIMOQUINTO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLYC/0104/2021 I P.O. | DEL PRIMERO AL UNDÉCIMO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLYC/0104/2021 I P.O. | DEL PRIMERO AL UNDÉCIMO**
 
-TRANSITORIOS DEL DECRETO No. LXVII/EXLEY/0811/2023 I P.O | DEL PRIMERO AL QUINTO
+**TRANSITORIOS DEL DECRETO No. LXVII/EXLEY/0811/2023 I P.O | DEL PRIMERO AL QUINTO**

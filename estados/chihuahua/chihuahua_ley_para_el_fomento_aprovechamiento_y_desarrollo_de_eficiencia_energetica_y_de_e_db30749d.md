@@ -356,7 +356,7 @@ Publicado en el Periódico Oficial del Estado No. 6 del 20 de enero de 2018
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 3, fracciones V, VI, VII y VIII; y 7, fracción X; y se adicionan al artículo 3, una fracción IX, y un Capítulo VI denominado “DEL FONDO ESTATAL PARA LA TRANSICIÓN ENERGÉTICA DEL CAMPO” que contiene los artículos 23, 24, 25 y 26, todos de la Ley para el Fomento, Aprovechamiento y Desarrollo de Eficiencia Energética y de Energías Renovables del Estado de Chihuahua.
 
-A R T Í C U L O S T R A N S I T O R I O S
+**ARTÍCULOS TRANSITORIOS**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -394,4 +394,4 @@ CAPÍTULO VI DEL FONDO ESTATAL PARA LA TRANSICIÓN ENERGÉTICA DEL CAMPO | DEL 2
 
 TRANSITORIOS | DEL PRIMERO AL TERCERO
 
-TRANSITORIOS DEL DECRETO LXV/RFLEY/0421/2017 I P.O. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO LXV/RFLEY/0421/2017 I P.O. | DEL PRIMERO AL CUARTO**

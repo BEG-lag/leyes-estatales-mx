@@ -490,7 +490,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO CUADRAGÉSIMO OCTAVO.- Se reforman los artículos 13, párrafo segundo; 20, tercer párrafo y 29, fracciones V y VI de la Ley de los Derechos de los Pueblos Indígenas.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -572,7 +572,7 @@ Publicado en el Periódico Oficial del Estado No. 98 del 7 de diciembre de 2019
 
 ARTÍCULO ÚNICO.- Se ADICIONA un artículo 30 Bis a la Ley de Derechos de los Pueblos Indígenas del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -594,7 +594,7 @@ Publicado en el Periódico Oficial del Estado No. 19 del 4 de marzo de 2020
 
 ARTÍCULO TERCERO.- Se ADICIONA al artículo 11, un párrafo tercero, de la Ley de Derechos de los Pueblos Indígenas del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -624,7 +624,7 @@ ARTÍCULO CUARTO.- Se ADICIONAN a los artículos 11, un tercer párrafo; y 18, u
 
 ARTÍCULO QUINTO.- Se ADICIONA al artículo 272 i, numeral 2), un segundo párrafo de la Ley Electoral del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- Conforme a lo dispuesto por el artículo 202 de la Constitución Política del Estado, envíese copia de la iniciativa, del dictamen y del Diario de los Debates del Congreso, a los Ayuntamientos de los sesenta y siete Municipios que integran la Entidad y, en su oportunidad, hágase por el Congreso del Estado o por la Diputación Permanente, en su caso, el cómputo de los votos de los Ayuntamientos y la declaración de haber sido aprobada la presente reforma constitucional.
 
@@ -664,12 +664,12 @@ CAPÍTULO VI INFRACCIONES, SANCIONES Y MEDIOS PARA RESOLVER CONFLICTOS | DEL 33 
 
 TRANSITORIOS | PRIMERO AL TERCERO
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0355/2017 V P.E. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0355/2017 V P.E. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DEC. LXVI/RFLEY/0383/2019 I P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DEC. LXVI/RFLEY/0383/2019 I P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DEC. LXVI/RFLEY/0513/2019 I P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DEC. LXVI/RFLEY/0513/2019 I P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DEC. LXVII/RFCNT/0509/2023 VI P.E. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DEC. LXVII/RFCNT/0509/2023 VI P.E. | DEL PRIMERO AL CUARTO**

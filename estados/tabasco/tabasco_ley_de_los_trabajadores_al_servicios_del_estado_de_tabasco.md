@@ -598,6 +598,8 @@ La seguridad social será proporcionada por el Instituto de Seguridad Social del
 
 Tratándose de enfermedades no profesionales, el trabajador tendrá derecho a que, por conducto del servicio médico del Instituto de Seguridad Social del Estado, se expida la incapacidad correspondiente, a fin de que sea cubierto su salario.
 
+*REFORMADA P.O. 8746 “F” 01-JUL-2026*
+
 ###### Artículo 55.
 
 Los riesgos de trabajo que sufran los trabajadores, se regirán por las disposiciones de la Ley de Seguridad Social del Estado de Tabasco. Las incapacidades que con este motivo se autoricen, serán con goce de salario de acuerdo con dicha Ley.
@@ -1126,6 +1128,8 @@ XIV. Aplicar las medidas de apremio que establezca el reglamento respectivo;
 
 XV. Denunciar ante las instancias competentes el incumplimiento de los deberes de los servidores públicos encargados de impartir justicia laboral en los juicios en que intervengan;
 
+*REFORMADA P.O. 8746 “F” 01-JUL-2026*
+
 XVI. Remitir al Órgano Interno de Control de la Consejería Jurídica del Poder Ejecutivo del Estado, para su sustanciación y resolución la documentación correspondiente a las denuncias de carácter administrativo, presentadas en contra de los servidores públicos de la Procuraduría;
 
 *REFORMADA P.O. 8746 “F” 01-JUL-2026*
@@ -1243,6 +1247,8 @@ Cuando el demandado no conteste la demanda dentro del término concedido o si re
 ###### Artículo 117.
 
 El Tribunal apreciará en conciencia las pruebas aceptadas, sin sujetarse a reglas fijas para su estimación; y resolverá los asuntos a verdad sabida y buena fe guardada, debiendo expresar en su laudo las consideraciones en que se funde su decisión.
+
+*REFORMADA P.O. 8746 “F” 01-JUL-2026*
 
 ###### Artículo 118.
 

@@ -4,7 +4,7 @@ slug: nuevo_leon_ley_de_fomento_a_la_inversion_y_al_empleo_para_el_estado_de_nue
 kind: ley
 jurisdiction: Nuevo León
 last_reform: '2025-09-29'
-articles: 57
+articles: 61
 source: https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY%20DE%20FOMENTO%20A%20LA%20INVERSION%20Y%20AL%20EMPLEO%20PARA%20EL%20ESTADO%20DE%20NUEVO%20LEON.docx
 publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
@@ -619,9 +619,9 @@ Transcurrido el plazo señalado, las empresas dejarán de gozar el beneficio fis
 
 *ADICIONADO, P.O. 29 DE JUNIO DE 2020*
 
-###### Artículo 33 Bis.
+###### Artículo 33 Bis II.
 
-II. El Instituto Estatal de la Juventud es el órgano competente para la creación y administración del Padrón Único de Registro de los beneficiarios de los incentivos del Primer Empleo y la Primera Empresa, así como de la inscripción de los solicitantes al padrón conforme a los procedimientos que para tal efecto disponga.
+El Instituto Estatal de la Juventud es el órgano competente para la creación y administración del Padrón Único de Registro de los beneficiarios de los incentivos del Primer Empleo y la Primera Empresa, así como de la inscripción de los solicitantes al padrón conforme a los procedimientos que para tal efecto disponga.
 
 El Padrón de Beneficiarios de los incentivos del Primer Empleo y a la Primera Empresa es el instrumento público mediante el cual el Estado garantizará el acceso a los estímulos fiscales otorgados por la contratación de Trabajadores de Primer Empleo y por la creación de nuevas entidades económicas bajo las condiciones establecidas en la presente Ley y su Reglamento.
 
@@ -629,7 +629,9 @@ El Instituto Estatal de la Juventud informará mensualmente la Secretaría de Fi
 
 *ADICIONADO, P.O. 29 DE JUNIO DE 2020*
 
-Artículo 33 Bis III. Para que la empresa que incorpore jóvenes trabajadores del primer empleo pueda obtener los beneficios establecidos en esta ley deberá cumplir con los siguientes requisitos:
+###### Artículo 33 Bis III.
+
+Para que la empresa que incorpore jóvenes trabajadores del primer empleo pueda obtener los beneficios establecidos en esta ley deberá cumplir con los siguientes requisitos:
 
 I. Estar legalmente constituida conforme a lo establecido en el artículo 6 de la Ley de Sociedades Mercantiles;
 
@@ -655,7 +657,9 @@ XI. Los demás que determine ésta Ley, el reglamento y otros ordenamientos apli
 
 *ADICIONADO, P.O. 29 DE JUNIO DE 2020*
 
-Artículo 33 Bis IV. Para acceder al estímulo al que hace referencia el artículo 33 Bis II, las empresas deberán garantizar que los aspirantes a un puesto de nueva creación, cumplan con los siguientes requisitos:
+###### Artículo 33 Bis IV.
+
+Para acceder al estímulo al que hace referencia el artículo 33 Bis II, las empresas deberán garantizar que los aspirantes a un puesto de nueva creación, cumplan con los siguientes requisitos:
 
 I. Ser mayor de 18 años y menor de 29 años de edad;
 
@@ -683,15 +687,17 @@ Las empresas que reciban el estímulo fiscal establecido en el artículo 33 Bis 
 
 *ADICIONADO, P.O. 29 DE JUNIO DE 2020*
 
-###### Artículo 33 Bis.
+###### Artículo 33 Bis VI.
 
-VI.- El estímulo de Fomento a la Primera Empresa tiene por objeto propiciar la creación de nuevas entidades económicas empresariales, así como la autogeneración de empleos por jóvenes nuevoleoneses a través de la implementación de incentivos de apoyo.
+El estímulo de Fomento a la Primera Empresa tiene por objeto propiciar la creación de nuevas entidades económicas empresariales, así como la autogeneración de empleos por jóvenes nuevoleoneses a través de la implementación de incentivos de apoyo.
 
 A las primeras empresas creadas por jóvenes, se les otorgará un estímulo del subsidio del cien por ciento del pago del Impuesto Sobre la Nómina durante 24 meses desde su creación.
 
 *ADICIONADO, P.O. 29 DE JUNIO DE 2020*
 
-Artículo 33 Bis VII.- Para que los jóvenes que establezcan una Primera Empresa puedan obtener los beneficios establecidos en éste Capítulo, deberán cumplir con los siguientes requisitos:
+###### Artículo 33 Bis VII.
+
+Para que los jóvenes que establezcan una Primera Empresa puedan obtener los beneficios establecidos en éste Capítulo, deberán cumplir con los siguientes requisitos:
 
 I. Ser mayor de 18 años y menor de 29 años de edad;
 
@@ -705,7 +711,9 @@ V. Inscribirse en el Padrón de la Primera Empresa ante el Instituto Estatal de 
 
 *ADICIONADO, P.O. 29 DE JUNIO DE 2020*
 
-Artículo 33 Bis VIII.- El Instituto Estatal de la Juventud y la Secretaría de Economía y Trabajo, promoverán el emprendimiento entre los Jóvenes del Estado y garantizarán la inversión pública para sus ideas y proyectos innovadores, para lo cual generarán:
+###### Artículo 33 Bis VIII.
+
+El Instituto Estatal de la Juventud y la Secretaría de Economía y Trabajo, promoverán el emprendimiento entre los Jóvenes del Estado y garantizarán la inversión pública para sus ideas y proyectos innovadores, para lo cual generarán:
 
 I. Mecanismos para promover y financiar empresas sostenibles;
 

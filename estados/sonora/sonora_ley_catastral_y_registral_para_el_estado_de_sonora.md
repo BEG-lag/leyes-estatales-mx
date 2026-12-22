@@ -1808,7 +1808,7 @@ A P É N D I C E
 
 LEY 287.- B.O. No. 21, Sección II, de 10 de septiembre de 2018.
 
-I N D I C E
+INDICE
 
 LEY CATASTRAL Y REGISTRAL PARA EL ESTADO DE SONORA…………….……………………….19
 

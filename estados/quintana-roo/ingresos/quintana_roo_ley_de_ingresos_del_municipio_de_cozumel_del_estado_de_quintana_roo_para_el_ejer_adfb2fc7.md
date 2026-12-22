@@ -138,7 +138,7 @@ predios y/o solares del fundo legal y servicios catastrales 7 Licencias y refren
 
 12 Registro y búsqueda de fierros y señales para ganado 0
 
-13 Expedición de certificados de vecindad, de residencia y de morada conyugal
+13 Expedición de certificados de vecindad, de residencia y 105,400 de morada conyugal
 
 14 Anuncios 5,408,636
 
@@ -194,7 +194,7 @@ Pendientes de Liquidación o Pago
 
 4 Créditos a favor del Municipio 0
 
-5 Venta de objetos recogidos por el departamento de limpia y transporte
+5 Venta de objetos recogidos por el departamento de 305,200 limpia y transporte
 
 6 Productos diversos 4,500,000
 
@@ -330,7 +330,11 @@ por Inspección y Vigilancia (Multas
 
 85 Fondos Distintos de Aportaciones 0
 
-TRANSFERENCIAS, ASIGNACIONES, SUBSIDIOS Y SUBVENCIONES, Y PENSIONES Y JUBILACIONES
+TRANSFERENCIAS, ASIGNACIONES, SUBSIDIOS Y
+
+9 0
+
+SUBVENCIONES, Y PENSIONES Y JUBILACIONES
 
 91 Transferencias y Asignaciones 0
 

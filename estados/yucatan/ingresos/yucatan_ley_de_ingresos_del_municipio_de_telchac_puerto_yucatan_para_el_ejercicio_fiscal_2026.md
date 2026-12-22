@@ -1632,7 +1632,7 @@ Son ingresos extraordinarios los empréstitos, los subsidios, o aquellos que el 
 
 Artículo único.- Para poder percibir aprovechamientos vía infracciones por faltas administrativas, el Ayuntamiento deberá contar con los reglamentos municipales respectivos, los que establecerán los montos de las sanciones correspondientes.
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero. Este decreto y las leyes contenidas en él, entrarán en vigor el día primero de enero del año dos mil veintiseis, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán, y tendrán vigencia hasta el treinta y uno de diciembre del mismo año.
 
@@ -1670,7 +1670,7 @@ Por el que se modifica la Ley de Ingresos del Municipio de Telchac Puerto, Yucat
 
 Artículo único. Se reforman los artículos 13 y 14; se reforman los párrafos segundo, tercero, y se adiciona el cuarto al artículo 34; se reforman los artículos 35, 38 y 41, todos de la Ley de Ingresos del Municipio de Telchac Puerto, Yucatán, para el ejercicio fiscal 2026, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 

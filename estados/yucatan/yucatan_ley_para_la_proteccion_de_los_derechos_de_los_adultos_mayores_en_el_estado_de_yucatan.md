@@ -806,7 +806,9 @@ Quinto. Expedición de la convocatoria
 
 El Presidente del Consejo Estatal para la Protección y Atención Integral de los Derechos de los Adultos Mayores, para los efectos de lo dispuesto en el artículo transitorio anterior, deberá expedir la convocatoria para la designación de los representantes a que se refiere el artículo 17, dentro de los treinta días naturales contados a partir de la entrada en vigor de este decreto.
 
-Sexto. Reglamento interno Esta hoja de firmas forma parte de la Iniciativa de Ley para la Protección de los Derechos de los Adultos Mayores del Estado de Yucatán.Esta hoja de firmas forma parte de la Iniciativa de Ley para la Protección de los Derechos de los Adultos Mayores del Estado de Yucatán.
+Sexto. Reglamento interno
+
+Esta hoja de firmas forma parte de la Iniciativa de Ley para la Protección de los Derechos de los Adultos Mayores del Estado de Yucatán.
 
 El Consejo Estatal para la Protección y Atención Integral de los Derechos de los Adultos Mayores deberá aprobar su reglamento interno en un plazo de noventa días contados a partir de la fecha de su instalación.
 
@@ -1068,7 +1070,7 @@ Artículo cuadragésimo tercero. Se reforma el inciso d) y se adiciona el inciso
 
 Artículo cuadragésimo cuarto. Se deroga el inciso c) de la fracción IV del artículo 25 de la Ley de Salud Mental del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s:**
+**Transitorio s:**
 
 Artículo primero. Entrada en vigor
 

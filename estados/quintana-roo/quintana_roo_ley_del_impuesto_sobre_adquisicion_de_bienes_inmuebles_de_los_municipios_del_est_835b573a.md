@@ -176,7 +176,7 @@ Lic. José Antonio Meckler Aguilera. Lic. José de la Peña Ruíz de Chávez. AR
 
 DECRETO 148 DE LA XIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 30 DE OCTUBRE DE 2012.
 
-ARTÍCULO TRANSITORIO:
+**ARTÍCULO TRANSITORIO:**
 
 ÚNICO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 

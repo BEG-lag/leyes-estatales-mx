@@ -64,7 +64,7 @@ II. Desarrollo económico sostenible: Incentivar la inversión pública y privad
 
 III. Desarrollo sustentable: Potenciar el desarrollo y la productividad de la industria cinematográfica y audiovisual considerando la preservación del equilibrio ecológico y la protección del medio ambiente;
 
-IV. Diversidad: Garantizar el derecho pluriétnico y pluricultural de la sociedad a través del respeto a los principios generales de la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado de Quintana Roo y de los tratados internaciones de los que México es parte; de tal manera que impulse y propulse el desarrollo de la propia cultura cinematográfica en donde sus expresiones culturales y tradiciones se conserven al ser patrimonio cultural del
+IV. Diversidad: Garantizar el derecho pluriétnico y pluricultural de la sociedad a través del respeto a los principios generales de la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado de Quintana Roo y de los tratados internaciones de los que México es parte; de tal manera que impulse y propulse el desarrollo de la propia cultura cinematográfica en donde sus expresiones culturales y tradiciones se conserven al ser patrimonio cultural del Estado de Quintana Roo;
 
 V. Igualdad: Garantizar que las acciones derivadas del cumplimiento del objeto de esta Ley tengan un sentido distributivo, equitativo y plural;
 
@@ -836,7 +836,7 @@ CUARTO. Las obras cinematográficas y audiovisuales realizadas en el Estado, que
 
 QUINTO. La persona titular del Poder Ejecutivo del Estado de Quintana Roo, por conducto de la Secretaría de Educación del Estado de Quintana Roo, establecerá un lugar idóneo para la instalación de la Filmoteca.
 
-SEXTO. Las erogaciones que se llegaran a generar con motivo de la entrada en vigor de la presente Ley, se realizarán con cargo a la disponibilidad presupuestaría que se apruebe para tal fin a los ejecutores del gasto correspondiente en el ejercicio fiscal de que se trate, lo cual se llevará a cabo de manera progresiva con el objeto de cumplir con las obligaciones que tendrán a su cargo las autoridades competentes.
+SEXTO. Las erogaciones que se llegaran a generar con motivo de la entrada en vigor de la presente Ley, se realizarán con cargo a la disponibilidad presupuestaría que se apruebe para tal fin a los ejecutores del gasto correspondiente en el ejercicio fiscal de que se trate, lo cual se llevará a cabo de manera progresiva con el objeto de cumplir con las obligaciones que tendrán a su cargo las autoridades competentes.
 
 SÉPTIMO. Para efectos de cumplir el control difuso de constitucionalidad, esta Ley se actualizará conforme los conceptos y principios en materia de derechos humanos progresivos, entre los que se contemple los bienes y principios que tutela la presente Ley, contenidos en los convenios y/o acuerdos internacionales en los que el país sea parte.
 

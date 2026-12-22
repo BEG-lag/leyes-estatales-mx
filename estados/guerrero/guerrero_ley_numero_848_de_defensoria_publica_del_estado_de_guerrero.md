@@ -230,6 +230,8 @@ VI. Desarrollar servicios de sistematización y diseminación de información es
 
 VII. Impulsar iniciativas y desarrollar proyectos para la aplicación de las tecnologías de la información y la comunicación en el servicio de defensoría pública;
 
+*REFORMADA, P. O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
+
 VIII. Coadyuvar en el desarrollo de estándares y en la transformación y perfeccionamiento de las prácticas de la defensoría pública;
 
 IX. Promover y organizar modalidades de difusión y vinculación entre la sociedad y el Instituto, de acuerdo con los objetivos de sus programas;
@@ -576,6 +578,8 @@ IV. No estar inhabilitado por resolución firme para el desempeño de funciones 
 
 V. Asistir a los cursos y aprobar los exámenes de ingreso que establezca el Consejo de la Judicatura; y
 
+*REFORMADA, P. O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
+
 VI. Los demás que, en su caso establezca el reglamento y el Consejo de la Judicatura.
 
 ###### Artículo 35.
@@ -714,7 +718,7 @@ En los casos de urgencia por razones de términos fatales, se deberá prestar de
 
 En los supuestos de este artículo, el servicio de defensoría pública será prestado necesariamente por otro defensor público o asesor.
 
-*REFORMADA DENOMINACIÓN, P. O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE*
+*REFORMADA DENOMINACIÓN, P. O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
 
 #### Capítulo XII · Excusas de los defensores públicos y asesores
 
@@ -745,6 +749,8 @@ IV. Ser denunciante, querellante o acusador contra quien lo designe como defenso
 V. Tener el defensor público o asesor, su cónyuge, concubina o concubinario, sus parientes consanguíneos en línea recta sin limitación de grado, los colaterales dentro del cuarto grado y los afines dentro del segundo, el carácter de víctima u ofendido en la causa de que se trate;
 
 VI. Haber sido representante, mandatario judicial o apoderado de la victima u ofendido del delito;
+
+*REFORMADA, P. O. No. 65, DE FECHA VIERNES 12 DE AGOSTO DE 2016*
 
 VII. Haber sido designado para representar a varios imputados o acusados, y exista interés contrario entre los mismos. En este caso, el defensor público o asesor queda en libertad de elegir a la persona a quien asesorará en el proceso;
 

@@ -4,7 +4,7 @@ slug: ciudad_de_mexico_ley_organica_de_la_fiscalia_general_de_justicia_de_la_ciu
 kind: ley
 jurisdiction: Ciudad de México
 last_reform: '2024-08-23'
-articles: 106
+articles: 107
 source: https://www.congresocdmx.gob.mx/archivo-9f74acb7161683c662d59b2affce2de003e62615.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
@@ -16,6 +16,10 @@ numbering_gaps:
 ---
 
 # Ley Orgánica de la Fiscalía General de Justicia de la Ciudad de México
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO PRIMERO · OBJETO, NATURALEZA Y PRINCIPIOS
 
 ###### Artículo 1.
 
@@ -137,7 +141,7 @@ Criterios de Interpretación
 
 Las disposiciones de esta Ley se interpretarán, bajo el principio pro persona, conforme a los principios de la Constitución Federal, Constitución Local, Tratados e instrumentos Internacionales, celebrados en materia de Derechos Humanos y ratificados por el Estado Mexicano, las sentencias de la Corte Interamericana de Derechos Humanos, así como por el Código Nacional.
 
-C A P Í T U L O S E G U N D O F I N E S , P U B L I C I D A D Y T R A N S P A R E N C I A
+#### CAPÍTULO SEGUNDO · FINES, PUBLICIDAD Y TRANSPARENCIA
 
 ###### Artículo 9.
 
@@ -181,9 +185,9 @@ Los actos de colaboración entre la Fiscalía General con autoridades federales,
 
 La Fiscalía General para el cumplimiento de su objeto, no podrá ser impedida ni coartada en el ejercicio de sus facultades por ninguna autoridad; la población en general y entidades públicas y privadas, deberán prestarle la colaboración que le solicite cuando sean requeridos para ello.
 
-T Í T U L O S E G U N D O M O D E L O D E P R O C U R A C I Ó N D E J U S T I C I A
+### TÍTULO SEGUNDO · MODELO DE PROCURACIÓN DE JUSTICIA
 
-C A P Í T U L O P R I M E R O D I S P O S I C I O N E S G E N E R A L E S
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 ###### Artículo 12.
 
@@ -369,7 +373,7 @@ Nuevas Tecnologías
 
 La Fiscalía General, promoverá el uso estandarizado de las tecnologías de la información y comunicaciones, compatibles con cualquier medio o dispositivo electrónico, para satisfacer el cumplimiento de los componentes, establecidos en el artículo que antecede.
 
-C A P Í T U L O S E G U N D O D E L A P R O T E C C I Ó N
+#### CAPÍTULO SEGUNDO · DE LA PROTECCIÓN
 
 ###### Artículo 25.
 
@@ -403,7 +407,9 @@ Los Órganos de Procuración de Justicia, en el ámbito de sus respectivas compe
 
 La Fiscalía General, adoptará medidas que respondan a la atención de dichas particularidades, grado y cruces de condición de riesgo que las pongan en situación de vulnerabilidad, reconociendo los daños sufridos por su gravedad que requieran de un tratamiento especializado para dar respuesta a su rehabilitación y reintegración a la sociedad.
 
-Por lo que en casos de delitos relacionados con violencia de género, se deberá de considerar las medidas de protección que establece el artículo 137 del Código Nacional de Procedimientos Penales, en concordancia con la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, La Ley de Acceso de las Mujeres a una vida Libre de Violencia de la Ciudad de México, así como el Protocolo conducente. C A P Í T U L O T E R C E R O D E L P L A N D E P O L Í T I C A C R I M I N A L
+Por lo que en casos de delitos relacionados con violencia de género, se deberá de considerar las medidas de protección que establece el artículo 137 del Código Nacional de Procedimientos Penales, en concordancia con la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, La Ley de Acceso de las Mujeres a una vida Libre de Violencia de la Ciudad de México, así como el Protocolo conducente.
+
+#### CAPÍTULO TERCERO · DEL PLAN DE POLÍTICA CRIMINAL
 
 ###### Artículo 27.
 
@@ -493,9 +499,9 @@ VI. El despliegue territorial de los Policías, Peritos y Fiscales, para lograr 
 
 El Programa de Persecución Penal, además de los elementos del modelo de procuración de justicia, desarrollará una estrategia diferenciada de recepción de denuncias, con un programa especial para la atención a las víctimas de delitos de alto impacto, desde la recepción de la denuncia hasta la terminación del proceso.
 
-T I Í T U L O T E R C E R O D E L A S F A C U L T A D E S Y A T R I B U C I O N E S
+TIÍTULO TERCERO DE LAS FACULTADES Y ATRIBUCIONES
 
-C A P Í T U L O P R I M E R O C O M P E T E N C I A Y F A C U L T A D E S D E L A F I S C A L Í A G E N E R A L Y D E L M I N I S T E R I O P Ú B L I C O
+#### CAPÍTULO PRIMERO · COMPETENCIA Y FACULTADES DE LA FISCALÍA GENERAL Y DEL MINISTERIO PÚBLICO
 
 ###### Artículo 33.
 
@@ -711,7 +717,7 @@ IV. Si su edad lo permite, procurar que los niños, las niñas o los adolescente
 
 V. Verificar a través de los dictámenes periciales correspondientes, se acredite el sano desarrollo físico, mental y social de la persona menor relacionado con algún procedimiento, incluidos los que se encuentren bajo la patria potestad, tutela o custodia de persona inculpada.
 
-C A P Í T U L O S E G U N D O D E L A P E R S O N A T I T U L A R D E L A F I S C A L Í A G E N E R A L
+#### CAPÍTULO SEGUNDO · DE LA PERSONA TITULAR DE LA FISCALÍA GENERAL
 
 ###### Artículo 39.
 
@@ -885,7 +891,7 @@ VI. Las personas consejeras no podrán designar suplentes para el desarrollo de 
 
 VII. El Consejo Judicial podrá celebrar sesiones ordinarias y extraordinarias; éstas últimas serán para casos urgentes y sólo se tratarán los asuntos sobre los cuales versó la convocatoria respectiva.
 
-C A P Í T U L O T E R C E R O D E S I G N A C I O N E S Y S U P L E N C I A
+#### CAPÍTULO TERCERO · DESIGNACIONES Y SUPLENCIA
 
 ###### Artículo 43.
 
@@ -913,9 +919,9 @@ Suplencia.
 
 La persona Titular de la Fiscalía será suplida en ausencias o faltas temporales por la persona titular de la Coordinación General de Investigación Territorial, y a falta de ésta, por las personas servidoras públicas en los términos que disponga el Reglamento de esta Ley. En caso de ausencia definitiva la persona que funja como suplente notificará al Congreso de la Ciudad de México para que proceda conforme a lo dispuesto en el texto constitucional.
 
-T Í T U L O C U A R T O E S T R U C T U R A O R G Á N I C A
+### TÍTULO CUARTO · ESTRUCTURA ORGÁNICA
 
-C A P Í T U L O P R I M E R O D I S P O S I C I O N E S G E N E R A L E S
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 ###### Artículo 47.
 
@@ -1263,7 +1269,9 @@ IX. Dirigir las Unidades de Atención Temprana;
 
 X. Las demás que señalen otras disposiciones legales aplicables.
 
-Artículos 61. Coordinación General de Investigación de Delitos de Género y Atención a Víctimas.
+###### Artículo 61.
+
+Coordinación General de Investigación de Delitos de Género y Atención a Víctimas.
 
 La Coordinación General de Investigación de Delitos de Género y Atención a Víctimas, en el ámbito de su competencia tendrá las atribuciones siguientes:
 
@@ -1513,7 +1521,7 @@ XXVI. Evitar en todo momento los prejuicios y estereotipos de género o de sumis
 
 *Fracción adicionada y publicada en la GOCDMX el 23 de agosto de 2024*
 
-C A P Í T U L O S E G U N D O Ó R G A N O S A U X I L I A R E S
+#### CAPÍTULO SEGUNDO · ÓRGANOS AUXILIARES
 
 ###### Artículo 66.
 
@@ -1613,9 +1621,9 @@ V. Expedir constancia de extravíos de bienes y documentos;
 
 VI. Las demás que le confiera la persona titular de la Fiscalía General de Justicia de la Ciudad de México.
 
-T Í T U L O Q U I N T O D E L I N S T I T U T O D E F O R M A C I Ó N P R O F E S I O N A L Y E S T U D I O S S U P E R I O R E S
+### TÍTULO QUINTO · DEL INSTITUTO DE FORMACIÓN PROFESIONAL Y ESTUDIOS SUPERIORES
 
-C A P Í T U L O P R I M E R O G E N E R A L I D A D E S
+#### CAPÍTULO PRIMERO · GENERALIDADES
 
 ###### Artículo 69.
 
@@ -1673,7 +1681,7 @@ El Instituto de Formación Profesional y Estudios Superiores de la Fiscalía, es
 
 La estructura, organización y funcionamiento del Instituto, se regirá por la presente Ley, su Reglamento, el Reglamento Interior del Instituto y demás disposiciones legales aplicables.
 
-C A P Í T U L O I I D E L S E R V I C I O P R O F E S I O N A L D E C A R R E R A
+#### CAPÍTULO II · DEL SERVICIO PROFESIONAL DE CARRERA
 
 ###### Artículo 72.
 
@@ -1701,9 +1709,9 @@ Consejo de Profesionalización del Servicio de Carrera.
 
 La Fiscalía, contará con un Consejo de Profesionalización del Servicio de Carrera, quien fungirá como órgano rector en la materia. La integración y atribuciones de este Consejo se establecerán en el Reglamento correspondiente.
 
-T Í T U L O S E X T O R E L A C I O N E S L A B O R A L E S Y R É G I M E N D E R E S P O N S A B I L I D A D E S
+### TÍTULO SEXTO · RELACIONES LABORALES Y RÉGIMEN DE RESPONSABILIDADES
 
-C A P Í T U L O P R I M E R O G E N E R A L I D A D E S
+#### CAPÍTULO PRIMERO · GENERALIDADES
 
 ###### Artículo 75.
 
@@ -1765,7 +1773,7 @@ V. Desempeñar las funciones de depositario o apoderado judicial, síndico, admi
 
 VI. Las demás explícitamente señaladas en otras disposiciones legales.
 
-C A P Í T U L O S E G U N D O D E L A U N I D A D I N T E R N A D E C O M B A T E A L A C O R R U P C I Ó N Y L A I N F I L T R A C I Ó N D E L A D E L I N C U E N C I A O R G A N I Z A D A
+#### CAPÍTULO SEGUNDO · DE LA UNIDAD INTERNA DE COMBATE A LA CORRUPCIÓN Y LA INFILTRACIÓN DE LA DELINCUENCIA ORGANIZADA
 
 ###### Artículo 78.
 
@@ -1779,11 +1787,9 @@ La persona Titular de la Fiscalía General deberá dotar a esta Unidad interna d
 
 El reglamento de la presente ley establecerá el funcionamiento de esta unidad interna.
 
-T I T U L O S E X T O
+### TITULO SEXTO
 
-C A P Í T U L O T E R C E R O
-
-D E L A U N I D A D D E A S U N T O S I N T E R N O S Y D E L C O N S E J O D E A S U N T O S I N T E R N O S
+#### CAPÍTULO TERCERO · DE LA UNIDAD DE ASUNTOS INTERNOS Y DEL CONSEJO DE ASUNTOS INTERNOS
 
 Modificado y publicado en la GOCDMX el 25 de mayo de 2023
 
@@ -1887,7 +1893,7 @@ III. Suspensión definitiva, y
 
 IV. Remoción del cargo.
 
-C A P Í T U L O C U A R T O C O N S E J O D E H O N O R Y J U S T I C I A
+#### CAPÍTULO CUARTO · CONSEJO DE HONOR Y JUSTICIA
 
 ###### Artículo 84.
 
@@ -1925,9 +1931,9 @@ En términos del artículo 123, Apartado B, fracción XIII de la Constitución F
 
 *Párrafo modificado y publicado en la GOCDMX el 25 de mayo de 2023*
 
-T Í T U L O S E P T I M O D E L A E V A L U A C I O N Y S E G U I M I E N T O
+### TÍTULO SEPTIMO · DE LA EVALUACION Y SEGUIMIENTO
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 85.
 
@@ -1941,9 +1947,9 @@ Evaluación.
 
 La Fiscalía, establecerá un esquema de proyecto de vida para el personal de la institución, que comprenda al menos la evaluación del desempeño, la evaluación de competencias profesionales, así como regímenes de prestaciones y de atención a riesgos laborales y psicosociales, considerando el enfoque de género y el clima laboral.
 
-T Í T U L O O C T A V O P R E S U P U E S T O , A D M I N I S T R A C I Ó N Y P A T R I M O N I O
+### TÍTULO OCTAVO · PRESUPUESTO, ADMINISTRACIÓN Y PATRIMONIO
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 87.
 
@@ -1991,9 +1997,9 @@ Fondo Especial para Emergencias
 
 La Fiscalía General contará con un fondo especial para emergencias para garantizar el desarrollo de sus actividades. La responsabilidad, gestión y administración de éste será facultad de la Coordinación General de Administración.
 
-T Í T U L O N O V E N O C O O R D I N A C I Ó N C O N E N T I D A D E S D E S E G U R I D A D C I U D A D A N A , P R O C U R A C I Ó N Y A D M I N I S T R A C I Ó N D E J U S T I C I A
+### TÍTULO NOVENO · COORDINACIÓN CON ENTIDADES DE SEGURIDAD CIUDADANA, PROCURACIÓN Y ADMINISTRACIÓN DE JUSTICIA
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 91.
 
@@ -2013,9 +2019,9 @@ Como parte de la coordinación en materia de seguridad ciudadana, procuración y
 
 La Fiscalía General, promoverá acciones con otras instituciones de procuración y administración de justicia, comisiones de derechos humanos, búsqueda de personas y atención a víctimas, en general con todas las instituciones que permitan generar colaboraciones, investigaciones y estudios que permitan mejorar la procuración de justicia.
 
-T Í T U L O D É C I M O P A R T I C I P A C I Ó N C I U D A D A N A
+### TÍTULO DÉCIMO · PARTICIPACIÓN CIUDADANA
 
-C A P Í T U L O P R I M E R O G E N E R A L I D A D E S
+#### CAPÍTULO PRIMERO · GENERALIDADES
 
 ###### Artículo 95.
 
@@ -2037,7 +2043,7 @@ V. Las demás que dispongan las leyes aplicables y el Reglamento.
 
 La persona Titular de la Fiscalía General, podrá convenir con las Organizaciones de la Sociedad Civil e instituciones educativas su participación en la creación e implementación de programas orientados a la capacitación, profesionalización, diagnóstico y evaluación del modelo de procuración de justicia, rendición de cuentas y proximidad gubernamental, a fin de garantizar el derecho a la buena administración.
 
-C A P Í T U L O S E G U N D O D E L C O N S E J O C I U D A D A N O
+#### CAPÍTULO SEGUNDO · DEL CONSEJO CIUDADANO
 
 ###### Artículo 97.
 
@@ -2091,9 +2097,9 @@ Las opiniones y recomendaciones emitidas por el Consejo no son vinculantes. La F
 
 El Consejo Ciudadano se auxiliará con una Secretaría Técnica, así como con el personal que se requiera para el desempeño de sus funciones, de conformidad con lo dispuesto por el Reglamento de esta Ley.
 
-T I T U L O D É C I M O P R I M E R O D E L C O N T R O L I N T E R N O
+### TITULO DÉCIMO PRIMERO · DEL CONTROL INTERNO
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 101.
 
@@ -2249,7 +2255,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los trece días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintitrés días del mes diciembre del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 43, 48, 55, 56, 57, 61, 63, 66 Y 81. SE ADICIONAN: UNA FRACCIÓN XX AL ARTÍCULO 35, RECORRIÉNDOSE LA FRACCIÓN SUBSECUENTE EN SU ORDEN, RESPETANDO DE MANERA ÍNTEGRA SU CONTENIDO; UN ARTÍCULO 39 BIS Y UN NUEVO ARTÍCULO 63 BIS, TODOS DE LA LEY ORGÁNICA DE LA FISCALÍA GENERAL DE JUSTICIA DE LA CIUDAD DE MÉXICO, PUBLICADO EL 28 DE JULIO DE 2020 EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 43, 48, 55, 56, 57, 61, 63, 66 Y 81. SE ADICIONAN: UNA FRACCIÓN XX AL ARTÍCULO 35, RECORRIÉNDOSE LA FRACCIÓN SUBSECUENTE EN SU ORDEN, RESPETANDO DE MANERA ÍNTEGRA SU CONTENIDO; UN ARTÍCULO 39 BIS Y UN NUEVO ARTÍCULO 63 BIS, TODOS DE LA LEY ORGÁNICA DE LA FISCALÍA GENERAL DE JUSTICIA DE LA CIUDAD DE MÉXICO, PUBLICADO EL 28 DE JULIO DE 2020 EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO.**
 
 Primero. El presente decreto entrará en vigor, el día siguiente al de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2261,7 +2267,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintiocho días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintiocho días del mes de julio del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA EL ARTÍCULO 42 BIS; Y SE REFORMAN LOS ARTÍCULOS 42 Y 99, TODOS DE LA LEY ORGÁNICA DE LA FISCALÍA GENERAL DE JUSTICIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 17 DE MAYO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA EL ARTÍCULO 42 BIS; Y SE REFORMAN LOS ARTÍCULOS 42 Y 99, TODOS DE LA LEY ORGÁNICA DE LA FISCALÍA GENERAL DE JUSTICIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 17 DE MAYO DE 2023.**
 
 PRIMERO. - Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2273,7 +2279,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los nueve días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los doce días del mes de mayo del año dos mil veintitrés.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE DEROGAN EL ARTÍCULO 66; ÚLTIMO PÁRRAFO DEL ARTÍCULO 82; SE REFORMAN LOS ARTÍCULOS 75; 76; 79; 80 Y 81; SE ADICIONAN LAS FRACCIONES XXIV Y XXV DEL ARTÍCULO 48 Y SE RECORRE LA SUBSECUENTE; ARTÍCULO 53 BIS; 66 BIS, LOS ÚLTIMOS DOS PÁRRAFOS DEL ARTÍCULO 82; SE MODIFICAN LA FRACCIÓN XXIV DEL ARTÍCULO 48; FRACCIONES I Y XII DEL ARTÍCULO 61; FRACCIÓN XII DEL ARTÍCULO 62; PRIMER PÁRRAFO Y FRACCIÓN XII DEL ARTÍCULO 63 BIS; ÚLTIMO PÁRRAFO DEL ARTÍCULO 84, TODOS DE LA LEY ORGÁNICA DE LA FISCALÍA GENERAL DE JUSTICIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 25 DE MAYO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE DEROGAN EL ARTÍCULO 66; ÚLTIMO PÁRRAFO DEL ARTÍCULO 82; SE REFORMAN LOS ARTÍCULOS 75; 76; 79; 80 Y 81; SE ADICIONAN LAS FRACCIONES XXIV Y XXV DEL ARTÍCULO 48 Y SE RECORRE LA SUBSECUENTE; ARTÍCULO 53 BIS; 66 BIS, LOS ÚLTIMOS DOS PÁRRAFOS DEL ARTÍCULO 82; SE MODIFICAN LA FRACCIÓN XXIV DEL ARTÍCULO 48; FRACCIONES I Y XII DEL ARTÍCULO 61; FRACCIÓN XII DEL ARTÍCULO 62; PRIMER PÁRRAFO Y FRACCIÓN XII DEL ARTÍCULO 63 BIS; ÚLTIMO PÁRRAFO DEL ARTÍCULO 84, TODOS DE LA LEY ORGÁNICA DE LA FISCALÍA GENERAL DE JUSTICIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 25 DE MAYO DE 2023.**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2289,7 +2295,7 @@ CUARTO. Se derogan todas aquellas disposiciones que se opongan al presente Decre
 
 Palacio Legislativo del Congreso de la Ciudad de México, a los nueve días del mes de mayo del año dos mil veintitrés.- POR LA MESA DIRECTIVA.- DIPUTADO FAUSTO MANUEL ZAMORANO ESPARZA, PRESIDENTE.- DIPUTADA MARCELA FUENTE CASTILLO, SECRETARIA.- DIPUTADA MARIA GABRIELA SALIDO MAGOS, SECRETARIA.- (Firmas) Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los diecinueve días del mes de mayo del año dos mil veintitrés.-LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL PÁRRAFO PRIMERO DEL ARTÍCULO 69 TER, LA FRACCIÓN VIII DEL ARTÍCULO 138, EL SEGUNDO PÁRRAFO, LA FRACCIÓN IX Y EL INCISO A) DEL PÁRRAFO QUINTO, DEL ARTÍCULO 148 BIS; SE ADICIONA UN CAPÍTULO VII, AL TÍTULO PRIMERO DEL LIBRO SEGUNDO
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL PÁRRAFO PRIMERO DEL ARTÍCULO 69 TER, LA FRACCIÓN VIII DEL ARTÍCULO 138, EL SEGUNDO PÁRRAFO, LA FRACCIÓN IX Y EL INCISO A) DEL PÁRRAFO QUINTO, DEL ARTÍCULO 148 BIS; SE ADICIONA UN CAPÍTULO VII, AL TÍTULO PRIMERO DEL LIBRO SEGUNDO**
 
 PARTE ESPECIAL, Y UN ARTÍCULO 148 TER, AL CÓDIGO PENAL PARA EL DISTRITO FEDERAL; SE ADICIONA UN PÁRRAFO SEGUNDO AL ARTÍCULO 118 DEL CÓDIGO CIVIL PARA EL DISTRITO FEDERAL; SE MODIFICA LA FRACCIÓN IV DEL ARTÍCULO 37; SE ADICIONAN LAS FRACCIONES V, VI, VII AL ARTÍCULO 37, Y LAS FRACCIONES XXIV, XXV, XXVI, AL ARTÍCULO 65, DE LA LEY ORGÁNICA DE LA FISCALÍA GENERAL DE JUSTICIA DE LA CIUDAD DE MÉXICO Y SE ADICIONA UNA FRACCIÓN XIV BIS AL ARTÍCULO 3 DE LA LEY DE VÍCTIMAS PARA LA CIUDAD DE MÉXICO, PÚBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 23 DE AGOSTO DE 2024.
 

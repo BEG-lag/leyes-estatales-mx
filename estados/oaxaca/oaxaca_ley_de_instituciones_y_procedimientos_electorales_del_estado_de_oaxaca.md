@@ -4,7 +4,7 @@ slug: oaxaca_ley_de_instituciones_y_procedimientos_electorales_del_estado_de_oax
 kind: ley
 jurisdiction: Oaxaca
 last_reform: '2026-08-01'
-articles: 360
+articles: 361
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_de_Instituciones_y_Procedimientos_Electorales_de_Oaxaca_(Dto_Ref_1574_aprob_LXVI_Legis_7_julio_2026_PO_31_Decima_seccion_1_agosto_2026).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
@@ -4899,7 +4899,9 @@ VII.- Padrón de afiliados.
 
 2.-En el caso de que un ciudadano aparezca en más de un padrón de afiliados de partidos políticos, la Dirección Ejecutiva de Partidos Políticos, Prerrogativas y Candidatos Independientes, dará vista a los partidos políticos involucrados para que manifiesten lo que a su derecho convenga; de subsistir la doble afiliación, se requerirá al ciudadano para que se manifieste al respecto y, en caso de que no se manifieste, subsistirá la más reciente.
 
-Artículo 293 1.-La Dirección Ejecutiva de Partidos Políticos, Prerrogativas y Candidatos Independientes, acreditará ante el Instituto Estatal a los partidos políticos nacionales a más tardar un mes antes del inicio formal del proceso electoral ordinario correspondiente, siempre y cuando estos hayan obtenido por lo menos el tres por ciento de la votación válida emitida respecto de la elección de diputados por el principio de mayoría relativa en el proceso electoral ordinario inmediato anterior.
+###### Artículo 293.
+
+1.-La Dirección Ejecutiva de Partidos Políticos, Prerrogativas y Candidatos Independientes, acreditará ante el Instituto Estatal a los partidos políticos nacionales a más tardar un mes antes del inicio formal del proceso electoral ordinario correspondiente, siempre y cuando estos hayan obtenido por lo menos el tres por ciento de la votación válida emitida respecto de la elección de diputados por el principio de mayoría relativa en el proceso electoral ordinario inmediato anterior.
 
 2.- Para tal efecto, requerirá a los partidos políticos nacionales que proporcionen en medio magnético e impreso la siguiente información, misma que será asentada en el libro de acreditación correspondiente:
 
@@ -6005,7 +6007,7 @@ NOVENO. - Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 N . D E L E .
 
-D E C R E T O S D E R E F O R M A D E L A L E Y D E I N S T I T U C I O N E S P O L Í T I C A S Y P R O C E D I M I E N T O S E L E C T O R A L E S D E O A X A C A
+DECRETOS DE REFORMA DE LA LEY DE INSTITUCIONES POLÍTICAS Y PROCEDIMIENTOS ELECTORALES DE OAXACA
 
 DECRETO NÚMERO 650
 

@@ -1068,7 +1068,7 @@ Publicado en el Diario Oficial del Gobierno del Estado de Yucatán
 
 el 06 de septiembre de 2021
 
-D E C R E T O
+DECRETO
 
 Por el que se modifica la Ley de la Fiscalía General del Estado de Yucatán; el Código Penal del Estado de Yucatán y la Ley de Adquisiciones, Arrendamientos y Prestación de Servicios relacionado con bienes muebles, en materia de la creación del Registro de Deudores Alimentarios Morosos del Estado de Yucatán.
 
@@ -1376,7 +1376,7 @@ Artículo décimo. Se reforma la fracción XX del artículo 25 de la Ley Orgáni
 
 Artículo décimo primero. Se reforma el párrafo segundo del artículo 22 de la Ley de Bienestar Energético para el Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 

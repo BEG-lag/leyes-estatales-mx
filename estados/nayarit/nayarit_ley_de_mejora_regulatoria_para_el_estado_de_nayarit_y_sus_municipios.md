@@ -1008,7 +1008,7 @@ Todas las verificaciones e inspecciones deberán estar normadas por una disposic
 
 I. Previo a la ejecución de la visita de verificación o inspección, los servidores públicos que tengan a su cargo el desarrollo de la misma se identificarán con documento oficial, con fotografía que los acredite como tales;
 
-II. Durante la inspección o verificación no podrá́ solicitarse a los usuarios ningún requisito, formato o trámite adicional, siempre y cuando no se trate de un caso especial o extraordinario, para cuyo caso se dispondrá́ a los ordenamientos aplicables;
+II. Durante la inspección o verificación no podrá solicitarse a los usuarios ningún requisito, formato o trámite adicional, siempre y cuando no se trate de un caso especial o extraordinario, para cuyo caso se dispondrá a los ordenamientos aplicables;
 
 III. No se realizará ningún cobro, pago o contraprestación durante la inspección o verificación, y
 

@@ -14,6 +14,8 @@ audit_date: '2026-12-19'
 
 # Ley Orgánica de la Fiscalía Especializada en Combate a la Corrupción de la Ciudad de México
 
+#### CAPÍTULO I · Del objeto de la Ley
+
 ###### Artículo 1.
 
 La presente Ley es de orden público y de observancia general en el territorio de la Ciudad de México en materia prevención, investigación y procuración de justicia sobre los hechos que la ley considera como delitos por hechos de corrupción.
@@ -30,7 +32,7 @@ La Fiscalía Especializada en Combate a la Corrupción de la Ciudad de México, 
 
 Para efectos de la presente ley, se consideran Personas Servidoras Públicas a las mencionadas en el párrafo primero del Artículo 108 de la Constitución Política de los Estados Unidos Mexicanos y sus correlativos establecidos en la legislación y demás normatividad aplicable en la Ciudad de México;
 
-C A P Í T U L O I I D e l a n a t u r a l e z a y a t r i b u c i o n e s d e l a F i s c a l í a E s p e c i a l i z a d a e n C o m b a t e a l a C o r r u p c i ó n d e l a C i u d a d d e M é x i c o
+#### CAPÍTULO II · De la naturaleza y atribuciones de la Fiscalía Especializada en Combate a la Corrupción de la Ciudad de México
 
 ###### Artículo 4.
 
@@ -114,7 +116,7 @@ XXVII. Colaborar con el Procurador General de Justicia de la Ciudad de México e
 
 XXVIII. Las demás que en su caso le confieran otras disposiciones legales aplicables.
 
-C A P Í T U L O I I I U n i d a d e s A d m i n i s t r a t i v a s q u e i n t e g r a n l a F i s c a l í a E s p e c i a l i z a d a e n C o m b a t e a l a C o r r u p c i ó n d e l a C i u d a d d e M é x i c o
+#### CAPÍTULO III · Unidades Administrativas que integran la Fiscalía Especializada en Combate a la Corrupción de la Ciudad de México
 
 ###### Artículo 8.
 
@@ -136,7 +138,7 @@ VII. Las demás que resulten necesarias para la debida operación de la Fiscalí
 
 El reglamento que establezca las funciones y atribuciones de las unidades administrativas que forman parte de la Fiscalía Especializada y sus responsables, deberá garantizar la adecuada operación, la eficacia y eficiencia en el desempeño de sus funciones, a fin de cumplir en todo momento con la legislación en materia de combate a la corrupción y las tareas que tenga encomendadas.
 
-C A P Í T U L O I V D e l F i s c a l A n t i c o r r u p c i ó n d e l a C i u d a d d e M é x i c o
+#### CAPÍTULO IV · Del Fiscal Anticorrupción de la Ciudad de México
 
 ###### Artículo 9.
 
@@ -282,7 +284,7 @@ El Fiscal Anticorrupción, al igual que su personal de confianza, agentes del Mi
 
 Los Agentes del Ministerio Público, Oficiales Secretarios, Agentes de la Policía de Investigación y Peritos, serán adscritos por el Fiscal, o por otras personas servidoras públicas en quienes delegue esta función, a las diversas unidades administrativas de la Fiscalía Especializada, tomando en consideración su categoría y especialidad y de acuerdo con la normativa aplicable. Igualmente, se les podrá encomendar el estudio, dictamen y actuaciones que en casos especiales se requieran, de acuerdo con su categoría y especialidad.
 
-C A P Í T U L O V D i s p o s i c i o n e s C o m p l e m e n t a r i a s
+#### CAPÍTULO V · Disposiciones Complementarias
 
 ###### Artículo 16.
 

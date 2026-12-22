@@ -1410,7 +1410,7 @@ Tercero. Se abroga la Ley número 1028 de Fiscalización Superior y Rendición d
 
 Cuarto. Los procedimientos administrativos iniciados de conformidad con la Ley número 1028 de Fiscalización Superior y Rendición de Cuentas del Estado de Guerrero que se encuentren en trámite o pendientes de resolución a la entrada en vigor de la presente Ley, se resolverán hasta su conclusión definitiva, en términos de la Ley número 1028 de Fiscalización Superior y Rendición de Cuentas del Estado de Guerrero que se abroga, así como los que se deriven de las funciones de fiscalización y revisión hasta la Cuenta Pública del Ejercicio Fiscal 2017.
 
-Quinto. Las funciones de fiscalización y revisión de la Auditoría Superior del Estado previstas en la presente Ley entrarán en vigor a partir de la Cuenta Pública del Ejercicio Fiscal
+Quinto. Las funciones de fiscalización y revisión de la Auditoría Superior del Estado previstas en la presente Ley entrarán en vigor a partir de la Cuenta Pública del Ejercicio Fiscal 2018.
 
 Sexto. Las funciones de fiscalización y revisión para el ejercicio del año en curso y de ejercicios anteriores, serán aplicables a partir de que entre en vigor la presente Ley.
 

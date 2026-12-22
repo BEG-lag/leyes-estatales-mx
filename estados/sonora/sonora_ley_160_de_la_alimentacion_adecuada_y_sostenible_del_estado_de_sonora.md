@@ -1176,7 +1176,7 @@ A P É N D I C E
 
 LEY No. 160.- B. O. 21 Sección I, de fecha 10 de septiembre de 2026.
 
-I N D I C E
+INDICE
 
 LEY 18
 

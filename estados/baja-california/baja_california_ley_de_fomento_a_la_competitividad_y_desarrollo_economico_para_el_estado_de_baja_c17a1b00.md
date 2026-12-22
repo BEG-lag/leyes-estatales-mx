@@ -4,7 +4,7 @@ slug: baja_california_ley_de_fomento_a_la_competitividad_y_desarrollo_economico_
 kind: ley
 jurisdiction: Baja California
 last_reform: '2026-06-05'
-articles: 56
+articles: 57
 source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_VII/20260605_LEYFOMCOMPETI.DOC
 publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
@@ -692,7 +692,9 @@ Se buscará que el Fondo de Fomento para el Desarrollo Económico de Mujeres y J
 
 *Artículo Reformado*
 
-Artículo 22 QUARTER.- Los requisitos, montos, el procedimiento para el otorgamiento de los microcréditos y demás aspectos relacionados con la operación del Fondo de Fomento para el Desarrollo Económico de Mujeres y Jóvenes, se establecerán en su instrumento de creación.
+###### Artículo 22 QUARTER.
+
+Los requisitos, montos, el procedimiento para el otorgamiento de los microcréditos y demás aspectos relacionados con la operación del Fondo de Fomento para el Desarrollo Económico de Mujeres y Jóvenes, se establecerán en su instrumento de creación.
 
 *Artículo Reformado*
 
@@ -1384,7 +1386,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO No. 315, POR EL QUE SE REFORMA EL PÁRRAFO SEGUNDO DEL ARTÍCULO 21, PUBLICADO EN EL PERIÓDICO OFICIAL No. 9, TOMO CXX, DE FECHA 15 DE FEBRERO DE 2013, SECCION I, EXPEDIDO POR LA H. XX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSÉ GUADALUPE OSUNA MILLÁN 2007-2013.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1614,7 +1616,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO PRIMERA TRANSITORIO DEL DECRETO No. 280, POR EL QUE SE REFORMA A LOS ARTÍCULOS 3, 4, 10 Y 13; PUBLICADO EN EL PERIÓDICO OFICIAL No. 4, DE FECHA 18 DE ENERO DEL 2019, SECCIÓN II, TOMO CXXVI; EXPEDIDO POR LA H. XXII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

@@ -14,6 +14,8 @@ audit_date: '2026-12-19'
 
 # Ley del Sistema de Alerta Social de la Ciudad de México
 
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
 ###### Artículo 1.
 
 La presente Ley es de orden público, interés social y observancia general en la Ciudad de México y tiene por objeto procurar la atención en situaciones de emergencia o extravío de habitantes de la Ciudad de México, para contribuir a su localización y/o vinculación con las personas de contacto o responsables de los mismos, lo cual se lleva a cabo a través de la entrega de una placa o pulsera que contendrá un código de identificación personal y números telefónicos de reporte.
@@ -64,7 +66,7 @@ XVI. Subsecretaría de Participación Ciudadana: La Subsecretaría de Participac
 
 La aplicación de la presente Ley, corresponderá al titular de la Jefatura de Gobierno a través de la Secretaría de Desarrollo Social y su Subsecretaría de Participación Ciudadana, en coordinación con LOCATEL, la Secretaría de Seguridad Pública, la Procuraduría, el IAAM , el INDEPEDI y el Consejo Ciudadano.
 
-T Í T U L O S E G U N D O F A C U L T A D E S Y A T R I B U C I O N E S
+### TÍTULO SEGUNDO · FACULTADES Y ATRIBUCIONES
 
 ###### Artículo 5.
 
@@ -170,7 +172,7 @@ II. Proporcionar el informe requerido por la Secretaría de Desarrollo Social, a
 
 III. Las demás que le atribuyan expresamente las Leyes y ordenamientos jurídicos aplicables.
 
-T Í T U L O T E R C E R O D E L R E G I S T R O D E L A S P E R S O N A S Q U E S E I N C O R P O R E N A L S I S T E M A A L E R T A S O C I A L C D M X
+### TÍTULO TERCERO · DEL REGISTRO DE LAS PERSONAS QUE SE INCORPOREN AL SISTEMA ALERTA SOCIAL CDMX
 
 ###### Artículo 12.
 
@@ -206,7 +208,7 @@ La información contenida en el Registro no podrá ser destinada a otro fin que 
 
 La información contenida en el Registro de las personas que se incorporen al Sistema Alerta Social CDMX será pública con las reservas y los criterios de confidencialidad que prevé la Ley de Transparencia, Acceso a la Información Pública y Rendición de Cuentas de la Ciudad de México, así como la Ley de Protección de Datos Personales de la Ciudad de México.
 
-T Í T U L O C U A R T O D E L A O P E R A C I Ó N D E L S I S T E M A A L E R T A S O C I A L C D M X
+### TÍTULO CUARTO · DE LA OPERACIÓN DEL SISTEMA ALERTA SOCIAL CDMX
 
 ###### Artículo 18.
 
@@ -230,9 +232,7 @@ La actuación y mecanismos de colaboración de las instancias participantes se e
 
 En caso de alguna situación de emergencia o extravío, cuando no se encuentre a la persona de contacto del usuario del Sistema, se actuará conforme a los protocolos establecidos de la institución correspondiente.
 
-T Í T U L O Q U I N T O
-
-D E L A S S A N C I O N E S A P L I C A B L E S A L O S S E R V I D O R E S P Ú B L I C O S R E S P O N S A B L E S D E A P L I C A R L A P R E S E N T E L E Y
+### TÍTULO QUINTO · DE LAS SANCIONES APLICABLES A LOS SERVIDORES PÚBLICOS RESPONSABLES DE APLICAR LA PRESENTE LEY
 
 ###### Artículo 23.
 

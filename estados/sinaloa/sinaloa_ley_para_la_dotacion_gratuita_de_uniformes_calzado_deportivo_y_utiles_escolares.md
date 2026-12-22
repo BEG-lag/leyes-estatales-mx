@@ -284,9 +284,7 @@ La Secretaría de Transparencia y Rendición de Cuentas
 
 JUAN ALFONSO MEJÍA LÓPEZ
 
-\--------------------------------------------
-
-ARTÍCULOS TRANSITORIOS DE LAS REFORMAS
+**ARTÍCULOS TRANSITORIOS DE LAS REFORMAS**
 
 (Decreto No. 483 de fecha 16 de julio de 2020, publicado en el P.O. No. 098 de fecha 14 de agosto de 2020) NOTA: Las adiciones referentes a la presente Ley se encuentran contenidas en el artículo primero de contenido.
 

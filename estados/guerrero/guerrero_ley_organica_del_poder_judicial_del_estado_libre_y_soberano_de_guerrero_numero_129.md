@@ -948,7 +948,7 @@ V.- De los demás asuntos que les competan de acuerdo con las leyes.
 
 Los Jueces de Primera Instancia con competencia en materia penal tendrán, a su vez, competencia para conocer de la materia de justicia para adolescentes en los términos que determine el Pleno del Tribunal Superior de Justicia del Estado conforme a sus atribuciones y siempre que cumplan con los requisitos establecidos en la Ley de la materia.
 
-*ARTICULO REFORMADO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE*
+*ARTICULO REFORMADO, P.O. No. 61 ALCANCE III, DE FECHA VIERNES 01 DE AGOSTO DE 2014*
 
 ###### ARTÍCULO 40 Bis.
 
@@ -2960,7 +2960,7 @@ TERCERO.- Comuníquese al Poder Judicial del Estado Libre y Soberano de Guerrero
 
 CUARTO.- Colóquese y publíquese en la página de la Gaceta Parlamentaria del Congreso del estado de Guerrero, así como en las diferentes Redes Sociales del mismo, para su mayor difusión y conocimiento.
 
-12.- DECRETO NÚMERO 177, POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES A LA LEY ORGÁNICA DEL PODER JUDICIAL DEL ESTADO LIBRE Y SOBERANO DE GUERRERO, NÚMERO 129, EN MATERIA DE JUSTICIA LABORAL. (Se reforman los artículos 1º, 5o, segundo párrafo; 33, segundo y cuarto párrafo, (recorriéndose el actual segundo párrafo a tercer párrafo; 35, párrafo primero; 35 Ter, séptimo párrafo; 44, primer párrafo y fracciones I, VI, IX; 53, 57, primer párrafo; 60; 64, 66, 67, 68, primer párrafo; 70, fracciones IV y VI; 106, fracción VI; 107, primer párrafo; 115, primer párrafo, y 141, primer párrafo, de la Ley Orgánica del Poder Judicial del Estado Libre y Soberano de Guerrero Número 129; Se adicionan un tercer y cuarto párrafo al artículo 2, las fracciones VIII y IX al numeral 16, recorriéndose en su orden las subsiguientes; un segundo párrafo al artículo 32, recorriéndose el subsecuente en su orden; el artículo 40 Octies, el artículo 59 Bis, el numeral 59 Ter; una fracción VIII al primer párrafo del artículo 79, recorriéndose las subsecuentes en su orden, y los numerales 114 Bis, 114 Ter, 114 Quater y 114 Quinquies, de la Ley Orgánica del Poder Judicial del Estado Libre y Soberano de Guerrero Número
+12.- DECRETO NÚMERO 177, POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES A LA LEY ORGÁNICA DEL PODER JUDICIAL DEL ESTADO LIBRE Y SOBERANO DE GUERRERO, NÚMERO 129, EN MATERIA DE JUSTICIA LABORAL. (Se reforman los artículos 1º, 5o, segundo párrafo; 33, segundo y cuarto párrafo, (recorriéndose el actual segundo párrafo a tercer párrafo; 35, párrafo primero; 35 Ter, séptimo párrafo; 44, primer párrafo y fracciones I, VI, IX; 53, 57, primer párrafo; 60; 64, 66, 67, 68, primer párrafo; 70, fracciones IV y VI; 106, fracción VI; 107, primer párrafo; 115, primer párrafo, y 141, primer párrafo, de la Ley Orgánica del Poder Judicial del Estado Libre y Soberano de Guerrero Número 129; Se adicionan un tercer y cuarto párrafo al artículo 2, las fracciones VIII y IX al numeral 16, recorriéndose en su orden las subsiguientes; un segundo párrafo al artículo 32, recorriéndose el subsecuente en su orden; el artículo 40 Octies, el artículo 59 Bis, el numeral 59 Ter; una fracción VIII al primer párrafo del artículo 79, recorriéndose las subsecuentes en su orden, y los numerales 114 Bis, 114 Ter, 114 Quater y 114 Quinquies, de la Ley Orgánica del Poder Judicial del Estado Libre y Soberano de Guerrero Número 129).
 
 P.O. EDICIÓN No. 34, DE FECHA VIERNES 29 DE ABRIL DE 2022.
 

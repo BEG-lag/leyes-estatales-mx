@@ -1336,7 +1336,7 @@ II.- Se deroga.
 
 III.-En el caso de que el imputado haya sufrido, como consecuencia directa del hecho, un daño físico o psíquico, grave o irreparable que le incapacite para el ejercicio de sus ocupaciones ordinarias o cuando tratándose de un delito culposo haya sufrido un daño de carácter
 
-78 Fracción reformada el 14/sep/2012 79 Fracción derogada el 14/sep/2012 moral de difícil superación, que haga desproporcionada o inhumana la aplicación de la sanción;
+77 Párrafo reformado el 14/sep/2012 78 Fracción reformada el 14/sep/2012 79 Fracción derogada el 14/sep/2012 moral de difícil superación, que haga desproporcionada o inhumana la aplicación de la sanción;
 
 IV.- La pena o medida de seguridad que pueda imponerse por el hecho de cuya persecución se prescinde, carezca de importancia en consideración a la pena o medida de seguridad ya impuesta, o a la que se debe esperar por los restantes hechos, o la que se le impuso o se le impondría en un proceso tramitado en otro fuero o en otro país; y
 
@@ -1386,9 +1386,7 @@ Procedencia.
 
 En los casos en que el auto de vinculación a proceso se haya dictado por un delito que tenga una pena cuyo término medio aritmético no
 
-86 Artículo derogado el 14/sep/2012
-
-89 Párrafo derogado el 14/sep/2012 90 Denominación reformada el 14/sep/2012 exceda de cinco años de prisión y no se trate de delito grave, procederá la suspensión condicional del proceso, cuando se cumplan los requisitos siguientes:
+86 Artículo derogado el 14/sep/2012 87 Artículo reformado el 14/sep/2012 88 Artículo reformado el 14/sep/2012 89 Párrafo derogado el 14/sep/2012 90 Denominación reformada el 14/sep/2012 exceda de cinco años de prisión y no se trate de delito grave, procederá la suspensión condicional del proceso, cuando se cumplan los requisitos siguientes:
 
 I.- Que anteriormente el imputado no haya sido condenado por delito doloso o que ya haya sido beneficiario de la suspensión del proceso a prueba;
 
@@ -1590,9 +1588,7 @@ Plazo para los procedimientos de los medios alternativos.
 
 Los procedimientos para la aplicación de los medios alternativos no podrá durar más de treinta días naturales. Si a criterio del Ministerio Público existen actuaciones urgentes o inaplazables, éstas se realizarán siempre que no impliquen un acto de molestia que sea relevante para el imputado.
 
-106 Denominación reformada el 14/sep/2012
-
-111 Artículo derogado el 14/sep/2012 112 Denominación reformada el 14/sep/2012 Durante el plazo a que se refiere el párrafo anterior, se suspende el procedimiento y la prescripción de la acción penal.
+106 Denominación reformada el 14/sep/2012 107 Párrafo reformado el 14/sep/2012 108 Párrafo reformado el 14/sep/2012 109 Párrafo reformado el 14/sep/2012 110 Párrafo reformado el 14/sep/2012 111 Artículo derogado el 14/sep/2012 112 Denominación reformada el 14/sep/2012 Durante el plazo a que se refiere el párrafo anterior, se suspende el procedimiento y la prescripción de la acción penal.
 
 Intereses difusos.
 
@@ -1746,7 +1742,7 @@ Para efectos de este Código, se considera ofendido:
 
 I.- Al indirectamente afectado por el hecho que la ley señala como delito;
 
-121 Denominación reformada el 14/sep/2012 123 Denominación reformada el 14/sep/2012 125 Fracción reformada el 14/sep/2012
+121 Denominación reformada el 14/sep/2012 122 Artículo reformado el 14/sep/2012 123 Denominación reformada el 14/sep/2012 125 Fracción reformada el 14/sep/2012
 
 II.- A las agrupaciones, por los hechos que la ley señala como delitos que afecten intereses colectivos o difusos, siempre que su objeto se vincule directamente con aquéllos; y
 
@@ -2182,7 +2178,7 @@ Principio general.
 
 Las medidas cautelares contra el imputado son exclusivamente las autorizadas por este Código, tienen carácter excepcional y sólo
 
-146 Denominación reformada el 14/sep/2012 147 Denominación reformada el 14/sep/2012 pueden ser impuestas mediante resolución judicial, o por resolución del Ministerio Público en los casos de excepción previstos en este Código, en cualquier etapa del procedimiento y por el tiempo absolutamente indispensable, y tendrán como finalidades:
+145 Párrafo reformado el 14/sep/2012 146 Denominación reformada el 14/sep/2012 147 Denominación reformada el 14/sep/2012 pueden ser impuestas mediante resolución judicial, o por resolución del Ministerio Público en los casos de excepción previstos en este Código, en cualquier etapa del procedimiento y por el tiempo absolutamente indispensable, y tendrán como finalidades:
 
 I.-Asegurar la comparecencia del imputado en el juicio, y demás actos procesales que requieran su presencia;
 
@@ -2208,7 +2204,7 @@ El Juez valorará estos elementos de prueba conforme a las reglas generales esta
 
 En todos los casos la autoridad judicial deberá, antes de pronunciarse, convocar a una audiencia para oír a los intervinientes, y en su caso, para recibir directamente los datos o elementos de prueba.
 
-149 Fracción reformada el 14/sep/2012 150 Denominación reformada el 14/sep/2012 El Juez podrá utilizar la información que provea la oficina encargada de evaluación de riesgo y supervisión de imputados que al efecto se establezca.
+148 Párrafo reformado el 14/sep/2012 149 Fracción reformada el 14/sep/2012 150 Denominación reformada el 14/sep/2012 El Juez podrá utilizar la información que provea la oficina encargada de evaluación de riesgo y supervisión de imputados que al efecto se establezca.
 
 ###### ARTÍCULO 230 Bis.
 
@@ -2374,7 +2370,7 @@ Desarrollo de la audiencia.
 
 Se deroga.
 
-172 Fracción adicionada el 14/sep/2012 y reformada con fecha 22/mayo/2013 173 Fracción adicionada el 22/mayo/2013 174 Fracción adicionada el 22/mayo/2013 175 Denominación reformada el 14/sep/2012 177 Artículo derogado el 14/sep/2012 178 Artículo derogado el 14/sep/2012
+172 Fracción adicionada el 14/sep/2012 y reformada con fecha 22/mayo/2013 173 Fracción adicionada el 22/mayo/2013 174 Fracción adicionada el 22/mayo/2013 175 Denominación reformada el 14/sep/2012 176 Artículo reformado el 14/sep/2012 177 Artículo derogado el 14/sep/2012 178 Artículo derogado el 14/sep/2012
 
 ##### SECCIÓN SEGUNDA · MEDIDAS DE COERCIÓN PERSONAL
 
@@ -2492,7 +2488,7 @@ d) Daño en Propiedad Ajena, previsto en los artículos 412, 413, y la fracción
 
 e) Tortura, previsto en los artículos 449, 450, 451 y 452; y
 
-180 Párrafo reformado el 14/sep/2012 182 Párrafo derogado el 14/sep/2012 183 Fracción reformada el 14/sep/2012 184 Fracción reformada el 14/sep/2012 185 Inciso reformado el 14/sep/2012 186 Inciso reformado el 14/sep/2012 y 13/mar/2015 187 Inciso reformado el 14/sep/2012
+180 Párrafo reformado el 14/sep/2012 181 Párrafo reformado el 14/sep/2012 182 Párrafo derogado el 14/sep/2012 183 Fracción reformada el 14/sep/2012 184 Fracción reformada el 14/sep/2012 185 Inciso reformado el 14/sep/2012 186 Inciso reformado el 14/sep/2012 y 13/mar/2015 187 Inciso reformado el 14/sep/2012
 
 f) Evasión de presos previsto en el artículo 169.
 
@@ -2976,7 +2972,7 @@ II.- Se deroga.
 
 III.- Se deroga.
 
-210 Fracción derogada el 14/sep/2012 211 Fracción derogada el 14/sep/2012 Exámenes Corporales.
+208 Artículo reformado el 14/sep/2012 209 Párrafo reformado el 14/sep/2012 210 Fracción derogada el 14/sep/2012 211 Fracción derogada el 14/sep/2012 Exámenes Corporales.
 
 ###### ARTÍCULO 296.
 
@@ -3822,9 +3818,7 @@ IV.- Solicitar la suspensión del proceso.
 
 V. Se deroga.
 
-271 Párrafo adicionado el 14/sep/2012 272 Denominación reformada el 14/sep/2012
-
-275 Fracción reformada el 14/sep/2012 276 Fracción reformada el 14/sep/2012 El acusado o su defensor podrán formular observaciones al pronunciamiento del Ministerio Público al que se refiere el artículo 365, dentro del plazo de diez días.
+271 Párrafo adicionado el 14/sep/2012 272 Denominación reformada el 14/sep/2012 273 Artículo reformado el 14/sep/2012 274 Párrafo reformado el 14/sep/2012 275 Fracción reformada el 14/sep/2012 276 Fracción reformada el 14/sep/2012 El acusado o su defensor podrán formular observaciones al pronunciamiento del Ministerio Público al que se refiere el artículo 365, dentro del plazo de diez días.
 
 Contestación del Ministerio Público.
 
@@ -4728,7 +4722,7 @@ Sentencia.
 
 Si se comprueba la participación del imputado en los hechos, el Juez ordenará la medida de seguridad, según corresponda, en términos del Código Sustantivo.
 
-316 Artículo derogado el 14/sep/2012 317 Artículo derogado el 14/sep/2012 Trámite.
+314 Artículo reformado el 14/sep/2012 315 Artículo reformado el 14/sep/2012 316 Artículo derogado el 14/sep/2012 317 Artículo derogado el 14/sep/2012 Trámite.
 
 ###### ARTÍCULO 461.
 
@@ -5004,7 +4998,7 @@ El recurso de apelación se interpondrá por escrito ante el mismo Juez que dict
 
 Los agravios expresarán con claridad el perjuicio que la resolución le cause al recurrente y la exposición razonada de esa inconformidad.
 
-330 Fracción reformada el 14/sep/2012 331 Fracción reformada el 14/sep/2012 Si el Tribunal competente para conocer de la apelación tiene su sede en un lugar distinto al del proceso, los intervinientes deberán fijar un nuevo domicilio en la ubicación de aquél para recibir notificaciones o la forma para recibirlas.
+329 Párrafo reformado el 14/sep/2012 330 Fracción reformada el 14/sep/2012 331 Fracción reformada el 14/sep/2012 Si el Tribunal competente para conocer de la apelación tiene su sede en un lugar distinto al del proceso, los intervinientes deberán fijar un nuevo domicilio en la ubicación de aquél para recibir notificaciones o la forma para recibirlas.
 
 Efecto.
 
@@ -5266,7 +5260,7 @@ Intervención del Ministerio Público en la ejecución.
 
 El Ministerio Público intervendrá en los procedimientos de ejecución de la pena y de las disposiciones de la sentencia.
 
-344 Párrafo adicionado el 14/sep/2012 345 Artículo reformado el 17/jun/2011 347 Artículo adicionado el 17/jun/2011 348 Artículo adicionado el 14/sep/2012 Atribuciones de los Jueces de Ejecución.
+344 Párrafo adicionado el 14/sep/2012 345 Artículo reformado el 17/jun/2011 346 Párrafo reformado el 14/sep/2012 347 Artículo adicionado el 17/jun/2011 348 Artículo adicionado el 14/sep/2012 Atribuciones de los Jueces de Ejecución.
 
 ###### ARTÍCULO 517.
 
@@ -5512,7 +5506,7 @@ Si durante la ejecución de la pena privativa de libertad, el sentenciado sufre 
 
 El tiempo de internación se computará a los fines de la pena, siempre que el sentenciado esté privado de libertad.
 
-370 Artículo derogado el 17/jun/2011 371 Artículo reformado el 17/jun/2011 Cuidado o vigilancia de personas.
+369 Párrafo reformado el 14/sep/2012 370 Artículo derogado el 17/jun/2011 371 Artículo reformado el 17/jun/2011 Cuidado o vigilancia de personas.
 
 ###### ARTÍCULO 538.
 
@@ -5542,7 +5536,7 @@ Decomiso.
 
 Se deroga.
 
-373 Artículo reformado el 17/jun/2011 375 Artículo derogado el 17/jun/2011 Restitución y retención de bienes asegurados.
+372 Artículo reformado el 14/sep/2012 373 Artículo reformado el 17/jun/2011 375 Artículo derogado el 17/jun/2011 Restitución y retención de bienes asegurados.
 
 ###### ARTÍCULO 543.
 

@@ -660,9 +660,7 @@ Profr. Hernán Villatoro Barrios. Lic. Kira Iris San.
 
 HISTORIAL DE DECRETOS DE REFORMA:
 
-Ley por el que se crea la Comisión de Arbitraje Médico
-
-Ley publicada POE 04-07-2017. Decreto 065
+Ley por el que se crea la Comisión de Arbitraje Médico del Estado de Quintana Roo Ley publicada POE 04-07-2017. Decreto 065
 
 Fecha de publicación Decreto y Artículos Reformados:
 

@@ -4,7 +4,7 @@ slug: guanajuato_ley_de_cambio_climatico_para_el_estado_de_guanajuato_y_sus_muni
 kind: ley
 jurisdiction: Guanajuato
 last_reform: '2026-07-08'
-articles: 130
+articles: 141
 source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3729/25ec30d1-186f-4f38-91c4-dacb232ecf81.doc
 publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
@@ -2030,21 +2030,27 @@ Responsabilidad
 
 La elaboración del Balance Estatal de Energía estará a cargo de la Secretaría, y deberá sujetarse a los términos establecidos en la presente Ley y el reglamento.
 
+###### Artículo 64 sexdecies.
+
 Utilización
 
-Artículo 64 sexdecies. La Secretaría podrá utilizar la información del Balance Estatal de Energía como información de soporte para la integración del Programa de Diversificación y Eficiencia Energética así como de la Plataforma de Información Ambiental.
+La Secretaría podrá utilizar la información del Balance Estatal de Energía como información de soporte para la integración del Programa de Diversificación y Eficiencia Energética así como de la Plataforma de Información Ambiental.
 
 *SECCIÓN ADICIONADA CON LOS ARTÍCULOS 64 SEPTENDECIES, 64 OCTODECIES, 64 NOVODECIES, 64 VICIES Y 64 UNVECIES, P.O. 07 DE JUNIO DE 2024*
 
 ##### Sección Décima · Prospectiva de Oferta y Demanda Energética Estatal
 
+###### Artículo 64 septendecies.
+
 Objeto
 
-Artículo 64 septendecies. La Prospectiva de Oferta y Demanda Energética tiene por objeto identificar la evolución del comportamiento de la demanda y oferta de los energéticos relevantes en un horizonte de mediano y largo plazo de una forma tendencial para los distintos sectores productivos del Estado de Guanajuato, para fines de toma de decisiones en cuanto a acciones de mitigación se refiere en el desarrollo de políticas públicas.
+La Prospectiva de Oferta y Demanda Energética tiene por objeto identificar la evolución del comportamiento de la demanda y oferta de los energéticos relevantes en un horizonte de mediano y largo plazo de una forma tendencial para los distintos sectores productivos del Estado de Guanajuato, para fines de toma de decisiones en cuanto a acciones de mitigación se refiere en el desarrollo de políticas públicas.
+
+###### Artículo 64 octodecies.
 
 Objetivos
 
-Artículo 64 octodecies. Son objetivos de la Prospectiva de Oferta y Demanda Energética Estatal los siguientes:
+Son objetivos de la Prospectiva de Oferta y Demanda Energética Estatal los siguientes:
 
 I. Evaluar los escenarios posibles de los consumos energéticos relevantes y estratégicos en Guanajuato, tomando en consideración, la dinámica socio - económica –climática de la entidad y del país en el presente y a futuro;
 
@@ -2052,29 +2058,39 @@ II. Contribuir a la preparación y la formulación de políticas energéticas y 
 
 III. Brindar insumos calificados de información y conocimiento para el desarrollo futuro y la planificación de largo plazo a fin de dar respuesta a los grandes desafíos energéticos y climáticos en la entidad.
 
+###### Artículo 64 novodecies.
+
 Contenido y actualización
 
-Artículo 64 novodecies. El contenido y la actualización de la Prospectiva Energética, se realizará conforme a lo establecido en el reglamento.
+El contenido y la actualización de la Prospectiva Energética, se realizará conforme a lo establecido en el reglamento.
+
+###### Artículo 64 vicies.
 
 Responsabilidad
 
-Artículo 64 vicies. La elaboración de la Prospectiva de Oferta y Demanda Energética Estatal, estará a cargo de la Secretaría y deberá sujetarse a los términos establecidos en la presente Ley y su reglamento.
+La elaboración de la Prospectiva de Oferta y Demanda Energética Estatal, estará a cargo de la Secretaría y deberá sujetarse a los términos establecidos en la presente Ley y su reglamento.
 
 Uso
 
-Artículo 64 unvicies. La Secretaría podrá utilizar la información de la Prospectiva de Oferta y Demanda Energética Estatal como información de soporte para la integración del Programa de Diversificación y Eficiencia Energética, así como de la Plataforma de Información Ambiental.
+###### Artículo 64 unvicies.
+
+La Secretaría podrá utilizar la información de la Prospectiva de Oferta y Demanda Energética Estatal como información de soporte para la integración del Programa de Diversificación y Eficiencia Energética, así como de la Plataforma de Información Ambiental.
 
 *SECCIÓN ADICIONADA CON LOS ARTÍCULOS 64 DUOVICIES, 64 TERVICIES, 64 QUATERVICIES, 64 QUINVICIES Y 64 SEXVICIES, P.O. 07 DE JUNIO DE 2024*
 
 ##### Sección Undécima · Potencial de Energías Renovables del Estado
 
+###### Artículo 64 duovicies.
+
 Objeto
 
-Artículo 64 duovicies. El Potencial de Energías Renovables del Estado tiene por objeto determinar la valoración técnica de la explotación de los distintos recursos energéticos renovables en la entidad para su aprovechamiento en la generación de energía, principalmente de electricidad, para beneficio de los distintos sectores de la sociedad, contribuyendo en la sustentabilidad de la entidad, al incrementar la producción de energía limpia, diversificando la matriz energética en la entidad.
+El Potencial de Energías Renovables del Estado tiene por objeto determinar la valoración técnica de la explotación de los distintos recursos energéticos renovables en la entidad para su aprovechamiento en la generación de energía, principalmente de electricidad, para beneficio de los distintos sectores de la sociedad, contribuyendo en la sustentabilidad de la entidad, al incrementar la producción de energía limpia, diversificando la matriz energética en la entidad.
+
+###### Artículo 64 tervicies.
 
 Objetivos
 
-Artículo 64 tervicies. Son objetivos del Potencial de Energías Renovables del Estado los siguientes:
+Son objetivos del Potencial de Energías Renovables del Estado los siguientes:
 
 I. Conocer el marco regulatorio actual con el que actualmente se rigen la implementación de proyectos para el aprovechamiento de las fuentes renovables de energía en la entidad;
 
@@ -2086,17 +2102,23 @@ IV. Conocer la capacidad instalada y de generación, por tipo de fuente, de los 
 
 V. Contar con un instrumento de consulta para la implementación de proyectos de generación eléctrica mediante fuentes renovables de energía, que permita conocer con cierta precisión, el recurso energético renovable en una zona geográfica específica en la entidad, así como el potencial estimado para su ampliación.
 
+###### Articulo 64 quatervicies.
+
 Contenido y actualización
 
-Articulo 64 quatervicies. El contenido y la actualización del Potencial de Energías Renovables, se realizará conforme a lo establecido en el reglamento.
+El contenido y la actualización del Potencial de Energías Renovables, se realizará conforme a lo establecido en el reglamento.
+
+###### Artículo 64 quinvicies.
 
 Responsabilidad
 
-Artículo 64 quinvicies. La elaboración del Potencial de Energías Renovables del Estado estará a cargo de la Secretaría y deberá sujetarse a lo establecido en la Ley y el reglamento.
+La elaboración del Potencial de Energías Renovables del Estado estará a cargo de la Secretaría y deberá sujetarse a lo establecido en la Ley y el reglamento.
 
 Uso
 
-Artículo 64 sexvicies. La Secretaría podrá utilizar la información derivada del Potencial de Energías Renovables del Estado como información de soporte para la integración del Programa de Diversificación y Eficiencia Energética, así como de la Plataforma Ambiental.
+###### Artículo 64 sexvicies.
+
+La Secretaría podrá utilizar la información derivada del Potencial de Energías Renovables del Estado como información de soporte para la integración del Programa de Diversificación y Eficiencia Energética, así como de la Plataforma Ambiental.
 
 *CAPITULO REFORMADO EN SU DENOMINACIÓN, P.O. 07 DE JUNIO DE 2024*
 

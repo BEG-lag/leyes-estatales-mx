@@ -1048,11 +1048,11 @@ VIII.- Cripta o nicho construido | \$ | 2,500.00
 
 ###### Artículo 36.
 
-El derecho por acceso a la información pública que proporciona la Unidad de Transparencia municipal será́ gratuita.
+El derecho por acceso a la información pública que proporciona la Unidad de Transparencia municipal será gratuita.
 
-La Unidad de Transparencia municipal únicamente podrá́ requerir pago por concepto de costo de recuperación cuando la información requerida sea entregada en documento impreso proporcionado por el Ayuntamiento y sea mayor a 20 hojas simples o certificadas, o cuando el solicitante no proporcione el medio físico, electrónico o magnético a través del cual se le haga llegar dicha información.
+La Unidad de Transparencia municipal únicamente podrá requerir pago por concepto de costo de recuperación cuando la información requerida sea entregada en documento impreso proporcionado por el Ayuntamiento y sea mayor a 20 hojas simples o certificadas, o cuando el solicitante no proporcione el medio físico, electrónico o magnético a través del cual se le haga llegar dicha información.
 
-El costo de recuperación que deberá́ cubrir el solicitante por la modalidad de entrega de reproducción de la información a que se refiere este Capítulo, no podrá́ ser superior a la suma del precio total del medio utilizado, y será́ de acuerdo con la siguiente tabla:
+El costo de recuperación que deberá cubrir el solicitante por la modalidad de entrega de reproducción de la información a que se refiere este Capítulo, no podrá ser superior a la suma del precio total del medio utilizado, y será de acuerdo con la siguiente tabla:
 
 I.- Copia simple tamaño carta | \$ | 1.00
 
@@ -1194,9 +1194,9 @@ Son ingresos extraordinarios los empréstitos, los subsidios y los decretados ex
 
 ## TRANSITORIOS
 
-Artículo único.- Para poder percibir aprovechamientos vía infracciones por faltas administrativas, el Ayuntamiento deberá́ contar con los reglamentos municipales respectivos, los que establecerán los montos de las sanciones correspondientes.
+Artículo único.- Para poder percibir aprovechamientos vía infracciones por faltas administrativas, el Ayuntamiento deberá contar con los reglamentos municipales respectivos, los que establecerán los montos de las sanciones correspondientes.
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero. Este decreto y las leyes contenidas en él, entrarán en vigor el día primero de enero del año dos mil veintiseis, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán, y tendrán vigencia hasta el treinta y uno de diciembre del mismo año.
 

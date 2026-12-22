@@ -520,9 +520,13 @@ Diputado Presidente: Diputada Secretaria:
 
 C. Mario Machuca Sánchez. Lic. Suemy Graciela Fuentes Manrique.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+## TRANSITORIOS
+
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 040 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 17 DE ENERO DE 2017.
+
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor a partir del 1o. de enero de 2017, previa publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -536,7 +540,7 @@ C. Laura Esther Beristain Navarrete. Profr. Ramón Javier Padilla Balam.
 
 DECRETO 136 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 27 DE DICIEMBRE DE 2017.
 
-## TRANSITORIOS
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor a partir del 1° de enero de 2018, previa publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -546,7 +550,9 @@ Salón de Sesiones del Honorable Poder Legislativo, en la ciudad de Chetumal, ca
 
 Diputado Presidente: Diputada Secretaria:
 
-Lic. Fernando Levin Zelaya Espinoza. C. Eugenia Guadalupe Solís. DECRETO 275 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 20 DE DICIEMBRE DE
+Lic. Fernando Levin Zelaya Espinoza. C. Eugenia Guadalupe Solís. DECRETO 275 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 20 DE DICIEMBRE DE 2018.
+
+**TRANSITORIOS**
 
 PRIMERO. El presente decreto entrará en vigor a partir del 1o. de enero de 2019, previa publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -572,7 +578,9 @@ Diputado Presidente: Diputada Secretaria:
 
 C. Roberto Erales Jiménez Lic. Kira Iris San
 
-DECRETO 031 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 23 DE DICIEMBRE DE
+DECRETO 031 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 23 DE DICIEMBRE DE 2022.
+
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor a partir del 1º de enero de 2023.
 
@@ -620,7 +628,9 @@ Diputada Presidenta: Diputado Secretario:
 
 Lic. Silvia Dzul Sánchez. Lic. Jorge Armando Cabrera Tinajero.
 
-DECRETO 294 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 16 DE DICIEMBRE DE
+DECRETO 294 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 16 DE DICIEMBRE DE 2026.
+
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor el primer día del mes de enero de 2027, previa publicación en el Periódico Oficial del Estado de Quintana Roo.
 

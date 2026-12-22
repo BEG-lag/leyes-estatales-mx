@@ -4,7 +4,7 @@ slug: ciudad_de_mexico_ley_de_la_sala_constitucional_del_poder_judicial_de_la_ci
 kind: ley
 jurisdiction: Ciudad de México
 last_reform: '2019-11-15'
-articles: 143
+articles: 147
 source: https://www.congresocdmx.gob.mx/archivo-120fa509a0f7811856d87a4ea00ab1ff05783528.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
@@ -13,6 +13,26 @@ audit_date: '2026-12-19'
 ---
 
 # Ley de la Sala Constitucional del Poder Judicial de la Ciudad de México
+
+### TÍTULO PRIMERO · DISPOSICIONES COMUNES
+
+#### CAPÍTULO I · Disposiciones Generales
+
+###### Artículo 1.
+
+Se deroga
+
+###### Artículo 2.
+
+Se deroga
+
+###### Artículo 3.
+
+Se deroga
+
+###### Artículo 4.
+
+Se deroga
 
 ###### Artículo 5.
 
@@ -34,7 +54,7 @@ Se deroga
 
 Se deroga
 
-C A P Í T U L O I I D e l o s t é r m i n o s
+#### CAPÍTULO II · De los términos
 
 ###### Artículo 10.
 
@@ -64,7 +84,7 @@ Las audiencias se celebrarán con o sin la presencia de las partes.
 
 A falta de disposición expresa, se estará a las prevenciones del Código de Procedimientos Civiles de la Ciudad de México y los principios generales del derecho.
 
-C A P Í T U L O I I I D e l a s n o t i f i c a c i o n e s
+#### CAPÍTULO III · De las notificaciones
 
 ###### Artículo 15.
 
@@ -88,7 +108,7 @@ Las notificaciones que no fueren hechas en la forma establecida en este capítul
 
 Cuando alguna de las partes radique fuera del lugar de residencia de la Sala Constitucional, las promociones se tendrán por presentadas en tiempo si los escritos u oficios relativos se depositan dentro de los términos legales en las oficinas de correos, mediante pieza certificada con acuse de recibo o se envíen desde la oficina de telégrafos que corresponda al lugar de su residencia.
 
-C A P Í T U L O I V D e l o s m e d i o s d e a p r e m i o
+#### CAPÍTULO IV · De los medios de apremio
 
 ###### Artículo 19.
 
@@ -104,7 +124,7 @@ IV. Auxilio de la fuerza pública; y
 
 V. Arresto hasta por treinta y seis horas.
 
-C A P Í T U L O V D e l a s p a r t e s
+#### CAPÍTULO V · De las partes
 
 ###### Artículo 20.
 
@@ -134,9 +154,9 @@ Si no hacen la designación, se les mandará prevenir desde el primer auto para 
 
 El magistrado instructor puede ordenar la intervención en el procedimiento de cualquier persona, cuando estime necesaria su presencia para decidir válidamente la cuestión planteada.
 
-C A P Í T U L O V I D e l o s i n c i d e n t e s
+#### CAPÍTULO VI · De los incidentes
 
-S e c c i ó n I D e l o s i n c i d e n t e s d e e s p e c i a l p r o n u n c i a m i e n t o
+##### Sección I · De los incidentes de especial pronunciamiento
 
 ###### Artículo 24.
 
@@ -148,7 +168,7 @@ Los incidentes de especial pronunciamiento podrán promoverse por las partes ant
 
 Los incidentes se sustanciarán en una audiencia en la que el magistrado instructor recibirá las pruebas y los alegatos de las partes y dictará la resolución que corresponda.
 
-S e c c i ó n I I D e l a s u s p e n s i ó n
+##### Sección II · De la suspensión
 
 ###### Artículo 26.
 
@@ -176,7 +196,7 @@ Si la suspensión hubiere sido concedida por la Sala Constitucional al resolver 
 
 Para el otorgamiento de la suspensión deberán tomarse en cuenta las circunstancias y características particulares del medio de control constitucional de que se trate. El auto o la interlocutoria mediante el cual se otorgue, deberá señalar con precisión los alcances y efectos de la suspensión, las autoridades obligadas a cumplirlas, los actos suspendidos, el territorio respecto del cual opere, el día en que deba surtir sus efectos y, en su caso, los requisitos para su cumplimiento.
 
-C A P Í T U L O V I I D e l a i m p r o c e d e n c i a y d e l s o b r e s e i m i e n t o
+#### CAPÍTULO VII · De la improcedencia y del sobreseimiento
 
 ###### Artículo 31.
 
@@ -218,7 +238,7 @@ V. Tratándose de particulares, el actor falleciere durante el proceso, siempre 
 
 El sobreseimiento no prejuzga sobre la responsabilidad en que haya incurrido la autoridad responsable al ordenar o ejecutar el acto reclamado.
 
-C A P Í T U L O V I I I D e l a d e m a n d a y c o n t e s t a c i ó n
+#### CAPÍTULO VIII · De la demanda y contestación
 
 ###### Artículo 34.
 
@@ -258,7 +278,7 @@ La reconvención sólo será procedente en la controversia constitucional. En ca
 
 Las demandas de las promociones sujetas a término podrán presentarse fuera del horario laboral de la Sala Constitucional, en la Oficialía de Partes Común para la Sala Constitucional y la Sala Laboral del Poder Judicial de la Ciudad de México.
 
-C A P Í T U L O I X D e l a s r e g l a s c o m u n e s e n l a i n s t r u c c i ó n
+C A P Í T U L O I X De las reglas comunes en la instrucción
 
 ###### Artículo 38.
 
@@ -320,7 +340,7 @@ Una vez concluida la audiencia, el magistrado instructor someterá a la consider
 
 No procederá la acumulación de procedimientos de medios de control constitucional, pero cuando exista conexidad entre dos o más de ellos y su estado procesal lo permita, podrá acordarse que se resuelvan en la misma sesión.
 
-C A P Í T U L O X D e l a s S e n t e n c i a s
+C A P Í T U L O X De las Sentencias
 
 ###### Artículo 52.
 
@@ -378,7 +398,7 @@ Dictada la sentencia, el Presidente de la Sala Constitucional ordenará notifica
 
 Las sentencias producirán sus efectos a partir de la fecha que determine la Sala Constitucional. La declaración de invalidez en las sentencias no tendrá efectos retroactivos, salvo en materia penal, en la que regirán los principios generales y disposiciones legales aplicables de esta materia.
 
-C A P Í T U L O X I D e l a e j e c u c i ó n d e s e n t e n c i a s
+C A P Í T U L O X I De la ejecución de sentencias
 
 ###### Artículo 60.
 
@@ -408,9 +428,9 @@ Cuando en términos de los artículos 60 y 61, la Sala Constitucional hiciere un
 
 No podrá archivarse ningún expediente sin que quede cumplida la sentencia o se hubiere extinguido la materia de la ejecución.
 
-C A P Í T U L O X I I D e l o s r e c u r s o s
+#### CAPÍTULO XII · De los recursos
 
-S e c c i ó n I D e l a r e c l a m a c i ó n
+##### Sección I · De la reclamación
 
 ###### Artículo 65.
 
@@ -444,7 +464,7 @@ El recurso de reclamación se promoverá ante el Presidente de la Sala Constituc
 
 Cuando el recurso de reclamación se interponga sin motivo, se impondrá al recurrente o a su representante, a su abogado o a ambos, multa de diez a ciento veinte veces la unidad de cuenta para Ciudad de México.
 
-S e c c i ó n I I D e l a q u e j a
+##### Sección II · De la queja
 
 ###### Artículo 69.
 
@@ -482,9 +502,9 @@ b) Cuando sea injustificado o hubiera transcurrido el plazo sin que se hubiese c
 
 Las mismas providencias se tomarán respecto del superior jerárquico de la autoridad responsable si hubiese incurrido en responsabilidad, así como de los titulares que, habiendo ocupado con anterioridad el cargo de la autoridad responsable, hubieran incumplido la ejecutoria.
 
-T Í T U L O S E G U N D O D E R O G A D O
+### TÍTULO SEGUNDO · DEROGADO
 
-C A P Í T U L O I D e r o g a d o
+#### CAPÍTULO I · Derogado
 
 ###### Artículo 73.
 
@@ -506,9 +526,7 @@ Se deroga
 
 Se deroga
 
-C A P Í T U L O I I
-
-D e r o g a d o
+#### CAPÍTULO II · Derogado
 
 ###### Artículo 78.
 
@@ -558,7 +576,7 @@ Se deroga
 
 Se deroga
 
-C A P Í T U L O I I I D e r o g a d o
+#### CAPÍTULO III · Derogado
 
 ###### Artículo 90.
 
@@ -592,7 +610,7 @@ Se deroga
 
 Se deroga
 
-C A P Í T U L O I V D e r o g a d o
+#### CAPÍTULO IV · Derogado
 
 ###### Artículo 98.
 
@@ -646,7 +664,7 @@ Se deroga
 
 Se deroga
 
-C A P Í T U L O V D e r o g a d o
+#### CAPÍTULO V · Derogado
 
 ###### Artículo 111.
 
@@ -708,7 +726,7 @@ Se deroga
 
 Se deroga
 
-C A P Í T U L O V I D e r o g a d o
+#### CAPÍTULO VI · Derogado
 
 ###### Artículo 126.
 
@@ -746,7 +764,7 @@ Se deroga
 
 Se deroga
 
-C A P Í T U L O V I I D e r o g a d o
+#### CAPÍTULO VII · Derogado
 
 ###### Artículo 135.
 
@@ -784,7 +802,7 @@ Se deroga
 
 Se deroga
 
-C A P Í T U L O V I I I D e l a s D e c l a r a t o r i a s d e I n c o n s t i t u c i o n a l i d a d
+#### CAPÍTULO VIII · De las Declaratorias de Inconstitucionalidad
 
 ###### Artículo 144.
 
@@ -802,7 +820,7 @@ Cuando se trate de controversias que versen sobre disposiciones locales de cará
 
 La declaratoria de inconstitucionalidad se remitirá al titular de la Gaceta Oficial de la Ciudad de México para su publicación dentro del plazo de siete días hábiles.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. - Publíquese en la Gaceta Oficial de la Ciudad de México y en el Diario Oficial de la Federación para su mayor difusión.
 
@@ -814,7 +832,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los tres días del mes de mayo del año dos mil dieciocho.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.- EL SECRETARIO DE GOBIERNO, GUILLERMO OROZCO LORETO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO TRANSITORIO SEGUNDO DE LA LEY DE LA SALA CONSTITUCIONAL DEL PODER JUDICIAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL DÍA 26 DE ABRIL DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO TRANSITORIO SEGUNDO DE LA LEY DE LA SALA CONSTITUCIONAL DEL PODER JUDICIAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL DÍA 26 DE ABRIL DE 2019.**
 
 PRIMERO. Publíquese en la Gaceta Oficial de la Ciudad de México.
 

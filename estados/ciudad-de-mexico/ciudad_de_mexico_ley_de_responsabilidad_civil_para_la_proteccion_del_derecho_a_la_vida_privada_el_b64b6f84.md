@@ -14,6 +14,10 @@ audit_date: '2026-12-19'
 
 # Ley de Responsabilidad Civil para la Protección del Derecho a la Vida Privada, el Honor y la Propia Imagen en el Distrito Federal
 
+### TÍTULO PRIMERO · DISPOSICIONES COMUNES
+
+#### CAPÍTULO I · Disposiciones Generales
+
 ###### Artículo 1.
 
 Las disposiciones de esta ley son de orden e interés público y de observancia general en el Distrito Federal, y se inspiran en la protección de los Derechos de la Personalidad a nivel internacional reconocidos en los términos del artículo 133 de la Constitución Política de los Estados Unidos Mexicanos.
@@ -66,9 +70,9 @@ VII. Figura pública: La persona que posee notoriedad o trascendencia colectiva,
 
 El ejercicio de la libertad de expresión y el derecho a la información y el derecho a informar se debe ejercitar en armonía con los derechos de personalidad.
 
-T Í T U L O S E G U N D O V I D A P R I V A D A , H O N O R Y P R O P I A I M A G E N
+### TÍTULO SEGUNDO · VIDA PRIVADA, HONOR Y PROPIA IMAGEN
 
-C A P Í T U L O I V i d a P r i v a d a
+#### CAPÍTULO I · Vida Privada
 
 ###### Artículo 9.
 
@@ -86,7 +90,7 @@ Como parte de la vida privada se tendrá derecho a la intimidad que comprende co
 
 Los hechos y datos sobre la vida privada ajena no deben constituir materia de información. No pierde la condición de íntimo ni de vida privada aquello que ilícitamente es difundido.
 
-C A P Í T U L O I I D e r e c h o a l H o n o r
+#### CAPÍTULO II · Derecho al Honor
 
 ###### Artículo 13.
 
@@ -102,7 +106,7 @@ El carácter molesto e hiriente de una información no constituye en sí un lím
 
 En ningún caso se considerará como ofensas al honor, los juicios desfavorables de la crítica literaria, artística, histórica, científica o profesional; el concepto desfavorable expresado en cumplimiento de un deber o ejerciendo un derecho siempre que el modo de proceder o la falta de reserva, cuando debió haberla, no demuestre un propósito ofensivo.
 
-C A P Í T U L O I I I P r o p i a I m a g e n
+#### CAPÍTULO III · Propia Imagen
 
 ###### Artículo 16.
 
@@ -134,9 +138,9 @@ II. La utilización de la caricatura de dichas personas, de acuerdo con el uso s
 
 III. La información gráfica sobre un suceso o acontecimiento público cuando la imagen de una persona determinada aparezca como meramente accesoria.
 
-T Í T U L O T E R C E R O A F E C T A C I Ó N A L P A T R I M O N I O M O R A L
+### TÍTULO TERCERO · AFECTACIÓN AL PATRIMONIO MORAL
 
-C A P Í T U L O I E l D a ñ o a l P a t r i m o n i o M o r a l
+#### CAPÍTULO I · El Daño al Patrimonio Moral
 
 ###### Artículo 22.
 
@@ -156,7 +160,7 @@ No se considerará que se causa daño al patrimonio moral cuando se emitan opini
 
 Las imputaciones de hechos o actos que se expresen con apego a la veracidad, y sean de interés público tampoco podrán ser motivo de afectación al patrimonio moral.
 
-C A P Í T U L O I I A f e c t a c i ó n e n c u a n t o a P r o p i a I m a g e n
+#### CAPÍTULO II · Afectación en cuanto a Propia Imagen
 
 ###### Artículo 26.
 
@@ -168,7 +172,7 @@ La utilización del nombre, de la voz o de la imagen de una persona con fines pe
 
 No se reputarán intromisiones ilegítimas las actuaciones autorizadas o acordadas por la Autoridad competente de acuerdo con la ley, ni cuando predomine un interés público, histórico, científico o cultural.
 
-C A P Í T U L O I I I M a l i c i a E f e c t i v a
+#### CAPÍTULO III · Malicia Efectiva
 
 ###### Artículo 28.
 
@@ -210,9 +214,7 @@ II. Los datos sobre acontecimientos naturales, sociales, políticos, económicos
 
 III. Aquella información que sea útil para la toma de decisiones de las personas, para ejercer derechos y cumplir obligaciones en una sociedad democrática.
 
-T Í T U L O C U A R T O
-
-M E D I O S D E D E F E N S A D E L D E R E C H O A L A V I D A P R I V A D A , A L H O N O R Y L A P R O P I A I M A G E N
+### TÍTULO CUARTO · MEDIOS DE DEFENSA DEL DERECHO A LA VIDA PRIVADA, AL HONOR Y LA PROPIA IMAGEN
 
 ###### Artículo 35.
 
@@ -240,7 +242,7 @@ La valoración del daño al patrimonio moral debe ser realizada tomando en cuent
 
 Las acciones para exigir la reparación del daño contenidas en la presente ley prescribirán a los dos años de la fecha en que se causó efectivamente el daño que contará a partir de la realización del acto que se presume ilícito.
 
-T Í T U L O Q U I N T O R E S P O N S A B I L I D A D E S Y S A N C I O N E S
+### TÍTULO QUINTO · RESPONSABILIDADES Y SANCIONES
 
 ###### Artículo 39.
 
@@ -284,7 +286,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veintisiete días
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b) de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II del Estatuto de Gobierno del Distrito Federal, y para su debida publicación y observancia, expido el presente Decreto Promulgatorio, en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México a los once días del mes de mayo del dos mil seis.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, ALEJANDRO DE JESÚS ENCINAS RODRÍGUEZ.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 

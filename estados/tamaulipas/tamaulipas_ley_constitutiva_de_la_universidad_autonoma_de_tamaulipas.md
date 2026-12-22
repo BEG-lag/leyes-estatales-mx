@@ -108,7 +108,7 @@ Por tanto, mando se imprima, publique, circule y se le dé el debido cumplimient
 
 Dado en el Palacio del Poder Ejecutivo, en Ciudad Victoria, Capital del Estado, a los cuatro días del mes de febrero de mil novecientos cincuenta y seis.- LIC. HORACIO TERÁN.- El Secretario General de Gobierno.- LIC PORFIRIO FLORES GARZA.- Rúbricas.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE 1967.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE 1967.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. 145, EXPEDIDO EL 11 DE MARZO DE 1967, Y PUBLICADO EN EL P.O. No. 21, DEL 15 DE MARZO DE 1967.
 

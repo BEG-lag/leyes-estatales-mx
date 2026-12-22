@@ -524,7 +524,7 @@ Decreto publicado el 25 de septiembre de 2010 en el P.O.E. No. 77
 
 ARTÍCULO UNDÉCIMO.- Se reforman los artículos 8, primer párrafo; 9; 24, fracciones III y IV; 28 y 41, primero y segundo párrafos; todos de la Ley Estatal de Protección a Testigos.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- La reforma prevista en el presente Decreto, entrará en vigor el día cinco de octubre de dos mil diez, previa su publicación en el Periódico Oficial del Estado.
 

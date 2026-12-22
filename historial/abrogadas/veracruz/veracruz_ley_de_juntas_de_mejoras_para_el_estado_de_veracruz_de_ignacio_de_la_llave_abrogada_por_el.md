@@ -347,7 +347,7 @@ María Elisa Manterola Sainz Diputada presidenta Rúbrica.
 
 Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/00001080 de los diputados presidenta y secretario de la Sexagésima Cuarta Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento.
 
-Residencia del Poder Ejecutivo Estatal, a los seis días del mes de agosto del año dos mil dieciocho. A t e n t a m e n t e
+Residencia del Poder Ejecutivo Estatal, a los seis días del mes de agosto del año dos mil dieciocho. Atentamente
 
 Miguel Ángel Yunes Linares Gobernador del Estado Rúbrica.
 

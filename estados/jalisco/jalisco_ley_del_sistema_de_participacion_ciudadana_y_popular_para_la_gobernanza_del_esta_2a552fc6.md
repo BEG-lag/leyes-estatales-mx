@@ -2218,7 +2218,7 @@ LEY DEL SISTEMA DE PARTICIPACIÓN CIUDADANA Y POPULAR PARA
 
 LA GOBERNANZA DEL ESTADO DE JALISCO
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27943/LXII/20
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27943/LXII/20**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
@@ -2226,7 +2226,7 @@ SEGUNDO. Para la instalación del primer Consejo de Participación Ciudadana y P
 
 Una vez hecho lo anterior, la Secretaría de Planeación y Participación Ciudadana y el Congreso del Estado procederán, respectivamente, en los términos de las fracciones III y IV, numeral 1, del artículo 13 de la Ley del Sistema de Participación Ciudadana y Popular para la Gobernanza del Estado de Jalisco.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28318/LXII/21
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28318/LXII/21**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 

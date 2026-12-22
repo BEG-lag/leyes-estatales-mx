@@ -4,7 +4,7 @@ slug: nuevo_leon_ley_de_emergencia_policial_reglamentaria_de_la_fraccion_xviii_d
 kind: ley
 jurisdiction: Nuevo León
 last_reform: '2010-10-29'
-articles: 7
+articles: 8
 source: https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY%20DE%20EMERGENCIA%20POLICIAL%20REGLAMENTARIA%20DEL%2085%20CONSTITUCIONAL%20LOCAL.doc
 publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
@@ -22,9 +22,11 @@ LEY PUBLICADA EN P.O. # 143 DEL DÍA 29 DE OCTUBRE DE 2010.
 
 EL C. RODRIGO MEDINA DE LA CRUZ, GOBERNADOR CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE NUEVO LEÓN, A TODOS SUS HABITANTES HAGO SABER: Que el H. Congreso del Estado ha tenido a bien decretar lo que sigue:
 
-D E C R E T O
+DECRETO
 
-Artículo Primero.- Se expide la Ley de Emergencia Policial, Reglamentaria de la fracción XVIII del Artículo 85 de la Constitución Política del Estado Libre y Soberano de Nuevo León, para quedar como sigue:
+###### Artículo Primero.
+
+Se expide la Ley de Emergencia Policial, Reglamentaria de la fracción XVIII del Artículo 85 de la Constitución Política del Estado Libre y Soberano de Nuevo León, para quedar como sigue:
 
 LEY DE EMERGENCIA POLICIAL, REGLAMENTARIA DE LA FRACCIÓN XVIII DEL ARTÍCULO 85 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE NUEVO LEÓN
 

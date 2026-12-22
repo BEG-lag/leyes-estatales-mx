@@ -1032,6 +1032,6 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 P. O DEL 22 DE MAYO DE 2025
 
-PRIMERO. El presente Decreto será́ vigente al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
+PRIMERO. El presente Decreto será vigente al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
 
 SEGUNDO. Se derogan las disposiciones que se opongan al presente Decreto.

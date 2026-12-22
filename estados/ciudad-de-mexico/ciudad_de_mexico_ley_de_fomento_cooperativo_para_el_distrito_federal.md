@@ -14,6 +14,8 @@ audit_date: '2026-12-19'
 
 # Ley de Fomento Cooperativo para el Distrito Federal
 
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
+
 ###### Artículo 1.
 
 La presente Ley es de orden público, interés social y de observancia general en la Ciudad de México.
@@ -142,9 +144,7 @@ Todo acto de interpretación de las disposiciones de la presente Ley, deberá at
 
 Son supletorias de la presente Ley, en materia administrativa, las disposiciones de la legislación local de la Ciudad de México y en materia cooperativa, las de carácter federal vigentes.
 
-C A P Í T U L O S E G U N D O
-
-D E L A S A U T O R I D A D E S E N M A T E R I A D E F O M E N T O C O O P E R A T I V O D E L A C I U D A D D E M É X I C O
+#### CAPÍTULO SEGUNDO · DE LAS AUTORIDADES EN MATERIA DE FOMENTO COOPERATIVO DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 7.
 
@@ -244,7 +244,7 @@ Todos los actos relativos a la constitución y registro de las sociedades cooper
 
 En las escrituras públicas, para los efectos señalados en el párrafo anterior, los notarios cobrarán el arancel reducido que al efecto se establezca.
 
-C A P Í T U L O T E R C E R O D E L F O M E N T O C O O P E R A T I V O
+#### CAPÍTULO TERCERO · DEL FOMENTO COOPERATIVO
 
 ###### Artículo 12.
 
@@ -296,7 +296,7 @@ Valores sociales
 
 Son materia de protección y consolidación en los términos de la presente Ley, el fomento y desarrollo de Sociedades Cooperativas que tengan por objeto promover, difundir, publicar y desarrollar el conjunto de los bienes y valores de interés público señalados en este ordenamiento, en particular los relacionados con actividades de equidad de género, desarrollo sustentable, cultura indígena, jóvenes, cultura, discapacitados y adultos mayores que se produzcan.
 
-C A P Í T U L O C U A R T O D E L A F O R M A C I Ó N C O O P E R A T I V A
+#### CAPÍTULO CUARTO · DE LA FORMACIÓN COOPERATIVA
 
 ###### Artículo 16.
 
@@ -312,7 +312,7 @@ El Gobierno de la Ciudad de México fomentará la formación y capacitación con
 
 Asimismo, deberá acordar con las autoridades e instituciones educativas la inclusión en los planes de estudio los principios y valores cooperativos, así como de las actividades cooperativas.
 
-C A P Í T U L O Q U I N T O D E L A F O R M A C I Ó N D E L A P O L Í T I C A Y D E L O S P R O G R A M A S D E F O M E N T O C O O P E R A T I V O
+#### CAPÍTULO QUINTO · DE LA FORMACIÓN DE LA POLÍTICA Y DE LOS PROGRAMAS DE FOMENTO COOPERATIVO
 
 ###### Artículo 18.
 
@@ -368,9 +368,7 @@ Se constituirá un Consejo Consultivo de Fomento Cooperativo de la Ciudad de Mé
 
 El Reglamento de la presente Ley regulará el procedimiento de elección, así como la organización y el funcionamiento de este Consejo.
 
-C A P Í T U L O S E X T O
-
-D E L F I N A N C I A M I E N T O D E L F O M E N T O D E L A A C T I V I D A D C O O P E R A T I V A
+#### CAPÍTULO SEXTO · DEL FINANCIAMIENTO DEL FOMENTO DE LA ACTIVIDAD COOPERATIVA
 
 ###### Artículo 22.
 
@@ -414,7 +412,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los cuatro días del 
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II del Estatuto de Gobierno del Distrito Federal, y para su debida publicación y observancia, expido el presente Decreto Promulgatorio, en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México a los seis días del mes de enero de dos mil seis.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, ALEJANDRO DE JESÚS ENCINAS RODRÍGUEZ.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA.- LA SECRETARIA DE DESARROLLO CONÓMICO, JENNY SALTIEL COHEN.- FIRMA.- LA SECRETARIA DE DESARROLLO SOCIAL, MARTHA PÉREZ BEJARANO.- FIRMA.- EL SECRETARIO DE FINANZAS, ARTURO HERRERA GUTIÉRREZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSOS ARTÍCULOS DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL, LEY DE FOMENTO PARA EL DESARROLLO ECONÓMICO DEL DISTRITO FEDERAL, LEY DE ASISTENCIA E INTEGRACIÓN SOCIAL PARA EL DISTRITO FEDERAL, LEY DE FOMENTO COOPERATIVO PARA EL DISTRITO FEDERAL, LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL, LEY DE FOMENTO CULTURAL DEL DISTRITO FEDERAL, LEY PARA PREVENIR Y ERRADICAR LA DISCRIMINACIÓN EN EL DISTRITO FEDERAL Y LA LEY DE EDUCACIÓN DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 6 DE FEBRERO DE 2007
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSOS ARTÍCULOS DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL, LEY DE FOMENTO PARA EL DESARROLLO ECONÓMICO DEL DISTRITO FEDERAL, LEY DE ASISTENCIA E INTEGRACIÓN SOCIAL PARA EL DISTRITO FEDERAL, LEY DE FOMENTO COOPERATIVO PARA EL DISTRITO FEDERAL, LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL, LEY DE FOMENTO CULTURAL DEL DISTRITO FEDERAL, LEY PARA PREVENIR Y ERRADICAR LA DISCRIMINACIÓN EN EL DISTRITO FEDERAL Y LA LEY DE EDUCACIÓN DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 6 DE FEBRERO DE 2007**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal, y en el Diario Oficial de la Federación para su mayor difusión.
 
@@ -426,7 +424,7 @@ CUARTO.- Cuando alguna Unidad Administrativa de las establecidas por las leyes a
 
 QUINTO.- Los asuntos que con motivo del presente Decreto deban pasar de una dependencia a otra, permanecerán en el último trámite que hubieren alcanzado hasta que las Unidades Administrativas que los tramiten se incorporen a la Dependencia que señale el presente Decreto, a excepción de los trámites urgentes o sujetos a plazo improrrogable SEXTO.- El Titular de la Jefatura de Gobierno por conducto de la Secretaría de Finanzas, y de conformidad con la normatividad aplicable, dotará de recursos a las Secretarías de reciente creación, adecuando el presupuesto autorizado para las dependencias en el ejercicio 2007, mediante movimientos programáticos- presupuestarios compensados.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE MODIFICA LA DENOMINACIÓN, SE REFORMAN Y ADICIONAN DIVERSOS ARTÍCULOS DE LA LEY DE FOMENTO COOPERATIVO PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL EL DÌA 19 DE MARZO DE 2021.
+**TRANSITORIO DEL DECRETO POR EL QUE SE MODIFICA LA DENOMINACIÓN, SE REFORMAN Y ADICIONAN DIVERSOS ARTÍCULOS DE LA LEY DE FOMENTO COOPERATIVO PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL EL DÌA 19 DE MARZO DE 2021.**
 
 PRIMERO. - Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -436,7 +434,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los dieciséis días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los dieciocho días del mes de marzo del año dos mil veintiuno.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA- EL SECRETARIO DE GOBIERNO, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.--LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, HAYDEÉ SOLEDAD ARAGÓN MARTÍNEZ.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICAN LAS FRACCIONES IX Y X, Y SE ADICIONA LA FRACCIÓN XI AL ARTÍCULO 5 DE LA LEY DE FOMENTO COOPERATIVO PARA LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 27 DE OCTUBRE DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICAN LAS FRACCIONES IX Y X, Y SE ADICIONA LA FRACCIÓN XI AL ARTÍCULO 5 DE LA LEY DE FOMENTO COOPERATIVO PARA LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 27 DE OCTUBRE DE 2022.**
 
 PRIMERO.- Remítase a la Jefatura de Gobierno de la Ciudad de México para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

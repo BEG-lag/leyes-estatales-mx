@@ -14,6 +14,10 @@ audit_date: '2026-12-19'
 
 # Ley de Ciudadanía Digital de la Ciudad de México
 
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO I · Objeto, Definiciones y Principios
+
 ###### Artículo 1.
 
 Las disposiciones de la presente Ley son de orden público, interés general y observancia obligatoria para la Administración Pública y las Alcaldías de la Ciudad de México, y tienen por objeto:
@@ -106,9 +110,9 @@ IX. Transparencia y confidencialidad.- El tratamiento de la información que se 
 
 En todo lo no previsto en la presente Ley se aplicará supletoriamente la Ley de Operación e Innovación Digital para la Ciudad de México, la Ley de Procedimiento Administrativo de la Ciudad de México y demás normatividad aplicable.
 
-T Í T U L O S E G U N D O D E R E C H O S Y O B L I G A C I O N E S
+### TÍTULO SEGUNDO · DERECHOS Y OBLIGACIONES
 
-C A P Í T U L O I D e r e c h o s d e l a s P e r s o n a s
+#### CAPÍTULO I · Derechos de las Personas
 
 ###### Artículo 5.
 
@@ -156,7 +160,7 @@ VI. Implementar la funcionalidad de pago de impuestos, aprovechamientos, autogen
 
 VII. Las demás establecidas en la normatividad aplicable.
 
-C A P Í T U L O I I O b l i g a c i o n e s d e l a s P e r s o n a s
+#### CAPÍTULO II · Obligaciones de las Personas
 
 ###### Artículo 8.
 
@@ -172,7 +176,7 @@ La veracidad y legalidad de la información, datos y/o documentos que se entregu
 
 En caso de presentar documentos o información falsa, la Autoridad responsable dará vista ante las autoridades ministeriales o administrativas que correspondan.
 
-C A P Í T U L O I I I D e l a s A u t o r i d a d e s
+#### CAPÍTULO III · De las Autoridades
 
 ###### Artículo 11.
 
@@ -238,7 +242,7 @@ Los Poderes Legislativo y Judicial, Órganos Autónomos, Organismos con jurisdic
 
 Cuando la Persona presente una solicitud por medio de un Canal Digital ante la Administración Pública o Alcaldía, implicará la aceptación implícita de que las notificaciones le sean efectuadas a través del mismo Canal Digital, así como los efectos jurídicos de dichas notificaciones.
 
-C A P Í T U L O I V C o n s e j o D e G o b e r n a n z a T e c n o l ó g i c a
+#### CAPÍTULO IV · Consejo De Gobernanza Tecnológica
 
 ###### Artículo 15.
 
@@ -330,11 +334,9 @@ El Consejo sesionará de forma ordinaria cuando menos dos veces al año y de for
 
 Para sesionar se requerirá la asistencia de por lo menos la mitad más uno de los integrantes del Consejo. Las resoluciones se tomarán por mayoría simple y quien presida la sesión tendrá voto de calidad en caso de empate.
 
-T Í T U L O T E R C E R O
+### TÍTULO TERCERO · AUTENTICADOR DIGITAL ÚNICO
 
-A U T E N T I C A D O R D I G I T A L Ú N I C O
-
-C A P Í T U L O I A u t e n t i c a d o r D i g i t a l Ú n i c o
+#### CAPÍTULO I · Autenticador Digital Único
 
 ###### Artículo 20.
 
@@ -352,7 +354,7 @@ IV. Las firmas electrónicas de las Personas; y,
 
 V. El Riel de Interoperabilidad.
 
-C A P Í T U L O I I C é d u l a C i u d a d a n a y E x p e d i e n t e s E l e c t r ó n i c o s
+#### CAPÍTULO II · Cédula Ciudadana y Expedientes Electrónicos
 
 ###### Artículo 21.
 
@@ -418,7 +420,7 @@ En su caso, para efectos de pruebas dentro de un juicio penal se atenderán las 
 
 Para proteger la seguridad de la información la Agencia deberá proveer a las personas servidoras públicas designadas para operar el Riel de Interoperabilidad las llaves de encriptado y desencriptado de la información. La información que intercambien la Administración Pública y las Alcaldías por conducto del Riel de Interoperabilidad deberá ir cifrada y las llaves sólo las podrán utilizar las personas servidoras públicas autorizadas para ello.
 
-C A P Í T U L O I I I I n i c i o d e S e s i ó n Ú n i c o
+#### CAPÍTULO III · Inicio de Sesión Único
 
 ###### Artículo 32.
 
@@ -466,7 +468,7 @@ VIII. Las demás que se especifiquen en el Reglamento.
 
 La Agencia será responsable de asociar los datos biométricos de una persona física a su Cédula Ciudadana, para lo cual se auxiliará de la Administración Pública y las Alcaldías en el ámbito de sus competencias; quienes deberán implementar los procedimientos determinados por la Agencia para vincular la información al Autenticador.
 
-C A P Í T U L O I V F i r m a E l e c t r ó n i c a
+#### CAPÍTULO IV · Firma Electrónica
 
 ###### Artículo 38.
 
@@ -586,9 +588,9 @@ Las firmas electrónicas reconocidas en otros instrumentos normativos podrán se
 
 La Unidad de Firma Electrónica podrá celebrar convenios de colaboración y/o portabilidad con otras autoridades en materia de Firma Electrónica en el ámbito Federal y/o de las entidades federativas.
 
-T Í T U L O C U A R T O C A S O S E S P E C I A L E S
+### TÍTULO CUARTO · CASOS ESPECIALES
 
-C A P Í T U L O I C a s o s E s p e c i a l e s
+#### CAPÍTULO I · Casos Especiales
 
 ###### Artículo 51.
 
@@ -606,9 +608,9 @@ Las Personas con nacionalidad mexicana con residencia fuera de la Ciudad, podrá
 
 Las Personas privadas de la libertad en los centros penitenciarios podrán relacionarse y comunicarse con la Administración Pública y las Alcaldías mediante el uso de Canales Digitales, así como hacer uso del Autenticador para acceder a los trámites y servicios en los términos que establezca la Agencia.
 
-T Í T U L O Q U I N T O M E C A N I S M O S D E S E G U R I D A D
+### TÍTULO QUINTO · MECANISMOS DE SEGURIDAD
 
-C A P Í T U L O I S e g u r i d a d d e l a I n f o r m a c i ó n
+#### CAPÍTULO I · Seguridad de la Información
 
 ###### Artículo 55.
 
@@ -630,7 +632,7 @@ IV. La información que integra los Expedientes Electrónicos.
 
 La Agencia solicitará a la Secretaría de la Contraloría General de la Ciudad de México, o a un tercero acreditado o a un comité de expertos en materia de ciberseguridad e integridad de información auditorías al menos cada dos años. Dichas auditorías deberán cubrir al menos los procedimientos de manejo de información, los permisos y accesos, la transmisión segura de información entre dependencias y las posibles vulnerabilidades.
 
-C A P Í T U L O I I P r o t e c c i ó n d e D a t o s P e r s o n a l e s y P o r t a b i l i d a d d e D a t o s
+#### CAPÍTULO II · Protección de Datos Personales y Portabilidad de Datos
 
 ###### Artículo 58.
 
@@ -668,15 +670,15 @@ V. Descripción de datos y/o documentos compartidos; y
 
 VI. Las demás que establezca la Agencia en los lineamientos correspondientes.
 
-T Í T U L O S E X T O S A N C I O N E S
+### TÍTULO SEXTO · SANCIONES
 
-C A P Í T U L O I D e l a s R e s p o n s a b i l i d a d e s
+#### CAPÍTULO I · De las Responsabilidades
 
 ###### Artículo 64.
 
-El incumplimiento a lo dispuesto en la presente Ley, será́ causa de responsabilidades administrativas, sin perjuicio de las demás que pudieran resultar de la inobservancia o violación de otras disposiciones jurídicas aplicables.
+El incumplimiento a lo dispuesto en la presente Ley, será causa de responsabilidades administrativas, sin perjuicio de las demás que pudieran resultar de la inobservancia o violación de otras disposiciones jurídicas aplicables.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 ARTÍCULO PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -702,7 +704,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los trece días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los ocho días del mes enero del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- EL SECRETARIO DE CULTURA, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- LA SECRETARIA DE DESARROLLO URBANO Y VIVIENDA, ILEANA AUGUSTA VILLALOBOS ESTRADA.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUIZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, GABRIELA RODRÍGUEZ RAMÍREZ.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JESÚS ANTONIO ESTEVA MEDINA.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LARISA ORTÍZ QUINTERO.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, HAYDEÉ SOLEDAD ARAGÓN MARTÍNEZ.- FIRMA.- EL SECRETARIO DE TURISMO, CARLOS MACKINLAY GROHMANN.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 12 DE LA LEY DE CIUDADANÍA DIGITAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 11 DE NOVIEMBRE DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 12 DE LA LEY DE CIUDADANÍA DIGITAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 11 DE NOVIEMBRE DE 2022.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

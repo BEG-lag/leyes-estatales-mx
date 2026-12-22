@@ -132,8 +132,6 @@ DIP. RIGOBERTO FLORES OCHOA.- PRESIDENTE, DIP. HÉCTOR CARLOS QUIÑONES AVALOS.-
 
 DECRETO N° 294 DE LA LXIII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE DURANGO No. 28 DE FECHA 5 DE OCTUBRE DEL 2006.
 
-\--------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 076, LXX LEGISLATURA, PERIODICO OFICIAL No. 99 BIS DE FECHA 12 DE DICIEMBRE DE 2024.
 
 ARTÍCULO ÚNICO: Se reforman las fracciones III y IV al artículo 3; y los numerales 11, 12 y 13 al artículo 4, del Reglamento para la Protección de los no Fumadores del Congreso del Estado de Durango.

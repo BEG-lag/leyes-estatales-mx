@@ -4,7 +4,7 @@ slug: san_luis_potosi_ley_de_ciencia_y_tecnologia_del_estado_de_san_luis_potosi
 kind: ley
 jurisdiction: San Luis Potosí
 last_reform: '2023-04-14'
-articles: 58
+articles: 59
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2025/08/Ley%20de%20Ciencia%20y%20Tecnologia%20del%20Estado%20de%20San%20Luis%20Potosi%20%28al%2014%20abril%202023%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
@@ -521,7 +521,9 @@ IV. Las disposiciones generales de los instrumentos de apoyo a que se refiere el
 
 V. La formación de recursos humanos en las instituciones de educación superior y posgrado.
 
-ARTICULO. 35. Para la ejecución del Programa, las dependencias y entidades de las administraciones públicas estatal y municipales, formularán anualmente sus anteproyectos de programa y presupuesto para realizar actividades y apoyar la investigación científica y tecnológica, tomando en cuenta los lineamientos programáticos y presupuestales que al efecto establezca el Ejecutivo del Estado en estas materias, a fin de asegurar su congruencia con el Programa. En la Ley del Presupuesto de Egresos del Estado, se consignará la información consolidada de los recursos destinados a investigación científica y tecnológica.
+###### ARTICULO 35.
+
+Para la ejecución del Programa, las dependencias y entidades de las administraciones públicas estatal y municipales, formularán anualmente sus anteproyectos de programa y presupuesto para realizar actividades y apoyar la investigación científica y tecnológica, tomando en cuenta los lineamientos programáticos y presupuestales que al efecto establezca el Ejecutivo del Estado en estas materias, a fin de asegurar su congruencia con el Programa. En la Ley del Presupuesto de Egresos del Estado, se consignará la información consolidada de los recursos destinados a investigación científica y tecnológica.
 
 ### TITULO OCTAVO · DE LA INFORMACION CIENTIFICA Y TECNOLOGICA
 

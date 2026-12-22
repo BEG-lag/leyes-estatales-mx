@@ -22,8 +22,6 @@ audit_date: '2026-12-19'
 
 La presente Ley es de orden público y de interés social, y tiene por objeto establecer los ingresos que percibirá el H. Ayuntamiento de Dzidzantún, Yucatán, a través de la Tesorería Municipal, durante el Ejercicio Fiscal del año 2026.
 
-\|
-
 ###### Artículo 2.
 
 Las personas domiciliadas dentro del Municipio de Dzidzantún, Yucatán, que tuvieren bienes en su territorio o celebren actos que surtan efectos en el mismo, están obligados a contribuir para los gastos públicos de la manera que disponga la presente Ley, la Ley de Hacienda para el Municipio de Dzidzantún, Yucatán, el Código Fiscal del Estado de Yucatán, y los demás ordenamientos fiscales de carácter local y Federal.
@@ -206,7 +204,7 @@ Las contribuciones se causarán, liquidarán y recaudarán en los términos de l
 
 Artículo único.- Para poder percibir aprovechamientos vía infracciones por faltas administrativas, el Ayuntamiento deberá contar con los reglamentos municipales respectivos, los que establecerán los montos de las sanciones correspondientes.
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero. Este decreto y las leyes contenidas en él, entrarán en vigor el día primero de enero del año dos mil veintiseis, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán, y tendrán vigencia hasta el treinta y uno de diciembre del mismo año.
 

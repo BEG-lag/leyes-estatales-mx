@@ -440,7 +440,7 @@ El caso de que se expidan licencias, permisos, autorizaciones o concesiones cont
 
 En todo lo no previsto en este Capítulo, se aplicará supletoriamente el Código de Procedimientos Civiles para el Estado de Quintana Roo.
 
-ARTICULO TRANSITORIOS.
+## TRANSITORIOS
 
 PRIMERO.- La presente Ley entrará en vigor el 1º de enero del año 2008.
 

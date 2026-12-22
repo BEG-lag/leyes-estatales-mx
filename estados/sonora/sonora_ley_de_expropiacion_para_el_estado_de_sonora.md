@@ -367,7 +367,7 @@ A P E N D I C E
 
 Ley 259, B. O. No. 23 sección IV, de fecha 17 de septiembre de 2009.
 
-I N D I C E
+INDICE
 
 LEY DE EXPROPIACIÓN PARA EL ESTADO DE SONORA…………………………………………8
 

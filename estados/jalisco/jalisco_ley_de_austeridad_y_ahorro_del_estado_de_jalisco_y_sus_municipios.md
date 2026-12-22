@@ -278,7 +278,7 @@ ROBERTO LÓPEZ LARA
 
 (Rúbrica)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25542/LX/15
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25542/LX/15**
 
 PRIMERO. El presente Decreto entrará en vigor el día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
@@ -286,7 +286,7 @@ SEGUNDO. La Secretaría de Planeación, Administración y Finanzas con la inform
 
 TERCERO. Se derogan todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28441/LX/15
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28441/LX/15**
 
 PRIMERO: El presente decreto entra en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

@@ -214,11 +214,9 @@ II. Respetar los principios de autonomía individual, independencia, igualdad, n
 
 III. Recibir capacitación y orientación por parte de las instituciones públicas, sociales y privadas.
 
-### TÍTULO SEGUNDO · DE LAS AUTORIDADES Y PERSONAL DE ATENCIÓN DE LA SALUD MENTAL
+### TÍTULO SEGUNDO · DE LAS AUTORIDADES Y PERSONAL DE ATENCIÓN DE LA SALUD MENTAL
 
-CAPÍTULO I
-
-DE LA SECRETARÍA
+#### CAPÍTULO I · DE LA SECRETARÍA
 
 ###### ARTÍCULO 9.
 
@@ -236,9 +234,7 @@ V. Promover la participación intersectorial e interinstitucional para realizar 
 
 VI. Las demás acciones que contribuyan a la atención prioritaria de la salud mental y adicciones de la población.
 
-CAPÍTULO II
-
-DE LA SECRETARÍA DE EDUCACIÓN
+#### CAPÍTULO II · DE LA SECRETARÍA DE EDUCACIÓN
 
 ###### ARTÍCULO 10.
 
@@ -254,13 +250,11 @@ IV. En términos de lo establecido en la Ley de Educación del Estado de Puebla,
 
 V. Implementar y fomentar programas relacionados con la salud mental de niñas, niños y adolescentes.
 
-CAPÍTULO III
-
-DEL CECA Y LOS PROGRAMAS DE SALUD MENTAL Y ADICCIONES
+#### CAPÍTULO III · DEL CECA Y LOS PROGRAMAS DE SALUD MENTAL Y ADICCIONES
 
 ###### ARTÍCULO 11.
 
-Para la prevención, atención, tratamiento y rehabilitación en materia de salud mental y adicciones, el CECA contará con la estructura orgánica administrativa que le permita elaborar y proponer a la persona titular de la Secretaría de Salud las estrategias y los programas de promoción, prevención, atención oportuna, prestación de servicios especializados, de recuperación, tratamiento, rehabilitación, capacitación e investigación en materia de salud mental y adicciones.
+Para la prevención, atención, tratamiento y rehabilitación en materia de salud mental y adicciones, el CECA contará con la estructura orgánica administrativa que le permita elaborar y proponer a la persona titular de la Secretaría de Salud las estrategias y los programas de promoción, prevención, atención oportuna, prestación de servicios especializados, de recuperación, tratamiento, rehabilitación, capacitación e investigación en materia de salud mental y adicciones.
 
 ###### ARTÍCULO 12.
 
@@ -290,7 +284,7 @@ IX. Coordinarse con autoridades en materia del trabajo, a efecto de establecer a
 
 *adiciones, y del comportamiento, puedan ser incluidos como parte de la plantilla laboral de las empresas e instituciones públicas y privadas;*
 
-X. Presentar a la Secretaría, un informe anual sobre las políticas públicas implementadas en materia de salud mental, control de adicciones, así́ como el estado de avance en el cumplimiento del Programa Estatal de Salud Mental y los diversos programas generados;
+X. Presentar a la Secretaría, un informe anual sobre las políticas públicas implementadas en materia de salud mental, control de adicciones, así como el estado de avance en el cumplimiento del Programa Estatal de Salud Mental y los diversos programas generados;
 
 XI. Supervisar y controlar la creación y funcionamiento de los establecimientos y servicios de salud mental y de adicciones, públicos y privados, así como la calidad de los servicios;
 
@@ -322,13 +316,11 @@ XXIV. Fomentar la participación de la sociedad en la realización de acciones y
 
 XXV. Las demás acciones que directa o indirectamente contribuyan a la prevención, atención, recuperación y fomento de la salud mental de la población.
 
-CAPÍTULO IV
-
-DEL PERSONAL DE SALUD PARA LA ATENCIÓN EN SALUD MENTAL Y DE ADICCIONES
+#### CAPÍTULO IV · DEL PERSONAL DE SALUD PARA LA ATENCIÓN EN SALUD MENTAL Y DE ADICCIONES
 
 ###### ARTÍCULO 14.
 
-La persona profesional de salud mental y de adicciones, tiene la obligación de estar debidamente acreditada para ejercer sus funciones, para lo cual deberá́ contar con Cédula Profesional y Título Profesional como Médica, Médico, Psicóloga o Psicólogo, Psiquiatras y, en su caso, certificados de especialización vigente en materia de salud mental y/o adicciones, expedidos y registrados por las autoridades educativas competentes, mismas que deberán estar a la vista con la finalidad de que la persona usuaria corrobore que es un especialista en la materia de salud mental.
+La persona profesional de salud mental y de adicciones, tiene la obligación de estar debidamente acreditada para ejercer sus funciones, para lo cual deberá contar con Cédula Profesional y Título Profesional como Médica, Médico, Psicóloga o Psicólogo, Psiquiatras y, en su caso, certificados de especialización vigente en materia de salud mental y/o adicciones, expedidos y registrados por las autoridades educativas competentes, mismas que deberán estar a la vista con la finalidad de que la persona usuaria corrobore que es un especialista en la materia de salud mental.
 
 ###### ARTÍCULO 15.
 
@@ -336,7 +328,7 @@ Las instituciones de salud en el marco del Sistema Estatal de Salud que, para ef
 
 ###### ARTÍCULO 16.
 
-Se procurará que las personas profesionistas de servicios de salud mental y adicciones, que tenga acercamiento o contacto con la población usuaria de estos servicios, para la orientación, detección, tratamiento y rehabilitación del mismo, reciba capacitación al respecto, la cual se realizará de acuerdo con las necesidades del personal prestador de servicios, de manera continua y sistemática, alineada a lo establecido por la Comisión Nacional de Salud Mental y Adicciones (CONASAMA) u homólogo en su caso.
+Se procurará que las personas profesionistas de servicios de salud mental y adicciones, que tenga acercamiento o contacto con la población usuaria de estos servicios, para la orientación, detección, tratamiento y rehabilitación del mismo, reciba capacitación al respecto, la cual se realizará de acuerdo con las necesidades del personal prestador de servicios, de manera continua y sistemática, alineada a lo establecido por la Comisión Nacional de Salud Mental y Adicciones (CONASAMA) u homólogo en su caso.
 
 ###### ARTÍCULO 17.
 
@@ -360,9 +352,7 @@ III. Llevar a cabo cursos de capacitación para la población en general a efect
 
 Cada institución de salud, pública, social o privada, que desarrolle atenciones de salud mental y adicciones, se apegará a lo establecido en la normatividad vigente sobre los factores de riesgo psicosocial en el trabajo.
 
-CAPÍTULO V
-
-DE LA PREVENCIÓN
+#### CAPÍTULO V · DE LA PREVENCIÓN
 
 ###### ARTÍCULO 21.
 
@@ -380,21 +370,17 @@ III. Participar en la elaboración de planes en los que se informe a la comunida
 
 IV. Favorecer los mecanismos para la detección y atención de manera oportuna a personas que realicen conductas autolesivas que requieran atención en materia de salud mental o adicciones.
 
-TÍTULO TERCERO
+### TÍTULO TERCERO · DE LA ORGANIZACIÓN Y LAS ACCIONES PARA LA ATENCIÓN DE LA SALUD MENTAL Y ADICCIONES
 
-DE LA ORGANIZACIÓN Y LAS ACCIONES PARA LA ATENCIÓN DE LA SALUD MENTAL Y ADICCIONES
-
-CAPÍTULO I
-
-DE LA EVALUACIÓN CLÍNICA Y EL TRATAMIENTO
+#### CAPÍTULO I · DE LA EVALUACIÓN CLÍNICA Y EL TRATAMIENTO
 
 ###### ARTÍCULO 23.
 
-La prevención de factores de riesgos en salud mental y adicciones debe ser accesible y disponible a cualquier población y pondrá especial atención a padecimientos crónicos donde la calidad de vida del paciente esté involucrada, de tal manera que dichos programas tengan una orientación psicoeducativa.
+La prevención de factores de riesgos en salud mental y adicciones debe ser accesible y disponible a cualquier población y pondrá especial atención a padecimientos crónicos donde la calidad de vida del paciente esté involucrada, de tal manera que dichos programas tengan una orientación psicoeducativa.
 
 ###### ARTÍCULO 24.
 
-La evaluación psiquiátrica y psicológica se realiza mediante la aplicación de diversos procedimientos que, dependiendo del caso, incluyen desde entrevistas, pruebas psicométricas e instrumentos de medida y auxiliares de diagnóstico; dicha evaluación se realizará a efecto de:
+La evaluación psiquiátrica y psicológica se realiza mediante la aplicación de diversos procedimientos que, dependiendo del caso, incluyen desde entrevistas, pruebas psicométricas e instrumentos de medida y auxiliares de diagnóstico; dicha evaluación se realizará a efecto de:
 
 I. Elaborar un diagnóstico diferencial que conduzca a la prevención, tratamiento y rehabilitación para conocer el perfil cognitivo, conductual y emocional de las personas, y
 
@@ -416,9 +402,7 @@ Para el ejercicio de los servicios psicológicos, psiquiátricos y de adicciones
 
 Los prestadores de servicios de salud mental y de adicciones, deberán difundir materiales promocionales, así como aplicar procedimientos y técnicas apropiadas para cada condición, con base en la normatividad vigente y con el objetivo de que la persona usuaria logre recuperar su bienestar.
 
-CAPÍTULO II
-
-DE LA ATENCIÓN EN SALUD MENTAL Y DE LAS ADICCIONES POR GRUPO DE EDAD Y VULNERABILIDAD
+#### CAPÍTULO II · DE LA ATENCIÓN EN SALUD MENTAL Y DE LAS ADICCIONES POR GRUPO DE EDAD Y VULNERABILIDAD
 
 ###### ARTÍCULO 29.
 
@@ -436,17 +420,13 @@ Cada institución de salud, en su marco de competencia, en coordinación con las
 
 Las autoridades educativas, deberán realizar las acciones pertinentes para que las instituciones de educación privada apliquen las acciones señaladas en el presente Capítulo.
 
-CAPÍTULO III
-
-DEL SISTEMA DE INFORMACIÓN, VIGILANCIA Y EVALUACIÓN EN SALUD MENTAL Y DE LAS ADICCIONES
+#### CAPÍTULO III · DEL SISTEMA DE INFORMACIÓN, VIGILANCIA Y EVALUACIÓN EN SALUD MENTAL Y DE LAS ADICCIONES
 
 ###### ARTÍCULO 33.
 
-El Sistema de Información, Vigilancia y Evaluación en Salud Mental y de las Adicciones, funcionará como un servicio de información técnico, permanente y estratégico de consulta intitulado “Observatorio Estatal de Salud Mental y Adicciones”, dependiente del CECA, cuyo objetivo principal será contar con información, objetiva, fiable, veraz, comparable y empleable para el diseño de políticas públicas y la toma de decisiones informada en el Estado de Puebla.
+El Sistema de Información, Vigilancia y Evaluación en Salud Mental y de las Adicciones, funcionará como un servicio de información técnico, permanente y estratégico de consulta intitulado “Observatorio Estatal de Salud Mental y Adicciones”, dependiente del CECA, cuyo objetivo principal será contar con información, objetiva, fiable, veraz, comparable y empleable para el diseño de políticas públicas y la toma de decisiones informada en el Estado de Puebla.
 
-CAPÍTULO IV
-
-DE LA RED INTEGRADA DE LOS SERVICIOS DE SALUD MENTAL Y ADICCIONES DEL ESTADO
+#### CAPÍTULO IV · DE LA RED INTEGRADA DE LOS SERVICIOS DE SALUD MENTAL Y ADICCIONES DEL ESTADO
 
 ###### ARTÍCULO 34.
 
@@ -456,9 +436,7 @@ La Red Estatal de los Servicios de Salud Mental y Adicciones estará integrada p
 
 Para la correcta articulación de las acciones de la Red Estatal de los Servicios de Salud Mental y Adicciones, la Secretaría de Salud a través del Consejo Estatal Contra las Adicciones fomentarán su planeación, diseño, implementación y monitoreo que permitan coordinar y organizar dichas acciones intersectoriales e interinstitucionales correspondientes.
 
-CAPÍTULO V
-
-DE LA PRESTACIÓN DE LOS SERVICIOS DE SALUD MENTAL Y ADICCIONES
+#### CAPÍTULO V · DE LA PRESTACIÓN DE LOS SERVICIOS DE SALUD MENTAL Y ADICCIONES
 
 ###### ARTÍCULO 36.
 
@@ -468,9 +446,7 @@ La prestación de los servicios de salud mental y de atención de adicciones pú
 
 La atención médica y psicológica especializada a que se refiere el artículo anterior, debe ser proporcionada conforme a lo establecido en la presente Ley, las leyes y normas aplicables a la prevención, promoción, protección y rehabilitación de las personas con trastornos mentales y del comportamiento, y de las que consuman sustancias psicoactivas y de adicciones, buscando restaurar su salud física, psicológica y social, aplicando medidas médicas y psicológicas cuando sea necesario, de acuerdo a la prescripción del profesional tratante.
 
-CAPÍTULO VI
-
-DEL INTERNAMIENTO
+#### CAPÍTULO VI · DEL INTERNAMIENTO
 
 ###### ARTÍCULO 38.
 
@@ -494,7 +470,7 @@ El internamiento sólo podrá llevarse a cabo de manera voluntaria y cuando apor
 
 ###### ARTÍCULO 41.
 
-En los internamientos voluntarios, los establecimientos deberán, dentro de las 24 horas siguientes a la admisión de la persona usuaria, iniciar la evaluación correspondiente para establecer el diagnóstico presuntivo, de situación y el plan de tratamiento. Será emitido un informe firmado por el profesional de psiquiatría, precisando si están dadas las condiciones para continuar con el internamiento.
+En los internamientos voluntarios, los establecimientos deberán, dentro de las 24 horas siguientes a la admisión de la persona usuaria, iniciar la evaluación correspondiente para establecer el diagnóstico presuntivo, de situación y el plan de tratamiento. Será emitido un informe firmado por el profesional de psiquiatría, precisando si están dadas las condiciones para continuar con el internamiento.
 
 ###### ARTÍCULO 42.
 
@@ -554,7 +530,7 @@ Las violaciones a las disposiciones previstas en la presente Ley, serán sancion
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE SALUD MENTAL Y ADICCIONES PARA EL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el jueves 15 de agosto de 2024, Número 11, Cuarta Sección, Tomo DXCII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE SALUD MENTAL Y ADICCIONES PARA EL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el jueves 15 de agosto de 2024, Número 11, Cuarta Sección, Tomo DXCII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

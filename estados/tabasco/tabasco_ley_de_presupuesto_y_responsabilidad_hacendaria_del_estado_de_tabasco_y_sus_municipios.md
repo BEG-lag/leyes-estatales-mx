@@ -1886,9 +1886,11 @@ QUINTO. Por el período comprendido del 1 de enero al 30 de abril de 2022, se ot
 
 Conceptos Estímulo Ejercicio fiscal Periodo de pago
 
-01 al 31 de enero de
+01 al 31 de enero de 20% 2022
 
 Derecho de refrendo 01 al 28 de febrero de
+
+15%
 
 anual de placas, 2022.
 

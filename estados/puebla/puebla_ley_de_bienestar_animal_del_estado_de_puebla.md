@@ -238,6 +238,8 @@ II. Las demás que le confiera esta Ley y demás ordenamientos jurídicos aplica
 
 *Fracción reformada el 21/ene/2021.*
 
+*Fracción reformada el 21/mar/2024.*
+
 *Fracción reformada el 21/ene/2021 y el 21/mar/2024.*
 
 *Fracción reformada el 21/ene/2021.*
@@ -268,6 +270,8 @@ II. Fomentar en los centros educativos del Estado, la preservación, el cuidado 
 
 III. Implementar al interior de los centros educativos del Estado, campañas periódicas de educación, sensibilización y concientización
 
+*Fracción reformada el 21/mar/2024.*
+
 *Párrafo adicionado el 21/mar/2024.*
 
 *Párrafo reformado el 21/mar/2024.*
@@ -291,6 +295,8 @@ IV. Controlar y atender los problemas asociados con animales que representen un 
 V. Destinar el presupuesto suficiente, de acuerdo a su capacidad financiera para crear, instalar, administrar, regular y operar los Centros de Bienestar Animal y garantizar su debido funcionamiento; los cuales deberán de contar con espacios dignos y de uso exclusivo para desarrollar sus actividades, contar con la supervisión de médicos veterinarios con título y cédula profesional, para asegurar el bienestar de los animales que, por las causas previstas en la presente Ley, se encuentren dentro de los mismos; además de cumplir con las medidas de seguridad, higiene y Normas Oficiales Mexicanas que correspondan;
 
 VI. Conocer, atender y aplicar sanciones y medidas de seguridad en casos de maltrato animal e infracciones relacionadas con tenencia responsable, cría, venta de animales, atención médica, albergues,
+
+*Fracción reformada el 21/mar/2024.*
 
 *Párrafo reformado el 21/ene/2021 y el 21/mar/2024.*
 
@@ -415,6 +421,8 @@ XV. Brindar atención psicológica y/o pedagógica a las personas infractoras de
 XVI. Prevenir, atender y controlar los casos de crueldad animal, a través de visitas de inspección y medidas de seguridad que esta Ley contempla;
 
 *Fracción reformada el 3/abr/2020.*
+
+*Fracción reformada el 21/mar/2024.*
 
 *Fracción reformada el 3/abr/2020.*
 
@@ -688,6 +696,8 @@ El personal que labore en los lugares destinados a la cría intensiva de animale
 
 *Fracción reformada el 21/mar/2024.*
 
+*Fracción reformada el 21/mar/2024.*
+
 *Fracción adicionada el 21/mar/2024.*
 
 *Fracción adicionada el 21/mar/2024.*
@@ -802,7 +812,7 @@ El personal al realizar las visitas de inspección y vigilancia, deberá contar 
 
 ###### ARTÍCULO 50.
 
-El personal autorizado, al iniciar la inspección, se identificará debidamente con la persona con quien se entienda la diligencia, exhibiéndole, para tal efecto documento oficial vigente con fotografía, expedido por las autoridades competentes que lo acredite para realizar visitas de inspección en la materia, y le mostrará la orden respectiva, entregándole copia de la misma con firma autógrafa, requiriéndola para que en el acto designe dos testigos.
+El personal autorizado, al iniciar la inspección, se identificará debidamente con la persona con quien se entienda la diligencia, exhibiéndole, para tal efecto documento oficial vigente con fotografía, expedido por las autoridades competentes que lo acredite para realizar visitas de inspección en la materia, y le mostrará la orden respectiva, entregándole copia de la misma con firma autógrafa, requiriéndola para que en el acto designe dos testigos.
 
 ###### ARTÍCULO 51.
 
@@ -1212,7 +1222,9 @@ IV. Por desistimiento expreso del denunciante.
 
 Sin perjuicio de las sanciones administrativas o penales que procedan, toda persona que infrinja la presente Ley y demás disposiciones legales que de ella emanen, será responsable y estará obligada a reparar los daños causados, de conformidad con la legislación civil aplicable.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE BIENESTAR ANIMAL DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial de Estado, el lunes 26 de febrero de 2018, Número 17, Tercera Sección, Tomo DXIV).
+## TRANSITORIOS
+
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE BIENESTAR ANIMAL DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial de Estado, el lunes 26 de febrero de 2018, Número 17, Tercera Sección, Tomo DXIV).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1248,7 +1260,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veinte días del mes de febrero de dos mil veinte. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. El Secretario de Gobernación. CIUDADANO DAVID MÉNDEZ MÁRQUEZ. Rúbrica. La Secretaria de Medio Ambiente, Desarrollo Sustentable y Ordenamiento Territorial. CIUDADANA BEATRIZ MANRIQUE GUEVARA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones XV, XVII, XXI, XXX, XXXVII y XXXVIII del artículo 3, el artículo 4, las fracciones IV y V del artículo 7, las fracciones III, VI y VII del artículo 8, el primer párrafo y las fracciones V, VI, VII y VIII del artículo 12, las fracciones XV y XVI del artículo 16, la fracción II del artículo 17, y adiciona la fracción XXXIX al artículo 3, la fracción VI al artículo 7, la fracción VIII al artículo 8, la fracción IX al artículo 12, las fracciones XVII y XVIII al artículo 16, todas de la Ley de Bienestar Animal del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 21 de enero de 2021, Número 14, Sexta Sección, Tomo DXLIX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones XV, XVII, XXI, XXX, XXXVII y XXXVIII del artículo 3, el artículo 4, las fracciones IV y V del artículo 7, las fracciones III, VI y VII del artículo 8, el primer párrafo y las fracciones V, VI, VII y VIII del artículo 12, las fracciones XV y XVI del artículo 16, la fracción II del artículo 17, y adiciona la fracción XXXIX al artículo 3, la fracción VI al artículo 7, la fracción VIII al artículo 8, la fracción IX al artículo 12, las fracciones XVII y XVIII al artículo 16, todas de la Ley de Bienestar Animal del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 21 de enero de 2021, Número 14, Sexta Sección, Tomo DXLIX).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1266,7 +1278,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los dieciséis días del mes de agosto de dos mil veintiuno. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. La Secretaria de Gobernación. CIUDADANA ANA LUCÍA HILL MAYORAL. Rúbrica. La Secretaria de Medio Ambiente, Desarrollo Sustentable y Ordenamiento Territorial. CIUDADANA BEATRIZ MANRIQUE GUEVARA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona la fracción IX Bis del artículo 18 de la Ley de Bienestar Animal del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 3 de noviembre de 2021, Número 2, Undécima Sección, Tomo DLIX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona la fracción IX Bis del artículo 18 de la Ley de Bienestar Animal del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 3 de noviembre de 2021, Número 2, Undécima Sección, Tomo DLIX).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

@@ -278,7 +278,7 @@ A P E N D I C E
 
 Ley 177; B. O. 46, sección V, de fecha 8 de diciembre de 2008.
 
-I N D I C E
+INDICE
 
 LEY DE PROTECCIÓN A MADRES JEFAS DE FAMILIA… 6
 

@@ -282,7 +282,7 @@ VI.- Implementar la adquisición e instalación de equipos ahorradores de agua, 
 
 VII. Llevar a cabo acciones permanentes para la detección y corrección oportuna de fugas de agua.
 
-ARTÍCULO TRANSITORIO
+## TRANSITORIOS
 
 ÚNICO.- El presente Decreto mediante el que se expide la Ley de Fomento a la Cultura del Cuidado del Agua para el Estado de Baja California, entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -326,7 +326,7 @@ ARTÍCULO 8.- Fue reformado mediante Decreto No. 67, publicado en el Periódico 
 
 ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO No. 67, POR EL QUE SE REFOMAN LOS ARTÍCULOS 2, 3, 6 Y 8; PUBLICADO EN EL PERIÓDICO OFICIAL No. 25, NÚMERO ESPECIAL, TOMO CXXVII, DE FECHA 12 DE MAYO DE 2020, EXPEDIDO POR LA H. XXIII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JAIME BONILLA VALDEZ 2019-2021.
 
-## TRANSITORIOS
+**ARTÍCULOS TRANSITORIOS**
 
 ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

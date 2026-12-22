@@ -445,13 +445,11 @@ DIP. MIGUEL ÁNGEL OLVERA ESCALERA.-PRESIDENTE, DIP. ALEONSO PALACIO JAQUEZ.- SE
 
 DECRETO 116, LXV LEGISLATURA, P.O. No. 51 DE FECHA 26 DE JUNIO DE 2011
 
-\-------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 210, LXVI LEGISLATURA, PERIODICO OFICIAL 104 BIS DE FECHA 28 DE DICIEMBRE DE 2014.
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 6 fracción II, artículo 11 fracciones I y III, artículo 18 fracciones I y IV segundo párrafo, artículo 23 fracción V, artículo 26 y se adiciona la fracción III del artículo 18, recorriéndose la subsecuente; todos de la LEY DE PROTECCIÓN A LA MATERNIDAD PARA EL ESTADO DE DURANGO, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -462,8 +460,6 @@ El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará y di
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (21) veintiún días del mes de septiembre del año (2014) dos mil catorce.
 
 DIP. JOSÉ ÁNGEL BELTRÁN FÉLIX, PRESIDENTE; DIP. BEATRIZ BARRAGÁN GONZÁLEZ, SECRETARIA; DIP. MARÍA LUISA GONZÁLEZ ACHEM, SECRETARIA. RÚBRICAS.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 56, LXIX LEGISLATURA, PERIODICO OFICIAL No. 103 BIS DE FECHA 26 DE DICIEMBRE DE 2021.
 
@@ -484,8 +480,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (30) treinta días del mes de noviembre del año (2021) dos mil veintiuno.
 
 DIP. GERARDO GALAVIZ MARTÍNEZ, PRESIDENTE; DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ, SECRETARIA; DIP. ALEJANDRA DEL VALLE RAMÍREZ, secretaria. RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 342, LXIX LEGISLATURA, PERIODICO OFICIAL No. 26 DE FECHA 30 DE MARZO DE 2023.
 

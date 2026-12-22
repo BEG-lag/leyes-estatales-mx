@@ -1454,7 +1454,7 @@ REFORMA
 
 • Ley que reforma, adiciona y deroga diversas disposiciones de la administración pública del Estado de Querétaro: publicada el 30 de septiembre de 2021 (P. O. No. 87)
 
-• Fe de erratas de la Ley que reforma, adiciona y deroga diversas disposiciones de la Administración Pública del Estado de Querétaro: publicada el 08 de octubre de 2021 (P.O. No.
+• Fe de erratas de la Ley que reforma, adiciona y deroga diversas disposiciones de la Administración Pública del Estado de Querétaro: publicada el 08 de octubre de 2021 (P.O. No. 91)
 
 TRANSITORIOS 30 de septiembre de 2021 (P. O. No. 87)
 

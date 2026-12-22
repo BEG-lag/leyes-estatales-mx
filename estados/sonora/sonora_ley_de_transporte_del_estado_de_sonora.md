@@ -4,7 +4,7 @@ slug: sonora_ley_de_transporte_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
 last_reform: '2025-12-26'
-articles: 382
+articles: 383
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2026/03/25j4l2svKnbcnT8SNh__6ZRqyLi0GXg.docx
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
@@ -1149,7 +1149,9 @@ Los servicios contratados a través de plataformas tecnológicas o mediante apli
 
 Las empresas de redes de transporte deberán publicar su aviso de privacidad detallando la información que recaben y el uso y tratamiento que se dará a dicha información.
 
-ARTÍUCLO 58.- Las empresas de redes de transporte deberán hacer llegar a la dirección de correo electrónico registrada por la persona usuaria en la plataforma tecnológica o aplicación móvil, un comprobante que acredite el pago del servicio, que cumpla con los requisitos que para esos efectos establece esta Ley y su reglamento, así como marcar la ruta del viaje o entrega realizado, datos de la persona asociada conductora y los datos del vehículo registrado por la empresa.
+###### ARTÍCULO 58.
+
+Las empresas de redes de transporte deberán hacer llegar a la dirección de correo electrónico registrada por la persona usuaria en la plataforma tecnológica o aplicación móvil, un comprobante que acredite el pago del servicio, que cumpla con los requisitos que para esos efectos establece esta Ley y su reglamento, así como marcar la ruta del viaje o entrega realizado, datos de la persona asociada conductora y los datos del vehículo registrado por la empresa.
 
 Las personas socias conductoras registradas en las plataformas tecnológicas o aplicaciones móviles promovidas por las empresas de redes de transporte privado tienen estrictamente prohibido realizar oferta directa en la vía pública, ni podrán hacer sitio, matriz, base o similares realizadas con oferta directa al público en general. En caso de realizar dicha acción se procederá a la suspensión de la licencia que le corresponda, además de la multa correspondiente que se le imponga a la persona asociada conductora.
 
@@ -3907,7 +3909,7 @@ Vigésimo. Las concesiones que tienen inscritas como sucesores a menores de edad
 
 25\. El Instituto deberá realizar las reformas requeridas a su reglamento interior durante los siguientes 180 días posteriores a la entrada en vigor de la presente Ley, para establecer las nuevas atribuciones y procedimientos establecidos en la presente ley.
 
-T R A N S I T O R I O DEL DECRETO 79
+**TRANSITORIO DEL DECRETO 79**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -3917,7 +3919,7 @@ LEY 177; B. O. Edición Especial; de fecha 05 de enero de 2024.
 
 DECRETO No. 79; B. O. No. 51, sección III, de fecha 26 de diciembre de 2025, que adiciona una fracción LI BIS, al artículo 2, se adiciona un párrafo al artículo 8°, se adicionan tres párrafos al artículo 29, un párrafo final a los artículos 67, 184 y 204, así como también se le hace dos párrafos al artículo 248 y un segundo párrafo al artículo 275. Además, también se reforman los artículos 23, 24, 29, 67, 204, 248, 275, 280 y el artículo Noveno Transitorio.
 
-Í N D I C E
+ÍNDICE
 
 L E Y DE TRANSPORTE DEL ESTADO DE SONORA 5
 

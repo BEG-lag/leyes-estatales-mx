@@ -4,7 +4,7 @@ slug: tabasco_ley_de_los_derechos_de_ninas_ninos_y_adolescentes_del_estado_de_ta
 kind: ley
 jurisdiction: Tabasco
 last_reform: '2025-12-27'
-articles: 170
+articles: 172
 source: https://congresotabasco.gob.mx/wp-content/uploads/2026/01/Ley-de-los-Derechos-de-Ninas-Ninos-y-Adolescentes-del-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
@@ -2106,11 +2106,15 @@ En caso de que el adoptante sea extranjero con residencia permanente en el terri
 
 *Adicionada P.O. 8523 “B” 11-Mayo-2024*
 
-Artículo 122 Sexdecies.- La adopción en todo caso será plena e irrevocable.
+###### Artículo 122 Sexdecies.
+
+La adopción en todo caso será plena e irrevocable.
 
 *Adicionada P.O. 8523 “B” 11-Mayo-2024*
 
-Artículo 122 Septendecies.- El Sistema DIF Estatal y la Procuraduría Estatal de Protección celebrarán los convenios de colaboración que se consideren necesarios para garantizar el derecho a vivir en familia con sus pares municipales o con las autoridades que se requiera.
+###### Artículo 122 Septendecies.
+
+El Sistema DIF Estatal y la Procuraduría Estatal de Protección celebrarán los convenios de colaboración que se consideren necesarios para garantizar el derecho a vivir en familia con sus pares municipales o con las autoridades que se requiera.
 
 *Reformada en su totalidad P.O. 8523 “B” 11-Mayo-2024*
 

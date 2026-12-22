@@ -994,7 +994,7 @@ El Programa Estatal será elaborado por la Secretaría al inicio de cada adminis
 
 Obligatoriedad del programa
 
-El Programa Estatal será de observancia obligatoria para las dependencias y entidades de la Administración Pública estatal, así́ como para los municipios, quienes deberán a su vez programar y ejecutar, en el ámbito de su competencia, los proyectos, acciones y medidas establecidas en el mismo.
+El Programa Estatal será de observancia obligatoria para las dependencias y entidades de la Administración Pública estatal, así como para los municipios, quienes deberán a su vez programar y ejecutar, en el ámbito de su competencia, los proyectos, acciones y medidas establecidas en el mismo.
 
 ###### Artículo 66.
 
@@ -1032,7 +1032,7 @@ VIII. Los demás que determinen la Secretaría o la Comisión Estatal.
 
 Ajustes o modificaciones
 
-La Comisión Estatal podrá́ proponer ajustes o modificaciones en el Programa Estatal cuando:
+La Comisión Estatal podrá proponer ajustes o modificaciones en el Programa Estatal cuando:
 
 I. Se adopten nuevos compromisos nacionales e internacionales en la materia.
 
@@ -1050,7 +1050,7 @@ En todo caso, deberán explicarse las desviaciones que, en su caso, se adviertan
 
 Informes bianuales
 
-La Secretaría, en coordinación con la Comisión Estatal, elaborará informes bianuales del cumplimiento del Programa Estatal que contengan los avances y resultados en los objetivos sectoriales, medidas, metas, tiempos, indicadores de seguimiento, verificación y evaluación para la mitigación y adaptación.
+La Secretaría, en coordinación con la Comisión Estatal, elaborará informes bianuales del cumplimiento del Programa Estatal que contengan los avances y resultados en los objetivos sectoriales, medidas, metas, tiempos, indicadores de seguimiento, verificación y evaluación para la mitigación y adaptación.
 
 Los informes bianuales se entregarán de manera formal al Consejo Estatal y un resumen ejecutivo del mismo se hará público por los medios de difusión que la Comisión Estatal estime más pertinentes a fin de que la población tenga conocimiento del estado de las cosas en relación a la implementación de la política estatal.
 

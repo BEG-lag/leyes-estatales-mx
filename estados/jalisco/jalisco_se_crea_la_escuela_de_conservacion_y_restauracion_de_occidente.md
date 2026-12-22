@@ -360,11 +360,11 @@ El C. Secretario General de Gobierno
 
 Lic. Fernando A. Guzmán Pérez Peláez
 
-ARTICULO TRANSITORIO DEL DECRETO 20447
+**ARTICULO TRANSITORIO DEL DECRETO 20447**
 
 Único. El presente Decreto entrará en vigor a los 30 días siguientes a su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25818/LXI/16
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25818/LXI/16**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

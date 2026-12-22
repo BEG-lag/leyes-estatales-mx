@@ -168,7 +168,7 @@ IX. El proceso de capacitación o formación que, en su caso, se requiera para e
 
 Para los efectos de esta Ley, tendrán el carácter de beneficiarios del servicio voluntario, las personas físicas y los grupos u organizaciones donde se integren; así como aquellos para los que el desarrollo de una actividad de voluntariado represente una mejora en su calidad de vida.
 
-###### Artículo 16.
+###### ARTÍCULO 16.
 
 En la determinación de los beneficiarios del servicio voluntario, no deberá existir discriminación por razones de origen étnico o nacional, género, edad, discapacidad, preferencias sexuales, religión, convicciones ideológicas, estado civil o cualquier otra circunstancia que atente contra la dignidad humana.
 
@@ -246,9 +246,7 @@ En caso de negarse el Registro Estatal del Servicio Voluntario, procederá el ju
 
 ## TRANSITORIOS
 
-(Del Decreto del Honorable Congreso del Estado, por el que expide la
-
-publicado en el Periódico Oficial del Estado, el martes 14 de enero de 2020, Número 9, Quinta Sección, Tomo DXXXVII) PRIMERO. Esta ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+**(Del Decreto del Honorable Congreso del Estado, por el que expide la LEY DEL VOLUNTARIADO SOCIAL PARA EL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el martes 14 de enero de 2020, Número 9, Quinta Sección, Tomo DXXXVII) PRIMERO. Esta ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.**
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 

@@ -4,7 +4,7 @@ slug: aguascalientes_ley_de_salud_del_estado_de_aguascalientes
 kind: ley
 jurisdiction: Aguascalientes
 last_reform: '2026-10-12'
-articles: 410
+articles: 411
 source: https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/2504
 publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
@@ -1642,7 +1642,9 @@ En previsión de requerir en el futuro servicios de atención médica, las perso
 
 *ADICIONADO, P.O. 8 DE ENERO DE 2024*
 
-ARTICULO 81 QINQUIES.- Los establecimientos del Sistema Estatal de Salud elaborarán programas para la atención de los familiares y el círculo social cercano de las personas que experimentan dificultades psicoemocionales o condiciones de salud mental, sin que puedan traducirse en la afectación de la voluntad y preferencias de estas últimas. Los programas podrán versar sobre canalizaciones a servicios, psicoterapias breves, promoción de apoyos grupales, entre otros.
+###### ARTICULO 81 QINQUIES.
+
+Los establecimientos del Sistema Estatal de Salud elaborarán programas para la atención de los familiares y el círculo social cercano de las personas que experimentan dificultades psicoemocionales o condiciones de salud mental, sin que puedan traducirse en la afectación de la voluntad y preferencias de estas últimas. Los programas podrán versar sobre canalizaciones a servicios, psicoterapias breves, promoción de apoyos grupales, entre otros.
 
 ###### ARTICULO 82.
 

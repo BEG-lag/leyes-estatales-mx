@@ -1553,8 +1553,6 @@ LUIS ANTONIO RAMÍREZ HERNÁNDEZ
 
 Rúbrica y sello
 
-
-
 ANEXOS DE LA LEY DE INGRESOS DEL MUNICIPIO DE TETLATLAHUCA, PARA EL EJERCICIO FISCAL 2026
 
 Anexo 1 (Artículo 12) Requisitos, copia y original para cotejo:

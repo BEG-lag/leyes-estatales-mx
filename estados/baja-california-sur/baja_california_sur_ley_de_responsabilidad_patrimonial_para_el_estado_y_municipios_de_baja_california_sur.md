@@ -330,7 +330,7 @@ ARTICULO SEGUNDO.- Publíquese el presente proyecto de decreto en el Boletín Of
 
 DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, en La Paz, Baja California Sur a los veintidós días del mes de febrero de 2005. Presidente.- Dip. Ing. Clara Rojas Contreras.- Rúbrica. Secretario.- Dip. Dr. Sergio Ygnacio Bojórquez Blanco.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 2379
 

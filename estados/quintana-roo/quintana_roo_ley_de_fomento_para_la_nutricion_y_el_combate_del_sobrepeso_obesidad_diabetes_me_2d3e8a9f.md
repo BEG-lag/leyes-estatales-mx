@@ -40,6 +40,8 @@ IV. Establecer medidas con el fin de prevenir y erradicar la mala nutrición med
 
 V. Propiciar el logro de niveles óptimos de nutrición en la población quintanarroense mediante acciones de prevención, orientación, control y vigilancia de la desnutrición, sobrepeso, obesidad, diabetes mellitus y trastornos de la conducta alimentaria, desarrolladas a través de las intervenciones del Sistema Estatal de Salud;
 
+*Fracción reformada POE 08-04-2022*
+
 VI. Promover la creación de programas de actividad física y ejercicio, para mejorar la salud a nivel poblacional, involucrando, en la medida de lo conducente, a las instituciones públicas y privadas correspondientes, a fomentar dichas actividades, y
 
 *Fracción reformada POE 08-04-2022*
@@ -75,6 +77,8 @@ VI. Centrarse en la población de las personas más pobres en las zonas rurales 
 *Fracción reformada POE 08-04-2022*
 
 VII. Reconocer la importancia de la unidad familiar, para proporcionar un medio adecuado, en lo que respecta a la alimentación, nutrición y prestación de cuidados apropiados, con miras a satisfacer las necesidades físicas, mentales, emocionales y sociales de las niñas, los niños y adolescentes, así como de otros grupos vulnerables, entre ellos, las personas adultas mayores, e
+
+*Fracción reformada POE 08-04-2022*
 
 VIII. Informar a la población quintanarroense, sobre el sistema de etiquetado frontal de alimentos que muestra de manera veraz, directa, clara, sencilla y visible, cuando un producto preenvasado, presenta un contenido en exceso de energía, nutrimentos críticos e ingredientes, que representen un riesgo a la salud en un consumo excesivo.
 
@@ -354,6 +358,8 @@ VI. Motivar y apoyar la participación social, pública y privada en la prevenci
 
 VII. Generar y difundir información estadística, desagregada por grupo de edad y sexo, indicando peso, talla e índice de masa corporal, para establecer las zonas geográficas con mayor incidencia en desnutrición, sobrepeso, obesidad, diabetes mellitus y trastornos de la conducta alimentaria;
 
+*Fracción reformada POE 08-04-2022*
+
 VIII. Efectuar en coordinación con la Secretaría de Educación, el seguimiento de la talla, peso e índice de masa corporal de la población escolar en educación básica;
 
 IX. Celebrar convenios y acuerdos de coordinación con las demás instituciones públicas y privadas, con el fin de atender los objetivos de esta Ley;
@@ -524,6 +530,8 @@ III. Difundir información acerca de las consecuencias dañinas para la salud pr
 
 IV. Promover el ejercicio y la práctica de diversas actividades deportivas entre la población;
 
+*Fracción reformada POE 08-04-2022*
+
 V. Fomentar la práctica de deporte como parte de un estilo de vida en la población infantil, con la realización de programas encaminados en esta materia;
 
 VI. Promover la realización de eventos deportivos y culturales para impulsar el desarrollo de actividades físicas e inhibir la incidencia del sedentarismo;
@@ -596,6 +604,8 @@ El programa estatal contendrá, cuando menos:
 
 I. Un diagnóstico de la situación estatal en materia de nutrición, sobrepeso, obesidad, diabetes mellitus y trastornos de la conducta alimentaria;
 
+*Fracción reformada POE 08-04-2022*
+
 II. Estrategias para la prevención, orientación, control y vigilancia en materia de nutrición, sobrepeso, obesidad, diabetes mellitus y trastornos de la conducta alimentaria;
 
 *Fracción reformada POE 08-04-2022*
@@ -622,7 +632,7 @@ Diputado Presidente: Diputado Secretario:
 
 C. Pedro José Flota Alcocer. Q.F.B. Filiberto Martínez Méndez.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 217 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 08 DE ABRIL DE 2022.
 

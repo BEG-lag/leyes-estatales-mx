@@ -211,7 +211,7 @@ XIII. Las demás que establezca esta ley y cualquier otro ordenamiento aplicable
 
 Los Centros contarán con una plantilla de especialistas capacitados y formados en la conducción de los mecanismos alternativos de solución de controversias previstos en esta ley.
 
-ARTÍCUL0 16. Para el cumplimiento de sus funciones, los Centros contarán con las áreas especializadas que el servicio requiera. Su organización y funcionamiento deberán regularse por lo que disponga esta ley y su reglamento.
+ARTÍCULO 0 16. Para el cumplimiento de sus funciones, los Centros contarán con las áreas especializadas que el servicio requiera. Su organización y funcionamiento deberán regularse por lo que disponga esta ley y su reglamento.
 
 ###### ARTÍCULO 17.
 

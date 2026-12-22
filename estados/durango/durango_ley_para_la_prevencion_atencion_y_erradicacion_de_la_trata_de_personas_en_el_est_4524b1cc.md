@@ -780,8 +780,6 @@ DIP. EMILIANO HERNÁNDEZ CAMARGO.-PRESIDENTE, DIP. JOSÉ ANTONIO OCHOA RODRÍGUE
 
 DECRETO No. 284, LXV LEGISLATURA, PERIÓDICO OFICIAL No. 5 DE FECHA 15 DE JULIO DE 2012.
 
-\-------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 307, LXVI LEGISLATURA, PERIÓDICO OFICIAL 103 DE FECHA 25 DE DICIEMBRE DE 2014.
 
 ARTICULO TERCERO: Se elabora una reforma integral de la Ley para la Prevención, Atención y Erradicación de la Trata de Personas en el Estado de Durango, para quedar como sigue:
@@ -798,8 +796,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. ALICIA GUADALUPE GAMBOA MARTÍNEZ, PRESIDENTE; DIP. PABLO CESAR AGUILAR PALACIO, SECRETARIO; DIP. ISRAEL SOTO PEÑA, SECRETARIO. RÚBRICAS.
 
-\--------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 84, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 39 DE FECHA 16 DE MAYO DE 2019.
 
 ÚNICO.- Se adiciona una fracción VI recorriéndose en su orden la siguiente al artículo 17 de la Ley para la Prevención, Atención y Erradicación de la Trata de Personas en el Estado de Durango.
@@ -815,8 +811,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (09) nueve días del mes de abril del año (2019) dos mil diecinueve.
 
 DIP. LUIS IVÁN GURROLA VEGA, PRESIDENTE; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. SONIA CATALINA MERCADO GALLEGOS, SECRETARIA. RÚBRICAS.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 223, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 104 BIS DE FECHA 29 DE DICIEMBRE DE 2019.
 

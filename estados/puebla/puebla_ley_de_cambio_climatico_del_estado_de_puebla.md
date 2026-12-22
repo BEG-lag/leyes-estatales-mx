@@ -641,7 +641,7 @@ El Sistema Estatal de Cambio Climático analizará y promoverá la aplicación d
 
 ###### ARTÍCULO 23.
 
-El Sistema estará́ integrado por la Comisión Intersecretarial, tres integrantes del Consejo Técnico, las y los presidentes de los municipios del Estado de Puebla y un diputado o diputada designada para tal efecto por el Honorable Congreso del Estado de Puebla.
+El Sistema estará integrado por la Comisión Intersecretarial, tres integrantes del Consejo Técnico, las y los presidentes de los municipios del Estado de Puebla y un diputado o diputada designada para tal efecto por el Honorable Congreso del Estado de Puebla.
 
 *Párrafo reformado el 09/abr/2021.*
 
@@ -649,13 +649,13 @@ El Sistema estará́ integrado por la Comisión Intersecretarial, tres integrant
 
 ###### ARTÍCULO 24.
 
-El Sistema Estatal será́ presidido por la persona Titular del Poder Ejecutivo del Estado y contará con una Secretaría Técnica, la cual corresponderá́ a la Secretaría. En ausencia de la persona Titular del Poder Ejecutivo del Estado, la persona Titular de la Secretaría de Gobernación presidirá́ las reuniones.
+El Sistema Estatal será presidido por la persona Titular del Poder Ejecutivo del Estado y contará con una Secretaría Técnica, la cual corresponderá a la Secretaría. En ausencia de la persona Titular del Poder Ejecutivo del Estado, la persona Titular de la Secretaría de Gobernación presidirá las reuniones.
 
 ###### ARTÍCULO 25.
 
-La Presidencia del Sistema convocará, por lo menos, a una reunión ordinaria anual con el propósito de informar y evaluar las acciones y medidas implementadas para enfrentar al cambio climático, así́ como para conocer las opiniones o recomendaciones de las y los miembros del Sistema.
+La Presidencia del Sistema convocará, por lo menos, a una reunión ordinaria anual con el propósito de informar y evaluar las acciones y medidas implementadas para enfrentar al cambio climático, así como para conocer las opiniones o recomendaciones de las y los miembros del Sistema.
 
-Asimismo, podrá́ convocar de forma extraordinaria cuando la naturaleza de algún asunto de su competencia lo exija o a petición fundada de alguna persona integrante del Sistema, dirigida a la Secretaría Técnica del Sistema.
+Asimismo, podrá convocar de forma extraordinaria cuando la naturaleza de algún asunto de su competencia lo exija o a petición fundada de alguna persona integrante del Sistema, dirigida a la Secretaría Técnica del Sistema.
 
 Los mecanismos de funcionamiento y operación del Sistema se establecerán en el Reglamento de la presente Ley.
 
@@ -663,7 +663,7 @@ Los mecanismos de funcionamiento y operación del Sistema se establecerán en el
 
 ###### ARTÍCULO 26.
 
-La persona Titular del Poder Ejecutivo del Estado, en el ámbito de su competencia y conforme a la legislación aplicable, creará la Comisión Intersecretarial de Cambio Climático del Estado de Puebla, con el objeto de conocer, atender y resolver los asuntos en la materia, que se encuentren relacionados con la competencia de dos o más Dependencias y/o Entidades de la Administración Pública Estatal. La Comisión Intersecretarial fungirá como órgano colegiado de consulta, opinión y coordinación de la Administración Pública Estatal en materia de cambio climático. El instrumento jurídico que lo cree,
+La persona Titular del Poder Ejecutivo del Estado, en el ámbito de su competencia y conforme a la legislación aplicable, creará la Comisión Intersecretarial de Cambio Climático del Estado de Puebla, con el objeto de conocer, atender y resolver los asuntos en la materia, que se encuentren relacionados con la competencia de dos o más Dependencias y/o Entidades de la Administración Pública Estatal. La Comisión Intersecretarial fungirá como órgano colegiado de consulta, opinión y coordinación de la Administración Pública Estatal en materia de cambio climático. El instrumento jurídico que lo cree,
 
 *Artículo reformado el 09/abr/2021.*
 
@@ -681,11 +681,11 @@ Las y los integrantes de la Comisión Intersecretarial, ejercerán sus funciones
 
 ###### ARTÍCULO 27.
 
-El Consejo Técnico es el órgano permanente de consulta de la Comisión Intersecretarial y se integrará por un mínimo de siete personas provenientes del sector académico y de investigación, con reconocidos méritos y experiencia en materia de cambio climático, que serán designadas a través de una convocatoria abierta, en los términos que para tal efecto se establezcan en el presente ordenamiento.
+El Consejo Técnico es el órgano permanente de consulta de la Comisión Intersecretarial y se integrará por un mínimo de siete personas provenientes del sector académico y de investigación, con reconocidos méritos y experiencia en materia de cambio climático, que serán designadas a través de una convocatoria abierta, en los términos que para tal efecto se establezcan en el presente ordenamiento.
 
 ###### ARTÍCULO 28.
 
-El Consejo Técnico tendrá́ una Presidencia y una Secretaría, electas por la mayoría de las personas que lo integran; duraran en su cargo tres años, y pueden ser reelectas por un periodo adicional, cuidando que las renovaciones de las personas que lo integran se realicen de manera escalonada.
+El Consejo Técnico tendrá una Presidencia y una Secretaría, electas por la mayoría de las personas que lo integran; duraran en su cargo tres años, y pueden ser reelectas por un periodo adicional, cuidando que las renovaciones de las personas que lo integran se realicen de manera escalonada.
 
 ###### ARTÍCULO 29.
 
@@ -703,7 +703,7 @@ Las personas que integran el Consejo Técnico ejercerán su encargo de manera ho
 
 El Consejo Técnico sesionará de manera ordinaria dos veces por año o cada vez que la Comisión requiera su opinión.
 
-El quórum legal para las reuniones del Consejo Técnico se integrará con la mitad más uno de sus integrantes. Los acuerdos que se adopten en el seno del Consejo serán por mayoría simple de los presentes. En caso de empate la Presidencia tendrá́ voto de calidad. Las opiniones o recomendaciones del Consejo Técnico requerirán voto favorable de la mayoría de las personas que lo integran y estén presentes.
+El quórum legal para las reuniones del Consejo Técnico se integrará con la mitad más uno de sus integrantes. Los acuerdos que se adopten en el seno del Consejo serán por mayoría simple de los presentes. En caso de empate la Presidencia tendrá voto de calidad. Las opiniones o recomendaciones del Consejo Técnico requerirán voto favorable de la mayoría de las personas que lo integran y estén presentes.
 
 ###### ARTÍCULO 31.
 
@@ -1043,7 +1043,7 @@ Las normas técnicas en materia de adaptación y mitigación al cambio climátic
 
 ###### ARTÍCULO 72.
 
-La persona Titular del Poder Ejecutivo del Estado fomentará a través de la Comisión Intersecretarial, acciones de investigación, educación, desarrollo tecnológico e innovación en materia de adaptación y mitigación del cambio climático, para tal efecto:
+La persona Titular del Poder Ejecutivo del Estado fomentará a través de la Comisión Intersecretarial, acciones de investigación, educación, desarrollo tecnológico e innovación en materia de adaptación y mitigación del cambio climático, para tal efecto:
 
 I. Promoverá el establecimiento de un programa de fomento a la innovación científica y tecnológica en materia de adaptación y mitigación al cambio climático, que estará a cargo del Consejo de Ciencia y Tecnología del Estado de Puebla; y
 
@@ -1051,7 +1051,7 @@ II. Promoverá el establecimiento de un programa de becas de formación de recur
 
 ###### ARTÍCULO 73.
 
-La persona Titular del Poder Ejecutivo del Estado, a través de las dependencias y entidades, en el ámbito de sus respectivas competencias, podrá́ celebrar convenios con los sectores social, productivo y de apoyo para impulsar la investigación científica y tecnológica, así́ como la capacitación en materia de cambio climático, e implementará los instrumentos y acciones necesarios para ello, de conformidad con lo establecido en la presente Ley, los programas y demás disposiciones que deriven de ésta.
+La persona Titular del Poder Ejecutivo del Estado, a través de las dependencias y entidades, en el ámbito de sus respectivas competencias, podrá celebrar convenios con los sectores social, productivo y de apoyo para impulsar la investigación científica y tecnológica, así como la capacitación en materia de cambio climático, e implementará los instrumentos y acciones necesarios para ello, de conformidad con lo establecido en la presente Ley, los programas y demás disposiciones que deriven de ésta.
 
 ###### ARTÍCULO 74.
 
@@ -1191,7 +1191,7 @@ demás legislación que resulte aplicable, sin perjuicio de la responsabilidad c
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que se expide la LEY DE CAMBIO CLIMÁTICO DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el viernes 29 de noviembre de 2013, Número 11, Sexta Sección, Tomo CDLXIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que se expide la LEY DE CAMBIO CLIMÁTICO DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el viernes 29 de noviembre de 2013, Número 11, Sexta Sección, Tomo CDLXIII).**
 
 PRIMERO.- La presente Ley entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1221,7 +1221,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el párrafo segundo del artículo 11 y los artículos 12 y 76 de la Ley de Cambio Climático del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Duodécima Sección, Tomo DXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el párrafo segundo del artículo 11 y los artículos 12 y 76 de la Ley de Cambio Climático del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Duodécima Sección, Tomo DXII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1233,7 +1233,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones VII, VIII y IX y adiciona la fracción X, todas las anteriores al artículo 15 de la Ley de Cambio Climático del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Duodécima Sección, Tomo DXII). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones VII, VIII y IX y adiciona la fracción X, todas las anteriores al artículo 15 de la Ley de Cambio Climático del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Duodécima Sección, Tomo DXII). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los quince días del mes de diciembre de dos mil diecisiete. Diputado Presidente. CUPERTINO ALEJO DOMÍNGUEZ. Rúbrica. Diputada Vicepresidenta. CAROLINA BEAUREGARD MARTÍNEZ. Rúbrica. Diputado Secretario. FRANCISCO JAVIER JIMÉNEZ HUERTA. Rúbrica. Diputado Secretario. CARLOS IGNACIO MIER BAÑUELOS. Rúbrica.
 
@@ -1241,7 +1241,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1255,7 +1255,7 @@ C. DIÓDORO HUMBERTO CARRASCO ALTAMIRANO. Rúbrica. El Encargado de Despacho de 
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción XXXI del artículo 3 y el 64, ambos de la Ley de Cambio Climático del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 5 de julio de 2019, Número 5, Cuarta Sección, Tomo DXXXI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción XXXI del artículo 3 y el 64, ambos de la Ley de Cambio Climático del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 5 de julio de 2019, Número 5, Cuarta Sección, Tomo DXXXI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1269,7 +1269,7 @@ C. RAFAEL REYNOSO MORA. Rúbrica
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones XIV y XV, y adiciona la fracción XVI al artículo 13 de la Ley de Cambio Climático del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 6 de diciembre de 2019, Número 5, Novena Sección, Tomo DXXXVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones XIV y XV, y adiciona la fracción XVI al artículo 13 de la Ley de Cambio Climático del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 6 de diciembre de 2019, Número 5, Novena Sección, Tomo DXXXVI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1281,7 +1281,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforman la fracción XXXI del artículo 3, el inciso a) de la fracción I del 5, el 6, el párrafo primero del 7, las fracciones XXII y XXV del 8, las fracciones XII y XVIII del 9, el párrafo primero del 22, el 23, el 24, los párrafos primero y segundo del 25, los párrafos primero y tercero del 26, el 27, el 28, el 29, los párrafos segundo y tercero del 30, las fracciones III, IV y V del 32, el párrafo primero y la fracción II del artículo 72, el 73, el párrafo segundo del 74, el párrafo tercero del 84 y el artículo 85, todos para la Ley de Cambio Climático del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 9 de abril de 2021, Número 5, Quinta Sección, Tomo DLII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforman la fracción XXXI del artículo 3, el inciso a) de la fracción I del 5, el 6, el párrafo primero del 7, las fracciones XXII y XXV del 8, las fracciones XII y XVIII del 9, el párrafo primero del 22, el 23, el 24, los párrafos primero y segundo del 25, los párrafos primero y tercero del 26, el 27, el 28, el 29, los párrafos segundo y tercero del 30, las fracciones III, IV y V del 32, el párrafo primero y la fracción II del artículo 72, el 73, el párrafo segundo del 74, el párrafo tercero del 84 y el artículo 85, todos para la Ley de Cambio Climático del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 9 de abril de 2021, Número 5, Quinta Sección, Tomo DLII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Puebla.
 

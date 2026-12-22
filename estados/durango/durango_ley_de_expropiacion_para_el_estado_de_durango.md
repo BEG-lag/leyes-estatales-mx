@@ -145,8 +145,6 @@ Dado en el Palacio del Poder Ejecutivo del Estado de Durango, a los veintiocho d
 
 DECRETO 178. 41 LEGISLATURA. PERIÓDICO OFICIAL 10. FECHA 1941/08/03.
 
-\--------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 77. PERIÓDICO OFICIAL 24. FECHA 1960/03/24.
 
 REFORMADAS FRACCIONES XII, XIII DEL ARTÍCULO 1 Y SE ADICIONA EL ARTÍCULO 7.

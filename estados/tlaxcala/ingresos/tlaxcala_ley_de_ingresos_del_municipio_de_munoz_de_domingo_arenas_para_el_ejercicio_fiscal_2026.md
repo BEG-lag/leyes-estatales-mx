@@ -3,7 +3,7 @@ title: Ley de Ingresos del Municipio de Muñoz de Domingo Arenas, para el ejerci
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_munoz_de_domingo_arenas_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Tlaxcala
-articles: 82
+articles: 83
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m23.docx
 publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
@@ -918,7 +918,9 @@ Las cuotas de recuperación que fije el sistema de desarrollo integrar de la fam
 
 #### CAPÍTULO X · DE LOS DERECHOS POR EL SERVICIO DE ALUMBRADO PÚBLICO
 
-Aartículo 56. Es objeto de este Derecho la prestación del servicio de alumbrado público en el territorio del Municipio, otorgado en vías primarias o secundarias, bulevares, avenidas, áreas de recreo o deportivas, iluminaciones artísticas, festivas o de temporada y, en general, en cualquier otro lugar de uso común.
+###### Artículo 56.
+
+Es objeto de este Derecho la prestación del servicio de alumbrado público en el territorio del Municipio, otorgado en vías primarias o secundarias, bulevares, avenidas, áreas de recreo o deportivas, iluminaciones artísticas, festivas o de temporada y, en general, en cualquier otro lugar de uso común.
 
 Por la prestación del servicio de alumbrado público, el Ayuntamiento del Municipio cobrará un derecho en los términos previstos en este Capítulo.
 

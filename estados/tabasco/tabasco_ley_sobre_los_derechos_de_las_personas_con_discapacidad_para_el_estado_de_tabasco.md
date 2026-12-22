@@ -4,7 +4,7 @@ slug: tabasco_ley_sobre_los_derechos_de_las_personas_con_discapacidad_para_el_es
 kind: ley
 jurisdiction: Tabasco
 last_reform: '2022-09-14'
-articles: 166
+articles: 167
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2022/11/Ley-sobre-los-Derechos-de-las-Personas-con-Discapacidad-para-el-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
@@ -1301,7 +1301,9 @@ II. Perro escucha: Es aquel entrenado para apoyar a una persona con discapacidad
 
 III. Perro de servicio: Es aquel entrenado para apoyar a una persona con discapacidades diferentes a la auditiva o visual, como puede ser discapacidad motora o conjunto de las anteriores.
 
-ARTÍCULOS 130. No se deberá requerir el pago de cuota alguna a las personas con discapacidad acompañadas de perros de asistencia para tener acceso a lugares públicos y privados con acceso al público, tales como:
+###### ARTÍCULO 130.
+
+No se deberá requerir el pago de cuota alguna a las personas con discapacidad acompañadas de perros de asistencia para tener acceso a lugares públicos y privados con acceso al público, tales como:
 
 I. Hoteles, moteles y cualquier sitio que oferte alojamiento;
 

@@ -2378,7 +2378,7 @@ Artículo Tercero.- En lo no previsto por esta Ley, se aplicará supletoriamente
 
 Artículo Cuarto.- Los derechos y obligaciones derivados del contenido de la presente Ley que hagan alusión a la Dirección de Catastro del Municipio de Tetiz, no entrarán en vigor hasta en tanto no exista Catastro Municipal en el municipio de Tetiz y serán aplicables, en su caso, las disposiciones de la Ley de Catastro del Estado de Yucatán.
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 

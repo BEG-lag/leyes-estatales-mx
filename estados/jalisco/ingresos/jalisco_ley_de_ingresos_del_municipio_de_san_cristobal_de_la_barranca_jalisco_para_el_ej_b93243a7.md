@@ -1878,8 +1878,6 @@ Tasa para Aplicarse sobre el Excedente del Límite Inferior
 
 \$ 207,000.00
 
-\$ -
-
 0.000220
 
 \$ 207,000.01
@@ -2059,8 +2057,6 @@ Tasa para Aplicarse sobre el Excedente del Límite Inferior
 \$ 0.01
 
 \$ 207,000.00
-
-\$ -
 
 2.50%
 
@@ -4850,23 +4846,7 @@ A. Impuestos
 
 B. Cuotas y Aportaciones de Seguridad Social
 
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
-
 C. Contribuciones de Mejoras
-
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
 
 D. Derechos
 
@@ -4900,14 +4880,6 @@ F. Aprovechamientos
 
 G. Ingresos por Venta de Bienes y Prestación de Servicios
 
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
-
 H. Participaciones
 
 \$ 60,697,494.00
@@ -4930,29 +4902,11 @@ I. Incentivos Derivados de la Colaboración Fiscal
 
 J. Transferencias y Asignaciones
 
-\$ -
-
-\$ -
-
 K. Convenios
 
 \$ 2,000,000.00
 
-\$ -
-
-\$ -
-
-\$ -
-
 L. Otros Ingresos de Libre Disposición
-
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
 
 2\. Transferencias Federales Etiquetadas
 
@@ -4986,53 +4940,13 @@ B. Convenios
 
 C. Fondos Distintos de Aportaciones
 
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
-
 D. Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones
-
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
 
 E. Otras Transferencias Federales Etiquetadas
 
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
-
 3\. Ingresos Derivados de Financiamientos
 
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
-
 A. Ingresos Derivados de Financiamientos
-
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
 
 4\. Total de Ingresos Proyectados
 
@@ -5048,33 +4962,9 @@ Datos Informativos
 
 1\. Ingresos Derivados de Financiamientos con Fuente de Pago de Recursos de Libre Disposición \*\*
 
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
-
 2\. Ingresos Derivados de Financiamientos con Fuente de Pago de Transferencias Federales Etiquetadas
 
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
-
 3\. Ingresos Derivados de Financiamiento
-
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
 
 FORMATOS CONAC
 
@@ -5124,23 +5014,7 @@ A. Impuestos
 
 B. Cuotas y Aportaciones de Seguridad Social
 
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
-
 C. Contribuciones de Mejoras
-
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
 
 D. Derechos
 
@@ -5164,23 +5038,9 @@ E. Productos
 
 F. Aprovechamientos
 
-\$ -
-
-\$ -
-
-\$ -
-
 \$ 3,500.00
 
 G. Ingresos por Venta de Bienes y Prestación de Servicios
-
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
 
 H. Participaciones
 
@@ -5204,33 +5064,13 @@ I. Incentivos Derivados de la Colaboración Fiscal
 
 J. Transferencias y Asignaciones
 
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
-
 K. Convenios
 
 \$ 8,000,000.00
 
-\$ -
-
-\$ -
-
 \$ 2,000,000.00
 
 L. Otros Ingresos de Libre Disposición
-
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
 
 2\. Transferencias Federales Etiquetadas
 
@@ -5254,63 +5094,19 @@ A. Aportaciones
 
 B. Convenios
 
-\$ -
-
 \$ 1,272,365.00
-
-\$ -
 
 \$ 3,000,000.00
 
 C. Fondos Distintos de Aportaciones
 
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
-
 D. Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones
-
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
 
 E. Otras Transferencias Federales Etiquetadas
 
-\-
-
-\-
-
-\-
-
-\-
-
 3\. Ingresos Derivados de Financiamientos
 
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
-
 A. Ingresos Derivados de Financiamientos
-
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
 
 4\. Total de Resultados de Ingresos
 
@@ -5326,33 +5122,9 @@ Datos Informativos
 
 1\. Ingresos Derivados de Financiamientos con Fuente de Pago de Recursos de Libre Disposición \*\*
 
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
-
 2\. Ingresos Derivados de Financiamientos con Fuente de Pago de Transferencias Federales Etiquetadas
 
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
-
 3\. Ingresos Derivados de Financiamiento
-
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
 
 2\. Los importes corresponden a los ingresos devengados al cierre trimestral más reciente disponible y estimados para el resto del ejercicio.
 
@@ -5365,5 +5137,3 @@ APROBACIÓN: 28 de noviembre de 2025
 PUBLICACIÓN: 25 de diciembre de 2025 sec. XXXIII
 
 VIGENCIA: 1 de enero de 2026
-
-PAGE \\\* MERGEFORMAT107

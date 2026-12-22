@@ -4,7 +4,7 @@ slug: guanajuato_ley_para_la_proteccion_de_los_derechos_humanos_en_el_estado_de_
 kind: ley
 jurisdiction: Guanajuato
 last_reform: '2024-06-07'
-articles: 79
+articles: 80
 source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3556/LPDHEG_REF_07Junio2024.doc
 publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
@@ -725,7 +725,9 @@ La Procuraduría notificará oportuna y fehacientemente a las personas quejosas 
 
 Las notificaciones se podrán hacer por cualquier medio. La resolución respectiva señalará el medio por el cual se realizará la notificación.
 
-Artículos 48.- En cuanto a las notificaciones y a la forma de computar los términos, será aplicable lo dispuesto por el Código de Procedimientos Civiles para el Estado, en lo que no se oponga a la presente Ley.
+###### Artículo 48.
+
+En cuanto a las notificaciones y a la forma de computar los términos, será aplicable lo dispuesto por el Código de Procedimientos Civiles para el Estado, en lo que no se oponga a la presente Ley.
 
 #### Capítulo Tercero · De las Pruebas
 

@@ -251,7 +251,7 @@ Publicado en el Periódico Oficial del Estado No. 58 del 21 de julio de 2018
 
 ARTÍCULO TERCERO.- Se reforman los artículos 4, segundo párrafo; y 5, primer párrafo, de la Ley para la Declaración Especial de Ausencia por Desaparición en el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

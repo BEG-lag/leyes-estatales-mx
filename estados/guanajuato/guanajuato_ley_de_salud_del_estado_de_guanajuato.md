@@ -4,7 +4,7 @@ slug: guanajuato_ley_de_salud_del_estado_de_guanajuato
 kind: ley
 jurisdiction: Guanajuato
 last_reform: '2026-11-25'
-articles: 377
+articles: 383
 source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3753/LSEG_REF25Nov2026.doc
 publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
@@ -1194,7 +1194,9 @@ El Centro Estatal de Trasplantes establecerá los mecanismos necesarios que perm
 
 *ADICIONADO, P.O. 26 DE OCTUBRE DE 2017*
 
-ARTICULO 76 Sexiesdecies.- Para efectos de este capítulo, la pérdida de la vida tiene efectos jurídicos similares a los del concepto de muerte, y ocurre cuando se presentan la muerte encefálica o el paro cardíaco irreversible.
+###### ARTICULO 76 Sexiesdecies.
+
+Para efectos de este capítulo, la pérdida de la vida tiene efectos jurídicos similares a los del concepto de muerte, y ocurre cuando se presentan la muerte encefálica o el paro cardíaco irreversible.
 
 La muerte encefálica se determina cuando se verifican los siguientes signos:
 
@@ -1214,23 +1216,33 @@ Se deberá descartar que dichos signos sean producto de intoxicación aguda por 
 
 *ADICIONADO, P.O. 11 DE NOVIEMBRE DE 2019*
 
-ARTICULO 76 Septdecies.- Los procedimientos médico quirúrgicos de especialidad correspondientes a las cirugías plástica, estética y reconstructiva, en términos del artículo 272 Bis 1 de la Ley General de Salud, deberán realizarse por profesionales de la salud que cuenten con cédula de especialista legalmente expedida por las autoridades educativas competentes y con certificado vigente de especialista, que acredite capacidad y experiencia en la práctica de los procedimientos y técnicas correspondientes de cada especialidad, de acuerdo con lo que establece el artículo 78 de esta ley.
+###### ARTICULO 76 Septdecies.
+
+Los procedimientos médico quirúrgicos de especialidad correspondientes a las cirugías plástica, estética y reconstructiva, en términos del artículo 272 Bis 1 de la Ley General de Salud, deberán realizarse por profesionales de la salud que cuenten con cédula de especialista legalmente expedida por las autoridades educativas competentes y con certificado vigente de especialista, que acredite capacidad y experiencia en la práctica de los procedimientos y técnicas correspondientes de cada especialidad, de acuerdo con lo que establece el artículo 78 de esta ley.
 
 *ADICIONADO, P.O. 11 DE NOVIEMBRE DE 2019*
 
-ARTICULO 76 Octodecies.- Los procedimientos médico quirúrgicos deberán efectuarse en establecimientos o unidades médicas que cuenten con licencia sanitaria vigente y cumplan con los requisitos legales para su funcionamiento.
+###### ARTICULO 76 Octodecies.
+
+Los procedimientos médico quirúrgicos deberán efectuarse en establecimientos o unidades médicas que cuenten con licencia sanitaria vigente y cumplan con los requisitos legales para su funcionamiento.
 
 *ADICIONADO, P.O. 11 DE NOVIEMBRE DE 2019*
 
-ARTICULO 76 Novodecies.- Quienes realicen estos procedimientos médico quirúrgicos sin contar con los requisitos legales serán sancionados en términos de lo que dispone el artículo 235 del Código Penal del Estado de Guanajuato.
+###### ARTICULO 76 Novodecies.
+
+Quienes realicen estos procedimientos médico quirúrgicos sin contar con los requisitos legales serán sancionados en términos de lo que dispone el artículo 235 del Código Penal del Estado de Guanajuato.
 
 *ADICIONADO, P.O. 11 DE NOVIEMBRE DE 2019*
 
-ARTICULO 76 Vicies.- La publicidad de las instalaciones, servicios y procedimientos señalados en este capítulo, deberán incluir en forma clara, legible y verídica el nombre y número de la cédula del especialista, el nombre de la institución que expidió el título, diploma y certificado de especialidad vigente, en términos de lo establecido en la Ley General de Salud y demás disposiciones aplicables.
+###### ARTICULO 76 Vicies.
+
+La publicidad de las instalaciones, servicios y procedimientos señalados en este capítulo, deberán incluir en forma clara, legible y verídica el nombre y número de la cédula del especialista, el nombre de la institución que expidió el título, diploma y certificado de especialidad vigente, en términos de lo establecido en la Ley General de Salud y demás disposiciones aplicables.
 
 *ADICIONADO, P.O. 21 DE OCTUBRE DE 2020*
 
-ARTICULO 76 Unvicies.- Para los efectos de esta Ley se entiende por tratamiento estético al procedimiento no quirúrgico, tendiente a cambiar o corregir el contorno o forma de diferentes zonas o regiones de la cara y del cuerpo con el propósito de modificar la apariencia física de las personas con fines estéticos.
+###### ARTICULO 76 Unvicies.
+
+Para los efectos de esta Ley se entiende por tratamiento estético al procedimiento no quirúrgico, tendiente a cambiar o corregir el contorno o forma de diferentes zonas o regiones de la cara y del cuerpo con el propósito de modificar la apariencia física de las personas con fines estéticos.
 
 Dicho procedimiento se realizará por profesionales de la salud, quienes deberán atender lo establecido en el artículo 76 Septdecies de esta Ley. Los establecimientos o unidades médicas donde se efectúen estos, deberán cumplir con lo dispuesto en el artículo 76 Octodecies de esta Ley, así como en la Ley General de Salud y demás disposiciones aplicables.
 

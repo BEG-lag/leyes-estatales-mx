@@ -750,8 +750,6 @@ DIP. RICARDO FIDEL PACHECO RODRÍGUEZ, PRESIDENTE; DIP. luis enrique benítez, S
 
 DECRETO 190, LXVII LEGISLATURA, PERIODICO OFICIAL No. 57 DE FECHA 16 DE JULIO DE 2017.
 
-\--------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 320, LXIX LEGISLATURA, PERIODICO OFICIAL No. 23 DE FECHA 19 DE MARZO DE 2023.
 
 ARTÍCULO ÚNICO. - – Se adiciona un artículo 7 Bis a la Ley Orgánica de la Fiscalía Especializada en Combate a la Corrupción del Estado de Durango.
@@ -767,8 +765,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (28) veintiocho días del mes de febrero del año (2023) dos mil veintitres.
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
-
-\--------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 432, LXIX LEGISLATURA, PERIODICO OFICIAL No. 88 DE FECHA 2 DE NOVIEMBRE DE 2023.
 

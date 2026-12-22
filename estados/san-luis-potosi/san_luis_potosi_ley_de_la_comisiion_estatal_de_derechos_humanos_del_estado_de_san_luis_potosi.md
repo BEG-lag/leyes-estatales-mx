@@ -1032,8 +1032,6 @@ II. Realizar visitas periódicas a los pueblos, albergues o zonas de concentraci
 
 III. Contar con personal que domine las lenguas de los pueblos en su jurisdicción, o tener acceso expedito a personal de estas características, mediante acuerdos con instituciones públicas o privadas.
 
-.
-
 *REFORMADO EN EL P.O. DEL 02 DE OCTUBRE 2025*
 
 ###### ARTÍCULO 65.

@@ -1504,9 +1504,7 @@ El Secretario de Administración y Finanzas CARLOS GERARDO ORTEGA CARRICARTE
 
 La Secretaria de Transparencia y Rendición de Cuentas MARÍA GUADALUPE YAN RUBIO
 
-\--------
-
-ARTÍCULOS TRANSITORIOS DE LAS REFORMAS.
+**ARTÍCULOS TRANSITORIOS DE LAS REFORMAS.**
 
 (Decreto No.280 publicado en el P. O. No. 118, edición vespertina del 27 de septiembre del año 2019) NOTA: Las reformas contenidas en dicho Decreto realizadas a la presente Ley se encuentran incluidas en el artículo tercero de contenido.
 

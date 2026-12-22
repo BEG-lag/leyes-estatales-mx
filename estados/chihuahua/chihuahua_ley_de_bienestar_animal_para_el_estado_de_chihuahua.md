@@ -1158,7 +1158,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO SÉPTIMO.- Se reforma el artículo 49, fracción III de la Ley de Bienestar Animal.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -1216,7 +1216,7 @@ Publicado en el Periódico Oficial del Estado No. 93 del 19 de noviembre de 2016
 
 ARTICULO UNICO.- Se reforman los artículos 21, primer párrafo; 22; 35, párrafo primero; 36, 38; 41, segundo párrafo; 45, párrafo primero, y 70; se adicionan los artículos 21 Bis, 22 Bis; 35, con las fracciones I a la XIX; 37, con un párrafo segundo; y se deroga la fracción III del artículo 37, todos de la Ley de Bienestar Animal para el Estado de Chihuahua.
 
-**T R A N S I T O R I O**
+**TRANSITORIO**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el 1º de enero de 2017, previa su publicación en el Periódico Oficial del Estado.
 
@@ -1236,7 +1236,7 @@ Publicado en el Periódico Oficial del Estado No. 15 del 22 de febrero de 2017
 
 ARTÍCULO TRIGÉSIMO TERCERO.- Se reforma el artículo 69, párrafo primero, inciso b) de la Ley de Bienestar Animal para el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de conformidad a lo dispuesto por el último párrafo del artículo 202 de la Constitución Política del Estado de Chihuahua.
 
@@ -1296,12 +1296,12 @@ CAPÍTULO IV RECURSO DE INCONFORMIDAD | DEL 90 AL 95
 
 TRANSITORIOS | DEL PRIMERO AL TERCERO
 
-TRANSITORIOS DEL DECRETO No. 475-2014 II P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 475-2014 II P.O. | PRIMERO Y SEGUNDO**
 
 TANSITORIO DEL DECRETO No. 499-2014 II P.O. | ÚNICO
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO**
 
-TRANSITORIOS DEL DECRETO No. 1569-2016 XXI P.E. | ÚNICO
+**TRANSITORIOS DEL DECRETO No. 1569-2016 XXI P.E. | ÚNICO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.O. | DEL PRIMERO AL TERCERO**

@@ -1844,8 +1844,6 @@ Admisión o improcedencia del recurso de apelación. La Sala Colegiada de Recurs
 
 Si hubiera irregularidades en el escrito del recurso por no haber satisfecho los requisitos establecidos en el artículo 221 de esta Ley, se señalará al promovente en un plazo que no excederá de tres días hábiles, para que subsane las omisiones o corrija los defectos precisados en la providencia relativa.
 
-\|
-
 La Sala Colegiada de Recursos, dará vista a las partes para que en el término de tres días hábiles, manifiesten lo que a su derecho convenga; vencido este término se procederá a resolver con los elementos que obren en autos.
 
 ###### Artículo 224.

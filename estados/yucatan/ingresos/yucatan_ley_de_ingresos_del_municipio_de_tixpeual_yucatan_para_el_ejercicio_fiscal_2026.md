@@ -280,7 +280,7 @@ De igual manera, el Ayuntamiento de Tixpéual, Yucatán podrá establecer progra
 
 Artículo Único. - Para poder percibir aprovechamientos vía sanciones o infracciones por faltas administrativas, el Ayuntamiento deberá contar con los reglamentos municipales respectivos y con el Bando de Policía y Gobierno del Municipio, mismos que establecerán los montos de las sanciones correspondientes.
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero. Este decreto y las leyes contenidas en él, entrarán en vigor el día primero de enero del año dos mil veintiséis, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán, y tendrán vigencia hasta el treinta y uno de diciembre del mismo año.
 

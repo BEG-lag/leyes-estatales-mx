@@ -22,7 +22,7 @@ audit_date: '2026-12-19'
 
 ###### Artículo 1.
 
-Las disposiciones de esta Ley son de orden público e interés social de observancia general en todo el territorio del estado de Tabasco. Su aplicación compete al Poder Ejecutivo del Estado por conducto de la Secretaría de Administración y Finanzas.
+Las disposiciones de esta Ley son de orden público e interés social de observancia general en todo el territorio del estado de Tabasco. Su aplicación compete al Poder Ejecutivo del Estado por conducto de la Secretaría de Administración y Finanzas.
 
 En todo lo no previsto en este ordenamiento, y en cuanto no se oponga a éste, se aplicarán supletoriamente en este orden las disposiciones de los Códigos Civil y de Procedimientos Civiles para el Estado de Tabasco; Código Fiscal del Estado de Tabasco; Ley de Catastro del Estado de Tabasco y las normas mexicanas y reglas de carácter general en materia de valuación.
 
@@ -126,7 +126,7 @@ IV. Facilitar la consulta del Registro a las dependencias, entidades e instancia
 
 *REFORMADO P.O. 8692 “D” 24-DIC-2025*
 
-V. Emitir lineamientos y reglas de carácter general tendientes a homologar los criterios técnicos que se apliquen a la valuación o dictámenes, así como proponer a la Consejería Jurídica del Poder Ejecutivo del Estado las reformas necesarias a los ordenamientos legales orientados al mejoramiento del servicio de valuación profesional;
+V. Emitir lineamientos y reglas de carácter general tendientes a homologar los criterios técnicos que se apliquen a la valuación o dictámenes, así como proponer a la Consejería Jurídica del Poder Ejecutivo del Estado las reformas necesarias a los ordenamientos legales orientados al mejoramiento del servicio de valuación profesional;
 
 VI. Celebrar acuerdos y convenios de coordinación, colaboración o concertación con los entes públicos de los tres órdenes de gobierno, así como con instituciones de educación superior y organizaciones civiles con funciones afines, que tiendan a mejorar la prestación de los servicios de valuación en el Estado;
 
@@ -178,13 +178,15 @@ Se deroga.
 
 Se establece el Registro, como un instrumento de orden público e interés general, para llevar el registro, control y vigilancia de la actividad valuatoria en la entidad.
 
+*REFORMADO P.O. 8309 23-ABRIL-2022*
+
 ###### Artículo 13.
 
 Para ejercer la actividad valuatoria en el Estado de Tabasco, los interesados, deberán inscribirse en el Registro ante la Secretaría, debiendo anexar a ésta los documentos que acrediten el cumplimiento de los siguientes requisitos:
 
 *REFORMADO P.O. 8692 “D” 24-DIC-2025*
 
-a) Tener cédula de especialista o maestría en valuación expedida por la Dirección General de Profesiones de la Secretaría de Educación Pública o contar con el aval del Colegio Profesional al que pertenezca, en caso de ejercer conocimientos empíricos;
+a) Tener cédula de especialista o maestría en valuación expedida por la Dirección General de Profesiones de la Secretaría de Educación Pública o contar con el aval del Colegio Profesional al que pertenezca, en caso de ejercer conocimientos empíricos;
 
 b) Tener título y cédula profesional en licenciatura afín al área del conocimiento de la valuación, expedidos por la Dirección General de Profesiones de la Secretaría de Educación Pública;
 
@@ -208,6 +210,8 @@ El Registro deberá ser refrendado cada dos años, conforme el procedimiento que
 
 I. Estar en el ejercicio de Valuador y cumplir con las disposiciones del artículo 13 de esta Ley; y
 
+*REFORMADO P.O. 8309 23-ABRIL-2022*
+
 II. Su actualización profesional, avalada por alguno de los colegios de valuadores, en caso de pertenecer a alguno de ellos, o en su caso, por una institución de educación superior, afín a las actividades de la materia y que esté reconocida por la Secretaría.
 
 *ADICIONADO P.O. 8309 23-ABRIL-2022*
@@ -228,7 +232,7 @@ II.- La persona titular de la Subsecretaría de Ingresos de la Secretaría, quie
 
 *REFORMADO P.O. 8692 “D” 24-DIC-2025*
 
-III.- Tres vocales que serán personas servidoras públicas de la Secretaría, nombradas por su titular;
+III.- Tres vocales que serán personas servidoras públicas de la Secretaría, nombradas por su titular;
 
 IV.- Dos vocales que corresponderán a los presidentes de las asociaciones o colegios profesionales en materia de valuación constituidos en el Estado, que tengan el mayor número de miembros; y
 
@@ -276,7 +280,7 @@ Una vez que el solicitante cumpla los requisitos previstos en esta Ley, la Secre
 
 ###### Artículo 17.
 
-La constancia de inscripción a que se refiere el artículo anterior deberá contener las firmas de autorización de la persona titular de la Secretaría, de la Subsecretaría de Ingresos de la Secretaría, además de la del propio interesado, requisitos sin los cuales carecerá de validez.
+La constancia de inscripción a que se refiere el artículo anterior deberá contener las firmas de autorización de la persona titular de la Secretaría, de la Subsecretaría de Ingresos de la Secretaría, además de la del propio interesado, requisitos sin los cuales carecerá de validez.
 
 Dicha constancia autoriza al valuador para el ejercicio de esta actividad. El valuador deberá asentar en todos sus actos de valuación los datos del registro o autorización, conforme a lo señalado en el Reglamento de esta Ley.
 
@@ -342,7 +346,7 @@ k) Reporte fotográfico.
 
 ###### Artículo 22.
 
-El Valuador deberá emitir de manera personal el avalúo que se le haya solicitado, no pudiendo delegar esa función, debiendo además definir o clarificar en forma técnica el asunto o asuntos sobre los que se solicita su intervención.
+El Valuador deberá emitir de manera personal el avalúo que se le haya solicitado, no pudiendo delegar esa función, debiendo además definir o clarificar en forma técnica el asunto o asuntos sobre los que se solicita su intervención.
 
 ###### Artículo 23.
 
@@ -428,6 +432,8 @@ III. Cédula profesional o en su caso acreditarse como Valuador en la materia re
 
 Todo acto u omisión que contravenga lo dispuesto en esta Ley, y su Reglamento será sancionado por la Secretaría, previo derecho de audiencia al Valuador, señalado como presunto infractor.
 
+*REFORMADO P.O. 8309 23-ABRIL-2022*
+
 ###### Artículo 33.
 
 Cuando se determine el incumplimiento de cualquiera de las disposiciones contenidas en la presente Ley, en su Reglamento, o de otros ordenamientos legales y administrativos aplicables a la actividad valuatoria, la Secretaría, podrá aplicar al Valuador, las sanciones establecidas en el presente capítulo, de acuerdo a la gravedad de la conducta incurrida.
@@ -465,6 +471,8 @@ II. Reincidencia de los supuestos señalados en los artículos 34, fracción I y
 III. Violaciones graves o reiteradas a las normas técnicas, vigentes a la fecha de referencia del documento sobre la práctica y formulación de los avalúos.
 
 #### CAPÍTULO VII · DEL PROCEDIMIENTO PARA LA IMPOSICIÓN DE SANCIONES
+
+*REFORMADO P.O. 8309 23-ABRIL-2022*
 
 ###### Artículo 37.
 
@@ -505,6 +513,8 @@ El recurso de revocación, se interpondrá ante la Secretaría dentro de los qui
 ###### Artículo 43.
 
 Una vez recibido el recurso de revocación, la persona titular de la Secretaría verificará si fue interpuesto en tiempo y forma. Si el recurso fuera notoriamente improcedente, lo desechará de plano.
+
+*REFORMADO P.O. 8309 23-ABRIL-2022*
 
 Si el recurso se admite, la Secretaría calificará las pruebas que el recurrente haya ofrecido y dictará en su caso, un acuerdo dentro del término de cinco días hábiles, contados a partir de la recepción del recurso, en el que fijará la fecha en que deberá presentarse el recurrente para la audiencia de desahogo de pruebas que se hayan admitido como procedentes.
 
@@ -608,7 +618,7 @@ TERCERO. Cuando se disponga por mandato legal de la autoridad competente, tratá
 
 Para el caso de aquellas contribuciones de carácter municipal, que mediante convenios sean transferidas al Gobierno del Estado, de conformidad con la Ley de Coordinación Fiscal y Financiera del Estado de Tabasco, se entenderán de la competencia hacendaría estatal y sin necesidad de un nuevo Decreto habrán de tenerse insertadas en el texto de la Ley de Ingresos del Estado de Tabasco para el Ejercicio Fiscal 2026 o cualquier otro ordenamiento legal en que así proceda.
 
-CUARTO. La Ley de Ingresos del Estado de Tabasco para el Ejercicio Fiscal 2026 no contempla los recursos refrendados del ejercicio fiscal 2025, mismos que se reflejarán en el Presupuesto General de Egresos del Estado de Tabasco para el Ejercicio Fiscal
+CUARTO. La Ley de Ingresos del Estado de Tabasco para el Ejercicio Fiscal 2026 no contempla los recursos refrendados del ejercicio fiscal 2025, mismos que se reflejarán en el Presupuesto General de Egresos del Estado de Tabasco para el Ejercicio Fiscal 2026.
 
 QUINTO. En el caso de los organismos públicos descentralizados y empresas de participación estatal mayoritaria, firmarán convenios de colaboración con la Secretaría de Administración y Finanzas, para que mediante plataforma web administrada por esa Secretaría, se supervisen e informen en tiempo real sus ingresos por concepto de derechos, productos y aprovechamientos, conforme a los mecanismos y lineamientos que en materia de ingresos se establezcan por esa misma dependencia.
 

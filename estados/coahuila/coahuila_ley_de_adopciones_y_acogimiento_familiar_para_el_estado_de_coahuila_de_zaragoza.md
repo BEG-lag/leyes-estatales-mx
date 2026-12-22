@@ -4,7 +4,7 @@ slug: coahuila_ley_de_adopciones_y_acogimiento_familiar_para_el_estado_de_coahui
 kind: ley
 jurisdiction: Coahuila
 last_reform: '2020-10-20'
-articles: 84
+articles: 85
 source: https://congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa277.docx
 publisher: H. Congreso del Estado de Coahuila de Zaragoza
 captured: '2026-12-19'
@@ -37,7 +37,9 @@ Podrá ser adoptante o familia de acogida toda persona que reúna los requisitos
 
 Queda prohibido realizar cualquier cobro por concepto de tramitación de adopciones, acogimiento pre-adoptivo y acogimiento familiar en los casos de niñas, niños y adolescentes que se encuentren en acogimiento residencial en centros de asistencia social.
 
-Artículo. 5. Para los efectos de la presente Ley, se entiende por:
+###### Artículo 5.
+
+Para los efectos de la presente Ley, se entiende por:
 
 I. Acogimiento residencial: Aquél brindado por centros de asistencia social como una medida especial de protección;
 

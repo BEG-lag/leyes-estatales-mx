@@ -1262,7 +1262,7 @@ P.O. 5 DE DICIEMBRE DE 2017.
 
 Artículo Único. El presente Decreto entrará en vigor el 1 de enero de 2018.
 
-TRANSITORIO DEL DECRETO
+**TRANSITORIO DEL DECRETO**
 
 Inicio de vigencia del Decreto
 

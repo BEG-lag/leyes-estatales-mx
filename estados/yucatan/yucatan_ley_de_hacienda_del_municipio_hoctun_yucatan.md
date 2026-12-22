@@ -2174,7 +2174,7 @@ Artículo Segundo.- Se abroga la Ley de Hacienda del Municipio de Hoctún, Yucat
 
 Artículo Tercero. - En lo no previsto por esta Ley, se aplicará supletoriamente lo establecido por el Código Fiscal del Estado de Yucatán.
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 

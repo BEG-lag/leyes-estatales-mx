@@ -670,7 +670,7 @@ A P É N D I C E
 
 LEY 79.- B.O. Edición Especial; de fecha 08 de marzo de 2022.
 
-I N D I C E
+INDICE
 
 LEY DE FOMENTO Y PROTECCIÓN DE LA ACTIVIDAD ARTESANAL 11
 

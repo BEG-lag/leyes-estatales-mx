@@ -5247,13 +5247,11 @@ El Secretario General de Gobierno
 
 C. Gerardo O. Vargas Landeros
 
-\-------------------------------------------------------------
-
-ARTÍCULOS TRANSITORIOS DE LAS REFORMAS
+**ARTÍCULOS TRANSITORIOS DE LAS REFORMAS**
 
 (Del Decreto No. 543 publicado en el P.O. No. 59 de fecha 16 de mayo de 2016).
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
 
@@ -5261,7 +5259,7 @@ Artículo Segundo. Las reformas al Reglamento del Registro Civil para el Estado 
 
 (Del Decreto No. 553 publicado en el P.O. No. 65 de fecha 30 de mayo de 2016).
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
 
@@ -5368,5 +5366,3 @@ ARTÍCULO OCTAVO. Los procedimientos iniciados por el delito de desaparición fo
 Los procedimientos iniciados por el delito de tortura antes de la entrada en vigor del presente Decreto, se seguirán conforme a lo establecido en el Artículo Segundo Transitorio de la Ley General para Prevenir, Investigar y Sancionar la Tortura y Otros Tratos o Penas Crueles, Inhumanos o Degradantes.
 
 ARTÍCULO NOVENO. Se derogan todas las disposiciones que se opongan al presente Decreto.
-
-\-----------------------------------

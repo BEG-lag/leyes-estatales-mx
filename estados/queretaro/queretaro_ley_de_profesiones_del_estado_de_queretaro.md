@@ -58,7 +58,7 @@ X-11)
 
 VI. Colegio de profesionistas; asociación civil que se integra con profesionistas de una misma rama profesional, debidamente registrado ante la Dirección Estatal de Profesiones en los términos de esta Ley; (Ref. P. O. No. 52, 5-X-11)
 
-VII. Consejo consultivo; órgano de consulta perteneciente al Colegio de Profesionistas, que tendrá por objeto estudiar y dictaminar sobre opiniones o resoluciones de asuntos técnicos solicitados por instituciones gubernamentales, descentralizadas o privadas; programas de estudio; reconocimiento de la actualización profesional, tanto para nacionales como para extranjeros; así como proponer normas y criterios para el reconocimiento de certificados a los prestadores de servicios; (Ref. P. O. No. 52, 5-X-
+VII. Consejo consultivo; órgano de consulta perteneciente al Colegio de Profesionistas, que tendrá por objeto estudiar y dictaminar sobre opiniones o resoluciones de asuntos técnicos solicitados por instituciones gubernamentales, descentralizadas o privadas; programas de estudio; reconocimiento de la actualización profesional, tanto para nacionales como para extranjeros; así como proponer normas y criterios para el reconocimiento de certificados a los prestadores de servicios; (Ref. P. O. No. 52, 5-X- 11)
 
 VIII. Curso de actualización profesional; cursos para la renovación, adecuación y adquisición de conocimientos teóricos-prácticos de los profesionales en disciplinas y especialidades determinadas, que se traducen en factores de mérito que, en conjunto, prueben la actualización de conocimientos, a juicio del colegio de profesionistas respectivo, tales como cursos de estudio, asistencia y participación en seminarios, conferencias, congresos y eventos académicos, entre otros; (Ref. P. O. No. 52, 5-X-11)
 
@@ -270,7 +270,7 @@ P. O. No. 52, 5-X-11)
 
 XII. Solicitar a las Instituciones Educativas la validación de documentos en un término no superior a tres días, de los documentos académicos que expidan estas; (Ref. P. O. No. 52, 5-X-11)
 
-XIII. Colaborar con las autoridades correspondientes y los colegios de profesionistas, cuando se detecte el ejercicio indebido de algún profesionista o exista usurpación de profesiones que se realice sin la cédula profesional con efectos de patente correspondiente; (Ref. P. O. No. 52, 5-X-
+XIII. Colaborar con las autoridades correspondientes y los colegios de profesionistas, cuando se detecte el ejercicio indebido de algún profesionista o exista usurpación de profesiones que se realice sin la cédula profesional con efectos de patente correspondiente; (Ref. P. O. No. 52, 5-X- 11)
 
 XIV. Solicitar a la Unidad de Servicios para la Educación Básica en el Estado de Querétaro, un listado anual de los egresados de secundaria, con el propósito de validar los certificados de dicho nivel, que sean presentados por los técnicos que requieran el registro de su título y la expedición de su cédula profesional con efectos de patente; y (Ref. P. O. No. 52, 5-X-11)
 
@@ -478,11 +478,11 @@ La toma de protesta de los consejos directivos de los colegios de profesionistas
 
 ###### Artículo 59.
 
-Los colegios de profesionistas reconocidos por la Dirección Estatal de Profesiones, podrán agruparse a su vez, en una nueva Asociación Civil que se denominará “Federación”, para ejercitar en forma conjunta los derechos que esta Ley les otorga. La Federación deberá de contar con un mínimo de veinte colegios, para el caso de colegios estatales y diez para el caso de colegios municipales. También podrán incorporarse a organizaciones multidisciplinarias en el ámbito nacional o internacional. (Ref. P. O. No. 52, 5-X-
+Los colegios de profesionistas reconocidos por la Dirección Estatal de Profesiones, podrán agruparse a su vez, en una nueva Asociación Civil que se denominará “Federación”, para ejercitar en forma conjunta los derechos que esta Ley les otorga. La Federación deberá de contar con un mínimo de veinte colegios, para el caso de colegios estatales y diez para el caso de colegios municipales. También podrán incorporarse a organizaciones multidisciplinarias en el ámbito nacional o internacional. (Ref. P. O. No. 52, 5-X- 11)
 
 ###### Artículo 59 Bis.
 
-Antes de registrar una nueva Federación, la Dirección podrá dar aviso a la Federación o Federaciones ya registradas, para que manifiesten lo que a su interés convenga. (Adición P. O. No. 52, 5-X-
+Antes de registrar una nueva Federación, la Dirección podrá dar aviso a la Federación o Federaciones ya registradas, para que manifiesten lo que a su interés convenga. (Adición P. O. No. 52, 5-X- 11)
 
 ###### Artículo 60.
 
@@ -936,7 +936,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES DE 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS NUEVE DÍAS DEL MES DE DICIEMBRE DEL AÑO DOS MIL OCHO.
 
-A T E N T A M E N T E LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. MIGUEL MARTÍNEZ PEÑALOZA PRESIDENTE Rúbrica
 

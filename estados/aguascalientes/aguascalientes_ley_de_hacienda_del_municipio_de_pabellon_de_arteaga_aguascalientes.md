@@ -854,7 +854,7 @@ Mensualmente la Comisión Federal de Electricidad presentará estado de cuenta d
 
 El importe de las tasas que para cada derecho señala la Ley de Ingresos Municipal, deberá ser cubierto en la Tesorería Municipal.
 
-###### ARTCULO 70.
+###### ARTÍCULO 70.
 
 La dependencia, funcionario o empleado que preste el servicio por el que se paguen los derechos, procederá a la realización del mismo, al presentarle el interesado el recibo que acredite su pago ante la Tesorería Municipal.
 

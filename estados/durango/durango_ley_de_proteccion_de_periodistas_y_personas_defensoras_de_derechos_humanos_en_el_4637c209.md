@@ -533,8 +533,6 @@ DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTA; DIP. MARIA ELENA GONZÁLEZ RIV
 
 DECRETO 580, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 48 DEL 17 DE JUNIO DE 2021.
 
-\------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 143, LXIX LEGISLATURA, PERIODICO OFICIAL No. 44 DEL 02 DE JUNIO DE 2022.
 
 ARTÍCULO ÚNICO. Se reforman y adicionan los artículos 2, 27, 28 y 39 de la Ley de Protección de Periodistas y Personas Defensoras de Derechos Humanos en el Estado de Durango.
@@ -548,8 +546,6 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente decreto. 
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (25) veinticinco días del mes de mayo del año (2022) dos mil veintidós.
 
 DIP. ALEJANDRO MOJICA NARVAEZ PRESIDENTE. DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ SECRETARIA. DIP. ALEJANDRA DEL VALLE RAMÍREZ SECRETARIA.
-
-\------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 244, LXX LEGISLATURA, PERIODICO OFICIAL No. 92 BIS DEL 16 DE NOVIEMBRE DE 2025.
 

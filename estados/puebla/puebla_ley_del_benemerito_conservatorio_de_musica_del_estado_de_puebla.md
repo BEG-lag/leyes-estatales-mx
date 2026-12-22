@@ -410,7 +410,7 @@ Serán considerados como personal de confianza: el Director General, los Titular
 
 ## TRANSITORIOS
 
-(Del Decreto que expide la Ley del Conservatorio de Música del Estado de Puebla, publicado en el Periódico Oficial el 31 de julio de 1998, Número 14, Segunda sección, Tomo CCLXXIX).
+**(Del Decreto que expide la Ley del Conservatorio de Música del Estado de Puebla, publicado en el Periódico Oficial el 31 de julio de 1998, Número 14, Segunda sección, Tomo CCLXXIX).**
 
 Primero. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -432,7 +432,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que declara “BENEMÉRITO CONSERVATORIO” al Conservatorio de Música del Estado de Puebla, y reforma los artículos 1 y 2 de la Ley del Conservatorio de Música del Estado de Puebla, así como su denominación; publicado en el Periódico Oficial del Estado el viernes 30 de diciembre de 2016, número 22, Octava Sección, Tomo D.) PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del DECRETO del Honorable Congreso del Estado, por el que declara “BENEMÉRITO CONSERVATORIO” al Conservatorio de Música del Estado de Puebla, y reforma los artículos 1 y 2 de la Ley del Conservatorio de Música del Estado de Puebla, así como su denominación; publicado en el Periódico Oficial del Estado el viernes 30 de diciembre de 2016, número 22, Octava Sección, Tomo D.) PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 

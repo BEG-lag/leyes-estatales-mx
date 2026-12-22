@@ -816,7 +816,7 @@ Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la
 
 Residencia del Poder Ejecutivo Estatal, a los veintiséis días del mes de julio del año dos mil veinticuatro.
 
-A t e n t a m e n t e
+Atentamente
 
 CUITLÁHUAC GARCÍA JIMÉNEZ GOBERNADOR DEL ESTADO RÚBRICA.
 

@@ -660,7 +660,7 @@ Publicado en el Periódico Oficial del Estado No. 15 del 22 de febrero de 2017
 
 ARTÍCULO QUINCUAGÉSIMO PRIMERO.- Se reforma el artículo 62, primer párrafo, fracción II de la Ley de Justicia Alternativa del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de conformidad a lo dispuesto por el último párrafo del artículo 202 de la Constitución Política del Estado de Chihuahua.
 
@@ -734,6 +734,6 @@ Capítulo Cuarto Recursos | 64 y 65
 
 TRANSITORIOS | PRIMERO Y SEGUNDO
 
-TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.E. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.E. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0874/2018 XVII P.E. | DEL PRIMERO AL SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0874/2018 XVII P.E. | DEL PRIMERO AL SEXTO**

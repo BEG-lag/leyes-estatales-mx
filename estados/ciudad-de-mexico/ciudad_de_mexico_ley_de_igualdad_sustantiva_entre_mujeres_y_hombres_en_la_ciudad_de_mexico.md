@@ -14,6 +14,10 @@ audit_date: '2026-12-19'
 
 # Ley de Igualdad Sustantiva entre Mujeres y Hombres en la Ciudad de México
 
+### TÍTULO I
+
+#### CAPÍTULO PRIMERO · Disposiciones Generales
+
 ###### Artículo 1.
 
 La presente Ley es de orden público, de interés social y de observancia general en la Ciudad de México y tiene por objeto regular, proteger y garantizar el cumplimiento de obligaciones en materia de igualdad sustantiva entre el hombre y la mujer, mediante la eliminación de todas las formas de discriminación contra la mujer en los ámbitos público y privado; así como el establecimiento de acciones afirmativas a favor de las mujeres y de mecanismos que establezcan criterios y orienten a las autoridades competentes de la Ciudad de México en el cumplimiento de esta Ley.
@@ -62,9 +66,9 @@ IX.- Sistema.- Sistema para la Igualdad entre Mujeres y Hombres de la Ciudad de 
 
 La igualdad entre mujeres y hombres implica la eliminación de toda forma de discriminación directa e indirecta, motivada por identidad de género y por pertenecer a cualquier sexo, misma que vulnera y transgrede los derechos humanos y sus garantías, ello con el fin de anular o menoscabar la dignidad humana; especialmente, las derivadas de la maternidad, la ocupación de deberes familiares y el estado civil.
 
-T Í T U L O I I D E L A S A U T O R I D A D E S E I N S T I T U C I O N E S
+### TÍTULO II · DE LAS AUTORIDADES E INSTITUCIONES
 
-C A P Í T U L O P R I M E R O D e l a C o m p e t e n c i a y l a C o o r d i n a c i ó n I n t e r i n s t i t u c i o n a l
+#### CAPÍTULO PRIMERO · De la Competencia y la Coordinación Interinstitucional
 
 ###### Artículo 7.
 
@@ -140,9 +144,9 @@ V.- Suscribir los convenios necesarios para el cumplimiento de la presente Ley, 
 
 VI.- Las demás que esta Ley y otros ordenamientos aplicables le confieren.
 
-T Í T U L O I I I
+### TÍTULO III
 
-C A P Í T U L O P R I M E R O D e l a P o l í t i c a e n M a t e r i a d e I g u a l d a d S u s t a n t i v a
+#### CAPÍTULO PRIMERO · De la Política en Materia de Igualdad Sustantiva
 
 ###### Artículo 10.
 
@@ -170,9 +174,7 @@ X.- Promover la eliminación de estereotipos y prejuicios que menoscaben, limite
 
 XI. Fomentar la observancia del principio de corresponsabilidad social mediante la promoción y difusión de planes de conciliación laboral y familiar, tanto en instituciones públicas como privadas.
 
-C A P Í T U L O S E G U N D O
-
-D e l o s I n s t r u m e n t o s d e l a P o l í t i c a e n M a t e r i a d e I g u a l d a d S u s t a n t i v a e n t r e M u j e r e s y H o m b r e s
+#### CAPÍTULO SEGUNDO · De los Instrumentos de la Política en Materia de Igualdad Sustantiva entre Mujeres y Hombres
 
 ###### Artículo 11.
 
@@ -192,9 +194,9 @@ La coordinación y ejecución del Sistema y la aplicación del Programa, estará
 
 Para los efectos del artículo anterior, la Secretaría de las Mujeres, sin menoscabo de las atribuciones que le confiere la Ley que lo rige, supervisará la coordinación de los instrumentos de la política en materia de igualdad sustantiva entre mujeres y hombres en la Ciudad de México.
 
-T Í T U L O I I I
+### TÍTULO III
 
-C A P Í T U L O T E R C E R O D e l S i s t e m a p a r a l a I g u a l d a d S u s t a n t i v a e n t r e M u j e r e s y H o m b r e s d e l a C i u d a d d e M é x i c o
+#### CAPÍTULO TERCERO · Del Sistema para la Igualdad Sustantiva entre Mujeres y Hombres de la Ciudad de México
 
 ###### Artículo 14.
 
@@ -272,7 +274,7 @@ XIII. Establecer medidas para la erradicación del acoso sexual y acoso por raz�
 
 XIV. Las demás que se requieran para el cumplimiento de los objetivos del Sistema y las que determinen las disposiciones aplicables.
 
-C A P Í T U L O C U A R T O D e l P r o g r a m a G e n e r a l d e I g u a l d a d D e O p o r t u n i d a d e s y n o D i s c r i m i n a c i ó n h a c i a l a s M u j e r e s
+#### CAPÍTULO CUARTO · Del Programa General de Igualdad De Oportunidades y no Discriminación hacia las Mujeres
 
 ###### Artículo 17.
 
@@ -288,11 +290,9 @@ La Secretaría de las Mujeres deberá revisar y evaluar anualmente el Programa.
 
 Los informes anuales de la Jefatura de Gobierno de la Ciudad de México, deberán contener el estado que guarda la ejecución del Programa, así como las demás acciones relativas al cumplimiento de lo establecido en la presente Ley.
 
-T Í T U L O I V
+### TÍTULO IV
 
-C A P Í T U L O P R I M E R O
-
-D e l o s O b j e t i v o s y A c c i o n e s e n M a t e r i a d e I g u a l d a d S u s t a n t i v a e n t r e M u j e r e s y H o m b r e s
+#### CAPÍTULO PRIMERO · De los Objetivos y Acciones en Materia de Igualdad Sustantiva entre Mujeres y Hombres
 
 ###### Artículo 20.
 
@@ -326,11 +326,9 @@ V. El derecho a una vida libre de violencia de género.
 
 VI. El derecho de igualdad salarial entre mujeres y hombres.
 
-T Í T U L O I V
+### TÍTULO IV
 
-C A P Í T U L O S E G U N D O
-
-D e l a I g u a l d a d S u s t a n t i v a e n t r e M u j e r e s y H o m b r e s e n l a V i d a E c o n ó m i c a
+#### CAPÍTULO SEGUNDO · De la Igualdad Sustantiva entre Mujeres y Hombres en la Vida Económica
 
 ###### Artículo 22.
 
@@ -370,9 +368,7 @@ XIV. Difundir, previo consentimiento de las empresas o personas, los planes que 
 
 XV. Garantizar el derecho de acceso a la información relativa a los planes de igualdad de las empresas.
 
-C A P Í T U L O T E R C E R O
-
-D e l a P a r t i c i p a c i ó n y R e p r e s e n t a c i ó n P o l í t i c a E q u i l i b r a d a d e l a s M u j e r e s y l o s H o m b r e s
+#### CAPÍTULO TERCERO · De la Participación y Representación Política Equilibrada de las Mujeres y los Hombres
 
 ###### Artículo 24.
 
@@ -396,9 +392,7 @@ VI. Desarrollar y actualizar estadísticas desagregadas por sexo, sobre puestos 
 
 VII.- Garantizar la paridad de género en los procesos de selección, contratación y ascensos en el servicio civil de carrera de los poderes Ejecutivo, Legislativo y Judicial en la Ciudad de México.
 
-C A P Í T U L O C U A R T O
-
-D e l a I g u a l d a d d e A c c e s o y e l P l e n o D i s f r u t e d e l o s D e r e c h o s S o c i a l e s p a r a l a s M u j e r e s y l o s H o m b r e s
+#### CAPÍTULO CUARTO · De la Igualdad de Acceso y el Pleno Disfrute de los Derechos Sociales para las Mujeres y los Hombres
 
 ###### Artículo 26.
 
@@ -434,9 +428,7 @@ VIII. Promover campañas de concientización para mujeres y hombres sobre su par
 
 IX. Incorporar la progresividad de los servicios de cuidado y atención del desarrollo integral de las niñas y los niños.
 
-C A P Í T U L O Q U I N T O
-
-D e l a I g u a l d a d e n t r e M u j e r e s y H o m b r e s e n e l Á m b i t o C i v i l
+#### CAPÍTULO QUINTO · De la Igualdad entre Mujeres y Hombres en el Ámbito Civil
 
 ###### Artículo 28.
 
@@ -470,9 +462,7 @@ VIII. Generar mecanismos institucionales que fomenten el reparto equilibrado de 
 
 IX. Generar estudios, diagnósticos y evaluaciones en materia de prevención, atención, sanción y erradicación de la violencia contra las mujeres y difundirlos.
 
-C A P Í T U L O S E X T O
-
-D e l a E l i m i n a c i ó n d e E s t e r e o t i p o s E s t a b l e c i d o s e n F u n c i ó n d e l S e x o
+#### CAPÍTULO SEXTO · De la Eliminación de Estereotipos Establecidos en Función del S e x o
 
 ###### Artículo 30.
 
@@ -490,9 +480,7 @@ III.- Garantizar la integración de la perspectiva de género en la política p�
 
 IV. Promover la utilización de un lenguaje con perspectiva de género en la totalidad de las relaciones sociales.
 
-C A P Í T U L O S É P T I M O
-
-D e l D e r e c h o a l a I n f o r m a c i ó n y l a P a r t i c i p a c i ó n S o c i a l e n M a t e r i a d e I g u a l d a d e n t r e M u j e r e s y H o m b r e s
+#### CAPÍTULO SÉPTIMO · Del Derecho a la Información y la Participación Social en Materia de Igualdad entre Mujeres y Hombres
 
 ###### Artículo 32.
 
@@ -506,9 +494,9 @@ El Gobierno de la Ciudad de México, por conducto de la Secretaría de las Mujer
 
 Los acuerdos y convenios que en materia de igualdad celebren el Gobierno de la Ciudad de México y sus dependencias con los sectores público, social o privado, podrán versar sobre los aspectos considerados en los instrumentos de política sobre igualdad, así como coadyuvar en las labores de vigilancia y demás acciones operativas previstas en esta Ley.
 
-T Í T U L O V
+### TÍTULO V
 
-C A P Í T U L O P R I M E R O D e l a V i g i l a n c i a e n M a t e r i a d e I g u a l d a d S u s t a n t i v a e n t r e M u j e r e s y H o m b r e s
+#### CAPÍTULO PRIMERO · De la Vigilancia en Materia de Igualdad Sustantiva entre Mujeres y Hombres
 
 ###### Artículo 35.
 
@@ -532,9 +520,9 @@ IV. Difundir información sobre los diversos aspectos relacionados con la iguald
 
 V. Las demás que sean necesarias para cumplir los objetivos de esta Ley.
 
-T Í T U L O V I
+### TÍTULO VI
 
-C A P Í T U L O P R I M E R O D e l a s R e s p o n s a b i l i d a d e s
+#### CAPÍTULO PRIMERO · De las Responsabilidades
 
 ###### Artículo 38.
 
@@ -552,13 +540,13 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veintidós días 
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, base segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, y para su debida publicación y observancia, expido el presente Decreto Promulgatorio, en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los dos días del mes de mayo del año dos mil siete. EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ÁNGEL ÁVILA PÉREZ.- FIRMA.- EL SECRETARIO DE SALUD, MANUEL MONDRAGÓN Y KALB.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE EDUCACIÓN PÚBLICA, AXEL DIDRIKSSON TAKAYANAGUI.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARTHA DELGADO PERALTA.- FIRMA.- LA SECRETARÍA DE DESARROLLO ECONÓMICO, LAURA VELÁZQUEZ ALZÚA.- FIRMA. EL SECRETARIO DE FINANZAS, MARIO MARTÍN DELGADO CARRILLO.- FIRMA.- LA SECRETARIA DE CULTURA, ELENA CEPEDA LEÓN.- FIRMA.- LA SECRETARIA DE TURISMO MARÍA ALEJANDRA BARRALES MAGDALENO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA Y ADICIONA EL ARTÍCULO 9 DE LA LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 22 DE DICIEMBRE DE 2011.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA Y ADICIONA EL ARTÍCULO 9 DE LA LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 22 DE DICIEMBRE DE 2011.**
 
 PRIMERO. - El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
 SEGUNDO. - Publíquese en la Gaceta Oficial del Distrito Federal y para mayor difusión en el Diario Oficial de la Federación.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA Y ADICIONA EL ARTÍCULO 21 DE LA LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 26 DE ENERO DE 2012.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA Y ADICIONA EL ARTÍCULO 21 DE LA LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 26 DE ENERO DE 2012.**
 
 PRIMERO. - El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -592,7 +580,7 @@ PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 21 DE MAYO DE 2013.
 
 *FE DE ERRATAS RELATIVA AL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 21 DE LA LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL NÚMERO 1601, DE FECHA 10 DE MAYO DE 2013, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 21 DE MAYO DE 2013.*
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 62 DE LA LEY ORGÁNICA DE LA ASAMBLEA LEGISLATIVA DEL DISTRITO FEDERAL, EL ARTÍCULO 4 DEL REGLAMENTO INTERIOR DE LAS COMISIONES DE LA ASAMBLEA LEGISLATIVA DEL DISTRITO FEDERAL Y POR EL QUE SE REFORMA EL ARTÍCULO 14 DE LA LEY DE IGUALDAD SUSTANTIVA ENTRE HOMBRES Y MUJERES EN EL DISTRITO FEDERAL Y LOS ARTÍCULOS 21 Y 22 DE LA LEY DEL INSTITUTO DE LAS MUJERES DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 9 DE AGOSTO DE 2013.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 62 DE LA LEY ORGÁNICA DE LA ASAMBLEA LEGISLATIVA DEL DISTRITO FEDERAL, EL ARTÍCULO 4 DEL REGLAMENTO INTERIOR DE LAS COMISIONES DE LA ASAMBLEA LEGISLATIVA DEL DISTRITO FEDERAL Y POR EL QUE SE REFORMA EL ARTÍCULO 14 DE LA LEY DE IGUALDAD SUSTANTIVA ENTRE HOMBRES Y MUJERES EN EL DISTRITO FEDERAL Y LOS ARTÍCULOS 21 Y 22 DE LA LEY DEL INSTITUTO DE LAS MUJERES DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 9 DE AGOSTO DE 2013.**
 
 PRIMERO. - Los ARTÍCULOS PRIMERO y SEGUNDO entrarán en vigor al día siguiente de su aprobación por el Pleno de esta Asamblea Legislativa del Distrito Federal.
 
@@ -600,7 +588,7 @@ SEGUNDO. - Los ARTÍCULOS TERCERO y CUARTO entrarán en vigor al día siguiente 
 
 TERCERO. - Remítase al Jefe de Gobierno del Distrito Federal para el efecto de su publicación respecto de los ARTÍCULOS PRIMERO y SEGUNDO, y para su promulgación y publicación respecto de los ARTÍCULOS TERCERO y CUARTO, en la Gaceta Oficial del Distrito Federal y para su mayor difusión en el Diario Oficial de la Federación.
 
-TRANSITORIOS DEL DECRETO POR EL QUE REFORMAN, ADICIONAN Y DEROGAN, DIVERSOS ARTÍCULOS DEL CÓDIGO CIVIL PARA EL DISTRITO FEDERAL; CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DEL DISTRITO FEDERAL; CÓDIGO FISCAL DEL DISTRITO FEDERAL; CÓDIGO PENAL PARA EL DISTRITO FEDERAL; LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL; LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL; LEY DE ASISTENCIA Y PREVENCIÓN DE LA VIOLENCIA FAMILIAR; LEY DE CENTROS DE RECLUSIÓN PARA EL DISTRITO FEDERAL; LEY DE CULTURA CÍVICA DEL DISTRITO FEDERAL; LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL; LEY DE EXTINCIÓN DE DOMINIO PARA EL DISTRITO FEDERAL; LEY DE FISCALIZACIÓN SUPERIOR DE LA CIUDAD DE MÉXICO; LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA DEL TRIBUNAL SUPERIOR DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA EN LA PROCURACIÓN DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA PARA ADOLESCENTES PARA EL DISTRITO FEDERAL; LEY DE PARTICIPACIÓN CIUDADANA DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LAS VÍCTIMAS DEL DELITO DE SECUESTRO PARA EL DISTRITO FEDERAL; LEY DE PRESTACIÓN DE SERVICIOS INMOBILIARIOS DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN DE DATOS PERSONALES PARA EL DISTRITO FEDERAL; LEY DE SALUD DEL DISTRITO FEDERAL; LEY DE SALUD MENTAL DEL DISTRITO FEDERAL; LEY DE SEGURIDAD PRIVADA PARA EL DISTRITO FEDERAL; LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA ADMINISTRACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA PROCURACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL; LEY DEL INSTITUTO DE ESTUDIOS CIENTÍFICOS PARA LA PREVENCIÓN DEL DELITO EN EL DISTRITO FEDERAL; LEY DEL INSTITUTO DE VERIFICACIÓN ADMINISTRATIVA DEL DISTRITO FEDERAL; LEY DEL NOTARIADO PARA EL DISTRITO FEDERAL; LEY DE LA COMISIÓN DE DERECHOS HUMANOS DEL DISTRITO FEDERAL; LEY DE LA DEFENSORÍA PÚBLICA DEL DISTRITO FEDERAL; LEY DE LOS DERECHOS DE LAS PERSONAS ADULTAS MAYORES EN EL DISTRITO FEDERAL; LEY ORGÁNICA DEL TRIBUNAL SUPERIOR DE JUSTICIA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL; LEY PARA LA ATENCIÓN INTEGRAL DEL CONSUMO DE SUSTANCIAS PSICOACTIVAS DEL DISTRITO FEDERAL; LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DEL DISTRITO FEDERAL; LEY PARA LA PROMOCIÓN DE LA CONVIVENCIA LIBRE DE VIOLENCIA EN EL ENTORNO ESCOLAR DEL DISTRITO FEDERAL; LEY PARA LA PROTECCIÓN, ATENCIÓN Y ASISTENCIA A LAS VÍCTIMAS DE LOS DELITOS EN MATERIA DE TRATA DE PERSONAS DEL DISTRITO FEDERAL; LEY PARA PREVENIR LA VIOLENCIA EN LOS ESPECTÁCULOS DEPORTIVOS EN EL DISTRITO FEDERAL; LEY QUE ESTABLECE EL PROCEDIMIENTO DE REMOCIÓN DE LOS SERVIDORES PÚBLICOS QUE DESIGNA LA ASAMBLEA LEGISLATIVA DEL DISTRITO FEDERAL Y DE LOS TITULARES DE LOS ÓRGANOS POLÍTICO ADMINISTRATIVOS DEL DISTRITO FEDERAL; Y LEY REGISTRAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 18 DE DICIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE REFORMAN, ADICIONAN Y DEROGAN, DIVERSOS ARTÍCULOS DEL CÓDIGO CIVIL PARA EL DISTRITO FEDERAL; CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DEL DISTRITO FEDERAL; CÓDIGO FISCAL DEL DISTRITO FEDERAL; CÓDIGO PENAL PARA EL DISTRITO FEDERAL; LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL; LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL; LEY DE ASISTENCIA Y PREVENCIÓN DE LA VIOLENCIA FAMILIAR; LEY DE CENTROS DE RECLUSIÓN PARA EL DISTRITO FEDERAL; LEY DE CULTURA CÍVICA DEL DISTRITO FEDERAL; LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL; LEY DE EXTINCIÓN DE DOMINIO PARA EL DISTRITO FEDERAL; LEY DE FISCALIZACIÓN SUPERIOR DE LA CIUDAD DE MÉXICO; LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA DEL TRIBUNAL SUPERIOR DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA EN LA PROCURACIÓN DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA PARA ADOLESCENTES PARA EL DISTRITO FEDERAL; LEY DE PARTICIPACIÓN CIUDADANA DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LAS VÍCTIMAS DEL DELITO DE SECUESTRO PARA EL DISTRITO FEDERAL; LEY DE PRESTACIÓN DE SERVICIOS INMOBILIARIOS DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN DE DATOS PERSONALES PARA EL DISTRITO FEDERAL; LEY DE SALUD DEL DISTRITO FEDERAL; LEY DE SALUD MENTAL DEL DISTRITO FEDERAL; LEY DE SEGURIDAD PRIVADA PARA EL DISTRITO FEDERAL; LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA ADMINISTRACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA PROCURACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL; LEY DEL INSTITUTO DE ESTUDIOS CIENTÍFICOS PARA LA PREVENCIÓN DEL DELITO EN EL DISTRITO FEDERAL; LEY DEL INSTITUTO DE VERIFICACIÓN ADMINISTRATIVA DEL DISTRITO FEDERAL; LEY DEL NOTARIADO PARA EL DISTRITO FEDERAL; LEY DE LA COMISIÓN DE DERECHOS HUMANOS DEL DISTRITO FEDERAL; LEY DE LA DEFENSORÍA PÚBLICA DEL DISTRITO FEDERAL; LEY DE LOS DERECHOS DE LAS PERSONAS ADULTAS MAYORES EN EL DISTRITO FEDERAL; LEY ORGÁNICA DEL TRIBUNAL SUPERIOR DE JUSTICIA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL; LEY PARA LA ATENCIÓN INTEGRAL DEL CONSUMO DE SUSTANCIAS PSICOACTIVAS DEL DISTRITO FEDERAL; LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DEL DISTRITO FEDERAL; LEY PARA LA PROMOCIÓN DE LA CONVIVENCIA LIBRE DE VIOLENCIA EN EL ENTORNO ESCOLAR DEL DISTRITO FEDERAL; LEY PARA LA PROTECCIÓN, ATENCIÓN Y ASISTENCIA A LAS VÍCTIMAS DE LOS DELITOS EN MATERIA DE TRATA DE PERSONAS DEL DISTRITO FEDERAL; LEY PARA PREVENIR LA VIOLENCIA EN LOS ESPECTÁCULOS DEPORTIVOS EN EL DISTRITO FEDERAL; LEY QUE ESTABLECE EL PROCEDIMIENTO DE REMOCIÓN DE LOS SERVIDORES PÚBLICOS QUE DESIGNA LA ASAMBLEA LEGISLATIVA DEL DISTRITO FEDERAL Y DE LOS TITULARES DE LOS ÓRGANOS POLÍTICO ADMINISTRATIVOS DEL DISTRITO FEDERAL; Y LEY REGISTRAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 18 DE DICIEMBRE DE 2014.**
 
 PRIMERO. - Publíquese en la Gaceta Oficial del Distrito Federal.
 
@@ -610,7 +598,7 @@ TERCERO. - Los asuntos iniciados con anterioridad a la entrada en vigor del pres
 
 CUARTO. - La reforma al Código de Instituciones y Procedimientos Electorales del Distrito Federal prevista en el presente Decreto, entrará en vigor al día siguiente a aquél en que concluya el proceso electoral local de 2014-2015 en el Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES A LA LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 08 DE MARZO DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES A LA LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 08 DE MARZO DE 2019.**
 
 PRIMERO. - El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -620,7 +608,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintiocho días
 
 Con fundamento en lo dispuesto por los artículos 122, Apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7, 10 fracción II, 16 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los seis días del mes de marzo del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ÍCELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- LA SECRETARIA DE LAS MUJERES, GABRIELA RODRÍGUEZ RAMÍREZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR SE REFORMA EL PRIMER PÁRRAFO Y LA FRACCIÓN III DEL ARTÍCULO 26; Y SE REFORMA EL PRIMER PÁRRAFO Y FRACCIÓN II DEL ARTÍCULO 28, AMBOS DE LA LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 29 DE OCTUBRE DE 2020.
+**TRANSITORIOS DEL DECRETO POR SE REFORMA EL PRIMER PÁRRAFO Y LA FRACCIÓN III DEL ARTÍCULO 26; Y SE REFORMA EL PRIMER PÁRRAFO Y FRACCIÓN II DEL ARTÍCULO 28, AMBOS DE LA LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 29 DE OCTUBRE DE 2020.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial de la Ciudad de México.
 
@@ -632,7 +620,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintidós días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintiocho días del mes de octubre del año dos mil veinte. LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID AURORA GÓMEZ SARACÍBAR.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA EL PRIMER PÁRRAFO, EL INCISO A) Y LOS NUMERALES 1 Y 2 DE LA FRACCIÓN II DEL ARTÍCULO 21 DE LA LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN LA CIUDAD DE MÉXICO PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 10 DE FEBRERO DE 2021.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA EL PRIMER PÁRRAFO, EL INCISO A) Y LOS NUMERALES 1 Y 2 DE LA FRACCIÓN II DEL ARTÍCULO 21 DE LA LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN LA CIUDAD DE MÉXICO PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 10 DE FEBRERO DE 2021.**
 
 PRIMERO. – Remítase a la persona Titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -642,7 +630,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los dos días del me
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los nueve días del mes de febrero del año dos mil veintiuno.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID AURORA GÓMEZ SARACÍBAR.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, HAYDEÉ SOLEDAD ARAGÓN MARTÍNEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LAS FRACCIONES I, III, VII Y VIII; SE MODIFICA EL PÁRRAFO SEGUNDO Y SE RECORRE PARA UBICARSE POSTERIOR A LA FRACCIÓN XIV; SE ADICIONAN LAS FRACCIONES, IX, X, XI, XII, XIII Y XIV; TODAS AL ARTÍCULO 14 DE LA LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 02 DE JUNIO 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LAS FRACCIONES I, III, VII Y VIII; SE MODIFICA EL PÁRRAFO SEGUNDO Y SE RECORRE PARA UBICARSE POSTERIOR A LA FRACCIÓN XIV; SE ADICIONAN LAS FRACCIONES, IX, X, XI, XII, XIII Y XIV; TODAS AL ARTÍCULO 14 DE LA LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 02 DE JUNIO 2022.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -652,7 +640,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los diecisiete días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, al primer día del mes de junio del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID GÓMEZ SARACÍBAR.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 16, FRACCIÓN XII, Y SE ADICIONA UNA FRACCIÓN VI BIS AL ARTÍCULO 5, Y UNA FRACCIÓN XI AL ARTÍCULO 10, TODOS DE LA LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 02 DE JUNIO 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 16, FRACCIÓN XII, Y SE ADICIONA UNA FRACCIÓN VI BIS AL ARTÍCULO 5, Y UNA FRACCIÓN XI AL ARTÍCULO 10, TODOS DE LA LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 02 DE JUNIO 2022.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -662,7 +650,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los diecisiete días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, al primer día del mes de junio del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID GÓMEZ SARACÍBAR.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN LAS FRACCIONES IV BIS Y IV TER AL ARTÍCULO 9 BIS DE LA LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 02 DE JUNIO DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN LAS FRACCIONES IV BIS Y IV TER AL ARTÍCULO 9 BIS DE LA LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 02 DE JUNIO DE 2022.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -672,7 +660,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los diecisiete días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, al primer día del mes de junio del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID GÓMEZ SARACÍBAR.-FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN LAS FRACCIONES IV BIS Y IV TER AL ARTÍCULO 9 BIS DE LA LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 02 DE JUNIO DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN LAS FRACCIONES IV BIS Y IV TER AL ARTÍCULO 9 BIS DE LA LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 02 DE JUNIO DE 2022.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -682,7 +670,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los diecisiete días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, al primer día del mes de junio del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID GÓMEZ SARACÍBAR.-FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 38 DE LA LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL L 02 DE JUNIO DE 2022
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 38 DE LA LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL L 02 DE JUNIO DE 2022**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -692,7 +680,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los diecisiete días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, al primer día del mes de junio del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID GÓMEZ SARACÍBAR.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 4, LA FRACCIÓN II DEL ARTÍCULO 9 BIS, Y EL ARTÍCULO 38 DE LA LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE OCTUBRE DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 4, LA FRACCIÓN II DEL ARTÍCULO 9 BIS, Y EL ARTÍCULO 38 DE LA LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE OCTUBRE DE 2022.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

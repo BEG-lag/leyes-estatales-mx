@@ -404,7 +404,7 @@ Los Organismos Públicos Descentralizados deberán informar a la Secretaría los
 
 *Artículo reformado según lo dispuesto en el Decreto No. 8, aprobado por la LXIV Legislatura el 28 de diciembre del 2018 y publicado en el Periódico Oficial número 52 Cuarta Sección del 29 de diciembre del 2018*
 
-*Artículo reformado mediante decreto número 1609, aprobado por la LXV Legislatura del Estado el 6 de diciembre del 2023 y publicado en el Periódico Oficial número 50 Sexta Sección de fecha 16 de diciembre del*
+*Artículo reformado mediante decreto número 1609, aprobado por la LXV Legislatura del Estado el 6 de diciembre del 2023 y publicado en el Periódico Oficial número 50 Sexta Sección de fecha 16 de diciembre del 2023*
 
 ###### ARTÍCULO 7 A.
 
@@ -642,7 +642,7 @@ La Auditoría Superior de Fiscalización revisará y fiscalizará el cálculo de
 
 *Artículo reformado según lo dispuesto en el Decreto No. 782 aprobado el 10 de diciembre del 2017 y publicado en el Periódico Oficial Extra del 20 de diciembre del 2013*
 
-*Artículo reformado mediante decreto número 1609, aprobado por la LXV Legislatura del Estado el 6 de diciembre del 2023 y publicado en el Periódico Oficial número 50 Sexta Sección de fecha 16 de diciembre del*
+*Artículo reformado mediante decreto número 1609, aprobado por la LXV Legislatura del Estado el 6 de diciembre del 2023 y publicado en el Periódico Oficial número 50 Sexta Sección de fecha 16 de diciembre del 2023*
 
 ###### ARTÍCULO 11.
 
@@ -1016,13 +1016,13 @@ El sorteo se llevará a cabo a más tardar el último día del mes de enero de c
 
 *Artículo reformado mediante decreto número 1470, aprobado por la LXV Legislatura del Estado el 12 de julio del 2023 y publicado en el Periódico Oficial del Estado número 30 Novena Sección, de fecha 29 de julio del 2023*
 
-*Artículo reformado mediante decreto número 1609, aprobado por la LXV Legislatura del Estado el 6 de diciembre del 2023 y publicado en el Periódico Oficial número 50 Sexta Sección de fecha 16 de diciembre del*
+*Artículo reformado mediante decreto número 1609, aprobado por la LXV Legislatura del Estado el 6 de diciembre del 2023 y publicado en el Periódico Oficial número 50 Sexta Sección de fecha 16 de diciembre del 2023*
 
 ###### ARTÍCULO 32.
 
 Los integrantes del Consejo de Coordinación Hacendaria podrán nombrar un suplente; tratándose de los Municipios sorteados la designación de suplente se realizará por acuerdo de su Comisión de Hacienda, elegido de entre sus integrantes o el Tesorero Municipal.
 
-*Artículo reformado mediante decreto número 1609, aprobado por la LXV Legislatura del Estado el 6 de diciembre del 2023 y publicado en el Periódico Oficial número 50 Sexta Sección de fecha 16 de diciembre del*
+*Artículo reformado mediante decreto número 1609, aprobado por la LXV Legislatura del Estado el 6 de diciembre del 2023 y publicado en el Periódico Oficial número 50 Sexta Sección de fecha 16 de diciembre del 2023*
 
 ###### ARTICULO 33.
 
@@ -1048,7 +1048,7 @@ Los acuerdos que se determinen en las sesiones del Consejo de Coordinación Hace
 
 Los acuerdos que tome el Consejo de Coordinación Hacendaria, serán vinculatorios, y se darán en estricto respeto a la soberanía estatal y a la autonomía municipal, dándose a conocer a todos y cada uno de los municipios del Estado.
 
-*Artículo reformado mediante decreto número 1609, aprobado por la LXV Legislatura del Estado el 6 de diciembre del 2023 y publicado en el Periódico Oficial número 50 Sexta Sección de fecha 16 de diciembre del*
+*Artículo reformado mediante decreto número 1609, aprobado por la LXV Legislatura del Estado el 6 de diciembre del 2023 y publicado en el Periódico Oficial número 50 Sexta Sección de fecha 16 de diciembre del 2023*
 
 ###### ARTICULO 35.
 

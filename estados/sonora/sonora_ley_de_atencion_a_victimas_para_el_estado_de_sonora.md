@@ -1264,7 +1264,7 @@ Artículo Quinto.- El Fidecomiso del Fondo Estatal deberá quedar constituido pa
 
 Una vez Constituido el Fondo Estatal, el Comité Técnico del Fondo deberá quedar instituido y el mismo deberá expedir sus reglas de operación.
 
-TRANSITORIOS DEL DECRETO 55
+**TRANSITORIOS DEL DECRETO 55**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -1290,13 +1290,13 @@ El Congreso podrá solicitar la comparecencia del titular de la Comisión Ejecut
 
 ARTÍCULO OCTAVO.- Durante la vigencia de una declaratoria de emergencia, contingencia sanitaria, epidemiológica, desastre o cualquier otra medida urgente encaminada a la conservación de la vida, salud o supervivencia humana en general las obligaciones a que refiere la presente Ley, entre otras, la relativa al artículo 13 Bis, fracción I de este cuerpo normativo, se suspenderá hasta que exista un balance presupuestal que permita retomar su vigencia y ejecución.
 
-TRANSITORIOS DEL DECRETO 104
+**TRANSITORIOS DEL DECRETO 104**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado.
 
 ARTICULO SEGUNDO.- El Ejecutivo del Estado contará con 180 días naturales, a partir de la entrada en vigor del presente Decreto, para integrar los Registros a que se hace referencia en el mismo.
 
-TRANSITORIOS DEL DECRETO 168
+**TRANSITORIOS DEL DECRETO 168**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor en todo el Estado de Sonora a partir del 1 de enero de 2021, previa su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -1304,7 +1304,7 @@ ARTÍCULO SEGUNDO.- Se derogan todas aquellas disposiciones que se opongan al pr
 
 ARTÍCULO TERCERO.- La Secretaría de Hacienda, a más tardar el día 20 de febrero de 2021 y previa consulta con las Comisiones de Hacienda del Congreso del Estado, deberá emitir las reglas de carácter general para la distribución de los recursos que se recuden con motivo de la contribución para el fortalecimiento y sostenimiento de los cuerpos de bomberos contenida en los artículos 292 BIS-6, 292 BIS-7 y 292 Bis-8 de la Ley de Hacienda del Estado.
 
-TRANSITORIO DEL DECRETO 176
+**TRANSITORIO DEL DECRETO 176**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -1320,7 +1320,7 @@ DECRETO No. 168; B.O. No. 51, sección III; de fecha 24 de diciembre de 2020, qu
 
 Decreto 176; B.O No. 17 sección III, de fecha 01 de marzo de 2021, que reforman los artículos 16, fracciones XXXVII y XXXVIII, y 20, fracción X; y se adicionan las fracciones XXXIX y XL al artículo 16.
 
-I N D I C E
+INDICE
 
 LEY DE ATENCION A VICTIMAS PARA EL ESTADO DE SONORA…………………………….…..5
 

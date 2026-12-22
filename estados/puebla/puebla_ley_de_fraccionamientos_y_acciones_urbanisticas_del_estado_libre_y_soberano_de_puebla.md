@@ -1494,7 +1494,7 @@ Cualquier persona que se vea afectada directamente por obras o actividades autor
 
 ## TRANSITORIOS
 
-(Del Decreto del H. Congreso del Estado, por el que expide la LEY DE FRACCIONAMIENTOS Y ACCIONES URBANÍSTICAS DEL ESTADO LIBRE Y SOBERANO DE PUEBLA:, publicado en el Periódico Oficial del Estado, el miércoles 25 de febrero de 2004, Número 11, Quinta Sección, Tomo CCCXLVI).
+**(Del Decreto del H. Congreso del Estado, por el que expide la LEY DE FRACCIONAMIENTOS Y ACCIONES URBANÍSTICAS DEL ESTADO LIBRE Y SOBERANO DE PUEBLA:, publicado en el Periódico Oficial del Estado, el miércoles 25 de febrero de 2004, Número 11, Quinta Sección, Tomo CCCXLVI).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1522,7 +1522,7 @@ Por tanto mando se imprima, publique y circule para sus efectos. Dado en el Pala
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley de Fraccionamientos y Acciones Urbanísticas del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el martes 20 de septiembre de 2016, Número 13, Segunda Sección, Tomo CDXCVII). PRIMERO. El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley de Fraccionamientos y Acciones Urbanísticas del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el martes 20 de septiembre de 2016, Número 13, Segunda Sección, Tomo CDXCVII). PRIMERO. El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
@@ -1532,7 +1532,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en la S
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1546,7 +1546,7 @@ C. DIÓDORO HUMBERTO CARRASCO ALTAMIRANO. Rúbrica. El Encargado de Despacho de 
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción I del artículo 13 de la Ley de Obra Pública y Servicios Relacionados con la Misma para el Estado de Puebla, y el artículo 7 de la Ley de Fraccionamientos y Acciones Urbanísticas del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el jueves 22 de diciembre de 2022, Número 16, Trigésima Primera Sección, Tomo DLXXIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción I del artículo 13 de la Ley de Obra Pública y Servicios Relacionados con la Misma para el Estado de Puebla, y el artículo 7 de la Ley de Fraccionamientos y Acciones Urbanísticas del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el jueves 22 de diciembre de 2022, Número 16, Trigésima Primera Sección, Tomo DLXXIII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1556,7 +1556,7 @@ Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción LVII del artículo 3 de la Ley de Fraccionamientos y Acciones Urbanísticas del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el viernes 5 de abril de 2024, Número 5, Octava Sección, Tomo DLXXXVIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción LVII del artículo 3 de la Ley de Fraccionamientos y Acciones Urbanísticas del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el viernes 5 de abril de 2024, Número 5, Octava Sección, Tomo DLXXXVIII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

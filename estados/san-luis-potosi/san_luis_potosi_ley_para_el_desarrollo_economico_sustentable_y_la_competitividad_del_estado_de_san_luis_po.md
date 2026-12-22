@@ -1122,7 +1122,7 @@ El recurso de revisión tiene por objeto que la Secretaría revoque, modifique o
 
 Lo dispuesto en los capítulos XIII y XIV de esta Ley, será aplicable a los ayuntamientos de los municipios del Estado, en el ámbito de sus respectivas competencias.
 
-T R A N S I T O R l O S
+TRANSITORlOS
 
 PRIMERO. Esta Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

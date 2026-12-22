@@ -552,7 +552,7 @@ Felipe Amadeo Flores Espinosa, diputado presidente.-Rúbrica. Natalio Alejandro 
 
 Por tanto, en atención a lo dispuesto por los artículos 35 párrafo segundo y 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/01214,de los diputados presidente y secretario de la Quincuagésima Novena Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los veintiséis días del mes de septiembre del año dos mil tres.
 
-A t e n t a m e n t e Sufragio efectivo. No reelección Licenciado Miguel Alemán Velazco, Gobernador del Estado.-Rúbrica.
+Atentamente Sufragio efectivo. No reelección Licenciado Miguel Alemán Velazco, Gobernador del Estado.-Rúbrica.
 
 *N. DE E. A CONTINUACIÓN SE TRANCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMA A LA PRESENTE LEY.*
 

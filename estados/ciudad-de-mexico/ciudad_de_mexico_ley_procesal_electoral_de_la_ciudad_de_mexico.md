@@ -14,6 +14,12 @@ audit_date: '2026-12-19'
 
 # Ley Procesal Electoral de la Ciudad de México
 
+## LIBRO PRIMERO · DE LAS FALTAS ADMINISTRATIVAS Y SANCIONES
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO I · ÁMBITO DE APLICACIÓN E INTERPRETACIÓN
+
 ###### Artículo 1.
 
 Las disposiciones contenidas en ésta ley son de orden público y de observancia obligatoria y general en toda la Ciudad de México y para las ciudadanas y los ciudadanos que ejerzan sus derechos político electorales en territorio extranjero. Para los efectos de esta ley, se entenderá por:
@@ -76,9 +82,9 @@ La violencia política basada en género y la violencia política contra las muj
 
 El servicio de la Gaceta Oficial de la Ciudad de México será gratuito para todas las publicaciones del Tribunal Electoral y no podrá cobrarse ninguna cantidad por ningún concepto o condicionarse alguna publicación por cualquier motivo o causa.
 
-C A P Í T U L O I I D E L A S Q U E J A S , P R O C E D I M I E N T O S , S U J E T O S Y L A S C O N D U C T A S S A N C I O N A B L E S
+#### CAPÍTULO II · DE LAS QUEJAS, PROCEDIMIENTOS, SUJETOS Y LAS CONDUCTAS SANCIONABLES
 
-S e c c i ó n P r i m e r a D e L a s Q u e j a s
+##### Sección Primera · De Las Quejas
 
 ###### Artículo 2.
 
@@ -90,7 +96,7 @@ La Comisión de Fiscalización del Instituto Electoral, en el caso de que el Ins
 
 Para la sustanciación y resolución de dichos procedimientos serán aplicables, en lo conducente, las normas previstas en el Código y en la demás normatividad aplicable.
 
-S e c c i ó n S e g u n d a D e l o s P r o c e d i m i e n t o s
+##### Sección Segunda · De los Procedimientos
 
 ###### Artículo 3.
 
@@ -280,7 +286,7 @@ III. Aquéllas que refieran a hechos que no constituyan de manera fehaciente una
 
 IV. Aquellas que se sustenten únicamente en notas de opinión periodística o de carácter noticioso, que generalicen una situación, sin que por otro medio se pueda acreditar su veracidad.
 
-S e c c i ó n T e r c e r a D e l a E j e c u c i ó n d e l a s R e s o l u c i o n e s
+##### Sección Tercera · De la Ejecución de las Resoluciones
 
 ###### Artículo 6.
 
@@ -292,7 +298,7 @@ Los recursos obtenidos por la aplicación de sanciones económicas derivadas de 
 
 Para tal efecto, dichos recursos deberán ser entregados a la Secretaría de Finanzas de la Ciudad de México dentro de los quince días hábiles siguientes a la fecha en la que se realice el pago o se haga efectivo el descuento del monto de la ministración correspondiente y esta Secretaría a su vez tendrá que canalizarlos a la Secretaría de Ciencia, Tecnología e Innovación y Secretaria de Cultura, ambas de la Ciudad de México en un plazo improrrogable en cuando menos de cuatro ministraciones.
 
-S e c c i ó n C u a r t a D e l o s S u j e t o s y C o n d u c t a s S a n c i o n a b l e s
+##### Sección Cuarta · De los Sujetos y Conductas Sancionables
 
 ###### Artículo 7.
 
@@ -626,7 +632,7 @@ VI. En su caso, el monto del beneficio, lucro, daño o perjuicio derivado del in
 
 Se considerará reincidente a la parte infractora que habiendo sido declarado responsable del incumplimiento de alguna de las obligaciones a que se refiere el Código dentro de los tres años anteriores, incurra nuevamente en la misma conducta infractora al presente ordenamiento legal.
 
-C A P Í T U L O I I I D E L O S S U J E T O S Y C O N D U C T A S S A N C I O N A B L E S E N M A T E R I A D E P A R T I C I P A C I Ó N C I U D A D A N A
+#### CAPÍTULO III · DE LOS SUJETOS Y CONDUCTAS SANCIONABLES EN MATERIA DE PARTICIPACIÓN CIUDADANA
 
 ###### Artículo 22.
 
@@ -722,11 +728,11 @@ VII. La reincidencia o sistematicidad en la comisión de la falta, y
 
 VIII. Las demás circunstancias especiales del responsable, que sean relevantes para determinar la posibilidad que tuvo que haber ajustado su conducta a las exigencias de la norma.
 
-L I B R O S E G U N D O D E L O S D E M E D I O S D E I M P U G N A C I Ó N
+## LIBRO SEGUNDO · DE LOS DE MEDIOS DE IMPUGNACIÓN
 
-T Í T U L O P R I M E R O D I S P O S I C I O N E S G E N E R A L E S
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-C A P Í T U L O I Á M B I T O D E A P L I C A C I Ó N E I N T E R P R E T A C I Ó N
+#### CAPÍTULO I · ÁMBITO DE APLICACIÓN E INTERPRETACIÓN
 
 ###### Artículo 28.
 
@@ -758,7 +764,7 @@ En la interpretación sobre la resolución de conflictos de asuntos internos de 
 
 En caso de ponderación de normas o principios, se deberá optar por remitir los asuntos a la justicia interna, siempre y cuando, ello no genere un menoscabo en los derechos de los actores que haga irreparable el acto reclamado.
 
-C A P Í T U L O I I D E L T R I B U N A L
+#### CAPÍTULO II · DEL TRIBUNAL
 
 ###### Artículo 31.
 
@@ -792,7 +798,7 @@ Las autoridades de la Ciudad de México, así como la ciudadanía, Asociaciones 
 
 El Tribunal tomará las medidas necesarias para lograr la más pronta, expedita, eficiente y completa impartición de justicia. Para tal efecto, los actos procesales se regirán bajo los principios de economía procesal y concentración de actuaciones.
 
-C A P Í T U L O I I I M E D I O S D E I M P U G N A C I Ó N
+#### CAPÍTULO III · MEDIOS DE IMPUGNACIÓN
 
 ###### Artículo 37.
 
@@ -802,9 +808,9 @@ I. El juicio electoral; y
 
 II. El juicio para la protección de los derechos político-electorales de la ciudadanía.
 
-T Í T U L O S E G U N D O R E G L A S C O M U N E S A P L I C A B L E S A L O S M E D I O S D E I M P U G N A C I Ó N
+### TÍTULO SEGUNDO · REGLAS COMUNES APLICABLES A LOS MEDIOS DE IMPUGNACIÓN
 
-C A P Í T U L O I P R E V E N C I O N E S G E N E R A L E S
+#### CAPÍTULO I · PREVENCIONES GENERALES
 
 ###### Artículo 38.
 
@@ -818,7 +824,7 @@ No podrá suspenderse el procedimiento, salvo cuando para su continuación sea i
 
 Las audiencias y todas las actuaciones que deban realizarse con motivo de la sustanciación de un medio de impugnación, estarán bajo la responsabilidad de la Magistratura Instructora, quien será asistido por la Ponencia a su cargo y, en caso de que el Pleno lo autorice, también podrá ser auxiliado por una persona de la Secretaría de Estudio y Cuenta adscrito a otra ponencia.
 
-C A P Í T U L O I I D E L O S T É R M I N O S
+#### CAPÍTULO II · DE LOS TÉRMINOS
 
 ###### Artículo 41.
 
@@ -836,7 +842,7 @@ Todos los medios de impugnación previstos en esta Ley, deberán interponerse de
 
 Tratándose de omisiones, el impugnante podrá controvertirlas en cualquier momento mientras perdure la misma.
 
-C A P Í T U L O I I I D E L A S P A R T E S
+#### CAPÍTULO III · DE LAS PARTES
 
 ###### Artículo 43.
 
@@ -886,7 +892,7 @@ La Magistratura Instructora o, en su caso el Pleno, tendrán por no presentado e
 
 Cuando no se satisfagan los requisitos previstos en las fracciones IV o V del artículo anterior, la Magistratura instructora requerirá a la parte compareciente para que los cumpla, en un plazo de cuarenta y ocho horas, contadas a partir de la notificación personal correspondiente, bajo apercibimiento que, de no hacerlo, se propondrá al Pleno tenerlo por no presentado.
 
-C A P Í T U L O I V L E G I T I M A C I Ó N Y P E R S O N E R Í A
+#### CAPÍTULO IV · LEGITIMACIÓN Y PERSONERÍA
 
 ###### Artículo 46.
 
@@ -912,7 +918,7 @@ Salvo en la elección de Comités Ciudadanos únicamente los representantes de l
 
 I. Cualquier integrante de la comunidad, tratándose de elecciones regidas por usos y costumbres,
 
-C A P Í T U L O V R E Q U I S I T O S D E L O S M E D I O S D E I M P U G N A C I Ó N
+#### CAPÍTULO V · REQUISITOS DE LOS MEDIOS DE IMPUGNACIÓN
 
 ###### Artículo 47.
 
@@ -938,7 +944,7 @@ Cuando se omita alguno de los requisitos señalados en las fracciones IV o V del
 
 En ningún caso la falta de pruebas será motivo de desechamiento del medio de impugnación.
 
-C A P Í T U L O V I D E L A I M P R O C E D E N C I A Y E L S O B R E S E I M I E N T O
+#### CAPÍTULO VI · DE LA IMPROCEDENCIA Y EL SOBRESEIMIENTO
 
 ###### Artículo 49.
 
@@ -982,7 +988,7 @@ III. Aparezca o sobrevenga alguna de las causales de improcedencia previstas en 
 
 IV. La persona agraviada fallezca, sea suspendida o pierda sus derechos político electorales, antes de que se dicte resolución o sentencia.
 
-C A P Í T U L O V I I D E L A S P R U E B A S
+#### CAPÍTULO VII · DE LAS PRUEBAS
 
 ###### Artículo 51.
 
@@ -1092,7 +1098,7 @@ Las documentales privadas, las técnicas, las presuncionales, la instrumental de
 
 En ningún caso se admitirán las pruebas ofrecidas o aportadas fuera de los plazos legales. La única excepción a esta regla será la de pruebas supervenientes, entendiéndose por tales los medios de convicción surgidos después del plazo legal en que deban aportarse los elementos probatorios, y aquellos existentes desde entonces, pero que la parte promovente, el compareciente o la autoridad electoral no pudieron ofrecer o aportar por desconocerlos o por existir obstáculos que no estaban a su alcance superar, siempre y cuando se aporten antes del cierre de la instrucción.
 
-C A P Í T U L O V I I I D E L A S N O T I F I C A C I O N E S
+#### CAPÍTULO VIII · DE LAS NOTIFICACIONES
 
 ###### Artículo 62.
 
@@ -1238,7 +1244,9 @@ II. Los proveídos de referencia permanecerán en los estrados durante un plazo 
 
 Las notificaciones que se ordenen en los procedimientos especiales laborales se realizarán de conformidad a las reglas particulares establecidas en la presente Ley.
 
-C A P Í T U L O I X D E L A S U S T A N C I A C I Ó N S e c c i ó n P r i m e r a T r á m i t e a n t e l a A u t o r i d a d R e s p o n s a b l e
+C A P Í T U L O I X DE LA SUSTANCIACIÓN
+
+##### Sección Primera · Trámite ante la Autoridad Responsable
 
 ###### Artículo 75.
 
@@ -1286,7 +1294,7 @@ Cuando alguna persona pretenda interponer un medio de impugnación ante un órga
 
 De lo anterior se levantará la razón respectiva y se asentará en el libro de gobierno que se abra para tal efecto.
 
-S e c c i ó n S e g u n d a D e l a S u s t a n c i a c i ó n a n t e e l T r i b u n a l
+##### Sección Segunda · De la Sustanciación ante el Tribunal
 
 ###### Artículo 80.
 
@@ -1322,7 +1330,7 @@ II. En su caso, la Magistratura Instructora requerirá a las partes la presentac
 
 III. Se dará aviso a las autoridades competentes para la iniciación inmediata de los procedimientos de responsabilidad respectivos en contra de las autoridades u órgano partidarios omisos.
 
-S e c c i ó n T e r c e r a D e l a A c u m u l a c i ó n y d e l a E s c i s i ó n
+##### Sección Tercera · De la Acumulación y de la Escisión
 
 ###### Artículo 82.
 
@@ -1346,7 +1354,7 @@ III. En los demás casos en que existan elementos que así lo justifiquen.
 
 Cuando se tramiten en un mismo expediente asuntos que por su propia naturaleza deban estudiarse y resolverse por separado, la escisión será acordada por el Pleno de oficio, a instancia de la Magistratura Instructora o por la solicitud de las partes.
 
-C A P Í T U L O X D E L A S R E S O L U C I O N E S
+C A P Í T U L O X DE LAS RESOLUCIONES
 
 ###### Artículo 85.
 
@@ -1454,7 +1462,7 @@ Además, dará aviso al respectivo órgano de control y a la autoridad ministeri
 
 Todas las autoridades u órganos partidarios que tengan o deban tener intervención en el cumplimiento de una resolución o sentencia del Tribunal, estarán obligadas a realizar, dentro del ámbito de su competencia, los actos necesarios para su eficaz cumplimiento y estarán sujetas a las mismas responsabilidades y procedimientos a que aluden los artículos anteriores.
 
-C A P Í T U L O X I D E L O S M E D I O S D E A P R E M I O Y D E L A S C O R R E C C I O N E S D I S C I P L I N A R I A S
+C A P Í T U L O X I DE LOS MEDIOS DE APREMIO Y DE LAS CORRECCIONES DISCIPLINARIAS
 
 ###### Artículo 96.
 
@@ -1484,7 +1492,7 @@ Las multas que imponga el Tribunal, tendrán el carácter de crédito fiscal; se
 
 En caso de que la multa no sea cubierta en términos del párrafo anterior, la Presidencia del Tribunal girará oficio a la Tesorería, para que proceda al cobro de la misma a través del procedimiento de ejecución respectivo, solicitando que oportunamente informe sobre el particular.
 
-C A P Í T U L O X I I D E L O S I M P E D I M E N T O S Y D E L A S E X C U S A S
+#### CAPÍTULO XII · DE LOS IMPEDIMENTOS Y DE LAS EXCUSAS
 
 ###### Artículo 99.
 
@@ -1544,7 +1552,7 @@ IV. Si la excusa fuera rechazada por el Pleno, éste acordará que el Magistrado
 
 La presentación de las recusaciones se sujetará a las mismas reglas de la excusa y deberá presentarse dentro de las 48 horas siguientes a la publicación del acuerdo de turno.
 
-C A P Í T U L O X I I I D E L A J U R I S P R U D E N C I A
+#### CAPÍTULO XIII · DE LA JURISPRUDENCIA
 
 ###### Artículo 101.
 
@@ -1556,7 +1564,7 @@ El Tribunal hará la publicación de los criterios obligatorios dentro de los se
 
 La Jurisprudencia emitida por el Tribunal obligará a las autoridades electorales de la Ciudad de México, formales o materiales, así como en lo conducente, a los partidos políticos.
 
-C A P Í T U L O X I V D E L S I S T E M A D E J U S T I C I A D I G I T A L E L E C T O R A L
+#### CAPÍTULO XIV · DEL SISTEMA DE JUSTICIA DIGITAL ELECTORAL
 
 ###### Artículo 101 Bis.
 
@@ -1606,9 +1614,9 @@ XVII. Admisión en el desahogo de comunicaciones, exhortos, oficios, audiencias 
 
 XVIII. Instauración de una Oficialía de Partes Virtual que facilite la presentación de demandas, escritos iniciales o cualquier tipo de promociones, con sus anexos, en forma electrónica y, al mismo tiempo, se integre el expediente electrónico.
 
-T Í T U L O T E R C E R O D E L O S M E D I O S D E I M P U G N A C I Ó N E N P A R T I C U L A R
+### TÍTULO TERCERO · DE LOS MEDIOS DE IMPUGNACIÓN EN PARTICULAR
 
-C A P Í T U L O I D E L J U I C I O E L E C T O R A L
+#### CAPÍTULO I · DEL JUICIO ELECTORAL
 
 ###### Artículo 102.
 
@@ -1688,7 +1696,7 @@ Cuando en la sección de ejecución, por efecto de la acumulación de las resolu
 
 Los juicios electorales por los que se impugnen cómputos totales y constancias de mayoría o asignación, deberán ser resueltos a más tardar treinta días antes de la toma de posesión de Diputaciones, Alcaldías y concejales o Jefatura de Gobierno.
 
-C A P Í T U L O I I D E L A S N U L I D A D E S
+#### CAPÍTULO II · DE LAS NULIDADES
 
 ###### Artículo 111.
 
@@ -1852,7 +1860,7 @@ Será nulo el proceso electivo o democrático respecto de una colonia o pueblo o
 
 Cuando el Instituto acuerde la utilización de dispositivos electrónicos para la recepción de la votación en los procesos electorales, el Consejo General del Instituto deberá notificarlo de manera inmediata al Tribunal, para el efecto de que éste, emita un acuerdo plenario en el cual establecerá las causales de nulidad. Dicho acuerdo será notificado por oficio al Consejo General del Instituto y a las representaciones de los partidos políticos ante dicho órgano, y publicado de manera oportuna en la Gaceta Oficial, en los estrados del Tribunal y en el Sitio de Internet del Tribunal.
 
-C A P Í T U L O I I I D E L J U I C I O P A R A L A P R O T E C C I Ó N D E L O S D E R E C H O S P O L Í T I C O – E L E C T O R A L E S D E L O S C I U D A D A N O S
+#### CAPÍTULO III · DEL JUICIO PARA LA PROTECCIÓN DE LOS DERECHOS POLÍTICO– ELECTORALES DE LOS CIUDADANOS
 
 ###### Artículo 122.
 
@@ -1918,11 +1926,11 @@ De acreditarse la omisión, en la sentencia que se pronuncie, el Tribunal dará 
 
 El juicio para la protección de los derechos político-electorales de la ciudadanía se presentará, sustanciará y resolverá en los términos que establece la presente Ley.
 
-L I B R O T E R C E R O D E L A S C O N T R O V E R S I A S L A B O R A L E S Y A D M I N I S T R A T I V A S
+## LIBRO TERCERO · DE LAS CONTROVERSIAS LABORALES Y ADMINISTRATIVAS
 
-T Í T U L O P R I M E R O D E L O S P R O C E D I M I E N T O S E S P E C I A L E S
+### TÍTULO PRIMERO · DE LOS PROCEDIMIENTOS ESPECIALES
 
-C A P Í T U L O I D I S P O S I C I O N E S G E N E R A L E S
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 126.
 
@@ -2100,7 +2108,7 @@ a) Si el actor no comparece al período de demanda y excepciones, se tendrá por
 
 b) Si la parte demandada no concurre, la demanda se tendrá por contestada en sentido afirmativo, sin perjuicio de que, en la etapa de ofrecimiento y admisión de pruebas, demuestre que el actor no era persona servidora pública o que el Instituto Electoral o el Tribunal no era patrón; que no existió el despido o que no son ciertos los hechos afirmados en la demanda.
 
-S e c c i ó n P r i m e r a D e l o s I n c i d e n t e s
+##### Sección Primera · De los Incidentes
 
 ###### Artículo 134.
 
@@ -2142,7 +2150,7 @@ Transcurrido el plazo referido, el Pleno resolverá a propuesta la Magistratura 
 
 En todo caso, para hacer cumplir sus resoluciones, el Tribunal podrá proceder en términos de los artículos 93 y 94 de la presente ley.
 
-S e c c i ó n S e g u n d a D e l a P r e s c r i p c i ó n
+##### Sección Segunda · De la Prescripción
 
 ###### Artículo 140.
 
@@ -2184,7 +2192,7 @@ Cuando la realización o práctica de algún acto procesal o el ejercicio de un 
 
 Transcurridos los plazos o términos fijados a las partes, se tendrá por perdido el derecho que debieron ejercitar, sin necesidad de acusar rebeldía.
 
-S e c c i ó n T e r c e r a D e l a C o n t i n u a c i ó n d e l P r o c e s o y d e l a C a d u c i d a d
+##### Sección Tercera · De la Continuación del Proceso y de la Caducidad
 
 ###### Artículo 142.
 
@@ -2200,7 +2208,7 @@ Se tendrá por desistido de la acción intentada a toda persona servidora públi
 
 Cuando se solicite que se tenga por desistido el actor de las acciones intentadas, la Magistratura Instructora o la Comisión citarán a las partes a una audiencia, en la que después de oírlas y recibir las pruebas que ofrezcan, que deberán referirse exclusivamente a la procedencia o improcedencia del desistimiento y dictarán resolución.
 
-C A P Í T U L O I I D E L A D E M A N D A
+#### CAPÍTULO II · DE LA DEMANDA
 
 ###### Artículo 145.
 
@@ -2222,7 +2230,7 @@ VI. Asentar la firma autógrafa de la parte promovente; en caso de no contener �
 
 Si al presentarse una demanda la persona servidora pública omite mencionar los preceptos en que la funda o lo hace de manera incorrecta, el Pleno emitirá su resolución tomando en consideración los que debieron ser invocados.
 
-C A P Í T U L O I I I D E L A S P R U E B A S
+#### CAPÍTULO III · DE LAS PRUEBAS
 
 ###### Artículo 147.
 
@@ -2304,7 +2312,7 @@ XII. Monto y pago de salario;
 
 XIII. Incorporación a los sistemas de seguridad social.
 
-S e c c i ó n P r i m e r a D e l a C o n f e s i o n a l
+##### Sección Primera · De la Confesional
 
 ###### Artículo 154.
 
@@ -2360,7 +2368,7 @@ Si la persona citada no concurre en la fecha y hora señalada, la Magistratura I
 
 Se tendrán por confesión expresa y espontánea de las partes, sin necesidad de ser ofrecidas como prueba, las manifestaciones contenidas en las constancias y actuaciones del procedimiento.
 
-S e c c i ó n S e g u n d a D e l a T e s t i m o n i a l
+##### Sección Segunda · De la Testimonial
 
 ###### Artículo 160.
 
@@ -2418,7 +2426,7 @@ Para el caso de las pruebas documentales originales que sean presentadas por la 
 
 Si el medio de perfeccionamiento únicamente consiste en la ratificación de contenido y firma del probable suscriptor, éste deberá ser citado para tales efectos, con el apercibimiento que de no comparecer a la audiencia respectiva se tendrán por perfeccionados los documentos objetados.
 
-C A P Í T U L O I V D E L A A U D I E N C I A D E C O N C I L I A C I Ó N , D E M A N D A Y E X C E P C I O N E S , O F R E C I M I E N T O Y A D M I S I Ó N D E P R U E B A S
+#### CAPÍTULO IV · DE LA AUDIENCIA DE CONCILIACIÓN, DEMANDA Y EXCEPCIONES, OFRECIMIENTO Y ADMISIÓN DE PRUEBAS
 
 ###### Artículo 165.
 
@@ -2540,9 +2548,9 @@ Todos los juicios en materia laboral serán resueltos por el Pleno del Tribunal 
 
 Para conocer y resolver respecto a resoluciones laborales, revisión de los actos de ejecución, y procedimiento de ejecución, se aplicarán las normas de la Ley Federal del Trabajo, en tanto no contravengan la naturaleza jurídica del Tribunal.
 
-T Í T U L O S E G U N D O D E L J U I C I O D E I N C O N F O R M I D A D A D M I N I S T R A T I V A
+### TÍTULO SEGUNDO · DEL JUICIO DE INCONFORMIDAD ADMINISTRATIVA
 
-C A P Í T U L O I D I S P O S I C I O N E S G E N E R A L E S
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 175.
 
@@ -2566,7 +2574,7 @@ Si son varios los actores o las autoridades responsables, deberán designar una 
 
 Las diligencias que deban practicarse fuera del recinto del Tribunal, se encomendarán a las secretarias o secretarios o a actuarios del propio órgano jurisdiccional.
 
-C A P Í T U L O I I D E L A S P A R T E S
+#### CAPÍTULO II · DE LAS PARTES
 
 ###### Artículo 179.
 
@@ -2592,7 +2600,7 @@ Las partes podrán designar personas solamente autorizadas para oír notificacio
 
 La Magistratura Instructora o la Comisión, al acordar lo relativo a la autorización a que se refiere este artículo deberá expresar con toda claridad el alcance con el que se reconoce la autorización otorgada.
 
-C A P Í T U L O I I I D E L A S N O T I F I C A C I O N E S Y D E L O S P L A Z O S
+#### CAPÍTULO III · DE LAS NOTIFICACIONES Y DE LOS PLAZOS
 
 ###### Artículo 182.
 
@@ -2674,7 +2682,7 @@ II. Se contarán por días hábiles.
 
 Durante los procesos electorales, electivos o democráticos, en razón de las cargas jurisdiccionales, el Pleno podrá suspender la sustanciación de los juicios de inconformidad administrativa y no transcurrirán términos procesales, ni podrá ordenarse desahogo de diligencia alguna; salvo por lo que se refiere a los plazos para la presentación de la demanda, los cuales seguirán transcurriendo.
 
-C A P Í T U L O I V D E L O S I M P E D I M E N T O S
+#### CAPÍTULO IV · DE LOS IMPEDIMENTOS
 
 ###### Artículo 192.
 
@@ -2694,7 +2702,7 @@ Si se declara nuevamente infundada la recusación interpuesta, el Pleno decidir�
 
 Ciudad de México vigente, en la fecha en que se interpuso la recusación.
 
-C A P Í T U L O V D E L A D E M A N D A Y C O N T E S T A C I Ó N
+#### CAPÍTULO V · DE LA DEMANDA Y CONTESTACIÓN
 
 ###### Artículo 194.
 
@@ -2750,7 +2758,7 @@ Las autoridades responsables en su informe justificado, se referirán a cada uno
 
 Si la autoridad responsable no rindiera el informe justificado dentro del plazo señalado en el artículo anterior, la Magistratura Instructora o la Comisión, declarará la preclusión correspondiente y tendrá por cierto el acto reclamado, salvo prueba en contrario.
 
-C A P Í T U L O V I D E L A S U S P E N S I Ó N
+#### CAPÍTULO VI · DE LA SUSPENSIÓN
 
 ###### Artículo 199.
 
@@ -2770,7 +2778,7 @@ La suspensión podrá ser revocada por el Pleno en cualquier etapa del juicio, s
 
 Será causa de responsabilidad administrativa la violación de la suspensión otorgada por el Pleno, para tal efecto, la Comisión dará vista a la Contraloría que corresponda, y si las o los probables responsables fueran los titulares de las Contralorías del Instituto o del Tribunal, se dará vista a los respectivos órganos superiores de dirección, al Congreso de la Ciudad de México, y a la autoridad ministerial para que determinen lo que conforme a Derecho proceda.
 
-C A P Í T U L O V I I D E L A S P R U E B A S
+#### CAPÍTULO VII · DE LAS PRUEBAS
 
 ###### Artículo 201.
 
@@ -2824,7 +2832,7 @@ II. Interés directo o indirecto en el juicio; y
 
 III. Ser inquilina o inquilino, arrendadora o arrendador, tener amistad estrecha o enemistad manifiesta, o tener relaciones de índole económico con cualquiera de las partes.
 
-C A P Í T U L O V I I I D E L A I M P R O C E D E N C I A Y E L S O B R E S E I M I E N T O
+#### CAPÍTULO VIII · DE LA IMPROCEDENCIA Y EL SOBRESEIMIENTO
 
 ###### Artículo 207.
 
@@ -2862,7 +2870,7 @@ V. Cuando no se haya efectuado acto procesal alguno durante el término de cient
 
 Procederá el sobreseimiento en el último caso, si la promoción no realizada es necesaria para la continuación del juicio.
 
-C A P Í T U L O I X D E L A A U D I E N C I A
+C A P Í T U L O I X DE LA AUDIENCIA
 
 ###### Artículo 209.
 
@@ -2898,7 +2906,7 @@ Una vez cerrada la instrucción, dentro de los treinta días hábiles siguientes
 
 El plazo señalado en el párrafo anterior, podrá duplicarse mediante acuerdo del magistrado instructor o de la Comisión, en virtud de la complejidad del asunto o del número de las constancias que integren el expediente, lo cual deberá ser notificado a las partes de manera personal.
 
-C A P Í T U L O X D E L A S E N T E N C I A
+C A P Í T U L O X DE LA SENTENCIA
 
 ###### Artículo 214.
 
@@ -2932,7 +2940,7 @@ El Pleno dictará las correcciones disciplinarias correspondientes, en aquellos 
 
 Para tal efecto, podrá hacer uso de cualquiera de los medios de apremio previstos en ésta ley.
 
-C A P Í T U L O X I D E L C U M P L I M I E N T O D E L A S E N T E N C I A
+C A P Í T U L O X I DEL CUMPLIMIENTO DE LA SENTENCIA
 
 ###### Artículo 217.
 
@@ -2942,7 +2950,7 @@ Una vez transcurrido el plazo referido, el Pleno resolverá a propuesta del magi
 
 En todo caso, para hacer cumplir sus resoluciones, el Tribunal podrá proceder en términos de los artículos 113 y 114 de la presente ley.
 
-C A P Í T U L O X I I D E L A R E G U L A R I Z A C I Ó N D E L P R O C E D I M I E N T O
+#### CAPÍTULO XII · DE LA REGULARIZACIÓN DEL PROCEDIMIENTO
 
 ###### Artículo 218.
 
@@ -2978,7 +2986,7 @@ CUARTO.- Se abroga la Ley Procesal Electoral del Distrito Federal publicada en l
 
 QUINTO.- Los asuntos que se encuentren en trámite a la entrada en vigor del presente Decreto, serán resueltos conforme a las normas vigentes al momento de su inicio.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICAN LOS ARTÍCULOS 44, PÁRRAFO TERCERO, FRACCIÓN III; 47 FRACCIÓN II; 62, PÁRRAFOS PRIMERO Y SEGUNDO; Y 72; Y SE ADICIONA UN PÁRRAFO SEXTO, FRACCIONES I A VI AL ARTÍCULO 62 DE LA LEY PROCESAL ELECTORAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 6 DE FEBRERO DE 2020.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICAN LOS ARTÍCULOS 44, PÁRRAFO TERCERO, FRACCIÓN III; 47 FRACCIÓN II; 62, PÁRRAFOS PRIMERO Y SEGUNDO; Y 72; Y SE ADICIONA UN PÁRRAFO SEXTO, FRACCIONES I A VI AL ARTÍCULO 62 DE LA LEY PROCESAL ELECTORAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 6 DE FEBRERO DE 2020.**
 
 PRIMERO. - Publíquese en la Gaceta Oficial de la Cuidad de México y para su mayor difusión en el Diario Oficial de la Federación.
 
@@ -2994,7 +3002,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los tres días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los trece días del mes de enero del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO Y LA LEY PROCESAL ELECTORAL PARA LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 29 DE JULIO DE 2020.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO Y LA LEY PROCESAL ELECTORAL PARA LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 29 DE JULIO DE 2020.**
 
 PRIMERO. - Publíquese en la Gaceta Oficial de la Ciudad de México.
 
@@ -3014,7 +3022,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veinticuatro dí
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintiocho días del mes de julio del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID AURORA GÓMEZ SARACÍBAR.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE ADICIONA UN CAPÍTULO XIV, DEL SISTEMA DE JUSTICIA DIGITAL ELECTORAL, AL TÍTULO SEGUNDO REGLAS COMUNES APLICABLES A LOS MEDIOS DE IMPUGNACIÓN, DE LA LEY PROCESAL ELECTORAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 01 DE SEPTIEMBRE DE 2021.
+**TRANSITORIO DEL DECRETO POR EL QUE SE ADICIONA UN CAPÍTULO XIV, DEL SISTEMA DE JUSTICIA DIGITAL ELECTORAL, AL TÍTULO SEGUNDO REGLAS COMUNES APLICABLES A LOS MEDIOS DE IMPUGNACIÓN, DE LA LEY PROCESAL ELECTORAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 01 DE SEPTIEMBRE DE 2021.**
 
 Primero. – Remítase a la persona titular de la Jefatura de Gobierno para su Promulgación y Publicación en la Gaceta Oficial de la Cuidad de México.
 
@@ -3030,7 +3038,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los doce días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los treinta y un días del mes de agosto del año dos mil veintiuno.-LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN II BIS DEL APARTADO C DEL ARTÍCULO 4, SE MODIFICA LA FRACCIÓN X DEL ARTÍCULO 251, SE MODIFICA LA FRACCIÓN XII DEL ARTÍCULO 273 Y SE MODIFICA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 317, TODOS DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO, Y SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 1, 3 Y 8 DE LA LEY PROCESAL ELECTORAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÈXICO, EL 02 DE JUNIO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN II BIS DEL APARTADO C DEL ARTÍCULO 4, SE MODIFICA LA FRACCIÓN X DEL ARTÍCULO 251, SE MODIFICA LA FRACCIÓN XII DEL ARTÍCULO 273 Y SE MODIFICA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 317, TODOS DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO, Y SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 1, 3 Y 8 DE LA LEY PROCESAL ELECTORAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÈXICO, EL 02 DE JUNIO DE 2023.**
 
 Primero. Remítase el presente decreto a la persona titular de la Jefatura de Gobierno de la Ciudad de México para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -3040,7 +3048,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los treinta y un dí
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, al primer día del mes de junio del año dos mil veintitrés.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID AURORA GÓMEZ SARACÍBAR.- FIRMA.
 
-A R T Í C U L O S T R A N S I T O R I O S
+**ARTÍCULOS TRANSITORIOS**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -3054,7 +3062,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los dieciséis días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veinticuatro días del mes de febrero del año dos mil veintitrés.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- LA SECRETARIA DE CULTURA, CLAUDIA STELLA CURIEL DE ICAZA.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, CARLOS ALBERTO ULLOA PÉREZ.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, JESÚS OFELIA ANGULO GUERRERO.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID GÓMEZ SARACÍBAR.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JESÚS ANTONIO ESTEVA MEDINA.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LAURA ITA ANDEHUI RUIZ MONDRAGÓN.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO, JOSÉ LUIS RODRÍGUEZ DÍAZ DE LEÓN.- FIRMA.- LA SECRETARÍA DE TURISMO, NATHALIE VERONIQUE DESPLAS PUEL.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN II BIS DEL APARTADO C DEL ARTÍCULO 4, SE MODIFICA LA FRACCIÓN X DEL ARTÍCULO 251, SE MODIFICA LA FRACCIÓN XII DEL ARTÍCULO 273 Y SE MODIFICA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 317, TODOS DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO, Y SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 1, 3 Y 8 DE LA LEY PROCESAL ELECTORAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 02 DE JUNIO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN II BIS DEL APARTADO C DEL ARTÍCULO 4, SE MODIFICA LA FRACCIÓN X DEL ARTÍCULO 251, SE MODIFICA LA FRACCIÓN XII DEL ARTÍCULO 273 Y SE MODIFICA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 317, TODOS DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO, Y SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 1, 3 Y 8 DE LA LEY PROCESAL ELECTORAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 02 DE JUNIO DE 2023.**
 
 PRIMERO. Remítase el presente decreto a la persona titular de la Jefatura de Gobierno de la Ciudad de México para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

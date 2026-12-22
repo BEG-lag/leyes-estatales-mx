@@ -1136,7 +1136,7 @@ Auditor Superior del Estado de Jalisco
 
 (RÚBRICA)
 
-ARTÍCULOS TRANSITORIOS DEL ACUERDO PUBLICADO EL 20 DE JUNIO DE 2019 sec. VII
+**ARTÍCULOS TRANSITORIOS DEL ACUERDO PUBLICADO EL 20 DE JUNIO DE 2019 sec. VII**
 
 PRIMERO.- El presente Acuerdo entrará en vigor al día siguiente de su publicación en el Periódico Oficial el Estado de Jalisco.
 

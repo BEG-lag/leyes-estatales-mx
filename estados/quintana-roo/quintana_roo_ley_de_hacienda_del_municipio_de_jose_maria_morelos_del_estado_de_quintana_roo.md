@@ -154,7 +154,11 @@ El Impuesto se determinará, liquidará y recaudará de acuerdo con la siguiente
 
 Tipo de Predio Tasa
 
-Urbano Sub Urbano
+Urbano
+
+1.38%
+
+Sub Urbano
 
 Rústico 0.92%
 
@@ -458,7 +462,7 @@ d) De 2001 en adelante: 20 UMA
 
 X. Proyecciones públicas con fines lucrativos: 30%
 
-XI. Conciertos, recitales y audiciones musicales, y
+XI. Conciertos, recitales y audiciones 8% musicales, y
 
 XII. No especificados, siempre que no sean 25% gravados por el Impuesto al Valor Agregado.
 
@@ -952,7 +956,9 @@ Tarifa reformada POE 11-12-2025
 
 Las licencias y refrendos de obras comprendidas en la fracción I, se expedirán por un período de un año y las comprendidas en la fracción II, por los plazos que fije el Ayuntamiento, los cuales no deberán ser menores al aplicable para la fracción I de este artículo.
 
-III. Fraccionamiento de terrenos. Sobre el monto total del presupuesto de obras de urbanización por ejecutar en el fraccionamiento o en las zonas que van a desarrollarse En este caso los derechos comprenden los gastos de revisión y el estudio de planos y proyectos, así como la urbanización y se cobrarán al quedar definidos los proyectos, antes de iniciar las obras.
+III. Fraccionamiento de terrenos. Sobre el monto total del presupuesto de obras de urbanización por ejecutar en el fraccionamiento o en las zonas que van a desarrollarse 2%.
+
+En este caso los derechos comprenden los gastos de revisión y el estudio de planos y proyectos, así como la urbanización y se cobrarán al quedar definidos los proyectos, antes de iniciar las obras.
 
 El fraccionamiento de terreno, cuando sea destinado a la vivienda de interés social y popular se cobrará el 1% en los mismos términos del párrafo anterior.
 
@@ -1062,7 +1068,7 @@ Tarifa reformada POE 11-12-2025 c) Por construcción, por emisión de Constancia
 
 industrial. Inciso adicionado POE 11-12-2025
 
-V. Por la emisión de documentos en materia de desarrollo urbano, diversos a los anteriores Tarifa reformada POE 11-12-2025
+V. Por la emisión de documentos en materia de 8.0 desarrollo urbano, diversos a los anteriores Tarifa reformada POE 11-12-2025
 
 #### CAPÍTULO V · DE LAS CERTIFICACIONES
 
@@ -1132,6 +1138,8 @@ VIII. Por certificado de ubicación y coordenadas 3.00
 
 geográficas de predio. Fracción adicionada POE 09-12-
 
+2026
+
 ###### Artículo 78.
 
 No causarán los derechos a que se refiere el artículo anterior la expedición de certificaciones y de copias certificadas en los casos siguientes:
@@ -1184,9 +1192,9 @@ b) Autorización de traslado de un cadáver del Municipio a otra entidad de la R
 
 c) Autorización de traslado de un cadáver del Municipio al 10.5
 
-extranjero, previo permiso sanitario y de registro civil UMA
+extranjero, previo permiso sanitario y de registro civil UMA 1.8
 
-d) Autorización de traslado de restos áridos del Municipio al extranjero, previo permiso sanitario y del registro civil
+d) Autorización de traslado de restos áridos del Municipio al extranjero, previo permiso sanitario y del registro civil 1.1
 
 e) Autorización de traslado de restos áridos del Municipio a otro municipio del Estado, previo permiso sanitario y del registro civil 1.2
 
@@ -1422,7 +1430,7 @@ b) Refrendo. 60.00
 
 1.6.2 Abarrotes, productos procesados, frutas y zapatería 5.00
 
-1.6.3 Abarrotes con ciber, novedades, aceites, grasas, papelería y tlapalería
+1.6.3 Abarrotes con ciber, novedades, aceites, grasas, papelería 6.00 y tlapalería
 
 1.6.4 Abarrotes con 3 giros comerciales 6.00
 
@@ -1470,7 +1478,7 @@ b) Refrendo. 60.00
 
 1.25. Artículos electrónicos y novedades (importaciones) 10.00
 
-1.26. Artículos electrónicos, venta y mantenimiento de equipo de computo
+1.26. Artículos electrónicos, venta y mantenimiento de equipo de 10.00 computo
 
 1.27. Aserradero y tratamiento de maderas preciosas 6.00
 
@@ -1610,7 +1618,7 @@ b) Refrendo. 60.00
 
 1.95. Molino de granos 4.00
 
-1.96. Venta de refacciones para motocicletas y servicios de mantenimiento
+1.96. Venta de refacciones para motocicletas y servicios de 10.00 mantenimiento
 
 1.97. Mueblería y artículos para el hogar 10.00
 
@@ -1786,7 +1794,7 @@ b) Refrendo. 60.00
 
 1.159. Venta de materiales de construcción 20.00
 
-1.160. Venta de materiales para construcción, plomería, electricidad y lubricantes
+1.160. Venta de materiales para construcción, plomería, 20.00 electricidad y lubricantes
 
 1.161. Venta de motocicletas y refacciones 15.00
 
@@ -1842,7 +1850,7 @@ b) Refrendo. 60.00
 
 1.187. Central de Autobuses de pasajeros 20.00
 
-1.188. Academia deportiva pública o privada de artes marciales y defensa personal, natación, futbol, basquetbol, entre otras
+1.188. Academia deportiva pública o privada de artes marciales y 5.00 defensa personal, natación, futbol, basquetbol, entre otras
 
 1.189. Gimnasio 8.00
 
@@ -1950,13 +1958,13 @@ I.Tendejones 4.67
 
 II. Abarrotes, productos procesados, frutas y zapatería 8.12
 
-III. Abarrotes con ciber, novedades, aceites, grasas, papelería y tlapalería
+III. Abarrotes con ciber, novedades, aceites, grasas, 9.75 papelería y tlapalería
 
 IV. Abarrotes con 3 giros comerciales 11.46
 
 V. Abarrotes y licores 15.0
 
-VI. Abarrotes con venta de artículos tecnológicos y de procesamiento
+VI. Abarrotes con venta de artículos tecnológicos y de 18.87 procesamiento
 
 VII.Abarrotes y autoservicios 35.8
 
@@ -2050,7 +2058,7 @@ LI.Despachos y bufetes 17.18
 
 LII. Discoteca con venta de bebidas alcohólicas al copeo 20.50
 
-LIII. Diseños, creaciones, pintura artística y manualidades
+LIII. Diseños, creaciones, pintura artística y 5.66 manualidades
 
 LIV. Distribución y venta de teléfonos celulares 11.92
 
@@ -2136,13 +2144,13 @@ XCIV. Ropa al por Mayor 35.80
 
 XCV. Minisúper con venta de bebidas alcohólicas 12.70
 
-XCVI. Minisúper con venta de bebidas alcohólicas en arrendamiento
+XCVI. Minisúper con venta de bebidas alcohólicas en 26.00 arrendamiento
 
 XCVII.Minisúper sin venta de bebidas alcohólicas 6.46
 
 XCVIII.Molino de granos 3.98
 
-XCIX. Venta de refacciones para motocicletas y servicios de mantenimiento
+XCIX. Venta de refacciones para motocicletas y servicios 8.50 de mantenimiento
 
 C.Mueblería y artículos para el hogar 14.90
 
@@ -2222,13 +2230,13 @@ CXXXVII. Reparación de motocicletas 7.95
 
 CXXXVIII. Reparación de motosierras 8.94
 
-CXXXIX.Reparación, comercialización de llantas usadas, nuevas y lubricantes
+CXXXIX.Reparación, comercialización de llantas usadas, 19.00 nuevas y lubricantes
 
 CXL.Restaurant sin venta de bebidas alcohólicas 9.93
 
 CXLI.Restaurant bar 20.00
 
-CXLII. Restaurant con piscina sin venta de bebidas alcohólicas
+CXLII. Restaurant con piscina sin venta de bebidas 14.90 alcohólicas
 
 CXLIII. Restaurant con venta de bebidas alcohólicas 16.00
 
@@ -2312,7 +2320,7 @@ CLXXXII.Venta de jugos 4.67
 
 CLXXXIII.Venta de materiales de construcción 24.83
 
-CLXXXIV.Venta de materiales para construcción, plomería, electricidad y lubricantes
+CLXXXIV.Venta de materiales para construcción, plomería, 25.00 electricidad y lubricantes
 
 CLXXXV.Venta de motocicletas y refacciones 14.00
 
@@ -2324,7 +2332,7 @@ CLXXXVIII. Venta de motosierras, refacciones y reparación 12.96
 
 CLXXXIX.Venta de pinturas 13.40
 
-CXC.Venta de pinturas y compra venta de materiales de construcción en general
+CXC.Venta de pinturas y compra venta de materiales de 35.00 construcción en general
 
 CXCI.Venta de refacciones para motocicletas 7.95
 
@@ -2556,7 +2564,7 @@ naturalización y recuperación de nacionalidad o para fines 10.00
 
 análogos
 
-b) A quienes soliciten certificados para cualquier fin distinto de los mencionados en el inciso anterior
+b) A quienes soliciten certificados para cualquier fin distinto de 2.00 los mencionados en el inciso anterior
 
 II. De residencia, y 1.00
 
@@ -2694,9 +2702,9 @@ Este derecho se causará mensualmente y será enterado en la Tesorería Municipa
 
 UMA
 
-Por la prestación del Servicio de Seguridad de un elemento de policía por 8 horas diarias de labores.
+Por la prestación del Servicio de Seguridad de un 185 elemento de policía por 8 horas diarias de labores.
 
-Por la prestación del Servicio de Seguridad de un elemento de policía por 12 horas diarias de labores.
+Por la prestación del Servicio de Seguridad de un 277 elemento de policía por 12 horas diarias de labores.
 
 Por la prestación del Servicio de Seguridad de un 554 elemento de policía por 24 horas diarias de labores.
 
@@ -3304,7 +3312,7 @@ IV. Por la expedición del permiso ambiental de operación, se aplicarán las si
 
 26\. Artículos electrónicos y novedades (importaciones) 10.00
 
-27\. Artículos electrónicos, venta y mantenimiento de equipo de cómputo
+27\. Artículos electrónicos, venta y mantenimiento de equipo de 10.00 cómputo
 
 28\. Aserradero y tratamiento de maderas preciosas 30.00
 
@@ -3582,7 +3590,7 @@ IV. Por la expedición del permiso ambiental de operación, se aplicarán las si
 
 165\. Tendejón, molino y tortillería 10.00
 
-166\. Tienda de abarrotes con venta de bebidas alcohólicas en envase cerrado
+166\. Tienda de abarrotes con venta de bebidas 30.00 alcohólicas en envase cerrado
 
 167\. Tienda de conveniencia autoservicio 150.00
 
@@ -3752,7 +3760,7 @@ Por el registro de establecimientos comerciales, criadores y prestadores de serv
 
 UMA
 
-I. Por el registro de establecimientos comerciales de venta de animales;
+I. Por el registro de establecimientos comerciales de venta de 12 animales;
 
 II. Por el registro de establecimientos de cría de animales, y 12
 
@@ -4510,7 +4518,7 @@ c) Puestos fijos, por metro cuadrado diario 0.65
 
 IV. Ambulantes:
 
-a) Vendedores con carro expendiendo paletas y otro tipo de alimentos, diario
+a) Vendedores con carro expendiendo paletas y otro 1 tipo de alimentos, diario
 
 b) Vendedores de ropa, calzado, mercería y loza, diario 1.20
 
@@ -4524,7 +4532,7 @@ ferias, juegos mecánicos y carpas y el pago será por 5.0
 
 metro cuadrado, diario
 
-f) Cuando los vendedores no establezcan puestos semifijos en la vía pública, diario
+f) Cuando los vendedores no establezcan puestos 3.50 semifijos en la vía pública, diario
 
 g) Otros no especificados, diario 6.50
 
@@ -4692,7 +4700,7 @@ Diputado Presidente: Diputado Secretario:
 
 C. Luis Fernando Chávez Zepeda. Profr. Hernán Villatoro Barrios.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 199 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 27 DE DICIEMBRE DE 2021.
 
@@ -4722,7 +4730,7 @@ Salón de Sesiones del Honorable Poder Legislativo, en la ciudad de Chetumal, ca
 
 Diputado Presidente: Diputada Secretaria:
 
-Lic. Renán Eduardo Sánchez Tajonar. Profra. Mildred Concepción Avila Vera. DECRETO 227 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 05 DE JUNIO DE
+Lic. Renán Eduardo Sánchez Tajonar. Profra. Mildred Concepción Avila Vera. DECRETO 227 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 05 DE JUNIO DE 2024.
 
 **ARTÍCULOS TRANSITORIOS**
 

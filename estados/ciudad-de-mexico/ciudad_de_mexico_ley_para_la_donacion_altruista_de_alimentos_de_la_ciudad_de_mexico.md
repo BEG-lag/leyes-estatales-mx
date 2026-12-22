@@ -14,6 +14,8 @@ audit_date: '2026-12-19'
 
 # Ley para la Donación Altruista de Alimentos de la Ciudad de México
 
+#### CAPÍTULO PRIMERO · Disposiciones Generales
+
 ###### ARTÍCULO 1.
 
 Las disposiciones contenidas en esta ley son de carácter público e interés social y tienen por objeto promover, orientar y regular la donación altruista de alimentos susceptible para consumo humano para contribuir satisfacer las necesidades alimentarias de la población menos favorecida, con carencia alimentaria o dificultad para acceder a alimentos.
@@ -84,7 +86,7 @@ V. Promover la operación de al menos un Banco de Alimentos en cada una de las z
 
 La donación de alimentos se hará en favor de las instituciones que realicen labores sociales comprobadas y con registro o certificación oficial.
 
-C A P Í T U L O S E G U N D O D e l a s F a c u l t a d e s
+#### CAPÍTULO SEGUNDO · De las Facultades
 
 ###### ARTÍCULO 7.
 
@@ -144,7 +146,7 @@ III. Las Comisiones de Desarrollo Social, de Abasto y Distribución de Alimentos
 
 IV. Las demás que le sean atribuidas en su ley orgánica y demás disposiciones normativas aplicables.
 
-C A P Í T U L O T E R C E R O D e l o s D o n a n t e s , D o n a t a r i o s y S u j e t o s d e D e r e c h o
+#### CAPÍTULO TERCERO · De los Donantes, Donatarios y Sujetos de Derecho
 
 ###### ARTICULO 10.
 
@@ -196,7 +198,7 @@ Queda prohibido el uso lucrativo de las donaciones por parte de cualquier instit
 
 Los donatarios y los donantes podrán celebrar convenios destinados a regular las características, logística de distribución y aprovechamiento de alimentos susceptibles de donación.
 
-C A P Í T U L O C U A R T O D e L o s B a n c o s D e A l i m e n t o s
+#### CAPÍTULO CUARTO · De Los Bancos De Alimentos
 
 ###### ARTÍCULO 17.
 
@@ -228,7 +230,7 @@ X. Observar las disposiciones administrativas y medidas de control que dicte la 
 
 XI. Las demás que determine esta Ley.
 
-C A P Í T U L O Q U I N T O D e l o s E s t i m u l o s y S a n c i o n e s
+#### CAPÍTULO QUINTO · De los Estimulos y Sanciones
 
 ###### ARTÍCULO 19.
 
@@ -274,7 +276,7 @@ Las sanciones que se impongan con motivo de la aplicación de la presente ley, p
 
 *Reforma publicada en la GOCDMX el 30 de Septiembre de 2022*
 
-C A P Í T U L O S E X T O R e c u r s o s d e I n c o n f o r m i d a d
+#### CAPÍTULO SEXTO · Recursos de Inconformidad
 
 ###### Artículo 26.
 
@@ -282,7 +284,7 @@ Las resoluciones dictadas en los procedimientos administrativos con motivo de la
 
 *Reforma publicada en la GOCDMX el 30 de Septiembre de 2022*
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO.- El presente Decreto entrará en vigor el día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -296,7 +298,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los dieciséis días del mes de febrero del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSOS ARTÍCULOS DE LA LEY PARA LA DONACIÓN ALTRUISTA DE ALIMENTOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 25 DE MARZO DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSOS ARTÍCULOS DE LA LEY PARA LA DONACIÓN ALTRUISTA DE ALIMENTOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 25 DE MARZO DE 2019.**
 
 PRIMERO. - Publíquese en la Gaceta Oficial de la Ciudad de México y en el Diario Oficial de la Federación para su mayor difusión.
 

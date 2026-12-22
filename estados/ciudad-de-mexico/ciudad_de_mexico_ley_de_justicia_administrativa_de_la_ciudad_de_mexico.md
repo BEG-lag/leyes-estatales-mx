@@ -14,6 +14,10 @@ audit_date: '2026-12-19'
 
 # Ley de Justicia Administrativa de la Ciudad de México
 
+### TÍTULO PRIMERO · DE LA SUSTANCIACION DEL PROCEDIMIENTO
+
+#### CAPÍTULO PRIMERO · Del Procedimiento
+
 ###### Artículo 1.
 
 El objeto de la presente Ley es regular los juicios que se promuevan ante el Tribunal su substanciación y resolución con arreglo al procedimiento que señala esta Ley, sin perjuicio de lo dispuesto en los tratados internacionales de que México sea parte. A falta de disposición expresa y en cuanto no se oponga a lo que prescribe este ordenamiento, se estará a lo dispuesto por la Ley Federal de Procedimiento Contencioso Administrativo; el Código de Procedimientos Civiles para la Ciudad de México, al Código Fiscal de la Ciudad de México y la Ley de Responsabilidades Administrativas de la Ciudad de México, en lo que resulten aplicables; favoreciendo en todo tiempo la protección más amplia de los derechos humanos contenidos en la Constitución Política de los Estados Unidos Mexicanos y en los Tratados Internacionales en los que México sea parte, con apego a los principios de universalidad, interdependencia, indivisibilidad y progresividad.
@@ -90,7 +94,7 @@ IV. Auxilio de la fuerza pública; y
 
 V. Arresto hasta por treinta y seis horas.
 
-C A P Í T U L O S E G U N D O D e l a s N o t i f i c a c i o n e s y d e l o s P l a z o s
+#### CAPÍTULO SEGUNDO · De las Notificaciones y de los Plazos
 
 ###### Artículo 14.
 
@@ -210,7 +214,7 @@ Cuando el interesado fallezca durante el plazo para iniciar el juicio, el térmi
 
 En los casos de incapacidad o declaración de ausencia, decretadas por autoridad judicial, el plazo para interponer el juicio contencioso administrativo se suspenderá hasta por un año. La suspensión cesará tan pronto como se acredite que se ha aceptado el cargo de tutor del incapaz o representante legal del ausente, siendo en perjuicio del particular si durante el plazo antes mencionado no se provee sobre su representación.
 
-C A P Í T U L O T E R C E R O D e l a s E x c u s a s y R e c u s a c i o n e s
+#### CAPÍTULO TERCERO · De las Excusas y Recusaciones
 
 ###### Artículo 31.
 
@@ -272,21 +276,17 @@ Si la Sala Superior considera fundada la recusación, el recusado será sustitui
 
 Si se declarare infundada la recusación interpuesta, la Sala Superior decidirá si hubo mala fe por parte de quien la haya hecho valer y, en tal caso, le impondrá una sanción consistente en multa por el importe de 10 a 50 veces la Unidad de Medida y Actualización vigente.
 
-C A P Í T U L O C U A R T O D e l a F a c u l t a d d e A t r a c c i ó n
+#### CAPÍTULO CUARTO · De la Facultad de Atracción
 
 ###### Artículo 36.
 
 El Pleno Jurisdiccional y la Sección Especializada de la Sala Superior podrán atraer, de oficio, o a petición del Consejero Jurídico, o del Procurador Fiscal, ambos de la Ciudad de México, el conocimiento de cualquier asunto que se esté tramitando en alguna de las Salas Ordinarias, por considerar que reviste especial importancia o trascendencia, debiendo emitirse acuerdo debidamente fundado y motivado en el que razone la procedencia del ejercicio de la facultad de atracción.
 
-T Í T U L O S E G U N D O
+### TÍTULO SEGUNDO · DE LAS CONTROVERSIAS ENTRE PARTICULARES Y AUTORIDADES
 
-D E L A S C O N T R O V E R S I A S E N T R E P A R T I C U L A R E S Y A U T O R I D A D E S
+#### CAPÍTULO PRIMERO · Del Juicio Contencioso Administrativo en la Vía Ordinaria
 
-C A P Í T U L O P R I M E R O
-
-D e l J u i c i o C o n t e n c i o s o A d m i n i s t r a t i v o e n l a V í a O r d i n a r i a
-
-S e c c i ó n P r i m e r a D e l a s P a r t e s
+##### Sección Primera · De las Partes
 
 ###### Artículo 37.
 
@@ -336,7 +336,7 @@ V. Todo aquél que la ley de la materia le otorgue esa calidad.
 
 Sólo podrán intervenir en el juicio las personas que tengan interés legítimo en el mismo. En los casos en que el actor pretenda obtener sentencia que le permita realizar actividades reguladas, deberá acreditar su interés jurídico mediante el documento que le otorgue la titularidad del correspondiente derecho subjetivo.
 
-S e c c i ó n S e g u n d a D e l o s I n c i d e n t e s
+##### Sección Segunda · De los Incidentes
 
 ###### Artículo 40.
 
@@ -450,7 +450,7 @@ II. Si transcurrido el plazo máximo de interrupción, no comparece el albacea, 
 
 Todos los incidentes se tramitarán por escrito, salvo los casos en que el juicio sea digital, pues en esos casos su interposición será por esa misma vía y siguiendo las reglas establecidas en este capítulo. Con la promoción que le dé inicio, se dará vista por tres días a las demás partes para que manifiesten lo que a su derecho convenga. Las pruebas deberán ofrecerse, en su caso, en el escrito respectivo. Todas las disposiciones sobre prueba en el juicio, son aplicables a los incidentes, en lo que no se opongan a este capítulo.
 
-S e c c i ó n T e r c e r a D e l a D e m a n d a y l a C o n t e s t a c i ó n
+##### Sección Tercera · De la Demanda y la Contestación
 
 ###### Artículo 56.
 
@@ -636,7 +636,7 @@ Si la parte demandada no contestara dentro del término señalado en el artícul
 
 El Magistrado Instructor examinará el expediente, y si encontrare alguna causal de improcedencia evidente o de sobreseimiento, propondrá a la Sala el sobreseimiento del juicio. La resolución se dictará por unanimidad o por mayoría de votos de los Magistrados que integren la Sala.
 
-S e c c i ó n C u a r t a D e l a S u s p e n s i ó n
+##### Sección Cuarta · De la Suspensión
 
 ###### Artículo 71.
 
@@ -702,7 +702,7 @@ Si se resuelve que hubo incumplimiento de la suspensión otorgada, se dejarán s
 
 La resolución a que se refiere este artículo se notificará también al superior jerárquico del funcionario responsable del incumplimiento, y se impondrá a este o a la autoridad renuente, una multa por el equivalente de 10 a 50 veces la Unidad de Medida y Actualización vigente.
 
-S e c c i ó n Q u i n t a D e l a s P r u e b a s
+##### Sección Quinta · De las Pruebas
 
 ###### Artículo 79.
 
@@ -806,7 +806,7 @@ IV. En los juicios relacionados con la materia de Responsabilidades Administrati
 
 Cuando por el enlace de las pruebas rendidas, y de las presunciones formadas, la autoridad jurisdiccional adquiera convicción distinta acerca de los hechos materia del litigio, podrá valorar las pruebas sin sujetarse a lo dispuesto en las fracciones anteriores, debiendo fundar razonadamente esta parte de su sentencia.
 
-S e c c i ó n S e x t a D e l a I m p r o c e d e n c i a y e l s o b r e s e i m i e n t o
+##### Sección Sexta · De la Improcedencia y el sobreseimiento
 
 ###### Artículo 92.
 
@@ -856,7 +856,7 @@ VI. No se haya efectuado acto procesal alguno durante el término de ciento vein
 
 Procederá el sobreseimiento en el último caso, si la promoción no realizada es necesaria para la continuación del procedimiento.
 
-S e c c i ó n S é p t i m a D e l C i e r r e d e I n s t r u c c i ó n
+##### Sección Séptima · Del Cierre de Instrucción
 
 ###### Artículo 94.
 
@@ -864,7 +864,7 @@ El Magistrado Instructor, cinco días después de que haya concluido la sustanci
 
 Al vencer el plazo de cinco días a que se refiere el párrafo anterior, con alegatos o sin ellos, quedará cerrada la instrucción del juicio, sin necesidad de una declaratoria expresa, y a partir del día siguiente empezará a computarse el plazo previsto en el artículo 96 de esta Ley.
 
-S e c c i ó n O c t a v a D e l a E x c i t a t i v a d e J u s t i c i a
+##### Sección Octava · De la Excitativa de Justicia
 
 ###### Artículo 95.
 
@@ -876,7 +876,7 @@ Si con base en el informe presentado se encuentra infundada la excitativa, o que
 
 El Presidente dará cuenta a la Sala Superior y si encuentra fundada la excitativa, y otorgará un plazo que no excederá de diez días para que el Magistrado correspondiente formule el proyecto respectivo. Si el mismo no cumpliere con dicha obligación, se remitirá el asunto al Pleno General de la Sala Superior para que, si lo estima pertinente, resuelva sobre la sustitución del Magistrado Instructor por otro de la misma categoría, y se pronuncie sobre la responsabilidad del remiso.
 
-S e c c i ó n N o v e n a D e l a s S e n t e n c i a s
+##### Sección Novena · De las Sentencias
 
 ###### Artículo 96.
 
@@ -1010,7 +1010,7 @@ Cuando en primera instancia haya quedado firme una sentencia, el Secretario de A
 
 Las sentencias en segunda instancia en las que no se promueva recurso alguno, causan estado por ministerio de ley.
 
-S e c c i ó n D e c i m a D e l C u m p l i m i e n t o d e l a s S e n t e n c i a
+##### Sección Decima · Del Cumplimiento de las Sentencia
 
 ###### Artículo 106.
 
@@ -1070,9 +1070,9 @@ La parte que promueva el incidente deberá ofrecer sus pruebas en el escrito ini
 
 En el acuerdo inicial se ordenará dar vista a las partes por el plazo de diez días hábiles para que ofrezcan las pruebas que estimen pertinentes, y sólo en el caso que existan pruebas pericial o testimonial, se señalará fecha para la celebración de una audiencia en la que se recibirán y desahogarán las pruebas, se oirán los alegatos y se dictará la resolución correspondiente.
 
-C A P Í T U L O S E G U N D O D e l o s R e c u r s o s
+#### CAPÍTULO SEGUNDO · De los Recursos
 
-S e c c i ó n P r i m e r a D e l a R e c l a m a c i ó n
+##### Sección Primera · De la Reclamación
 
 ###### Artículo 113.
 
@@ -1090,7 +1090,7 @@ Transcurrido dicho término, la Sala resolverá lo conducente.
 
 Contra las resoluciones que dicten las Salas Ordinarias Jurisdiccionales en el recurso de reclamación, procederá el recurso de apelación ante el Pleno Jurisdiccional de la Sala Superior.
 
-S e c c i ó n S e g u n d a D e l a A p e l a c i ó n
+##### Sección Segunda · De la Apelación
 
 ###### Artículo 116.
 
@@ -1110,7 +1110,7 @@ El Presidente del Pleno Jurisdiccional de la Sala Superior, al admitir a trámit
 
 Vencido dicho término, el Magistrado Ponente formulará el proyecto y dará cuenta del mismo al Pleno Jurisdiccional de la Sala Superior en un plazo de treinta días.
 
-S e c c i ó n T e r c e r a D e l a R e v i s i ó n
+##### Sección Tercera · De la Revisión
 
 ###### Artículo 119.
 
@@ -1132,7 +1132,7 @@ VII. Cuando se trate de resoluciones en materia de responsabilidades administrat
 
 VIII. Cuando el valor del negocio exceda de 7,200 veces la Unidad de Medida y Actualización vigente, al momento de emitirse la resolución de que se trate.
 
-C A P Í T U L O T E R C E R O D e l S i s t e m a D i g i t a l d e J u i c i o s
+#### CAPÍTULO TERCERO · Del Sistema Digital de Juicios
 
 ###### Artículo 120.
 
@@ -1270,7 +1270,7 @@ El reporte que determine que existió interrupción en el Sistema deberá señal
 
 Los plazos se suspenderán, únicamente, el tiempo que dure la interrupción del Sistema. Para tal efecto, se hará constar esta situación mediante acuerdo en el Expediente Digital y, considerando el tiempo de la interrupción, se realizará el cómputo correspondiente, para determinar si hubo o no incumplimiento de los plazos legales.
 
-C A P Í T U L O C U A R T O D e l J u i c i o C o n t e n c i o s o A d m i n i s t r a t i v o e n l a V í a S u m a r i a
+#### CAPÍTULO CUARTO · Del Juicio Contencioso Administrativo en la Vía Sumaria
 
 ###### Artículo 141.
 
@@ -1346,7 +1346,7 @@ Si la sentencia ordena la reposición del procedimiento administrativo o realiza
 
 A falta de disposición expresa que establezca el plazo respectivo en la vía sumaria, se aplicará el de tres días.
 
-C A P Í T U L O Q U I N T O D e l a A c c i ó n P ú b l i c a
+#### CAPÍTULO QUINTO · De la Acción Pública
 
 ###### Artículo 154.
 
@@ -1448,7 +1448,7 @@ f) Sobreseer el juicio en los términos de Ley.
 
 En contra de las sentencias que se dicten con motivo de la acción pública prevista en este capítulo, procederá el recurso de apelación señalado en el artículo 116 de esta Ley.
 
-C A P Í T U L O S E X T O D e l a s C o n s i g n a c i o n e s
+#### CAPÍTULO SEXTO · De las Consignaciones
 
 ###### Artículo 162.
 
@@ -1458,9 +1458,7 @@ En el caso en que no se reúnan los requisitos señalados en el párrafo anterio
 
 Si la solicitud reúne los requisitos señalados y se atiende adecuadamente la prevención, el Presidente del Tribunal de Justicia Administrativa lo remitirá a la autoridad fiscal dentro del término de tres días hábiles.
 
-C A P Í T U L O S É P T I M O
-
-D e l o s P r o c e d i m i e n t o s d e R e s p o n s a b i l i d a d A d m i n i s t r a t i v a
+#### CAPÍTULO SÉPTIMO · De los Procedimientos de Responsabilidad Administrativa
 
 ###### Artículo 163.
 
@@ -1470,7 +1468,7 @@ Mediante acuerdo de la Junta, las Salas Especializadas en materia de Responsabil
 
 Para la sustanciación de los juicios que no sean materia de responsabilidades administrativas, se regirán por lo previsto en esta Ley.
 
-C A P Í T U L O O C T A V O D e l a j u r i s p r u d e n c i a
+#### CAPÍTULO OCTAVO · De la jurisprudencia
 
 ###### Artículo 164.
 
@@ -1548,7 +1546,7 @@ reformadas y derogadas diversas disposiciones de la Constitución Política de l
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO FISCAL, Y SE ADICIONA UN PÁRRAFO SEGUNDO AL ARTÍCULO 7º DE LA LEY DE JUSTICIA ADMINISTRATIVA, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 23 DE DICIEMBRE DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO FISCAL, Y SE ADICIONA UN PÁRRAFO SEGUNDO AL ARTÍCULO 7º DE LA LEY DE JUSTICIA ADMINISTRATIVA, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 23 DE DICIEMBRE DE 2019.**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor a partir del día 1º de enero del año 2020.
 

@@ -124,7 +124,7 @@ Los archivos con los trabajos que no obtengan el premio, no serán devueltos y s
 
 El “PREMIO CHIHUAHUA”, en sus respectivas áreas será entregado por el Gobernador del Estado durante los festejos conmemorativos de la Revolución Mexicana.
 
-ARTICULO TRANSITORIO
+## TRANSITORIOS
 
 ARTICULO UNICO. El presente Decreto entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
@@ -156,7 +156,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO SEXAGÉSIMO PRIMERO.- Se reforma el artículo 6 de la Ley que Crea el Premio Chihuahua.
 
-## TRANSITORIOS
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 

@@ -634,7 +634,7 @@ Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Franc
 
 C. Juan Carlos Damián Vera, Diputado Presidente.- C. Leticia del Rosario Enríquez Cachón, Diputada Secretaria.- C. Sandra Guadalupe Sánchez Diaz, Diputada Secretaria.- Rúbricas.- - - - - - - - - - - - - - - - -
 
-DECRETO 63, QUE REFORMÓ EL ARTÍCULO 4, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO NO. 1685 SEGUNDA SECCIÓN DE FECHA 23 DE MAYO DE
+DECRETO 63, QUE REFORMÓ EL ARTÍCULO 4, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO NO. 1685 SEGUNDA SECCIÓN DE FECHA 23 DE MAYO DE 2022.
 
 **TRANSITORIOS**
 
@@ -672,7 +672,7 @@ C. José Héctor Hernán Malavé Gamboa, Diputado Presidente.- C. Landy María V
 
 DECRETO 192, QUE REFORMÓ LAS FRACCIONES XII Y XIII DEL ARTÍCULO 15; LAS FRACCIONES II Y III DEL ARTÍCULO 29 Y, SE ADICIONA UNA FRACCIÓN XIV AL ARTÍCULO 15, DE LA LEY PARA LA IGUALDAD ENTRE MUJERES Y HOMBRES DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO NO. 1869 TERCERA SECCIÓN DE FECHA 15 DE FEBRERO DE 2023.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

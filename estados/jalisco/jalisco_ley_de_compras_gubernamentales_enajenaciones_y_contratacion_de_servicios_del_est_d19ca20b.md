@@ -2008,13 +2008,13 @@ ROBERTO LÓPEZ LARA
 
 (RÚBRICA)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 26951/LXI/18
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 26951/LXI/18**
 
 PRIMERO. El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
 SEGUNDO. El Ejecutivo del Estado contará con el término de noventa días naturales, contados a partir de la entrada en vigor del presente decreto, para reformar el reglamento de la presente ley.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28312/LXII/21
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28312/LXII/21**
 
 PRIMERO. El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
@@ -2026,7 +2026,7 @@ En el caso de los Ayuntamientos de los municipios cuya población sea menor a lo
 
 CUARTO. Una vez instalado el Comité Técnico y a partir de esa fecha, el Titular del mismo deberá de rendir un informe semestral ante este Comité Técnico para exponer avances y destino de los recursos.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28332/LXII/21
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28332/LXII/21**
 
 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
@@ -2034,15 +2034,15 @@ Segundo. El Ejecutivo del Estado de Jalisco, antes del 31 de diciembre de 2021, 
 
 Tercero. Los ayuntamientos del Estado de Jalisco, antes del 31 de Diciembre de 2021, deberán realizarlas (sic) adecuaciones reglamentarias, normativas y administrativas necesarias para la implementación del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28438/LXII/21
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28438/LXII/21**
 
-PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-SEGUNDO. Se otorga un plazo de 365 días hábiles al poder ejecutivo para que realice todas las adecuaciones y armonizaciones en sus normativas reglamentarias de cada una de las entidades que se regulan por las legislaciones reformadas en el presente.
+SEGUNDO. Se otorga un plazo de 365 días hábiles al poder ejecutivo para que realice todas las adecuaciones y armonizaciones en sus normativas reglamentarias de cada una de las entidades que se regulan por las legislaciones reformadas en el presente.
 
-TERCERO. Conforme a lo establecido en el artículo 3.° fracción VII de la Constitución Política de los Estados Unidos Mexicanos, así como, al artículo 2.° De la Ley General de Educación Superior y respetando la autonomía de la Universidad de Guadalajara, se solicita a la Presidencia de la Mesa Directiva para que se gire comunicación institucional con el Rector General de la Universidad de Guadalajara, en su carácter de Presidente del Consejo General, para que realice la consulta previa, libre e informada a su comunidad universitaria, a los órganos de gobierno competentes de la universidad o institución de educación superior y envíe la respuesta explícita de su máximo órgano de gobierno colegiado, a fin de poder anexar dicha respuesta al presente dictamen, el presente dictamen será votado en la sesión que sea agendado dentro de los plazos y términos que corresponden en su la Ley Orgánica del Poder Legislativo.
+TERCERO. Conforme a lo establecido en el artículo 3.° fracción VII de la Constitución Política de los Estados Unidos Mexicanos, así como, al artículo 2.° De la Ley General de Educación Superior y respetando la autonomía de la Universidad de Guadalajara, se solicita a la Presidencia de la Mesa Directiva para que se gire comunicación institucional con el Rector General de la Universidad de Guadalajara, en su carácter de Presidente del Consejo General, para que realice la consulta previa, libre e informada a su comunidad universitaria, a los órganos de gobierno competentes de la universidad o institución de educación superior y envíe la respuesta explícita de su máximo órgano de gobierno colegiado, a fin de poder anexar dicha respuesta al presente dictamen, el presente dictamen será votado en la sesión que sea agendado dentro de los plazos y términos que corresponden en su la Ley Orgánica del Poder Legislativo.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29250/LXIII/23
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29250/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -2050,7 +2050,7 @@ SEGUNDO. El Titular del Poder Ejecutivo deberá realizar las adecuaciones reglam
 
 TERCERO. El Titular del Poder Ejecutivo deberá prever las adecuaciones administrativas y presupuestales para dar cumplimiento a este decreto en el anteproyecto del Presupuesto de Egresos para el ejercicio fiscal 2024 del Estado de Jalisco.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 30172/LXIV/26
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 30172/LXIV/26**
 
 ÚNICO. El presente Decreto entrará en vigor de conformidad con la declaratoria de incorporación del Código Nacional de Procedimientos Civiles y Familiares al orden jurídico del Estado de Jalisco que al efecto emita el Congreso del Estado de Jalisco, previa su publicación en el Periódico Oficial "El Estado de Jalisco".
 

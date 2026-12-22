@@ -80,6 +80,8 @@ IX. Delito: Acto u omisión que sancionan las leyes penales;
 
 X. Fondo Estatal: Fondo de Ayuda, Asistencia y Reparación Integral a Víctimas en el Estado de Tabasco;
 
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
+
 XI. Hecho victimizante: Actos u omisiones que dañan, menoscaban o ponen en peligro los bienes jurídicos o derechos de una persona convirtiéndola en Víctima. Éstos pueden estar tipificados como delito o constituir una violación a los derechos humanos reconocidos por la Constitución y los Tratados Internacionales de los que México forme parte;
 
 *Reformado P.O. 8046 Spto. E 16-Oct-2019*
@@ -250,6 +252,8 @@ XXXII. A recibir la protección de su identidad, datos personales y confidencial
 
 XXXII Bis. La protección de las Víctimas del delito de secuestro, desaparición forzada de personas, otras formas de privación de la libertad contrarias a la Ley, tortura y otros tratos o penas crueles, inhumanos o degradantes, de los intervinientes o colaboradores en un procedimiento penal, así como de las personas o familiares cercanas a todos ellos, se otorgará además de lo dispuesto por esta Ley en términos de la legislación aplicable;
 
+*Adicionado P.O. 8046 Spto. E 16-Oct-2019*
+
 XXXII Ter. Tener acceso ágil, eficaz y transparente a los fondos de ayuda en términos de esta Ley; y
 
 *Reformado P.O. 8046 Spto. E 16-Oct-2019*
@@ -307,6 +311,8 @@ Las Víctimas tendrán derecho a la asistencia y a la atención, los cuales se g
 *Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 Se entiende por asistencia el conjunto integrado de mecanismos, procedimientos, programas, medidas y recursos de orden político, económico, social y cultural, entre otros, a cargo del Estado, orientados a restablecer la vigencia efectiva de los derechos de las Víctimas, brindarles condiciones para llevar una vida digna y garantizar su incorporación a la vida social, económica y política. Entre estas medidas, las Víctimas contarán con asistencia médica especializada incluyendo la psiquiátrica, psicológica, traumatológica y tanatológica, según corresponda.
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 Se entiende por atención, la acción de dar información, orientación y acompañamiento jurídico y psicosocial a las Víctimas, con el objeto de facilitar su acceso a los derechos a la verdad, a la justicia y a la reparación integral, cualificando el ejercicio de los mismos.
 
@@ -428,6 +434,8 @@ Las instituciones hospitalarias públicas del Gobierno del Estado y las de los m
 
 #### CAPÍTULO V · DEL DERECHO A LA VERDAD
 
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
+
 ###### Artículo 20.
 
 Las Víctimas y la sociedad en general tienen el derecho de conocer los hechos constitutivos de delito y de las violaciones a derechos humanos de que hayan sido objeto aquéllas, la identidad de los responsables y las circunstancias que hayan propiciado su comisión; así como al acceso a la justicia en condiciones de igualdad.
@@ -531,6 +539,8 @@ No se podrá denegar la consulta de los archivos por razones de seguridad nacion
 Toda persona tendrá derecho a saber si sus datos personales se encuentran en los archivos o registros estatales y, en ese caso, después de ejercer su derecho de consulta, a impugnar su ingreso o inscripción en los mismos, o bien la legitimidad de las informaciones y contenidos que le conciernan. La autoridad garantizará que el documento modificado después de la impugnación incluya una referencia clara a las informaciones y contenidos del documento cuya validez se impugna y ambos se entregarán juntos cuando se solicite el primero. Para casos de personas fallecidas, este derecho podrá ser ejercido por las Víctimas.
 
 #### CAPÍTULO VI · DEL DERECHO A LA REPARACIÓN INTEGRAL
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 ###### Artículo 28.
 
@@ -888,6 +898,8 @@ Los registros se realizarán en forma individual para cada Víctima. Cuando las 
 
 Las solicitudes de ingreso y demás trámites en el Registro Estatal serán gratuitos, no tendrán ningún costo ni causarán el pago de derechos. En ningún caso el servidor público responsable podrá negarse a recibir una solicitud de registro o de trámite.
 
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
+
 ###### Artículo 43.
 
 La información que acompaña la incorporación de datos al Registro Estatal se consignará en el formato único de declaración diseñado por la Comisión Ejecutiva Estatal y su utilización será obligatoria por parte de las autoridades responsables de garantizar el ingreso al mismo, de conformidad con lo dispuesto en la Ley General y esta Ley. El formato único de incorporación al registro deberá ser accesible a toda persona y de uso simplificado y buscará recoger la información necesaria para que la Víctima pueda acceder plenamente a todos sus derechos, incluidos los que se le reconocen en la presente Leyplenamente a todos sus derechos, incluidos los que se le reconocen en la presente Ley.
@@ -1144,6 +1156,8 @@ La Asesoría Jurídica se coordinará, en su caso, con las áreas o unidades de 
 
 El servicio de la Asesoría Jurídica será gratuito y se prestará en los términos que establece el artículo 168 de la Ley General.
 
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
+
 ###### Artículo 58.
 
 La Asesoría Jurídica estará integrada por asesores jurídicos de atención a Víctimas que se requieran para la defensa de los derechos de las mismas. Dichos asesores deberán cumplir los requisitos personales y tendrán las obligaciones y derechos que señalan la Ley General y el Código Nacional.
@@ -1219,6 +1233,8 @@ X. Tramitar y entregar copias de su expediente a la Víctima, en caso de que és
 *Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 XI. Informar y asesorar a la Víctima sobre los mecanismos alternativos de solución de controversias y velar por que las mismas se realicen en estricto respeto de los principios que sustentan la justicia restaurativa; en especial, la voluntariedad; y
+
+*Reformado P.O. 8046 Spto. E 16-Oct-2019*
 
 XII. Las demás que se requieran para la defensa integral de los derechos de las Víctimas.
 

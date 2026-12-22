@@ -1418,9 +1418,7 @@ El Secretario de Desarrollo Social y Humano
 
 C. Juan Ernesto Millán Pietsch
 
-\------------------------------------------------------------------
-
-ARTÍCULOS TRANSITORIOS DE LAS REFORMAS
+**ARTÍCULOS TRANSITORIOS DE LAS REFORMAS**
 
 (Decreto No. 449, publicado en el P.O. No. 065 del 25 de mayo de 2018).
 

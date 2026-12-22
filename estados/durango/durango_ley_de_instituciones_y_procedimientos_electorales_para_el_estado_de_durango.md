@@ -6149,8 +6149,6 @@ DIP. EUSEBIO CEPEDA SOLÍS, PRESIDENTE; DIP. ANAVEL FERNÁNDEZ MARTÍNEZ, SECRET
 
 DECRETO 178, LXVI LEGISLATURA, PERIODICO OFICIAL No. 53 BIS DE FECHA 3 DE JULIO DE 2014.
 
-\----------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 321, LXVI LEGISLATURA, PERIODICO OFICIAL 14 DE FECHA 15 DE FEBRERO DE 2015.
 
 ARTÍCULO ÚNICO. Se reforma la denominación del Capítulo IV, del Título Primero, del Libro Segundo; se adicionan los artículos 32 BIS, 32 TER y 32 QUÁTER; se derogan la fracción III del artículo 65, y la XIII del artículo 89, así como el párrafo quinto del artículo 191; se reforman los artículos 66, 171, 267, 280, 282, 283, 292 y 396, todos de la Ley de Instituciones y Procedimientos Electorales para el Estado de Durango, para quedar como sigue:
@@ -6167,11 +6165,7 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. JULIÁN SALVADOR REYES, PRESIDENTE; DIP. BEATRIZ BARRAGÁN GONZÁLEZ, SECRETARIA; DIP. FELIPE MERAZ SILVA, SECRETARIO.
 
-\---------------------------------------------------------------------------------------------------------------------------------------
-
 SE DECLARA LA INVALIDEZ DEL ARTICULO 266, NUMERAL 1, FRACCION V, POR SENTENCIA DE LA SCJN, PUBLICADA EN EL DIARIO OFICIAL DE LA FEDERACION DE FECHA VIERNES 11 DE SEPTIEMBRE DE 2015.
-
-\----------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 113, LXVII LEGISLATURA, PERIODICO OFICIAL No. 23 DE FECHA 19 DE MARZO DE 2017.
 
@@ -6193,8 +6187,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. MAR GRECIA OLIVA GUERRERO, SECRETARIA. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 186, LXVII LEGISLATURA, PERIODICO OFICIAL No. 52 DE FECHA 29 DE JUNIO DE 2017.
 
 ARTÍCULO ÚNICO.- Se adiciona un numeral al artículo 10 recorriéndose en su orden los siguientes, se reforman los artículos 87, 164 y 301 todos de la Ley de Instituciones y Procedimientos Electorales para el Estado de Durango, para quedar como sigue:
@@ -6211,13 +6203,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. LUIS ENRÍQUE BENITEZ OJEDA, SECRETARIO; DIP. RODOLFO DORADOR PÉREZ GAVILÁN, SECRETARIO. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 188, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 92 BIS DE FECHA 17 DE NOVIEMBRE DE 2019.
 
 ARTÍCULO ÚNICO. Se adiciona un artículo 101 BIS a la Ley de Instituciones y Procedimientos Electorales para el Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente decreto entrará en vigor a partir del 1 de enero del año 2020.
 
@@ -6233,13 +6223,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GABRIELA HERNÁNDEZ LÓPEZ, PRESIDENTA; DIP. ELIA DEL CARMEN TOVAR VALERO, SECRETARIA; DIP. MARIA ELENA GONZALEZ RIVERA, SECRETARIA. RÚBRICAS.
 
-\--------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 600, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 66 BIS DE FECHA 19 DE AGOSTO DE 2021.
 
 ARTÍCULO ÚNICO. – Se adiciona una fracción XIV pasando la actual a ser XV al apartado B del artículo 132 y se adiciona un capítulo X al Título Segundo del Libro Tercero de la Ley de Instituciones y Procedimientos Electorales del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -6254,8 +6242,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (08) ocho días del mes de julio del año (2021) dos mil veintiuno.
 
 DIP. PABLO CESAR AGUILAR PALACIO, PRESIDENTE; DIP. MARÍA ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. Cinthya leticia Martell nevárez, SECRETARIA. RÚBRICAS.
-
-\--------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 601, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 66 BIS DE FECHA 19 DE AGOSTO DE 2021.
 
@@ -6273,8 +6259,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. PABLO CESAR AGUILAR PALACIO, PRESIDENTE; DIP. MARÍA ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. Cinthya leticia Martell nevárez, SECRETARIA. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 71, LXIX LEGISLATURA, PERIODICO OFICIAL No. 103 BIS DE FECHA 26 DE DICIEMBRE DE 2021.
 
 ARTÍCULO ÚNICO: Se adiciona una fracción X al artículo 101, recorriendo la subsecuente, de la Ley de Instituciones y Procedimientos Electorales para el Estado de Durango.
@@ -6290,8 +6274,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Congreso del Estado, en Victoria de Durango, Dgo., a los (14) catorce días del mes de diciembre del año de (2021) dos mil veintiuno.
 
 DIP. GERARDO GALAVIZ MARTÍNEZ, PRESIDENTE; DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ, SECRETARIA; DIP. ALEJANDRA DEL VALLE RAMÍREZ, SECRETARIA. RÚBRICAS.
-
-\------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 107, LXIX LEGISLATURA, PERIODICO OFICIAL No. 26 BIS DE FECHA 31 DE MARZO DE 2022.
 
@@ -6309,8 +6291,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. ALEJANDRO MOJICA NARVAEZ PRESIDENTE. DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ SECRETARIA. DIP. ALEJANDRA DEL VALLE RAMÍREZ SECRETARIA.
 
-\--------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 109, LXIX LEGISLATURA, PERIODICO OFICIAL No. 26 BIS DE FECHA 31 DE MARZO DE 2022.
 
 ARTÍCULO ÚNICO: Se adiciona una fracción III, al numeral 1 del artículo 64, de la Ley de Instituciones y Procedimientos Electorales para el Estado de Durango.
@@ -6324,8 +6304,6 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto. 
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (03) tres días del mes de marzo del año (2022) dos mil veintidós.
 
 DIP. ALEJANDRO MOJICA NARVAEZ PRESIDENTE. DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ SECRETARIA. DIP. ALEJANDRA DEL VALLE RAMÍREZ SECRETARIA.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 407, LXIX LEGISLATURA, PERIODICO OFICIAL No. 15 EXT. DE FECHA 31 DE JULIO DE 2023.
 
@@ -6351,17 +6329,13 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MARISOL CARRILLO QUIROGA VICEPRESIDENTA. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 *FE DE ERRATAS AL CONTENIDO DEL ARTÍCULO 282 CORRESPONDIENTE AL DECRETO 407, LXIX LEGISLATURA, PERIODICO OFICIAL No. 63 DE FECHA 06 DE AGOSTO DE 2023.*
-
-\---------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 130, LXX LEGISLATURA, PERIODICO OFICIAL No. 103 BIS DE FECHA 26 DE DICIEMBRE DE 2024.
 
 ARTÍCULO ÚNICO. Se adicionan: Al numeral 2, la fracción IV y se recorre la anterior de manera subsecuente para pasar a ser fracción V del artículo 1; las fracciones XVII y XVIII artículo 3, recorriéndose de forma subsecuentes las actuales XVII y XVIII para pasar a ser XIX y XX; el Capítulo II BIS denominado “DE LA ELECCIÓN DE LAS PERSONAS JUZGADORAS”; los artículos 18 BIS, 18 TER; al numeral 1, las fracciones XXII y XXIII del artículo 75; el numeral 4 al artículo 104; el numeral 4 al artículo 112; la fracción III BIS, del Apartado B, del numeral 1 del artículo 132; el numeral 2 del artículo 163; los numerales 2 BIS y 3 BIS al artículo 164; los artículos 165 BIS, 165 TER, 165 QUATER y 165 QUINQUIES; tres párrafos al numeral 1 y un segundo párrafo al numeral 4 del artículo 166; el numeral 5 al artículo 169; el numeral 5 al artículo 173; un segundo párrafo a los numerales 1, 2, 3 y 4 del artículo 191; el numeral 2 BIS al artículo 200; 203 BIS, 218 BIS; el numeral 2 al artículo 219; el artículo 244 BIS; el numeral 2 al artículo 246; el Capítulo V BIS del Título Cuarto denominado “DE LOS CÓMPUTOS DE ELECCIÓN DE PERSONAS JUZGADORAS Y ASIGNACIONES DE CARGOS”; los artículos 275 BIS, 275 TER, 275 QUATER; la fracción VIII del numeral 1 al artículo 360 recorriéndose la actual VIII para pasar a ser IX; las fracciones VI y VII del artículo 365 recorriéndose la actual VI para pasar a ser VIII; Se Reforman: El numeral 3 del artículo 5; el numeral 1 del artículo 10; el Título Tercero denominado “DE LA ELECCIÓN DE LOS PODERES LEGISLATIVO, JUDICIAL Y DE INTEGRANTES DE LOS AYUNTAMIENTOS”; el numeral 1 del artículo 32 BIS; numeral 1 del artículo 32 QUÁTER; el numeral 2 del artículo 88; el numeral 5 del artículo 166; los numerales 1, 2 y 4 del artículo 169; la fracción II y sus incisos a) y b) del numeral 1 del artículo 186; la fracción VII del numeral 1 del artículo 360 y la fracción V del numeral 1 del artículo 365, todos de la Ley de Instituciones y Procedimientos Electorales para el Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -6385,8 +6359,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MARÍA DEL ROCÍO REBOLLO MENDOZA PRESIDENTA. DIP. DELIA LETICIA ENRÍQUEZ ARRIAGA SECRETARIA. DIP. GABRIELA VÁZQUEZ CHACÓN SECRETARÍA.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 281, LXX LEGISLATURA, PERIODICO OFICIAL No. 97 DE FECHA 04 DE DICIEMBRE DE 2025.
 
 ARTÍCULO ÚNICO: Se reforma el artículo 142, de la Ley de Instituciones y Procedimientos Electorales para el Estado de Durango.
@@ -6402,8 +6374,6 @@ El ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (19) diecinueve días del mes de noviembre del año (2025) dos mil veinticinco.
 
 DIP. FERNANDO ROCHA AMARO PRESIDENTE. DIP. ANA MARÍA DURÓN PÉREZ SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO SECRETARIO.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 382, LXX LEGISLATURA, PERIODICO OFICIAL No. 34 DE FECHA 26 DE ABRIL DE 2026.
 
@@ -6421,13 +6391,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GABRIELA VÁZQUEZ CHACÓN, PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO SECRETARIO.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 427, LXX LEGISLATURA, PERIODICO OFICIAL No. 4 EXT. DE FECHA 02 DE JUNIO DE 2026.
 
 ARTÍCULO SEGUNDO. Se reforma el numeral 3 y 4 del artículo 10, el numeral 1 del artículo 18, los numerales 1, 2 y 3 del artículo 19, las fracciones II y III del numeral 3 del artículo 32 BIS, el numeral 4 del artículo 32 QUATER, el numeral 4 del artículo 76, el segundo párrafo del numeral 1 del artículo 131, numeral 1 y 2 del artículo 200, el primer párrafo de la fracción III del numeral 2 del artículo 267; se adiciona el numeral 2 al artículo 18, un segundo párrafo al numeral 4 del artículo 32 QUATER, el numeral 5 al artículo 76, un tercer y cuarto párrafo al numeral 1 del artículo 131, un segundo párrafo a la fracción V del numeral 1 del artículo 266, un segundo párrafo a la fracción III del numeral 2 del artículo 267; y se derogan la fracción IV del artículo 184, la fracción VIII del numeral 1 del artículo 187 todos de la Ley de Instituciones y Procedimientos Electorales para el Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente del inicio de la vigencia de la reforma a la Constitución Política del Estado Libre y Soberano de Durango en materia electoral, publicada en el Periódico Oficial del Gobierno del Estado.
 

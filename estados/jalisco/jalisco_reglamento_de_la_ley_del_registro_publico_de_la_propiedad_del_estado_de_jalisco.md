@@ -848,7 +848,7 @@ El C. Secretario General de Gobierno
 
 Héctor Pérez Plazola
 
-ARTÍCULOS TRANSITORIOS DEL ACUERDO DIGELAG/ACU 057/2009
+**ARTÍCULOS TRANSITORIOS DEL ACUERDO DIGELAG/ACU 057/2009**
 
 PRIMERO. El presente acuerdo entrará en vigor el día de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -856,7 +856,7 @@ SEGUNDO. Se derogan todas las disposiciones reglamentarias que se opongan al pre
 
 TERCERO. La implementación de la Base de Datos y del Sistema de Información, así como los servicios prestados a través de éste, será gradual en las oficinas registrales del Registro Público de la Propiedad, dependiendo de las condiciones de personal, presupuestarias y técnicas que en cado caso se presenten, por lo que hasta en tanto no se lleve a cabo su consolidación, los servicios se prestarán sin la aplicación de dichas tecnologías.
 
-ARTÍCULOS TRANSITORIOS DEL ACUERDO S/N DE FECHA 17/01/2023
+**ARTÍCULOS TRANSITORIOS DEL ACUERDO S/N DE FECHA 17/01/2023**
 
 Primero. El presente Acuerdo entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”
 

@@ -164,7 +164,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO SEXAGÉSIMO SEGUNDO.- Se reforman los artículos 6; 7; 10 y 12, segundo párrafo de la Ley que Crea el Reconocimiento Denominado Medalla Chihuahua al Mérito Educativo.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 

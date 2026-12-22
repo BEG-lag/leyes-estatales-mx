@@ -314,7 +314,7 @@ El Secretario General de Gobierno
 
 Lic. Fernando Antonio Guzmán Pérez Peláez
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 24004/LIX/12
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24004/LIX/12**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 

@@ -630,7 +630,7 @@ Refrendo anual de la licencia de funcionamiento a que se refiere el artículo
 
 sub-inciso (o), de la Ley de 2023.
 
-Hacienda del Estado de Tabasco, para el ejercicio
+Hacienda del Estado de Tabasco, para el ejercicio 2023.
 
 A partir del 1 de febrero de 2023, a los licenciatarios que no efectúen el pago del refrendo antes señalado, se les aplicará lo establecido en la Ley que Regula la Venta, Distribución y Consumo de Bebidas Alcohólicas en el Estado de Tabasco y su Reglamento, sin perjuicio de los recargos, actualizaciones, gastos de ejecución y honorarios que en su caso se generen, de conformidad con el Código Fiscal del Estado de Tabasco.
 

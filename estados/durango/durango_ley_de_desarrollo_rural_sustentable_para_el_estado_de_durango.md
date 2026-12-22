@@ -2164,8 +2164,6 @@ DIP. RAÚL ANTONIO MERAZ RAMÍREZ, PRESIDENTE; DIP. ROSA MARÍA GALVÁN RODRÍGU
 
 DECRETO 521, LXV LEGISLATURA, PERIODICO OFICIAL No. 68 DE FECHA 25 DE AGOSTO DE 2013.
 
-\--------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 490, DE LA LXVI LEGISLATURA, PERIODICO OFICIAL No. 102 BIS, DE FECHA 20 DE DICIEMBRE DE 2015.
 
 ARTÍCULO ÚNICO. Se reforman los artículos: 1 y 7; de la Ley de Desarrollo Rural del Estado de Durango, para quedar como siguen:
@@ -2181,8 +2179,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (02) dos días del mes de diciembre del año (2015) dos mil quince.
 
 DIP. RAÚL VARGAS MARTÍNEZ, PRESIDENTE; DIP. FELIPE FRANCISCO AGUILAR OVIEDO, SECRETARIO; DIP. AGUSTÍN BERNARDO BONILLA SAUCEDO, SECRETARIO.
-
-\--------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 411, LXVII LEGISLATURA, PERIODICO OFICIAL No. 51 DE FECHA 28 DE JUNIO DE 2018.
 
@@ -2200,8 +2196,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. JESÚS EVER MEJORADO REYES, PRESIDENTE; DIP. OMAR MATA VALADEZ, SECRETARIO; DIP. marisol peña rodríguez, SECRETARIA. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 05, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 92 DE FECHA 18 DE NOVIEMBRE DE 2018.
 
 ARTÍCULO ÚNICO. Se reforman las fracciones XX y XXII, pasando a ser ésta última XXI, y se adiciona una fracción quedando con el numeral XXII, del artículo 88 de la Ley de Desarrollo Rural Sustentable para el Estado de Durango.
@@ -2217,8 +2211,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (23) veintitrés días del mes de octubre del año (2018) dos mil dieciocho.
 
 DIP. JOSÉ ANTONIO OCHOA RODRÍGUEZ, PRESIDENTE; DIP. GABRIELA HERNÁNDEZ LÓPEZ, SECRETARIA; DIP. ELIA DEL CARMEN TOVAR VALERO, SECRETARIA. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 83, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 35 DE FECHA 2 DE MAYO DE 2019.
 
@@ -2236,8 +2228,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. LUIS IVÁN GURROLA VEGA, PRESIDENTE; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. FRANCISCO JAVIER IBARRA JAQUEZ, SECRETARIO. RÚBRICAS.
 
-\--------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 549, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 48 BIS DE FECHA 17 DE JUNIO DE 2021.
 
 ARTÍCULO ÚNICO. - Se reforman las fracciones XXIV y XL del artículo 6, las fracciones II, IV y XI del artículo 9, 12, 31, LA fracción IV del artículo 35, 39, 46 y 47, la fracción VII del artículo 48 y los artículos 50, 149 y 153; se reforma el Capítulo I del Título Quinto y se adicionan un párrafo segundo al artículo 12 y un párrafo segundo al artículo 46, todos de la Ley de Desarrollo Rural Sustentable para el Estado de Durango.
@@ -2253,8 +2243,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (12) doce días del mes de mayo del año (2021) dos mil veintiuno.
 
 DIP. MARÍA ELENA GONZÁLEZ RIVERA, PRESIDENTE; DIP. NANCI CAROLINA VÁZQUEZ LUNA, SECRETARIA; DIP. RAMÓN ROMÁN VÁZQUEZ, SECRETARIO. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 550, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 48 BIS DE FECHA 17 DE JUNIO DE 2021.
 
@@ -2272,8 +2260,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MARIA ELENA GONZÁLEZ RIVERA, PRESIDENTE; DIP. NANCI CAROLINA VÁSQUEZ LUNA, SECRETARIA; DIP. RAMÓN ROMÁN VÁZQUEZ, SECRETARIO. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 247, LXix LEGISLATURA, PERIODICO OFICIAL No. 93 DE FECHA 20 de noviembre de 2022.
 
 ARTÍCULO ÚNICO. se reforman las fracciones I, V, VIII y IX, y se adicionan las fracciones X, XI y XII del artículo 2; se reforma el artículo 3; se adiciona una fracción para tomar el número XXXII y se recorren las subsecuentes del artículo 6; se reforma el artículo 7; se reforma las fracciones V y VI y se adicionan las fracciones VII y VIII del artículo 79, se reforma el artículo 82, todos de la ley de desarrollo rural sustentable para el estado de durango.
@@ -2287,8 +2273,6 @@ SEGUNDO. - se derogan todas las disposiciones que se opongan al presente decreto
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., el día (1ro.) primero del mes de noviembre del año (2022) dos mil veintidós.
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
-
-\--------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 247, LXix LEGISLATURA, PERIODICO OFICIAL No. 93 DE FECHA 20 de noviembre de 2022.
 
@@ -2306,8 +2290,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 364, LXix LEGISLATURA, PERIODICO OFICIAL No. 39 DE FECHA 14 de MAYO de 2023.
 
 ARTÍCULO ÚNICO: Se reforma el artículo 200 de la Ley de Desarrollo Rural Sustentable para el Estado de Durango.
@@ -2323,8 +2305,6 @@ El ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (26.) veintiséis días del mes de abril del año (2023) dos mil veintitrés.
 
 DIP. MARISOL CARRILLO QUIROGA VIEPRESIDENTA. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 365, LXix LEGISLATURA, PERIODICO OFICIAL No. 39 DE FECHA 14 de MAYO de 2023.
 
@@ -2342,8 +2322,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABÉ AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 275, LXx LEGISLATURA, PERIODICO OFICIAL No. 94 DE FECHA 23 de noviembre de 2025.
 
 ARTÍCULO ÚNICO: Se reforman las fracciones XI y XII y se adicionan las fracciones XIII, XIV y XV, al artículo 2 de la Ley de Desarrollo Rural Sustentable para el Estado de Durango.
@@ -2359,8 +2337,6 @@ El Ciudadano Gobernador del Estado sancionará, promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (06) seis días del mes de noviembre del año (2025) dos mil veinticinco
 
 DIP. GABRIELA VÁZQUEZ CHACÓN PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO SECRETARIO.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 512, LXx LEGISLATURA, PERIODICO OFICIAL No. 92 DE FECHA 15 de noviembre de 2026.
 
@@ -2378,8 +2354,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. OTNIEL GARCÍA NAVARRO, PRESIDENTE. DIP. JULIÁN CÉSAR RIVAS B. NEVÁREZ, SECRETARIO. DIP. IVÁN SOTO MENDÍA, SECRETARIO.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 513, LXx LEGISLATURA, PERIODICO OFICIAL No. 92 DE FECHA 15 de noviembre de 2026.
 
 ARTÍCULO ÚNICO: Se reforma el segundo párrafo del artículo 63 de la Ley de Desarrollo Rural Sustentable del Estado de Durango.
@@ -2395,8 +2369,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (28) veintiocho días del mes de octubre del año (2026) dos mil veintiséis.
 
 DIP. OTNIEL GARCÍA NAVARRO, PRESIDENTE. DIP. JULIÁN CÉSAR RIVAS B. NEVÁREZ, SECRETARIO. DIP. IVÁN SOTO MENDÍA, SECRETARIO.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 514, LXx LEGISLATURA, PERIODICO OFICIAL No. 92 DE FECHA 15 de noviembre de 2026.
 

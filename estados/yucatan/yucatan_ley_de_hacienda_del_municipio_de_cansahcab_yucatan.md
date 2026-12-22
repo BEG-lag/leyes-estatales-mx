@@ -2233,7 +2233,7 @@ Abrogación
 
 Artículo Segundo. - Se abroga la Ley de Hacienda del Municipio de Cansahcab, Yucatán, publicada en el Diario Oficial del Gobierno del Estado de Yucatán, el 29 de diciembre de 2008, mediante Decreto número 155.
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 

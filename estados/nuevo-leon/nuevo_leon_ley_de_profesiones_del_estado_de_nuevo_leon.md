@@ -4,7 +4,7 @@ slug: nuevo_leon_ley_de_profesiones_del_estado_de_nuevo_leon
 kind: ley
 jurisdiction: Nuevo León
 last_reform: '2024-12-02'
-articles: 65
+articles: 66
 source: https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY%20DE%20PROFESIONES%20DEL%20ESTADO%20DE%20NUEVO%20LEON.doc
 publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
@@ -441,13 +441,15 @@ Las instituciones educativas promoverán los mecanismos necesarios con los secto
 
 *ADICIONADO, P.O. 22 DE FEBRERO DE 2012*
 
-###### ARTÍCULO 40 Bis.
+###### ARTÍCULO 40 Bis II.
 
-II.- Las empresas o instituciones del sector público o privado que participen en la formación de aptitudes, capacidades y experiencia de calidad de estudiantes o egresados a través de las prácticas profesionales a que se refiere el Artículo 40 Bis de esta Ley, deberán extender al concluir el período de práctica una constancia de terminación, y que además describa las habilidades y capacidades adquiridas por el practicante durante dicho período.
+Las empresas o instituciones del sector público o privado que participen en la formación de aptitudes, capacidades y experiencia de calidad de estudiantes o egresados a través de las prácticas profesionales a que se refiere el Artículo 40 Bis de esta Ley, deberán extender al concluir el período de práctica una constancia de terminación, y que además describa las habilidades y capacidades adquiridas por el practicante durante dicho período.
 
 *ADICIONADO, P.O. 02 DE DICIEMBRE DE 2024*
 
-ARTÍCULO 40 Bis III.- En caso de una contingencia sanitaria, la prestación del Servicio Social y de las Prácticas Profesionales se podrá ejercer de acuerdo a los protocolos dictados por la Secretaría de Salud del Estado.
+###### ARTÍCULO 40 Bis III.
+
+En caso de una contingencia sanitaria, la prestación del Servicio Social y de las Prácticas Profesionales se podrá ejercer de acuerdo a los protocolos dictados por la Secretaría de Salud del Estado.
 
 #### CAPITULO IX · DE LOS COLEGIOS PROFESIONALES
 

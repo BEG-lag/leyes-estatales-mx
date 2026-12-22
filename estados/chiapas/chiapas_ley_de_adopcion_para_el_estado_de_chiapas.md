@@ -440,9 +440,9 @@ Artículo Quinto.- Se derogan todas las disposiciones que se opongan al presente
 
 El Ejecutivo del Estado dispondrá que se publique, circule y se dé el debido cumplimiento al presente Decreto.
 
-Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas, a los 08 días del mes de abril del año dos mil veinte. - D. P. C. ROSA ELIZABETH BONILLA HIDALGO. - D. S. C. SILVIA TORREBLANCA ALFARO. – Rúbricas.
+Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas, a los 08 días del mes de abril del año dos mil veinte. - D. P. C. ROSA ELIZABETH BONILLA HIDALGO. - D. S. C. SILVIA TORREBLANCA ALFARO. – Rúbricas.
 
-De conformidad con la fracción I del artículo 59 de la Constitución Política Local y para su observancia, promulgo el presente Decreto en la Residencia del Poder Ejecutivo del Estado, en la Ciudad de Tuxtla Gutiérrez, Chiapas; a los 15 días del mes de Abril del año dos mil veinte. - Rutilio Escandón Cadenas, Gobernador del Estado de Chiapas. - Ismael Brito Mazariegos, Secretario General de Gobierno. - Rúbricas.
+De conformidad con la fracción I del artículo 59 de la Constitución Política Local y para su observancia, promulgo el presente Decreto en la Residencia del Poder Ejecutivo del Estado, en la Ciudad de Tuxtla Gutiérrez, Chiapas; a los 15 días del mes de Abril del año dos mil veinte. - Rutilio Escandón Cadenas, Gobernador del Estado de Chiapas. - Ismael Brito Mazariegos, Secretario General de Gobierno. - Rúbricas.
 
 (SE REFORMA MEDIANTE P. O. NÚM 073 DE FECHA 26 DE NOVIEMBRE DEL 2025.)
 

@@ -4,7 +4,7 @@ slug: tamaulipas_codigo_de_procedimientos_penales_para_el_estado_de_tamaulipas
 kind: codigo
 jurisdiction: Tamaulipas
 last_reform: '2016-06-17'
-articles: 606
+articles: 607
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Codigos/Codigo%20de%20Procedimientos%20Penales%20FF.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
@@ -344,7 +344,9 @@ Contra cualquiera providencia, en que se imponga alguna corrección disciplinari
 
 En vista de lo que manifieste el interesado, el que la hubiere impuesto resolverá lo que estime procedente.
 
-ARTÍULO 35.- Por ningún acto judicial se pagarán costas. El funcionario o empleado que las cobre o que reciba alguna cantidad, aunque sea a título de gratificación, será de plano destituido de su cargo, sin perjuicio de las demás sanciones que prevé el Código Penal.
+###### ARTÍCULO 35.
+
+Por ningún acto judicial se pagarán costas. El funcionario o empleado que las cobre o que reciba alguna cantidad, aunque sea a título de gratificación, será de plano destituido de su cargo, sin perjuicio de las demás sanciones que prevé el Código Penal.
 
 ###### ARTÍCULO 36.
 

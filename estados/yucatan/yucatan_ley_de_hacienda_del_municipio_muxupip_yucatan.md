@@ -1846,7 +1846,7 @@ Artículo primero. Se abroga la Ley de Hacienda del Municipio de Muxupip, Yucat�
 
 Artículo segundo. En lo no previsto por esta Ley, se aplicará supletoriamente lo establecido por el Código Fiscal y la Ley de Hacienda Municipal, ambas del Estado de Yucatán.
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 

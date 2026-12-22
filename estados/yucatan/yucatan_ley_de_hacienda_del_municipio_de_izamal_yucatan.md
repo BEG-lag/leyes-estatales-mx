@@ -4,7 +4,7 @@ slug: yucatan_ley_de_hacienda_del_municipio_de_izamal_yucatan
 kind: ley
 jurisdiction: Yucatán
 last_reform: '2025-12-31'
-articles: 196
+articles: 200
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/063b62_LEY%20DE%20HACIENDA%20IZAMAL%20(%C3%9Altima%20Ref-%2031-Dic-25).doc
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
@@ -1282,19 +1282,27 @@ Son objeto de este derecho los ejemplares y publicaciones en la gaceta municipal
 
 *Artículo adicionado DO 31-12-2021*
 
-Artículo 128 Sexdecies.- Son sujetos de los derechos a que se refiere esta sección, las personas físicas o morales que soliciten la emisión de ejemplares de la Gaceta Municipal del Ayuntamiento o publicaciones en aquella.
+###### Artículo 128 Sexdecies.
+
+Son sujetos de los derechos a que se refiere esta sección, las personas físicas o morales que soliciten la emisión de ejemplares de la Gaceta Municipal del Ayuntamiento o publicaciones en aquella.
 
 *Artículo adicionado DO 31-12-2021*
 
-Artículo 128 Septendecies.- El pago de los derechos a que se refiere esta sección, se calculará y efectuará conforme a las tarifas establecidas en la Ley de Ingresos del Municipio de Izamal.
+###### Artículo 128 Septendecies.
+
+El pago de los derechos a que se refiere esta sección, se calculará y efectuará conforme a las tarifas establecidas en la Ley de Ingresos del Municipio de Izamal.
 
 *Artículo adicionado DO 31-12-2021*
 
-Artículo 128 Octodecies.- El pago de los derechos causados por los servicios relacionados con la emisión de los ejemplares y publicaciones de la Gaceta Municipal del Ayuntamiento, se realizará al momento de solicitar el servicio en las oficinas de la Tesorería municipal o donde se designe.
+###### Artículo 128 Octodecies.
+
+El pago de los derechos causados por los servicios relacionados con la emisión de los ejemplares y publicaciones de la Gaceta Municipal del Ayuntamiento, se realizará al momento de solicitar el servicio en las oficinas de la Tesorería municipal o donde se designe.
 
 *Artículo adicionado DO 31-12-2021*
 
-Artículo 128 Novodecies.- Las contribuciones de mejoras son las contribuciones que se establecen a cargo de quienes se beneficien específicamente con alguna obra o servicio público efectuado por el ayuntamiento, emprendidas para el beneficio común.
+###### Artículo 128 Novodecies.
+
+Las contribuciones de mejoras son las contribuciones que se establecen a cargo de quienes se beneficien específicamente con alguna obra o servicio público efectuado por el ayuntamiento, emprendidas para el beneficio común.
 
 *Artículo adicionado DO 31-12-2021*
 
@@ -1892,7 +1900,7 @@ Artículo décimo segundo.- Se reforman los artículos 31, 32, 41, 67; se adicio
 
 Artículo décimo tercero. Se reforma la fracción V y se adicionan las fracciones VII y VIII al artículo 27; se reforma el cuarto párrafo del artículo 37; se adiciona el artículo 118 bis; se reforma el artículo 119, se adicionan los artículos 124-I, 124-J y 124-K, todos de la Ley de Hacienda del municipio de Ticul, Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero.- Este decreto entrará en vigor el día primero de enero del año dos mil veintiséis, previa publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 

@@ -14,9 +14,9 @@ audit_date: '2026-12-19'
 
 # Ley para la Atención, Visibilización e Inclusión Social de las Personas con la Condición del Espectro Autista de la Ciudad de México
 
-###### Artículo 1.
+#### CAPÍTULO PRIMERO · Disposiciones Generales
 
-C A P Í T U L O P R I M E R O D i s p o s i c i o n e s G e n e r a l e s
+###### Artículo 1.
 
 La presente Ley es de orden público, interés social y observancia general en la Ciudad de México.
 
@@ -146,11 +146,11 @@ IX. Ley para la Integración al Desarrollo de las Personas con Discapacidad de l
 
 X. Demás Leyes aplicables.
 
-C A P Í T U L O I I D e l o s D e r e c h o s y d e l a s O b l i g a c i o n e s
+#### CAPÍTULO II · De los Derechos y de las Obligaciones
+
+##### Sección Primera · De los Derechos
 
 ###### Artículo 10.
-
-S e c c i ó n P r i m e r a D e l o s D e r e c h o s
 
 Son derechos de las personas con la Condición del Espectro Autista, en los términos de las disposiciones aplicables, los siguientes:
 
@@ -200,9 +200,9 @@ XXII. Derecho de la persona a la auto adscripción como Persona con Discapacidad
 
 XXIII. Los demás que garanticen su integridad, su dignidad, su bienestar, y su integración plena a la sociedad con base en las Leyes aplicables.
 
-###### Artículo 11.
+##### Sección Segunda · De las Obligaciones
 
-S e c c i ó n S e g u n d a D e l a s O b l i g a c i o n e s
+###### Artículo 11.
 
 Son sujetos obligados a garantizar el ejercicio de los derechos señalados en el artículo anterior, los siguientes:
 
@@ -214,9 +214,9 @@ III. Las personas profesionales de la medicina, educación, y demás oficios y p
 
 IV. Todas aquéllas que determine la presente Ley o cualquier otro ordenamiento jurídico aplicable.
 
-###### Artículo 12.
+#### CAPÍTULO III · De la Comisión Interinstitucional
 
-C A P Í T U L O I I I D e l a C o m i s i ó n I n t e r i n s t i t u c i o n a l
+###### Artículo 12.
 
 La Comisión Interinstitucional se constituye como una instancia de carácter permanente del Gobierno de la Ciudad de México, a través de la Secretaría de Salud. Tendrá por objeto proponer acciones de políticas públicas y programas en materia de atención a las personas con la Condición del Espectro Autista, las cuales deberán llevarse a cabo de manera eficaz y adecuada.
 
@@ -296,11 +296,11 @@ IX. Las demás que se establezcan en otros ordenamientos aplicables.
 
 La Comisión Interinstitucional, en coordinación con el Instituto de las Personas con Discapacidad, realizará los procedimientos necesarios para el cumplimiento de los derechos a la consulta y participación de las personas con la Condición del Espectro Autista en lo relativo al diseño, implementación y evaluación de la política pública en la materia.
 
-C A P Í T U L O I V D e l a s P r o h i b i c i o n e s y S a n c i o n e s
+#### CAPÍTULO IV · De las Prohibiciones y Sanciones
+
+##### Sección Primera · De las Prohibiciones
 
 ###### Artículo 16.
-
-S e c c i ó n P r i m e r a D e l a s P r o h i b i c i o n e s
 
 A fin de garantizar el goce efectivo de los derechos de las personas con la Condición del Espectro Autista, queda prohibido:
 
@@ -328,9 +328,9 @@ XI. Negar o impedir el acceso a las personas cuidadoras en caso de ser necesario
 
 XII. Todas aquellas acciones que atenten o pretendan desvirtuar lo dispuesto en la presente Ley y los demás ordenamientos aplicables.
 
-###### Artículo 17.
+##### Sección Segunda · De las Sanciones
 
-S e c c i ó n S e g u n d a D e l a s S a n c i o n e s
+###### Artículo 17.
 
 Las responsabilidades y faltas administrativas, que eventualmente se cometan por la indebida observancia a la presente Ley, se sancionarán en los términos de las leyes administrativas y penales aplicables.
 

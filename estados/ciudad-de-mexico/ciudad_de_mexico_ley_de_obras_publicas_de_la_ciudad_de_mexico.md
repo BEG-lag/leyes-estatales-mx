@@ -14,11 +14,15 @@ audit_date: '2026-12-19'
 
 # Ley de Obras Públicas de la Ciudad de México
 
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO ÚNICO
+
 ###### Artículo 1°.
 
 La presente Ley es de orden público e interés general, y tiene por objeto normar las acciones referentes a la planeación, programación, presupuestación, gasto, ejecución, conservación, mantenimiento y control de la obra pública y de los servicios relacionados con está, que realicen las dependencias, órganos desconcentrados, alcaldías y entidades de la Administración Pública de la Ciudad de México.
 
-La persona titular de la Jefatura de Gobierno de la Ciudad de México emitirá las políticas administrativas, bases y lineamientos para las materias (sic) que se refiere esta Ley y su Reglamento, así́ como los acuerdos que se referirán a la creación del Comité́ Central de Obras de la Ciudad de México, los Subcomités de Obras de las áreas del Sector Obras, sus funciones, responsabilidades e integración de sus elementos.
+La persona titular de la Jefatura de Gobierno de la Ciudad de México emitirá las políticas administrativas, bases y lineamientos para las materias (sic) que se refiere esta Ley y su Reglamento, así como los acuerdos que se referirán a la creación del Comité Central de Obras de la Ciudad de México, los Subcomités de Obras de las áreas del Sector Obras, sus funciones, responsabilidades e integración de sus elementos.
 
 I. La persona titular de Jefatura de Gobierno de la Ciudad de México establecerá un Comité Central de Obras con representantes de las dependencias de la Administración Pública Centralizada de la Ciudad de México que ejecuten obra pública, cuya integración será conforme lo establece el Reglamento.
 
@@ -108,7 +112,7 @@ II. Los trabajos de localización, exploración geotécnica, y perforación para
 
 III. El despalme, desmonte y mejoramiento de suelos;
 
-IV. Supervisión de obras.- revisión de planos, especificaciones y procedimientos de construcción; coordinación y dirección de obras, cuantificación o revisión de volumetría, preparación y elaboración de documentos para las licitaciones; verificación de programas propuestos por los contratistas, control de calidad de las obras incluyendo laboratorios de análisis y control de calidad, mecánica de suelos, resistencia de materiales, radiografías industriales, cuantificación de volúmenes ejecutados, revisión, conciliación y aprobación de números generadores y verificación del cumplimiento respecto a programas; verificación del cumplimiento de esta Ley y de las disposiciones que de ella emanen, así́ como del contrato de que se trate; recepción, liquidación y finiquito de la obra, integración de grupos técnico - administrativos, capacitación, actualización continua, acorde con las disposiciones de la dependencia, órgano desconcentrado, alcaldía o entidad;
+IV. Supervisión de obras.- revisión de planos, especificaciones y procedimientos de construcción; coordinación y dirección de obras, cuantificación o revisión de volumetría, preparación y elaboración de documentos para las licitaciones; verificación de programas propuestos por los contratistas, control de calidad de las obras incluyendo laboratorios de análisis y control de calidad, mecánica de suelos, resistencia de materiales, radiografías industriales, cuantificación de volúmenes ejecutados, revisión, conciliación y aprobación de números generadores y verificación del cumplimiento respecto a programas; verificación del cumplimiento de esta Ley y de las disposiciones que de ella emanen, así como del contrato de que se trate; recepción, liquidación y finiquito de la obra, integración de grupos técnico - administrativos, capacitación, actualización continua, acorde con las disposiciones de la dependencia, órgano desconcentrado, alcaldía o entidad;
 
 V. Coordinación de supervisión. - actividades consistentes en el establecimiento de criterios, procedimientos y normas de operación con el fin de lograr la concurrencia armónica de todos los elementos que participan en la ejecución de proyectos, obras y otros trabajos objeto de los contratos; dichas actividades se basan en la concertación interdisciplinaria para organizar y conjuntar información sistemática de las diversas obras cuya supervisión se coordina. Tal información, proporcionada por las respectivas residencias de supervisión de obra, se verificará mediante vistas periódicas a obras y a otros sitios de trabajo, asistencia a juntas de coordinación y avances de obras y de actividades, corroborando que las supervisiones cumplan con sus funciones. Con objeto de poder evaluar e interpretar esta información se elaborarán informes del estado que guardan las obras que se coordinan, que incluirán el desempeño de las supervisiones, para permitir a la dependencia, órgano desconcentrado, alcaldía o entidad, la oportuna toma de decisiones y lograr que las obras se ejecuten conforme los proyectos, especificaciones, programas y presupuestos;
 
@@ -160,7 +164,7 @@ Será responsabilidad de las dependencias. órganos desconcentrados, alcaldías 
 
 ###### Artículo 7°.
 
-La persona titular de la Jefatura de Gobierno de la Ciudad de México, establecerá́ las políticas necesarias para la adopción e instrumentación de las acciones que se deban llevar a cabo en cumplimiento de esta Ley, y para que se observen criterios que promuevan la simplificación administrativa, la descentralización de las funciones y la efectiva delegación de facultades.
+La persona titular de la Jefatura de Gobierno de la Ciudad de México, establecerá las políticas necesarias para la adopción e instrumentación de las acciones que se deban llevar a cabo en cumplimiento de esta Ley, y para que se observen criterios que promuevan la simplificación administrativa, la descentralización de las funciones y la efectiva delegación de facultades.
 
 ###### Articulo 8.
 
@@ -182,7 +186,7 @@ Los contratos que celebren las dependencias, órganos desconcentrados, alcaldía
 
 ###### Articulo 12.
 
-El gasto de la obra pública, incluyendo el de inversión que haya que hacer a las obras concesionadas cuando han pasado a poder de la Ciudad de México, se sujetará a las disposiciones específicas anuales de los Presupuestos de Egresos de la Ciudad de México, así́ como a lo previsto en el Código Fiscal de la Ciudad de México y demás disposiciones aplicables.
+El gasto de la obra pública, incluyendo el de inversión que haya que hacer a las obras concesionadas cuando han pasado a poder de la Ciudad de México, se sujetará a las disposiciones específicas anuales de los Presupuestos de Egresos de la Ciudad de México, así como a lo previsto en el Código Fiscal de la Ciudad de México y demás disposiciones aplicables.
 
 ###### Artículo 13.
 
@@ -200,7 +204,7 @@ Dichas autoridades en el ámbito de su competencia, dictarán los criterios espe
 
 Cuando lo juzgue pertinente, la autoridad podrá hacer del conocimiento al interesado del criterio tomado, a través de su publicación en la Gaceta Oficial de la Ciudad de México.
 
-La Secretaría de la Contraloría, a través de sus órganos de control interno, intervendrá́ conforme a lo dispuesto en esta Ley, en los procedimientos para contratar obra pública, a fin de que manera preventiva se vigile que las dependencias, alcaldías, órganos desconcentrados y entidades de la Administración Pública de la Ciudad de México, cumplan con la contratación y ejecución de la obra pública.
+La Secretaría de la Contraloría, a través de sus órganos de control interno, intervendrá conforme a lo dispuesto en esta Ley, en los procedimientos para contratar obra pública, a fin de que manera preventiva se vigile que las dependencias, alcaldías, órganos desconcentrados y entidades de la Administración Pública de la Ciudad de México, cumplan con la contratación y ejecución de la obra pública.
 
 ###### Articulo 14.
 
@@ -212,9 +216,9 @@ Para los efectos del párrafo anterior, las citadas dependencias pondrán a disp
 
 Los actos, contratos y convenios que celebren las dependencias, órganos desconcentrados, alcaldías y entidades en contravención a lo dispuesto por esta Ley, serán nulos de pleno derecho.
 
-T Í T U L O S E G U N D O D E L A P L A N E A C I Ó N , P R O G R A M A C I Ó N Y P R E S U P U E S T A C I Ó N
+### TÍTULO SEGUNDO · DE LA PLANEACIÓN, PROGRAMACIÓN Y PRESUPUESTACIÓN
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 16.
 
@@ -266,7 +270,7 @@ XIV. Las demás previsiones que deban tomarse en cuenta, de acuerdo con la natur
 
 ###### Artículo 18.
 
-\- Las dependencias, órganos desconcentrados, alcaldías y entidades estarán obligadas a prever los efectos sobre el medio ambiente y el medio urbano que pueda causar la ejecución de la obra pública, con sustento en los estudios de impacto ambiental, impacto urbano, y los referentes a la materia de protección civil, previstos en las Leyes aplicables en la materia. Los proyectos deberán incluir las obras necesarias para que se preserven o restauren las condiciones ambientales cuando estás pudieran deteriorarse, y se dará la intervención que corresponda a las dependencias, órganos desconcentrados, alcaldías y entidades con atribuciones en la materia. En cuanto a impacto urbano, se deberán prever los trabajos de restauración de monumentos arqueológicos, históricos y artísticos, así́ como que se tengan en cuenta los aspectos básicos sobre factibilidad de dotación de servicios, vialidad y facilidades para los discapacitados, atendiendo las leyes y reglamentos respectivos, debiéndose evitar las barreras arquitectónicas que se pudieran producir con los proyectos.
+\- Las dependencias, órganos desconcentrados, alcaldías y entidades estarán obligadas a prever los efectos sobre el medio ambiente y el medio urbano que pueda causar la ejecución de la obra pública, con sustento en los estudios de impacto ambiental, impacto urbano, y los referentes a la materia de protección civil, previstos en las Leyes aplicables en la materia. Los proyectos deberán incluir las obras necesarias para que se preserven o restauren las condiciones ambientales cuando estás pudieran deteriorarse, y se dará la intervención que corresponda a las dependencias, órganos desconcentrados, alcaldías y entidades con atribuciones en la materia. En cuanto a impacto urbano, se deberán prever los trabajos de restauración de monumentos arqueológicos, históricos y artísticos, así como que se tengan en cuenta los aspectos básicos sobre factibilidad de dotación de servicios, vialidad y facilidades para los discapacitados, atendiendo las leyes y reglamentos respectivos, debiéndose evitar las barreras arquitectónicas que se pudieran producir con los proyectos.
 
 En la ejecución de toda obra pública de construcción que realice la Administración Pública de la Ciudad de México, se deberá utilizar materiales reciclados, producto del reciclaje de residuos de la construcción y demolición, de conformidad con la normatividad aplicable.
 
@@ -304,15 +308,15 @@ Los proyectos de infraestructura productiva de largo plazo que inicien en el eje
 
 Para efectos de este artículo, las dependencias, órganos desconcentrados, alcaldías y entidades, observarán lo dispuesto en el Código Fiscal de la Ciudad de México y las disposiciones que emita la Secretaría de Administración y Finanzas.
 
-T Í T U L O T E R C E R O D E L A L I C I T A C I Ó N P Ú B L I C A Y L O S C O N T R A T O S
+### TÍTULO TERCERO · DE LA LICITACIÓN PÚBLICA Y LOS CONTRATOS
 
-C A P Í T U L O I A S P E C T O S G E N E R A L E S
+#### CAPÍTULO I · ASPECTOS GENERALES
 
 ###### Artículo 23.
 
 Las dependencias, órganos desconcentrados, alcaldías y entidades podrán convocar, adjudicar o llevar a cabo obra pública, solamente cuando cuenten con recursos disponibles dentro de su presupuesto aprobado.
 
-En casos excepcionales y previa autorización de la Secretaría de Administración y Finanzas, las dependencias, órganos desconcentrados, alcaldías y entidades podrán convocar, adjudicar y formalizar contratos sin contar con los recursos disponibles en su presupuesto del ejercicio en curso, así́ como también contratos cuya vigencia inicie en el ejercicio fiscal siguiente de aquél en el que se formalizan. Los referidos contratos estarán sujetos a la disponibilidad presupuestaria del año en el que se prevé́ el inicio de la erogación correspondiente, por lo que sus efectos estarán condicionados a la existencia de los recursos presupuestarios respectivos, sin que la no realización de la condición suspensiva origine responsabilidad alguna para las partes. Cualquier pacto en contrario a lo dispuesto en este párrafo se considerará nulo.
+En casos excepcionales y previa autorización de la Secretaría de Administración y Finanzas, las dependencias, órganos desconcentrados, alcaldías y entidades podrán convocar, adjudicar y formalizar contratos sin contar con los recursos disponibles en su presupuesto del ejercicio en curso, así como también contratos cuya vigencia inicie en el ejercicio fiscal siguiente de aquél en el que se formalizan. Los referidos contratos estarán sujetos a la disponibilidad presupuestaria del año en el que se prevé el inicio de la erogación correspondiente, por lo que sus efectos estarán condicionados a la existencia de los recursos presupuestarios respectivos, sin que la no realización de la condición suspensiva origine responsabilidad alguna para las partes. Cualquier pacto en contrario a lo dispuesto en este párrafo se considerará nulo.
 
 Tratándose de obra se requerirá, además de contar con los estudios y con el proyecto ejecutivo de la obra o, en su caso, con un grado de avance que asegure que la obra se desarrollará ininterrumpidamente al contarse con las oportunas soluciones en el proceso ejecutivo de aspectos que hubieran quedado pendientes; normas de construcción; especificaciones en su caso, especificaciones particulares de cada proyecto; programa de ejecución, y cuando sea necesario el programa de suministro y un costo estimado de la obra.
 
@@ -324,7 +328,7 @@ b) Las obras para mantenimiento preventivo o correctivo en infraestructura que p
 
 c) Los proyectos integrales a precio alzado en los que el contratista se obliga a realizar las obras desde el diseño incluyendo el proyecto ejecutivo hasta su terminación.
 
-Concluido el proyecto ejecutivo, la persona contratista deberá́ realizar el catálogo de conceptos, el cual debe contener la descripción de todos y cada uno de los conceptos a ejecutar para la realización de la construcción, clasificados en partidas por especialidad de trabajo, con unidad de medida, así́ como las cantidades de obra a ejecutarse en apego a las Normas de Construcción de la Administración Pública de la Ciudad de México.
+Concluido el proyecto ejecutivo, la persona contratista deberá realizar el catálogo de conceptos, el cual debe contener la descripción de todos y cada uno de los conceptos a ejecutar para la realización de la construcción, clasificados en partidas por especialidad de trabajo, con unidad de medida, así como las cantidades de obra a ejecutarse en apego a las Normas de Construcción de la Administración Pública de la Ciudad de México.
 
 Los servidores públicos que autoricen actos en contravención a lo dispuesto en este artículo, serán responsables en términos de lo dispuesto por la Ley Federal de Responsabilidades de los Servidores Públicos.
 
@@ -386,9 +390,7 @@ En estos casos, siempre deberá atenderse al criterio de oportunidad para el ben
 
 En los casos de suspensión, rescisión y terminación anticipada por causas imputables a la dependencia, órgano desconcentrado, alcaldía o entidad, ésta pagará los gastos no recuperables de la persona contratista; si son imputables a ésta, la persona contratista pagará a la Dependencia, Órgano Desconcentrado, Alcaldía ó entidad los sobrecostos correspondientes a la obra faltante de ejecutar.
 
-C A P Í T U L O I I
-
-D E L A S C O N V O C A T O R I A S Y L A S B A S E S P A R A L I C I T A C I Ó N D E O B R A S P Ú B L I C A S
+#### CAPÍTULO II · DE LAS CONVOCATORIAS Y LAS BASES PARA LICITACIÓN DE OBRAS PÚBLICAS
 
 ###### Artículo 28.
 
@@ -414,7 +416,7 @@ IX. Los criterios generales conforme los cuales se adjudicará el contrato.
 
 ###### Artículo 29.
 
-En las bases que emitan las dependencias, órganos desconcentrados, alcaldías y entidades, para las licitaciones públicas se establecerá́ que las propuestas, invariablemente se presenten en unidades de moneda nacional, y de así́ considerarlo la convocante las bases serán puestas a disposición de los interesados en medios magnéticos y contendrán como mínimo, lo siguiente:
+En las bases que emitan las dependencias, órganos desconcentrados, alcaldías y entidades, para las licitaciones públicas se establecerá que las propuestas, invariablemente se presenten en unidades de moneda nacional, y de así considerarlo la convocante las bases serán puestas a disposición de los interesados en medios magnéticos y contendrán como mínimo, lo siguiente:
 
 I. Como título, Administración Pública de la Ciudad de México y el nombre de la dependencia, órgano desconcentrado, alcaldía o entidad convocante;
 
@@ -524,13 +526,11 @@ Las dependencias, órganos desconcentrados, alcaldías y entidades, siempre que 
 
 I. Tratándose de la convocatoria, las modificaciones se hagan del conocimiento de los interesados a través de los mismos medios utilizados para su publicación, y
 
-II. En el caso de las bases del concurso, se publique un aviso en la Gaceta Oficial de la Ciudad de México, a fin de que las personas interesadas concurran, en su caso, ante la propia dependencia, órgano desconcentrado, alcaldía o entidad para conocer, de manera específica, la o las modificaciones respectivas. Cuando las modificaciones se deriven de las juntas de aclaraciones, no será́ necesario hacer la publicación del aviso a que se refiere esta Fracción, siempre que con la anticipación señalada en este Artículo se notifique mediante circular o copia del acta respectiva a cada una de las personas interesadas que hayan adquirido las bases, obteniendo constancia de recepción por parte de estos.
+II. En el caso de las bases del concurso, se publique un aviso en la Gaceta Oficial de la Ciudad de México, a fin de que las personas interesadas concurran, en su caso, ante la propia dependencia, órgano desconcentrado, alcaldía o entidad para conocer, de manera específica, la o las modificaciones respectivas. Cuando las modificaciones se deriven de las juntas de aclaraciones, no será necesario hacer la publicación del aviso a que se refiere esta Fracción, siempre que con la anticipación señalada en este Artículo se notifique mediante circular o copia del acta respectiva a cada una de las personas interesadas que hayan adquirido las bases, obteniendo constancia de recepción por parte de estos.
 
 Las modificaciones a que se refiere este artículo, no podrán consistir en la sustitución o variación sustancial de las Obras Públicas objeto de la convocatoria original.
 
-C A P Í T U L O I I I
-
-D E L A P R E S E N T A C I Ó N , A P E R T U R A Y E V A L U A C I Ó N D E P R O P U E S T A S D E O B R A S P Ú B L I C A S
+#### CAPÍTULO III · DE LA PRESENTACIÓN, APERTURA Y EVALUACIÓN DE PROPUESTAS DE OBRAS PÚBLICAS
 
 ###### Artículo 32.
 
@@ -642,7 +642,7 @@ Quienes participen en las licitaciones o celebren los contratos a que se refiere
 
 I. La seriedad de sus propuestas en los procedimientos de licitación;
 
-La dependencia, órgano desconcentrado, alcaldía o entidad convocante conservará en custodia las garantías de que se trate hasta la fecha del fallo, en que serán devueltas a las personas concursantes, salvo la de aquella a quien se hubiere declarado ganadora, la que se retendrá́ hasta el momento en que la persona contratista constituya la garantía de cumplimiento del contrato correspondiente, y haya firmado el mismo;
+La dependencia, órgano desconcentrado, alcaldía o entidad convocante conservará en custodia las garantías de que se trate hasta la fecha del fallo, en que serán devueltas a las personas concursantes, salvo la de aquella a quien se hubiere declarado ganadora, la que se retendrá hasta el momento en que la persona contratista constituya la garantía de cumplimiento del contrato correspondiente, y haya firmado el mismo;
 
 II. Los anticipos, que en su caso reciban. esta garantía deberá constituirse por el monto del anticipo, incluyendo el impuesto al valor agregado, y
 
@@ -742,7 +742,7 @@ Las dependencias, órganos desconcentrados, alcaldías o entidades también veri
 
 Hecha la evaluación de las propuestas, se elegirá como ganadora aquélla que reúna las condiciones legales, técnicas, económicas, financieras y administrativas requeridas por la dependencia, órgano desconcentrado, alcaldía o entidad convocante, y garantice satisfactoriamente el cumplimiento de las obligaciones respectivas.
 
-Si resultare que dos o más propuestas reúnen las condiciones legales, técnicas, económicas, financieras y administrativas y, por tanto, satisfacen la totalidad de los requerimientos de la dependencia, órgano desconcentrado, alcaldía o entidad convocante, se elegirá́ como ganadora aquella que:
+Si resultare que dos o más propuestas reúnen las condiciones legales, técnicas, económicas, financieras y administrativas y, por tanto, satisfacen la totalidad de los requerimientos de la dependencia, órgano desconcentrado, alcaldía o entidad convocante, se elegirá como ganadora aquella que:
 
 I. En el caso de obra, presente el precio más bajo;
 
@@ -770,7 +770,7 @@ III. En el caso de proyecto integral, que aunque exista congruencia entre la pro
 
 En todos estos casos, se declarará desierto el concurso y, en su caso, se procederá conforme a lo previsto por el artículo 63, fracción IV, de esta Ley.
 
-C A P Í T U L O I V D E L O S C O N T R A T O S D E O B R A S P Ú B L I C A S
+#### CAPÍTULO IV · DE LOS CONTRATOS DE OBRAS PÚBLICAS
 
 ###### Artículo 44.
 
@@ -838,7 +838,7 @@ XIV. La obligación de la persona física o moral que fungirá como contratista,
 
 La adjudicación del contrato obligará a la dependencia, órgano desconcentrado, alcaldía o entidad y a la persona concursante en quien hubiera recaído dicha adjudicación, a formalizar el documento respectivo, dentro de los diez días hábiles siguientes al de la adjudicación.
 
-Si la persona interesada no firmara el contrato, perderá́ en favor de la dependencia, órgano desconcentrado, alcaldía o entidad convocante la garantía que hubiera otorgado y la dependencia, órgano desconcentrado, alcaldía o entidad podrá́, sin necesidad de un nuevo procedimiento, adjudicar el contrato al concursante que haya resultado en segundo lugar, y así́ sucesivamente en caso de no aceptación, siempre que:
+Si la persona interesada no firmara el contrato, perderá en favor de la dependencia, órgano desconcentrado, alcaldía o entidad convocante la garantía que hubiera otorgado y la dependencia, órgano desconcentrado, alcaldía o entidad podrá, sin necesidad de un nuevo procedimiento, adjudicar el contrato al concursante que haya resultado en segundo lugar, y así sucesivamente en caso de no aceptación, siempre que:
 
 I. En el caso de obra, la diferencia en precio respecto a la postura que hubiera resultado ganadora, no sea superior al diez por ciento;
 
@@ -848,19 +848,19 @@ III. En el caso de proyecto integral, se adjudicará a aquella que también cump
 
 La dependencia, órgano desconcentrado, alcaldía o entidad sólo podrá dejar de firmar el contrato en el plazo señalado por causas justificadas.
 
-La persona concursante, sin incurrir en responsabilidad, podrá determinar no ejecutar la obra pública si la dependencia, órgano desconcentrado, alcaldía o entidad no firmase en el plazo señalado por causas imputables a estos. En este supuesto, la dependencia, órgano desconcentrado, alcaldía o entidad liberará la garantía otorgada para el sostenimiento de su proposición y cubrirá́ los gastos no recuperables en que hubiere incurrido la persona concursante para preparar y elaborar su propuesta, siempre que estén debidamente comprobados, se justifiquen y se relacionen directamente con el concurso de que se trate.
+La persona concursante, sin incurrir en responsabilidad, podrá determinar no ejecutar la obra pública si la dependencia, órgano desconcentrado, alcaldía o entidad no firmase en el plazo señalado por causas imputables a estos. En este supuesto, la dependencia, órgano desconcentrado, alcaldía o entidad liberará la garantía otorgada para el sostenimiento de su proposición y cubrirá los gastos no recuperables en que hubiere incurrido la persona concursante para preparar y elaborar su propuesta, siempre que estén debidamente comprobados, se justifiquen y se relacionen directamente con el concurso de que se trate.
 
-La persona contratista no podrá́ hacer ejecutar los trabajos por otro, excepto con autorización previa de la dependencia, órgano desconcentrado, alcaldía o entidad de que se trate, entonces podrá́ hacerlo en cuanto a partes de la obra pública, o cuando adquiere materiales o equipos que incluyan su instalación para el caso de obra o de proyecto integral. Esta autorización previa no se requerirá cuando la dependencia, órgano desconcentrado, alcaldía o entidad señale específicamente en las bases del concurso, las partes del trabajo que podrán ser objeto de subcontratación o asociación. En estos casos, la persona contratista seguirá siendo el único responsable de la ejecución de los trabajos ante la dependencia, órgano desconcentrado, alcaldía o entidad.
+La persona contratista no podrá hacer ejecutar los trabajos por otro, excepto con autorización previa de la dependencia, órgano desconcentrado, alcaldía o entidad de que se trate, entonces podrá hacerlo en cuanto a partes de la obra pública, o cuando adquiere materiales o equipos que incluyan su instalación para el caso de obra o de proyecto integral. Esta autorización previa no se requerirá cuando la dependencia, órgano desconcentrado, alcaldía o entidad señale específicamente en las bases del concurso, las partes del trabajo que podrán ser objeto de subcontratación o asociación. En estos casos, la persona contratista seguirá siendo el único responsable de la ejecución de los trabajos ante la dependencia, órgano desconcentrado, alcaldía o entidad.
 
-Las personas concursantes con los cuales se contrate la ejecución de la obra pública podrán presentar conjuntamente propuestas en los correspondientes concursos para fines financieros, técnicos o de cualquier otra índole, sin necesidad de constituir una nueva sociedad, siempre que para tales efectos al celebrar el contrato respectivo, se establezcan con precisión, a satisfacción de la dependencia, órgano desconcentrado, alcaldía o entidad, la proporción de participación financiera y las partes de la obra pública que cada persona física o moral se obligará a realizar, así́ como la manera en que, en su caso, se exigirá́ el cumplimiento de las obligaciones. En caso de asociación, el representante contratista ante la Administración Pública de la Ciudad de México será el de mayor capacidad financiera.
+Las personas concursantes con los cuales se contrate la ejecución de la obra pública podrán presentar conjuntamente propuestas en los correspondientes concursos para fines financieros, técnicos o de cualquier otra índole, sin necesidad de constituir una nueva sociedad, siempre que para tales efectos al celebrar el contrato respectivo, se establezcan con precisión, a satisfacción de la dependencia, órgano desconcentrado, alcaldía o entidad, la proporción de participación financiera y las partes de la obra pública que cada persona física o moral se obligará a realizar, así como la manera en que, en su caso, se exigirá el cumplimiento de las obligaciones. En caso de asociación, el representante contratista ante la Administración Pública de la Ciudad de México será el de mayor capacidad financiera.
 
 Los contratistas están obligados a presentar la póliza y el contrato de seguro de responsabilidad civil por daños a terceros, dentro de los cinco días hábiles siguientes a la fecha de la firma del contrato, por el monto que se establezca en las bases correspondientes.
 
 ###### Artículo 48.
 
-Los derechos y obligaciones que se deriven de los contratos de obra no podrán cederse en forma parcial o total en favor de cualquier otra persona física o moral, con excepción de los derechos de cobro sobre las estimaciones por trabajos ejecutados o ministraciones para el caso de los contratos a precio alzado, en cuyo supuesto se deberá́ contar con la conformidad previa de la dependencia, órgano desconcentrado, alcaldía o entidad de que se trate.
+Los derechos y obligaciones que se deriven de los contratos de obra no podrán cederse en forma parcial o total en favor de cualquier otra persona física o moral, con excepción de los derechos de cobro sobre las estimaciones por trabajos ejecutados o ministraciones para el caso de los contratos a precio alzado, en cuyo supuesto se deberá contar con la conformidad previa de la dependencia, órgano desconcentrado, alcaldía o entidad de que se trate.
 
-C A P Í T U L O V D E L A E J E C U C I Ó N D E L O S C O N T R A T O S D E O B R A S P Ú B L I C A S
+#### CAPÍTULO V · DE LA EJECUCIÓN DE LOS CONTRATOS DE OBRAS PÚBLICAS
 
 ###### Artículo 49.
 
@@ -870,7 +870,7 @@ I. Los importes de los anticipos concedidos serán puestos a disposición del co
 
 a) En el caso de obra, en igual plazo el programa de ejecución pactado; el contratista podrá iniciarla según la fecha de inicio programada, por su voluntad y riesgo;
 
-b) En el caso de servicios relacionados con la obra pública, en igual plazo el programa de ejecución pactado; la persona contratista podrá́ iniciar los servicios en la fecha de inicio programada por su voluntad y riesgo, excepto servicios de supervisión en que se ajustará al programa de obra a supervisar y, si por este motivo incurre en gastos financieros, le serán cubiertos por la dependencia, órgano desconcentrado, alcaldía o entidad contratante, los cuales señalaran el procedimiento para la cobertura del pago;
+b) En el caso de servicios relacionados con la obra pública, en igual plazo el programa de ejecución pactado; la persona contratista podrá iniciar los servicios en la fecha de inicio programada por su voluntad y riesgo, excepto servicios de supervisión en que se ajustará al programa de obra a supervisar y, si por este motivo incurre en gastos financieros, le serán cubiertos por la dependencia, órgano desconcentrado, alcaldía o entidad contratante, los cuales señalaran el procedimiento para la cobertura del pago;
 
 c) En el caso de proyecto integral, se aplicará lo señalado en el inciso a de esta fracción;
 
@@ -878,11 +878,11 @@ Cuando el contratista no entregue la garantía de los anticipos dentro del plazo
 
 Las personas concursantes deberán considerar en su propuesta, la repercusión que tienen los importes de los anticipos en el costo de financiamiento de los trabajos a favor de la Administración Pública de la Ciudad de México;
 
-II. Se otorgarán anticipos para los convenios que se celebren en términos del artículo 56 hasta por el veinte por ciento para compra o adquisición de materiales en caso de obra o proyecto, excepto para los importes resultantes de los ajustes de costos del contrato o convenios que se generen durante el ejercicio presupuestal de que se trate. En casos especiales, y después de la justificación adecuada por parte de la contratante, este porcentaje podrá́ ser mayor, siempre que la persona titular de la Jefatura de Gobierno lo autorice específicamente, y
+II. Se otorgarán anticipos para los convenios que se celebren en términos del artículo 56 hasta por el veinte por ciento para compra o adquisición de materiales en caso de obra o proyecto, excepto para los importes resultantes de los ajustes de costos del contrato o convenios que se generen durante el ejercicio presupuestal de que se trate. En casos especiales, y después de la justificación adecuada por parte de la contratante, este porcentaje podrá ser mayor, siempre que la persona titular de la Jefatura de Gobierno lo autorice específicamente, y
 
 III. En los casos de suspensión, rescisión y terminación anticipada de los contratos y/o convenios, las personas contratistas deberán reintegrar a la dependencia, órgano desconcentrado, alcaldía o entidad, el saldo por amortizar, en efectivo o en especie, según para lo que hayan sido asignados estos, en un plazo no mayor de veinte días hábiles contados a partir de la fecha en que le sea comunicada la suspensión, rescisión o terminación anticipada a la persona contratista;
 
-IV. En los casos de suspensión, rescisión y terminación anticipada de los contratos y/o convenios, las personas contratistas deberán devolver el saldo de los anticipos que no hubieran quedado amortizados, y en caso de no hacerlo cubrirá́n las cargas que resulten conforme a la tasa establecida por la Ley de Ingresos de la Ciudad de México, en los casos de prórroga para el pago de créditos fiscales. Los cargos se calcularán sobre las cantidades no amortizadas, y se computarán por días calendario desde la fecha fijada en que debió quedar amortizada hasta la fecha en que se pongan efectivamente las cantidades a disposición de la dependencia, órgano desconcentrado, alcaldía o entidad.
+IV. En los casos de suspensión, rescisión y terminación anticipada de los contratos y/o convenios, las personas contratistas deberán devolver el saldo de los anticipos que no hubieran quedado amortizados, y en caso de no hacerlo cubrirán las cargas que resulten conforme a la tasa establecida por la Ley de Ingresos de la Ciudad de México, en los casos de prórroga para el pago de créditos fiscales. Los cargos se calcularán sobre las cantidades no amortizadas, y se computarán por días calendario desde la fecha fijada en que debió quedar amortizada hasta la fecha en que se pongan efectivamente las cantidades a disposición de la dependencia, órgano desconcentrado, alcaldía o entidad.
 
 En el caso de contratos en que se pacte la entrega de los anticipos en varias exhibiciones y en varios ejercicios, será motivo para no entregar el anticipo subsiguiente, si el contratista no hubiere amortizado el anterior o devuelto el mismo con las cargas que resulten.
 
@@ -890,7 +890,7 @@ Los trabajos podrán iniciarse antes de la entrega de los anticipos, si así lo 
 
 ###### Artículo 50.
 
-Las dependencias, órganos desconcentrados, alcaldías o entidades establecerán la residencia de supervisión con anterioridad a la fecha de iniciación de la obra o del proyecto integral, y esta residencia será la responsable directa de la supervisión, vigilancia, control y revisión de los trabajos, así́ como de la previa autorización de los programas detallados de ejecución, suministro de materiales y equipo de instalación permanente, utilización de mano de obra, maquinaria y equipo de construcción de los trabajos, mismos que deberán ser acordes a los alcances de los trabajos por ejecutar conforme a los procedimientos constructivos y a los tiempos de las actividades solicitadas y propuestos en la licitación, por lo que en ningún caso podrá́ variarse significativamente el programa con montos de la misma; de igual manera será́ responsable de la aprobación de las estimaciones presentadas por las personas contratistas, de acuerdo con los alcances específicos del trabajo solicitado.
+Las dependencias, órganos desconcentrados, alcaldías o entidades establecerán la residencia de supervisión con anterioridad a la fecha de iniciación de la obra o del proyecto integral, y esta residencia será la responsable directa de la supervisión, vigilancia, control y revisión de los trabajos, así como de la previa autorización de los programas detallados de ejecución, suministro de materiales y equipo de instalación permanente, utilización de mano de obra, maquinaria y equipo de construcción de los trabajos, mismos que deberán ser acordes a los alcances de los trabajos por ejecutar conforme a los procedimientos constructivos y a los tiempos de las actividades solicitadas y propuestos en la licitación, por lo que en ningún caso podrá variarse significativamente el programa con montos de la misma; de igual manera será responsable de la aprobación de las estimaciones presentadas por las personas contratistas, de acuerdo con los alcances específicos del trabajo solicitado.
 
 La residencia realizará la evaluación de los programas conforme a la metodología utilizada para su elaboración, de acuerdo a lo establecido en las Normas de Construcción y sólo las cantidades de obra ejecutada satisfactoriamente se aplicarán para reportar su avance y determinar el grado de cumplimiento para obtener, entre otros, los datos suficientes para el seguimiento de la ejecución de los trabajos, de la interrelación de los programas de suministros, utilización de mano de obra, maquinaria y equipo, así como de las cláusulas contractuales aplicables.
 
@@ -898,7 +898,7 @@ Los programas entregados por el contratista deberán acompañarse con la metodol
 
 Cuando la contratista varíe en cantidad sus recursos programados, será bajo su responsabilidad en todos los aspectos de cumplimiento y costo del contrato, por lo que las observaciones que la residencia de obra le realice, serán exclusivamente como referencia de las desviaciones que se presenten.
 
-Cuando la supervisión sea realizada por contrato, la aprobación de las estimaciones presentadas por la supervisora para trámite de pago, deberá́ ser autorizada por la residencia de la obra de la dependencia, órgano desconcentrado, alcaldía o entidad, previa verificación de la existencia física de la obra o de los servicios contratados, así como de la presentación de la documentación que acredite la procedencia del pago. Lo anterior sin perjuicio de las demás funciones que para la residencia de la obra se establezcan en el Reglamento de la Ley.
+Cuando la supervisión sea realizada por contrato, la aprobación de las estimaciones presentadas por la supervisora para trámite de pago, deberá ser autorizada por la residencia de la obra de la dependencia, órgano desconcentrado, alcaldía o entidad, previa verificación de la existencia física de la obra o de los servicios contratados, así como de la presentación de la documentación que acredite la procedencia del pago. Lo anterior sin perjuicio de las demás funciones que para la residencia de la obra se establezcan en el Reglamento de la Ley.
 
 Quienes celebren contratos de supervisión de obra pública con la Administración Pública de la Ciudad de México, por el incumplimiento de sus obligaciones contractuales, serán responsables con los contratistas supervisados, de los daños que se ocasionen a la Ciudad de México, en los términos que se pacten en los Contratos, y con base en lo dispuesto en esta Ley, su reglamento y las Normas de Construcción de la Administración Pública de la Ciudad de México, hasta por un monto igual al de su contrato de supervisión, lo anterior, con independencia de las penas convencionales, garantías que deban hacerse efectivas y otro tipo de responsabilidades en que puedan incurrir.
 
@@ -952,19 +952,19 @@ I. Los ajustes se calcularán para el incremento o decremento del costo de los i
 
 Cuando el atraso sea por causa imputable al contratista se procederá con el ajuste de costos exclusivamente para la obra que debiera estar pendiente de ejecutar conforme el programa originalmente pactado;
 
-II. Los incrementos o decrementos de los costos de los insumos, serán calculados según las variaciones autorizadas en los índices que determine la Secretaría de Contraloría y Desarrollo Administrativo, o en su defecto con base en los publicados por el Banco de México, considerando las restricciones establecidas en los pactos económicos que el Gobierno Federal formalice con los sectores sociales. Cuando no se encuentren dentro de los publicados, la dependencia, órgano desconcentrado, alcaldía o entidad procederá́ a calcularlos con base en los precios que investigue, utilizando los lineamientos y metodología que expida la Secretaría;
+II. Los incrementos o decrementos de los costos de los insumos, serán calculados según las variaciones autorizadas en los índices que determine la Secretaría de Contraloría y Desarrollo Administrativo, o en su defecto con base en los publicados por el Banco de México, considerando las restricciones establecidas en los pactos económicos que el Gobierno Federal formalice con los sectores sociales. Cuando no se encuentren dentro de los publicados, la dependencia, órgano desconcentrado, alcaldía o entidad procederá a calcularlos con base en los precios que investigue, utilizando los lineamientos y metodología que expida la Secretaría;
 
 III. Los precios de los conceptos permanecerán fijos hasta la terminación de los trabajos contratados. El ajuste se aplicará a los costos directos, conservando constantes los porcentajes de indirectos y utilidad originales durante el ejercicio del contrato; el costo por financiamiento estará sujeto a las variaciones de la tasa de interés propuesta, y
 
 IV. Los demás lineamientos que para tal efecto emita la Administración Pública de la Ciudad de México.
 
-El ajuste de costos que corresponda a los trabajos ejecutados conforme las estimaciones correspondientes, deberá́ cubrirse por parte de la dependencia, órgano desconcentrado, alcaldía o entidad, a solicitud del contratista, a más tardar dentro de los treinta días hábiles siguientes a la fecha en que la dependencia, órgano desconcentrado, alcaldía o entidad resuelva por escrito el aumento o reducción respectivo. En caso de ajustes por decremento, el descuento se hará directamente en la estimación inmediata siguiente.
+El ajuste de costos que corresponda a los trabajos ejecutados conforme las estimaciones correspondientes, deberá cubrirse por parte de la dependencia, órgano desconcentrado, alcaldía o entidad, a solicitud del contratista, a más tardar dentro de los treinta días hábiles siguientes a la fecha en que la dependencia, órgano desconcentrado, alcaldía o entidad resuelva por escrito el aumento o reducción respectivo. En caso de ajustes por decremento, el descuento se hará directamente en la estimación inmediata siguiente.
 
 Los ajustes de costos podrán presentarse una vez que se cuente con todos los precios unitarios o al momento de liquidar los contratos.
 
 ###### Artículo 55.
 
-En caso de incumplimiento en los pagos de estimaciones o ministraciones, la dependencia, órgano desconcentrado, alcaldía o entidad, a solicitud del contratista, deberá́ pagar gastos financieros de acuerdo con una tasa que será́ igual a la establecida por la Ley de Ingresos de la Ciudad de México en los casos de prórroga para el pago de créditos fiscales. Dichos gastos se calcularán sobre las cantidades no pagadas, y se computarán por días de calendario desde que se venció el plazo, hasta la fecha en que se pongan efectivamente las cantidades a disposición de la persona contratista.
+En caso de incumplimiento en los pagos de estimaciones o ministraciones, la dependencia, órgano desconcentrado, alcaldía o entidad, a solicitud del contratista, deberá pagar gastos financieros de acuerdo con una tasa que será igual a la establecida por la Ley de Ingresos de la Ciudad de México en los casos de prórroga para el pago de créditos fiscales. Dichos gastos se calcularán sobre las cantidades no pagadas, y se computarán por días de calendario desde que se venció el plazo, hasta la fecha en que se pongan efectivamente las cantidades a disposición de la persona contratista.
 
 Tratándose de pagos en exceso que haya recibido la persona contratista o anticipos excedentes, este deberá reintegrarlos, más los intereses correspondientes, conforme una tasa que será igual a la establecida por la Ley de Ingresos de la Ciudad de México en los casos de prórroga para el pago de créditos fiscales. Los cargos se calcularán sobre las cantidades pagadas en exceso o anticipos excedentes, y se computarán por días calendario desde la fecha del pago hasta la fecha en que se pongan efectivamente las cantidades a disposición de la dependencia, órgano desconcentrado, alcaldía o entidad.
 
@@ -972,7 +972,7 @@ No se considerará pago en exceso cuando las diferencias que resulten a cargo de
 
 ###### Artículo 56.
 
-Las dependencias, órganos desconcentrados, alcaldías y entidades, podrá́n, dentro del programa de inversiones aprobado, bajo su responsabilidad y por razones fundadas y motivadas, modificar los contratos de obra pública siempre y cuando estos, considerados conjunta o separadamente, no rebasen el veinticinco por ciento del monto o plazo pactados en el contrato, ni impliquen variaciones sustanciales al proyecto original, mediante los siguientes convenios:
+Las dependencias, órganos desconcentrados, alcaldías y entidades, podrán, dentro del programa de inversiones aprobado, bajo su responsabilidad y por razones fundadas y motivadas, modificar los contratos de obra pública siempre y cuando estos, considerados conjunta o separadamente, no rebasen el veinticinco por ciento del monto o plazo pactados en el contrato, ni impliquen variaciones sustanciales al proyecto original, mediante los siguientes convenios:
 
 De Diferimiento: cuando la persona contratista haya presentado la documentación suficiente para la firma del contrato y el anticipo no se otorgue en el tiempo señalado en las bases. La Contratante diferirá el inicio de los trabajos en igual número de días naturales al del retraso de la entrega del anticipo, en este caso no se modificará el plazo de ejecución pactado en el contrato;
 
@@ -982,7 +982,7 @@ Modificatorio de Importe: cuando las dependencias, órganos desconcentrados, alc
 
 *Adicional: cuando las dependencias, órganos desconcentrados, alcaldías y entidades autoricen la variación de la duración total del periodo de ejecución de los trabajos o cambios al catálogo de conceptos, que varíen el importe total contratado, en un porcentaje superior al veinticinco por ciento respectivamente; este convenio se celebrará por única vez.*
 
-Especial: cuando existan circunstancias imputables a la Administración Pública de la Ciudad de México que impidan al contratista cumplir con el convenio adicional, las dependencias, órganos desconcentrados, alcaldías y entidades presentarán el caso al comité́ o subcomité́ de obras correspondiente, quien resolverá́ sobre la procedencia de realizar este convenio especial y sus condiciones;
+Especial: cuando existan circunstancias imputables a la Administración Pública de la Ciudad de México que impidan al contratista cumplir con el convenio adicional, las dependencias, órganos desconcentrados, alcaldías y entidades presentarán el caso al comité o subcomité de obras correspondiente, quien resolverá sobre la procedencia de realizar este convenio especial y sus condiciones;
 
 De Conciliación: cuando se lleve a cabo el procedimiento de conciliación indicado en los artículos 80, 81 y 82 de esta Ley, en los términos que resuelva el órgano interno de control de las dependencias, órganos desconcentrados, alcaldías y entidades.
 
@@ -990,7 +990,7 @@ Convenio de Liquidación: en casos necesarios debidamente justificados se elabor
 
 Este convenio no será necesario cuando se trate de importes remanentes del contrato a favor de la Administración Pública de la Ciudad de México por lo que, en la estimación de liquidación se indicará el saldo del contrato a cancelar.
 
-Cuando existan circunstancias imputables a la Administración Pública de la Ciudad de México que impidan al contratista cumplir con el convenio adicional, las dependencias, órganos desconcentrados, alcaldías y entidades presentarán el caso al comité́ o subcomité́ de obras correspondiente quien dictaminará o indicará sobre la procedencia de realizar un convenio especial y sus condiciones respectivamente.
+Cuando existan circunstancias imputables a la Administración Pública de la Ciudad de México que impidan al contratista cumplir con el convenio adicional, las dependencias, órganos desconcentrados, alcaldías y entidades presentarán el caso al comité o subcomité de obras correspondiente quien dictaminará o indicará sobre la procedencia de realizar un convenio especial y sus condiciones respectivamente.
 
 En cualquiera de los casos mencionados en este artículo, se deberá atender los aspectos de regulación de costos que se indiquen en las Políticas.
 
@@ -1008,9 +1008,9 @@ En la fecha señalada, la dependencia, órgano desconcentrado, alcaldía o entid
 
 La liquidación de la obra pública deberá efectuarse en un periodo que no excederá de cien días hábiles posteriores a la fecha de recepción de los trabajos, para lo cual la dependencia, órgano desconcentrado, alcaldía o entidad notificará con la debida anticipación al contratista para los efectos procedentes. De no llegar a una liquidación acordada entre las partes, la dependencia, órgano desconcentrado, alcaldía o entidad procederá a realizarla unilateralmente, en cuyo caso, de existir un saldo a favor del contratista, el pago será consignado ante un juez competente.
 
-El finiquito de la obra pública se realizará a más tardar a los veinte días hábiles posteriores a la fecha de la liquidación; si para este término no se ha presentado a finiquitar la persona contratista, la dependencia, órgano desconcentrado, alcaldía o entidad deberá́ requerir por escrito la persona contratista que se presente a finiquitar. Una vez notificado debidamente el contratista, se tendrán veinte días hábiles para que se presente y finiquite; transcurrido el plazo, la dependencia, órgano desconcentrado, alcaldía o entidad finiquitará la obra pública unilateralmente.
+El finiquito de la obra pública se realizará a más tardar a los veinte días hábiles posteriores a la fecha de la liquidación; si para este término no se ha presentado a finiquitar la persona contratista, la dependencia, órgano desconcentrado, alcaldía o entidad deberá requerir por escrito la persona contratista que se presente a finiquitar. Una vez notificado debidamente el contratista, se tendrán veinte días hábiles para que se presente y finiquite; transcurrido el plazo, la dependencia, órgano desconcentrado, alcaldía o entidad finiquitará la obra pública unilateralmente.
 
-En caso de ser necesario variar el plazo para finiquitar una obra, la dependencia, órgano desconcentrado, alcaldía o entidad podrá́ establecerlo en el contrato de acuerdo con las características particulares de la obra pública a realizar; de no ser especificado en el mismo, se sujetará al plazo señalado en este Artículo.
+En caso de ser necesario variar el plazo para finiquitar una obra, la dependencia, órgano desconcentrado, alcaldía o entidad podrá establecerlo en el contrato de acuerdo con las características particulares de la obra pública a realizar; de no ser especificado en el mismo, se sujetará al plazo señalado en este Artículo.
 
 ###### Articulo 58.
 
@@ -1022,11 +1022,11 @@ Las personas contratistas podrán retirar sus garantías, transcurrido el plazo 
 
 ###### Artículo 59.
 
-La persona contratista será la única responsable de la ejecución de los trabajos en los términos del contrato respectivo, y deberá sujetarse a todos los reglamentos, normas técnicas y ordenamientos de las autoridades competentes en materia de construcción, seguridad y uso de la vía pública, así́ como a las disposiciones establecidas al efecto por la dependencia, órgano desconcentrado, alcaldía o entidad contratante. Las responsabilidades y los daños y perjuicios que resulten a terceros por su inobservancia, serán a cargo del contratista.
+La persona contratista será la única responsable de la ejecución de los trabajos en los términos del contrato respectivo, y deberá sujetarse a todos los reglamentos, normas técnicas y ordenamientos de las autoridades competentes en materia de construcción, seguridad y uso de la vía pública, así como a las disposiciones establecidas al efecto por la dependencia, órgano desconcentrado, alcaldía o entidad contratante. Las responsabilidades y los daños y perjuicios que resulten a terceros por su inobservancia, serán a cargo del contratista.
 
 ###### Artículo 60.
 
-La persona contratista será la única responsable de la ejecución de los trabajos en los términos del contrato respectivo, y deberá sujetarse a todos los reglamentos, normas técnicas y ordenamientos de las autoridades competentes en materia de construcción, seguridad y uso de la vía pública, así́ como a las disposiciones establecidas al efecto por la dependencia, órgano desconcentrado, alcaldía o entidad contratante. Las responsabilidades y los daños y perjuicios que resulten a terceros por su inobservancia, serán a cargo del contratista.
+La persona contratista será la única responsable de la ejecución de los trabajos en los términos del contrato respectivo, y deberá sujetarse a todos los reglamentos, normas técnicas y ordenamientos de las autoridades competentes en materia de construcción, seguridad y uso de la vía pública, así como a las disposiciones establecidas al efecto por la dependencia, órgano desconcentrado, alcaldía o entidad contratante. Las responsabilidades y los daños y perjuicios que resulten a terceros por su inobservancia, serán a cargo del contratista.
 
 I. Utilizar la mano de obra local complementaria que se requiera;
 
@@ -1040,9 +1040,9 @@ Se entiende como complementario, no más de veinte por ciento del total requerid
 
 En la ejecución de la obra pública con personal de la estructura de su organización, no podrán participar terceros como contratistas.
 
-T Í T U L O C U A R T O D E L A S E X C E P C I O N E S A L A L I C I T A C I Ó N P Ú B L I C A
+### TÍTULO CUARTO · DE LAS EXCEPCIONES A LA LICITACIÓN PÚBLICA
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 61.
 
@@ -1050,7 +1050,7 @@ En los supuestos y con sujeción a las formalidades que prevén los artículos 6
 
 En estos casos se deberá dar aviso a la Secretaría de la Contraloría para su intervención.
 
-La preferencia que las dependencias, órganos desconcentrados, alcaldías y entidades ejerzan, deberá́ fundarse, según las circunstancias que concurran en cada caso, en criterios de eficacia, eficiencia, economía, imparcialidad y honradez, de manera que aseguren las mejores condiciones para la Administración Pública de la Ciudad de México. En el dictamen a que se refiere el artículo 41 se deberá acreditar, de entre los criterios mencionados, aquéllos en que se funda la preferencia, y contendrá, además:
+La preferencia que las dependencias, órganos desconcentrados, alcaldías y entidades ejerzan, deberá fundarse, según las circunstancias que concurran en cada caso, en criterios de eficacia, eficiencia, economía, imparcialidad y honradez, de manera que aseguren las mejores condiciones para la Administración Pública de la Ciudad de México. En el dictamen a que se refiere el artículo 41 se deberá acreditar, de entre los criterios mencionados, aquéllos en que se funda la preferencia, y contendrá, además:
 
 I. El valor del contrato;
 
@@ -1068,7 +1068,7 @@ En este caso, se convocará a la persona o personas con capacidad de respuesta i
 
 La suma de las operaciones que se realicen al amparo de este Artículo, y por concepto de adjudicación directa, no podrán exceder del veinte por ciento de la inversión total autorizada a la dependencia, órgano desconcentrado, alcaldía o entidad para cada ejercicio fiscal.
 
-En casos excepcionales se podrá́ exceder el porcentaje señalado en el párrafo anterior, siempre que las operaciones sean aprobadas previamente y de manera indelegable por los titulares de las dependencias órganos desconcentrados, alcaldías y entidades y que sean reportados detalladamente en el informe a que se refiere el Artículo 61. La aprobación de la persona titular será específica para cada caso.
+En casos excepcionales se podrá exceder el porcentaje señalado en el párrafo anterior, siempre que las operaciones sean aprobadas previamente y de manera indelegable por los titulares de las dependencias órganos desconcentrados, alcaldías y entidades y que sean reportados detalladamente en el informe a que se refiere el Artículo 61. La aprobación de la persona titular será específica para cada caso.
 
 ###### Artículo 63.
 
@@ -1138,9 +1138,9 @@ II. Elaborar el catálogo de conceptos aplicando los precios unitarios contenido
 
 Las dependencias, órganos desconcentrados, alcaldías y entidades, podrán optar por un procedimiento de presentación de cotizaciones para seleccionar, entre ellas la que asegure las mejores condiciones para la Administración Pública de la Ciudad de México, con base en criterios de economía, eficacia, eficiencia y honradez; aceptándose la evaluación y ajuste del presupuesto de dichas cotizaciones para asegurar lo anterior y, adicionalmente, a la persona física o moral que haya acreditado ser Proveedor Salarialmente Responsable.
 
-T Í T U L O Q U I N T O D E L A I N F O R M A C I Ó N Y D E L A V E R I F I C A C I Ó N
+### TÍTULO QUINTO · DE LA INFORMACIÓN Y DE LA VERIFICACIÓN
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 65.
 
@@ -1150,15 +1150,15 @@ Las dependencias, órganos desconcentrados, alcaldías y entidades conservarán 
 
 ###### Artículo 66.
 
-La Secretaría de la Contraloría, a través de sus órganos internos de control, intervendrá́ conforme a lo dispuesto en esta Ley, en los procedimientos para contratar obra pública, a fin de que de manera preventiva vigile que las dependencias, órganos desconcentrados, alcaldías y entidades, lleven a cabo la contratación en apego a la Ley.
+La Secretaría de la Contraloría, a través de sus órganos internos de control, intervendrá conforme a lo dispuesto en esta Ley, en los procedimientos para contratar obra pública, a fin de que de manera preventiva vigile que las dependencias, órganos desconcentrados, alcaldías y entidades, lleven a cabo la contratación en apego a la Ley.
 
 La Secretaría de la Contraloría deberá verificar en forma preventiva que la obra pública se ejecute conforme lo establecido en esta Ley y en las demás disposiciones aplicables.
 
 La actuación preventiva de la Secretaría de la Contraloría, a que se refiere esta ley, consistirá en la verificación de la obra pública, emitiendo recomendaciones por escrito, debidamente fundadas y motivadas, precisando los actos que se deban llevar a cabo, con la oportunidad que coadyuve en la ejecución de la obra pública en sus aspectos de calidad, costo y tiempo, así como para que los actos y procedimientos que emitan, celebren o realicen las dependencias, órganos desconcentrados, alcaldías y entidades, se lleven a cabo de conformidad con lo establecido en la Ley.
 
-T Í T U L O S E X T O D E L A S I N F R A C C I O N E S Y L A S S A N C I O N E S
+### TÍTULO SEXTO · DE LAS INFRACCIONES Y LAS SANCIONES
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 67.
 
@@ -1166,7 +1166,7 @@ Las personas servidoras públicas que infrinjan las disposiciones contenidas en 
 
 La responsabilidad a que se refiere la presente Ley, será independiente de la de orden civil o penal que pudieran derivar de los actos irregulares.
 
-Las personas concursantes o contratistas que se encuentren en los supuestos del artículo 37 de esta Ley, no podrán presentar propuestas ni celebrar contratos sobre las materias objeto de esta ley, durante el plazo que establezca la Secretaría de la Contraloría, el cual no será́ menor de seis meses ni mayor de dos años contados a partir de la fecha en que la Secretaría de la Contraloría lo notifique a las dependencias, órganos desconcentrados, alcaldías y entidades, dicha notificación se publicará en la Gaceta Oficial de la Ciudad de México.
+Las personas concursantes o contratistas que se encuentren en los supuestos del artículo 37 de esta Ley, no podrán presentar propuestas ni celebrar contratos sobre las materias objeto de esta ley, durante el plazo que establezca la Secretaría de la Contraloría, el cual no será menor de seis meses ni mayor de dos años contados a partir de la fecha en que la Secretaría de la Contraloría lo notifique a las dependencias, órganos desconcentrados, alcaldías y entidades, dicha notificación se publicará en la Gaceta Oficial de la Ciudad de México.
 
 Para la declaratoria de impedimento para participar en licitaciones públicas, invitaciones restringidas a cuando menos tres personas contratistas, adjudicaciones directas y celebración de contratos, la Secretaría de la Contraloría deberá iniciar el Procedimiento Administrativo respectivo, otorgando el derecho de audiencia a la persona interesado para que exponga lo que a su derecho convenga y, en su caso, aporte las pruebas que estime pertinentes.
 
@@ -1198,7 +1198,7 @@ Los contratos que se hayan formalizado antes de la publicación de la declarator
 
 ###### Artículo 68.
 
-Las dependencias, órganos desconcentrados, alcaldías y entidades informarán, y en su caso remitirán la documentación comprobatoria al Comité́ de Obras correspondiente de la Ciudad de México, sobre la persona contratista que se encuentre en alguno de los supuestos del artículo 37 a más tardar dentro de los diez días hábiles siguientes a la fecha en que le sea requerido.
+Las dependencias, órganos desconcentrados, alcaldías y entidades informarán, y en su caso remitirán la documentación comprobatoria al Comité de Obras correspondiente de la Ciudad de México, sobre la persona contratista que se encuentre en alguno de los supuestos del artículo 37 a más tardar dentro de los diez días hábiles siguientes a la fecha en que le sea requerido.
 
 ###### Artículo 69.
 
@@ -1214,13 +1214,13 @@ Los servidores públicos de las dependencias, órganos desconcentrados, alcaldí
 
 La responsabilidad administrativa en que se incurra con motivo del incumplimiento de la presente Ley, será independiente de las de orden civil o penal que pudieran derivar de los mismos hechos.
 
-T Í T U L O S É P T I M O D E L O S M E D I O S D E D E F E N S A
+### TÍTULO SÉPTIMO · DE LOS MEDIOS DE DEFENSA
 
-C A P Í T U L O I D E L A S A C L A R A C I O N E S D E L O S A C T O S
+#### CAPÍTULO I · DE LAS ACLARACIONES DE LOS ACTOS
 
 ###### Artículo 72.
 
-Cualquier concursante o contratista que se considere afectado por actos que deriven de la aplicación de la presente Ley, podrá́ presentar por escrito ante el órgano interno de control correspondiente de la dependencia, órgano desconcentrado, alcaldía o entidad, solicitud de aclaración respectiva, dentro de un término de tres días hábiles siguientes a partir de que se le haga de su conocimiento el acto por el que se considera afectado.
+Cualquier concursante o contratista que se considere afectado por actos que deriven de la aplicación de la presente Ley, podrá presentar por escrito ante el órgano interno de control correspondiente de la dependencia, órgano desconcentrado, alcaldía o entidad, solicitud de aclaración respectiva, dentro de un término de tres días hábiles siguientes a partir de que se le haga de su conocimiento el acto por el que se considera afectado.
 
 Lo anterior, sin perjuicio de que quienes se consideren afectados, previamente manifiesten a la dependencia, órgano desconcentrado, alcaldía o entidad, las irregularidades que a su juicio se hayan cometido, a fin de que las mismas se corrijan en su caso.
 
@@ -1282,7 +1282,7 @@ II. La nulidad total del procedimiento, o
 
 III. La declaración de improcedencia de la aclaración.
 
-C A P Í T U L O I I D E L P R O C E D I M I E N T O D E C O N C I L I A C I Ó N
+#### CAPÍTULO II · DEL PROCEDIMIENTO DE CONCILIACIÓN
 
 ###### Artículo 80.
 
@@ -1292,7 +1292,7 @@ a) El Contratista deberá presentar escrito dentro de los siguientes diez días 
 
 b) El escrito expondrá las fechas y los hechos motivo de la discrepancia, anexando los soportes numéricos, así como las referencias de Ley, del Reglamento, de las Políticas, y si son necesarias de las Normas de Construcción, circulares, acuerdos, y referencias de contrato, correspondientes.
 
-c) Una vez recibido el escrito, el órgano interno de control correspondiente, determinará la procedencia o improcedencia de la solicitud de conciliación, de ser procedente, hará́ del conocimiento de las dependencias, órganos desconcentrados, alcaldías y entidades y, en su caso, de la persona contratista de supervisión, el inicio del procedimiento de conciliación, acompañando copia de la petición, así como de los anexos presentados por la persona contratista, para que en un plazo no mayor de diez días hábiles, contados a partir de la notificación, manifiesten lo que a su derecho convenga y exhiban los documentos que sustenten sus manifestaciones.
+c) Una vez recibido el escrito, el órgano interno de control correspondiente, determinará la procedencia o improcedencia de la solicitud de conciliación, de ser procedente, hará del conocimiento de las dependencias, órganos desconcentrados, alcaldías y entidades y, en su caso, de la persona contratista de supervisión, el inicio del procedimiento de conciliación, acompañando copia de la petición, así como de los anexos presentados por la persona contratista, para que en un plazo no mayor de diez días hábiles, contados a partir de la notificación, manifiesten lo que a su derecho convenga y exhiban los documentos que sustenten sus manifestaciones.
 
 d) Recibidas las manifestaciones de las dependencias, órganos desconcentrados, alcaldías y entidades y, en su caso, del contratista de supervisión, el órgano interno de control señalará día y hora para que tenga verificativo la audiencia de conciliación y citará a las partes. Dicha audiencia se deberá celebrar dentro de los quince días hábiles siguientes a la fecha de recepción de las manifestaciones de la autoridad.
 
@@ -1328,7 +1328,7 @@ VI. Cuando exista resolución definitiva derivada de algún medio de defensa.
 
 En caso de no llegar las partes del contrato a la conciliación o bien, de no estar conformes con la resolución que al efecto emita el órgano interno de control, quedará a salvo su derecho de presentar controversia ante los Tribunales Competentes en la Ciudad de México.
 
-C A P Í T U L O I I I D E L R E C U R S O D E I N C O N F O R M I D A D
+#### CAPÍTULO III · DEL RECURSO DE INCONFORMIDAD
 
 ###### Artículo 83.
 
@@ -1348,7 +1348,7 @@ CUARTO.- En tanto se instrumenta el Sistema de Registro de Concursantes por part
 
 QUINTO.- El Reglamento de la presente Ley deberá expedirse en un plazo de ciento ochenta días a partir de la entrada en vigor de la misma; entre tanto, la secretaría fijará los criterios a seguir según el caso.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE OBRAS PÚBLICAS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 11 DE MARZO DE 2003
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE OBRAS PÚBLICAS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 11 DE MARZO DE 2003**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -1358,17 +1358,17 @@ TERCERO.- Los procedimientos que a la entrada en vigor de este documento se encu
 
 CUARTO.- El titular del órgano ejecutivo local, deberá realizar las modificaciones reglamentarias correspondientes dentro de los sesenta días hábiles siguientes a la entrada en vigor del presente Decreto.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA, ADICIONA Y DEROGA LA LEY DE OBRAS PÚBLICAS DEL DISTRITO FEDERAL; SE REFORMA Y ADICIONA LA LEY DEL RÉGIMEN PATRIMONIAL Y DEL SERVICIO PÚBLICO Y SE ADICIONA LA LEY DE ADQUISICIONES PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 15 DE SEPTIEMBRE DE 2008.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA, ADICIONA Y DEROGA LA LEY DE OBRAS PÚBLICAS DEL DISTRITO FEDERAL; SE REFORMA Y ADICIONA LA LEY DEL RÉGIMEN PATRIMONIAL Y DEL SERVICIO PÚBLICO Y SE ADICIONA LA LEY DE ADQUISICIONES PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 15 DE SEPTIEMBRE DE 2008.**
 
 PRIMERO.- Las presentes reformas y adiciones, entrarán en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE OBRAS PÚBLICAS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 8 DE OCTUBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE OBRAS PÚBLICAS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 8 DE OCTUBRE DE 2014.**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
 SEGUNDO.- Remítase el Jefe de Gobierno del Distrito Federal para su promulgación y publicación en la Gaceta Oficial del Distrito Federal. Para su mayor difusión publíquese en el Diario Oficial de la Federación.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE ADQUISICIONES PARA EL DISTRITO FEDERAL; DE LA LEY DE OBRAS PÚBLICAS DEL DISTRITO FEDERAL Y DE LA LEY DEL RÉGIMEN PATRIMONIAL Y DEL SERVICIO PÚBLICO, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 17 DE SEPTIEMBRE DE 2015.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE ADQUISICIONES PARA EL DISTRITO FEDERAL; DE LA LEY DE OBRAS PÚBLICAS DEL DISTRITO FEDERAL Y DE LA LEY DEL RÉGIMEN PATRIMONIAL Y DEL SERVICIO PÚBLICO, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 17 DE SEPTIEMBRE DE 2015.**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -1384,7 +1384,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los diecinueve días 
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los catorce días del mes de julio del año dos mil quince.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- EL SECRETARIO DE GOBIERNO, HÉCTOR SERRANO CORTÉS.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, FELIPE DE JESÚS GUTIÉRREZ GUTIÉRREZ.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, SALOMÓN CHERTORIVSKI WOLDENBERG.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, EDGAR OSWALDO TUNGÜI RODRÍGUEZ.- FIRMA.- LA SECRETARIA DE DESARROLLO SOCIAL, ROSA ÍCELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE FINANZAS, EDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.- EL SECRETARIO DE MOVILIDAD, RUFINO H. LEÓN TOVAR.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, HIRAM ALMEIDA ESTRADA.- FIRMA.- EL SECRETARIO DE TURISMO, MIGUEL TORRUCO MARQUÉS.- FIRMA.- EL SECRETARIO DE CULTURA, EDUARDO VÁZQUEZ MARTÍN.- FIRMA.- EL SECRETARIO DE PROTECCIÓN CIVIL, FAUSTO LUGO GARCÍA.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, HEGEL CORTES MIRANDA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA DIVERSAS DISPOSICIONES DE LA LEY DE OBRAS PÚBLICAS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 30 DE NOVIEMBRE DEL 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA DIVERSAS DISPOSICIONES DE LA LEY DE OBRAS PÚBLICAS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 30 DE NOVIEMBRE DEL 2022.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno para su promulgación, y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1394,7 +1394,7 @@ TERCERO. Los instrumentos de planeación previstos en el artículo 16 antes de l
 
 Palacio Legislativo del Congreso de la Ciudad de México, a los ocho días del mes de noviembre del año dos mil veintidós.- POR LA MESA DIRECTIVA.- DIPUTADO FAUSTO MANUEL ZAMORANO ESPARZA, PRESIDENTE.- DIPUTADA MARCELA FUENTE CASTILLO, SECRETARIA.- DIPUTADA MARIA GABRIELA SALIDO MAGOS, SECRETARIA.- (Firmas) Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintinueve días del mes de noviembre del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- LA SECRETARIA DE CULTURA, CLAUDIA STELLA CURIEL DE ICAZA.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, CARLOS ALBERTO ULLOA PÉREZ.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUIZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- EL ENCARGADO DE DESPACHO DE LA SECRETARÍA DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID GÓMEZ SARACÍBAR.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JESÚS ANTONIO ESTEVA MEDINA.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LAURA ITA ANDEHUI RUIZ MONDRAGÓN.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO, JOSÉ LUIS RODRÍGUEZ DÍAZ DE LEÓN.- FIRMA.- LA SECRETARÍA DE TURISMO, NATHALIE VERONIQUE DESPLAS PUEL.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN SEGUNDO PÁRRAFO Y UN TERCER PÁRRAFO AL ARTÍCULO 52 A LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL Y SE ADICIONA UN SEGUNDO PÁRRAFO Y UN TERCER PÁRRAFO, RECORRIENDO EN SU ORDEN EL SUBSECUENTE, AL ARTÍCULO 18 DE LA LEY DE OBRAS PÚBLICAS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 15 DE MARZO DE 2024.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN SEGUNDO PÁRRAFO Y UN TERCER PÁRRAFO AL ARTÍCULO 52 A LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL Y SE ADICIONA UN SEGUNDO PÁRRAFO Y UN TERCER PÁRRAFO, RECORRIENDO EN SU ORDEN EL SUBSECUENTE, AL ARTÍCULO 18 DE LA LEY DE OBRAS PÚBLICAS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 15 DE MARZO DE 2024.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

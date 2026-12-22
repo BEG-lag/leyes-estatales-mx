@@ -124,7 +124,7 @@ XXVII. Interoperabilidad técnica. Las especificaciones técnicas que garantizan
 
 XXVIII. Ley. La Ley de Gobernanza Digital del Estado de Tlaxcala;
 
-XXIX. Lineamientos técnicos. Los criterios emitidos por el Consejo Estatal de Gobernanza Digital, orientados a proporcionar las reglas básicas que permitan la interoperabilidad de las plataformas tecnológicas de los sujetos de la presente Ley, así́ como determinar los estándares abiertos que deban utilizarse;
+XXIX. Lineamientos técnicos. Los criterios emitidos por el Consejo Estatal de Gobernanza Digital, orientados a proporcionar las reglas básicas que permitan la interoperabilidad de las plataformas tecnológicas de los sujetos de la presente Ley, así como determinar los estándares abiertos que deban utilizarse;
 
 XXX. Medios electrónicos. Mecanismos tecnológicos que permiten transmitir o almacenar datos e información, así como su transmisión, gestión y resguardo;
 
@@ -484,11 +484,11 @@ El Observatorio Ciudadano es el mecanismo de concertación y participación, cuy
 
 ###### Artículo 35.
 
-El Observatorio Ciudadano estará́ integrado por diez representantes de instituciones de los sectores privado y social, preferentemente de naturaleza académica, que sean invitadas a participar por el Consejo.
+El Observatorio Ciudadano estará integrado por diez representantes de instituciones de los sectores privado y social, preferentemente de naturaleza académica, que sean invitadas a participar por el Consejo.
 
 ###### Artículo 36.
 
-El Observatorio Ciudadano deberá́ emitir opinión sobre:
+El Observatorio Ciudadano deberá emitir opinión sobre:
 
 I. La Estrategia Estatal de Gobernanza Digital;
 
@@ -546,7 +546,7 @@ Digital es el instrumento rector de política pública, que contiene los lineami
 
 ###### Artículo 43.
 
-El Plan Estatal de Gobernanza Digital deberá́ ser actualizado cada seis años.
+El Plan Estatal de Gobernanza Digital deberá ser actualizado cada seis años.
 
 El Plan Estatal deberá establecer, de manera enunciativa, mas no limitativa, los elementos siguientes:
 
@@ -558,7 +558,7 @@ III. Los ejes rectores de gobernanza digital que darán soporte a las políticas
 
 IV. Las estrategias sobre el uso de las tecnologías de la información y las comunicaciones aplicadas a la gobernanza digital;
 
-V. Los metadatos y datos abiertos que utilizarán los sujetos obligados en la implementación de aplicaciones, así́ como sus perfiles de seguridad y acceso, en congruencia con la Ley de Transparencia y Acceso a la Información Pública del Estado de Tlaxcala y demás disposiciones
+V. Los metadatos y datos abiertos que utilizarán los sujetos obligados en la implementación de aplicaciones, así como sus perfiles de seguridad y acceso, en congruencia con la Ley de Transparencia y Acceso a la Información Pública del Estado de Tlaxcala y demás disposiciones
 
 aplicables;
 
@@ -606,7 +606,7 @@ Los estándares tecnológicos de gobernanza digital son las directrices aplicabl
 
 Son estándares tecnológicos de gobernanza digital, a los que las dependencias y entidades deberán sujetarse en el desarrollo de las acciones y políticas en la materia, los siguientes:
 
-I. La accesibilidad. La información que generen o se encuentre en posesión de los sujetos obligados, la difusión de los tramites, servicios y demás actos de gobierno por medios electrónicos, será́ en un lenguaje claro y comprensible;
+I. La accesibilidad. La información que generen o se encuentre en posesión de los sujetos obligados, la difusión de los tramites, servicios y demás actos de gobierno por medios electrónicos, será en un lenguaje claro y comprensible;
 
 II. La apertura. Impulsar la colaboración del sector privado, social y organismos internacionales en la implementación y la vigilancia del gobierno electrónico;
 
@@ -636,7 +636,7 @@ XIV. La interacción e inclusión digital tecnológica. Las autoridades promover
 
 XV. El cumplimiento de la legalidad. La información, sustanciación y resolución de trámites, servicios y demás actos que se realicen por medios electrónicos, serán acordes a las formalidades establecidas en las disposiciones jurídicas aplicables;
 
-XVI. Seguridad y la certeza jurídica. Garantizar a los usuarios y a las instituciones que la información utilizada procede del lugar de origen de los datos y que la misma no ha sido modificada o alterada, otorgando así́ el carácter irrepudiable de la información manejada;
+XVI. Seguridad y la certeza jurídica. Garantizar a los usuarios y a las instituciones que la información utilizada procede del lugar de origen de los datos y que la misma no ha sido modificada o alterada, otorgando así el carácter irrepudiable de la información manejada;
 
 XVII. Participación: Las dependencias y entidades deberán promover, a través de medios digitales, mecanismos de participación ciudadana;
 
@@ -1086,7 +1086,7 @@ A las personas servidoras pública cuyos actos contravengan las disposiciones de
 
 ###### Artículo 95.
 
-El incumplimiento de las obligaciones establecidas por la presente Ley, por parte del personal servidor público a cargo de la aplicación de la Ley será́ sancionado en términos de la Ley General de Responsabilidades
+El incumplimiento de las obligaciones establecidas por la presente Ley, por parte del personal servidor público a cargo de la aplicación de la Ley será sancionado en términos de la Ley General de Responsabilidades
 
 Administrativas.
 
@@ -1114,7 +1114,7 @@ El Consejo Estatal de Mejora regulatoria deberá elegir a los cuatro presidentes
 
 El Consejo, en su primera sesión, designará a los integrantes del Observatorio Ciudadano y de los Comités Técnicos Especializados; así como aprobará su normatividad interna.
 
-ARTÍCULO CUARTO. El Plan Estatal de Gobernanza Digital deberá́ ser sometido a consideración del Consejo Estatal de Gobernanza Digital en el tiempo que al efecto se establezca en la declaratoria señalada en el párrafo segundo del ARTÍCULO PRIMERO TRANSITORIO de este Decreto.
+ARTÍCULO CUARTO. El Plan Estatal de Gobernanza Digital deberá ser sometido a consideración del Consejo Estatal de Gobernanza Digital en el tiempo que al efecto se establezca en la declaratoria señalada en el párrafo segundo del ARTÍCULO PRIMERO TRANSITORIO de este Decreto.
 
 ARTÍCULO QUINTO. El titular de la Agencia Estatal de Gobernanza Digital deberá ser designado por la persona titular del Poder Ejecutivo del Estado previamente a la instalación del Consejo.
 

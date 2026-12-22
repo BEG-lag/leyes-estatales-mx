@@ -14,6 +14,8 @@ audit_date: '2026-12-19'
 
 # Ley que Crea el Consejo para la Prevención y la Atención Integral del VIH-sida del Distrito Federal
 
+#### CAPÍTULO I · Disposiciones Generales
+
 ###### ARTÍCULO 1.
 
 Las disposiciones de esta Ley son de orden público, de interés social y de observancia general en el Distrito Federal, con especial atención para las personas afectadas por el Virus de la Inmunodeficiencia Humana, Síndrome de Inmunodeficiencia Adquirida y otras Infecciones de Transmisión Sexual.
@@ -66,9 +68,7 @@ También le corresponde, en coordinación con los sectores privado, público y s
 
 En todo lo no previsto por esta Ley, será de aplicación supletoria la Ley de Salud del Distrito Federal, la Ley de Desarrollo Social, la Ley de Transparencia y Acceso a la Información Pública del Distrito Federal, la Ley para Prevenir y Erradicar la Discriminación en el Distrito Federal, la Ley que establece el Derecho al Acceso Gratuito a los Servicios Médicos y Medicamentos a las Personas Residentes en el Distrito Federal que Carecen de Seguridad Social Laboral, así como, la Ley de Procedimiento Administrativo del Distrito Federal, el Código Penal y el Código de Procedimientos Civiles para el Distrito Federal y demás ordenamientos aplicables.
 
-C A P Í T U L O I I
-
-D e l C o n s e j o p a r a l a P r e v e n c i ó n y l a A t e n c i ó n I n t e g r a l d e l V I H / S I D A e n e l D i s t r i t o F e d e r a l
+#### CAPÍTULO II · Del Consejo para la Prevención y la Atención Integral del VIH/SIDA en el Distrito Federal
 
 ###### ARTÍCULO 6.
 

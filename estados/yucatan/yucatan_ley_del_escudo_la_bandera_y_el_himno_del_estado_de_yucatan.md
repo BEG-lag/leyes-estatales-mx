@@ -488,7 +488,7 @@ Por el que se modifica la Ley del Escudo, la Bandera y el Himno del Estado de Yu
 
 Artículo único. Se reforman el párrafo tercero y la imagen del artículo 18 y el párrafo segundo del artículo 19, todos de la Ley del Escudo, la Bandera y el Himno del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 

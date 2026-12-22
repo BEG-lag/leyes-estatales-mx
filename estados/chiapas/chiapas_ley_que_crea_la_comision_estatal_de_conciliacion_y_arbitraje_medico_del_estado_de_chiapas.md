@@ -448,7 +448,7 @@ Pablo Salazar Mendiguchia, gobernador del estado.- Rubén F. Velázquez López, 
 
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 333-2da. SECCIÓN DE FECHA 29 DE NOVIEMBRE DE 2017.*
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

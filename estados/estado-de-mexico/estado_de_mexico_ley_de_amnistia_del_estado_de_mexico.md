@@ -256,7 +256,7 @@ QUINTO. La Comisión especial a que se refiere de la presente Ley, se constituir
 
 Lo tendrá entendido el Gobernador del Estado, haciendo que se publique y se cumpla.
 
-Dado en el Palacio del Poder Legislativo, en la ciudad de Toluca de Lerdo, capital del Estado de México, a los diecisiete días del mes de diciembre del año dos mil veinte.- Presidenta.- Dip. Karina Labastida Sotelo.- Secretarios.- Dip. Valentín González Bautista.- Dip. Bernardo Segura Rivera.- Dip. Araceli Casasola Salazar.- Rúbricas.
+Dado en el Palacio del Poder Legislativo, en la ciudad de Toluca de Lerdo, capital del Estado de México, a los diecisiete días del mes de diciembre del año dos mil veinte.- Presidenta.- Dip. Karina Labastida Sotelo.- Secretarios.- Dip. Valentín González Bautista.- Dip. Bernardo Segura Rivera.- Dip. Araceli Casasola Salazar.- Rúbricas.
 
 Por tanto, mando se publique, circule, observe y se le dé el debido cumplimiento.
 

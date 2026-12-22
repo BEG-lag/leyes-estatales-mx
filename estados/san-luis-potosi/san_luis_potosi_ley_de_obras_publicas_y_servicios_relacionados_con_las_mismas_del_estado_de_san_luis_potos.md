@@ -648,7 +648,7 @@ IV. Experiencia o capacidad técnica con que cuenta, y que se requiera para part
 
 *REFORMADA P.O. 25 DE OCTUBRE DE 2016*
 
-V. Escrito en el que manifieste un domicilio en el Estado de San Luis Potosí́, que servirá para oír y recibir todo tipo de notificaciones y documentos, aún las de carácter personal; las que surtirán todos sus efectos legales mientras no señale otro distinto;
+V. Escrito en el que manifieste un domicilio en el Estado de San Luis Potosí, que servirá para oír y recibir todo tipo de notificaciones y documentos, aún las de carácter personal; las que surtirán todos sus efectos legales mientras no señale otro distinto;
 
 VI. Identificación oficial vigente con fotografía, tratándose de persona física, y
 
@@ -842,7 +842,7 @@ Para facilitar los procedimientos de contratación, las convocantes deberán efe
 
 *REFORMADO P.O. 25 DE OCTUBRE DE 2016*
 
-En todos los casos, se deberá preferir la especialidad, experiencia y capacidad técnica de los interesados, valorando en primer término la de aquellos que sean contratistas locales, así como a aquellos contratistas que tengan un historial de cumplimiento satisfactorio de los contratos sujetos a esta Ley, y acrediten que han cumplido con la capacitación y adiestramiento de su personal, de conformidad con la Ley Federal del Trabajo, y a lo previsto por la Secretaría del Trabajo y Previsión Social del Estado. De igual manera, este criterio será́ aplicable a los licitantes que presenten proposiciones conjuntas.
+En todos los casos, se deberá preferir la especialidad, experiencia y capacidad técnica de los interesados, valorando en primer término la de aquellos que sean contratistas locales, así como a aquellos contratistas que tengan un historial de cumplimiento satisfactorio de los contratos sujetos a esta Ley, y acrediten que han cumplido con la capacitación y adiestramiento de su personal, de conformidad con la Ley Federal del Trabajo, y a lo previsto por la Secretaría del Trabajo y Previsión Social del Estado. De igual manera, este criterio será aplicable a los licitantes que presenten proposiciones conjuntas.
 
 Las instituciones, atendiendo a las características, complejidad y magnitud de los trabajos, requerirán que las proposiciones de los licitantes cumplan con los documentos, y demás requisitos que se señalen en el Reglamento de este Ley.
 
@@ -1068,7 +1068,7 @@ La selección del procedimiento de excepción que realicen las instituciones deb
 
 *REFORMADO P.O. 25 DE OCTUBRE DE 2016*
 
-En cualquiera de los supuestos, se invitará a personas que cuenten con capacidad de respuesta inmediata, así́ como con los recursos técnicos, financieros y demás que sean necesarios, de acuerdo con las características, complejidad y magnitud de los trabajos a ejecutar, dando preferencia en igualdad de circunstancias a los contratistas locales, sobre aquellos nacionales o extranjeros.
+En cualquiera de los supuestos, se invitará a personas que cuenten con capacidad de respuesta inmediata, así como con los recursos técnicos, financieros y demás que sean necesarios, de acuerdo con las características, complejidad y magnitud de los trabajos a ejecutar, dando preferencia en igualdad de circunstancias a los contratistas locales, sobre aquellos nacionales o extranjeros.
 
 En estos casos, el titular del área responsable de la contratación de los trabajos, a más tardar el día último hábil de cada mes, enviará al órgano de control interno en la dependencia o entidad de que se trate, un informe relativo a los contratos formalizados durante el mes calendario inmediato anterior, acompañando copia del escrito aludido en este artículo, y de un dictamen en el que se hará constar el análisis de la o las proposiciones, y las razones para la adjudicación del contrato.
 

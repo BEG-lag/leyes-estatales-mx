@@ -1840,9 +1840,7 @@ EL SECRETARIO GENERAL DE GOBIERNO
 
 JUAN LUIS TORRES VEGA
 
-\- - - - - - - - -
-
-TRANSITORIOS DE LAS REFORMAS:
+**TRANSITORIOS DE LAS REFORMAS:**
 
 *Fe de erratas publicada en el Periódico Oficial N° 126 de 21 de octubre de 1998.*
 

@@ -784,7 +784,7 @@ VÍCTOR MANUEL GONZÁLEZ ROMERO
 
 (RÚBRICA)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 24893/LX/14.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24893/LX/14.**
 
 PRIMERO. El presente decreto entrará en vigor a los treinta días siguientes a su publicación en el periódico oficial El Estado de Jalisco.
 
@@ -794,11 +794,11 @@ TERCERO. Se autoriza a la Secretaría de Planeación, Administración y Finanzas
 
 CUARTO. Para el seguimiento de los delitos derivados de la violencia contra los animales, el Fiscal General designará las agencias especializadas para su conocimiento conforme a las disposiciones legales, reglamentarias y normativas aplicables.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 25157/LX/14
+**ARTÍCULO TRANSITORIO DEL DECRETO 25157/LX/14**
 
 ARTÍCULO PRIMERO. El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25399/LX/15
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25399/LX/15**
 
 ARTÍCULO PRIMERO. El presente decreto entrará en vigor a los ciento ochenta días naturales siguientes a su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -808,11 +808,11 @@ ARTÍCULO TERCERO. Los ayuntamientos tendrán un término de noventa días para 
 
 ARTÍCULO CUARTO. Se derogan todas las disposiciones legales que se opongan al presente decreto.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 25840LXI/16
+**ARTÍCULO TRANSITORIO DEL DECRETO 25840LXI/16**
 
 ARTÍCULO ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 26742/LXI/18
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 26742/LXI/18**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco”.
 
@@ -820,21 +820,21 @@ SEGUNDO. A la publicación del presente decreto, los ayuntamientos del Estado de
 
 TERCERO. Para efectos del cumplimiento de este decreto, los ayuntamientos considerarán en su Ley de Ingresos de cada año, el cobro sobre la disposición final del cadáver animal.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 26858/LXI/18
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 26858/LXI/18**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
 SEGUNDO. Dentro de los 180 días naturales siguientes a la entrada en vigor de este decreto, las autoridades correspondientes deberán realizar las adecuaciones pertinentes en su presupuesto, reglamentos y cualquier otra disposición vinculada y necesaria para su debida aplicación.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 26927/LXI/18
+**ARTÍCULO TRANSITORIO DEL DECRETO 26927/LXI/18**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
-ARTÍCULO TRANSITORIO DEL DECRETO 27292/LXII/19
+**ARTÍCULO TRANSITORIO DEL DECRETO 27292/LXII/19**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
-ARTÍCULO TRANSITORIOS AL DECRETO 28412/LXII/2021
+**ARTÍCULO TRANSITORIOS AL DECRETO 28412/LXII/2021**
 
 ÚNICO. La presente Ley entrará en vigor un día después de su publicación en el periódico oficial “El Estado de Jalisco”.
 

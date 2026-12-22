@@ -394,7 +394,7 @@ Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la
 
 Residencia del Poder Ejecutivo Estatal, a los diecinueve días del mes de febrero del año dos mil veintiuno.
 
-A t e n t a m e n t e Cuitláhuac García Jiménez Gobernador del Estado Rúbrica.
+Atentamente Cuitláhuac García Jiménez Gobernador del Estado Rúbrica.
 
 folio 0279
 
@@ -404,7 +404,9 @@ DE COMUNICACIÓN SOCIAL PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
 NUEVA LEY
 
-T R A N S I T O R I O S PRIMERO. La presente Ley entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
+**TRANSITORIOS**
+
+PRIMERO. La presente Ley entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
 
 SEGUNDO. Los entes públicos contarán con un plazo de noventa días naturales a partir de la vigencia de esta Ley, para realizar las adecuaciones necesarias a su normatividad. TERCERO. La Coordinación General de Comunicación Social contará con un término de treinta días naturales para emitir los lineamientos y de noventa días naturales para integrar el Padrón Estatal de Medios de Comunicación conforme a esta Ley.
 

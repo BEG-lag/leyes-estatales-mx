@@ -882,7 +882,7 @@ Los trabajadores en servicio activo disfrutarán de un seguro de vida colectivo 
 
 ###### Artículo 120.
 
-¬ Las prestaciones a que se contraen los artículos 111, 112, 113, 116 y 117 de esta Ley, estarán a cargo del Ejecutivo, en tanto el Instituto de Seguridad Social de los Trabajadores al Servicio del Estado (I.S.S.T.E.Y.), asume la obligación que le corresponde de conformidad con la Ley respectiva.
+Las prestaciones a que se contraen los artículos 111, 112, 113, 116 y 117 de esta Ley, estarán a cargo del Ejecutivo, en tanto el Instituto de Seguridad Social de los Trabajadores al Servicio del Estado (I.S.S.T.E.Y.), asume la obligación que le corresponde de conformidad con la Ley respectiva.
 
 ###### Artículo 121.
 

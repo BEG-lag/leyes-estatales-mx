@@ -14,6 +14,8 @@ audit_date: '2026-12-19'
 
 # Ley de Auditoría y Control Interno de la Administración Pública de la Ciudad de México
 
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
 ###### Artículo 1.
 
 La presente Ley es de orden público e interés general, de observancia obligatoria y tiene por objeto regular dentro del nuevo marco jurídico del Sistema Anticorrupción en la Ciudad de México, la ejecución de auditoría, control interno y otras intervenciones, a fin de prevenir, supervisar y evaluar la actuación de las personas servidoras públicas, de los proveedores, prestadores de servicios, arrendadores, supervisores externos, concesionarios, permisionarios, contratistas, personas físicas o morales y particulares vinculados con las acciones que lleven a cabo las unidades responsables del gasto, respecto al ejercicio de los recursos financieros, materiales, tecnológicos y capital humano asignados para cada ejercicio presupuestal, así como el cumplimiento de los objetivos, actividades institucionales, planes, programas, metas y cualquier otro acto o gestión que realicen en las dependencias, órganos desconcentrados, delegaciones y entidades paraestatales de la Administración Pública de la Ciudad de México.
@@ -110,9 +112,7 @@ Los servidores públicos de la Secretaría, deberán guardar estricta reserva so
 
 La Secretaría y sus Unidades Administrativas deberán establecer mecanismos de supervisión, para que la información generada en el ámbito de sus atribuciones se encuentre actualizada en la Plataforma Digital en los términos señalados en los lineamientos que para tal efecto emita la Secretaría.
 
-T Í T U L O S E G U N D O
-
-D E L A S E C R E T A R Í A D E L A C O N T R A L O R Í A G E N E R A L D E L A C I U D A D D E M É X I C O
+### TÍTULO SEGUNDO · DE LA SECRETARÍA DE LA CONTRALORÍA GENERAL DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 13.
 
@@ -164,9 +164,7 @@ Las facultades y obligaciones que esta ley otorga al titular de la Secretaría, 
 
 Las Unidades Administrativas de la Secretaría serán las Subsecretarías, Coordinaciones Generales, Direcciones Generales, Direcciones Ejecutivas y Órganos Internos de Control que realizarán actividades de auditoría, control interno e intervención, en el ámbito de su competencia.
 
-T Í T U L O T E R C E R O
-
-D E L A P R O F E S I O N A L I Z A C I Ó N Y D E L S E R V I C I O P R O F E S I O N A L D E C A R R E R A
+### TÍTULO TERCERO · DE LA PROFESIONALIZACIÓN Y DEL SERVICIO PROFESIONAL DE CARRERA
 
 ###### Artículo 16.
 
@@ -194,7 +192,7 @@ La Secretaría de la Contraloría General de la Ciudad de México, a través de 
 
 A efecto de garantizar la integralidad del proceso de evaluación, las leyes fijarán los criterios y las políticas bajo los cuales se organizarán los procesos para el ingreso, capacitación, formación, certificación, desarrollo, permanencia y evaluación del desempeño de los servidores públicos; así como la garantía y respeto de sus derechos laborales.
 
-T Í T U L O C U A R T O D E L A A U D I T O R Í A I N T E R N A
+### TÍTULO CUARTO · DE LA AUDITORÍA INTERNA
 
 ###### Artículo 18.
 
@@ -284,7 +282,7 @@ En la etapa de conclusión de conformidad con la información y documentación q
 
 La Unidad Administrativa competente deberá emitir Dictamen Técnico de Auditoría en el que de manera fundada y motivada, exprese la irregularidad, la normatividad que se infringió, los elementos comprobatorios con que se acredita lo anterior, el nombre, cargo de las personas servidoras públicos que realizó la conducta infractora, debiendo anexar su expediente laboral y precisar las circunstancias de tiempo, modo y lugar del acto irregular.
 
-T Í T U L O Q U I N T O D E L C O N T R O L I N T E R N O
+### TÍTULO QUINTO · DEL CONTROL INTERNO
 
 ###### Artículo 29.
 
@@ -400,7 +398,7 @@ Para el caso que la información y la documentación no haya sido proporcionada 
 
 Las etapas de planeación, programación, ejecución, resultados y conclusión, deberán ejecutarse de conformidad con lo previsto en los Lineamientos que para tal efecto emita la Secretaría.
 
-T Í T U L O S E X T O D E L A S I N T E R V E N C I O N E S
+### TÍTULO SEXTO · DE LAS INTERVENCIONES
 
 ###### Artículo 39.
 
@@ -454,7 +452,7 @@ En caso de que se detecten inconsistencias, se deberán generar propuestas de me
 
 La etapa de conclusión consistirá en la elaboración y presentación de los resultados con las propuestas de mejora.
 
-T Í T U L O S É P T I M O D E L C O M I S A R I A D O P Ú B L I C O
+### TÍTULO SÉPTIMO · DEL COMISARIADO PÚBLICO
 
 ###### Artículo 47.
 
@@ -486,7 +484,7 @@ VII. Verificar que se calculen, enteren y retengan los impuestos y contribucione
 
 Para la validez de las sesiones ordinarias o extraordinarias de los órganos de gobierno y asambleas de accionistas de las Entidades Paraestatales, será obligatoria la presencia de un presidente, un comisario público, así como un representante del órgano interno de control, además que exista quórum legal del 50% más uno de los integrantes con derecho a voto.
 
-T Í T U L O O C T A V O D E L A C O O R D I N A C I Ó N F I S C A L I Z A D O R A
+### TÍTULO OCTAVO · DE LA COORDINACIÓN FISCALIZADORA
 
 ###### Artículo 51.
 
@@ -526,7 +524,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los treinta y un días del mes de agosto del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, FELIPE DE JESÚS GUTIÉRREZ GUTIÉRREZ.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, SALOMÓN CHERTORIVSKI WOLDENBERG.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, EDGAR OSWALDO TUNGÜI RODRÍGUEZ.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.- EL SECRETARIO DE MOVILIDAD, HÉCTOR SERRANO CORTES.- FIRMA.- EL SECRETARIO DE TURISMO, ARMANDO LÓPEZ CÁRDENAS.- FIRMA.- EL SECRETARIO DE CULTURA, EDUARDO VÁZQUEZ MARTÍN.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, HIRAM ALMEIDA ESTRADA.- FIRMA.- EL SECRETARIO DE PROTECCIÓN CIVIL, FAUSTO LUGO GARCÍA.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, AMALIA DOLORES GARCÍA MEDINA.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, MAURICIO RODRÍGUEZ ALONSO.- FIRMA.- LA SECRETARIA DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, ROSA ÍCELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- EL SECRETARIO DE FINANZAS, EDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE CIENCIA, TECNOLOGÍA E INNOVACIÓN, RENÉ RAÚL DRUCKER COLÍN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN, DIVERSAS DISPOSICIONES DE LA LEY DE AUDITORÍA Y CONTROL INTERNO DE LA ADMINISTRACIÓN PÚBLICA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE NOVIEMBRRE DE 2018.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN, DIVERSAS DISPOSICIONES DE LA LEY DE AUDITORÍA Y CONTROL INTERNO DE LA ADMINISTRACIÓN PÚBLICA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE NOVIEMBRRE DE 2018.**
 
 PRIMERO.- Publíquese el presente Decreto en la Gaceta Oficial de la Ciudad de México.
 
@@ -542,7 +540,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los veintitrés días del mes de noviembre del año dos mil dieciocho.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.- EL SECRETARIO DE GOBIERNO, GUILLERMO OROZCO LORETO.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE ADICIONA UN PÁRRAFO A LA FRACCIÓN V DEL ARTÍCULO 13 DE LA LEY DE AUDITORÍA Y CONTROL INTERNO DE LA ADMINISTRACIÓN PÚBLICA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 26 DE MARZO DE 2021.
+**TRANSITORIO DEL DECRETO POR EL QUE SE ADICIONA UN PÁRRAFO A LA FRACCIÓN V DEL ARTÍCULO 13 DE LA LEY DE AUDITORÍA Y CONTROL INTERNO DE LA ADMINISTRACIÓN PÚBLICA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 26 DE MARZO DE 2021.**
 
 PRIMERO.- Remítase a la Jefatura de Gobierno para efectos de su publicación en la Gaceta Oficial de la Ciudad de México.
 

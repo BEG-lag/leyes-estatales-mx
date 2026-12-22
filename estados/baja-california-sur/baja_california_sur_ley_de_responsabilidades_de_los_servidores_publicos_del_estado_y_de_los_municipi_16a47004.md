@@ -776,8 +776,6 @@ ARTÍCULO 154.- …
 
 El Consejo General del Instituto Estatal Electoral, a más tardar el dos de agosto del año anterior al de la elección, sesionará a efecto de aprobar y publicar la división del territorio del Estado en los Distritos Electorales Uninominales que resulten necesarios de acuerdo a las condiciones geográficas, económicas, sociales y culturales de la entidad y el número de Secciones Electorales que resulten convenientes para el apropiado desarrollo del proceso electoral, con apego a las disposiciones contempladas en el artículo 41 Fracción I de la Constitución Política del Estado.
 
-. . .
-
 ARTÍCULO 156.- El Instituto Estatal Electoral, publicará a más tardar el día 20 de agosto del año anterior al de la elección, en el Boletín Oficial del Gobierno del Estado, la convocatoria y avisos para las elecciones de Diputados; y en su caso Gobernador del Estado e integrantes de Ayuntamientos de la entidad.
 
 ARTÍCULO 157.- . . .

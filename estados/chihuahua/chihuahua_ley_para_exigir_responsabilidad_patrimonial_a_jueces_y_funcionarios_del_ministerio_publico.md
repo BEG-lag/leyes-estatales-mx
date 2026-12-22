@@ -144,7 +144,7 @@ Publicado en el Periódico Oficial del Estado No. 15 del 22 de febrero de 2017
 
 ARTÍCULO VIGÉSIMO TERCERO.- Se reforman los artículos 5 y 11, fracción I, ambos de la Ley para Exigir Responsabilidad Patrimonial a Jueces y Funcionarios del Ministerio Público.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de conformidad a lo dispuesto por el último párrafo del artículo 202 de la Constitución Política del Estado de Chihuahua.
 

@@ -4,7 +4,7 @@ slug: colima_adquisiciones_arrendamientos_y_servicios_del_sector_publico_del_est
 kind: otro
 jurisdiction: Colima
 last_reform: '2023-10-04'
-articles: 102
+articles: 104
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Adquisiciones_Servicios_Arrendamientos_04oct2023.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
@@ -253,11 +253,13 @@ Compras consolidadas y convenios marco
 
 3\. Lo previsto en los párrafos 1 y 2 de este artículo, es sin perjuicio de que los entes gubernamentales puedan agruparse para adquirir en forma consolidada sus bienes, arrendamientos o servicios.
 
-Artículo 14. Procedimientos internacionales
+###### Artículo 14.
 
-1\. En los procedimientos de contratación de carácter internacional abierto, los entes gubernamentales optarán, en igualdad de condiciones, por elempleo de los recursos humanos del país y por la adquisición y arrendamiento de bienes producidos en el país y que cuenten con el porcentaje de contenido nacional indicado en el artículo 30 fracción I de esta Ley, los cuales deberán contar, en la comparación económica de las proposiciones, con un margen hasta del quince por ciento de preferencia en el precio respecto de los bienes de importación, conforme a las reglas que establezca la Secretaría de Fomento Económico o el equivalente en cada uno de los entes gubernamentales, tomando como referencia las expedidas por la autoridad federal competente.
+Procedimientos internacionales
 
-2\. En el caso de licitación pública para la adquisición de bienes, arrendamientos o servicios que utilicen la evaluación de puntos y porcentajes, se podrán otorgar puntos a las micros, pequeñas o medianas empresas que produzcan bienes con innovación tecnológica, conforme a la constancia correspondiente emitida por el Instituto Mexicano de la Propiedad Industrial, la cual no podrá tener una vigencia mayor a cinco años. De igual manera, se podrán otorgar puntos a las empresas que hayan aplicado políticas y prácticas de igualdad de género, conforme a la certificación correspondiente emitida por las autoridades y organismos facultados para tal efecto.
+1\. En los procedimientos de contratación de carácter internacional abierto, los entes gubernamentales optarán, en igualdad de condiciones, por elempleo de los recursos humanos del país y por la adquisición y arrendamiento de bienes producidos en el país y que cuenten con el porcentaje de contenido nacional indicado en el artículo 30 fracción I de esta Ley, los cuales deberán contar, en la comparación económica de las proposiciones, con un margen hasta del quince por ciento de preferencia en el precio respecto de los bienes de importación, conforme a las reglas que establezca la Secretaría de Fomento Económico o el equivalente en cada uno de los entes gubernamentales, tomando como referencia las expedidas por la autoridad federal competente.
+
+2\. En el caso de licitación pública para la adquisición de bienes, arrendamientos o servicios que utilicen la evaluación de puntos y porcentajes, se podrán otorgar puntos a las micros, pequeñas o medianas empresas que produzcan bienes con innovación tecnológica, conforme a la constancia correspondiente emitida por el Instituto Mexicano de la Propiedad Industrial, la cual no podrá tener una vigencia mayor a cinco años. De igual manera, se podrán otorgar puntos a las empresas que hayan aplicado políticas y prácticas de igualdad de género, conforme a la certificación correspondiente emitida por las autoridades y organismos facultados para tal efecto.
 
 #### CAPÍTULO II · PLANEACIÓN, PROGRAMACIÓN Y PRESUPUESTO
 
@@ -309,7 +311,7 @@ XI. Las demás previsiones que deban tomarse en cuenta según la naturaleza y ca
 
 4\. Los municipios por conducto de sus dependencias competentes observarán en lo conducente las disposiciones previstas en el párrafo 2 de este artículo.
 
-5\. Para efectos de la fracción IX del párrafo 1 del presente artículo, los entes gubernamentales observaran lo dispuesto en el artículo 40 de la Ley de Presupuesto y Gasto Público del Estado de Colima. La información sobre estos contratos se difundirá́ a través del Sistema Electrónico de Compras Públicas.
+5\. Para efectos de la fracción IX del párrafo 1 del presente artículo, los entes gubernamentales observaran lo dispuesto en el artículo 40 de la Ley de Presupuesto y Gasto Público del Estado de Colima. La información sobre estos contratos se difundirá a través del Sistema Electrónico de Compras Públicas.
 
 ###### Artículo 17.
 
@@ -335,9 +337,11 @@ Consultorías, asesorías, estudios e investigaciones
 
 2\. Cuando se advierta la existencia de dichos trabajos y se compruebe que los mismos satisfacen los requerimientos de la dependencia, entidad o unidad administrativa, no procederá la contratación, salvo que requieran su adecuación, actualización o complemento y siempre que no se cuente con el personal capacitado o las condiciones para su realización. El titular de la dependencia, entidad o unidad administrativa que requiera el servicio y sea responsable según su reglamentación orgánica, justificará debidamente lo anterior.
 
-Artículo 20. Disposiciones del Presupuesto de Egresos
+###### Artículo 20.
 
-1\. La planeación, programación, presupuestación y el gasto de las adquisiciones, arrendamientos y servicios se sujetará a las disposiciones específicas del Presupuesto de Egresos que corresponda a cada ente gubernamental, así como a lo previsto en la Ley de Presupuesto y Gasto Público del Estado de Colima, la Ley de Disciplina Financiera para las Entidades Federativas y los Municipios y demás disposiciones aplicables.
+Disposiciones del Presupuesto de Egresos
+
+1\. La planeación, programación, presupuestación y el gasto de las adquisiciones, arrendamientos y servicios se sujetará a las disposiciones específicas del Presupuesto de Egresos que corresponda a cada ente gubernamental, así como a lo previsto en la Ley de Presupuesto y Gasto Público del Estado de Colima, la Ley de Disciplina Financiera para las Entidades Federativas y los Municipios y demás disposiciones aplicables.
 
 ###### Artículo 21.
 
@@ -365,7 +369,7 @@ III. Definir los lineamientos sobre los métodos de evaluación que corresponder
 
 IV. Conocer del avance programático presupuestal en la materia, con objeto de proponerlas medidas correctivas que procedan, a efecto de asegurar el cumplimiento de los programas autorizados;
 
-V. Analizar trimestralmente el informe de la conclusión y resultados generales de las contrataciones que se realicen y, en su caso, recomendar las medidas necesarias para verificar que los programas y presupuesto de adquisiciones, arrendamientos y servicios se ejecuten en tiempo y forma, así como proponer medidas tendientes a mejorar o corregir sus procesos de contratación y ejecución;
+V. Analizar trimestralmente el informe de la conclusión y resultados generales de las contrataciones que se realicen y, en su caso, recomendar las medidas necesarias para verificar que los programas y presupuesto de adquisiciones, arrendamientos y servicios se ejecuten en tiempo y forma, así como proponer medidas tendientes a mejorar o corregir sus procesos de contratación y ejecución;
 
 VI. Autorizar, cuando se justifique, la creación de los subcomités de adquisiciones, arrendamientos y servicios, así como aprobar la integración y funcionamiento de los mismos;
 
@@ -373,19 +377,19 @@ VI. Autorizar, cuando se justifique, la creación de los subcomités de adquisic
 
 VII. Autorizar, previamente a la iniciación del procedimiento, sobre la procedencia de no celebrar licitaciones públicas por encontrarse en alguno de los supuestos de excepción previstos en el artículo 45 de esta Ley, salvo en los casos de las fracciones II, V y XIX del propio precepto, en cuyo caso se deberá informar al propio comité una vez concluida la contratación respectiva. Dicha función también podrá ser ejercida directamente por el titular de la dependencia o el órgano de gobierno de la entidad;
 
-VIII. Elaborar y aprobar el Manual de Integración y Funcionamiento del Comité de Adquisiciones, en el cual se deberán considerar cuando menos las siguientes bases:
+VIII. Elaborar y aprobar el Manual de Integración y Funcionamiento del Comité de Adquisiciones, en el cual se deberán considerar cuando menos las siguientes bases:
 
-a) Será presidido por el Secretario de Administración y Gestión Pública, para el caso del Poder Ejecutivo y por el Oficial Mayor o equivalente en el resto de los entes gubernamentales;
+a) Será presidido por el Secretario de Administración y Gestión Pública, para el caso del Poder Ejecutivo y por el Oficial Mayor o equivalente en el resto de los entes gubernamentales;
 
-b) Los vocales titulares deberán tener un nivel jerárquico mínimo de director general o equivalente;
+b) Los vocales titulares deberán tener un nivel jerárquico mínimo de director general o equivalente;
 
-c) El número total de miembros del Comité deberá ser impar, quienes invariablemente deberán emitir su voto en cada uno de los asuntos que se sometan a su consideración;
+c) El número total de miembros del Comité deberá ser impar, quienes invariablemente deberán emitir su voto en cada uno de los asuntos que se sometan a su consideración;
 
-d) El área jurídica y el Órgano Interno de Control de la dependencia o entidad, deberán asistir a las sesiones del Comité, como asesor, con voz pero sin voto, debiendo pronunciarse de manera razonada en los asuntos que conozca el Comité. Los asesores titulares no podrán tener un nivel jerárquico inferior al de director general o equivalente;
+d) El área jurídica y el Órgano Interno de Control de la dependencia o entidad, deberán asistir a las sesiones del Comité, como asesor, con voz pero sin voto, debiendo pronunciarse de manera razonada en los asuntos que conozca el Comité. Los asesores titulares no podrán tener un nivel jerárquico inferior al de director general o equivalente;
 
-e) El Comité deberá dictaminar en la misma sesión los asuntos que se presenten a su consideración; el Reglamento de esta Ley establecerá las bases conforme a las cuales los comités podrán de manera excepcional dictaminar los asuntos en una siguiente sesión; y
+e) El Comité deberá dictaminar en la misma sesión los asuntos que se presenten a su consideración; el Reglamento de esta Ley establecerá las bases conforme a las cuales los comités podrán de manera excepcional dictaminar los asuntos en una siguiente sesión; y
 
-f) Los integrantes del Comité con derecho a voz y voto, así como los asesores del mismo, podrán designar por escrito a sus respectivos suplentes, los que no deberán tener un nivel jerárquico inferior a director de área; y
+f) Los integrantes del Comité con derecho a voz y voto, así como los asesores del mismo, podrán designar por escrito a sus respectivos suplentes, los que no deberán tener un nivel jerárquico inferior a director de área; y
 
 IX. Las demás que establezca el Reglamento de esta Ley.
 
@@ -879,13 +883,13 @@ Licitación desierta
 
 1\. Los entes gubernamentales procederán a declarar desierta una licitación cuando las propuestas presentadas no reúnan los requisitos de las bases de la licitación o sus precios no fueren aceptables, y expedirán una segunda convocatoria.
 
-2\. En los casos en que no existan proveedores nacionales, en las políticas, bases y lineamientos podrá́ establecerse un porcentaje menor al utilizado para determinar el precio no aceptable, sin que el mismo pueda ser inferior al cinco por ciento. Los resultados de la investigación y del cálculo para determinar la inaceptabilidad del precio ofertado se incluirán en el fallo a que alude el artículo 41 de esta Ley.
+2\. En los casos en que no existan proveedores nacionales, en las políticas, bases y lineamientos podrá establecerse un porcentaje menor al utilizado para determinar el precio no aceptable, sin que el mismo pueda ser inferior al cinco por ciento. Los resultados de la investigación y del cálculo para determinar la inaceptabilidad del precio ofertado se incluirán en el fallo a que alude el artículo 41 de esta Ley.
 
-3\. Cuando se declare desierta una licitación o alguna partida y persista la necesidad de contratar con el carácter y requisitos solicitados en la primera licitación, el ente gubernamental podrá́ emitir una segunda convocatoria, o bien optar por el supuesto de excepción previsto en el artículo 45 fracción VIII de esta Ley. Cuando los requisitos o el carácter sea modificado con respecto a la primera convocatoria, se deberá́ convocar a un nuevo procedimiento.
+3\. Cuando se declare desierta una licitación o alguna partida y persista la necesidad de contratar con el carácter y requisitos solicitados en la primera licitación, el ente gubernamental podrá emitir una segunda convocatoria, o bien optar por el supuesto de excepción previsto en el artículo 45 fracción VIII de esta Ley. Cuando los requisitos o el carácter sea modificado con respecto a la primera convocatoria, se deberá convocar a un nuevo procedimiento.
 
-4\. Los entes gubernamentales podrán cancelar una licitación, partidas o conceptos incluidos en éstas, cuando se presente caso fortuito; fuerza mayor; existan circunstancias justificadas que extingan la necesidad para adquirir los bienes, arrendamientos o servicios, o que de continuarse con el procedimiento se pudiera ocasionar un daño o perjuicio a la propia dependencia o entidad. La determinación de dar por cancelada la licitación, partidas o conceptos, deberá́ precisar el acontecimiento que motiva la decisión, la cual se hará́ del conocimiento de los licitantes, y no será́ procedente contra ella recurso alguno, sin embargo, podrán interponer la inconformidad en términos del Capítulo VI de esta Ley.
+4\. Los entes gubernamentales podrán cancelar una licitación, partidas o conceptos incluidos en éstas, cuando se presente caso fortuito; fuerza mayor; existan circunstancias justificadas que extingan la necesidad para adquirir los bienes, arrendamientos o servicios, o que de continuarse con el procedimiento se pudiera ocasionar un daño o perjuicio a la propia dependencia o entidad. La determinación de dar por cancelada la licitación, partidas o conceptos, deberá precisar el acontecimiento que motiva la decisión, la cual se hará del conocimiento de los licitantes, y no será procedente contra ella recurso alguno, sin embargo, podrán interponer la inconformidad en términos del Capítulo VI de esta Ley.
 
-5\. Salvo en las cancelaciones por caso fortuito y fuerza mayor, la dependencia o entidad cubrirá́ a los licitantes los gastos no recuperables que, en su caso, procedan en términos de lo dispuesto por el Reglamento de esta Ley.
+5\. Salvo en las cancelaciones por caso fortuito y fuerza mayor, la dependencia o entidad cubrirá a los licitantes los gastos no recuperables que, en su caso, procedan en términos de lo dispuesto por el Reglamento de esta Ley.
 
 ###### Artículo 43.
 

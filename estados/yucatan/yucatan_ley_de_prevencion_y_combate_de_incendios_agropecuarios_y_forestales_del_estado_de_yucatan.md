@@ -544,7 +544,7 @@ Publicado en el Diario Oficial el 7 de Mayo de 2009
 
 ARTÍCULO ÚNICO.- Se reforma la denominación de la Ley, se reforman las fracciones II, III, IX, X y XI, y se adiciona la fracción XII al artículo 4; se reforman los incisos b), c) y d) de la fracción II del artículo 5; se reforma el primer párrafo del artículo 6 y se reforman los incisos e) y j) de la fracción I y los incisos a), c) y d) de la fracción II, se reforma la fracción IV, se derogan las fracciones III y V y se adiciona un último párrafo; se reforma el artículo 9, se reforman los incisos a) y b) de la fracción III del artículo 10, se reforma el artículo 18; se reforma el primer párrafo y la fracción V del artículo 19; se reforma el primer párrafo y fracción III del artículo 52; se adiciona el artículo 52 Bis, se reforman los artículos 53 y 56, todos de la Ley de Prevención y Combate de Incendios del Estado de Yucatán, para quedar como siguen:
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 ARTÍCULO PRIMERO.- Este decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -802,7 +802,7 @@ Artículo cuadragésimo tercero. Se reforma el inciso d) y se adiciona el inciso
 
 Artículo cuadragésimo cuarto. Se deroga el inciso c) de la fracción IV del artículo 25 de la Ley de Salud Mental del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s:**
+**Transitorio s:**
 
 Artículo primero. Entrada en vigor
 

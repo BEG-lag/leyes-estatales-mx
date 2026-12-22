@@ -4,7 +4,7 @@ slug: puebla_ley_de_coordinacion_hacendaria_del_estado_de_puebla_y_sus_municipio
 kind: ley
 jurisdiction: Puebla
 last_reform: '2026-03-15'
-articles: 152
+articles: 159
 source: https://ojp.puebla.gob.mx/media/k2/attachments/Ley_de_Coordinacion_Hacendaria_del_Estado_de_Puebla_y_sus_Municipios_T2_18022025_1.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
@@ -100,7 +100,9 @@ En las relaciones de los Gobiernos Federal y Estatal, derivadas del Sistema Naci
 
 *Párrafo derogado el 19/mar/2014.*
 
-ARTÍCULO 116 El Ejecutivo del Estado y los Ayuntamientos, participarán en el desarrollo y consolidación del Sistema de Coordinación Hacendaria del Estado y sus Municipios, a través de los organismos que resulten necesarios y de conformidad con los lineamientos que para tales efectos emita la Secretaría de Finanzas y Administración, los cuales establecerán como mínimo lo siguiente:
+###### ARTÍCULO 11.
+
+El Ejecutivo del Estado y los Ayuntamientos, participarán en el desarrollo y consolidación del Sistema de Coordinación Hacendaria del Estado y sus Municipios, a través de los organismos que resulten necesarios y de conformidad con los lineamientos que para tales efectos emita la Secretaría de Finanzas y Administración, los cuales establecerán como mínimo lo siguiente:
 
 I.- Los organismos que habrán de constituirse;
 
@@ -230,17 +232,27 @@ Se deroga.
 
 #### CAPÍTULO IV · DE LA COORDINACIÓN Y COLABORACIÓN ADMINISTRATIVA EN PATRIMONIO
 
-ARTÍCULO 3531 Se deroga.
+###### ARTÍCULO 35.
 
-ARTÍCULO 3632 Se deroga.
+Se deroga.
 
-ARTÍCULO 3733 Se deroga.
+###### ARTÍCULO 36.
+
+Se deroga.
+
+###### ARTÍCULO 37.
+
+Se deroga.
 
 #### CAPÍTULO V · DE LA COORDINACIÓN Y COLABORACIÓN ADMINISTRATIVA EN DEUDA PÚBLICA
 
-ARTÍCULO 3834 Se deroga.
+###### ARTÍCULO 38.
 
-ARTÍCULO 3935 Se deroga.
+Se deroga.
+
+###### ARTÍCULO 39.
+
+Se deroga.
 
 *Artículo derogado el 19/mar/2014.*
 
@@ -267,6 +279,8 @@ El Estado, por conducto de la Secretaría de Finanzas y Administración, podrá 
 Lo anterior, sin perjuicio de cumplir con los fines de las afectaciones que, como fuente de pago y/o garantía hubieren realizado los Municipios a favor de sus acreedores, en términos de la legislación aplicable.
 
 Se deroga.
+
+*Artículo reformado el 19/mar/2014.*
 
 *Párrafo reformado el 19/mar/2014.*
 
@@ -1114,6 +1128,8 @@ VII. De Aportaciones para la Seguridad Pública del Estado; y
 
 VIII. De Aportaciones para el Fortalecimiento de la Entidad Federativa.
 
+*Artículo derogado el 19/mar/2014.*
+
 *Párrafo derogado el 19/mar/2014.*
 
 *Fracción reformada el 19/mar/2014.*
@@ -1242,6 +1258,8 @@ En el ejercicio de los recursos que de este Fondo correspondan al Estado y los M
 
 I a V.- Se deroga.
 
+*Artículo derogado el 19/mar/2014.*
+
 *Párrafo reformado el 19/mar/2014.*
 
 *Fracciones derogadas el 19/mar/2014.*
@@ -1256,7 +1274,9 @@ II. Fondo de Aportaciones para la Infraestructura Social Municipal y de las Dema
 
 ##### SECCIÓN I · DEL FONDO DE APORTACIONES PARA LA INFRAESTRUCTURA SOCIAL PARA LAS ENTIDADES
 
-ARTÍCULO 9580 Los recursos del Fondo para la Infraestructura Social para las Entidades, se ejercerán por el Ejecutivo del Estado y serán destinados a la realización de obras y acciones que beneficien preferentemente a la población de los municipios, demarcaciones territoriales y localidades que presenten mayores niveles de rezago social y pobreza extrema en la Entidad, conforme a las disposiciones, lineamientos y demás instrumentos que para tales efectos se emitan.
+###### ARTÍCULO 95.
+
+Los recursos del Fondo para la Infraestructura Social para las Entidades, se ejercerán por el Ejecutivo del Estado y serán destinados a la realización de obras y acciones que beneficien preferentemente a la población de los municipios, demarcaciones territoriales y localidades que presenten mayores niveles de rezago social y pobreza extrema en la Entidad, conforme a las disposiciones, lineamientos y demás instrumentos que para tales efectos se emitan.
 
 ###### ARTÍCULO 96.
 
@@ -1301,6 +1321,12 @@ I a VIII.- Se derogan.
 Los Municipios procurarán elaborar un programa de obras y acciones a financiar con recursos de este Fondo, el cual deberá ser congruente
 
 *Denominación reformada el 19/mar/2014.*
+
+*Artículo reformado el 19/mar/2014.*
+
+*Artículo derogado el 19/mar/2014.*
+
+*Artículo derogado el 19/mar/2014.*
 
 *Párrafo reformado el 19/mar/2014.*
 
@@ -1728,7 +1754,7 @@ Se deroga.
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, que expide la LEY DE COORDINACIÓN HACENDARIA DEL ESTADO DE PUEBLA Y SUS MUNICIPIOS; publicado en el Periódico Oficial del Estado, el viernes 20 de marzo de 2009, Número 8, Cuarta Sección, Tomo CDVII) PRIMERO.- La presente Ley deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.
+**(Del DECRETO del Honorable Congreso del Estado, que expide la LEY DE COORDINACIÓN HACENDARIA DEL ESTADO DE PUEBLA Y SUS MUNICIPIOS; publicado en el Periódico Oficial del Estado, el viernes 20 de marzo de 2009, Número 8, Cuarta Sección, Tomo CDVII) PRIMERO.- La presente Ley deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.**
 
 SEGUNDO.- Se abroga la Ley para el Federalismo Hacendario del Estado de Puebla, publicada en el Periódico Oficial del Estado de fecha 28 de enero de 1998.
 
@@ -1762,7 +1788,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley de Coordinación Hacendaria del Estado de Puebla y sus Municipios; publicado en el Periódico Oficial del Estado, el viernes 31 de agosto de 2018, Número 23, Tercera Sección, Tomo DXX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley de Coordinación Hacendaria del Estado de Puebla y sus Municipios; publicado en el Periódico Oficial del Estado, el viernes 31 de agosto de 2018, Número 23, Tercera Sección, Tomo DXX).**
 
 PRIMERO. El presente Decreto deberá ser publicado en el Periódico Oficial del Estado y entrará en vigor a partir del día primero de enero de dos mil diecinueve.
 
@@ -1776,7 +1802,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona el artículo 56 Bis a la Ley de Coordinación Hacendaria del Estado de Puebla y sus Municipios, publicado en el Periódico Oficial del Estado, el viernes 11 de diciembre de 2020, Número 9, Cuarta Sección, Tomo DXLVIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona el artículo 56 Bis a la Ley de Coordinación Hacendaria del Estado de Puebla y sus Municipios, publicado en el Periódico Oficial del Estado, el viernes 11 de diciembre de 2020, Número 9, Cuarta Sección, Tomo DXLVIII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1824,7 +1850,7 @@ Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III 
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones II, III, IV y el párrafo tercero del artículo 78, y adiciona la fracción V al 78 de la Ley de Planeación para el Desarrollo del Estado de Puebla; reforma las fracciones II, III, IV y el párrafo tercero del artículo 135 y adiciona la fracción V al 135 de la Ley de Coordinación Hacendaria del Estado de Puebla y sus Municipios; así como reforma la fracción III del artículo 116 de la Ley Orgánica Municipal; publicado en el Periódico Oficial del Estado, el viernes 25 de agosto de 2023, Número 19, Segunda Edición Vespertina, Tomo DLXXX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones II, III, IV y el párrafo tercero del artículo 78, y adiciona la fracción V al 78 de la Ley de Planeación para el Desarrollo del Estado de Puebla; reforma las fracciones II, III, IV y el párrafo tercero del artículo 135 y adiciona la fracción V al 135 de la Ley de Coordinación Hacendaria del Estado de Puebla y sus Municipios; así como reforma la fracción III del artículo 116 de la Ley Orgánica Municipal; publicado en el Periódico Oficial del Estado, el viernes 25 de agosto de 2023, Número 19, Segunda Edición Vespertina, Tomo DLXXX).**
 
 PRIMERO. El presente Decreto entrará en vigor al día hábil siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1836,7 +1862,7 @@ Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley de Coordinación Hacendaria del Estado de Puebla y sus Municipios; publicado en el Periódico Oficial del Estado, el martes 18 de febrero de 2025, Número 11, Segunda Sección, Tomo DXCVIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley de Coordinación Hacendaria del Estado de Puebla y sus Municipios; publicado en el Periódico Oficial del Estado, el martes 18 de febrero de 2025, Número 11, Segunda Sección, Tomo DXCVIII).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.
 
@@ -1848,7 +1874,7 @@ Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que se reforman el primer párrafo del artículo 53; el artículo 54; el tercero, cuarto y quinto párrafo del artículo 57 TER, y el tercer y quinto párrafos del artículo 57 SEXIES y se adicionan el segundo párrafo al artículo 51, el artículo 53 BIS, y el sexto, séptimo y octavo párrafo al artículo 57 TER todos de la Ley de Coordinación Hacendaria del Estado de Puebla y sus Municipios; publicado en el Periódico Oficial del Estado, el domingo 15 de marzo de 2026, Número 11, Tercera Sección, Tomo DCXI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que se reforman el primer párrafo del artículo 53; el artículo 54; el tercero, cuarto y quinto párrafo del artículo 57 TER, y el tercer y quinto párrafos del artículo 57 SEXIES y se adicionan el segundo párrafo al artículo 51, el artículo 53 BIS, y el sexto, séptimo y octavo párrafo al artículo 57 TER todos de la Ley de Coordinación Hacendaria del Estado de Puebla y sus Municipios; publicado en el Periódico Oficial del Estado, el domingo 15 de marzo de 2026, Número 11, Tercera Sección, Tomo DCXI).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.
 

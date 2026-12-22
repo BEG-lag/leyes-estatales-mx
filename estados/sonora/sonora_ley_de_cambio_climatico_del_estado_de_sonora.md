@@ -646,7 +646,7 @@ A P E N D I C E
 
 LEY No. 199.-B. O. 43 Sección VII, de fecha 27 de noviembre de 2017.
 
-I N D I C E
+INDICE
 
 LEY DE CAMBIO CLIMÁTICO DEL ESTADO DE SONORA 12
 

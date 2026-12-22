@@ -238,7 +238,7 @@ XXIV. Normas Técnicas Ambientales en materia de Residuos: Circular expedida por
 
 *Fracción recorrida (antes XXIII) POE 22-12-2023*
 
-XXV. Plan de Manejo: Instrumento cuyo objetivo es minimizar la generación y maximizar la valorización de residuos sólidos urbanos, residuos de manejo especial y residuos peligrosos específicos, bajo criterios de eficiencia ambiental, tecnológica, económica y social, con fundamento en el Diagnóstico Básico para la Gestión Integral de Residuos, diseñado bajo los principios de responsabilidad compartida y manejo integral, que considera el conjunto de acciones, procedimientos y medios viables e involucra a productores, importadores, exportadores, distribuidores, comerciantes, consumidores, usuarios de subproductos y grandes generadores de residuos, según corresponda, así́ como a los tres niveles de gobierno.
+XXV. Plan de Manejo: Instrumento cuyo objetivo es minimizar la generación y maximizar la valorización de residuos sólidos urbanos, residuos de manejo especial y residuos peligrosos específicos, bajo criterios de eficiencia ambiental, tecnológica, económica y social, con fundamento en el Diagnóstico Básico para la Gestión Integral de Residuos, diseñado bajo los principios de responsabilidad compartida y manejo integral, que considera el conjunto de acciones, procedimientos y medios viables e involucra a productores, importadores, exportadores, distribuidores, comerciantes, consumidores, usuarios de subproductos y grandes generadores de residuos, según corresponda, así como a los tres niveles de gobierno.
 
 *Fracción recorrida (antes XXIV) POE 22-12-2023*
 
@@ -300,7 +300,7 @@ XXXI. Programa Municipal: Programa Municipal para la Prevención, Gestión Integ
 
 *Fracción recorrida (antes XXX) POE 22-12-2023*
 
-XXXII. Reciclaje: Transformación de los residuos a través de distintos procesos que permiten restituir su valor económico, evitando así́ su disposición final, siempre y cuando esta restitución favorezca un ahorro de energía y materias primas sin perjuicio para la salud, los ecosistemas o sus elementos.
+XXXII. Reciclaje: Transformación de los residuos a través de distintos procesos que permiten restituir su valor económico, evitando así su disposición final, siempre y cuando esta restitución favorezca un ahorro de energía y materias primas sin perjuicio para la salud, los ecosistemas o sus elementos.
 
 *Fracción recorrida (antes XXXI) POE 22-12-2023*
 
@@ -1808,7 +1808,7 @@ Lic. María Cristina Torres Gómez. C. Aurora Concepción Pool Cauich.
 
 DECRETO 200 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 22 DE DICIEMBRE DE 2023.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO. El presente decreto entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 

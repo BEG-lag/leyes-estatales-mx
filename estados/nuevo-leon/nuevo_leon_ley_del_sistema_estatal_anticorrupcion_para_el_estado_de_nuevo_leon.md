@@ -898,7 +898,7 @@ https://www2.scjn.gob.mx/ConsultaTematica/PaginasPub/DetallePub.aspx?AsuntoID=21
 
 P.O. 20 DE MAYO DE 2022. DEC. 160. ART. 43
 
-PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
 SEGUNDO.- Dentro de los ciento ochenta días siguientes a la entrada en vigor del presente Decreto, los municipios deberán realizar las adecuaciones normativas correspondientes.
 

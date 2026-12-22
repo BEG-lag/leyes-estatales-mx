@@ -3984,39 +3984,15 @@ Concepto
 
 105’856,268
 
-\-
-
-\-
-
-\-
-
 A. Impuestos
 
 18’306,020
 
 19’986,739
 
-\-
-
-\-
-
-\-
-
 B. Cuotas y Aportaciones de Seguridad Social
 
-\-
-
-\-
-
-\-
-
 C. Contribuciones de Mejoras
-
-\-
-
-\-
-
-\-
 
 D. Derechos
 
@@ -4024,23 +4000,11 @@ D. Derechos
 
 20’428,539
 
-\-
-
-\-
-
-\-
-
 E. Productos
 
 2’869,940
 
 2’635,677
-
-\-
-
-\-
-
-\-
 
 F. Aprovechamientos
 
@@ -4048,19 +4012,7 @@ F. Aprovechamientos
 
 358,242
 
-\-
-
-\-
-
-\-
-
 G. Ingresos por Venta de Bienes y Prestación de Servicios
-
-\-
-
-\-
-
-\-
 
 H. Participaciones
 
@@ -4068,51 +4020,13 @@ H. Participaciones
 
 62’447,071
 
-\-
-
-\-
-
-\-
-
 I. Incentivos Derivados de la Colaboración Fiscal
-
-\-
-
-\-
-
-\-
-
-\-
 
 J. Transferencias y Asignaciones
 
-\-
-
-\-
-
-\-
-
-\-
-
 K. Convenios
 
-\-
-
-\-
-
-\-
-
-\-
-
 L. Otros Ingresos de Libre Disposición
-
-\-
-
-\-
-
-\-
-
-\-
 
 2\. Transferencias Federales Etiquetadas
 
@@ -4120,83 +4034,23 @@ L. Otros Ingresos de Libre Disposición
 
 27’733,705
 
-\-
-
-\-
-
-\-
-
 A. Aportaciones
 
 27’319,529
 
 27’733,705
 
-\-
-
-\-
-
-\-
-
 B. Convenios
-
-\-
-
-\-
-
-\-
-
-\-
 
 C. Fondos Distintos de Aportaciones
 
-\-
-
-\-
-
-\-
-
-\-
-
 D. Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones
-
-\-
-
-\-
-
-\-
-
-\-
 
 E. Otras Transferencias Federales Etiquetadas
 
-\-
-
-\-
-
-\-
-
-\-
-
 3\. Ingresos Derivados de Financiamientos
 
-\-
-
-\-
-
-\-
-
-\-
-
 A. Ingresos Derivados de Financiamientos
-
-\-
-
-\-
-
-\-
-
-\-
 
 4\. Total de Ingresos Proyectados
 
@@ -4204,33 +4058,11 @@ A. Ingresos Derivados de Financiamientos
 
 133’589,973
 
-\-
-
-\-
-
-\-
-
 Datos Informativos
 
 1\. Ingresos Derivados de Financiamientos con Fuente de Pago de Recursos de Libre Disposición \*\*
 
-\-
-
-\-
-
-\-
-
-\-
-
 2\. Ingresos Derivados de Financiamientos con Fuente de Pago de Transferencias Federales Etiquetadas
-
-\-
-
-\-
-
-\-
-
-\-
 
 3\. Ingresos Derivados de Financiamiento
 

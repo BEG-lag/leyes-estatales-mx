@@ -1362,7 +1362,7 @@ En el procedimiento de constitución de estas garantías se observarán en cuant
 
 Artículo Único.- En lo no previsto por esta Ley, se aplicará supletoriamente lo establecido por el Código Fiscal y la Ley General de Hacienda para los Municipios, ambas del Estado de Yucatán.
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 ARTÍCULO PRIMERO.- El presente Decreto y las leyes contenidas en él, entrarán en vigor el día primero de enero del año dos mil once previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 

@@ -354,7 +354,7 @@ el 21 de septiembre de 2009
 
 ARTÍCULO ÚNICO.- Se reforman las fracciones IV y V y se adiciona la fracción VI al artículo 2; se reforma la fracción III del artículo 3; se reforman las fracciones I, II, III, IV y V y se adicionan las VI, VII y VIII y tres párrafos al artículo 6; se reforman las fracciones IV, VIII y XII, se adiciona la fracción XIII y se deroga la fracción VII del artículo 7; se reforma el artículo 9, 10 y 11; se reforman las fracciones I, II y III y se adiciona la fracción IV al artículo 12; se reforman las fracciones I, VII, X, XI y XII y se deroga la fracción VIII del artículo 13; Se reforma el artículo 14; se reforma el primer párrafo y las fracciones IX y X y se adiciona la fracción XI al artículo 16; se adiciona el artículo 16 Bis; se reforma la fracción II del artículo 17; se reforma el artículo 18 y 19; se adiciona el Capítulo VI denominado “Del Régimen Laboral” que contiene el artículo 21; todos de la Ley que crea el Colegio de Estudios Científicos y Tecnológicos del Estado de Yucatán, para quedar en los siguientes términos:
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 ARTÍCULO PRIMERO.- Este decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 

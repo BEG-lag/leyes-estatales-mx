@@ -2124,7 +2124,7 @@ El Secretario General de Gobierno
 
 C. Gerardo O. Vargas Landeros.
 
-TRANSITORIOS DE LAS REFORMAS
+**TRANSITORIOS DE LAS REFORMAS**
 
 (Del Decreto No. 380, publicado en el P.O. No. 019 Primera Sección de fecha 09 de febrero de 2018).
 

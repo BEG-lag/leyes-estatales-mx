@@ -4,7 +4,7 @@ slug: colima_ganaderia_del_estado_de_colima_ley_de
 kind: otro
 jurisdiction: Colima
 last_reform: '2016-11-22'
-articles: 150
+articles: 151
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/ganaderia_22nov2016.doc
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
@@ -315,7 +315,9 @@ Las organizaciones ganaderas tendrán por objeto representar ante toda clase de 
 
 #### CAPÍTULO V · DE LA INSPECCIÓN GANADERA
 
-ARÍTCULO 18.- Se crea un cuerpo de Inspectores de Ganadería nombrados por la Secretaría, con una asignación territorial determinada y dependientes de ésta, conforme se establece para cada una de las siguientes zonas:
+###### ARTÍCULO 18.
+
+Se crea un cuerpo de Inspectores de Ganadería nombrados por la Secretaría, con una asignación territorial determinada y dependientes de ésta, conforme se establece para cada una de las siguientes zonas:
 
 Zona I.- Colima, Villa de Álvarez y Coquimatlán.
 

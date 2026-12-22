@@ -4435,5 +4435,3 @@ APROBACIÓN: 28 de noviembre de 2025
 PUBLICACIÓN: 23 de diciembre de 2025 sec. XXXVI
 
 VIGENCIA: 1 de enero de 2026
-
-PAGE \\\* MERGEFORMAT99

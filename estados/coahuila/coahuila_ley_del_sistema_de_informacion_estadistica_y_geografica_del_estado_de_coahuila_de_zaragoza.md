@@ -62,7 +62,7 @@ XV. Servicio Público Estatal de Información Estadística y Geográfica: se ref
 
 *REFORMADA, P.O. 27 DE NOVIEMBRE DE 2020*
 
-XVI. Unidades: las dependencias y entidades que integran la Administración Pública Estatal, así́ como las dependencias y entidades de los municipios, de la Administración Pública Federal, del INEGI, de los poderes Legislativo y Judicial del Estado, y de los organismos constitucionales autónomos que cuenten con atribuciones para desarrollar Actividades Estadísticas y Geográficas, o que cuenten con registros administrativos que permitan obtener Información Estatal;
+XVI. Unidades: las dependencias y entidades que integran la Administración Pública Estatal, así como las dependencias y entidades de los municipios, de la Administración Pública Federal, del INEGI, de los poderes Legislativo y Judicial del Estado, y de los organismos constitucionales autónomos que cuenten con atribuciones para desarrollar Actividades Estadísticas y Geográficas, o que cuenten con registros administrativos que permitan obtener Información Estatal;
 
 ##### SECCIÓN SEGUNDA · Autoridades en materia de Información Estadística y Geográfica
 
@@ -254,7 +254,7 @@ La Coordinación, en acuerdo con el Comité, podrá crear otros Subsistemas que 
 
 ###### Artículo 19.
 
-Las Unidades que cuenten con atribuciones para desarrollar actividades estadísticas y geográficas de la Administración Pública Estatal, las de los Poderes Legislativo y Judicial del Estado, de los organismos constitucionales autónomos, de los municipios y las del gobierno Federal y el INEGI, en los términos convenidos, así́ como otras instituciones académicas o particulares invitadas, se integraran al Sistema bajo la coordinación, principios y normas que para tales fines establece esta ley y su reglamento, los cuales serán ejecutados por la Secretaría a través de la Coordinación.
+Las Unidades que cuenten con atribuciones para desarrollar actividades estadísticas y geográficas de la Administración Pública Estatal, las de los Poderes Legislativo y Judicial del Estado, de los organismos constitucionales autónomos, de los municipios y las del gobierno Federal y el INEGI, en los términos convenidos, así como otras instituciones académicas o particulares invitadas, se integraran al Sistema bajo la coordinación, principios y normas que para tales fines establece esta ley y su reglamento, los cuales serán ejecutados por la Secretaría a través de la Coordinación.
 
 ###### Artículo 20.
 

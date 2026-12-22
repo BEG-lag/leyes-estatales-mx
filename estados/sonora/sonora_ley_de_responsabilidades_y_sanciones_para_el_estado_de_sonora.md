@@ -2128,15 +2128,15 @@ ARTÍCULO QUINTO.- Todos aquellos Entes Públicos obligados a garantizar el cump
 
 ARTÍCULO SEXTO.- Los procedimientos iniciados por las autoridades con anterioridad a la entrada en vigor de esta Ley, serán concluidos conforme a las disposiciones aplicables vigentes a su inicio.
 
-TRANSITORIOS DEL DECRETO 96
+**TRANSITORIOS DEL DECRETO 96**
 
 ARTÍCULO PRIMERO.- La presente Ley entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 140
+**TRANSITORIO DEL DECRETO 140**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 18
+**TRANSITORIOS DEL DECRETO 18**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -2150,11 +2150,11 @@ El o la Titular de la Secretaría Anticorrupción y Buen Gobierno, en el ámbito
 
 ARTÍCULO CUARTO. Los asuntos en trámite que son atendidos por las dependencias que modifican su denominación o atribuciones en virtud de la entrada en vigor al presente ordenamiento, serán atendidos y resueltos por las unidades administrativas a las que se les otorga la competencia y atribución correspondiente, de conformidad con las disposiciones aplicables.
 
-TRANSITORIO DEL DECRETO 94
+**TRANSITORIO DEL DECRETO 94**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 110
+**TRANSITORIOS DEL DECRETO 110**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -2174,7 +2174,7 @@ DECRETO No. 94; B. O. 17, Sección IX; de fecha 26 de febrero de 2026, que adici
 
 DECRETO No. 110; B. O. 40, Sección II; de fecha 18 de mayo de 2026, que se adicionan un artículo 14 Bis, al Capitulo III, del Título Primero; y los artículos 69 Ter y 69 Quater, al Capítulo II, del Título Tercero.
 
-Í N D I C E
+ÍNDICE
 
 LEY DE RESPONSABILIDADES Y SANCIONES PARA 5
 

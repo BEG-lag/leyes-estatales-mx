@@ -1175,7 +1175,7 @@ III. El personal técnico y administrativo que determine el Pleno y autorice el 
 
 Son obligaciones y atribuciones del Director General las mencionadas en el artículo 118 de la Ley y las que con posterioridad acuerde el Pleno del Supremo Tribunal de Justicia.
 
-Artículo1 160. Son obligaciones y atribuciones del Jefe de la Unidad Departamental de Control y Situación patrimonial:
+Artículo 1 160. Son obligaciones y atribuciones del Jefe de la Unidad Departamental de Control y Situación patrimonial:
 
 I. Controlar los bienes que integran el patrimonio físico del Poder Judicial, a través de la identificación, codificación, registro y resguardo respectivos;
 

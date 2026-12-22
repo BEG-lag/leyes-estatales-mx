@@ -496,7 +496,7 @@ Juan Sabines Guerrero, Gobernador Constitucional del Estado.- Noé Castañón Le
 
 *REFORMA PUBLICADA MEDIENTE P.O. NUM. 073-2DA. SECCIÓN DE FECHA 11 DE DICIEMBRE DE 2013*
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo Primero.- El presente Decreto entrará en vigor, al día siguiente de su publicación en el Periódico Oficial del Estado.
 

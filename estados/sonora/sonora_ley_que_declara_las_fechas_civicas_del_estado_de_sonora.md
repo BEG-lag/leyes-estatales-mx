@@ -112,7 +112,7 @@ A P É N D I C E
 
 LEY 165; B. O. No.7 SECCIÓN III; de fecha 23 de julio de 2020.
 
-Í N D I C E
+ÍNDICE
 
 LEYQUE DECLARA LAS FECHAS CÍVICAS DEL ESTADO DE SONORA………………………..14
 

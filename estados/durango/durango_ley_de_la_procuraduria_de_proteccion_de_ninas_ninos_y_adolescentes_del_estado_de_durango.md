@@ -620,8 +620,6 @@ DIP. ARTURO KAMPFNER DÍAZ, PRESIDENTE; DIP. MARCO AURELIO ROSALES SARACCO, SECR
 
 DECRETO 577, LXVII LEGISLATURA, PERIODICO OFICIAL 70 DE FECHA 1 DE SEPTIEMBRE DE 2016.
 
-\---------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 215, LXVII LEGISLATURA, PERIODICO OFICIAL No. 92 DE FECHA 16 DE NOVIEMBRE DE 2017.
 
 ARTÍCULO ÚNICO. Se reforma la fracción LX del artículo 11 de la LEY DE LA PROCURADURÍA DE PROTECCIÓN DE NIÑAS, NIÑOS Y ADOLESCENTES DEL ESTADO DE DURANGO, para quedar como sigue:
@@ -640,8 +638,6 @@ DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. Rosa maría Triana martínez, SEC
 
 DIP. Elia estrada macias, SECRETARIA. RÚBRICAS.
 
-\--------------------------------------------------------------------------------------------------------------------------------------------
-
 DEC. 395, LXVIII LEGISLATURA, PERIODICO OFICAL No. 93 DE FECHA 19 DE NOVIEMBRE DE 2020.
 
 ARTÍCULO SEGUNDO. Se reforma la fracción LI del artículo 11 de la Ley de la Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado de Durango.
@@ -657,8 +653,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (21) veintiún días del mes de octubre de (2020)
 
 DIP. RIGOBERTO QUIÑONEZ SAMANIEGO, PRESIDENTE; DIP. CINTHYA LETICIA MARTELL NEVÁREZ, SECRETARIA; DIP. JOSÉ LUIS ROCHA MEDINA, SECRETARIO. RÚBRICAS.
-
-\-------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 542, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 40 BIS DE FECHA 20 DE MAYO DE 2021.
 
@@ -680,8 +674,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTE; DIP. MARIA ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. NANCI CAROLINA VÁSQUEZ LUNA, SECRETARIA. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 584, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 53 DE FECHA 4 DE JULIO DE 2021.
 
 Artículo Único. - Se adiciona una fracción XVI recorriéndose la subsecuente al artículo 16 de la Ley de la Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado de Durango.
@@ -698,13 +690,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTA; DIP. MARÍA ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. CINTHYA LETICIA MARTELL NEVÁREZ, SECRETARIA. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 252, LXIX LEGISLATURA, PERIODICO OFICIAL No. 93 DE FECHA 20 DE NOVIEMBRE DE 2022.
 
 ARTÍCULO ÚNICO. Se reforman el artículo 10, las fracciones VII y LXVII del artículo 11 y las fracciones I y III del artículo 14, todos de la Ley de la Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado de Durango.
 
-A R T Í C U L O S T R A N S I T O R I O S
+**ARTÍCULOS TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 

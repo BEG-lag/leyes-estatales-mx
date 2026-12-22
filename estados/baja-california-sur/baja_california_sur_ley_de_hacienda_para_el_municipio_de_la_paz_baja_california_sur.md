@@ -2102,7 +2102,7 @@ Con la recaudación del derecho de saneamiento ambiental se cubrirán los costos
 
 ###### Artículo 148-F.
 
-El pago del derecho de saneamiento ambiental por personas usuarias de cuartos y/o habitaciones de hoteles, posadas o casas de huéspedes, hostales y moteles, se causará a razón del 70% del valor diario de la Unidad de Medida y Actualización por cuarto y/o habitación ocupada por noche.
+El pago del derecho de saneamiento ambiental por personas usuarias de cuartos y/o habitaciones de hoteles, posadas o casas de huéspedes, hostales y moteles, se causará a razón del 70% del valor diario de la Unidad de Medida y Actualización por cuarto y/o habitación ocupada por noche.
 
 Asimismo, el pago del derecho de saneamiento ambiental que se cause por los servicios de hospedaje a través de plataformas digitales y similares será de 2 veces el valor diario de la Unidad de Medida y Actualización por cuarto, casa o departamento ocupado.
 
@@ -3010,7 +3010,7 @@ ARTÍCULO CUARTO.- Las contribuciones municipales, así como, los productos y ap
 
 DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS DOCE DÍAS DEL MES DE DICIEMBRE DEL AÑO DOS MIL DIECIOCHO. PRESIDENTE.- DIP. RAMIRO RUÍZ FLORES.- Rúbrica. SECRETARIA.- DIP. MARICELA PINEDA GARCÍA.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 3026
 

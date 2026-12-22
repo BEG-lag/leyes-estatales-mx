@@ -14,6 +14,8 @@ audit_date: '2026-12-19'
 
 # Ley de la Accesibilidad para la Ciudad de México
 
+#### CAPÍTULO I · Disposiciones Generales
+
 ###### Artículo 1.
 
 La presente Ley es de orden público e interés social y tiene por objeto que en la Ciudad de México se garantice el derecho a la accesibilidad al entorno físico, las edificaciones, los espacios públicos, la información y las comunicaciones, incluidos los sistemas y las tecnologías de la información y el transporte, especialmente para las personas con discapacidad y personas con movilidad limitada, asegurando el ejercicio de sus derechos y eliminando cualquier forma de discriminación y promoviendo la igualdad. En caso de incumplimiento se estará a lo dispuesto por los ordenamientos legales a los que se encuentra sujeta la presente Ley.
@@ -58,7 +60,7 @@ XIV. Servicio de apoyo: Toda prestación de acciones de soporte, intermediación
 
 XV. Vida Independiente: La condición que permite a una persona tomar decisiones, ejercer actos de manera autónoma y participar activamente en la comunidad en ejercicio del derecho al libre desarrollo de su personalidad.
 
-C A P Í T U L O I I D e l a s C o m p e t e n c i a s
+#### CAPÍTULO II · De las Competencias
 
 ###### Artículo 4.
 
@@ -160,7 +162,7 @@ II. Emitir las políticas generales sobre la construcción de las obras pública
 
 III. Las demás que le otorgue la Ley y otras disposiciones jurídicas aplicables.
 
-C A P Í T U L O I I I C a m p a ñ a s d e S e n s i b i l i z a c i ó n y R u t a s A c c e s i b l e s
+#### CAPÍTULO III · Campañas de Sensibilización y Rutas Accesibles
 
 ###### Artículo 11.
 
@@ -216,7 +218,7 @@ Todos los establecimientos mercantiles y de servicios financieros en la Ciudad d
 
 En todo espacio público y privado de la Ciudad de México, principalmente en aquellos que se encuentren abiertos al público en general, se deberá permitir en todo momento el acceso de los perros guía que acompañen a las personas con discapacidad visual.
 
-C A P Í T U L O I V D e l o s C e r t i f i c a d o s d e A c c e s i b i l i d a d e n l a C i u d a d d e M é x i c o
+#### CAPÍTULO IV · De los Certificados de Accesibilidad en la Ciudad de México
 
 ###### Artículo 19.
 
@@ -234,7 +236,7 @@ II. Emitir las recomendaciones y diagnósticos en materia de accesibilidad físi
 
 III. Realizar un Censo que contenga a las instituciones y entes que obtengan el Certificado de Accesibilidad de la Ciudad de México, mismo que deberá ser publicado y actualizado de conformidad a lo que establezca el reglamento que será elaborado para la presente Ley.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO.- El presente Decreto entrará en vigor el día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 

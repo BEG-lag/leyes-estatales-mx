@@ -522,7 +522,7 @@ Corresponde al Instituto vigilar y, en su caso, sancionar las infracciones a la 
 
 Corresponde a las autoridades competentes conocer y sancionar cualquier otra conducta que infrinja la presente Ley, en términos de las disposiciones aplicables.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado de Hidalgo.
 

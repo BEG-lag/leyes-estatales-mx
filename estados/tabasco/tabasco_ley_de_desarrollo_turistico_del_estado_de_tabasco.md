@@ -4,7 +4,7 @@ slug: tabasco_ley_de_desarrollo_turistico_del_estado_de_tabasco
 kind: ley
 jurisdiction: Tabasco
 last_reform: '2006-12-14'
-articles: 72
+articles: 73
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-de-Desarrollo-Tur%C3%ADstico-del-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
@@ -236,7 +236,9 @@ La Secretaría, en coordinación con la dependencia competente en materia ambien
 
 La Secretaría fomentará la creación de empresas turísticas que realicen inversiones en las áreas de desarrollo turístico prioritarias
 
-Artículo. 21.- La Secretaría en coordinación con las entidades de la administración publica que corresponda, así como los gobiernos municipales y con los sectores social y privado impulsaran la creación o adecuación de la infraestructura que requieran las áreas de desarrollo turístico prioritarias.
+###### Artículo 21.
+
+La Secretaría en coordinación con las entidades de la administración publica que corresponda, así como los gobiernos municipales y con los sectores social y privado impulsaran la creación o adecuación de la infraestructura que requieran las áreas de desarrollo turístico prioritarias.
 
 #### Capítulo III · Del Turismo Social
 
@@ -646,7 +648,9 @@ IV. Las aportaciones que en número o en especie llegaran a realizar terceros pa
 
 ## TRANSITORIOS
 
-ARTICULO PRIMERO.- La presente Ley entrará en vigor el 1 de enero del año ARTICULO SEGUNDO.- A partir de la vigencia de la presente Ley, el titular del Poder Ejecutivo, a través de la Secretaría, contará con noventa días para expedir el Reglamento de la presente Ley.
+ARTICULO PRIMERO.- La presente Ley entrará en vigor el 1 de enero del año 2007.
+
+ARTICULO SEGUNDO.- A partir de la vigencia de la presente Ley, el titular del Poder Ejecutivo, a través de la Secretaría, contará con noventa días para expedir el Reglamento de la presente Ley.
 
 ARTICULO TERCERO.- Esta Ley abroga la Ley de Turismo del Estado de Tabasco, promulgada en el Periódico Oficial del Gobierno del Estado de Tabasco, el 1º de Agosto de 1959, que dejó en vigor el Decreto Número 0053, de fecha 10 de Febrero de 1990, promulgado en el Periódico Oficial del Gobierno del Estado de Tabasco.
 

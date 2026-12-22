@@ -4,7 +4,7 @@ slug: nayarit_ley_de_derechos_y_justicia_laboral_para_los_trabajadores_al_servic
 kind: ley
 jurisdiction: Nayarit
 last_reform: '2026-05-07'
-articles: 370
+articles: 371
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/derechos_y_justicia_laboral_para_los_trabajadores_al_servicio_del_estado_de_nayarit_ley_de.docx
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
@@ -3439,15 +3439,17 @@ II. Entregar estímulos, beneficios o compensaciones inobservando las prevencion
 
 III. Otorgar o autorizar recategorizaciones salariales en contravención a las normas disposiciones contenidas en el sistema escalafonario y su reglamento;
 
-IV. Delegar o permitir que otras personas desempeñen las funciones que les son propias, sin autorización del superior jerárquico o en contravención a la ley;
+IV. Delegar o permitir que otras personas desempeñen las funciones que les son propias, sin autorización del superior jerárquico o en contravención a la ley;
 
-V. Autorizar a un subordinado a no asistir a sus labores sin causa justificada, así́ como otorgarle indebidamente permisos, licencias o comisiones con goce parcial o total de sueldo;
+V. Autorizar a un subordinado a no asistir a sus labores sin causa justificada, así como otorgarle indebidamente permisos, licencias o comisiones con goce parcial o total de sueldo;
 
-VI. Obtener o tratar de obtener, por el desempeño de su función, beneficios adicionales a las prestaciones que legalmente reciba del erario público, y
+VI. Obtener o tratar de obtener, por el desempeño de su función, beneficios adicionales a las prestaciones que legalmente reciba del erario público, y
 
 VII. Desacatar de manera contumaz las resoluciones emitidas por las Salas y demás Autoridades Laborales.
 
-Artículo 369. Sanciones. La calificación, individualización y sanción de las infracciones establecidas en la presente Ley, se realizará de conformidad a lo dispuesto en la Ley General de Responsabilidades Administrativas.
+###### Artículo 369.
+
+Sanciones. La calificación, individualización y sanción de las infracciones establecidas en la presente Ley, se realizará de conformidad a lo dispuesto en la Ley General de Responsabilidades Administrativas.
 
 ###### Artículo 370.
 

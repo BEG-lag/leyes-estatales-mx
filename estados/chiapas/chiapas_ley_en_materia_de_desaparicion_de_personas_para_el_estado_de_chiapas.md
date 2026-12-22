@@ -26,15 +26,15 @@ La presente Ley es de orden público, interés social y de observancia en todo e
 
 La presente Ley tiene por objeto:
 
-I. Establecer la distribución de competencias y las formas de coordinación entre el Estado y sus Municipios, para buscar a las personas desaparecidas y no localizadas, y esclarecer los hechos; así́ como para prevenir, investigar, sancionar y erradicar los delitos en materia de desaparición forzada de personas y desaparición cometida por particulares, así como los delitos vinculados señalados por la Ley General en materia de Desaparición Forzada de Personas, Desaparición cometida por particulares y del Sistema Nacional de Búsqueda de Personas.
+I. Establecer la distribución de competencias y las formas de coordinación entre el Estado y sus Municipios, para buscar a las personas desaparecidas y no localizadas, y esclarecer los hechos; así como para prevenir, investigar, sancionar y erradicar los delitos en materia de desaparición forzada de personas y desaparición cometida por particulares, así como los delitos vinculados señalados por la Ley General en materia de Desaparición Forzada de Personas, Desaparición cometida por particulares y del Sistema Nacional de Búsqueda de Personas.
 
 II. Establecer el Sistema Estatal de Coordinación en materia de Búsqueda de Personas.
 
 III. Crear la Comisión Estatal de Búsqueda de Personas.
 
-IV. Garantizar la protección integral de los derechos de las personas desaparecidas hasta que se conozca su suerte o paradero; así́ como la atención, la asistencia, la protección y, en su caso, la reparación integral y las garantías de no repetición, en términos de esta Ley y la legislación aplicable.
+IV. Garantizar la protección integral de los derechos de las personas desaparecidas hasta que se conozca su suerte o paradero; así como la atención, la asistencia, la protección y, en su caso, la reparación integral y las garantías de no repetición, en términos de esta Ley y la legislación aplicable.
 
-V. Garantizar la participación de los Familiares en el diseño, implementación, monitoreo y evaluación de las acciones de búsqueda e identificación de Personas Desaparecidas y No Localizadas; así́ como garantizar la coadyuvancia en las etapas de la investigación, de manera que puedan verter sus opiniones, recibir Información, aportar indicios o evidencias, de acuerdo a los lineamientos y protocolos emitidos por el Sistema Nacional.
+V. Garantizar la participación de los Familiares en el diseño, implementación, monitoreo y evaluación de las acciones de búsqueda e identificación de Personas Desaparecidas y No Localizadas; así como garantizar la coadyuvancia en las etapas de la investigación, de manera que puedan verter sus opiniones, recibir Información, aportar indicios o evidencias, de acuerdo a los lineamientos y protocolos emitidos por el Sistema Nacional.
 
 VI. Crear el Registro Estatal de Personas Desaparecidas y No Localizadas.
 

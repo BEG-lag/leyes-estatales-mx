@@ -1972,7 +1972,7 @@ Y para que llegue al conocimiento de todos y se le de el debido, cumplimiento, m
 
 DADO en el Despacho del Poder Ejecutivo del Estado, a los veintiséis días del mes de Septiembre del año dos mil seis.- Gobernadora del Estado.- AMALIA D. GARCIA MEDINA. Secretario General del Estado.- LUIS GERARDO ROMO FONSECA.- Rúbricas.
 
-ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.
+**ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.**
 
 PERIÓDICO OFICIAL DE GOBIERNO DEL ESTADO (30 DE SEPTIEMBRE DE 2006). PUBLICACIÓN ORIGINAL.
 

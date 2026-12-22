@@ -453,8 +453,6 @@ DÉCIMO PRIMERO. Para todo lo no contemplado en la presente Ley en materia de pe
 
 DÉCIMO SEGUNDO. Remítase al Poder Ejecutivo del Estado de Morelos, para los efectos de su promulgación, refrendo y promulgación en términos de los artículos 44 y 70, fracción XVII, de la Constitución Política del Estado Libre y Soberano de Morelos
 
-.
-
 Recinto Legislativo a los once días del mes de diciembre de dos mil trece.
 
 Atentamente. “Sufragio Efectivo. No Reelección”. Los CC. Diputados Integrantes de la Mesa Directiva del Congreso del Estado. Dip. Juan Ángel Flores Bustamante. Presidente. Dip. Erika Hernández Gordillo. Secretaria. Dip. Antonio Rodríguez Rodríguez. Secretario. Rúbricas.

@@ -4,7 +4,7 @@ slug: san_luis_potosi_ley_organica_de_la_administracion_publica_del_estado_de_sa
 kind: ley
 jurisdiction: San Luis Potosí
 last_reform: '2026-03-31'
-articles: 76
+articles: 77
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/04/Ley%20Organica%20de%20la%20Administracion%20Publica%20%28al%2031%20de%20marzo%20de%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
@@ -1428,11 +1428,11 @@ Todas las dependencias y entidades de la Administración Pública Estatal; el Po
 
 XII. Implementar, coordinar, monitorear y dar seguimiento al cumplimiento de la Declaratoria de Alerta de Violencia de Género contra las Mujeres del Estado;
 
-XIII. Diseñar, impulsar y ejecutar políticas, planes y programas transversales para la igualdad, fortalecimiento y empoderamiento; así́ como prevenir, atender y erradicar la violencia contra las mujeres, mujeres adolescentes y niñas, en coordinación con las dependencias y entidades de la Administración Pública Estatal, Municipal, Organismos Autónomos y los otros Poderes del Estado;
+XIII. Diseñar, impulsar y ejecutar políticas, planes y programas transversales para la igualdad, fortalecimiento y empoderamiento; así como prevenir, atender y erradicar la violencia contra las mujeres, mujeres adolescentes y niñas, en coordinación con las dependencias y entidades de la Administración Pública Estatal, Municipal, Organismos Autónomos y los otros Poderes del Estado;
 
 XIV. Dirigir los servicios de atención a mujeres víctimas de violencia, y sus hijas e hijos, en los Centros de Justicia para las Mujeres, las Unidades Locales de atención, en Casas de Emergencia y Refugios, de acuerdo con el modelo de atención diseñado para tal efecto;
 
-XV. Realizar, promover y vincular investigaciones para el diseño de las políticas públicas, acciones afirmativas y medidas dirigidas a garantizar los derechos humanos de las mujeres, mujeres adolescentes y niñas, la igualdad sustantiva y el acceso a una vida libre de violencia, por lo que las dependencias y entidades de la Administración Pública Estatal, el Poder Legislativo, el Poder Judicial, los Organismos Constitucionalmente Autónomos y los Municipios del Estado, así́ como las organizaciones civiles deberán brindar información para los fines aquí́ señalados;
+XV. Realizar, promover y vincular investigaciones para el diseño de las políticas públicas, acciones afirmativas y medidas dirigidas a garantizar los derechos humanos de las mujeres, mujeres adolescentes y niñas, la igualdad sustantiva y el acceso a una vida libre de violencia, por lo que las dependencias y entidades de la Administración Pública Estatal, el Poder Legislativo, el Poder Judicial, los Organismos Constitucionalmente Autónomos y los Municipios del Estado, así como las organizaciones civiles deberán brindar información para los fines aquí señalados;
 
 XVI. Coordinarse de manera permanente con las autoridades de procuración y administración de justicia para proponer y, en su caso, coadyuvar en la implementación de acciones para fortalecer el acceso a la justicia de mujeres, mujeres adolescentes y niñas en el Estado;
 
@@ -1440,7 +1440,7 @@ XVII. Diseñar, promover e implementar políticas y programas de formación, cap
 
 XVIII. Diseñar, instrumentar, dar seguimiento y evaluar, en coordinación con las demás dependencias y entidades Estatales y Municipales, medidas orientadas a promover la participación de los niños, los jóvenes y los hombres para impulsar la cultura de paz y no violencia contra las mujeres, mujeres adolescentes y niñas, fomentar relaciones interpersonales que detengan las prácticas de violencia y discriminación contra las mujeres, sus hijas e hijos; así como en todos los ámbitos de la vida social, desde un enfoque que atienda la problemática estructural de las relaciones de poder entre los géneros;
 
-XIX. Diseñar, promover, operar y evaluar programas y acciones permanentes para prevenir el abuso sexual a niñas, niños y adolescentes, así́ como instrumentar y coordinar con las demás dependencias y entidades estatales y municipales, medidas orientadas a prevenir, atender y disminuir el embarazo adolescente;
+XIX. Diseñar, promover, operar y evaluar programas y acciones permanentes para prevenir el abuso sexual a niñas, niños y adolescentes, así como instrumentar y coordinar con las demás dependencias y entidades estatales y municipales, medidas orientadas a prevenir, atender y disminuir el embarazo adolescente;
 
 XX. Promover programas y acciones para el ejercicio pleno de derechos sexuales y reproductivos de las mujeres, mujeres adolescentes y niñas, en coordinación con la Secretaría de Salud e instituciones que integran el Sistema Estatal de Salud;
 
@@ -1450,9 +1450,9 @@ XXII. Proponer a la persona titular del Poder Ejecutivo del Estado, las modifica
 
 XXIII. Celebrar y suscribir instrumentos de colaboración e instrumentos jurídicos en representación del Poder Ejecutivo del Estado, con instituciones públicas estatales y municipales, privadas, sociales, organismos internacionales e instituciones académicas, en materia de derechos humanos de las mujeres, mujeres adolescentes y niñas, igualdad de género, prevención y atención de las violencias, el sistema de cuidados, de conformidad con las disposiciones aplicables;
 
-XXIV. Celebrar y suscribir instrumentos de colaboración con los sectores y organizaciones de los sectores social y privado, así́ como de la sociedad en general, para el apoyo financiero y técnico en el desarrollo de proyectos relativos a las materias objetivo de la Secretaría, de conformidad con las disposiciones aplicable;
+XXIV. Celebrar y suscribir instrumentos de colaboración con los sectores y organizaciones de los sectores social y privado, así como de la sociedad en general, para el apoyo financiero y técnico en el desarrollo de proyectos relativos a las materias objetivo de la Secretaría, de conformidad con las disposiciones aplicable;
 
-XXV. Diseñar, proponer y ejecutar acciones estratégicas para la orientación de recursos a proyectos de inversión con cooperación internacional, de los Gobiernos Federal, Estatal y en su caso Municipal, que contribuyan al mejoramiento de las condiciones económicas, políticas, culturales y sociales de las mujeres, mujeres adolescentes y niñas; así́ como a la prevención, atención y erradicación de las violencias;
+XXV. Diseñar, proponer y ejecutar acciones estratégicas para la orientación de recursos a proyectos de inversión con cooperación internacional, de los Gobiernos Federal, Estatal y en su caso Municipal, que contribuyan al mejoramiento de las condiciones económicas, políticas, culturales y sociales de las mujeres, mujeres adolescentes y niñas; así como a la prevención, atención y erradicación de las violencias;
 
 XXVI. Garantizar la igualdad de género, los derechos humanos, la cultura de la no violencia, la no discriminación contra las mujeres, adolescentes y niñas para el fortalecimiento social, en coordinación con las dependencias y entidades de la Administración Pública Estatal y municipal;
 
@@ -1466,7 +1466,7 @@ XXX. Coadyuvar con los Municipios para el diseño, ejecución, seguimiento y eva
 
 XXXI. Velar que los programas y proyectos que involucran a mujeres, mujeres adolescentes y niñas, incorporen la perspectiva de género y se protejan sus derechos humanos, particularmente aquellas en situación de vulnerabilidad;
 
-XXXII. Asesorar, asistir, garantizar, proteger y representar a las víctimas y usuarias, así́ como a sus hijas e hijos, conforme al marco normativo vigente, en todo lo referente a sus derechos legalmente reconocidos, en un marco de coordinación y coadyuvancia entre los servicios de atención a víctimas y el Ministerio Público como órgano investigador, así como ante los órganos jurisdiccionales competentes;
+XXXII. Asesorar, asistir, garantizar, proteger y representar a las víctimas y usuarias, así como a sus hijas e hijos, conforme al marco normativo vigente, en todo lo referente a sus derechos legalmente reconocidos, en un marco de coordinación y coadyuvancia entre los servicios de atención a víctimas y el Ministerio Público como órgano investigador, así como ante los órganos jurisdiccionales competentes;
 
 XXXIII. Garantizar la seguridad mediante las acciones necesarias a las mujeres victimas usuarias, a sus hijas e hijos;
 
@@ -1478,7 +1478,7 @@ XXXVI. Prestar la asistencia social, haciendo contacto con las familias, para co
 
 XXXVII. Apoyar a las mujeres victimas de violencia para alcanzar su autodeterminación a través de actividades de tipo económico que les permitan contar con propios ingresos; y,
 
-XXXVIII. Las demás que le confiera la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado Libre y Soberano de San Luis Potosí́, los tratados internacionales relacionados con igualdad de género, discriminación, derechos humanos y violencia contra las mujeres, y demás normas que se le vinculen con sus atribuciones, las cuales podrá́ desempeñar por sí o a través de las áreas que la componen, o se encuentren sectorizadas en términos de la Ley o Reglamento que la regule.
+XXXVIII. Las demás que le confiera la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado Libre y Soberano de San Luis Potosí, los tratados internacionales relacionados con igualdad de género, discriminación, derechos humanos y violencia contra las mujeres, y demás normas que se le vinculen con sus atribuciones, las cuales podrá desempeñar por sí o a través de las áreas que la componen, o se encuentren sectorizadas en términos de la Ley o Reglamento que la regule.
 
 ###### ARTICULO 42.
 
@@ -1610,7 +1610,9 @@ Con base en dichos informes, así como de las recomendaciones y las bases y prin
 
 *ADICIONADO, P.O. 11 DE ABRIL DE 2017*
 
-ARTICULO 44 QUINQUE. Conforme a lo dispuesto en las leyes en la materia, así como en las bases y principios de coordinación emitidas por el Comité Coordinador del Sistema Estatal Anticorrupción, los titulares de los órganos internos de control encabezarán comités de control y desempeño institucional para el seguimiento y evaluación general de la gestión.
+###### ARTICULO 44 QUINQUE.
+
+Conforme a lo dispuesto en las leyes en la materia, así como en las bases y principios de coordinación emitidas por el Comité Coordinador del Sistema Estatal Anticorrupción, los titulares de los órganos internos de control encabezarán comités de control y desempeño institucional para el seguimiento y evaluación general de la gestión.
 
 #### CAPITULO V · DE LA CONSEJERIA JURIDICA
 
@@ -2220,25 +2222,25 @@ P.O DEL EDO. EL 05 DE MARZO 2025
 
 PRIMERO. El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
 
-SEGUNDO. En tanto inicia operaciones la Secretaría de las Mujeres e Igualdad Sustantiva; el Instituto de las Mujeres del Estado de San Luis Potosí́ continuará prestando servicio a las mujeres, mujeres adolescentes y niñas, sin exceder del quince de marzo de dos mil veinticinco, fecha en que iniciará operaciones la Secretaría de las Mujeres e Igualdad Sustantiva. De igual forma, deberá́ continuar con el cumplimiento de las funciones administrativas, las que a manera enunciativa y no limitativa son: trámites bancarios, fiscales, de nómina, cumplimiento de obligaciones contractuales, participación en convocatorias para acceder a subsidios de cualquier naturaleza legal, elaboración de proyectos o programas.
+SEGUNDO. En tanto inicia operaciones la Secretaría de las Mujeres e Igualdad Sustantiva; el Instituto de las Mujeres del Estado de San Luis Potosí continuará prestando servicio a las mujeres, mujeres adolescentes y niñas, sin exceder del quince de marzo de dos mil veinticinco, fecha en que iniciará operaciones la Secretaría de las Mujeres e Igualdad Sustantiva. De igual forma, deberá continuar con el cumplimiento de las funciones administrativas, las que a manera enunciativa y no limitativa son: trámites bancarios, fiscales, de nómina, cumplimiento de obligaciones contractuales, participación en convocatorias para acceder a subsidios de cualquier naturaleza legal, elaboración de proyectos o programas.
 
-TERCERO. El Instituto de las Mujeres del Estado de San Luis Potosí́ quedará extinto una vez que inicie operaciones la Secretaría de las Mujeres e Igualdad Sustantiva; asimismo, al inicio de operaciones de la Secretaría de las Mujeres e Igualdad Sustantiva, se entenderá́ abrogada la Ley del Instituto de las Mujeres del Estado de San Luis Potosí́.
+TERCERO. El Instituto de las Mujeres del Estado de San Luis Potosí quedará extinto una vez que inicie operaciones la Secretaría de las Mujeres e Igualdad Sustantiva; asimismo, al inicio de operaciones de la Secretaría de las Mujeres e Igualdad Sustantiva, se entenderá abrogada la Ley del Instituto de las Mujeres del Estado de San Luis Potosí.
 
-CUARTO. El Ejecutivo del Estado, deberá́ expedir el Reglamento Interior de la Secretaría de las Mujeres e Igualdad Sustantiva a más tardar el quince de marzo de dos mil veinticinco.
+CUARTO. El Ejecutivo del Estado, deberá expedir el Reglamento Interior de la Secretaría de las Mujeres e Igualdad Sustantiva a más tardar el quince de marzo de dos mil veinticinco.
 
-QUINTO. A la entrada en vigor del presente Decreto, y una vez que el titular del Ejecutivo del Estado de San Luis Potosí́ designe a la titular de la Secretaría de las Mujeres e Igualdad Sustantiva, deberá́ de llevarse a cabo el proceso de entrega-recepción en los términos de la ley de la materia, el cual deberá́ iniciar de manera inmediata con su preparación la titular del Instituto de las Mujeres del Estado de San Luis Potosí.
+QUINTO. A la entrada en vigor del presente Decreto, y una vez que el titular del Ejecutivo del Estado de San Luis Potosí designe a la titular de la Secretaría de las Mujeres e Igualdad Sustantiva, deberá de llevarse a cabo el proceso de entrega-recepción en los términos de la ley de la materia, el cual deberá iniciar de manera inmediata con su preparación la titular del Instituto de las Mujeres del Estado de San Luis Potosí.
 
-SEXTO. Los recursos económicos, humanos, presupuesto asignado, créditos, subsidios, bienes muebles e inmuebles y, en general el patrimonio que actualmente pertenece al Instituto de las Mujeres del Estado de San Luis Potosí́ pasará a formar parte de la Secretaría de las Mujeres e Igualdad Sustantiva.
+SEXTO. Los recursos económicos, humanos, presupuesto asignado, créditos, subsidios, bienes muebles e inmuebles y, en general el patrimonio que actualmente pertenece al Instituto de las Mujeres del Estado de San Luis Potosí pasará a formar parte de la Secretaría de las Mujeres e Igualdad Sustantiva.
 
-SÉPTIMO. Las disposiciones legales o administrativas que en su contenido enuncien o impongan obligaciones o atribuciones al Instituto de las Mujeres del Estado de San Luis Potosí́, se entenderán referidas a la Secretaría de las Mujeres e Igualdad Sustantiva.
+SÉPTIMO. Las disposiciones legales o administrativas que en su contenido enuncien o impongan obligaciones o atribuciones al Instituto de las Mujeres del Estado de San Luis Potosí, se entenderán referidas a la Secretaría de las Mujeres e Igualdad Sustantiva.
 
 OCTAVO. Los servicios que actualmente se brinde a mujeres, mujeres adolescentes y niñas o sus familias, continuarán sin interrupciones y serán resueltos conforme a la disposición normativa más favorable a sus derechos.
 
-NOVENO. Los procedimientos y procesos promovidos o substanciados ante autoridades judiciales, administrativas, del trabajo o cualquier otra; así como contratos, convenios, proyectos, procedimientos, trámites administrativos o financieros pendientes de resolución, en las que figure como parte el Instituto de las Mujeres del Estado de San Luis Potosí́, al inicio de operaciones de la Secretaría de las Mujeres e Igualdad Sustantiva, se continuarán substanciando por esta, sin necesidad de emitir pronunciamiento especial al respecto.
+NOVENO. Los procedimientos y procesos promovidos o substanciados ante autoridades judiciales, administrativas, del trabajo o cualquier otra; así como contratos, convenios, proyectos, procedimientos, trámites administrativos o financieros pendientes de resolución, en las que figure como parte el Instituto de las Mujeres del Estado de San Luis Potosí, al inicio de operaciones de la Secretaría de las Mujeres e Igualdad Sustantiva, se continuarán substanciando por esta, sin necesidad de emitir pronunciamiento especial al respecto.
 
-DÉCIMO. Las entidades que se mencionan en este Decreto darán cuenta de su contenido, a los órganos colegiados que las regulan a efecto de iniciar las acciones necesarias para permitir que la Secretaría de las Mujeres e Igualdad Sustantiva pueda iniciar sus operaciones sin contratiempos. DÉCIMO PRIMERO. La Secretaría de Finanzas del Poder Ejecutivo del Estado de San Luis Potosí́, deberá́ llevar a cabo las acciones presupuestales necesarias, las que en su caso, deberá́ remitirlas al Congreso del Estado de San Luis Potosí́ para su aprobación.
+DÉCIMO. Las entidades que se mencionan en este Decreto darán cuenta de su contenido, a los órganos colegiados que las regulan a efecto de iniciar las acciones necesarias para permitir que la Secretaría de las Mujeres e Igualdad Sustantiva pueda iniciar sus operaciones sin contratiempos. DÉCIMO PRIMERO. La Secretaría de Finanzas del Poder Ejecutivo del Estado de San Luis Potosí, deberá llevar a cabo las acciones presupuestales necesarias, las que en su caso, deberá remitirlas al Congreso del Estado de San Luis Potosí para su aprobación.
 
-DÉCIMO SEGUNDO. El personal que se transfiera a la nueva Secretaría de las Mujeres e Igualdad Sustantiva conservará sus derechos y prestaciones adquiridas, conforme a la legislación aplicable, asegurando la estabilidad y continuidad en el desempeño de sus funciones.
+DÉCIMO SEGUNDO. El personal que se transfiera a la nueva Secretaría de las Mujeres e Igualdad Sustantiva conservará sus derechos y prestaciones adquiridas, conforme a la legislación aplicable, asegurando la estabilidad y continuidad en el desempeño de sus funciones.
 
 P.O. DEL EDO. 16 DE DICIEMBRE DE 2025
 

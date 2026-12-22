@@ -83,6 +83,6 @@ Eduardo Andrade Sánchez, Diputado Presidente.- Rúbrica. Loth Melchisedec Segur
 
 Por lo tanto, en atención a los dispuesto por el articulo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/000239 de los diputados Presidente y Secretario de la Sexagésima Segunda Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los treinta y un días del mes de enero del año dos mil once.
 
-A t e n t a m e n t e Sufragio efectivo. No reelección Dr. Javier Duarte de Ochoa Gobernador del Estado Rubrica
+Atentamente Sufragio efectivo. No reelección Dr. Javier Duarte de Ochoa Gobernador del Estado Rubrica
 
 Folio 085

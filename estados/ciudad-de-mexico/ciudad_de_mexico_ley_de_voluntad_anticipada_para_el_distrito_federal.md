@@ -14,6 +14,8 @@ audit_date: '2026-12-19'
 
 # Ley de Voluntad Anticipada para el Distrito Federal
 
+#### CAPÍTULO PRIMERO · Disposiciones Preliminares
+
 ###### Artículo 1.
 
 La presente ley es de orden público e interés social, y tiene por objeto establecer las normas para regular el otorgamiento de la voluntad de una persona con capacidad de ejercicio, para que exprese su decisión de ser sometida o no a medios, tratamientos o procedimientos médicos que pretendan prolongar su vida cuando se encuentre en etapa terminal y, por razones médicas, sea imposible mantenerla de manera natural, protegiendo en todo momento la dignidad de la persona.
@@ -80,7 +82,7 @@ La aplicación de las disposiciones establecidas en la presente Ley no exime de 
 
 Ningún solicitante, profesional o personal de salud que haya actuado en concordancia con las disposiciones establecidas en la presente Ley, estará sujeto a responsabilidad civil, penal o administrativa.
 
-C A P Í T U L O S E G U N D O D e l o s R e q u i s i t o s d e l D o c u m e n t o y F o r m a t o
+#### CAPÍTULO SEGUNDO · De los Requisitos del Documento y Formato
 
 ###### Artículo 6.
 
@@ -242,7 +244,7 @@ V. Se deroga.
 
 VI. Se deroga.
 
-C A P Í T U L O T E R C E R O D e l a N u l i d a d y R e v o c a c i ó n d e l D o c u m e n t o y F o r m a t o
+#### CAPÍTULO TERCERO · De la Nulidad y Revocación del Documento y Formato
 
 ###### Artículo 19.
 
@@ -286,7 +288,7 @@ En caso de que existan dos o más Documentos de Voluntad Anticipada o Formatos s
 
 Se deroga.
 
-C A P Í T U L O C U A R T O D e l C u m p l i m i e n t o d e l a V o l u n t a d A n t i c i p a d a
+#### CAPÍTULO CUARTO · Del Cumplimiento de la Voluntad Anticipada
 
 ###### Artículo 23.
 
@@ -326,7 +328,7 @@ Se deroga.
 
 Se deroga.
 
-C A P Í T U L O Q U I N T O D e l a C o o r d i n a c i ó n E s p e c i a l i z a d a e n M a t e r i a d e V o l u n t a d A n t i c i p a d a
+#### CAPÍTULO QUINTO · De la Coordinación Especializada en Materia de Voluntad Anticipada
 
 ###### Artículo 28.
 
@@ -450,7 +452,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los cuatro días del 
 
 En cumplimiento de lo dispuesto por el artículo 122, Apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II del Estatuto de Gobierno del Distrito Federal, y para su debida publicación y observancia expido el presente Decreto Promulgatorio, en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los diecinueve días del mes de diciembre del año dos mil siete.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ÁNGEL ÁVILA PÉREZ.- FIRMA.- EL SECRETARIO DE SALUD, MANUEL MONDRAGÓN Y KALB.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE VOLUNTAD ANTICIPADA PARA EL DISTRITO FEDERAL, PUBLICADA EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 27 DE JULIO DE 2012.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE VOLUNTAD ANTICIPADA PARA EL DISTRITO FEDERAL, PUBLICADA EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 27 DE JULIO DE 2012.**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal. La Secretaría de Salud, conforme a la suficiencia presupuestal asignada por la Asamblea Legislativa del Distrito Federal, instrumentará las acciones establecidas en el presente Decreto.
 

@@ -2108,7 +2108,7 @@ En caso de que se expidan licencias, permisos, autorizaciones o concesiones cont
 
 ## TRANSITORIOS
 
-(Del Decreto que expide la Ley de Desarrollo Urbano Sustentable del Estado de Puebla, publicado en el Periódico Oficial el 26 de marzo de 2003, Número 10, Quinta Sección, Tomo CCCXXXV).
+**(Del Decreto que expide la Ley de Desarrollo Urbano Sustentable del Estado de Puebla, publicado en el Periódico Oficial el 26 de marzo de 2003, Número 10, Quinta Sección, Tomo CCCXXXV).**
 
 Artículo primero. La presente Ley deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.
 

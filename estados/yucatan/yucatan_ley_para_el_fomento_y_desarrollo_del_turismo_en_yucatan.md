@@ -86,7 +86,7 @@ XIII.- Zonas de Desarrollo Turístico Sustentable: aquellas fracciones del terri
 
 XIV.- Zona Turística: cualquier área que sea utilizada, destinada, desarrollada o proyectada para la actividad turística, que será usada bajo el principio de sustentabilidad.
 
-XV.- Turismo Deportivo: Es aquél cuya principal motivación es participar directamente o como espectador en alguna actividad deportiva; aprovechando de manera sustentable los recursos naturales, así́ como la infraestructura turística y deportiva del Estado de Yucatán;
+XV.- Turismo Deportivo: Es aquél cuya principal motivación es participar directamente o como espectador en alguna actividad deportiva; aprovechando de manera sustentable los recursos naturales, así como la infraestructura turística y deportiva del Estado de Yucatán;
 
 *Fracción adicionada DO 30-04-2026*
 
@@ -632,7 +632,7 @@ El inventario deberá especificar el estado de conservación y funcionalidad de 
 
 ###### Artículo 41 ter.
 
-La Secretaría utilizará el Inventario Turístico Estatal como una herramienta para la formulación de políticas públicas y estrategias que impulsen la competitividad y diversificación del sector turístico en el Estado.
+La Secretaría utilizará el Inventario Turístico Estatal como una herramienta para la formulación de políticas públicas y estrategias que impulsen la competitividad y diversificación del sector turístico en el Estado.
 
 *Artículo adicionado DO 30-04-2026*
 
@@ -704,7 +704,7 @@ X.- Las demás que sean necesarias para la formación de recursos humanos que re
 
 ###### Artículo 46.
 
-En el caso de Turismo alternativo, la Secretaría desarrollará programas de capacitación que permitan a los Prestadores de Servicios Turísticos, participar de manera activa en la preservación y protección del medio ambiente en donde se desarrollen actividades en esa modalidad.
+En el caso de Turismo alternativo, la Secretaría desarrollará programas de capacitación que permitan a los Prestadores de Servicios Turísticos, participar de manera activa en la preservación y protección del medio ambiente en donde se desarrollen actividades en esa modalidad.
 
 *Artículo reformado DO 30-04-2026*
 
@@ -788,7 +788,7 @@ I. Contar con programas de manejo del desarrollo, mismos que deberán contener, 
 
 II. Presentar informes periódicos, de manera anual, avalados por el responsable técnico de la ejecución del desarrollo; y
 
-III. Realizar funciones de guardias ecológicas en las regiones donde presten su servicio, por lo que estarán obligados a denunciar todo acto que afecte o pudiera afectar el ambiente o los ecosistemas de la región, así́ como toda infracción a las disposiciones de la presente Ley, sus reglamentos o las disposiciones jurídicas aplicables.
+III. Realizar funciones de guardias ecológicas en las regiones donde presten su servicio, por lo que estarán obligados a denunciar todo acto que afecte o pudiera afectar el ambiente o los ecosistemas de la región, así como toda infracción a las disposiciones de la presente Ley, sus reglamentos o las disposiciones jurídicas aplicables.
 
 Toda aquella empresa que desarrolle actividades turísticas que refiere el presente capítulo las deberán realizar con apego a las leyes de la materia y se someterán a las limitaciones impuestas por la Secretaría de Desarrollo Sustentable y por aquellas autoridades federales, estatales y municipales que tengan competencia en materia ecológica y de protección al ambiente.
 
@@ -796,13 +796,13 @@ Toda aquella empresa que desarrolle actividades turísticas que refiere el prese
 
 ###### Artículo 57.
 
-Quien preste algún servicio turístico que esté relacionado con el Turismo alternativo, está obligado a preservar los recursos naturales, a no alterar los procesos biológicos y ecológicos, así́ como a respetar las diversas expresiones históricas, artísticas, arquitectónicas, arqueológicas y culturales del Estado.
+Quien preste algún servicio turístico que esté relacionado con el Turismo alternativo, está obligado a preservar los recursos naturales, a no alterar los procesos biológicos y ecológicos, así como a respetar las diversas expresiones históricas, artísticas, arquitectónicas, arqueológicas y culturales del Estado.
 
 *Artículo reformado DO 30-04-2026*
 
 ###### Artículo 58.
 
-La Secretaría tendrá́ la obligación de promover la educación y conciencia ambiental, como parte primordial de las actividades turísticas ecológicas con objeto de proporcionar experiencias positivas a los Turistas y Prestadores de Servicios Turísticos.
+La Secretaría tendrá la obligación de promover la educación y conciencia ambiental, como parte primordial de las actividades turísticas ecológicas con objeto de proporcionar experiencias positivas a los Turistas y Prestadores de Servicios Turísticos.
 
 *Artículo reformado DO 30-04-2026*
 
@@ -822,9 +822,9 @@ La Secretaría deberá fomentar la coordinación con las autoridades federales, 
 
 ###### Artículo 60 bis.
 
-La Secretaría, conjuntamente con el Instituto del Deporte del Estado de Yucatán, Ayuntamientos y los organismos públicos, los sectores social y privado relacionados con la cultura física y el deporte, impulsará la celebración de actividades deportivas tendientes a incrementar la afluencia de turismo hacia el Estado, con el fin de que los destinos sedes logren competitividad y sustentabilidad.
+La Secretaría, conjuntamente con el Instituto del Deporte del Estado de Yucatán, Ayuntamientos y los organismos públicos, los sectores social y privado relacionados con la cultura física y el deporte, impulsará la celebración de actividades deportivas tendientes a incrementar la afluencia de turismo hacia el Estado, con el fin de que los destinos sedes logren competitividad y sustentabilidad.
 
-En lo relativo a las actividades deportivas se estará́ a lo dispuesto por la ley de la materia.
+En lo relativo a las actividades deportivas se estará a lo dispuesto por la ley de la materia.
 
 *Artículo adicionado DO 30-04-2026*
 
@@ -998,7 +998,7 @@ Artículo cuadragésimo tercero. Se reforma el inciso d) y se adiciona el inciso
 
 Artículo cuadragésimo cuarto. Se deroga el inciso c) de la fracción IV del artículo 25 de la Ley de Salud Mental del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s:**
+**Transitorio s:**
 
 Artículo primero. Entrada en vigor
 
@@ -1040,7 +1040,7 @@ Por el que se modifica la Ley para el Fomento y Desarrollo del Turismo en Yucat�
 
 Artículo único. Se reforman las fracciones VII y VIII del artículo 2; se reforma la fracción XIII y se adicionan las fracciones XV y XVI del artículo 5; se reforma la fracción VI del artículo 8; se reforman las fracciones III, IV y se adiciona la fracción V del artículo 9; se reforma la fracción III del artículo 18 y la fracción III del artículo 36; se adicionan al capítulo VII, la sección sexta denominada “Del Inventario Turístico Estatal” con sus artículos 41 bis y 41 ter; se reforma el artículo 46 y la denominación del Capítulo XII para quedar como “Del Turismo Alternativo”, así como los artículos 54, 55, 56, 57 y 58; se adicionan el Capítulo XIII Bis denominado “Del Turismo Deportivo”, con sus artículos 60 bis y 60 ter y el Capítulo XIII Ter denominado “Del Turismo Artesanal”, con sus artículos 60 quáter, 60 quinquies, 60 sexies y 60 septies, todos de la Ley para el Fomento y Desarrollo del Turismo en Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 

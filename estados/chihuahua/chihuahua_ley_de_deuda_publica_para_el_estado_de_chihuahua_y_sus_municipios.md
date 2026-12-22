@@ -572,7 +572,7 @@ Publicado el Periódico Oficial del Estado No. 38 del 11 de mayo del 2011
 
 ARTÍCULO CUARTO.- Se adiciona con un segundo párrafo el artículo 9; con un segundo párrafo la fracción IV del artículo 15; con un segundo párrafo la fracción II del artículo 16; con un segundo párrafo la fracción V del artículo 17; y un párrafo al artículo 23; y se reforma el artículo 37, todos ellos de la Ley de Deuda Pública para el Estado Chihuahua y sus Municipios.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -602,10 +602,10 @@ CAPITULO CUARTO DEL REGISTRO DE LA DEUDA PÚBLICA | DEL 36 AL 38
 
 ARTÍCULOS TRANSITORIOS | PRIMERO AL TERCERO
 
-TRANSITORIOS DEL DECRETO No. 311-05 I P.O. | DEL PRIMERO AL SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 311-05 I P.O. | DEL PRIMERO AL SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. 965-07 II P.O. | DEL PRIMERO AL SEXTO
+**TRANSITORIOS DEL DECRETO No. 965-07 II P.O. | DEL PRIMERO AL SEXTO**
 
-TRANSITORIOS DEL DECRETO No. 987-07 X P.E. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO No. 987-07 X P.E. | DEL PRIMERO AL CUARTO**
 
-TRANSITORIOS DEL DECRETO No. 299/2011 ll P.O. | DEL PRIMERO AL SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 299/2011 ll P.O. | DEL PRIMERO AL SEGUNDO**

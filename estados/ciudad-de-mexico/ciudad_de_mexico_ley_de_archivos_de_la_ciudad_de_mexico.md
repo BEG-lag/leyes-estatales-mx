@@ -14,6 +14,12 @@ audit_date: '2026-12-19'
 
 # Ley de Archivos de la Ciudad de México
 
+## LIBRO PRIMERO · DE LA ORGANIZACIÓN Y ADMINISTRACIÓN HOMOGÉNEA DE LOS ARCHIVOS
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO ÚNICO
+
 ###### Artículo 1.
 
 La presente Ley es de orden público y de observancia general en todo el territorio de la Ciudad de México, y tiene por objeto general establecer los principios y bases para la organización, conservación, preservación , acceso y administración homogénea de los archivos en posesión de cualquier autoridad, entidad, Órgano y Organismo de los Poderes Legislativo, Ejecutivo y Judicial, Alcaldías, Órganos Autónomos, Partidos Políticos, Sindicatos, Fideicomisos y Fondos públicos, así como de cualquier persona física o moral que reciba y ejerza recursos públicos o realice actos de autoridad de la Ciudad de México.
@@ -218,7 +224,7 @@ Los documentos producidos en los términos del artículo anterior son considerad
 
 Los documentos públicos de los sujetos obligados tendrán el carácter que le confieran la Ley General de Archivos, Ley General de Bienes Nacionales y la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos, así como la normatividad de la materia.
 
-C A P Í T U L O I I D e l a s o b l i g a c i o n e s d e l o s s u j e t o s o b l i g a d o s
+#### CAPÍTULO II · De las obligaciones de los sujetos obligados
 
 ###### Artículo 11.
 
@@ -290,7 +296,7 @@ Además de los instrumentos de control y consulta archivísticos, los sujetos ob
 
 La responsabilidad de preservar íntegramente los documentos de archivo, así como de la organización, conservación y el buen funcionamiento del Sistema Institucional, recaerá en la máxima autoridad de cada sujeto obligado.
 
-C A P Í T U L O I I I D e l o s p r o c e s o s d e e n t r e g a y r e c e p c i ó n d e a r c h i v o s
+#### CAPÍTULO III · De los procesos de entrega y recepción de archivos
 
 ###### Artículo 19.
 
@@ -306,7 +312,7 @@ Los instrumentos jurídicos en que se sustenten los procesos de transformación 
 
 Tratándose de la liquidación o extinción de una entidad de la Administración Pública de la Ciudad de México será obligación del liquidador remitir copia del inventario documental, del fondo que se resguardará, al Archivo General, quien hará la notificación correspondiente al Archivo General de la Nación.
 
-C A P Í T U L O I V D e l S i s t e m a I n s t i t u c i o n a l d e A r c h i v o s
+#### CAPÍTULO IV · Del Sistema Institucional de Archivos
 
 ###### Artículo 22.
 
@@ -384,7 +390,7 @@ Los sujetos obligados podrán coordinarse para establecer sedes de archivos de c
 
 El convenio o instrumento que dé origen a la coordinación referida en el párrafo anterior deberá identificar a los responsables de la administración de los archivos.
 
-C A P Í T U L O V D e l a p l a n e a c i ó n e n m a t e r i a a r c h i v í s t i c a
+#### CAPÍTULO V · De la planeación en materia archivística
 
 ###### Artículo 28.
 
@@ -402,7 +408,7 @@ El programa anual definirá las prioridades institucionales integrando los recur
 
 Los sujetos obligados deberán elaborar un informe anual detallando el cumplimiento del programa anual y publicarlo en su portal electrónico, a más tardar el último día del mes de enero del año siguiente al que se informa.
 
-C A P Í T U L O V I D e l Á r e a C o o r d i n a d o r a d e A r c h i v o s
+#### CAPÍTULO VI · Del Área Coordinadora de Archivos
 
 ###### Artículo 32.
 
@@ -442,7 +448,7 @@ XII. Presidir el COTECIAD, y
 
 XIII. Las que establezcan las demás disposiciones jurídicas aplicables.
 
-C A P Í T U L O V I I D e l a s á r e a s o p e r a t i v a s
+#### CAPÍTULO VII · De las áreas operativas
 
 ###### Artículo 34.
 
@@ -498,7 +504,7 @@ XI. Las que establezcan el Consejo Nacional, el Consejo Local y las disposicione
 
 Las personas responsables de los archivos de concentración deben ser profesionales archivistas o en su caso con licenciatura en una carrera relacionada con la materia. De no ser así, las personas titulares de los sujetos obligados tienen la obligación de establecer las condiciones que permitan la capacitación y continua actualización de conocimientos de los responsables para el buen funcionamiento de los archivos.
 
-C A P Í T U L O V I I I D e l o s a r c h i v o s h i s t ó r i c o s y s u s d o c u m e n t o s
+#### CAPÍTULO VIII · De los archivos históricos y sus documentos
 
 ###### Artículo 37.
 
@@ -576,7 +582,7 @@ VI. Divulgar y brindar acceso a los archivos históricos y sus documentos, media
 
 VII. Desarrollar programas de investigación histórica y archivística, acordes con el tipo de documentos que se conserven en sus archivos.
 
-C A P Í T U L O I X D e l o s d o c u m e n t o s d e a r c h i v o e l e c t r ó n i c o
+C A P Í T U L O I X De los documentos de archivo electrónico
 
 ###### Artículo 46.
 
@@ -644,9 +650,9 @@ Los sujetos obligados que, por sus atribuciones, utilicen la firma electrónica 
 
 Los sujetos obligados deberán proteger la validez jurídica de los documentos de archivo electrónicos, los sistemas automatizados para la gestión documental y administración de archivos y la firma electrónica avanzada, de la obsolescencia tecnológica mediante la actualización de la infraestructura tecnológica y de sistemas de información que incluyan programas de administración de documentos y archivos, en términos de las disposiciones jurídicas aplicables.
 
-T Í T U L O T E R C E R O D E L A V A L O R A C I Ó N Y C O N S E R V A C I Ó N D E L O S A R C H I V O S
+### TÍTULO TERCERO · DE LA VALORACIÓN Y CONSERVACIÓN DE LOS ARCHIVOS
 
-C A P Í T U L O I D e l a v a l o r a c i ó n
+#### CAPÍTULO I · De la valoración
 
 ###### Artículo 57.
 
@@ -728,7 +734,7 @@ Los sujetos obligados distintos del Poder Ejecutivo de la Ciudad de México tran
 
 Los sujetos obligados que cuenten con un archivo histórico deberán transferir los documentos con valor histórico a dicho archivo, debiendo informar al Archivo General de la Ciudad de México en un plazo de cuarenta y cinco días naturales posteriores a la transferencia secundaria.
 
-C A P Í T U L O I I D e l a c o n s e r v a c i ó n
+#### CAPÍTULO II · De la conservación
 
 ###### Artículo 65.
 
@@ -768,9 +774,9 @@ IX. Reflejar en el sistema, de manera coherente y auditable, la política de ges
 
 Los sujetos obligados desarrollarán medidas de interoperabilidad que permitan la gestión documental integral, considerando el documento electrónico, el expediente, la digitalización, el copiado auténtico y conversión; la política de firma electrónica, la intermediación de datos, el modelo de datos y la conexión a la red de comunicaciones de los sujetos obligados.
 
-T Í T U L O C U A R T O D E L S I S T E M A D E A R C H I V O S D E L A C I U D A D D E M É X I C O
+### TÍTULO CUARTO · DEL SISTEMA DE ARCHIVOS DE LA CIUDAD DE MÉXICO
 
-C A P Í T U L O I D e l a o r g a n i z a c i ó n y f u n c i o n a m i e n t o
+#### CAPÍTULO I · De la organización y funcionamiento
 
 ###### Artículo 69.
 
@@ -780,7 +786,7 @@ Las instancias del Sistema de Archivos observarán lo dispuesto en las resolucio
 
 El Sistema de Archivos, se coordinará en un marco de respeto de las atribuciones del Sistema Nacional de Archivos y de las Alcaldías de la Ciudad de México.
 
-C A P Í T U L O I I D e l C o n s e j o d e A r c h i v o s d e l a C i u d a d d e M é x i c o
+#### CAPÍTULO II · Del Consejo de Archivos de la Ciudad de México
 
 ###### Artículo 70.
 
@@ -890,7 +896,7 @@ Dichas comisiones podrán contar con la asesoría de archivistas profesionales y
 
 Los miembros de las comisiones no recibirán emolumento, ni remuneración alguna por su participación en las mismas.
 
-C A P Í T U L O I I I D e l o s S i s t e m a s d e A r c h i v o s d e l a s A l c a l d í a s
+#### CAPÍTULO III · De los Sistemas de Archivos de las Alcaldías
 
 ###### Artículo 75.
 
@@ -932,7 +938,7 @@ VI. Fomentar la generación, uso y distribución de datos en formatos abiertos, 
 
 VII. Las demás establecidas en esta Ley.
 
-C A P Í T U L O I V D e l a c o o r d i n a c i ó n c o n e l S i s t e m a d e T r a n s p a r e n c i a d e l a C i u d a d d e M é x i c o , A c c e s o a l a I n f o r m a c i ó n y P r o t e c c i ó n d e D a t o s P e r s o n a l e s y e l S i s t e m a A n t i c o r r u p c i ó n d e l a C i u d a d d e M é x i c o
+#### CAPÍTULO IV · De la coordinación con el Sistema de Transparencia de la Ciudad de México, Acceso a la Información y Protección de Datos Personales y el Sistema Anticorrupción de la Ciudad de México
 
 ###### Artículo 79.
 
@@ -950,7 +956,7 @@ La organización, conservación, preservación, acceso y administración homogé
 
 El Sistema de Archivos creará y mantendrá condiciones estructurales y normativas que permitan el respeto a los principios que caracterizan el servicio público: austeridad, economía, racionalidad, transparencia, responsabilidad, rendición de cuentas, legalidad, objetividad, profesionalismo, honradez, lealtad, imparcialidad, eficiencia, equidad, eficacia, integridad y competencia por mérito; para coadyuvar con las autoridades locales competentes en la prevención, investigación y sanción de las faltas administrativas y los hechos de corrupción.
 
-C A P Í T U L O V D e l o s a r c h i v o s p r i v a d o s
+#### CAPÍTULO V · De los archivos privados
 
 ###### Artículo 80.
 
@@ -966,9 +972,9 @@ Se consideran de interés público los documentos o archivos cuyo contenido resu
 
 Los poseedores de documentos y archivos privados de interés público deberán organizar sus fondos y colecciones documentales y restaurar los documentos que así lo ameriten, apegándose a la normatividad nacional, internacional y de la Ciudad de México existente y a las recomendaciones emitidas por el Consejo Nacional.
 
-T Í T U L O Q U I N T O D E L P A T R I M O N I O D O C U M E N T A L D E L A C I U D A D D E M É X I C O Y L A C U L T U R A A R C H I V Í S T I C A
+### TÍTULO QUINTO · DEL PATRIMONIO DOCUMENTAL DE LA CIUDAD DE MÉXICO Y LA CULTURA ARCHIVÍSTICA
 
-C A P Í T U L O I D e l P a t r i m o n i o D o c u m e n t a l d e l a C i u d a d d e M é x i c o
+#### CAPÍTULO I · Del Patrimonio Documental de la Ciudad de México
 
 ###### Artículo 82.
 
@@ -982,7 +988,7 @@ Son parte del Patrimonio documental de la Ciudad, por disposición de ley, los d
 
 El Gobierno de la Ciudad y los organismos a los que la Constitución Política de la Ciudad de México les otorga autonomía, a través y en coordinación con el Archivo General de la Ciudad de México, podrán emitir declaratorias de Patrimonio Documental de esta entidad, en los términos previstos por las disposiciones jurídicas aplicables, y que implican un reconocimiento no solo por sus características de origen público, antigüedad o peculiaridad sino también al contexto de producción y, por tanto, archivístico, las cuales serán publicadas en la Gaceta Oficial de la Ciudad de México.
 
-C A P Í T U L O I I D e l a p r o t e c c i ó n d e l P a t r i m o n i o D o c u m e n t a l d e l a C i u d a d d e M é x i c o
+#### CAPÍTULO II · De la protección del Patrimonio Documental de la Ciudad de México
 
 ###### Artículo 85.
 
@@ -1004,7 +1010,7 @@ El Archivo General de la Ciudad podrá recibir en comodato documentos de archivo
 
 El Archivo General de la Ciudad podrá coordinarse con las autoridades locales y de las Alcaldías de la Ciudad de México, para la realización de las acciones conducentes a la conservación de los archivos, cuando los documentos o actividad archivística de alguna zona de la ciudad esté en peligro o haya resultado afectada por fenómenos naturales o cualquiera de otra índole, que pudieran dañarlos o destruirlos.
 
-C A P Í T U L O I I I D e l P a t r i m o n i o D o c u m e n t a l d e l a C i u d a d e n p o s e s i ó n d e p a r t i c u l a r e s
+#### CAPÍTULO III · Del Patrimonio Documental de la Ciudad en posesión de particulares
 
 ###### Artículo 88.
 
@@ -1022,7 +1028,7 @@ En todo momento, el Archivo General de la Ciudad podrá recuperar la posesión d
 
 Para vigilar el cumplimiento de lo establecido en el presente capítulo, el Archivo General de la Ciudad de México, podrá efectuar visitas de verificación, en los términos establecidos en las disposiciones jurídicas aplicables.
 
-C A P Í T U L O I V D e l a c a p a c i t a c i ó n y c u l t u r a a r c h i v í s t i c a
+#### CAPÍTULO IV · De la capacitación y cultura archivística
 
 ###### Artículo 92.
 
@@ -1048,11 +1054,11 @@ IV. Promover la celebración de convenios y acuerdos en materia archivística, c
 
 Las personas usuarias de los archivos deberán respetar las disposiciones aplicables para la consulta accesible y conservación de los documentos y en caso contrario se les aplicará la sanción correspondiente.
 
-L I B R O S E G U N D O D E L A R C H I V O G E N E R A L D E L A C I U D A D D E M É X I C O
+## LIBRO SEGUNDO · DEL ARCHIVO GENERAL DE LA CIUDAD DE MÉXICO
 
-T Í T U L O P R I M E R O D E L A O R G A N I Z A C I Ó N Y F U N C I O N A M I E N T O
+### TÍTULO PRIMERO · DE LA ORGANIZACIÓN Y FUNCIONAMIENTO
 
-C A P Í T U L O I D e l a o r g a n i z a c i ó n
+#### CAPÍTULO I · De la organización
 
 ###### Artículo 96.
 
@@ -1146,7 +1152,7 @@ V. Las estructuras administrativas y órganos técnicos establecidos en su Estat
 
 El Consejo Técnico operará conforme a los lineamientos emitidos por el Órgano de Gobierno para tal efecto.
 
-C A P Í T U L O I I D e l Ó r g a n o d e G o b i e r n o
+#### CAPÍTULO II · Del Órgano de Gobierno
 
 ###### Artículo 101.
 
@@ -1176,7 +1182,7 @@ Las y los integrantes del Órgano de Gobierno deberán tener, por lo menos, nive
 
 La o el presidente por sí, o a propuesta de alguno de los integrantes del Órgano de Gobierno, podrá invitar a las sesiones a representantes de todo tipo de instituciones públicas o privadas, quienes intervendrán con voz, pero sin voto. Los integrantes del Órgano de Gobierno no obtendrán remuneración, compensación o emolumento por su participación.
 
-C A P Í T U L O I I I D e l a D i r e c c i ó n G e n e r a l
+#### CAPÍTULO III · De la Dirección General
 
 ###### Artículo 103.
 
@@ -1214,7 +1220,7 @@ VI. Nombrar y remover a las personas servidoras públicas del Archivo General, c
 
 VII. Las demás previstas en esta Ley y en otras disposiciones jurídicas aplicables.
 
-C A P Í T U L O I V D e l Ó r g a n o d e V i g i l a n c i a
+#### CAPÍTULO IV · Del Órgano de Vigilancia
 
 ###### Artículo 105.
 
@@ -1222,7 +1228,7 @@ El Archivo General de la Ciudad de México contará con una persona Comisaria P�
 
 La o el Comisario Público será nombrado por la persona titular de la Secretaría de la Contraloría General de la Ciudad de México.
 
-C A P Í T U L O V D e l C o n s e j o T é c n i c o y C i e n t í f i c o A r c h i v í s t i c o
+#### CAPÍTULO V · Del Consejo Técnico y Científico Archivístico
 
 ###### Artículo 106.
 
@@ -1232,9 +1238,9 @@ El Consejo Técnico estará formado por 13 integrantes designados por el Consejo
 
 Las personas integrantes del Consejo Técnico no obtendrán remuneración, compensación o emolumento por su participación.
 
-T Í T U L O S E G U N D O D E L P A T R I M O N I O D E L A R C H I V O G E N E R A L D E L A C I U D A D D E M É X I C O
+### TÍTULO SEGUNDO · DEL PATRIMONIO DEL ARCHIVO GENERAL DE LA CIUDAD DE MÉXICO
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 107.
 
@@ -1246,9 +1252,9 @@ II. Los ingresos que perciba por los servicios que proporcione y los que resulte
 
 III. Los demás ingresos, bienes, derechos y obligaciones que adquiera, se le asignen, transfieran o adjudiquen por cualquier título jurídico.
 
-L I B R O T E R C E R O D E L A S I N F R A C C I O N E S A D M I N I S T R A T I V A S Y D E L I T O S E N M A T E R I A D E A R C H I V O S
+## LIBRO TERCERO · DE LAS INFRACCIONES ADMINISTRATIVAS Y DELITOS EN MATERIA DE ARCHIVOS
 
-T Í T U L O P R I M E R O D E L A S I N F R A C C I O N E S A D M I N I S T R A T I V A S
+### TÍTULO PRIMERO · DE LAS INFRACCIONES ADMINISTRATIVAS
 
 ###### Artículo 108.
 
@@ -1296,7 +1302,7 @@ Las sanciones administrativas señaladas en esta Ley son aplicables sin perjuici
 
 En caso de que existan hechos que pudieran ser constitutivos de algún delito, las autoridades estarán obligadas a realizar la denuncia ante el Ministerio Público correspondiente, coadyuvando en la investigación y aportando todos los elementos probatorios con los que cuente.
 
-T Í T U L O S E G U N D O D E L O S D E L I T O S C O N T R A L O S A R C H I V O S
+### TÍTULO SEGUNDO · DE LOS DELITOS CONTRA LOS ARCHIVOS
 
 ###### Artículo 112.
 
@@ -1324,7 +1330,7 @@ Las sanciones contempladas en esta Ley se aplicarán sin perjuicio de las previs
 
 Los Tribunales de la Ciudad de México serán, en primera instancia, los competentes para sancionar los delitos establecidos en esta Ley.
 
-T Í T U L O T E R C E R O D E L A G A R A N T Í A D E L D E R E C H O A L A V E R D A D A T R A V É S D E L O S A R C H I V O S
+### TÍTULO TERCERO · DE LA GARANTÍA DEL DERECHO A LA VERDAD A TRAVÉS DE LOS ARCHIVOS
 
 ###### Artículo 115.
 

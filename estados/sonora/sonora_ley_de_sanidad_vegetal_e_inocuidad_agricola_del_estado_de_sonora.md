@@ -1059,7 +1059,7 @@ ARTÍCULO SEGUNDO. El Ejecutivo del Estado expedirá el Reglamento de la present
 
 ARTÍCULO TERCERO. El Premio Estatal de Sanidad Vegetal e inocuidad Agrícola deberá ser entregado, en los términos de esta Ley y su reglamento, por primera vez la siguiente anualidad a la vigencia de esta Ley y su reglamento.
 
-TRANSITORIOS DEL DECRETO 261
+**TRANSITORIOS DEL DECRETO 261**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -1069,7 +1069,7 @@ Ley 276; B. O. No. 9 sección IV, de fecha 29 de enero de 2018.
 
 Decreto No. 261; B. O. No. 26, sección IX, de fecha 27 de septiembre de 2018, que reforman los artículos 2, 3, fracciones XI, XIV, XX, XXIII, XXX, XXXVII y XLII, 16, fracción II, 20, 28, 30, 39, párrafo primero, 43, párrafo segundo, 54, 59, párrafo primero y fracción III, 60, 69, párrafo primero, 82, párrafo primero y la denominación de los capítulos IV y VIII del Título Segundo; asimismo, se derogan las fracciones V, VI y XXXV del artículo 3 y se adicionan las fracciones XXIII BIS, XLVIII, XLIX, L y LI al artículo 3, un párrafo segundo al artículo 31 y un párrafo segundo al artículo 71.
 
-I N D I C E
+INDICE
 
 LEY DE SANIDAD VEGETAL E INOCUIDAD AGRÍCOLA DEL ESTADO DE SONORA 9
 
@@ -1179,4 +1179,4 @@ CAPITULO VI 36
 
 DEL RECURSO DE INCONFORMIDAD 36
 
-T R A N S I T O R I O S 36
+TRANSITORIOS 36

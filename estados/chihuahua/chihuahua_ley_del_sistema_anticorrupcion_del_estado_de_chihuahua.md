@@ -513,7 +513,7 @@ IX. Realizar estudios especializados en materias relacionadas con la prevención
 
 X. Solicitar información pertinente a los entes públicos para su incorporación en la Plataforma Digital Nacional;
 
-XI. Administrar los Sistemas de Información que establecerá́ el Comité Coordinador Estatal, en términos de esta Ley, y asegurar el acceso a los mismos de los integrantes del Comité Coordinador y la Comisión Ejecutiva;
+XI. Administrar los Sistemas de Información que establecerá el Comité Coordinador Estatal, en términos de esta Ley, y asegurar el acceso a los mismos de los integrantes del Comité Coordinador y la Comisión Ejecutiva;
 
 XII. Integrar los sistemas de información necesarios para que los resultados de las evaluaciones sean públicos y reflejen los avances o retrocesos en la política estatal anticorrupción, y
 
@@ -701,7 +701,7 @@ Publicado en el Periódico Oficial del Estado No. 21 del 13 de marzo de 2019
 
 ARTÍCULO NOVENO.- Se REFORMAN los artículos 13, párrafo primero, y 20 de la Ley del Sistema Anticorrupción del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -747,4 +747,4 @@ Título Quinto De las Recomendaciones del Comité Coordinador Estatal Capítulo 
 
 Artículos Transitorios | Del Primero al Décimo
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0032/2018 I P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0032/2018 I P.O. | PRIMERO Y SEGUNDO**

@@ -4,7 +4,7 @@ slug: aguascalientes_ley_de_hacienda_del_municipio_de_san_francisco_de_los_romo_
 kind: ley
 jurisdiction: Aguascalientes
 last_reform: '2025-12-26'
-articles: 162
+articles: 164
 source: https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/2499
 publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
@@ -1510,13 +1510,17 @@ El valor por concesiones en parques y jardines, se fijará en los términos de l
 
 *ADICIONADO, P.O. 5 DE MARZO DE 2012*
 
-ARTICULO 122 Ñ.- Recargos
+###### ARTICULO 122 Ñ.
+
+Recargos
 
 La falta oportuna del pago de derechos, causará recargos en conceptos de indemnización al fisco municipal, a razón del porcentaje que fije la Ley de Ingresos del Ejercicio Fiscal correspondiente.
 
 *ADICIONADO, P.O. 5 DE MARZO DE 2012*
 
-ARTICULO 122 O.- Gastos de Ejecución
+###### ARTICULO 122 O.
+
+Gastos de Ejecución
 
 Cuando sea necesario emplear el procedimiento administrativo de ejecución para hacer efectivo un crédito fiscal, las personas físicas y las morales estarán obligadas a pagar el porcentaje que fije la Ley de Ingresos del Ejercicio Fiscal correspondiente, del valor total de los rezagos por concepto de gastos de ejecución.
 

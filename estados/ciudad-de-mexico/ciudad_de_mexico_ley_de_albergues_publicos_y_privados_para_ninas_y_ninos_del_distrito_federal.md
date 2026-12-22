@@ -14,6 +14,8 @@ audit_date: '2026-12-19'
 
 # Ley de Albergues Públicos y Privados para Niñas y Niños del Distrito Federal
 
+#### CAPÍTULO I · DISPOSICIONES GENERALES
+
 ###### Artículo 1º.
 
 La presente Ley es de orden público e interés social y de observancia general en el Distrito Federal y tiene por objeto regular el funcionamiento de los albergues públicos y privados, sin fines de lucro que tienen un fin preeminentemente de asistencia social que tengan bajo su cuidado a niñas y niños en el Distrito Federal, para garantizar su integridad física, psicológica y su situación jurídica.
@@ -88,7 +90,7 @@ XVII. Interés superior de las niñas, niños y adolescentes: Al derecho sustant
 
 Los albergues públicos y privados para niñas y niños, al prestar sus servicios, deberán someterse a lo dispuesto por las leyes aplicables, los reglamentos y demás disposiciones que tengan el carácter obligatorio en la materia y otorgarlos sin discriminación, respetando los derechos humanos y las libertades, así como la dignidad e integridad personal de las y los residentes.
 
-C A P Í T U L O I I F A C U L T A D E S Y O B L I G A C I O N E S D E L A S A U T O R I D A D E S
+#### CAPÍTULO II · FACULTADES Y OBLIGACIONES DE LAS AUTORIDADES
 
 ###### Artículo 5º.
 
@@ -216,7 +218,7 @@ III. Ejecutar las acciones que se acuerden por la mayoría de sus miembros;
 
 IV. Entregar un informe anual al órgano u órganos de trabajo interno de la Asamblea Legislativa del Distrito Federal, relativos al desarrollo social y a la atención a los grupos vulnerables, respecto de los resultados obtenidos sobre la supervisión y evaluación de los programas de los albergues en materia de salud y protección civil, así como del cumplimiento de la presente Ley.
 
-C A P Í T U L O I I I D E L O S A L B E R G U E S P U B L I C O S Y P R I V A D O S D E L D I S T R I T O F E D E R A L
+#### CAPÍTULO III · DE LOS ALBERGUES PUBLICOS Y PRIVADOS DEL DISTRITO FEDERAL
 
 ###### Artículo 14.
 
@@ -244,7 +246,7 @@ La Comisión Ejecutiva de Atención a Víctimas, velará por la protección y sa
 
 *Artículo adicionado y publicado en la GOCDMX el 06 de diciembre de 2023*
 
-C A P Í T U L O I V D E L A S O B L I G A C I O N E S D E L A S Y L O S T I T U L A R E S D E A L B E R G U E S P A R A N I Ñ A S Y N I Ñ O S
+#### CAPÍTULO IV · DE LAS OBLIGACIONES DE LAS Y LOS TITULARES DE ALBERGUES PARA NIÑAS Y NIÑOS
 
 ###### Artículo 16.
 
@@ -298,7 +300,7 @@ VI. Motivo y fecha de egreso; y
 
 VII. Nombre y domicilio de la persona física a la que se le hace entrega de la niña o niño.
 
-C A P Í T U L O V M E D I D A S D E S E G U R I D A D , P R O T E C C I Ó N Y V I G I L A N C I A P A R A L A O P E R A C I Ó N D E L O S A L B E R G U E S P A R A N I Ñ A S Y N I Ñ O S D E L D I S T R I T O F E D E R A L .
+#### CAPÍTULO V · MEDIDAS DE SEGURIDAD, PROTECCIÓN Y VIGILANCIA PARA LA OPERACIÓN DE LOS ALBERGUES PARA NIÑAS Y NIÑOS DEL DISTRITO FEDERAL.
 
 ###### Artículo 19.
 
@@ -380,7 +382,7 @@ VI. Las zonas de paso, patios y espacios de recreo no se podrán utilizar en nin
 
 VII. Se debe contar con al menos una salida de emergencia con medidas reglamentarias, debiéndose verificar y comprobar periódicamente que se encuentre permanentemente despejada de obstáculos y que funcione correctamente.
 
-C A P Í T U L O V I D E L P E R S O N A L D E L O S A L B E R G U E S P A R A N I Ñ A S Y N I Ñ O S D E L D I S T R I T O F E D E R A L
+#### CAPÍTULO VI · DEL PERSONAL DE LOS ALBERGUES PARA NIÑAS Y NIÑOS DEL DISTRITO FEDERAL
 
 ###### Artículo 27.
 
@@ -394,7 +396,7 @@ Las autoridades en todo momento deberán hacer recomendaciones a los albergues p
 
 Los albergues que brinden servicios educativos a las y los residentes deberán sujetarse a la normatividad vigente en materia educativa.
 
-C A P Í T U L O V I I D E L A P O B L A C I Ó N D E L O S A L B E R G U E S P A R A N I Ñ A S Y N I Ñ O S D E L D I S T R I T O F E D E R A L
+#### CAPÍTULO VII · DE LA POBLACIÓN DE LOS ALBERGUES PARA NIÑAS Y NIÑOS DEL DISTRITO FEDERAL
 
 ###### Artículo 30.
 
@@ -416,7 +418,7 @@ En el caso de presentarse alguna enfermedad contagiosa en alguna o alguno de los
 
 Los requisitos de admisión de niñas y niños, serán establecidos por el reglamento interno de cada institución y en cuanto a las obligaciones de quienes ejerzan la tutela sobre las y los residentes, se observarán las disposiciones del Código Civil para el Distrito Federal.
 
-C A P Í T U L O V I I I S I T U A C I Ó N J U R Í D I C A D E L A S Y L O S R E S I D E N T E S E N L O S A L B E R G U E S P A R A N I Ñ A S Y N I Ñ O S
+#### CAPÍTULO VIII · SITUACIÓN JURÍDICA DE LAS Y LOS RESIDENTES EN LOS ALBERGUES PARA NIÑAS Y NIÑOS
 
 ###### Artículo 35.
 
@@ -434,7 +436,7 @@ Recibida la denuncia, y en caso de que así proceda, la Procuraduría General de
 
 Las y los titulares de los albergues, estarán obligados a garantizar el efectivo cumplimiento de los derechos de las y los residentes que estén bajo su cuidado, de conformidad con lo establecido en la legislación civil aplicable.
 
-C A P Í T U L O I X D E L C E R T I F I C A D O P A R A E L F U N C I O N A M I E N T O D E A L B E R G U E S P R I V A D O S D E N I Ñ A S Y N I Ñ O S
+C A P Í T U L O I X DEL CERTIFICADO PARA EL FUNCIONAMIENTO DE ALBERGUES PRIVADOS DE NIÑAS Y NIÑOS
 
 ###### Artículo 38.
 
@@ -488,7 +490,7 @@ Los certificados, deberán contener los datos de la o el titular, nombre o denom
 
 Los albergues podrán cancelar voluntariamente el certificado que fue expedido a su favor, dando aviso por escrito en un plazo no mayor de 30 días hábiles a la Delegación, a fin de que se realicen los procedimientos administrativos correspondientes.
 
-C A P Í T U L O X D E L A I N S P E C C I Ó N Y V I G I L A N C I A D E L O S A L B E R G U E S P A R A N I Ñ A S Y N I Ñ O S D E L D I S T R I T O F E D E R A L
+C A P Í T U L O X DE LA INSPECCIÓN Y VIGILANCIA DE LOS ALBERGUES PARA NIÑAS Y NIÑOS DEL DISTRITO FEDERAL
 
 ###### Artículo 46.
 
@@ -504,7 +506,7 @@ Dicho personal, al realizar las visitas de inspección, deberá estar provisto d
 
 Toda visita de verificación que se practique a los albergues en el Distrito Federal se regirá por la Ley de Procedimiento Administrativo, el Reglamento de Verificación Administrativa y demás ordenamientos legales que apliquen en la materia para el Distrito Federal.
 
-C A P Í T U L O X I D E L A S U S P E N S I Ó N
+C A P Í T U L O X I DE LA SUSPENSIÓN
 
 ###### ARTÍCULO 49.
 
@@ -528,7 +530,7 @@ Las causales previstas en el presente artículo, de no ser subsanadas en el tér
 
 En el caso de los albergues públicos, la autoridad de que se trate levantará el acta correspondiente y dará vista a la Contraloría Interna o a la Contraloría General del Distrito Federal, según corresponda.
 
-C A P Í T U L O X I I D E L A R E V O C A C I Ó N D E L C E R T I F I C A D O
+#### CAPÍTULO XII · DE LA REVOCACIÓN DEL CERTIFICADO
 
 ###### Artículo 50.
 
@@ -572,7 +574,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veinte días del 
 
 En cumplimiento a lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veintiún días del mes de mayo de dos mil doce.-EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, HÉCTOR SERRANO CORTÉS.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JESÚS VALDÉS PEÑA.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, SALVADOR MARTÍNEZ DELLA ROCCA.- FIRMA.- EL SECRETARIO DE PROTECCIÓN CIVIL, ELÍAS MIGUEL MORENO BRIZUELA.- FIRMA.- EL SECRETARIO DE SALUD, ARMANDO AHUED ORTEGA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN LA FRACCIÓN X, AL ARTÍCULO 2º; LA FRACCIÓN XVII, AL ARTÍCULO 3º; Y EL ARTÍCULO 15 BIS; A LA LEY DE ALBERGUES PÚBLICOS Y PRIVADOS PARA NIÑAS Y NIÑOS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 06 DE DICIEMBRE DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN LA FRACCIÓN X, AL ARTÍCULO 2º; LA FRACCIÓN XVII, AL ARTÍCULO 3º; Y EL ARTÍCULO 15 BIS; A LA LEY DE ALBERGUES PÚBLICOS Y PRIVADOS PARA NIÑAS Y NIÑOS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 06 DE DICIEMBRE DE 2023.**
 
 PRIMERO. - Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

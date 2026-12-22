@@ -737,7 +737,7 @@ El Secretario General de Gobierno
 
 Lic. Enrique Romero González
 
-ARTICULOS TRANSITORIOS DEL ACUERDO DIGELAG/ACU-26/2007
+**ARTICULOS TRANSITORIOS DEL ACUERDO DIGELAG/ACU-26/2007**
 
 ARTÍCULO PRIMERO.- El presente acuerdo entrará en vigor el día siguiente al de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

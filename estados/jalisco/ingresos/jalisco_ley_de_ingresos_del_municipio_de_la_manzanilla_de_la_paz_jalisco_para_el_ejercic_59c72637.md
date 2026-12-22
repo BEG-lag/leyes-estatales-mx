@@ -1816,8 +1816,6 @@ Cada múltiplo de tres salidas o muebles equivale a un baño.
 
 Los hoteles de paso y negocios similares pagarán las cuotas antes señaladas con un incremento del 65%
 
-.
-
 b) Calderas:
 
 De 10 HP hasta 50 HP: \$13.00

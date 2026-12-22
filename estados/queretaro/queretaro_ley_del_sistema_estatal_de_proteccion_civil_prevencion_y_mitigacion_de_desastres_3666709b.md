@@ -1846,7 +1846,7 @@ Se impondrá multa en veces el salario mínimo general diario vigente en la zona
 
 I. De 20 hasta 5000 vsmgz, por incurrir en cualquiera de las conductas previstas en las fracciones XIII y XXIX del artículo 143;
 
-II. De 100 hasta 3000 vsmgz, por incurrir en la conducta prevista en la fracción III del artículo
+II. De 100 hasta 3000 vsmgz, por incurrir en la conducta prevista en la fracción III del artículo 143;
 
 III. De 50 hasta 150 vsmgz, por incurrir en cualquiera de las conductas previstas en las fracciones VII y XXVII del artículo 143;
 
@@ -1930,7 +1930,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS QUINCE DÍAS DEL MES DE ENERO DEL AÑO DOS MIL QUINCE.
 
-A T E N T A M E N T E QUINCUAGÉSIMA SÉPTIMA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE QUINCUAGÉSIMA SÉPTIMA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. LUIS BERNARDO NAVA GUERRERO PRESIDENTE Rúbrica
 

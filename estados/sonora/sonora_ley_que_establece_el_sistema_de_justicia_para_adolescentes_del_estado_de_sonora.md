@@ -1562,11 +1562,11 @@ ARTÍCULO NOVENO.- Se derogan todas las disposiciones que se opongan a la presen
 
 Por estimar esta Primera Comisión de Gobernación y Puntos Constitucionales, que el presente asunto debe considerarse como de obvia y urgente resolución, con fundamento en el artículo 41 del Decreto que Reglamenta el Funcionamiento y Gobierno Interior de este Congreso, se solicita la dispensa al trámite reglamentario de segunda lectura, para que sea discutido y decidido, en su caso, en este misma sesión.
 
-TRANSITORIO DEL DECRETO 152
+**TRANSITORIO DEL DECRETO 152**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -1582,7 +1582,7 @@ DECRETO 152; B. O. No. 47, sección III, de fecha 11 de diciembre de 2014, que r
 
 DECRETO No. 148; B. O. No. 10, sección III, de fecha 03 de agosto de 2017, que reforman los artículos 75 y 98 párrafo tercero.
 
-I N D I C E
+INDICE
 
 LEY QUE ESTABLECE EL SISTEMA INTERGRAL DE JUSTICIA PARA ADOLESCENTES DEL
 

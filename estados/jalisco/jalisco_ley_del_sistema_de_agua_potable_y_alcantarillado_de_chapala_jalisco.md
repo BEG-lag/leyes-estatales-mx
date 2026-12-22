@@ -274,5 +274,3 @@ APROBACIÓN: 20 de febrero de 2017
 PUBLICACIÓN: 2 de marzo de 2017. Sec. III.
 
 VIGENCIA: 3 de marzo de 2017
-
-PAGE \\\* MERGEFORMAT 1

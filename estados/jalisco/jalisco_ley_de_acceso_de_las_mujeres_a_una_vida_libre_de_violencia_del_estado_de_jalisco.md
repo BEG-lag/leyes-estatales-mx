@@ -1440,23 +1440,23 @@ Lic. Fernando Antonio Guzmán Pérez Peláez
 
 (rúbrica)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25353/LX/15
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25353/LX/15**
 
 ÚNICO. El presente decreto entrará en vigor en los términos de la fracción I del decreto número 24864/LX/14, previa su publicación en el periódico oficial “El Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25557/LX/15
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25557/LX/15**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO. El Titular del Poder Ejecutivo del Estado de Jalisco deberá actualizar el Reglamento de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Jalisco, considerando lo señalado en el presente decreto, en un plazo no mayor a sesenta días, contados a partir de la entrada en vigor del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27240/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27240/LXII/19**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco”.
 
 SEGUNDO. El Poder Ejecutivo del Estado y los ayuntamientos contarán con un plazo de 120 días naturales, contados a partir de la entrada en vigor de este decreto, para la implementación de las acciones derivadas de las disposiciones contenidas en las reformas del presente instrumento.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27262/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27262/LXII/19**
 
 PRIMERO. El presente decreto entrará en vigor a partir del día de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -1474,13 +1474,13 @@ SÉPTIMO. El Congreso del Estado, en su caso, realizará las modificaciones pres
 
 OCTAVO. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27385/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27385/LXII/19**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. Las dependencias y entidades obligadas por la presente ley a crear los protocolos contarán con un plazo de 180 días a partir de la publicación del presente decreto, para la elaboración y publicación de los mismos.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27922/LXII/20
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27922/LXII/20**
 
 PRIMERO. El presente decreto entrará en vigor el día de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -1492,7 +1492,7 @@ CUARTO. La Secretaría de Igualdad Sustantiva entre Mujeres y Hombres del Gobier
 
 QUINTO. El Congreso del Estado deberá realizar, en un término de 60 días naturales, las adecuaciones suficientes para garantizar la creación y operación de la Base Estadística Estatal de Violencia Política prevista por la fracción XXXV del artículo 8 de la presente Ley.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27958/LXII/20
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27958/LXII/20**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -1500,7 +1500,7 @@ SEGUNDO. Se derogan las disposiciones que se opongan al presente decreto.
 
 TERCERO. Las secretarías y las instituciones señaladas en el presente decreto contaran con un plazo no mayor a 90 días posteriores a la publicación del presente decreto para la creación e implementación de los programas, protocolos y políticas para la prevención, atención, sanción y erradicación de la violencia digital.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28388/LXII/21
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28388/LXII/21**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -1508,43 +1508,43 @@ SEGUNDO. Los ayuntamientos expedirán los ordenamientos municipales y reformas n
 
 TERCERO. A partir de la aprobación de la ley, se establece el periodo de un año para generar el Programa Estatal de la Cultura de Paz.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28813/LXIII/22
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28813/LXIII/22**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. Los ayuntamientos tendrán un término de 180 días hábiles contados a partir de la publicación del presente, para reformar sus reglamentos respectivos, conforme disposiciones del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28854/LXIII/22
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28854/LXIII/22**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. Los ayuntamientos deberán expedir, si aun no lo han hecho, el reglamento o, en su caso, hacer las adecuaciones normativas, en un plazo no mayor a 60 días hábiles a la entrado (SIC) en vigor del presente decreto, y dar cumplimiento a lo establecido en el artículo 42, fracción VII, de la Ley del Gobierno y la Administración Pública Municipal del Estado de Jalisco.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29166/LXIII/23
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29166/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. Los ayuntamientos en coordinación con la Secretaría de Salud (SIC) Jalisco y la Secretaría de Igualdad Sustantiva entre Mujeres y Hombres, deberán realizar acciones tendientes a informar y prevenir los ataques contra niñas y mujeres con ácido, sustancias químicas, corrosivas, cáusticas, irritantes, tóxicas o inflamables o cualquier otra sustancia.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29523/LXIII/24
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29523/LXIII/24**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
 
 SEGUNDO. Se autoriza a la Secretaría de la Hacienda Pública para que, en coordinación con la Secretaría de Igualdad Sustantiva entre Mujeres y Hombres, la Secretaría del Trabajo y Previsión Social y la Secretaría de Desarrollo Económico, actualicen la estructura programática a efecto de incorporar los fines del presente decreto e incluir las partidas presupuestarias para el siguiente ejercicio fiscal.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29849/LXIV/25
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29849/LXIV/25**
 
 PRIMERO. - El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico oficial "El Estado de Jalisco".
 
 SEGUNDO. - El Ejecutivo del Estado dispondrá de un plazo de 90 días naturales para realizar las adecuaciones administrativas y reglamentarias que deriven del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29858/LXIV/25
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29858/LXIV/25**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
 
 SEGUNDO. El Congreso del Estado de Jalisco deberá armonizar el marco jurídico en la materia al contenido del presente Decreto en un plazo que no excederá de 180 días a partir de la entrada en vigor.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 30151/LXIV/26
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 30151/LXIV/26**
 
 PRIMERO. - Publíquese el presente Decreto en el Periódico Oficial "El Estado de Jalisco".
 

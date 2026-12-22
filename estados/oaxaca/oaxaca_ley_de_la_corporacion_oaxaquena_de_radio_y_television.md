@@ -360,7 +360,7 @@ SEXTO. La Corporación Oaxaqueña de Radio y Televisión, en el ámbito de sus r
 
 N . d e l E .
 
-A c o n t i n u a c i ó n s e t r a n s c r i b e n l o s d e c r e t o s d e r e f o r m a d e l a L e y d e l a C o r p o r a c i ó n O a x a q u e ñ a d e R a d i o y T e l e v i s i ó n :
+A continuación se transcriben los decretos de reforma de la Ley de la Corporación Oaxaqueña de Radio y Televisión:
 
 DECRETO NÚMERO 744 APROBADO POR LA LXIV LEGISLATURA EL 31 DE JULIO DEL 2019 PUBLICADO EN EL PERIÓDICO OFICIAL NÚMERO 44 TERCERA SECCIÓN DEL 2 DE NOVIEMBRE DEL 2019
 

@@ -44,7 +44,7 @@ V. Ley: Ley Orgánica del Centro de Conciliación Laboral del Estado de Jalisco;
 
 VI. Secretaría: La Secretaría del Trabajo y Previsión Social del Estado de Jalisco; y
 
-VII. Servicio profesional de carrera: Sistema de políticas laborales internas y de recursos humanos que regula el reclutamiento, selección, capacitación, permanencia, profesionalización, incentivos y remoción de las y los trabajadores del Centro para el adecuado desarrollo de sus funciones, en los términos dispuestos en su Reglamento interno y de conformidad con lo señalado en la Ley Federal del Trabajo.
+VII. Servicio profesional de carrera: Sistema de políticas laborales internas y de recursos humanos que regula el reclutamiento, selección, capacitación, permanencia, profesionalización, incentivos y remoción de las y los trabajadores del Centro para el adecuado desarrollo de sus funciones, en los términos dispuestos en su Reglamento interno y de conformidad con lo señalado en la Ley Federal del Trabajo.
 
 ###### Artículo 4.
 
@@ -296,7 +296,7 @@ XVI. Elaborar y presentar a la Junta de Gobierno un informe trimestral del avanc
 
 XVII. Proponer al presidente de la Junta de Gobierno la celebración de reuniones o sesiones extraordinarias cuando existan asuntos que así lo ameriten;
 
-XVIII. Proponer a la Junta de Gobierno la incorporación de programas de formación y capacitación, metodologías y contenidos para brindar atención y asesoría en materia de protección de derechos humanos, vinculados a la justicia laboral, a personas en situación de vulnerabilidad;
+XVIII. Proponer a la Junta de Gobierno la incorporación de programas de formación y capacitación, metodologías y contenidos para brindar atención y asesoría en materia de protección de derechos humanos, vinculados a la justicia laboral, a personas en situación de vulnerabilidad;
 
 XIX. Tomar las acciones correspondientes para corregir las deficiencias que se detecten y presentar a la Junta de Gobierno informes periódicos sobre el cumplimiento de los objetivos del sistema de control y evaluación, su funcionamiento y programas de mejoramiento;
 
@@ -330,7 +330,7 @@ XXI. Las demás que establezcan otras disposiciones legales o reglamentarias apl
 
 ## TRANSITORIOS
 
-PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. La Junta de Gobierno del Centro de Conciliación deberá instalarse en un plazo no mayor a tres días hábiles, contados a partir del día siguiente de la entrada en vigor del presente decreto.
 
@@ -348,13 +348,13 @@ SÉPTIMO. Las atribuciones del Centro de Conciliación Laboral establecidas en l
 
 Lo anterior, previa declaratoria del Congreso del Estado, de conformidad a lo establecido por el artículo transitorio Vigésimo Cuarto, del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal del Trabajo, de la Ley Orgánica del Poder Judicial de la Federación, de la Ley Federal de la Defensoría Pública, de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores y de la Ley del Seguro Social, en materia de Justicia Laboral, Libertad Sindical y Negociación Colectiva, publicado en el Diario Oficial de la Federación el 1 de mayo de 2019.
 
-OCTAVO. El Centro de Conciliación Laboral y los Tribunales Laborales del Poder Judicial del Estado deberán contar con los sistemas electrónicos para garantizar que los procedimientos a su cargo sean ágiles y efectivos. Asímismo, deberán crear las plataformas electrónicas que albergarán los buzones electrónicos y las aplicaciones digitales necesarios para operar la conectividad por medios electrónicos con las autoridades laborales.
+OCTAVO. El Centro de Conciliación Laboral y los Tribunales Laborales del Poder Judicial del Estado deberán contar con los sistemas electrónicos para garantizar que los procedimientos a su cargo sean ágiles y efectivos. Asímismo, deberán crear las plataformas electrónicas que albergarán los buzones electrónicos y las aplicaciones digitales necesarios para operar la conectividad por medios electrónicos con las autoridades laborales.
 
-NOVENO. Los Tribunales Laborales del Poder Judicial del Estado conocerán de los asuntos que les correspondan conforme a lo establecido por la Ley Federal del Trabajo y los artículos Transitorios del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal del Trabajo, de la Ley Orgánica del Poder Judicial de la Federación, de la Ley Federal de la Defensoría Pública, de la Ley del lnstituto del Fondo Nacional de la Vivienda para los Trabajadores y de la Ley del Seguro Social, en materia de Justicia Laboral, Libertad Sindical y Negociación Colectiva publicado en el Diario Oficial de la Federación el 1 de mayo de 2019, conforme a la competencia territorial que determine el Consejo de la Judicatura.
+NOVENO. Los Tribunales Laborales del Poder Judicial del Estado conocerán de los asuntos que les correspondan conforme a lo establecido por la Ley Federal del Trabajo y los artículos Transitorios del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal del Trabajo, de la Ley Orgánica del Poder Judicial de la Federación, de la Ley Federal de la Defensoría Pública, de la Ley del lnstituto del Fondo Nacional de la Vivienda para los Trabajadores y de la Ley del Seguro Social, en materia de Justicia Laboral, Libertad Sindical y Negociación Colectiva publicado en el Diario Oficial de la Federación el 1 de mayo de 2019, conforme a la competencia territorial que determine el Consejo de la Judicatura.
 
 DÉCIMO. El Poder Judicial del Estado deberá concretar y publicar las modificaciones al Reglamento de la Ley Orgánica del Poder Judicial del Estado de Jalisco y a su reglamento interno dentro de los noventa días siguientes de la entrada en vigor del presente decreto.
 
-DÉCIMO PRIMERO. Los derechos laborales de las y los trabajadores que se vean involucradas en esta transición deberán ser respetados en su totalidad. Las autoridades llevarán a cabo todas las acciones de carácter administrativo para garantizar que se protejan y conserven los derechos de seguridad social, de acuerdo con las leyes aplicables.
+DÉCIMO PRIMERO. Los derechos laborales de las y los trabajadores que se vean involucradas en esta transición deberán ser respetados en su totalidad. Las autoridades llevarán a cabo todas las acciones de carácter administrativo para garantizar que se protejan y conserven los derechos de seguridad social, de acuerdo con las leyes aplicables.
 
 DÉCIMO SEGUNDO. El Consejo de la Judicatura deberá ajustar o expedir los acuerdos generales necesarios dentro de un plazo de ciento veinte días posteriores a la entrada en vigor del presente decreto.
 

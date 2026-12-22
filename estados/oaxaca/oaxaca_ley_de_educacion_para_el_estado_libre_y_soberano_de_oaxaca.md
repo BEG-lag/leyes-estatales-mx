@@ -1074,7 +1074,7 @@ DIP. AMANDO DEMETRIO BOHÓRQUEZ REYES SECRETARIO RÚBRICA.
 
 N . d e l E .
 
-A c o n t i n u a c i ó n s e t r a n s c r i b e n l o s d e c r e t o s d e r e f o r m a d e l a L e y d e E d u c a c i ó n p a r a e l E s t a d o L i b r e y S o b e r a n o d e O a x a c a .
+A continuación se transcriben los decretos de reforma de la Ley de Educación para el Estado Libre y Soberano de Oaxaca.
 
 DECRETO NÚMERO 1645 APROBADO POR LA LXIII LEGISLATURA EL 25 DE SEPTIEMBRE DEL 2018
 

@@ -350,7 +350,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO VIGÉSIMO TERCERO.- Se reforman los artículos 6, último párrafo y 25 de la Ley de la Universidad Tecnológica de Paquimé.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 

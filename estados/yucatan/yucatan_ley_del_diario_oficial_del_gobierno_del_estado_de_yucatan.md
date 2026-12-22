@@ -418,7 +418,7 @@ Artículo tercero: se reforma el párrafo primero del artículo 40 de la Ley del
 
 Artículo cuarto: Se derogan las fracciones I y II y se reforma la fracción IV, todas del artículo 66 de la Ley General de Hacienda del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero. Entrada en vigor
 
@@ -456,7 +456,7 @@ Por el que se modifica la Ley del Diario Oficial del Gobierno del Estado de Yuca
 
 Artículo único. Se reforma el primer párrafo, se reforma la fracción III y se adiciona la fracción IV, recorriéndose su actual fracción IV para pasar a ser la V, todos del artículo 16 de la Ley del Diario Oficial del Gobierno del Estado de Yucatán, para quedar como sigue:
 
-Artículo transitorio
+**Artículo transitorio**
 
 Artículo único. Entrada en vigor
 

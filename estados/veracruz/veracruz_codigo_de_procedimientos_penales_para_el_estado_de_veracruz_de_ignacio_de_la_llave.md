@@ -3228,7 +3228,7 @@ Felipe Amadeo Flores Espinosa, diputado presidente.-Rúbrica. Natalio Alejandro 
 
 Por tanto, en atención a lo dispuesto por los artículos 35 párrafo segundo y 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/01341, de los diputados presidente y secretario de la Quincuagésima Novena Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los veinticuatro días del mes de octubre del año dos mil tres.
 
-A t e n t a m e n t e
+Atentamente
 
 Sufragio efectivo. No reelección.
 

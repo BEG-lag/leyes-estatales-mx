@@ -868,7 +868,7 @@ ARTÍCULO TERCERO.- Se ADICIONA el artículo 12 Bis a la Ley de Desarrollo Cultu
 
 ARTÍCULO CUARTO.- Se ADICIONA el artículo 19 Ter a la Ley para la Prevención Social de la Violencia y la Delincuencia, con Participación Ciudadana del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- En atención a lo que dispone el artículo 202 de la Constitución Política del Estado Libre y Soberano de Chihuahua, envíese copia de la iniciativa, del dictamen y del Diario de los Debates del Congreso del Estado, a los Ayuntamientos de los sesenta y siete Municipios que integran la Entidad y, en su oportunidad, hágase por el Congreso del Estado o por la Diputación Permanente, en su caso, el cómputo de los votos de los Ayuntamientos y la declaración de haber sido aprobada la reforma a la Constitución del Estado.
 
@@ -922,6 +922,6 @@ TÍTULO DÉCIMO DE LA VINCULACIÓN NACIONAL E INTERNACIONAL CAPÍTULO ÚNICO | 5
 
 TRANSITORIOS | DEL PRIMERO AL TERCERO
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/1057/2021/XIV P.E. | DEL PRIMERO AL DÉCIMO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/1057/2021/XIV P.E. | DEL PRIMERO AL DÉCIMO**
 
-TRANSITORIOS DEL DECRETO No. LXVIII/RFCLC/0371/2025 I P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXVIII/RFCLC/0371/2025 I P.O. | DEL PRIMERO AL TERCERO**

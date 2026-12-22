@@ -16,9 +16,7 @@ audit_date: '2026-12-19'
 
 ##### Sección VI · , de fecha 20 de abril de 2018
 
-TÍTULO PRIMERO
-
-Disposiciones Generales
+### TÍTULO PRIMERO · Disposiciones Generales
 
 #### Capítulo I · Objeto de la Ley
 
@@ -396,7 +394,7 @@ La Secretaría, en coordinación con las dependencias y entidades que en ámbito
 
 ###### Artículo 31.
 
-La Secretaría identificará y comunicará al Comité los principales factores que inhiben la competitividad en la proveeduría local, a fin de orientar las propuestas de política pública correspondientes, para lo cual considerará el análisis de los indicadores obtenidos.
+La Secretaría identificará y comunicará al Comité los principales factores que inhiben la competitividad en la proveeduría local, a fin de orientar las propuestas de política pública correspondientes, para lo cual considerará el análisis de los indicadores obtenidos.
 
 ### TÍTULO QUINTO · De los Estímulos
 
@@ -492,7 +490,7 @@ Las Empresas interesadas en obtener los estímulos previstos en esta Ley, deber�
 
 ###### Artículo 44.
 
-La Secretaría de Hacienda, contará con un plazo máximo de 20 días hábiles para determinar en su caso, la procedencia de la solicitud del estímulo fiscal, contados a partir de que la Secretaría le remita la referida solicitud de estímulos debidamente integrada, con los anexos técnicos que correspondan en los términos de la petición.
+La Secretaría de Hacienda, contará con un plazo máximo de 20 días hábiles para determinar en su caso, la procedencia de la solicitud del estímulo fiscal, contados a partir de que la Secretaría le remita la referida solicitud de estímulos debidamente integrada, con los anexos técnicos que correspondan en los términos de la petición.
 
 *Párrafo Reformado*
 
@@ -602,7 +600,7 @@ Las empresas afectadas por la cancelación de un estímulo fiscal, no fiscal u o
 
 ## TRANSITORIOS
 
-ARTÍCULO PRIMERO. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
+ARTÍCULO PRIMERO. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
 ARTÍCULO SEGUNDO. El Reglamento de la presente Ley deberá ser expedido por el Gobernador del Estado de Baja California dentro de los 60 días siguientes a la entrada en vigor de este ordenamiento legal.
 

@@ -1562,7 +1562,7 @@ Derechos de las Personas con Discapacidad del Estado de Yucatán.
 
 Artículo Único. - Se adiciona el artículo 26 ter de la Ley para la Protección de los Derechos de las Personas con Discapacidad del Estado de Yucatán, para quedar como sigue:
 
-Artículo transitorio:
+**Artículo transitorio:**
 
 Primero.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -1700,7 +1700,7 @@ Artículo cuadragésimo tercero. Se reforma el inciso d) y se adiciona el inciso
 
 Artículo cuadragésimo cuarto. Se deroga el inciso c) de la fracción IV del artículo 25 de la Ley de Salud Mental del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s:**
+**Transitorio s:**
 
 Artículo primero. Entrada en vigor
 

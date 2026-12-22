@@ -360,7 +360,7 @@ Juan Enrique Ibarra Pedroza
 
 Secretario General de Gobierno
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29222/LXIII/23
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29222/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

@@ -98,7 +98,7 @@ II. La Convocatoria será por un plazo de diez días hábiles, contados a partir
 
 III. Una vez agotados los plazos establecidos en la fracción anterior, dentro de los siguientes quince días naturales, el Comité de Selección llevará a cabo el análisis de los perfiles de los aspirantes y definirá, de manera fundada y motivada, quiénes integran la lista de los candidatos que cumplan con los requisitos constitucionales y legales para ocupar dicho cargo y remitirá dicha lista al Pleno del Congreso. El Congreso del Estado seleccionara de entre la lista de candidatos remitida por el Comité de Selección del Sistema, en caso de ser más de tres, a una terna. Para elegir dicha terna, cada legislador votará por tres opciones de la lista de candidatos remitida y los tres candidatos con la votación más alta integrarán la terna; y
 
-IV. El Magistrado de la Sala Especializada en materia de Responsabilidades Administrativas será electo de entre los integrantes de la terna, previa comparecencia ante la Comisión Anticorrupción, en votación por las dos terceras partes de los integrantes de la Legislatura. De no alcanzarse dicha votación, se procederá a una segunda votación entre los dos integrantes que hayan obtenido más votos. En caso de empate entre quienes no obtuvieron el mayor número de votos, habrá una votación para definir por mayoría quién entre dichos dos candidatos participará en la segunda votación. Si persiste el empate, se resolverá por insaculación entre ellos.
+IV. El Magistrado de la Sala Especializada en materia de Responsabilidades Administrativas será electo de entre los integrantes de la terna, previa comparecencia ante la Comisión Anticorrupción, en votación por las dos terceras partes de los integrantes de la Legislatura. De no alcanzarse dicha votación, se procederá a una segunda votación entre los dos integrantes que hayan obtenido más votos. En caso de empate entre quienes no obtuvieron el mayor número de votos, habrá una votación para definir por mayoría quién entre dichos dos candidatos participará en la segunda votación. Si persiste el empate, se resolverá por insaculación entre ellos.
 
 Si en la segunda votación, ninguno de los dos candidatos obtiene el voto de las dos terceras partes de los integrantes de la Legislatura, se procederá a la insaculación de entre estos últimos dos.
 
@@ -1942,7 +1942,7 @@ El Magistrado tendrá, durante la celebración de las audiencias la facultad de 
 
 #### CAPÍTULO III · DE LA AUDIENCIA PRELIMINAR
 
-Art 104.Art 104.
+Artículo 104.
 
 *REFORMADO P.O. 27 DE JUNIO DE 2014*
 
@@ -2726,7 +2726,7 @@ El C. SECRETARIO DE FINANZAS Y TESORERO GENERAL DEL ESTADO
 
 XAVIER DORIA GONZALEZ
 
-ARTICULOS TRANSITORIOS DE LOS DECRETOS QUE REFORMAN LA PRESENTE LEY.
+**ARTICULOS TRANSITORIOS DE LOS DECRETOS QUE REFORMAN LA PRESENTE LEY.**
 
 *REFORMADO P.O 10 SEPTIEMBRE DEL 2003.*
 

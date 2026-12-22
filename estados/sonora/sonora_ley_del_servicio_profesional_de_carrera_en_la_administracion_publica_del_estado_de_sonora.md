@@ -641,7 +641,7 @@ A P E N D I C E
 
 LEY 174.- B.O. Edición Especial, de fecha 22 de Noviembre de 2023.
 
-Í N D I C E
+ÍNDICE
 
 LEY 174 DEL SERVICIO PROFESIONAL DE CARRERA 1
 

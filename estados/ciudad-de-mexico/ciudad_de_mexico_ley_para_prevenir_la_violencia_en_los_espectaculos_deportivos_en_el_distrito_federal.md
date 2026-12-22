@@ -14,6 +14,8 @@ audit_date: '2026-12-19'
 
 # Ley para Prevenir la Violencia en los Espectáculos Deportivos en el Distrito Federal
 
+#### CAPÍTULO I · De las Disposiciones Generales
+
 ###### Artículo 1.
 
 Las disposiciones de la presente Ley son de orden público e interés general y tienen por objeto determinar reglas y mecanismos que permitan garantizar que con motivo del desarrollo de espectáculos deportivos, no se alteren la seguridad e interés públicos, ni se ponga en riesgo la integridad de los participantes y espectadores.
@@ -106,7 +108,7 @@ VI.- Titular;
 
 VII.- Federación o Asociación a la que se encuentren afiliados los clubes que habrán de competir en el Espectáculo Deportivo correspondiente, a efecto de emitir opinión al respecto.
 
-C A P Í T U L O I I D e l a c o m p e t e n c i a
+#### CAPÍTULO II · De la competencia
 
 ###### Artículo 9.
 
@@ -178,7 +180,7 @@ III.- Aplicar en términos de su competencia, las sanciones previstas en la pres
 
 IV.- Las demás que le señale la Ley y otras disposiciones aplicables.
 
-C A P Í T U L O I I I D e l a s o b l i g a c i o n e s
+#### CAPÍTULO III · De las obligaciones
 
 ###### Artículo 12.
 
@@ -302,13 +304,13 @@ VII.- Las demás que señale la Ley y otras disposiciones aplicables.
 
 Los integrantes de los Grupos de animación provenientes de los estados de la República o de otros países, deberán sujetarse a las disposiciones establecidas en el artículo 14 y 15 de la presente Ley.
 
-C A P Í T U L O V D e l a s m e d i d a s d e s e g u r i d a d
+#### CAPÍTULO V · De las medidas de seguridad
 
 ###### Artículo 17.
 
 Se consideran medidas de seguridad las disposiciones que dicte la Delegación, la Secretaría y Seguridad Pública, para proteger la integridad de los espectadores; la seguridad y orden públicos, además de las establecidas en la Ley para la Celebración de Espectáculos Públicos del Distrito Federal y podrán consistir entro otras en: Asegurar armas u objetos que pudieran provocar riesgos para la integridad física de espectadores y participantes.
 
-C A P Í T U L O V I D e l a s s a n c i o n e s
+#### CAPÍTULO VI · De las sanciones
 
 ###### Artículo 18.
 
@@ -396,11 +398,11 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veintiún días d
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Politica de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II del Estatuto de Gobierno del Distrito Federal, y para su debida publicación y observancia, expido el presente Decreto Promulgatorio, en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México a los once días del mes de abril de dos mil seis. EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, ALEJANDRO DE JESÚS ENCINAS RODRÍGUEZ.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, JOEL ORTEGA CUEVAS.- FIRMA.
 
-TRANSITORIO DEL DECRETO QUE REFORMA DIVERSAS DISPOSICIONES DE LA LEY PARA PREVENIR LA VIOLENCIA EN LOS ESPECTÁCULOS DEPORTIVOS EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 2 DE ABRIL DE 2008.
+**TRANSITORIO DEL DECRETO QUE REFORMA DIVERSAS DISPOSICIONES DE LA LEY PARA PREVENIR LA VIOLENCIA EN LOS ESPECTÁCULOS DEPORTIVOS EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 2 DE ABRIL DE 2008.**
 
 Único.- El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA LA LEY PARA PREVENIR LA VIOLENCIA EN LOS ESPECTÁCULOS DEPORTIVOS EN EL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 3 DE OCTUBRE DE 2008.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA LA LEY PARA PREVENIR LA VIOLENCIA EN LOS ESPECTÁCULOS DEPORTIVOS EN EL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 3 DE OCTUBRE DE 2008.**
 
 Primero.- El presente decreto se publicará en la Gaceta Oficial del Distrito Federal.
 
@@ -408,17 +410,17 @@ Segundo.- Iniciará su vigencia a partir del día siguiente de su publicación e
 
 Tercero.- Publíquese en el Diario Oficial de la Federación para su mayor difusión.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY PARA PREVENIR LA VIOLENCIA EN LOS ESPECTÁCULOS DEPORTIVOS EN EL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 24 DE FEBRERO DE 2009.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY PARA PREVENIR LA VIOLENCIA EN LOS ESPECTÁCULOS DEPORTIVOS EN EL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 24 DE FEBRERO DE 2009.**
 
 Primero.- El presente decreto iniciará su vigencia a partir del día siguiente de su publicación.
 
 Segundo.- Se deroga toda disposición que se oponga al presente decreto.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY PARA PREVENIR LA VIOLENCIA EN LOS ESPECTÁCULOS DEPORTIVOS EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 13 DE MARZO DE 2014.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY PARA PREVENIR LA VIOLENCIA EN LOS ESPECTÁCULOS DEPORTIVOS EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 13 DE MARZO DE 2014.**
 
 ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 

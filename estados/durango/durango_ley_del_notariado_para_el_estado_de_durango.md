@@ -4,7 +4,7 @@ slug: durango_ley_del_notariado_para_el_estado_de_durango
 kind: ley
 jurisdiction: Durango
 last_reform: '2026-04-26'
-articles: 236
+articles: 237
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DEL%20NOTARIADO.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
@@ -830,7 +830,9 @@ La celebración y la terminación del convenio de asociación deberán publicars
 
 Los convenios de permuta se celebrarán únicamente entre dos Notarios titulares, quienes recibirán una nueva Patente, debiendo cumplir los requisitos señalados en el artículo 16 de esta Ley.
 
-Artículos 76. La permuta de notarías sólo podrá realizarse entre Notarios que acrediten el ejercicio de la función notarial en el domicilio de la Notaría de la demarcación para que se le concedió la Patente.
+###### Artículo 76.
+
+La permuta de notarías sólo podrá realizarse entre Notarios que acrediten el ejercicio de la función notarial en el domicilio de la Notaría de la demarcación para que se le concedió la Patente.
 
 Los sellos de los Notarios permutantes serán recogidos por la Dirección General para su destrucción, levantándose acta circunstanciada.
 
@@ -2146,8 +2148,6 @@ DIP. JESÚS EVER MEJORADO REYES, PRESIDENTE; DIP. rodolfo dorador pérez gavilá
 
 DECRETO 364, LXVII LEGISLATURA, PERIODICO OFICIAL No. 29 DE FECHA 12 DE ABRIL DE 2018.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 04, LXIX LEGISLATURA, PERIODICO OFICIAL No. DE FECHA 86 DEL 28 DE OCTUBRE DE 2021.
 
 ARTÍCULO ÚNICO. - Se adiciona un artículo 179 bis a la Ley del Notariado para el Estado de Durango.
@@ -2163,8 +2163,6 @@ ARTÍCULO TERCERO. Se derogan todas las disposiciones que se opongan al presente
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (07) siete días del mes de octubre del año (2021) dos mil veintiuno.
 
 DIP. GERARDO GALAVIZ MARTÍNEZ PRESIDENTE. DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ SECRETARIA. DIP. ALEJANDRA DEL VALLE RAMÍREZ SECRETARIA. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 579, LXIX LEGISLATURA, PERIODICO OFICIAL No. 86 BIS DEL FECHA 28 DE OCTUBRE DE 2021.
 
@@ -2220,8 +2218,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 383, LXX LEGISLATURA, PERIODICO OFICIAL No. 34 DE FECHA 26 DE ABRIL DE 2026.
 
 ARTÍCULO ÚNICO: Se reforma la fracción XII y se adiciona una fracción XIII y la anterior fracción XIII se recorre para ser la fracción XIV del artículo 10 y se reforma la fracción X, se adiciona la fracción XI y la anterior fracción XI se recorre para ser la fracción XII del artículo 11, de la Ley del Notariado para el Estado de Durango.
@@ -2238,8 +2234,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GABRIELA VÁZQUEZ CHACÓN, PRESIENTA. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 458, LXX LEGISLATURA, PERIODICO OFICIAL No. 87 BIS DE FECHA 29 DE OCTUBRE DE 2026.
 
 ARTÍCULO ÚNICO: Se adiciona el artículo 47 bis, se reforman las fracciones III y IV y se adiciona una fracción V al artículo 59, todos de la Ley del Notariado para el Estado de Durango.
@@ -2255,8 +2249,6 @@ El ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (21) veintiún días del mes de octubre del año (2026) dos mil veintiséis.
 
 DIP. OTNIEL GARCÍA NAVARRO, PRESIDENTE. DIP. JULIÁN CÉSAR RIVAS B NEVÁREZ, SECRETARIO. DIP. IVÁN SOTO MENDÍA, SECRETARIO.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 460, LXX LEGISLATURA, PERIODICO OFICIAL No. 87 BIS DE FECHA 29 DE OCTUBRE DE 2026.
 

@@ -398,6 +398,8 @@ SUBVENCIONES, Y PENSIONES Y JUBILACIONES
 
 Transferencias del Fondo Mexicano del Petróleo para la
 
+97 0
+
 Estabilización y el Desarrollo
 
 0 INGRESOS DERIVADOS DE FINANCIAMIENTOS 0

@@ -4,7 +4,7 @@ slug: san_luis_potosi_ley_del_registro_publico_de_la_propiedad_y_del_catastro_pa
 kind: ley
 jurisdiction: San Luis Potosí
 last_reform: '2024-09-24'
-articles: 165
+articles: 166
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2024/09/Ley_del_Registro_Publico_de_la_Propiedad_24_Septiembre_2024.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
@@ -1661,7 +1661,9 @@ IV. Negar la información que requiera las autoridades catastrales municipales p
 
 V. Realizar cualquier acción o incurrir en omisión a los preceptos de esta Ley, que sean distintas a las previstas en las fracciones anteriores.
 
-ARTIÍCULO 164. Las infracciones a la presente Ley serán sancionadas por las autoridades catastrales municipales, o en su caso, por el Instituto, con multa de:
+###### ARTÍCULO 164.
+
+Las infracciones a la presente Ley serán sancionadas por las autoridades catastrales municipales, o en su caso, por el Instituto, con multa de:
 
 *REFORMADA, P.O. 01 DE OCTUBRE DE 2018*
 

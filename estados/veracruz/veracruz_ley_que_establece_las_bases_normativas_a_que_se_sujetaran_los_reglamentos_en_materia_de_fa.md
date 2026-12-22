@@ -146,7 +146,7 @@ El Ayuntamiento, por conducto de la Comisión de Policía y Prevención Social s
 
 Los Ediles, los Oficiales Calificadores y los Agentes Municipales, que ejerzan esta función rendirán un informe semestral de labores y llevarán un índice y estadística de las faltas de policía ocurridas en su jurisdicción, incidencia y frecuencia de hechos que influyen en su realización, para que el Ayuntamiento adopte las medidas preventivas necesarias.
 
-#### CAPITULO V · P R O C E D I M I E N T O S
+#### CAPITULO V · PROCEDIMIENTOS
 
 ###### ARTICULO 23.
 

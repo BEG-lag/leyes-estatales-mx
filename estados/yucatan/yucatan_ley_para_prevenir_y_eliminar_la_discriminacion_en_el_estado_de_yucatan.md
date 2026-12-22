@@ -1148,7 +1148,7 @@ Por el que se modifica la Ley para Prevenir y Eliminar la Discriminación en el 
 
 Artículo único. Se reforman las fracciones III, XXXI, y se adiciona la fracción XXXII, recorriendo el contenido de la actual fracción XXXII para pasar a ser XXXIII del artículo 9; se reforman las fracciones I y II del artículo 66, y se adiciona el artículo 67 Bis, todos de la Ley para Prevenir y Eliminar la Discriminación en el Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Artículo único. Entrada en vigor
 

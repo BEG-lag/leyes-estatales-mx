@@ -1232,7 +1232,7 @@ el 25 de Abril de 2014
 
 ARTÍCULO ÚNICO.- Se reforma la fracción II, VII y VIII recorriendo su actual contenido a la fracción IX y se adiciona la fracción IX al artículo 12; se reforman la fracción II al artículo 14; el artículo 22; y las fracciones V y VI, recorriendo el actual contenido en la fracción VII y se adiciona una fracción VII al artículo 27; se reforma la fracción III y se adiciona una fracción IV al artículo 46; y se reforman los artículos 70, 71, 76 y 79 todos de la Ley para la Gestión Integral de los Residuos en el Estado de Yucatán, para quedar como sigue:
 
-**T R A N S I T O R I O :**
+**TRANSITORIO :**
 
 ARTÍCULO ÚNICO.- Este decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 

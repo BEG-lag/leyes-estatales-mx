@@ -70,7 +70,7 @@ ARTÍCULO QUINTO.- Durante la vigencia de una declaratoria de emergencia, contin
 
 En el supuesto del párrafo anterior, se procurará dentro de los esquemas prioritarios de atención ante dichos supuestos de emergencia, la atención prioritaria de alumnas y alumnos, así como de la plantilla de maestras y maestros del sector educativo público.
 
-TRANSITORIOS DEL DECRETO 168
+**TRANSITORIOS DEL DECRETO 168**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor en todo el Estado de Sonora a partir del 1 de enero de 2021, previa su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -86,7 +86,7 @@ LEY 184; B. O. No. 45, Sección II; de 4 de diciembre de 2014.
 
 DECRETO No. 168; B. O. No. 51, sección III, de fecha 24 de diciembre de 2020, que adiciona un artículo quinto transitorio a la Ley que Establece el Derecho a Uniformes Escolares Gratuitos a Alumnas y Alumnos Inscritos en Escuelas Públicas de Nivel Básico en el Estado de Sonora.
 
-I N D I C E
+INDICE
 
 LEY QUE ESTABLECE EL DERECHO A UNIFORMES ESCOLARES GRATUITOS A ALUMNAS Y ALUMNOS INSCRITOS EN ESCUELAS PÚBLICAS DE NIVEL BÁSICO EN EL ESTADO DE SONORA ………………………....…………………………………………………………………………………….……….…3
 

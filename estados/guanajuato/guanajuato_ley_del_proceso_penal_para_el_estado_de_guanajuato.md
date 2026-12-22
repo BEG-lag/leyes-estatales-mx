@@ -5832,7 +5832,7 @@ Declaratoria
 
 Único. Para los efectos señalados en el Artículo Segundo Transitorio del Código Nacional de Procedimientos Penales, publicado en el Diario Oficial de la Federación el día 5 de marzo de 2014 y en atención a la solicitud formulada por la Comisión Estatal para la Implementación de la reforma en materia de Justicia Penal y de Seguridad Pública, se declara que el estado de Guanajuato se incorpora al régimen jurídico del Código Nacional de Procedimientos Penales que entrará en vigor de manera integral en el estado de Guanajuato, a partir del día 1 de junio de 2016.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Inicio de vigencia
 

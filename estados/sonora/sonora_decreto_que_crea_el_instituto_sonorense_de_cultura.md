@@ -252,7 +252,7 @@ Artículo Cuarto. Los presidentes de los patronatos de los Museos de los Yaquis,
 
 Artículo Quinto. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-TRANSITORIOS DEL DECRETO 142
+**TRANSITORIOS DEL DECRETO 142**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 

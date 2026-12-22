@@ -790,7 +790,9 @@ III. Los datos que permitan identificar a la presunta autoridad infractora; y
 
 IV. Las pruebas que en su caso ofrezca el denunciante.
 
-(Del Decreto del Honorable Congreso del Estado de Puebla, que expide la Ley de Desarrollo Social para el Estado de Puebla, publicado en el Periódico Oficial del Estado de Puebla el día lunes 18 de diciembre de 2006, número 7 cuarta sección, Tomo CCCLXXX) Primero. La presente Ley entrará en vigor a los treinta días siguientes a su publicación en el Periódico Oficial del Estado de Puebla.
+## TRANSITORIOS
+
+**(Del Decreto del Honorable Congreso del Estado de Puebla, que expide la Ley de Desarrollo Social para el Estado de Puebla, publicado en el Periódico Oficial del Estado de Puebla el día lunes 18 de diciembre de 2006, número 7 cuarta sección, Tomo CCCLXXX) Primero. La presente Ley entrará en vigor a los treinta días siguientes a su publicación en el Periódico Oficial del Estado de Puebla.**
 
 Segundo. Se derogan todas las disposiciones que se opongan a la presente Ley.
 
@@ -808,7 +810,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Heroica Puebla de Zaragoza, a los dieciséis días del mes de marzo de dos mil doce.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. FERNANDO LUIS MANZANILLA PRIETO.- Rúbrica.
 
-(Del Decreto del Honorable Congreso del Estado, por el que Se Reforma la fracción III del artículo 12, la fracción II del 22, el 27, el acápite y la fracción VI del 56 de la Ley de Desarrollo Social del Estado de Puebla, publicado en el Periódico Oficial del Estado de Puebla el día viernes 22 de noviembre de 2013, número 8, Novena Sección, Tomo CDLXIII).
+**(Del Decreto del Honorable Congreso del Estado, por el que Se Reforma la fracción III del artículo 12, la fracción II del 22, el 27, el acápite y la fracción VI del 56 de la Ley de Desarrollo Social del Estado de Puebla, publicado en el Periódico Oficial del Estado de Puebla el día viernes 22 de noviembre de 2013, número 8, Novena Sección, Tomo CDLXIII).**
 
 PRIMERO.- El presente Decreto entrará en vigor, al día hábil siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -818,7 +820,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Heroica Puebla de Zaragoza, a los dieciocho días del mes de marzo de dos mil trece.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. FERNANDO LUIS MANZANILLA PRIETO.- Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma los artículos 27 y 28 de la Ley de Desarrollo Social para el Estado de Puebla; publicado en el Periódico Oficial del Estado de Puebla el día viernes 12 de junio de 2015, número 10, Tercera Sección, Tomo CDLXXXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma los artículos 27 y 28 de la Ley de Desarrollo Social para el Estado de Puebla; publicado en el Periódico Oficial del Estado de Puebla el día viernes 12 de junio de 2015, número 10, Tercera Sección, Tomo CDLXXXII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -828,7 +830,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente Disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en la sede del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza a los tres días del mes de junio de dos mil quince. El Gobernador Constitucional del Estado. C. RAFAEL MORENO VALLE ROSAS. Rúbrica. El Encargado de Despacho de la Secretaría General de Gobierno. C. JORGE BENITO CRUZ BERMÚDEZ. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona el artículo 2 Bis a la Ley de Desarrollo Social para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 26 de abril de 2019, Número 18, Segunda Sección, Tomo DXXVIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona el artículo 2 Bis a la Ley de Desarrollo Social para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 26 de abril de 2019, Número 18, Segunda Sección, Tomo DXXVIII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -838,7 +840,7 @@ EL GOBERNADOR INTERINO hará publicar y cumplir la presente disposición. Dada e
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veinticinco días del mes de marzo de dos mil diecinueve. El Gobernador Interino del Estado Libre y Soberano de Puebla. C. GUILLERMO PACHECO PULIDO. Rúbrica. El Secretario General de Gobierno. C. FERNANDO LUIS MANZANILLA PRIETO. Rúbrica. El Secretario de Bienestar. C. MARIO MONTERROSAS ALONSO. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona un segundo párrafo al artículo 16 de la Ley de Desarrollo Social para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 16 de julio de 2019, Número 12, Séptima Sección, Tomo DXXXI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona un segundo párrafo al artículo 16 de la Ley de Desarrollo Social para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 16 de julio de 2019, Número 12, Séptima Sección, Tomo DXXXI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -858,7 +860,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintitrés días del mes de septiembre de dos mil diecinueve. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. El Secretario de Gobernación. CIUDADANO FERNANDO LUIS MANZANILLA PRIETO. Rúbrica. La Secretaria de Bienestar. CIUDADANA LIZETH SÁNCHEZ GARCÍA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona los artículos 19 Bis y 19 Ter a la Ley de Desarrollo Social para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 10 de marzo de 2020, Número 7, Sexta Sección, Tomo DXXXIX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona los artículos 19 Bis y 19 Ter a la Ley de Desarrollo Social para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 10 de marzo de 2020, Número 7, Sexta Sección, Tomo DXXXIX).**
 
 PRIMERO. El presente decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.
 

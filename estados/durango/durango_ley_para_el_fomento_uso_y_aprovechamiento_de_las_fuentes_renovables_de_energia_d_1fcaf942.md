@@ -566,8 +566,6 @@ DIP. MARCO AURELIO ROSALES SARACCO, PRESIDENTE., DIP. RENÉ CARREÓN GÓMEZ, SEC
 
 DECRETO 437, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 1, DE FECHA 3 DE ENERO DE 2010.
 
-\--------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 276, LXV LEGISLATURA, PERIÓDICO OFICIAL No. 46, DE FECHA 7 DE JUNIO DE 2012.
 
 ARTÍCULO ÚNICO.-Se reforman el artículo 1 y la fracción XII del artículo 3 del capítulo I; se modifica la denominación del capítulo segundo y se adicionan artículos a su contenido recorriéndose en lo sucesivo los del resto de la Ley y se modifican artículos contenidos en el capítulo 3, derogándose el actual artículo 12 y realizando los recorridos numéricos de los demás artículos todos de la Ley para el Fomento, Uso y Aprovechamiento de las Fuentes Renovables de Energía del Estado de Durango y sus Municipios.

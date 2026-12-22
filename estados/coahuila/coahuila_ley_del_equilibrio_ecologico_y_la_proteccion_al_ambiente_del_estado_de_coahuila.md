@@ -4,7 +4,7 @@ slug: coahuila_ley_del_equilibrio_ecologico_y_la_proteccion_al_ambiente_del_esta
 kind: ley
 jurisdiction: Coahuila
 last_reform: '2026-02-06'
-articles: 242
+articles: 243
 source: https://congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa67.docx
 publisher: H. Congreso del Estado de Coahuila de Zaragoza
 captured: '2026-12-19'
@@ -1262,7 +1262,9 @@ Las zonas del territorio estatal y aquellas sobre las que el estado ejerce juris
 
 Los propietarios, poseedores o titulares de otros derechos sobre tierras y aguas comprendidas dentro de áreas naturales protegidas deberán sujetarse a las modalidades que de conformidad con la presente ley, establezcan los decretos por los que se constituyan dichas áreas, así como a las demás previsiones contenidas en el programa de manejo y en los programas de ordenamiento ecológico que correspondan.
 
-ARTICULO. 56.- El establecimiento de áreas naturales protegidas en el estado y los municipios, tiene por objeto:
+###### ARTICULO 56.
+
+El establecimiento de áreas naturales protegidas en el estado y los municipios, tiene por objeto:
 
 I.- Preservar los ambientes naturales representativos de las diferentes regiones biogeográficas y ecológicas y de los ecosistemas más frágiles, para asegurar el equilibrio y la continuidad de los procesos evolutivos- ecológicos;
 
@@ -1718,7 +1720,7 @@ III. Las condiciones a que se sujetarán, dentro de la zona, los usos del suelo,
 
 *REFORMADA, P.O. 27 DE NOVIEMBRE DE 2020) (REFORMADA, P.O. 8 DE MARZO DE 2016*
 
-IV. Los lineamientos para la elaboración y ejecución del programa de restauración correspondiente, así́ como para la participación en dichas actividades de propietarios, poseedores, organizaciones sociales, públicas o privadas, pueblos indígenas o comunidades afromexicanas, gobiernos locales y demás personas interesadas; y
+IV. Los lineamientos para la elaboración y ejecución del programa de restauración correspondiente, así como para la participación en dichas actividades de propietarios, poseedores, organizaciones sociales, públicas o privadas, pueblos indígenas o comunidades afromexicanas, gobiernos locales y demás personas interesadas; y
 
 *REFORMADA, P.O. 8 DE MARZO DE 2016*
 

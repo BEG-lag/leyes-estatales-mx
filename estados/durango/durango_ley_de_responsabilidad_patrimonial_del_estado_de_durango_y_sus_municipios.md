@@ -294,8 +294,6 @@ DIP. RAÚL ANTONIO MERAZ RAMÍREZ, PRESIDENTE; DIP. ROSA MARÍA GALVÁNRODRÍGUE
 
 DECRETO 523, LXVI LEGISLATURA, PERIODICO OFICIAL 97 DE 5 DE DICIEMBRE DE 2013.
 
-\------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 508, LXVI LEGISLATURA, PERIODICO OFICIAL 102 BIS, DE 20 DE DICIEMBRE DE 2015.
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 1, 25 y 31 de la Ley de Responsabilidad Patrimonial del Estado de Durango y sus Municipios, para quedar en los siguientes términos:
@@ -311,8 +309,6 @@ El Ciudadano Gobernador del Estado sancionará, promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (09) nueve días del mes de Diciembre del año (2015) dos mil quince.
 
 DIP. RAÚL VARGAS MARTÍNEZ, PRESIDENTE; DIP. JOSÉ ALFREDO MARTÍNEZ NÚÑEZ, SECRETARIO; DIP. ANAVEL FERNÁNDEZ MARTÍNEZ, SECRETARIA. RUBRICAS.
-
-\----------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 76, LXVII LEGISLATURA, PERIODICO OFICIAL 19 DE 5 DE MARZO DE 2017.
 

@@ -48,7 +48,7 @@ Son fundadores de las instituciones, las personas que disponen de todo o parte d
 
 De acuerdo a lo previsto en el Código Civil del Estado de Querétaro y lo que se establece en esta Ley, cuando los particulares deseen realizar fines de asistencia social deberán constituirse de conformidad con las normas establecidas por este ordenamiento, excepto cuando las lleven a cabo de manera ocasional, a título personal, en forma directa y con fondos propios.
 
-Los notarios públicos, jueces titulares o encargados del Registro Público de la Propiedad adscrito al Instituto Registral y Catastral del Estado de Querétaro, deben abstenerse de protocolizar, autorizar, intervenir o registrar cualquier acto tendiente a la constitución o transformación de una asociación o entidad cualquiera que tenga los fines señalados en el artículo 1 de esta Ley, si no es en la forma prevenida en este ordenamiento legal. (Ref. P. O. No. 21, 22-III-
+Los notarios públicos, jueces titulares o encargados del Registro Público de la Propiedad adscrito al Instituto Registral y Catastral del Estado de Querétaro, deben abstenerse de protocolizar, autorizar, intervenir o registrar cualquier acto tendiente a la constitución o transformación de una asociación o entidad cualquiera que tenga los fines señalados en el artículo 1 de esta Ley, si no es en la forma prevenida en este ordenamiento legal. (Ref. P. O. No. 21, 22-III- 24)
 
 Las asociaciones que se dediquen a la asistencia social y se encuentren constituidas en forma distinta a la establecida en esta Ley, podrán transformarse como instituciones de asistencia privada.
 
@@ -382,7 +382,7 @@ XXII. Proporcionar la información que le sea requerida por las autoridades, par
 
 XXIII. Presentar un informe semestral de las donaciones recibidas; y (Adición P. O. No. 92, 17-X-18)
 
-XXIV. Las demás que establezcan otras disposiciones aplicables. (Adición P. O. No. 92, 17-X-
+XXIV. Las demás que establezcan otras disposiciones aplicables. (Adición P. O. No. 92, 17-X- 18)
 
 El Registro de las Instituciones de Asistencia Privada, estará integrado por el acta constitutiva, acta de modificación de estatutos, programa anual de actividades y demás informes y autorizaciones que se deban entregar a la Junta (Adición P. O. No. 92, 17-X-18)
 
@@ -654,7 +654,7 @@ XI. Las demás que se requieran para la aplicación de esta Ley.
 
 ###### Artículo 57.
 
-Son facultades y obligaciones del Director de la Junta: (Ref. P. O. No. 93, 27-IX-
+Son facultades y obligaciones del Director de la Junta: (Ref. P. O. No. 93, 27-IX- 24)
 
 I. Representar legalmente a la Junta;
 
@@ -694,7 +694,7 @@ XVI. Elaborar los proyectos de manuales de procedimientos de la Junta; (Adición
 
 XVII. Dar atención y seguimiento a las quejas y denuncias de los beneficiarios o sujetos de asistencia, en contra de las instituciones y en su caso, informar a las autoridades competentes; y (Adición P. O. No. 92, 17-X-18)
 
-XVIII. Las demás que dispongan otras disposiciones aplicables. (Adición P. O. No. 92, 17-X-
+XVIII. Las demás que dispongan otras disposiciones aplicables. (Adición P. O. No. 92, 17-X- 18)
 
 ###### Artículo 58.
 
@@ -940,7 +940,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES DE 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS TRECE DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL OCHO.
 
-A T E N T A M E N T E LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. MIGUEL MARTÍNEZ PEÑALOZA PRESIDENTE Rúbrica
 

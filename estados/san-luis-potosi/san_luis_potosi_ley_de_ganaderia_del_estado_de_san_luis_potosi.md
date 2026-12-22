@@ -762,8 +762,6 @@ XIV. Emitir los lineamientos que resulten necesarios para regular la correcta op
 
 El establecimiento de la base de datos, así como el control de inscripciones registrales de fierros y otras marcas y formas de propiedad ganadera, se efectuarán de manera coordinada con los municipios del Estado y la Federación, de acuerdo a lo que establece la Ley de Organizaciones Ganaderas, para lo cual el Director del Registro deberá expedir los lineamientos a los que deban sujetarse estas actividades.
 
-.
-
 *REFORMADO EN EL P.O. DEL 03 OCTUBRE 2025*
 
 ###### ARTÍCULO 28.

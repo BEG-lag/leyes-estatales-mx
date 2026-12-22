@@ -14,6 +14,8 @@ audit_date: '2026-12-19'
 
 # Ley del Instituto de Verificación Administrativa de la Ciudad de México
 
+#### CAPÍTULO I · DISPOSICIONES GENERALES
+
 ###### Artículo 1.
 
 La presente Ley es de orden público e interés general y tiene por objeto regular el Instituto de Verificación Administrativa como un organismo descentralizado de la Administración Pública de la Ciudad de México, con personalidad jurídica y patrimonio propio, dotado de autonomía presupuestaria, de operación y decisión funcional, así como regular el procedimiento de verificación administrativa al que se sujetarán el propio Instituto de Verificación Administrativa de la Ciudad de México, las Dependencias y las Alcaldías de la Ciudad de México.
@@ -86,7 +88,7 @@ Dentro de los diez días hábiles siguientes a la conclusión de la visita de ve
 
 ###### Articulo 8.
 
-Si la persona visitada en el plazo correspondiente, expresa observaciones respecto de los hechos contenidos en el acta y, en su caso, ofrece pruebas, la autoridad competente, en el plazo de tres días hábiles, acordará su admisión y en el mismo proveído fijará fecha para la celebración de la audiencia de desahogo de pruebas y alegatos, que deberá́ llevarse a cabo dentro de los quince días hábiles siguientes y notificarse, por lo menos, con cinco días hábiles de anticipación a la fecha de su celebración.
+Si la persona visitada en el plazo correspondiente, expresa observaciones respecto de los hechos contenidos en el acta y, en su caso, ofrece pruebas, la autoridad competente, en el plazo de tres días hábiles, acordará su admisión y en el mismo proveído fijará fecha para la celebración de la audiencia de desahogo de pruebas y alegatos, que deberá llevarse a cabo dentro de los quince días hábiles siguientes y notificarse, por lo menos, con cinco días hábiles de anticipación a la fecha de su celebración.
 
 ###### Artículo 9.
 
@@ -94,7 +96,7 @@ El visitado podrá ofrecer pruebas supervenientes hasta antes de que se dicte re
 
 I. Se trate de hechos de fecha posterior al escrito de observaciones;
 
-II. Los hechos respecto de los cuales, bajo protesta de decir verdad, asevere el visitado tener conocimiento de su existencia con posteridad a la fecha de audiencia y así́ lo acredite, o
+II. Los hechos respecto de los cuales, bajo protesta de decir verdad, asevere el visitado tener conocimiento de su existencia con posteridad a la fecha de audiencia y así lo acredite, o
 
 III. Sean documentos que no haya sido posible adquirir con anterioridad, por causas que no sean imputables a la parte interesada, acreditando tal situación.
 
@@ -202,7 +204,7 @@ II. Dirección General, y
 
 III. Órgano Interno de Control.
 
-C A P Í T U L O I I D E L A J U N T A D E G O B I E R N O
+#### CAPÍTULO II · DE LA JUNTA DE GOBIERNO
 
 ###### Artículo 16.
 
@@ -296,7 +298,7 @@ XVII. Aprobar la constitución de reservas y su aplicación, en caso de excedent
 
 XVIII. Las demás que le atribuya la Ley y las demás normas aplicables.
 
-C A P Í T U L O I I I D E L A D I R E C C I Ó N G E N E R A L
+#### CAPÍTULO III · DE LA DIRECCIÓN GENERAL
 
 ###### Artículo 22.
 
@@ -358,7 +360,9 @@ XVIII. Las demás que le atribuya esta ley y otros ordenamientos aplicables.
 
 ###### Artículo 24.
 
-Para el ejercicio de las atribuciones que le confiere la Ley, la persona titular de la Dirección General se auxiliará de las unidades administrativas y órganos que establezca el Estatuto Orgánico. C A P Í T U L O I V D E L A O R G A N I Z A C I Ó N D E L I N S T I T U T O
+Para el ejercicio de las atribuciones que le confiere la Ley, la persona titular de la Dirección General se auxiliará de las unidades administrativas y órganos que establezca el Estatuto Orgánico.
+
+#### CAPÍTULO IV · DE LA ORGANIZACIÓN DEL INSTITUTO
 
 ###### Artículo 25.
 
@@ -376,7 +380,7 @@ El personal especializado en funciones de verificación adscrito a las Alcaldía
 
 El personal especializado en funciones de verificación practicará las visitas que fueren ordenadas conforme a un sistema de turnos, que implemente el Director o Directora General del Instituto, ya sea en él o en las Alcaldías, y excepto en los casos de declaratorias de emergencias por las que se habilite otro mecanismo diferente.
 
-C A P Í T U L O V D E L C O N T R O L Y V I G I L A N C I A D E L I N S T I T U T O
+#### CAPÍTULO V · DEL CONTROL Y VIGILANCIA DEL INSTITUTO
 
 ###### Artículo 29.
 
@@ -386,9 +390,7 @@ La persona titular del Órgano Interno de Control del Instituto será nombrado y
 
 Las atribuciones de la persona titular del Órgano Interno de Control serán las que establezca la persona titular de la Secretaría de la Contraloría General de la Ciudad de México, de conformidad con lo mandatado en la Ley Orgánica del Poder Ejecutivo y de la Administración Pública y la Ley de Auditoría y Control Interno de la Administración Pública, ambas de la Ciudad de México.
 
-C A P Í T U L O V I
-
-D E L S I S T E M A U N I F I C A D O D E V E R I F I C A C I Ó N Y S U S S U B S I S T E M A S
+#### CAPÍTULO VI · DEL SISTEMA UNIFICADO DE VERIFICACIÓN Y SUS SUBSISTEMAS
 
 ###### Artículo 31.
 
@@ -410,7 +412,7 @@ La ejecución del Sistema Unificado de Verificación estará a cargo de la Secre
 
 Los padrones que forman parte del Sistema Unificado de Verificación y del Sistema de Cumplimiento Responsable, serán actualizados de manera permanente por las autoridades encargadas de su integración y serán compartidos en tiempo real por la Secretaría y el Instituto.
 
-C A P Í T U L O V I I D E L O S P A D R O N E S
+#### CAPÍTULO VII · DE LOS PADRONES
 
 ###### Artículo 35.
 
@@ -456,9 +458,7 @@ El Instituto será el encargado de integrar y actualizar permanentemente el Padr
 
 (Derogado)
 
-C A P Í T U L O V I I I
-
-D E L A S R E S P O N S A B I L I D A D E S , R É G I M E N L A B O R A L Y B A S E S P A R A L A I N C O R P O R A C I Ó N D E L P E R S O N A L E S P E C I A L I Z A D O Y L A A D O P C I Ó N D E N U E V A S T E C N O L O G Í A S
+#### CAPÍTULO VIII · DE LAS RESPONSABILIDADES, RÉGIMEN LABORAL Y BASES PARA LA INCORPORACIÓN DEL PERSONAL ESPECIALIZADO Y LA ADOPCIÓN DE NUEVAS TECNOLOGÍAS
 
 ###### Artículo 45.
 
@@ -554,7 +554,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintiocho días
 
 Con fundamento en lo dispuesto por los artículos 122, Apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7, 10 fracción II, 16 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los once días del mes de junio del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, JOSÉ LUIS BEATO GONZÁLEZ.- FIRMA.- LA SECRETARIA DE DESARROLLO URBANO Y VIVIENDA, ILEANA AUGUSTA VILLALOBOS ESTRADA.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JESÚS ANTONIO ESTEVA MEDINA.- FIRMA.- EL SECRETARIO DE TURISMO, CARLOS MACKINLAY GROHMANN.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, HÉCTOR VILLEGAS SANDOVAL.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE DEROGAN LOS ARTÍCULOS 37, 38, 39, 40, 41, 42, 43 Y 44 DE LA LEY DEL INSTITUTO DE VERIFICACIÓN ADMINISTRATIVA DE LA CIUDAD DE MÉXICO. SE EXPIDE LA LEY DE RESPONSABILIDAD SOCIAL MERCANTIL DE LA CIUDAD DE MÉXICO, PUBLICADA EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 09 DE MARZO DE 2020.
+**TRANSITORIO DEL DECRETO POR EL QUE SE DEROGAN LOS ARTÍCULOS 37, 38, 39, 40, 41, 42, 43 Y 44 DE LA LEY DEL INSTITUTO DE VERIFICACIÓN ADMINISTRATIVA DE LA CIUDAD DE MÉXICO. SE EXPIDE LA LEY DE RESPONSABILIDAD SOCIAL MERCANTIL DE LA CIUDAD DE MÉXICO, PUBLICADA EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 09 DE MARZO DE 2020.**
 
 PRIMERO. - Publíquese el presente Decreto en la Gaceta Oficial de la Ciudad de México.
 
@@ -572,7 +572,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los once días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los seis días del mes de marzo del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA EL ARTÍCULO 14 BIS A LA LEY DEL INSTITUTO DE VERIFICACIÓN ADMINISTRATIVA DE LA CIUDAD DE MÉXICO. SE REFORMA EL APARTADO A, FRACCIÓN VIII BIS, APARTADO B, FRACCIÓN II, INCISO C DEL ARTÍCULO 10, LA FRACCIÓN IV DEL ARTÍCULO 60, EL ARTÍCULO 65 Y EL ARTÍCULO 66 Y SE ADICIONAN LA FRACCIÓN X BIS AL ARTÍCULO 10, APARTADO A, V DEL ARTÍCULO 60, EL SEGUNDO Y TERCER PARRAFO DEL ARTÍCULO 62, EL ARTÍCULO 66 BIS DE LA LEY DE ESTABLECIMIENTOS MERCANTILES PARA LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL EL DÍA 21 DE ABRIL DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA EL ARTÍCULO 14 BIS A LA LEY DEL INSTITUTO DE VERIFICACIÓN ADMINISTRATIVA DE LA CIUDAD DE MÉXICO. SE REFORMA EL APARTADO A, FRACCIÓN VIII BIS, APARTADO B, FRACCIÓN II, INCISO C DEL ARTÍCULO 10, LA FRACCIÓN IV DEL ARTÍCULO 60, EL ARTÍCULO 65 Y EL ARTÍCULO 66 Y SE ADICIONAN LA FRACCIÓN X BIS AL ARTÍCULO 10, APARTADO A, V DEL ARTÍCULO 60, EL SEGUNDO Y TERCER PARRAFO DEL ARTÍCULO 62, EL ARTÍCULO 66 BIS DE LA LEY DE ESTABLECIMIENTOS MERCANTILES PARA LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL EL DÍA 21 DE ABRIL DE 2023.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -582,7 +582,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintiocho días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veinte días del mes de abril del año dos mil veintitrés.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA EL ARTÍCULO 14 BIS A LA LEY DEL INSTITUTO DE VERIFICACIÓN ADMINISTRATIVA DE LA CIUDAD DE MÉXICO. SE REFORMA EL APARTADO A, FRACCIÓN VIII BIS, APARTADO B, FRACCIÓN II, INCISO C DEL ARTÍCULO 10, LA FRACCIÓN IV DEL ARTÍCULO 60, EL ARTÍCULO 65 Y EL ARTÍCULO 66 Y SE ADICIONAN LA FRACCIÓN X BIS AL ARTÍCULO 10, APARTADO A, V DEL ARTÍCULO 60, EL SEGUNDO Y TERCER PARRAFO DEL ARTÍCULO 62, EL ARTÍCULO 66 BIS DE LA LEY DE ESTABLECIMIENTOS MERCANTILES PARA LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 21 DE ABRIL DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA EL ARTÍCULO 14 BIS A LA LEY DEL INSTITUTO DE VERIFICACIÓN ADMINISTRATIVA DE LA CIUDAD DE MÉXICO. SE REFORMA EL APARTADO A, FRACCIÓN VIII BIS, APARTADO B, FRACCIÓN II, INCISO C DEL ARTÍCULO 10, LA FRACCIÓN IV DEL ARTÍCULO 60, EL ARTÍCULO 65 Y EL ARTÍCULO 66 Y SE ADICIONAN LA FRACCIÓN X BIS AL ARTÍCULO 10, APARTADO A, V DEL ARTÍCULO 60, EL SEGUNDO Y TERCER PARRAFO DEL ARTÍCULO 62, EL ARTÍCULO 66 BIS DE LA LEY DE ESTABLECIMIENTOS MERCANTILES PARA LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 21 DE ABRIL DE 2023.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

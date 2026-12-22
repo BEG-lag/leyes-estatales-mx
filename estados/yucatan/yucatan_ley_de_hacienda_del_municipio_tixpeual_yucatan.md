@@ -2820,7 +2820,7 @@ Artículo Primero.- En lo no previsto por la Ley de Hacienda del Municipio de Ti
 
 Artículo Segundo. - Se abroga la Ley de Hacienda del Municipio de Tixpéual, Yucatán, publicada en el Diario Oficial del Gobierno del Estado de Yucatán, el 29 de diciembre de 2023, mediante Decreto número 711.
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 

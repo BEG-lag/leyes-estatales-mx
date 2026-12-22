@@ -76,7 +76,7 @@ El Poder Ejecutivo del Estado presentará el Plan Estatal de Desarrollo y aproba
 
 I. La Secretaría de Planeación y Participación Ciudadana, como dependencia encargada, en materia de planeación, de impulsar las acciones relativas a la planeación estatal; (Ref. P. O. No. 87, 30-IX-21)
 
-II. La Secretaría de Finanzas, como dependencia competente para autorizar la suficiencia presupuestaria para instrumentar las acciones de planeación; (Ref. P. O. No. 87, 30-IX-
+II. La Secretaría de Finanzas, como dependencia competente para autorizar la suficiencia presupuestaria para instrumentar las acciones de planeación; (Ref. P. O. No. 87, 30-IX- 21)
 
 III. El Comité de Planeación para el Desarrollo del Estado de Querétaro, como encargado de coordinar, desarrollar y evaluar la planeación estatal; (Ref. P. O. No. 87, 30-IX-21)
 
@@ -528,7 +528,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS VEINTISIETE DÍAS DEL MES DE OCTUBRE DEL AÑO DOS MIL OCHO.
 
-A T E N T A M E N T E LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. MIGUEL MARTÍNEZ PEÑALOZA PRESIDENTE Rúbrica
 
@@ -752,7 +752,7 @@ Para efectos de lo anterior, previa opinión favorable de la Procuraduría Fisca
 
 La restitución prevista en esta fracción podrá realizarse antes de que se dicte sentencia que ponga fin al medio de defensa mencionado;
 
-VII. Las tarjetas de circulación a que hace referencia el artículo 157 de la Ley de Hacienda del Estado de Querétaro, que hubiesen sido expedidas para los ejercicios fiscales 2013, 2014, 2015, 2016, 2017, 2018 y 2019 continuarán vigentes hasta el 31 de marzo de
+VII. Las tarjetas de circulación a que hace referencia el artículo 157 de la Ley de Hacienda del Estado de Querétaro, que hubiesen sido expedidas para los ejercicios fiscales 2013, 2014, 2015, 2016, 2017, 2018 y 2019 continuarán vigentes hasta el 31 de marzo de 2021.
 
 Para efectos de lo anterior, los contribuyentes, tenedores o usuarios de vehículos deberán realizar el pago del Impuesto Sobre Tenencia o Uso de Vehículos y los derechos correspondientes al ejercicio fiscal 2020, que contempla la referida ley.
 

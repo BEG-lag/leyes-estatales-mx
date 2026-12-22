@@ -895,7 +895,7 @@ II. Planear, organizar, desarrollar, administrar, supervisar y dar seguimiento a
 
 III. Elaborar y ejecutar el Programa Municipal en los términos que establezca el Programa Institucional de las Juventudes.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Hidalgo.
 

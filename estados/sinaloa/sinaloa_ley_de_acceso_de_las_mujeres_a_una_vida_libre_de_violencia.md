@@ -1726,7 +1726,7 @@ El Secretario General de Gobierno
 
 Lic. Rafael Oceguera Ramos.
 
-ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS, ADICIONES O DEROGACIONES.
+**ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS, ADICIONES O DEROGACIONES.**
 
 (Decreto No. 515, publicado en el Periódico Oficial No. 51 del 25 de abril del 2012).
 

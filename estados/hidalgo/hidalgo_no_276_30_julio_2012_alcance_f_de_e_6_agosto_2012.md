@@ -1080,8 +1080,6 @@ III. Garantizar, de manera permanente, la continuidad de los programas, proyecto
 
 IV. Conservar la infraestructura existente destinada a los programas en materia de asistencia social, o en su caso proporcionar los servicios en otros inmuebles que garanticen la continuidad de atención en beneficio de los sujetos que menciona esta ley;
 
-}
-
 V. Otorgar servicios y apoyo a la población sujeta de asistencia social que se menciona en esta ley, residentes en su municipio;
 
 VI. Otorgar facilidades para la construcción o instalación de infraestructura dependiente del Organismo para atender problemáticas sociales a nivel municipio o región;

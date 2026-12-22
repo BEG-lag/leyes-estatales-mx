@@ -4,7 +4,7 @@ slug: jalisco_reglamento_de_transparencia_e_informacion_publica_del_congreso_del
 kind: reglamento
 jurisdiction: Jalisco
 last_reform: '2018-03-10'
-articles: 47
+articles: 48
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20de%20Transparencia%20e%20Informaci%C3%B3n%20P%C3%BAblica%20del%20Congreso%20del%20Estado%20.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
@@ -33,7 +33,9 @@ Reglamento - Principios.
 
 1\. Son principios en la interpretación y aplicación del presente Reglamento los señalados en el artículo 5° de la Ley de Transparencia y Acceso a la Información Pública del Estado de Jalisco y sus Municipios.
 
-Artículo. 3. Reglamento - Glosario.
+###### Artículo 3.
+
+Reglamento - Glosario.
 
 1\. Para efectos del presente reglamento se entenderá por:
 

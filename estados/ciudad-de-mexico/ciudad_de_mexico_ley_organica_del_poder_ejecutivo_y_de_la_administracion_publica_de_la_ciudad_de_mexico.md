@@ -14,6 +14,10 @@ audit_date: '2026-12-19'
 
 # Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México
 
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO I · GENERALIDADES
+
 ###### Artículo 1.
 
 La presente Ley es de orden público y tiene por objeto regular y organizar a la Administración Pública de la Ciudad de México.
@@ -80,7 +84,7 @@ XIX. Reglamento. El Reglamento Interior del Poder Ejecutivo y de la Administraci
 
 XX. Servicio Público. La actividad técnica atribuida por ley a la Administración Pública de la Ciudad de México, destinada a satisfacer de manera general, uniforme, regular y continua, una necesidad de carácter general, realizada directamente por esta o indirectamente a través de particulares, mediante concesión u otro instrumento jurídico.
 
-C A P Í T U L O I I D E L T E R R I T O R I O D E L A C I U D A D D E M É X I C O
+#### CAPÍTULO II · DEL TERRITORIO DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 4.
 
@@ -128,9 +132,9 @@ XVI. Xochimilco
 
 Las mencionadas demarcaciones territoriales tendrán los límites geográficos, nombres y circunscripciones que establezca la Ley del Territorio de la Ciudad de México.
 
-T Í T U L O S E G U N D O D E L P O D E R E J E C U T I V O
+### TÍTULO SEGUNDO · DEL PODER EJECUTIVO
 
-C A P Í T U L O Ú N I C O D E L A S A T R I B U C I O N E S D E L P O D E R E J E C U T I V O
+#### CAPÍTULO ÚNICO · DE LAS ATRIBUCIONES DEL PODER EJECUTIVO
 
 ###### Artículo 7.
 
@@ -204,9 +208,9 @@ XXI. Las que señala la Constitución Federal; y
 
 XXII. Las demás expresamente conferidas en la Constitución Local, las leyes y reglamentos y otros ordenamientos jurídicos.
 
-T Í T U L O T E R C E R O D E L A A D M I N I S T R A C I Ó N P Ú B L I C A
+### TÍTULO TERCERO · DE LA ADMINISTRACIÓN PÚBLICA
 
-C A P Í T U L O I D E L A I N T E G R A C I Ó N D E L A A D M I N I S T R A C I Ó N P Ú B L I C A
+#### CAPÍTULO I · DE LA INTEGRACIÓN DE LA ADMINISTRACIÓN PÚBLICA
 
 ###### Artículo 11.
 
@@ -238,7 +242,7 @@ De igual forma sus actividades serán enfocadas en el fortalecimiento y creació
 
 La Administración Pública de la Ciudad se integrará con base en un servicio civil de carrera, que se sujetará a los principios de legalidad, honradez, lealtad, imparcialidad, eficiencia, profesionalización y eficacia, de conformidad con la Ley que expida, para ese efecto, el Congreso.
 
-C A P Í T U L O I I D E L A A D M I N I S T R A C I Ó N P Ú B L I C A C E N T R A L I Z A D A
+#### CAPÍTULO II · DE LA ADMINISTRACIÓN PÚBLICA CENTRALIZADA
 
 ###### Artículo 16.
 
@@ -408,7 +412,7 @@ La persona titular de la Jefatura de Gobierno resolverá, lo procedente, cuando 
 
 Cuando alguna Dependencia requiera informes, datos o la cooperación técnica de cualquier otra dependencia, ésta tendrá la obligación de proporcionarlos.
 
-C A P Í T U L O I I I D E L A C O M P E T E N C I A D E L A S D E P E N D E N C I A S
+#### CAPÍTULO III · DE LA COMPETENCIA DE LAS DEPENDENCIAS
 
 ###### Artículo 26.
 
@@ -1720,9 +1724,9 @@ XXXI. Realizar en coordinación con el Colegio de Notarios de la Ciudad de Méxi
 
 XXXII. Las demás que le atribuyan las Leyes y otros ordenamientos jurídicos.
 
-T Í T U L O C U A R T O D E L A A D M I N I S T R A C I Ó N P Ú B L I C A P A R A E S T A T A L
+### TÍTULO CUARTO · DE LA ADMINISTRACIÓN PÚBLICA PARAESTATAL
 
-C A P Í T U L O I D E L A I N T E G R A C I Ó N D E L A A D M I N I S T R A C I Ó N P Ú B L I C A P A R A E S T A T A L
+#### CAPÍTULO I · DE LA INTEGRACIÓN DE LA ADMINISTRACIÓN PÚBLICA PARAESTATAL
 
 ###### Artículo 44.
 
@@ -1780,7 +1784,7 @@ Su constitución, organización, funcionamiento, operación y control será conf
 
 Los órganos internos de control de las Entidades estarán adscritos jerárquica, técnica y funcionalmente a la Secretaría de la Contraloría General, y tendrán a su cargo las actividades relativas al control y evaluación de la gestión pública de la entidad, conforme a la normatividad correspondiente y a los lineamientos que emita la Secretaría de la Contraloría General.
 
-C A P Í T U L O I I D E L O S O R G A N I S M O S D E S C E N T R A L I Z A D O S
+#### CAPÍTULO II · DE LOS ORGANISMOS DESCENTRALIZADOS
 
 ###### Artículo 54.
 
@@ -1816,7 +1820,7 @@ IV. Las personas sentenciadas por delitos patrimoniales, las inhabilitadas para 
 
 V. Los miembros del Congreso Local o del Congreso Federal en los términos del artículo 62 de la Constitución Federal.
 
-C A P Í T U L O I I I D E L A S E M P R E S A S D E P A R T I C I P A C I Ó N E S T A T A L M A Y O R I T A R I A
+#### CAPÍTULO III · DE LAS EMPRESAS DE PARTICIPACIÓN ESTATAL MAYORITARIA
 
 ###### Artículo 58.
 
@@ -1844,7 +1848,7 @@ Los integrantes de dicho órgano de gobierno que representen la participación d
 
 El Consejo de Administración o su equivalente se reunirá con la periodicidad que se señale en los Estatutos de la empresa, sin que pueda ser menor de cuatro veces al año.
 
-C A P Í T U L O I V D E L O S F I D E I C O M I S O S P Ú B L I C O S
+#### CAPÍTULO IV · DE LOS FIDEICOMISOS PÚBLICOS
 
 ###### Artículo 64.
 
@@ -1888,7 +1892,7 @@ En los contratos constitutivos de Fideicomisos de la Administración Pública Ce
 
 En el caso de los Fideicomisos auxiliares de las Alcaldías, la persona titular del órgano político administrativo podrá proponer a la persona titular de la Jefatura de Gobierno la revocación de algún fideicomiso auxiliar de su demarcación.
 
-C A P Í T U L O V D E L A O P E R A C I Ó N Y C O N T R O L D E L A S E N T I D A D E S P A R A E S T A T A L E S
+#### CAPÍTULO V · DE LA OPERACIÓN Y CONTROL DE LAS ENTIDADES PARAESTATALES
 
 ###### Artículo 70.
 
@@ -1990,9 +1994,9 @@ Los órganos de gobierno controlarán la forma en que los objetivos sean alcanza
 
 Deberán atender los informes que en materia de control y auditoria les sean turnados, y vigilarán las medidas correctivas que fueren.
 
-T Í T U L O Q U I N T O D E L C A B I L D O D E L A C I U D A D D E M É X I C O
+### TÍTULO QUINTO · DEL CABILDO DE LA CIUDAD DE MÉXICO
 
-C A P Í T U L O I D E L A I N T E G R A C I Ó N Y F U N C I O N E S D E L C A B I L D O
+#### CAPÍTULO I · DE LA INTEGRACIÓN Y FUNCIONES DEL CABILDO
 
 ###### Artículo 77.
 
@@ -2056,7 +2060,7 @@ El Cabildo deberá instalarse a más tardar el primero de diciembre posterior a 
 
 Todo lo relativo a las Sesiones del Cabildo y lo no previsto en esta ley; se regirá por lo dispuesto en su Reglamento Interno.
 
-C A P Í T U L O I I D E L A E L E C C I Ó N D E L O S R E P R E S E N T A N T E S C I U D A D A N O S E N E L C A B I L D O
+#### CAPÍTULO II · DE LA ELECCIÓN DE LOS REPRESENTANTES CIUDADANOS EN EL CABILDO
 
 ###### Artículo 84.
 
@@ -2080,9 +2084,9 @@ La convocatoria deberá publicarse en la Gaceta Oficial de la Ciudad de México 
 
 Las y los ciudadanos que participen en las sesiones del Cabildo, tendrán derecho a voz pero no a voto. Podrán formular peticiones y presentar propuestas, las cuales deberán ser consideradas y analizadas por los integrantes del Cabildo.
 
-T Í T U L O S É X T O D E L G O B I E R N O D E C O A L I C I Ó N
+TÍTULO SÉXTO DEL GOBIERNO DE COALICIÓN
 
-C A P Í T U L O Ú N I C O D E L A A D M I N I S T R A C I Ó N P U B L I C A E N L O S G O B I E R N O S D E C O A L I C I Ó N
+#### CAPÍTULO ÚNICO · DE LA ADMINISTRACIÓN PUBLICA EN LOS GOBIERNOS DE COALICIÓN
 
 ###### Artículo 87.
 
@@ -2140,7 +2144,7 @@ No podrán modificarse, fusionarse o extinguirse Dependencias o Entidades del Go
 
 El gobierno de coalición podrá disolverse por decisión de la persona titular de la Jefatura de Gobierno; en términos de lo dispuesto por el Artículo 34, Apartado B, numeral 3 de la Constitución Local.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. Publíquese en la Gaceta Oficial de la Ciudad de México.
 
@@ -2252,7 +2256,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los trece días del 
 
 Con fundamento en lo dispuesto por los artículos 122, Apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2° fracciones XVII y XVIII, 6°, 9° fracción I, 18 y 20 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los trece días del mes de diciembre del año dos mil dieciocho.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- LA SECRETARIA DE PROTECCIÓN CIVIL Y DE LA GESTIÓN INTEGRAL DE RIESGOS, MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, SOLEDAD ARAGÓN MARTÍNEZ.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, ROSAURA RUÍZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, LARISA ORTÍZ QUINTERO.- FIRMA.- LA SECRETARIA DE DESARROLLO URBANO Y VIVIENDA, ILEANA AUGUSTA VILLALOBOS ESTRADA.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, JOSÉ LUIS BEATO GONZÁLEZ.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JESÚS ANTONIO ESTEVA MEDINA.-FIRMA.- LA SECRETARIA DE DESARROLLO SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA.- EL SECRETARIO DE TURISMO, CARLOS MACKINLAY GROHMANN.- FIRMA.- EL SECRETARIO DE CULTURA, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, JESÚS ORTA MARTÍNEZ.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN: LAS FRACCIONES XLIII, XLIV, XLV DEL ARTÍCULO 27; LAS FRACCIONES XXXIII Y XXXIV DEL ARTÍCULO 35; LA FRACCIÓN II DEL ARTÍCULO 42, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO Y DE LA ADMINISTRACIÓN PÚBLICA DE LA CIUDAD DE MÉXICO, SE ADICIONAN: LAS FRACCIONES XVIII, XIX, XX Y XXI DEL ARTÍCULO 29, RECORRIÉNDOSE LA SUBSECUENTE; LA FRACCIÓN XXVII AL ARTÍCULO 31, RECORRIÉNDOSE LA SUBSECUENTE; LAS FRACCIONES XLVI Y XLVII AL ARTÍCULO 35, RECORRIÉNDOSE LA SUBSECUENTE Y LA FRACCIÓN XXIV AL ARTÍCULO 39, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO Y DE LA ADMINISTRACIÓN PÚBLICA DE LA CIUDAD DE MÉXICO, RECORRIÉNDOSE LA SUBSECUENTE, PUBLICADA EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO PUBLICADA EL 10 DE ENERO DE 2020.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN: LAS FRACCIONES XLIII, XLIV, XLV DEL ARTÍCULO 27; LAS FRACCIONES XXXIII Y XXXIV DEL ARTÍCULO 35; LA FRACCIÓN II DEL ARTÍCULO 42, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO Y DE LA ADMINISTRACIÓN PÚBLICA DE LA CIUDAD DE MÉXICO, SE ADICIONAN: LAS FRACCIONES XVIII, XIX, XX Y XXI DEL ARTÍCULO 29, RECORRIÉNDOSE LA SUBSECUENTE; LA FRACCIÓN XXVII AL ARTÍCULO 31, RECORRIÉNDOSE LA SUBSECUENTE; LAS FRACCIONES XLVI Y XLVII AL ARTÍCULO 35, RECORRIÉNDOSE LA SUBSECUENTE Y LA FRACCIÓN XXIV AL ARTÍCULO 39, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO Y DE LA ADMINISTRACIÓN PÚBLICA DE LA CIUDAD DE MÉXICO, RECORRIÉNDOSE LA SUBSECUENTE, PUBLICADA EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO PUBLICADA EL 10 DE ENERO DE 2020.**
 
 PRIMERO. Publíquese en la Gaceta Oficial de la Ciudad de México y para su mayor difusión en el Diario Oficial de la Federación;
 
@@ -2264,7 +2268,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintiséis día
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los cuatro días del mes de diciembre del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE CULTURA, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- LA SECRETARIA DE DESARROLLO URBANO Y VIVIENDA, ILEANA AUGUSTA VILLALOBOS ESTRADA.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LARISA ORTÍZ QUINTERO.- FIRMA.- EL SECRETARIO DE TURISMO, CARLOS MACKINLAY GROHMANN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN XVIII, NUMERAL 2 DEL ARTÍCULO 10 DE LA LEY ORGÁNICA DEL PODER EJECUTIVO Y DE LA ADMINISTRACIÓN PÚBLICA DE LA CIUDAD DE MÉXICO. SE REFORMA LA FRACCIÓN XXI, DEL ARTÍCULO 20, Y LAS FRACCIONES XV, XVI Y XVII, DEL ARTÍCULO 29; SE REFORMA EL ARTÍCULO 40; Y, SE ADICIONA EL 54 BIS, DE LA LEY ORGÁNICA DE ALCALDÍAS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 20 DE MARZO DE 2020. PRIMERO. Publíquese el presente Decreto en la Gaceta Oficial de la Ciudad de México.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN XVIII, NUMERAL 2 DEL ARTÍCULO 10 DE LA LEY ORGÁNICA DEL PODER EJECUTIVO Y DE LA ADMINISTRACIÓN PÚBLICA DE LA CIUDAD DE MÉXICO. SE REFORMA LA FRACCIÓN XXI, DEL ARTÍCULO 20, Y LAS FRACCIONES XV, XVI Y XVII, DEL ARTÍCULO 29; SE REFORMA EL ARTÍCULO 40; Y, SE ADICIONA EL 54 BIS, DE LA LEY ORGÁNICA DE ALCALDÍAS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 20 DE MARZO DE 2020. PRIMERO. Publíquese el presente Decreto en la Gaceta Oficial de la Ciudad de México.**
 
 SEGUNDO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2276,7 +2280,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veinte días del
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los diecinueve días del mes marzo del año dos mil veinte - LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL PRIMER PÁRRAFO DEL ARTÍCULO 26 Y SE DEROGAN LAS FRACCIONES XII, XIII Y XIV DE DICHO NUMERAL DE LA LEY ORGÁNICA DEL PODER EJECUTIVO Y DE LA ADMINISTRACIÓN PÚBLICA DE LA CIUDAD DE MÉXICO. SE MODIFICA LA FRACCIÓN XXVII DEL ARTÍCULO 3º Y SE ADICIONAN LAS FRACCIONES XXVII BIS, XXVII TER, XXVII QUÁTER Y XXVII QUINQUIES A DICHO NUMERAL, DE LA LEY ORGÁNICA DE LA SECRETARÍA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO. SE MODIFICA LA FRACCIÓN XIV DEL ARTÍCULO 18 Y SE ADICIONAN LAS FRACCIONES XIV BIS Y XIV TER A DICHO NUMERAL; SE ADICIONA UN PÁRRAFO AL ARTÍCULO 55, SE DEROGAN LOS ARTÍCULOS 20 Y 54, Y SE MODIFICA EL ARTÍCULO 119, DE LA LEY DEL SISTEMA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO. SE DEROGAN LAS FRACCIONES I, III Y IV DEL ARTÍCULO 15 BIS Y SE ADICIONAN AL ARTÍCULO 25 LAS FRACCIONES IV BIS, IV TER IV QUÁTER, VI BIS Y VI TER DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO. SE ABROGA LA LEY DE CENTROS DE RECLUSIÓN PARA EL DISTRITO FEDERAL Y SE EXPIDE LA LEY DE CENTROS PENITENCIARIOS DE LA CIUDAD DE MÉXICO, PUBLICADA EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 02 DE SEPTIEMBRE DE 2021.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL PRIMER PÁRRAFO DEL ARTÍCULO 26 Y SE DEROGAN LAS FRACCIONES XII, XIII Y XIV DE DICHO NUMERAL DE LA LEY ORGÁNICA DEL PODER EJECUTIVO Y DE LA ADMINISTRACIÓN PÚBLICA DE LA CIUDAD DE MÉXICO. SE MODIFICA LA FRACCIÓN XXVII DEL ARTÍCULO 3º Y SE ADICIONAN LAS FRACCIONES XXVII BIS, XXVII TER, XXVII QUÁTER Y XXVII QUINQUIES A DICHO NUMERAL, DE LA LEY ORGÁNICA DE LA SECRETARÍA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO. SE MODIFICA LA FRACCIÓN XIV DEL ARTÍCULO 18 Y SE ADICIONAN LAS FRACCIONES XIV BIS Y XIV TER A DICHO NUMERAL; SE ADICIONA UN PÁRRAFO AL ARTÍCULO 55, SE DEROGAN LOS ARTÍCULOS 20 Y 54, Y SE MODIFICA EL ARTÍCULO 119, DE LA LEY DEL SISTEMA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO. SE DEROGAN LAS FRACCIONES I, III Y IV DEL ARTÍCULO 15 BIS Y SE ADICIONAN AL ARTÍCULO 25 LAS FRACCIONES IV BIS, IV TER IV QUÁTER, VI BIS Y VI TER DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO. SE ABROGA LA LEY DE CENTROS DE RECLUSIÓN PARA EL DISTRITO FEDERAL Y SE EXPIDE LA LEY DE CENTROS PENITENCIARIOS DE LA CIUDAD DE MÉXICO, PUBLICADA EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 02 DE SEPTIEMBRE DE 2021.**
 
 PRIMERO. Remítase el presente Decreto a la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2324,7 +2328,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los dieciséis días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veinticuatro días del mes de febrero del año dos mil veintitrés.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- LA SECRETARIA DE CULTURA, CLAUDIA STELLA CURIEL DE ICAZA.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, CARLOS ALBERTO ULLOA PÉREZ.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, JESÚS OFELIA ANGULO GUERRERO.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID GÓMEZ SARACÍBAR.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JESÚS ANTONIO ESTEVA MEDINA.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LAURA ITA ANDEHUI RUIZ MONDRAGÓN.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO, JOSÉ LUIS RODRÍGUEZ DÍAZ DE LEÓN.- FIRMA.- LA SECRETARÍA DE TURISMO, NATHALIE VERONIQUE DESPLAS PUEL.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN XIII QUÁTER AL ARTÍCULO 4 DE LA LEY DE ESTABLECIMIENTOS MERCANTILES; Y SE ADICIONA UNA FRACCIÓN XXVI BIS AL ARTÍCULO 30 DE LA LEY ORGÁNICA DEL PODER EJECUTIVO Y DE LA ADMINISTRACIÓN PÚBLICA, AMBAS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE AGOSTO DE 2023.
+**TRANSITORIO DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN XIII QUÁTER AL ARTÍCULO 4 DE LA LEY DE ESTABLECIMIENTOS MERCANTILES; Y SE ADICIONA UNA FRACCIÓN XXVI BIS AL ARTÍCULO 30 DE LA LEY ORGÁNICA DEL PODER EJECUTIVO Y DE LA ADMINISTRACIÓN PÚBLICA, AMBAS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE AGOSTO DE 2023.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2334,7 +2338,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintiún días 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, base III, de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a), de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3 fracciones XVII y XVIII, 7, párrafo primero, 10, fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los 3 días del mes de agosto del año dos mil veintitrés.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MTRO. MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL SEGUNDO PÁRRAFO; SE ADICIONA UN TERCER PÁRRAFO Y LAS FRACCIONES I, II Y III, Y SE RECORRE EN SU ORDEN EL ÚLTIMO PÁRRAFO DEL ARTÍCULO 18 DE LA LEY ORGÁNICA DEL PODER EJECUTIVO Y DE LA ADMINISTRACIÓN PÚBLICA DE LA CIUDAD DE MÉXICO. SE REFORMA LA FRACCIÓN I DEL ARTÍCULO 72; Y SE ADICIONAN LAS FRACCIONES IV, V Y VI AL ARTÍCULO 72 DE LA LEY ORGÁNICA DE ALCALDÍAS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 06 DE OCTUBRE DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL SEGUNDO PÁRRAFO; SE ADICIONA UN TERCER PÁRRAFO Y LAS FRACCIONES I, II Y III, Y SE RECORRE EN SU ORDEN EL ÚLTIMO PÁRRAFO DEL ARTÍCULO 18 DE LA LEY ORGÁNICA DEL PODER EJECUTIVO Y DE LA ADMINISTRACIÓN PÚBLICA DE LA CIUDAD DE MÉXICO. SE REFORMA LA FRACCIÓN I DEL ARTÍCULO 72; Y SE ADICIONAN LAS FRACCIONES IV, V Y VI AL ARTÍCULO 72 DE LA LEY ORGÁNICA DE ALCALDÍAS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 06 DE OCTUBRE DE 2023.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

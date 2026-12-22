@@ -54,7 +54,7 @@ III. Comunidad Indígena: unidad política, social, económica y cultural; asent
 
 *FRACCIÓN REFORMADA EN EL P.O. DEL EDO., DEL 21 DE MARZO 2025*
 
-IV. Consulta: procedimiento por el cual le presentan a los pueblos y comunidades indígenas, iniciativas, propuestas de planes y programas, modelos de políticas públicas y reformas institucionales, que les afectan directamente, con el propósito de conocer sus opiniones y recoger e identificar sus propuestas. Así como establecer adecuadamente, las partidas especificas destinadas al cumplimiento de las obligaciones previstas en la fracción XVI del articulo 9° de la Constitución Política del Estado, en los presupuestos de egresos que respectivamente aprueben;
+IV. Consulta: procedimiento por el cual le presentan a los pueblos y comunidades indígenas, iniciativas, propuestas de planes y programas, modelos de políticas públicas y reformas institucionales, que les afectan directamente, con el propósito de conocer sus opiniones y recoger e identificar sus propuestas. Así como establecer adecuadamente, las partidas especificas destinadas al cumplimiento de las obligaciones previstas en la fracción XVI del articulo 9° de la Constitución Política del Estado, en los presupuestos de egresos que respectivamente aprueben;
 
 *FRACCIÓN REFORMADA EN EL P.O. DEL EDO., DEL 21 DE MARZO 2025*
 
@@ -70,7 +70,7 @@ VII. INPI: Instituto Nacional de los Pueblos Indígenas;
 
 *FRACCIÓN REFORMADA EN EL P.O. DEL EDO., DEL 21 DE MARZO 2025*
 
-VIII. INDEPI: Instituto de Desarrollo Humano y Social de los Pueblos y Comunidades Indígenas del Estado de San Luis Potosí́;
+VIII. INDEPI: Instituto de Desarrollo Humano y Social de los Pueblos y Comunidades Indígenas del Estado de San Luis Potosí;
 
 IX. Padrón de comunidades indígenas: es la nómina o listado que se hace de las comunidades indígenas, para saber sus nombres, numero de población, autoridades y organización, así como sus usos y costumbres;
 
@@ -156,7 +156,7 @@ I. En el Poder Judicial: la Comisión de Justicia de Pueblos Originarios del Sup
 
 *FRACCIÓN REFORMADA EN EL P.O. DEL EDO. DEL 21 DE MARZO 2025*
 
-II. En el Poder Ejecutivo: Instituto de Desarrollo Humano y Social de los Pueblos y Comunidades Indígenas del Estado de San Luis Potosí́;
+II. En el Poder Ejecutivo: Instituto de Desarrollo Humano y Social de los Pueblos y Comunidades Indígenas del Estado de San Luis Potosí;
 
 *FRACCIÓN REFORMADA EN EL P.O. DEL EDO. DEL 21 DE MARZO 2025*
 
@@ -250,7 +250,7 @@ La instrumentación operativa de las consultas estará a cargo de un Grupo Técn
 
 *PARRAFO REFORMADO EN EL P.O. DEL EDO. DEL 21 DE MARZO 2025*
 
-El Grupo Técnico Operativo será́ constituido únicamente durante el periodo que duren los procesos de consulta, y podrá́ contar con el auxilio de consultorías técnicas y de especialistas en la materia, para asesorarse sobre la metodología e instrumental de consulta que considere pertinentes, preferentemente con el Instituto Nacional de los Pueblos Indígenas y/o de la entidad normativa.
+El Grupo Técnico Operativo será constituido únicamente durante el periodo que duren los procesos de consulta, y podrá contar con el auxilio de consultorías técnicas y de especialistas en la materia, para asesorarse sobre la metodología e instrumental de consulta que considere pertinentes, preferentemente con el Instituto Nacional de los Pueblos Indígenas y/o de la entidad normativa.
 
 ###### ARTICULO 18.
 
@@ -312,7 +312,7 @@ Las sedes de los eventos de la consulta directa serán en las localidades que la
 
 ###### ARTICULO 23.
 
-Para asegurar la eficiente realización del proceso de consulta, el Grupo Técnico Operativo recibirá́ asesoría de las entidades normativas estatales y, deberá́ solicitar, en su caso, la asesoría técnica del Instituto Nacional de los Pueblos Indígenas. En su oportunidad este grupo brindará y multiplicará la asesoría técnica y cursos de capacitación al personal de apoyo que trabajará en las sedes, previamente a la celebración de los eventos.
+Para asegurar la eficiente realización del proceso de consulta, el Grupo Técnico Operativo recibirá asesoría de las entidades normativas estatales y, deberá solicitar, en su caso, la asesoría técnica del Instituto Nacional de los Pueblos Indígenas. En su oportunidad este grupo brindará y multiplicará la asesoría técnica y cursos de capacitación al personal de apoyo que trabajará en las sedes, previamente a la celebración de los eventos.
 
 ###### ARTICULO 24.
 
@@ -396,4 +396,4 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 P.O. DEL EDO. DEL 21 DE MARZO DE 2025
 
-ÚNICO. Este Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, “Plan de San Luis”.
+ÚNICO. Este Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, “Plan de San Luis”.

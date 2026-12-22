@@ -2727,7 +2727,7 @@ Son sujetos de estos derechos, las personas físicas o morales que soliciten la 
 
 Servicios Salarios Mínimos
 
-Inhumaciones por siete años y 5 refrendo de fosas, sin bóveda Inhumaciones por siete años y 17 refrendo de fosas, con bóveda Inhumaciones en fosas a 10 perpetuidad Depósito de restos en osario por una temporalidad de 7 años Depósito de restos en el osario a perpetuidad Construcción, reconstrucción,
+Inhumaciones por siete años y 5 refrendo de fosas, sin bóveda Inhumaciones por siete años y 17 refrendo de fosas, con bóveda Inhumaciones en fosas a 10 perpetuidad Depósito de restos en osario por 13 una temporalidad de 7 años Depósito de restos en el osario a perpetuidad Construcción, reconstrucción,
 
 ampliación o modificación de 1
 
@@ -2847,7 +2847,7 @@ Por la expedición de una Cédula 7 Catastral Por la expedición de un Certifica
 
 de Impuesto de Traslación de 10
 
-Dominio Por la expedición de una constancia de datos Catastrales Por la certificación de cada plano catastral expedido por el Municipio Por la expedición de Cartografía Digital propiedad del Municipio
+Dominio Por la expedición de una constancia 4 de datos Catastrales Por la certificación de cada plano catastral expedido por el Municipio Por la expedición de Cartografía Digital propiedad del Municipio
 
 Salarios Servicios Mínimos Plano general urbano, 15 Escala 1:7,500 Plano de la zona rural, 10 Escala 1:15,000 Plano de región catastral, 1 Escala 1:5,000 Plano de región catastral con valores 2.25 del suelo urbano, sin escala Plano de manzana, 6 Escala 1:500 Plano perimetral de Predio Tamaño 3 carta
 
@@ -4863,7 +4863,7 @@ Diputado Presidente, Ramiro de la Vequia Bernardi.- Rúbrica. Diputada Secretari
 
 Por lo tanto en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado y en cumplimiento del oficio SG/5025, de los diputados Presidente y Secretario de la Sexagésima Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los treinta días del mes de junio del año dos mil seis.
 
-A t e n t a m e n t e Sufragio efectivo. No reelección.
+Atentamente Sufragio efectivo. No reelección.
 
 Licenciado Fidel Herrera Beltrán, Gobernador del Estado.- Rúbrica.
 

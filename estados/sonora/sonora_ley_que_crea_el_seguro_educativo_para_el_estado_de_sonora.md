@@ -80,7 +80,7 @@ A P E N D I C E
 
 Ley 163, B. O. No. Edición especial No. 9, de fecha de fecha 5 de agosto de 2011.
 
-I N D I C E
+INDICE
 
 LEY QUE CREA EL SEGURO EDUCATIVO PARA EL ESTADO DE SONORA…………………….4
 

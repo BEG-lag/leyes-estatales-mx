@@ -4,7 +4,7 @@ slug: estado_de_mexico_ley_del_trabajo_de_los_servidores_publicos_del_estado_y_m
 kind: ley
 jurisdiction: Estado de México
 last_reform: '2026-04-28'
-articles: 296
+articles: 298
 source: https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/vig/leyvig083.pdf
 publisher: Legislatura del Estado de México
 captured: '2026-12-19'
@@ -2232,7 +2232,9 @@ Cuando se objetare de falso a un testigo, el Tribunal o la Sala recibirá las pr
 
 XI. El testigo que dejare de concurrir a la audiencia, no obstante haber sido citado legalmente, se le hará efectivo el apercibimiento decretado, procediendo a la aplicación de los medios de apremio que autoriza esta ley y el Tribunal o la Sala dictará nuevamente las medidas necesarias para que comparezca a rendir su declaración, el día y la hora señalados.
 
-ARTÍCULO 220 Ñ.- Un sólo testigo podrá formar convicción, si en el mismo concurren circunstancias que sean garantía de veracidad que lo hagan insospechable de falsear los hechos sobre los que declara, sí:
+###### ARTÍCULO 220 Ñ.
+
+Un sólo testigo podrá formar convicción, si en el mismo concurren circunstancias que sean garantía de veracidad que lo hagan insospechable de falsear los hechos sobre los que declara, sí:
 
 I. Fue el único que se percató de los hechos;
 
@@ -2244,7 +2246,9 @@ Se le dará esa credibilidad siempre y cuando la parte oferente la ofrezca como 
 
 ##### SECCIÓN CUARTA · PRUEBA PERICIAL
 
-ARTÍCULO 220 O.- La prueba pericial versará sobre cuestiones relativas a alguna ciencia, técnica, o arte.
+###### ARTÍCULO 220 O.
+
+La prueba pericial versará sobre cuestiones relativas a alguna ciencia, técnica, o arte.
 
 Deberá ofrecerse mencionando el nombre y profesión de su perito e indicando la materia sobre la que deba versar, exhibiendo por escrito el cuestionario respectivo, con copia para cada una de las partes. La omisión del cuestionario dará lugar a que el Tribunal o Sala no admita la prueba.
 

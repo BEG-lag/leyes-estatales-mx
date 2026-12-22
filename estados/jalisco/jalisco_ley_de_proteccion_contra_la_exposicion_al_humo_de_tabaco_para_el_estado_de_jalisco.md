@@ -351,7 +351,7 @@ Secretario General de Gobierno
 
 (RÚBRICA)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28800/LXIII/22
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28800/LXIII/22**
 
 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

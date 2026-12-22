@@ -456,7 +456,7 @@ De conformidad con la fracción I, del artículo 42 de la Constitución Politica
 
 Juan Sabines Guerrero, Gobernador del Estado.- Noe Castañón León, Secretario de Gobierno.- rubricas.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo Primero.- El presente Decreto entrará en vigor al siguiente día de su publicación en el Periódico Oficial del Estado.
 

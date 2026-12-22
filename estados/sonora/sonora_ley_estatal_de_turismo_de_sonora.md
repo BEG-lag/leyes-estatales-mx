@@ -1090,7 +1090,7 @@ Artículo Séptimo.- Las acciones derivadas de la entrada en vigor de esta Ley, 
 
 Artículo Octavo.- La Comisión de Fomento al Turismo del Estado de Sonora llevará a cabo todas las atribuciones y responsabilidades que se señalan en la presente Ley para la Secretaría Estatal de Turismo de Sonora, hasta que se cree la misma, mediante la entrada en vigor del Decreto número 183, que reforma, deroga y adiciona diversas disposiciones de la Ley Orgánica del Poder Ejecutivo del Estado de Sonora, aprobado por el Congreso del Estado de Sonora el día 02 de marzo de 2021.
 
-TRANSITORIOS DEL DECRETO 192
+**TRANSITORIOS DEL DECRETO 192**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -1098,7 +1098,7 @@ Se exceptúa de lo anterior, el artículo segundo del presente Decreto, el cual 
 
 ARTÍCULO SEGUNDO.- El Instituto deberá elaborar el Catálogo Cultural del Estado de Sonora, ponerlo a disposición del público en su sitio oficial de internet y proporcionar la dirección de internet a los ayuntamientos del Estado y a la Comisión de Fomento al Turismo del Estado de Sonora, para los efectos del artículo 70 BIS 2 de la Ley de Fomento de la Cultura y Protección del Patrimonio Cultural del Estado de Sonora, dentro de un plazo de noventa días contados a partir de la entrada en vigor del presente Decreto.
 
-TRANSITORIOS DEL DECRETO 109
+**TRANSITORIOS DEL DECRETO 109**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -1120,7 +1120,7 @@ DECRETO 192; B. O. Edición Especial; de fecha 04 de mayo de 2021, que reforman 
 
 DECRETO 109; B. O. 40, sección II; de fecha 18 de mayo de 2026, que se reforman la fracción XI del artículo 3; las fracciones XX y XXI del artículo 4; las fracciones XI y XII del artículo 52; y se adicionan las fracciones I Bis, IV Bis, VI Bis, X Bis, X Ter y X Quáter al artículo 3; la fracción XXII al artículo 4; las fracciones XIII y XIV al artículo 52; y se adiciona un Capítulo III Bis integrado por los artículos 54 Bis, 54 Ter, 54 Quáter, 54 Quinquies, 54 Sexies, 54 Septies y 54 Octies; y el artículo 78.
 
-Í N D I C E
+ÍNDICE
 
 LEY ESTATAL DE TURISMO DE SONORA. 15
 

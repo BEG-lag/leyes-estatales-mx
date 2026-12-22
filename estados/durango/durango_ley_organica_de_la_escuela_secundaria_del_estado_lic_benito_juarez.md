@@ -381,8 +381,6 @@ El Gobernador Constitucional del Estado.- ING. ENRIQUE DUPRÉ CENICEROS. El Secr
 
 DECRETO 310. 49 LEGISLATURA. PERIÓDICO OFICIAL 3. FECHA 1965/07/08.
 
-\------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 225. 50 LEGISLATURA. PERIÓDICO OFICIAL 9. FECHA 1968/08/01.
 
 REFORMA LOS ARTÍCULOS 39 Y 40; DEROGA LOS ARTÍCULOS 41, 42, 43, 44, 45 Y 46.

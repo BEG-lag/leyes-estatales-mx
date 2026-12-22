@@ -128,7 +128,9 @@ II. Agenda Regulatoria: La propuesta de las Regulaciones que los Sujetos Obligad
 
 III. Autoridad de Mejora Regulatoria Municipal: Las Unidades de Mejora Regulatoria Municipales;
 
-IV. Catálogo: El Catálogo Estatal de Regulaciones, Trámites y Servicios;11
+IV. Catálogo: El Catálogo Estatal de Regulaciones, Trámites y Servicios;
+
+1
 
 V. Comisión: La Comisión Estatal de Mejora Regulatoria y Gestión Empresarial de Sinaloa;
 
@@ -1703,5 +1705,3 @@ SECRETARIO DE ECONOMÍA
 MARIA GUADALUPE YAN RUBIO
 
 SECRETARIA DE TRANSPARENCIA Y RENDICIÓN DE CUENTAS
-
-\-------------------

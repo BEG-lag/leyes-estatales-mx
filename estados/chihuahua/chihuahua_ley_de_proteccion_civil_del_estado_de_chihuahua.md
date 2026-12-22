@@ -1318,7 +1318,7 @@ Publicado en el Periódico Oficial del Estado No. 15 del 22 de febrero de 2017
 
 ARTÍCULO QUINCUAGÉSIMO CUARTO.- Se reforma el artículo 120 de la Ley de Protección Civil del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de conformidad a lo dispuesto por el último párrafo del artículo 202 de la Constitución Política del Estado de Chihuahua.
 
@@ -1342,7 +1342,7 @@ Publicado en el Periódico Oficial del Estado No. 104 del 30 de diciembre de 201
 
 ARTÍCULO SEGUNDO.- Se reforman los artículos 3, fracción II; 8; 11, párrafo primero; 18, fracción II; 26; 28, fracción V; 29 y 30, fracciones III, VIII y XI, todos de la Ley de Protección Civil del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- Este Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1378,7 +1378,7 @@ ARTÍCULO SEGUNDO.- Se adicionan a los artículos 9, la fracción VII; 18, la fr
 
 ARTÍCULO TERCERO.- Se expide la Ley de los Cuerpos de Bomberos para el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor en un año, contado a partir de su publicación en el Periódico Oficial del Estado.
 
@@ -1406,7 +1406,7 @@ ARTÍCULO PRIMERO.- Se reforman los artículos 51 y 60; se adicionan a los artí
 
 ARTÍCULO SEGUNDO.- Se reforman los artículos 138, fracción V; y 291, segundo párrafo; se adiciona al artículo 138, la fracción VI; todos de la Ley del Sistema Estatal de Seguridad Pública.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor a los 180 días naturales posteriores a su publicación en el Periódico Oficial del Estado.
 
@@ -1446,7 +1446,7 @@ Publicado en el Periódico Oficial del Estado No. 55 del 09 de julio de 2025
 
 ARTÍCULO ÚNICO.- Se REFORMAN los artículos 19, fracción II; y 110, párrafo tercero; y se ADICIONAN a los artículos 6, las fracciones VIII y IX; 50 BIS; y 51, un segundo párrafo; todos de la Ley de Protección Civil del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -1468,7 +1468,7 @@ Publicado en el Periódico Oficial del Estado No. 87 del 29 de octubre de 2025
 
 ARTÍCULO ÚNICO.- Se reforma el artículo 28, fracción XIX; y se adiciona a los artículos 5, la fracción I Bis, y 28, la fracción XX; de la Ley de Protección Civil del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -1558,14 +1558,14 @@ CAPÍTULO XXVI DE LOS RECURSOS | 128
 
 TRANSITORIOS | DEL PRIMERO AL TERCERO
 
-TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.E | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.E | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0646/2017 I P.O. | DEL PRIMERO AL SÉPTIMO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0646/2017 I P.O. | DEL PRIMERO AL SÉPTIMO**
 
-TRANSITORIOS DEL DECRETO No. LXVII/EXLEY/1018/2021 II P.O. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO No. LXVII/EXLEY/1018/2021 II P.O. | DEL PRIMERO AL CUARTO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/1037/2021 XII P.E. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/1037/2021 XII P.E. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO No. LXVIII/RFLEY/0207/2025 II P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. LXVIII/RFLEY/0207/2025 II P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. LXVIII/RFLEY/0270/2025 I P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. LXVIII/RFLEY/0270/2025 I P.O. | PRIMERO Y SEGUNDO**

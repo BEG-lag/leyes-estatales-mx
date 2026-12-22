@@ -391,7 +391,7 @@ El C. Secretario General de Gobierno
 
 Lic. Raúl Octavio Espinoza Martínez
 
-TRANSITORIOS AL ACU DIGELAG 071/2020
+**TRANSITORIOS AL ACU DIGELAG 071/2020**
 
 PRIMERO. El presente Acuerdo entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

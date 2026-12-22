@@ -1050,13 +1050,11 @@ DIP. JORGE HERRERA DELGADO, PRESIDENTE.- DIP. ADÁN SORIA RAMÍREZ, SECRETARIO.-
 
 DECRETO 260, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 17 BIS, DE FECHA 26 DE FEBRERO DE 2009.
 
-\--------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 149, LXVI LEGISLATURA, PERIODICO OFICIAL No. 7 EXTRAORDINARIO, DE FECHA 6 DE MAYO DE 2014.
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 10 tercer párrafo y 81; y se derogan los artículos 91, 92 y 93; así como el artículo segundo transitorio, todos de la Ley de Justicia Alternativa del Estado de Durango, para quedar como siguen:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor a las 00:01 (cero horas con un minuto) del día 07 de Mayo del año 2014.
 
@@ -1069,8 +1067,6 @@ El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará y di
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en la Ciudad de Victoria de Durango, Dgo., a los (06) seis días del mes de mayo de (2014) dos mil Catorce.
 
 DIP. FERNANDO BARRAGÁN GUTIÉRREZ, PRESIDENTE; DIP. ISRAEL SOTO PEÑA, SECRETARIO; DIP. ALICIA GARCÍA VALENZUELA, SECRETARIA. RÚBRICAS.
-
-\--------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 68, LXVII LEGISLATURA, PERIODICO OFICIAL 19 DE FECHA 5 DE MARZO DE 2017.
 
@@ -1092,13 +1088,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. JORGE ALEJANDRO SALUM DEL PALACIO, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. SILVIA PATRICIA JIMÉNEZ DELGADO, SECRETARIA. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 126, LXIX LEGISLATURA, PERIODICO OFICIAL 40, DE FECHA 19 DE MAYO DE 2022.
 
 ARTICULO ÚNICO: Se reforma el artículo 10 y 19 de la Ley de Justicia Alternativa del Estado de Durango.
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 ARTÍCULO PRIMERO. - El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 

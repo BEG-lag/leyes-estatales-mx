@@ -250,13 +250,13 @@ Cuando no se especifique el plazo, se entenderán cinco días hábiles para cual
 
 Innovación tecnológica
 
-La Administración Pública estatal y las administraciones públicas municipales impulsarán el uso y aprovechamiento de las tecnologías de la información y comunicaciones para facilitar la interacción con los ciudadanos, a efecto de que estos puedan dirigir sus solicitudes, opiniones o comentarios, a través de los sistemas electrónicos de comunicación, así́ como obtener la atención o resolución de aquellas por los mismos canales. Lo anterior en medida de los recursos con los que cuente cada uno de los sujetos obligados.
+La Administración Pública estatal y las administraciones públicas municipales impulsarán el uso y aprovechamiento de las tecnologías de la información y comunicaciones para facilitar la interacción con los ciudadanos, a efecto de que estos puedan dirigir sus solicitudes, opiniones o comentarios, a través de los sistemas electrónicos de comunicación, así como obtener la atención o resolución de aquellas por los mismos canales. Lo anterior en medida de los recursos con los que cuente cada uno de los sujetos obligados.
 
 ###### Artículo 10.
 
 Supletoriedad
 
-Para efectos de esta ley, se aplicará de manera supletoria la ley general.
+Para efectos de esta ley, se aplicará de manera supletoria la ley general.
 
 ###### Artículo 11.
 
@@ -456,7 +456,7 @@ XXIII. Las demás que establezca esta ley, la ley general y otras disposiciones 
 
 Integración
 
-El consejo estará́ integrado por:
+El consejo estará integrado por:
 
 I. El gobernador del estado, quien será el presidente.
 
@@ -602,7 +602,7 @@ XXVII. Elaborar y promover programas académicos directamente o en colaboración
 
 XXVIII. Promover la celebración de convenios de colaboración, concertación y coordinación que contribuyan al cumplimiento de sus objetivos con autoridades de los tres órdenes de gobierno, así como con particulares.
 
-XXIX. Participar en foros, conferencias, coloquios, diplomados, seminarios, talleres, reuniones, eventos, convenciones y congresos que se lleven a cabo con autoridades estatales, nacionales y extranjeras, así́ como con organismos y organizaciones municipales, estatales, nacionales e internacionales en el ámbito de su competencia de conformidad con lo establecido en esta ley.
+XXIX. Participar en foros, conferencias, coloquios, diplomados, seminarios, talleres, reuniones, eventos, convenciones y congresos que se lleven a cabo con autoridades estatales, nacionales y extranjeras, así como con organismos y organizaciones municipales, estatales, nacionales e internacionales en el ámbito de su competencia de conformidad con lo establecido en esta ley.
 
 XXX. Elaborar y presentar al Congreso un informe anual sobre los resultados, avances y retos de la política estatal de mejora regulatoria, así como del desempeño de sus funciones en materia de mejora regulatoria y los avances de los sujetos obligados del ámbito estatal.
 
@@ -702,7 +702,7 @@ El presidente municipal deberá nombrar un Comisionado Municipal de Mejora Regul
 
 Coordinación institucional
 
-La coordinación y comunicación entre el sujeto obligado municipal y la autoridad de mejora regulatoria estatal, se llevará a cabo a través del comisionado municipal de Mejora Regulatoria para el cumplimiento de las disposiciones jurídicas de la materia.
+La coordinación y comunicación entre el sujeto obligado municipal y la autoridad de mejora regulatoria estatal, se llevará a cabo a través del comisionado municipal de Mejora Regulatoria para el cumplimiento de las disposiciones jurídicas de la materia.
 
 #### Capítulo V · Política de mejora regulatoria para los poderes Legislativo, Judicial, organismos constitucionales autónomos y autoridades con jurisdicción contenciosa que no formen parte del Poder Judicial
 
@@ -714,7 +714,7 @@ Los poderes Legislativo y Judicial, así como los organismos con autonomía cons
 
 *Párrafo reformado D.O. 04-01-2021*
 
-Lo previsto en el párrafo anterior no será́ aplicable para procesos jurisdiccionales.
+Lo previsto en el párrafo anterior no será aplicable para procesos jurisdiccionales.
 
 Todas las iniciativas que se presenten al Congreso del estado y que impliquen la generación o modificación de costos o trámites para el ciudadano deberán contar con análisis de impacto regulatorio, de conformidad con el artículo 60 de esta ley.
 
@@ -1204,7 +1204,7 @@ Se podrá autorizar la exención de elaborar el análisis de impacto regulatorio
 
 Substanciación por omisiones o deficiencias
 
-Cuando la autoridad de mejora regulatoria que corresponda reciba un análisis de impacto regulatorio que a su juicio no sea satisfactorio, podrá́ solicitar a los sujetos obligados, dentro de los diez días siguientes a que reciba dicho análisis de impacto regulatorio, que realice las ampliaciones o correcciones a que haya lugar. Cuando, a criterio de la autoridad de mejora regulatoria que corresponda, el análisis de impacto regulatorio siga sin ser satisfactorio y la propuesta regulatoria de que se trate pudiera tener un amplio impacto en la economía o un efecto sustancial sobre un sector específico, podrá solicitar al sujeto obligado, que con cargo a su presupuesto, efectúe la designación de un experto, quien deberá́ ser aprobado por la misma autoridad. El experto deberá́ revisar el análisis de impacto regulatorio y entregar comentarios a la autoridad de mejora regulatoria que corresponda y al propio sujeto obligado dentro de los cuarenta días siguientes a su contratación.
+Cuando la autoridad de mejora regulatoria que corresponda reciba un análisis de impacto regulatorio que a su juicio no sea satisfactorio, podrá solicitar a los sujetos obligados, dentro de los diez días siguientes a que reciba dicho análisis de impacto regulatorio, que realice las ampliaciones o correcciones a que haya lugar. Cuando, a criterio de la autoridad de mejora regulatoria que corresponda, el análisis de impacto regulatorio siga sin ser satisfactorio y la propuesta regulatoria de que se trate pudiera tener un amplio impacto en la economía o un efecto sustancial sobre un sector específico, podrá solicitar al sujeto obligado, que con cargo a su presupuesto, efectúe la designación de un experto, quien deberá ser aprobado por la misma autoridad. El experto deberá revisar el análisis de impacto regulatorio y entregar comentarios a la autoridad de mejora regulatoria que corresponda y al propio sujeto obligado dentro de los cuarenta días siguientes a su contratación.
 
 ###### Artículo 66.
 
@@ -1220,7 +1220,7 @@ Los sujetos obligados podrán solicitar a la autoridad de mejora regulatoria cor
 
 Reserva de la propuesta de regulación
 
-Cuando a solicitud de un sujeto obligado, la autoridad de mejora regulatoria que corresponda determine que la publicidad a que se refiere el artículo anterior pueda comprometer los efectos que se pretenden lograr con la regulación, podrá reservar la información respectiva mediante acuerdo y no consultará a otras autoridades, ni hará pública la información respectiva, hasta el momento en que se publique la regulación en el medio de difusión correspondiente. También se aplicará esta regla cuando lo determine la Consejería Jurídica o autoridad equivalente en el orden de gobierno correspondiente, previa opinión de aquellas, respecto de las propuestas regulatorias que se pretendan someter a la consideración del gobernador del estado o de los presidentes municipales u órgano de gobierno, según corresponda sin perjuicio de los tratados internacionales de los que los Estados Unidos Mexicanos sea parte.
+Cuando a solicitud de un sujeto obligado, la autoridad de mejora regulatoria que corresponda determine que la publicidad a que se refiere el artículo anterior pueda comprometer los efectos que se pretenden lograr con la regulación, podrá reservar la información respectiva mediante acuerdo y no consultará a otras autoridades, ni hará pública la información respectiva, hasta el momento en que se publique la regulación en el medio de difusión correspondiente. También se aplicará esta regla cuando lo determine la Consejería Jurídica o autoridad equivalente en el orden de gobierno correspondiente, previa opinión de aquellas, respecto de las propuestas regulatorias que se pretendan someter a la consideración del gobernador del estado o de los presidentes municipales u órgano de gobierno, según corresponda sin perjuicio de los tratados internacionales de los que los Estados Unidos Mexicanos sea parte.
 
 Cuando la autoridad de mejora regulatoria determine que la publicidad de la propuesta regulatoria no se ubica en alguno de los supuestos de excepción del párrafo anterior, se remitirá a lo dispuesto en el manual que a su efecto emita la autoridad estatal de mejora regulatoria.
 
@@ -1296,7 +1296,7 @@ Los trámites y servicios de los programas de mejora regulatoria inscritos será
 
 Para el caso de regulaciones, los sujetos obligados únicamente podrán solicitar ajustes a los programas de mejora regulatoria, siempre y cuando justifiquen dicha solicitud.
 
-Lo dispuesto en este artículo deberá́ sujetarse a la autorización previa de la autoridad de mejora regulatoria que corresponda, de conformidad con el objeto de esta ley.
+Lo dispuesto en este artículo deberá sujetarse a la autorización previa de la autoridad de mejora regulatoria que corresponda, de conformidad con el objeto de esta ley.
 
 Los órganos de control interno o equivalentes de cada sujeto obligado deberán, de conformidad con sus atribuciones, dar seguimiento al cumplimiento de los programas de mejora regulatoria.
 
@@ -1502,7 +1502,7 @@ Publicado en el Diario Oficial del Gobierno del Estado
 
 el 04 de enero de 2021.
 
-D E C R E T O
+DECRETO
 
 Por el que se modifica la Ley de Mejora Regulatoria para el Estado de Yucatán, la Ley de Salud del Estado de Yucatán, la Ley de Vías Terrestres del Estado de Yucatán, la Ley de Actos y Procedimientos Administrativos del Estado de Yucatán, la Ley de Protección al Medio Ambiente del Estado de Yucatán, la Ley de Gestión Integral de los Residuos en el Estado de Yucatán y la Ley que crea el Instituto de Seguridad Jurídica Patrimonial del Estado de Yucatán, en materia de mejora regulatoria y simplificación administrativa.
 

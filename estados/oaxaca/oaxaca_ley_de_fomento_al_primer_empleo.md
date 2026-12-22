@@ -14,6 +14,8 @@ audit_date: '2026-12-19'
 
 # Ley de Fomento al Primer Empleo
 
+#### CAPÍTULO I · DISPOSICIONES GENERALES
+
 ###### Artículo 1.
 
 La presente Ley es de orden e interés público y observancia general en el Estado de Oaxaca y sus municipios.
@@ -26,9 +28,9 @@ El Estado promoverá acciones, programas y mecanismos de vinculación laboral qu
 
 *Artículo reformado mediante decreto número 1576, aprobado por la LXIV Legislatura del Estado el 15 de julio del 2020 y publicado en el Periódico Oficial número 44 Novena sección de fecha 31 de octubre del 2020*
 
-*Artículo reformado mediante decreto número 1561, aprobado por la LXV Legislatura del Estado el 27 de septiembre del 2023 y publicado en el Periódico Oficial número 41 Octava sección, de fecha 14 de octubre del*
+*Artículo reformado mediante decreto número 1561, aprobado por la LXV Legislatura del Estado el 27 de septiembre del 2023 y publicado en el Periódico Oficial número 41 Octava sección, de fecha 14 de octubre del 2023*
 
-*Artículo reformado mediante decreto número 1669, aprobado por la LXVI Legislatura del Estado el 25 de agosto del 2026 y publicado en el Periódico Oficial número 36 Décima sección, de fecha 5 de septiembre del*
+*Artículo reformado mediante decreto número 1669, aprobado por la LXVI Legislatura del Estado el 25 de agosto del 2026 y publicado en el Periódico Oficial número 36 Décima sección, de fecha 5 de septiembre del 2026*
 
 ###### Artículo 3.
 
@@ -46,7 +48,7 @@ III. Puesto de nueva creación: Todo aquel de nueva creación y que incremente e
 
 IV. Trabajador de primer empleo: es aquel trabajador que no tenga registro previo de aseguramiento en el régimen obligatorio ante el Instituto Mexicano del Seguro Social, por no haber prestado en forma permanente o eventual un servicio remunerado, personal y subordinado a un patrón.
 
-V. Capacitación: Servicio que consiste en cursos, talleres y metodologías, con el objetivo de mejorar las capacidades y habilidades de los recursos humanos de las empresas, así́ como para la conformación de las mismas por jóvenes emprendedores.
+V. Capacitación: Servicio que consiste en cursos, talleres y metodologías, con el objetivo de mejorar las capacidades y habilidades de los recursos humanos de las empresas, así como para la conformación de las mismas por jóvenes emprendedores.
 
 VI. Grupos en situación de vulnerabilidad: Aquellas personas jóvenes que, por diferentes factores o la combinación de ellos, enfrentan situaciones de riesgo o discriminación que les impiden alcanzar mejores niveles de vida y, por lo tanto, requieren de la atención e inversión del Gobierno para lograr su bienestar.
 
@@ -58,7 +60,7 @@ Para los patrones que incorporen jóvenes trabajadores de primer empleo en cualq
 
 I. Inscribir al trabajador de primer empleo ante el Instituto Mexicano del Seguro Social, en los términos que establece la Ley del Seguro Social;
 
-II. Señalar claramente en el contrato la modalidad y el tiempo mediante la cual prestará sus servicios el trabajador, así́ como la remuneración que percibirá́, misma que no podrá́ ser inferior al de la categoría mínima salarial;
+II. Señalar claramente en el contrato la modalidad y el tiempo mediante la cual prestará sus servicios el trabajador, así como la remuneración que percibirá, misma que no podrá ser inferior al de la categoría mínima salarial;
 
 III. Acreditar que están en situación regular de pagos de todos sus trabajadores con las contribuciones señaladas en la Ley del Seguro Social;
 
@@ -80,9 +82,9 @@ VII. Que tengan por lo menos seis meses de actividad en el estado.
 
 El patrón que desee acceder al estímulo otorgado por la creación de nuevos empleos presentará ante la Secretaría de Finanzas su solicitud, la cual deberá contener los requisitos señalados en el artículo que antecede.
 
-La Secretaría de Finanzas, verificará que se cumplan con los requisitos e informará al patrón, sobre la procedencia de su solicitud, proporcionándole, en su caso, el folio único de identificación que lo acredita como beneficiario del estímulo para los efectos correspondientes.
+La Secretaría de Finanzas, verificará que se cumplan con los requisitos e informará al patrón, sobre la procedencia de su solicitud, proporcionándole, en su caso, el folio único de identificación que lo acredita como beneficiario del estímulo para los efectos correspondientes.
 
-El Instituto de la Juventud en coordinación con la Secretaría de Finanzas, inscribirá, mantendrá y actualizará el padrón de beneficiarios.
+El Instituto de la Juventud en coordinación con la Secretaría de Finanzas, inscribirá, mantendrá y actualizará el padrón de beneficiarios.
 
 ###### Artículo 7.
 
@@ -106,11 +108,11 @@ III. Contratos de Práctica Laboral para egresados.
 
 Ningún trabajador podrá ser contratado bajo igual u otra de las modalidades establecidas en el presente artículo por la misma o distinta empresa, independientemente de su inclusión bajo nuevo contrato de actividades iguales o similares a las que desempeño con anterioridad.
 
-CAPÍTULO II DE LOS CONTRATOS DE APRENDIZAJE PARA ESTUDIANTES
+#### CAPÍTULO II · DE LOS CONTRATOS DE APRENDIZAJE PARA ESTUDIANTES
 
 ###### Artículo 10.
 
-Los contratos de aprendizaje podrán ser convenidos entre patrones y jóvenes de hasta veintinueve años de edad o con las universidades, con el objeto de que los jóvenes en el último año de la carrera obtengan los conocimientos necesarios para desempeñar un oficio o puesto de trabajo calificados, durante un período previamente fijado y en el curso del cual el aprendiz está obligado a trabajar al servicio de dicho patrón, quién le proporcionara capacitación, asistencia profesional y salario digno.
+Los contratos de aprendizaje podrán ser convenidos entre patrones y jóvenes de hasta veintinueve años de edad o con las universidades, con el objeto de que los jóvenes en el último año de la carrera obtengan los conocimientos necesarios para desempeñar un oficio o puesto de trabajo calificados, durante un período previamente fijado y en el curso del cual el aprendiz está obligado a trabajar al servicio de dicho patrón, quién le proporcionara capacitación, asistencia profesional y salario digno.
 
 ###### Artículo 11.
 
@@ -126,15 +128,15 @@ d) Forma y monto de remuneración, mismo que en ningún caso podrá ser inferior
 
 e) Días y horarios de trabajo y tareas a desarrollar por el aprendiz, sin que esto afecte su desempeño académico; y,
 
-f) Formas de evaluación teórico-prácticas del aprendizaje.
+f) Formas de evaluación teórico-prácticas del aprendizaje.
 
 ###### Artículo 12.
 
-El patrón deberá́ proporcionar al aprendiz los conocimientos prácticos para el desempeño adecuado al oficio o trabajo objeto del contrato, no pudiendo emplearse el aprendiz en tareas ajenas al objeto del mismo, o que de cualquier manera difieran de su categoría laboral y perfil académico.
+El patrón deberá proporcionar al aprendiz los conocimientos prácticos para el desempeño adecuado al oficio o trabajo objeto del contrato, no pudiendo emplearse el aprendiz en tareas ajenas al objeto del mismo, o que de cualquier manera difieran de su categoría laboral y perfil académico.
 
 ###### Artículo 13.
 
-El plazo de duración de los contratos de aprendizaje no podrá́ exceder de doce meses. Los jóvenes se beneficiarán de este tipo de contratos por única vez.
+El plazo de duración de los contratos de aprendizaje no podrá exceder de doce meses. Los jóvenes se beneficiarán de este tipo de contratos por única vez.
 
 ###### Artículo 14.
 
@@ -146,9 +148,9 @@ En los contratos de aprendizaje en los que se prevean horas o jornadas de formac
 
 ###### Artículo 16.
 
-Una vez concluido el contrato de aprendizaje, el patrón deberá́ otorgar al aprendiz una constancia y recomendación que acredite la formación, capacidad, aptitudes desarrolladas y experiencia adquirida por el joven contratado en el puesto de trabajo.
+Una vez concluido el contrato de aprendizaje, el patrón deberá otorgar al aprendiz una constancia y recomendación que acredite la formación, capacidad, aptitudes desarrolladas y experiencia adquirida por el joven contratado en el puesto de trabajo.
 
-CAPÍTULO III DE LOS CONTRATOS PARA BECAS DE TRABAJO.
+#### CAPÍTULO III · DE LOS CONTRATOS PARA BECAS DE TRABAJO.
 
 ###### Artículo 17.
 
@@ -168,7 +170,7 @@ Las Empresas otorgantes de contratos para becas de trabajo, gozarán de los bene
 
 ###### Artículo 20.
 
-Los contratos objeto del presente capítulo deberán pactarse por escrito y la duración de los mismos no podrá́ en ningún caso exceder de doce meses, salvo lo previsto en los artículos 28 y 29 de este ordenamiento.
+Los contratos objeto del presente capítulo deberán pactarse por escrito y la duración de los mismos no podrá en ningún caso exceder de doce meses, salvo lo previsto en los artículos 28 y 29 de este ordenamiento.
 
 Los jóvenes se beneficiarán de ellos por única vez y gozarán del salario y remuneraciones dignas, establecidas en la Ley Federal del Trabajo.
 
@@ -176,7 +178,7 @@ Los días y horarios de trabajo y tareas a desarrollar por el aprendiz, no deber
 
 ###### Artículo 21.
 
-Una vez concluido el contrato de dicha modalidad, el patrón deberá́ extender una constancia y recomendación que acredite la experiencia adquirida por el joven contratado en el puesto de trabajo, así́ como la asistencia, el comportamiento y la adaptación al trabajo, independientemente de lo establecido en la presente Ley.
+Una vez concluido el contrato de dicha modalidad, el patrón deberá extender una constancia y recomendación que acredite la experiencia adquirida por el joven contratado en el puesto de trabajo, así como la asistencia, el comportamiento y la adaptación al trabajo, independientemente de lo establecido en la presente Ley.
 
 ###### Artículo 21 Bis.
 
@@ -184,7 +186,7 @@ Las y los jóvenes que acrediten haber realizado su servicio social o sus práct
 
 *Artículo adicionado mediante decreto número 1669, aprobado por la LXVI Legislatura del Estado el 25 de agosto del 2026 y publicado en el Periódico Oficial número 36 Quinta sección, de fecha 5 de septiembre del 2026*
 
-CAPÍTULO IV DE LOS CONTRATOS DE PRÁCTICA LABORAL PARA EGRESADOS
+#### CAPÍTULO IV · DE LOS CONTRATOS DE PRÁCTICA LABORAL PARA EGRESADOS
 
 ###### Artículo 22.
 
@@ -194,7 +196,7 @@ Los contratos de práctica laboral para personas egresadas podrán ser convenido
 
 ###### Artículo 23.
 
-Los contratos referentes al presente capítulo deberán pactarse por escrito, debiendo señalar de manera clara la práctica a realizar y su duración, la que en ningún caso, podrá́ ser inferior a cuatro meses ni exceder de los doce meses.
+Los contratos referentes al presente capítulo deberán pactarse por escrito, debiendo señalar de manera clara la práctica a realizar y su duración, la que en ningún caso, podrá ser inferior a cuatro meses ni exceder de los doce meses.
 
 Los jóvenes se beneficiaran de ellos por única vez y gozarán del salario y remuneraciones dignas, establecidas en la Ley Federal del Trabajo.
 
@@ -210,7 +212,7 @@ El puesto de trabajo y la práctica laboral deberán ser, en todos los casos, ad
 
 ###### Artículo 26.
 
-Una vez concluido el contrato de dicha modalidad, el patrón deberá́ extender una constancia que acredite la experiencia adquirida por el joven contratado en el puesto de trabajo, así́ como la asistencia, el comportamiento, adaptación al trabajo, y aptitudes desarrolladas.
+Una vez concluido el contrato de dicha modalidad, el patrón deberá extender una constancia que acredite la experiencia adquirida por el joven contratado en el puesto de trabajo, así como la asistencia, el comportamiento, adaptación al trabajo, y aptitudes desarrolladas.
 
 #### CAPITULO VI · DE LA CONCLUSION DE LOS CONTRATOS.
 
@@ -220,19 +222,19 @@ Cuando la extinción de la relación laboral se deba a la expiración normal del
 
 ###### Artículo 28.
 
-Concluida la duración máxima de los contratos establecidos en la presente Ley, ningún joven trabajador podrá́ ser contratado bajo la misma modalidad contractual, por el mismo o distinto patrón.
+Concluida la duración máxima de los contratos establecidos en la presente Ley, ningún joven trabajador podrá ser contratado bajo la misma modalidad contractual, por el mismo o distinto patrón.
 
-Sin perjuicio de lo dispuesto en el artículo anterior, si el patrón rescindiere unilateralmente la relación laboral y no mediare notoria mala conducta por parte del trabajador, este último tendrá́ derecho a ser contratado bajo la misma modalidad por otro patrón y al pago de indemnización por despido establecida en la Ley Federal del Trabajo.
+Sin perjuicio de lo dispuesto en el artículo anterior, si el patrón rescindiere unilateralmente la relación laboral y no mediare notoria mala conducta por parte del trabajador, este último tendrá derecho a ser contratado bajo la misma modalidad por otro patrón y al pago de indemnización por despido establecida en la Ley Federal del Trabajo.
 
 ###### Artículo 29.
 
-En los casos de enfermedad, accidente de trabajo o maternidad, se prorrogará el contrato por un tiempo igual al que haya durado la licencia por enfermedad, accidente de trabajo o maternidad, debiéndose justificar ante el Instituto Mexicano del Seguro Social, conforme lo establece la Ley del Seguro Social.
+En los casos de enfermedad, accidente de trabajo o maternidad, se prorrogará el contrato por un tiempo igual al que haya durado la licencia por enfermedad, accidente de trabajo o maternidad, debiéndose justificar ante el Instituto Mexicano del Seguro Social, conforme lo establece la Ley del Seguro Social.
 
-CAPÍTULO VII DE LOS ESTIMULOS FISCALES A LOS PATRONES
+#### CAPÍTULO VII · DE LOS ESTIMULOS FISCALES A LOS PATRONES
 
 ###### Artículo 30.
 
-Los patrones que contraten a cualquier trabajador bajo las formas y condiciones previstas en la presente Ley y lo inscriban ante el Instituto Mexicano del Seguro Social, así como en el padrón del Instituto de la Juventud, recibirán los estímulos, incentivos y beneficios fiscales, así́ como acceso preferente a los programas y apoyos previstos en las leyes de la materia.
+Los patrones que contraten a cualquier trabajador bajo las formas y condiciones previstas en la presente Ley y lo inscriban ante el Instituto Mexicano del Seguro Social, así como en el padrón del Instituto de la Juventud, recibirán los estímulos, incentivos y beneficios fiscales, así como acceso preferente a los programas y apoyos previstos en las leyes de la materia.
 
 Para acceder al estímulo, los patrones deberán acreditar un mínimo de dos jóvenes contratados en cualquiera de las modalidades previstas en la presente Ley.
 
@@ -242,13 +244,13 @@ Las leyes fiscales establecerán los montos y subsidios que se otorgarán a los 
 
 ###### Artículo 32.
 
-La Secretaría de Finanzas, al elaborar su anteproyecto de presupuesto, podrá establecer el monto total estimado para los beneficios y apoyos a aplicar en el siguiente ejercicio fiscal con motivo de la presente Ley, así́ como la partida presupuestaria suficiente para los esquemas de financiamiento a las personas físicas y morales que contraten jóvenes en esta modalidad.
+La Secretaría de Finanzas, al elaborar su anteproyecto de presupuesto, podrá establecer el monto total estimado para los beneficios y apoyos a aplicar en el siguiente ejercicio fiscal con motivo de la presente Ley, así como la partida presupuestaria suficiente para los esquemas de financiamiento a las personas físicas y morales que contraten jóvenes en esta modalidad.
 
 ###### Artículo 33.
 
 La Secretaría de Desarrollo Económico promoverá la creación de un fondo de reserva dedicado exclusivamente a garantizar los esquemas de beneficios y apoyos derivados de la presente Ley.
 
-*Artículo reformado mediante decreto número 1669, aprobado por la LXVI Legislatura del Estado el 25 de agosto del 2026 y publicado en el Periódico Oficial número 36 Quinta sección, de fecha 5 de septiembre del*
+*Artículo reformado mediante decreto número 1669, aprobado por la LXVI Legislatura del Estado el 25 de agosto del 2026 y publicado en el Periódico Oficial número 36 Quinta sección, de fecha 5 de septiembre del 2026*
 
 ###### Artículo 34.
 
@@ -280,7 +282,7 @@ CUARTO. La Secretaría de Desarrollo Económico creará el Padrón Único de Reg
 
 N . d e l E .
 
-A c o n t i n u a c i ó n s e t r a n s c r i b e n l o s d e c r e t o s d e r e f o r m a d e l a L e y d e F o m e n t o a l P r i m e r E m p l e o p a r a e l E s t a d o d e O a x a c a .
+A continuación se transcriben los decretos de reforma de la Ley de Fomento al Primer Empleo para el Estado de Oaxaca.
 
 DECRETO NÚMERO 707 APROBADO POR LA LXIV LEGISLATURA EL 10 DE JULIO DEL 2019 PUBLICADO EN EL PERIÓDICO OFICIAL NÚMERO 31 CUARTA SECCIÓN DEL 3 DE AGOSTO DEL 2019
 

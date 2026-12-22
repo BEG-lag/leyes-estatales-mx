@@ -4,7 +4,7 @@ slug: nayarit_ley_de_los_derechos_de_ninas_ninos_y_adolescentes_para_el_estado_d
 kind: ley
 jurisdiction: Nayarit
 last_reform: '2026-03-19'
-articles: 163
+articles: 166
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/derechos_de_las_ninias_ninios_y_los_adolescentes_del_estado_de_nayarit_ley_de_los.docx
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
@@ -696,7 +696,9 @@ Si la Procuraduría de Protección Estatal no consiente la adopción, deberá ex
 
 *ADICIONADO, P.O. 17 DE MAYO DE 2023*
 
-Artículo 31 Doudecies.- La Procuraduría de Protección Estatal y el Sistema Estatal DIF, en el ámbito de sus respectivas competencias, crearán los mecanismos necesarios para que los adoptantes cuenten con un procedimiento único, que permita que el trámite de adopción sea rápido, eficaz y transparente.
+###### Artículo 31 Doudecies.
+
+La Procuraduría de Protección Estatal y el Sistema Estatal DIF, en el ámbito de sus respectivas competencias, crearán los mecanismos necesarios para que los adoptantes cuenten con un procedimiento único, que permita que el trámite de adopción sea rápido, eficaz y transparente.
 
 *ADICIONADO, P.O. 17 DE MAYO DE 2023*
 
@@ -720,11 +722,15 @@ En caso de que el adoptante sea extranjero con residencia permanente en el terri
 
 *ADICIONADO, P.O. 17 DE MAYO DE 2023*
 
-Artículo 31 Sexdecies.- La adopción en todo caso será plena e irrevocable
+###### Artículo 31 Sexdecies.
+
+La adopción en todo caso será plena e irrevocable
 
 *ADICIONADO, P.O. 17 DE MAYO DE 2023*
 
-Artículo 31 Septendecies.- El Sistema Estatal DIF y la Procuraduría de Protección Estatal celebrarán los convenios de colaboración que se consideren necesarios para garantizar el derecho a vivir en familia con el Sistema Nacional DIF, la Procuraduría de Protección Federal, con sus pares en las demás entidades federativas o con las autoridades que se requiera.
+###### Artículo 31 Septendecies.
+
+El Sistema Estatal DIF y la Procuraduría de Protección Estatal celebrarán los convenios de colaboración que se consideren necesarios para garantizar el derecho a vivir en familia con el Sistema Nacional DIF, la Procuraduría de Protección Federal, con sus pares en las demás entidades federativas o con las autoridades que se requiera.
 
 *REFORMADO, P.O. 17 DE MAYO DE 2022*
 

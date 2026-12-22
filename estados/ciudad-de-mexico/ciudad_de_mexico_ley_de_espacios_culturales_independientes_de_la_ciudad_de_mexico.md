@@ -14,6 +14,12 @@ audit_date: '2026-12-19'
 
 # Ley de Espacios Culturales Independientes de la Ciudad de México
 
+### TITULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO ÚNICO · OBJETO Y PRINCIPIOS
+
+*Denominación modificada y publicada en la GOCDMX el 15 de junio de 2023*
+
 ###### Artículo 1.
 
 La presente Ley es de orden público e interés social y tiene por objeto regular el funcionamiento de los espacios culturales independientes, autogestivos y comunitarios en la Ciudad de México y establecer los principios de política pública para su atención y desarrollo.
@@ -198,9 +204,9 @@ XII. Universalidad.
 
 *Artículo modificado y publicado en la GOCDMX el 15 de junio de 2023*
 
-T Í T U L O S E G U N D O D E L O S E S P A C I O S C U L T U R A L E S I N D E P E N D I E N T E S
+### TÍTULO SEGUNDO · DE LOS ESPACIOS CULTURALES INDEPENDIENTES
 
-C A P Í T U L O I D E S U S D E R E C H O S Y O B L I G A C I O N E S
+#### CAPÍTULO I · DE SUS DERECHOS Y OBLIGACIONES
 
 *Denominación modificada y publicada en la GOCDMX el 15 de junio de 2023*
 
@@ -324,7 +330,7 @@ XIV. Dar aviso a la Secretaría sobre el cambio de representante o responsable d
 
 XV. Emitir su Reglamento Interno, el cual deberán remitir a la Secretaría para su conocimiento.
 
-C A P Í T U L O I I D E L S I S T E M A I N T E G R A L D E I N F O R M A C I Ó N
+#### CAPÍTULO II · DEL SISTEMA INTEGRAL DE INFORMACIÓN
 
 *Denominación modificada y publicada en la GOCDMX el 15 de junio de 2023*
 
@@ -396,7 +402,7 @@ Los ECI deberán actualizar su Registro cada dos años, cuyo procedimiento se es
 
 *Artículo modificado y publicado en la GOCDMX el 15 de junio de 2023*
 
-C A P Í T U L O I I I D E L A R E V O C A C I Ó N D E L R E G I S T R O
+#### CAPÍTULO III · DE LA REVOCACIÓN DEL REGISTRO
 
 ###### Artículo 12.
 
@@ -410,9 +416,9 @@ Se Deroga.
 
 *Artículo derogado y publicado en la GOCDMX el 15 de junio de 2023*
 
-T Í T U L O T E R C E R O D E L A S A U T O R I D A D E S
+### TÍTULO TERCERO · DE LAS AUTORIDADES
 
-C A P Í T U L O I D E L A S A U T O R I D A D E S Y S U S A T R I B U C I O N E S
+#### CAPÍTULO I · DE LAS AUTORIDADES Y SUS ATRIBUCIONES
 
 ###### Artículo 14.
 
@@ -620,11 +626,11 @@ XI. Se Deroga.
 
 *Fracción derogada y publicada en la GOCDMX el 15 de junio de 2023*
 
-C A P Í T U L O I I D E L C O N S E J O C O N S U L T I V O
+#### CAPÍTULO II · DEL CONSEJO CONSULTIVO
 
 ###### Artículo 23.
 
-El Consejo Consultivo es un órgano colegiado auxiliar de consulta de la Secretaría, en torno a las políticas y acciones de fomento de los ECI de la Ciudad, y estará́ integrado por:
+El Consejo Consultivo es un órgano colegiado auxiliar de consulta de la Secretaría, en torno a las políticas y acciones de fomento de los ECI de la Ciudad, y estará integrado por:
 
 I. La persona titular de la Secretaría de Cultura;
 
@@ -726,9 +732,9 @@ XII. Aprobar su reglamento interno; y
 
 XIII. Las demás que establezcan las disposiciones aplicables.
 
-T Í T U L O C U A R T O D E L A D E F E N S A D E L O S D E R E C H O S D E L O S E C I
+### TÍTULO CUARTO · DE LA DEFENSA DE LOS DERECHOS DE LOS ECI
 
-C A P Í T U L O Ú N I C O D E L A C O M P A Ñ A M I E N T O D E L I N S T I T U T O
+#### CAPÍTULO ÚNICO · DEL ACOMPAÑAMIENTO DEL INSTITUTO
 
 ###### Artículo 26.
 
@@ -754,7 +760,9 @@ Se Deroga.
 
 *Artículo derogado y publicado en la GOCDMX el 15 de junio de 2023*
 
-A R T Í C U L O S T R A N S I T O R I O S PRIMERO. Publíquese el presente decreto en la Gaceta Oficial de la Ciudad de México y para su mayor difusión en el Diario Oficial de la Federación.
+## TRANSITORIOS
+
+PRIMERO. Publíquese el presente decreto en la Gaceta Oficial de la Ciudad de México y para su mayor difusión en el Diario Oficial de la Federación.
 
 SEGUNDO. La presente Ley, entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad México.
 
@@ -770,7 +778,7 @@ POR LA MESA DIRECTIVA.- DIPUTADA MARGARITA SALDAÑA HERNÁNDEZ, PRESIDENTA.- DIP
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los diecinueve días del mes de noviembre del año dos mil veinte- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- LA ENCARGADA DEL DESPACHO DE LA SECRETARÍA DE CULTURA, MARÍA GUADALUPE LOZADA LEÓN.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- EL SECRETARIO DE TURISMO, CARLOS MACKINLAY GROHMANN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE ESPACIOS CULTURALES INDEPENDIENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÈXICO, EL 15 DE JUNIO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE ESPACIOS CULTURALES INDEPENDIENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÈXICO, EL 15 DE JUNIO DE 2023.**
 
 PRIMERO. Remítase a la Jefatura de Gobierno para su promulgación y publicación el presente Decreto en la Gaceta Oficial de la Ciudad de México.
 

@@ -26,6 +26,8 @@ Se considerará vivienda adecuada, digna y decorosa la que cumpla con las dispos
 
 La vivienda no podrá establecerse en zonas de alto riesgo.
 
+*Artículo reformado el 01/jun/2012.*
+
 *Párrafo reformado el 25/ene/2024.*
 
 *Artículo reformado el 04/ago/2016.*

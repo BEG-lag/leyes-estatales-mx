@@ -204,6 +204,8 @@ Los Planes Municipales de Desarrollo, una vez aprobados por el Cabildo respectiv
 
 La persona titular del Poder Ejecutivo del Estado de Tabasco, al informar anualmente ante el Congreso sobre el estado general que guarda la Administración Pública del Estado, hará mención expresa de las decisiones adoptadas para la ejecución del PLED y de los demás programas que de él se deriven.
 
+*Reformada P.O. 8746 Spto. N 01-Julio-2026*
+
 El contenido de las cuentas anuales de la Hacienda Pública Estatal y de los municipios deberá relacionarse, en lo conducente, con la información a que alude el párrafo anterior. Esto con el objeto de permitir a la Cámara de Diputados el análisis de las cuentas, de acuerdo con los fines y prioridades de la planeación estatal.
 
 *Reformada P.O. 8746 Spto. N 01-Julio-2026*
@@ -239,6 +241,8 @@ Reformada P.O. 7998 01-Mayo-19 Las personas servidoras públicas titulares de la
 Los entes públicos de la Administración Pública Centralizada deberán planear y conducir sus actividades con perspectiva intercultural, de género y de respeto a los derechos humanos, con la finalidad de impulsar la igualdad sustantiva y la inclusión de grupos en situación de vulnerabilidad, atendiendo los objetivos y prioridades del PLED, así como de los programas sectoriales, especiales, regionales e institucionales, que de él se deriven.
 
 *Reformada P.O. 7998 01-Mayo-19 Lo dispuesto en el párrafo anterior será aplicable a las Entidades de la Administración Pública Paraestatal. A este efecto, las personas titulares de las dependencias proveerán lo conducente en el ejercicio de las atribuciones que, como coordinadores de sector, les confiera la Ley.*
+
+*Reformada P.O. 8746 Spto. N 01-Julio-2026*
 
 *Reformada P.O. 7998 01-Mayo-19*
 
@@ -494,6 +498,8 @@ VI. Establecer el calendario anual de evaluación de las políticas públicas, d
 
 VII. Conocer el Programa Anual de Evaluación del Desempeño y los resultados de las evaluaciones de los municipios;
 
+*Reformada P.O. 8746 Spto. N 01-Julio-2026*
+
 VIII. Capacitar a los entes públicos en materia del Sistema Estatal de Evaluación del Desempeño;
 
 IX. Establecer el padrón de evaluadores externos del desempeño;
@@ -545,6 +551,8 @@ IV. Asegurar la congruencia de los programas sectoriales con el PLED, con los Pl
 V. Elaborar los programas operativos anuales para la ejecución de los programas sectoriales correspondientes;
 
 VI. Considerar el ámbito territorial de las acciones previstas en su programa, procurando su congruencia con los objetivos y prioridades de los planes y programas de los Gobiernos de la Federación y de los Municipios,
+
+*Reformado P.O. 7998 01-Mayo-19*
 
 *Reformada P.O. 7942 Spto. B 17-Oct-18*
 
@@ -660,6 +668,8 @@ El PLED, sobre el diagnóstico que se elabore, precisará la misión, visión, o
 
 Los Planes Municipales de Desarrollo precisarán los objetivos generales, estrategias y prioridades del desarrollo integral del Municipio, contendrán previsiones sobre los recursos que serán asignados a tales fines; determinarán los instrumentos y responsables de su ejecución establecerán los lineamientos de política de carácter global, sectorial y de servicios municipales, sus previsiones se referirán al conjunto de los programas operativos anuales, siempre en concordancia con el PLED y con el Plan Nacional de Desarrollo.
 
+*Reformado P.O. 7998 01-Mayo-19*
+
 ###### Artículo 28.
 
 La denominación de PLED queda reservada, exclusivamente, para el Plan Estatal de Desarrollo; y la denominación de Plan para referirse a los Planes Municipales de Desarrollo, y en su caso, al PLED.
@@ -706,6 +716,10 @@ Los Entes Públicos encargados de la ejecución del PLED, y de los programas de 
 
 Los planes y programas a que se refieren los artículos anteriores, especificarán las acciones que serán objeto de coordinación entre los gobernantes de los municipios del Estado y de la Federación, así como de inducción o concertación con los grupos sociales interesados.
 
+*Reformada P.O. 8746 Spto. N 01-Julio-2026*
+
+*Reformado P.O. 7998 01-Mayo-19*
+
 *REFORMADO P.O. 7379 Spto. B 25-MAYO-2013*
 
 *Reformada P.O. 7216 Spto. J 02-Nov-11*
@@ -749,6 +763,8 @@ Los Programas Operativos Anuales del Poder Ejecutivo y demás Programas que de e
 ###### Artículo 38.
 
 Los Programas Operativos Anuales Municipales y demás programas que de ellos se deriven, una vez aprobados por los Ayuntamientos, serán publicados en el Periódico Oficial del Estado y difundidos en sus respectivas demarcaciones territoriales, por los medios de comunicación impresos que se consideren idóneos, dentro de los primeros noventa días de cada ejercicio fiscal anual, asimismo, se publicarán de manera trimestral las adecuaciones y ajustes de dichos programas, para hacerlos del conocimiento general de la población.
+
+*Reformada P.O. 8746 Spto. N 01-Julio-2026*
 
 *Reformada P.O. 7216 Spto. J 02-Nov-11*
 
@@ -885,6 +901,8 @@ Los contratos y convenios que se celebren conforme a este capítulo se considera
 ###### Artículo 55.
 
 Las controversias que se susciten con motivo de la interpretación y cumplimiento de estos contratos y convenios, serán resueltos por los tribunales estatales competentes.
+
+*Reformado P.O. 7998 01-Mayo-19*
 
 ###### Artículo 56.
 

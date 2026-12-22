@@ -854,7 +854,7 @@ Dado en la residencia del Poder Ejecutivo, en Ciudad Victoria, Capital del Estad
 
 ATENTAMENTE -SUFRAGIO EFECTIVO. NO REELECCIÓN.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- TOMÁS YARRINGTON RUVALCABA.- Rúbrica.-LA SECRETARIA GENERAL DE GOBIERNO.- MERCEDES DEL CARMEN GUILLÉN VICENTE.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. LXI-904, EXPEDIDO EL 11 DE SEPTIEMBRE DE 2013 Y PUBLICADO EN EL ANEXO AL PERIÓDICO OFICIAL No. 115, DEL 24 DE SEPTIEMBRE DE 2013.
 
@@ -884,11 +884,11 @@ ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día siguiente al de 
 
 7\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. 66-269, DEL 25 DE MARZO DEL 2025 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 42, DEL 8 DE ABRIL DE 2025.
 
-ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
 8\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. 66-361, DEL 24 DE JULIO DEL 2025 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 78, DEL 01 DE JULIO DE 2025.
 
-ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
 9\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. 66-1015, DEL 18 DE MARZO DEL 2026 Y PUBLICADO EN EL PERIÓDICO OFICIAL EXTRAORDINARIO No. 15, DEL 30 DE MARZO DE 2026.
 

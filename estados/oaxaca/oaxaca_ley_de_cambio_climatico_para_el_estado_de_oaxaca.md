@@ -434,7 +434,7 @@ VI.- Promover e implementar y acompañar las iniciativas locales de mujeres en m
 
 VII.- Las demás que les señalen esta Ley y otras disposiciones jurídicas aplicables.
 
-*Artículo reformado mediante decreto número 1701, aprobado por la LXVI Legislatura del Estado el 8 de septiembre del 2026 y publicado en el Periódico Oficial número 42 Novena sección de fecha 17 de octubre del*
+*Artículo reformado mediante decreto número 1701, aprobado por la LXVI Legislatura del Estado el 8 de septiembre del 2026 y publicado en el Periódico Oficial número 42 Novena sección de fecha 17 de octubre del 2026*
 
 ###### Artículo 21.
 

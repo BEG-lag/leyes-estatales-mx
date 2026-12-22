@@ -3292,13 +3292,13 @@ El Secretario General de Gobierno El Secretario de Salud
 
 Gonzalo M. Armienta Calderón. Víctor Manuel Díaz Simental.
 
-ARTÍCULOS TRANSITORIOS DE LAS REFORMAS
+**ARTÍCULOS TRANSITORIOS DE LAS REFORMAS**
 
-(Del Decreto número 569, del 10 de Julio del 2007, publicado en el P.O. No. 018 del 11 de febrero del 2008).
+**(Del Decreto número 569, del 10 de Julio del 2007, publicado en el P.O. No. 018 del 11 de febrero del 2008).**
 
 ARTÍCULO ÚNICO. El presente Decreto entrará en vigor un día después de su publicación en el Periódico Oficial AEl Estado de Sinaloa@.
 
-(Del Decreto número 322, del 29 de julio de 2011, publicado en el P.O. No. 103
+**(Del Decreto número 322, del 29 de julio de 2011, publicado en el P.O. No. 103**
 
 del 29 de agosto del 2011).
 
@@ -3308,7 +3308,7 @@ SEGUNDO. En materia de narcomenudeo, las autoridades competentes de la entidad c
 
 TERCERO. Durante la vacatio legis, los poderes Ejecutivo y Judicial deberán realizar las acciones necesarias para su debida observancia e instrumentación.
 
-(Del Decreto No. 440 de fecha 2 de febrero de 2012, publicado en el P.O. No. 30
+**(Del Decreto No. 440 de fecha 2 de febrero de 2012, publicado en el P.O. No. 30**
 
 de fecha 07 de marzo del 2012).
 
@@ -3318,17 +3318,17 @@ ARTICULO SEGUNDO. El Ejecutivo del Estado en la esfera de su competencia realiza
 
 ARTICULO TERCERO. Asimismo, la Secretaría de Salud, dentro de los treinta días posteriores a la publicación de este Decreto, deberá remitir a este Congreso del Estado, los programas de educación, prevención, información, socialización y detección de cáncer de mama y cérvicouterino a ejecutar en el presente año.
 
-(Del Decreto No. 130 de fecha 10 de julio de 2014, publicado en el P.O. No. 103 de fecha 22 de agosto del 2014).
+**(Del Decreto No. 130 de fecha 10 de julio de 2014, publicado en el P.O. No. 103 de fecha 22 de agosto del 2014).**
 
 **TRANSITORIO**
 
 ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
-(Del Decreto No. 365 publicado en el Periódico Oficial No. 106 del 04 de septiembre del 2015).
+**(Del Decreto No. 365 publicado en el Periódico Oficial No. 106 del 04 de septiembre del 2015).**
 
 ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
-(Del Decreto No. 442 publicado en el Periódico Oficial No. 151 del 18 de diciembre del 2015).
+**(Del Decreto No. 442 publicado en el Periódico Oficial No. 151 del 18 de diciembre del 2015).**
 
 **ARTÍCULOS TRANSITORIOS**
 
@@ -3338,19 +3338,19 @@ SEGUNDO. Para el debido cumplimiento del presente Decreto, el Ejecutivo del Esta
 
 TERCERO. El Ejecutivo del Estado realizará las previsiones administrativas y presupuestales necesarias para garantizar el cumplimiento de las disposiciones contenidas en el presente Decreto.
 
-(Del Decreto No. 488 publicado en el Periódico Oficial No. 021 del 17 de febrero del 2016).
+**(Del Decreto No. 488 publicado en el Periódico Oficial No. 021 del 17 de febrero del 2016).**
 
 Artículo Único. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
 
-(Del Decreto No. 483 publicado en el Periódico Oficial No. 015 del 03 de febrero del 2016).
+**(Del Decreto No. 483 publicado en el Periódico Oficial No. 015 del 03 de febrero del 2016).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
 
 SEGUNDO. Se derogan todas las disposiciones que contravengan al presente Decreto.
 
-(Del Decreto No. 551 publicado en el Periódico Oficial No. 63 del 25 de mayo del 2016).
+**(Del Decreto No. 551 publicado en el Periódico Oficial No. 63 del 25 de mayo del 2016).**
 
-**T R A N S I T O R I O**
+**TRANSITORIO**
 
 ARTÍCULO ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
 

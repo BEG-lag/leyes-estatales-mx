@@ -4,7 +4,7 @@ slug: quintana_roo_ley_organica_de_la_administracion_publica_del_estado_de_quint
 kind: ley
 jurisdiction: Quintana Roo
 last_reform: '2026-03-20'
-articles: 64
+articles: 65
 source: https://documentos.congresoqroo.gob.mx/leyes/L33-XVIII-20260320-L1820260320206-Ley-organica-de-la-admon-publica1.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
@@ -188,6 +188,8 @@ XI. Secretaría de Educación;
 
 XII. Secretaría de Salud;
 
+*Fracción reformada POE 09-10-2024*
+
 XIII. Secretaría de Turismo;
 
 *Fracción reformada POE 19-07-2017, 09-10-2024*
@@ -274,7 +276,9 @@ Las Dependencias y Entidades de la Administración Pública del Estado, están o
 
 Los titulares de las dependencias a que se refiere esta Ley, no podrán desempeñar ningún otro puesto, empleo, cargo o comisión, salvo los relacionados con la docencia y aquellos que, por estar directamente relacionados con las funciones que les correspondan, sean expresamente autorizados por el Gobernador del Estado, siempre que por estos últimos no se perciba sueldo o remuneración económica alguna.
 
-ARTÌCULO 26. Los titulares de las dependencias a que se refiere esta Ley, podrán delegar en los servidores públicos de las mismas, mediante simple oficio cualquiera de sus facultades, salvo aquellas que en la Constitución Política del Estado de Quintana Roo, las leyes y reglamentos dispongan que deban ser ejercidas directamente por ellos.
+###### ARTÍCULO 26.
+
+Los titulares de las dependencias a que se refiere esta Ley, podrán delegar en los servidores públicos de las mismas, mediante simple oficio cualquiera de sus facultades, salvo aquellas que en la Constitución Política del Estado de Quintana Roo, las leyes y reglamentos dispongan que deban ser ejercidas directamente por ellos.
 
 ###### ARTÍCULO 27.
 
@@ -606,6 +610,8 @@ VI. Coordinar la formulación, instrumentación y evaluación de las políticas 
 
 VII. Dar seguimiento a la ejecución de los programas de desarrollo social y de bienestar que se realicen con recursos federales o estatales a cargo de las dependencias y entidades de la Administración Pública del Estado o de los municipios de la entidad;
 
+*Fracción reformada POE 23-06-2017, 18-03-2023*
+
 VIII. Promover mecanismos tendientes a garantizar que los recursos públicos destinados a los programas de desarrollo social y de bienestar, se apliquen prioritariamente a los municipios con mayor índice de vulnerabilidad;
 
 *Fracción reformada POE 18-03-2023*
@@ -699,6 +705,8 @@ I. Conducir la política hacendaria del Estado en materias de administración tr
 *Fracción reformada POE 03-11-2016, 16-07-2021*
 
 II. Elaborar el Anteproyecto de Egresos y los Programas de Ingresos y Egresos del Estado, conforme a la legislación aplicable, observando en todo caso lo dispuesto en la Ley General de Contabilidad Gubernamental y las normas que emita el Consejo Nacional de Armonización Contable. De igual manera, formular y presentar al Gobernador del Estado, para su posterior remisión a la Legislatura en términos de la legislación aplicable, de los proyectos y sus modificaciones de Ley de Ingresos, del Presupuesto de Egresos y el Programa General del Gasto Público. También intervenir en las operaciones en que el Ejecutivo del Estado haga uso del crédito público y llevar el registro contable de la deuda pública del Estado;
+
+*Fracción reformada POE 03-11-2016*
 
 III. Proyectar y coordinar las políticas de planeación del desarrollo del gasto de Inversión del Estado y formular con las dependencia y entidades de la Administración Pública, los programas estatales, sectoriales, regionales, institucionales y especiales respectivos, asegurando su interrelación; asimismo coordinar su evaluación y promover su oportuna actualización, bajo las directrices del Titular del Poder Ejecutivo del Estado;
 
@@ -920,6 +928,8 @@ II. Concertar, coordinar, instrumentar, evaluar y ejecutar programas y acciones 
 
 III. Promover y vigilar en coordinación con los Ayuntamientos del Estado, el ordenamiento territorial y el desarrollo equilibrado y sustentable de los asentamientos humanos del Estado;
 
+*Fracción reformada POE 23-06-2017*
+
 IV. Instrumentar, ejecutar y vigilar los programas y acciones de vivienda urbana y rural, así como aquellos relacionados con el mejoramiento, rehabilitación y autoconstrucción, privilegiando condiciones de resiliencia, sustentabilidad y protección al ambiente, procurando en todo momento que dichos programas y acciones permitan contemplar, además de la regularización de la tenencia de la tierra y de la vivienda, la entrega de apoyos en especie, destinados a la construcción y mejoramiento de las viviendas;
 
 *Fracción reformada POE 23-06-2017, 27-06-2025*
@@ -1064,6 +1074,8 @@ A la Secretaría de Obras Públicas le corresponde el despacho de los siguientes
 
 I. Formular, instrumentar, conducir, ejecutar y evaluar las políticas y programas sectoriales de infraestructura, obras públicas, con base en las disposiciones constitucionales y legales y en congruencia con el Sistema Estatal de Planeación, sin perjuicio de la competencia que corresponda a los Municipios de la Entidad;
 
+*Fracción reformada POE 05-12-2018*
+
 II. Realizar obras públicas, directamente o a través de terceros, en los términos de la Ley de Obras Públicas del Estado de Quintana Roo y demás disposiciones aplicables;
 
 III. Elaborar, directamente o a través de terceros, los estudios, proyectos arquitectónicos y de ingeniería necesarios para ejecutar las obras públicas, observando las disposiciones legales y reglamentarias correspondientes, y vigilar su cumplimiento. Tratándose de proyectos de asociación público privada se someterá a lo ordenado en las disposiciones legales aplicables.
@@ -1166,6 +1178,8 @@ XII. Proponer al Ejecutivo el establecimiento de Áreas Naturales Protegidas de 
 
 XIII. Desarrollar, en coordinación con la Secretaría de Desarrollo Agropecuario, Rural y Pesca, y con las autoridades federales competentes, el censo de predios forestales y silvopastoriles y de sus productos; así como, levantar, organizar, manejar y actualizar las cartografías correspondientes, los inventarios de recursos naturales y de fauna y flora silvestre que competa al Gobierno del Estado;
 
+*Fracción reformada POE 23-06-2017*
+
 XIV. Regular y promover, en colaboración con las autoridades federales, estatales y municipales, la protección y preservación de los recursos de fauna y flora silvestres del Estado, de acuerdo con las disposiciones legales aplicables;
 
 XV. Aplicar las restricciones en materia ecológica y sobre los recursos naturales establecidas en las disposiciones jurídicas aplicables, e intervenir, en coordinación con las Dependencias competentes, en el establecimiento y levantamiento de vedas forestales, de caza y de pesca;
@@ -1191,6 +1205,8 @@ XXI. Establecer, en congruencia con los programas sectoriales, las políticas ge
 XXII. Aprobar los anteproyectos de Programa Operativo Anual y de Presupuesto de sus órganos desconcentrados, así como sus modificaciones, en los términos de la legislación aplicable, formulando las recomendaciones sobre el mismo;
 
 XXIII. Aprobar la estructura orgánica de sus órganos desconcentrados, así como de la Procuraduría de Protección al Ambiente del Estado y las modificaciones que procedan a la misma con apego a la normatividad aplicable.
+
+*Fracción reformada POE 19-07-2017*
 
 XXIV. Aprobar y expedir el Reglamento Interior de sus órganos desconcentrados, así como el de la Procuraduría de Protección al Ambiente del Estado y los Manuales y demás ordenamientos, normas y disposiciones generales de carácter interno, orientadas a mejorar la organización y funcionamiento técnico y administrativo de los órganos desconcentrados.
 
@@ -1520,6 +1536,8 @@ XVIII. Coordinar, supervisar y atender la observancia obligatoria de la normativ
 
 XIX. Promover, fomentar y organizar sistemas de acopio, almacenamiento, transporte, envase, distribución y venta de productos de origen agrícola, ganadero, forestal, acuícola y pesquero; así como, instrumentar y ejecutar, en coordinación con las autoridades competentes, acciones y programas de industrialización, distribución, abastecimiento, comercialización y consumo de dichos productos. Además, proponer a la Secretaría de Finanzas y Planeación, así como a otras instancias correspondientes, el establecimiento de estímulos fiscales y facilidades administrativas para fomentar las actividades de comercialización de estos productos;
 
+*Fracción reformada POE 04-12-2013, 23-06-2017*
+
 XX. Coordinar con las Dependencias y Entidades de la Administración Pública Estatal competentes, la instrumentación de esquemas de financiamiento mediante la creación de fondos de fomento y garantía, así como, otras instancias similares que permitan la participación de las instituciones bancarias en los proyectos de desarrollo agropecuario, forestal, acuícola y pesquero;
 
 *Fracción reformada POE 23-06-2017*
@@ -1626,6 +1644,8 @@ XX. Promover y en su caso otorgar becas y créditos educativos para los estudian
 
 XXI. Representar al Gobernador del Estado ante los organismos educativos y científicos nacionales o extranjeros; así como promover acuerdos de colaboración con los mismos orientados hacia el desarrollo integral del Estado;
 
+*Fracción reformada POE 23-06-2017*
+
 XXII. Promover y coordinar la participación del Estado en eventos académicos, nacionales o regionales, en los niveles individual, familiar y social;
 
 *Fracción reformada POE 23-06-2017*
@@ -1719,6 +1739,8 @@ XVII. Coordinar, concertar y ejecutar programas especiales para la atención de 
 XVIII. Fomentar la participación de instituciones académicas, de investigación, de organizaciones no gubernamentales y de la sociedad en general, en la generación e instrumentación de estrategias para mejorar la salud, superar rezagos sociales e impulsar el bienestar social de la población;
 
 XIX. Instrumentar los programas de salud vinculados al desarrollo socioeconómico de las comunidades indígenas y afromexicanas, así como de los grupos marginados del Estado, en coordinación con las Secretarías de Finanzas y Planeación, de Bienestar y de Desarrollo Agropecuario, Rural y Pesca, con la participación de las etnias y de los núcleos involucrados;
+
+*Fracción reformada POE 04-12-2013, 23-06-2017, 18-03-2023*
 
 XX. Realizar las gestiones tendentes a proveer lo necesario para asegurar una adecuada atención médica, así como para garantizar la dotación de medicamentos básicos en los establecimientos de salud pública de la entidad;
 
@@ -1902,6 +1924,8 @@ XVI Bis. Crear, asignar, distribuir, dirigir y coordinar los órganos internos d
 
 XVII. Llevar y normar el registro de personas servidoras públicas de la administración pública del Estado, recibir y registrar las declaraciones patrimoniales, de intereses y constancia de presentación de declaración fiscal que deban presentar. También registrará la información sobre las sanciones administrativas que, en su caso, les hayan sido impuestas;
 
+*Fracción reformada POE 12-02-2025*
+
 XVIII. Registrar en el ámbito del Poder Ejecutivo del Estado, el padrón de las personas servidoras públicas y particulares sancionados, con motivo de la determinación de una responsabilidad administrativa;
 
 *Fracción reformada POE 12-02-2025*
@@ -1927,6 +1951,8 @@ Aplicar sanciones por faltas administrativas no graves. Cuando se trate de falta
 Presentar las denuncias correspondientes ante la Fiscalía Especializada en Combate a la Corrupción del Estado y ante otras autoridades competentes, en términos de las disposiciones jurídicas aplicables.
 
 Y ejercer las atribuciones que en materia de responsabilidades corresponden a la autoridad investigadora, a la autoridad substanciadora y a la autoridad resolutora, en términos de las disposiciones jurídicas aplicables;
+
+*Fracción reformada POE 12-02-2025*
 
 XXIII. Intervenir en los procesos de entrega y recepción que se efectúen como consecuencia de la separación de las personas servidoras públicas del cargo, empleo o comisión;
 
@@ -1956,6 +1982,8 @@ XXIX. Realizar, por sí o a solicitud de las personas titulares de las dependenc
 
 XXX. Participar en el establecimiento de las bases y los principios de coordinación de los integrantes en el Sistema Nacional Anticorrupción y del Sistema Nacional de Fiscalización; para lo cual podrá, en su caso, celebrar convenios de colaboración, en el ámbito de su competencia con la Administración Pública Federal, Administración Pública Estatal y Municipios con la finalidad de cumplir sus objetivos;
 
+*Fracción reformada POE 12-02-2025*
+
 XXXI. Ejercer las atribuciones que correspondan a la persona Titular del Ejecutivo Estatal en el Sistema Estatal Anticorrupción, en términos de las disposiciones jurídicas aplicables;
 
 *Fracción reformada POE 12-02-2025*
@@ -1982,6 +2010,8 @@ XXXV. Elaborar el programa anual de fiscalización orientado a promover la efica
 
 XXXVI. Implementar las políticas de coordinación que promueva el Comité Coordinador del Sistema Nacional Anticorrupción, en materia de combate a la corrupción, así como las establecidas en esa misma materia por el Comité Coordinador del Sistema Estatal Anticorrupción, que fortalezcan la gestión administrativa en la Administración Pública Estatal;
 
+*Fracción reformada POE 12-02-2025*
+
 XXXVII. Ejercer las facultades que tanto la Constitución Política de los Estados Unidos Mexicanos otorga a los órganos internos de control, así como las establecidas en la Constitución Política del Estado Libre y Soberano de Quintana Roo que en su caso correspondan al ámbito de competencia de la Secretaría Anticorrupción y Buen Gobierno;
 
 XXXVIII. Emitir el Código de Ética de las personas servidoras públicas del gobierno estatal y las Reglas de Integridad para el ejercicio de la función pública; así como, formular recomendaciones a las dependencias, órganos administrativos desconcentrados y entidades paraestatales de la administración pública estatal, que fomenten una actuación ética y responsable en el ejercicio de la función pública;
@@ -2007,6 +2037,8 @@ XLII. Organizar y coordinar el desarrollo administrativo integral en las depende
 *Fracción reformada POE 12-02-2025*
 
 XLIII. Ejercer las atribuciones que le correspondan en materia de transparencia, acceso a la información pública y protección de datos personales, de conformidad con las disposiciones jurídicas aplicables, así como conocer los procedimientos relativos a su protección, verificación e imposición de sanciones;
+
+*Fracción reformada POE 12-02-2025, 25-11-2025*
 
 XLIV. Llevar a cabo la vigilancia de las obligaciones de transparencia de información, de conformidad con las acciones y procedimiento de verificación, establecido en la ley respectiva;
 
@@ -2170,13 +2202,15 @@ XXIII. Opinar sobre el nombramiento y/o remoción de los titulares responsables 
 
 XXIV. Requerir a las dependencias y entidades paraestatales de la Administración Pública del Estado de Quintana Roo, todo tipo de colaboración, informes o documentos sobre los asuntos que conozcan, cuando a juicio de la Consejería Jurídica del Poder Ejecutivo resulte necesario para el ejercicio de sus atribuciones.
 
+*Fracción reformada POE 16-07-2021*
+
 XXV. Emitir las disposiciones a las que deberán sujetarse las dependencias y entidades de la Administración Pública Estatal para la elaboración, revisión y trámite de proyectos de reglamentos, decretos, acuerdos, nombramientos, resoluciones y demás instrumentos de carácter jurídico que deban ser sometidos a la consideración y, en su caso, firma del Gobernador del Estado;
 
 XXV Bis. Proporcionar capacitación en materia jurídica y normativa con perspectiva de género y de derechos humanos, a las Dependencias y Entidades de la Administración Pública Estatal, a los Municipios, así como a los Sectores Social o Privado, así como emitir las certificaciones necesarias en estas materias;
 
 *Fracción adicionada POE 07-10-2024*
 
-XXVI. Certificar los documentos expedidos por el Gobernador del Estado, así́ como los documentos que obren en sus archivos.
+XXVI. Certificar los documentos expedidos por el Gobernador del Estado, así como los documentos que obren en sus archivos.
 
 *Fracción reformada POE 16-07-2021*
 
@@ -2229,6 +2263,8 @@ VI. Promover la participación de la ciudadanía en el diseño y elaboración de
 VII. Organizar, dirigir, administrar, supervisar y ejercer el mando directo de las instituciones policiales y demás fuerzas de seguridad estatales y protección civil, así como nombrar y remover a las personas titulares de las mismas a fin de garantizar el desempeño honesto de su personal y aplicar su correspondiente régimen disciplinario;
 
 VIII. Establecer un sistema destinado a obtener, analizar, estudiar y procesar información en materia de Seguridad Ciudadana, mediante métodos que garanticen el estricto respeto a los derechos humanos, con apego a los principios de reserva y confidencialidad en el servicio público;
+
+*Fracción reformada POE 31-05-2023*
 
 VIII BIS. Conformar un sistema de inteligencia preventiva para recabar, sistematizar y analizar información en materia de Seguridad Ciudadana;
 
@@ -2426,9 +2462,9 @@ Diputada Presidenta: Diputada Secretaria:
 
 Lic. Marilyn Rodríguez Marrufo Lic. Alondra Maribel Herrera Pavón ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
 
-DECRETO 059 DE LA XIV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 04 DE DICIEMBRE DE
+DECRETO 059 DE LA XIV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 04 DE DICIEMBRE DE 2013.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor el mismo día de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -2454,9 +2490,9 @@ Salón de Sesiones del Honorable Poder Legislativo, en la ciudad de Chetumal, ca
 
 Diputada Presidenta: Diputada Secretaria:
 
-Lic. Freyda Marybel Villegas Canché Profa. Maritza Aracelly Medina Díaz DECRETO 140 DE LA XIV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 08 DE OCTUBRE DE
+Lic. Freyda Marybel Villegas Canché Profa. Maritza Aracelly Medina Díaz DECRETO 140 DE LA XIV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 08 DE OCTUBRE DE 2014.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -2604,7 +2640,7 @@ Salón de Sesiones del Honorable Poder Legislativo, en la ciudad de Chetumal, ca
 
 Diputada Presidenta: Diputada Secretaria:
 
-C.P. Gabriela Angulo Sauri. C. Eugenia Guadalupe Solís Salazar. DECRETO 268 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 05 DE DICIEMBRE DE
+C.P. Gabriela Angulo Sauri. C. Eugenia Guadalupe Solís Salazar. DECRETO 268 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 05 DE DICIEMBRE DE 2018.
 
 **TRANSITORIOS**
 
@@ -2622,7 +2658,7 @@ Salón de Sesiones del Honorable Poder Legislativo, en la ciudad de Chetumal, ca
 
 Diputado Presidente: Diputada Secretaria:
 
-Lic. Fernando Levin Zelaya Espinoza. Mtra. Adriana del Rosario Chan Canul. DECRETO 272 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 20 DE DICIEMBRE DE
+Lic. Fernando Levin Zelaya Espinoza. Mtra. Adriana del Rosario Chan Canul. DECRETO 272 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 20 DE DICIEMBRE DE 2018.
 
 **ARTÍCULOS TRANSITORIOS**
 
@@ -2788,7 +2824,7 @@ Diputado Presidente: Diputada Secretaria:
 
 Lic. Renán Eduardo Sánchez Tajonar. Profra. Mildred Concepción Avila Vera.
 
-DECRETO 187 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 21 DE DICIEMBRE DE
+DECRETO 187 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 21 DE DICIEMBRE DE 2023.
 
 **TRANSITORIOS**
 
@@ -2896,7 +2932,7 @@ Diputada Presidenta: Diputado Secretario:
 
 Lic. Luz Gabriela Mora Castillo. C. Ricardo Velazco Rodríguez.
 
-DECRETO 013 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 09 DE OCTUBRE DE
+DECRETO 013 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 09 DE OCTUBRE DE 2024.
 
 **TRANSITORIOS**
 
@@ -2954,7 +2990,7 @@ Diputada Presidenta: Diputado Secretario:
 
 Lic. Luz Gabriela Mora Castillo. Lic. Saulo Aguilar Bernés.
 
-DECRETO 091 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 12 DE FEBRERO DE
+DECRETO 091 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 12 DE FEBRERO DE 2025.
 
 **TRANSITORIOS**
 
@@ -3114,7 +3150,7 @@ Diputada Presidenta: Diputado Secretario:
 
 Lic. Silvia Dzul Sánchez. Lic. Jorge Armando Cabrera Tinajero.
 
-DECRETO 186 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 16 DE DICIEMBRE DE
+DECRETO 186 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 16 DE DICIEMBRE DE 2025.
 
 **TRANSITORIOS**
 

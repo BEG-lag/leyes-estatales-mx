@@ -4,7 +4,7 @@ slug: yucatan_ley_de_instituciones_y_procedimientos_electorales_del_estado_de_yu
 kind: ley
 jurisdiction: Yucatán
 last_reform: '2026-09-28'
-articles: 446
+articles: 447
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/49bae0_LEY%20DE%20INSTITUCIONES%20Y%20PROCEDIMIENTOS%20ELECTORALES%20DEL%20ESTADO%20DE%20YUCAT%C3%81N.%20%20(%C3%9Altima%20reforma%2028-julio-2026).doc
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
@@ -2544,7 +2544,9 @@ VIII. No haber ocupado un cargo de elección popular, ni haber sido registrado c
 
 *Artículo adicionado D.O. 28-06-2023*
 
-Artículo 152 Quinques. Para ser defensora o defensor se requiere, además de los requisitos señalados en las fracciones I, II, III, IV, VII y VIII, del artículo anterior, contar con título y cédula profesionales de licenciatura en Derecho expedidos legalmente con una antigüedad mínima de un año, acreditar experiencia en materia electoral, y tener preferentemente experiencia para el desempeño de las actividades propias del cargo, tales como constancias o títulos de especialización, diplomados, cursos o actualizaciones en materia de derechos humanos.
+###### Artículo 152 Quinques.
+
+Para ser defensora o defensor se requiere, además de los requisitos señalados en las fracciones I, II, III, IV, VII y VIII, del artículo anterior, contar con título y cédula profesionales de licenciatura en Derecho expedidos legalmente con una antigüedad mínima de un año, acreditar experiencia en materia electoral, y tener preferentemente experiencia para el desempeño de las actividades propias del cargo, tales como constancias o títulos de especialización, diplomados, cursos o actualizaciones en materia de derechos humanos.
 
 *Artículo adicionado D.O. 28-06-2023*
 
@@ -3526,9 +3528,9 @@ La etapa de dictamen y declaración de validez de la elección de Gobernador ele
 
 ###### Artículo 195.
 
-El Instituto organizará debates entre todos los candidatos a Gobernador y promoverá́ la celebración de debates entre candidatos a diputados locales, presidentes municipales y otros cargos de elección popular, para lo cual las señales radiodifundidas que genere el Instituto para este fin podrá́ ser utilizada, en vivo y en forma gratuita, por los demás concesionarios de radio y televisión, así́ como por otros concesionarios de telecomunicaciones.
+El Instituto organizará debates entre todos los candidatos a Gobernador y promoverá la celebración de debates entre candidatos a diputados locales, presidentes municipales y otros cargos de elección popular, para lo cual las señales radiodifundidas que genere el Instituto para este fin podrá ser utilizada, en vivo y en forma gratuita, por los demás concesionarios de radio y televisión, así como por otros concesionarios de telecomunicaciones.
 
-En el supuesto del párrafo anterior, los debates de los candidatos a Gobernador deberán ser transmitidos por las estaciones de radio y televisión de las concesionarias locales de uso público del Estado. El Instituto promoverá́ la transmisión de los debates por parte de otros concesionarios de radio y telecomunicaciones con cobertura en el Estado. Los medios de comunicación en el Estado podrán organizar libremente debates entre candidatos, siempre y cuando cumplan con lo siguiente:
+En el supuesto del párrafo anterior, los debates de los candidatos a Gobernador deberán ser transmitidos por las estaciones de radio y televisión de las concesionarias locales de uso público del Estado. El Instituto promoverá la transmisión de los debates por parte de otros concesionarios de radio y telecomunicaciones con cobertura en el Estado. Los medios de comunicación en el Estado podrán organizar libremente debates entre candidatos, siempre y cuando cumplan con lo siguiente:
 
 I. Se comunique al Instituto, según corresponda;
 
@@ -3536,7 +3538,7 @@ II. Participen por lo menos dos candidatos de la misma elección, y
 
 III. Se establezcan condiciones de equidad en el formato.
 
-La transmisión de los debates por los medios de comunicación será́ gratuita y se llevará a cabo de forma íntegra y sin alterar los contenidos. La no asistencia de uno o más de los candidatos invitados a estos debates no será́ causa para la no realización del mismo.
+La transmisión de los debates por los medios de comunicación será gratuita y se llevará a cabo de forma íntegra y sin alterar los contenidos. La no asistencia de uno o más de los candidatos invitados a estos debates no será causa para la no realización del mismo.
 
 #### CAPÍTULO III · Del programa de resultados electorales preliminares
 
@@ -6828,7 +6830,7 @@ el 18 de febrero de 2016
 
 ARTÍCULO ÚNICO.- Se adiciona un sexto párrafo del artículo 390 de la Ley de Instituciones y Procedimientos Electorales del Estado de Yucatán para quedar como sigue:
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 Artículo Primero.- Entrada en vigor.
 
@@ -7156,7 +7158,7 @@ Artículo Tercero. Se reforma el párrafo primero del artículo 28; se reforman 
 
 Artículo Cuarto. Se reforma el párrafo primero del artículo 14 del Código de la Administración Pública de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s:**
+**Transitorio s:**
 
 Entrada en vigor
 
@@ -7626,7 +7628,7 @@ Artículo décimo. Se reforma la fracción XX del artículo 25 de la Ley Orgáni
 
 Artículo décimo primero. Se reforma el párrafo segundo del artículo 22 de la Ley de Bienestar Energético para el Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 
@@ -7712,7 +7714,7 @@ Artículo cuarto. Se reforma la fracción X y se adiciona la fracción XI, recor
 
 Artículo quinto. Se reforman el párrafo primero del inciso a), el párrafo primero del inciso b), el párrafo primero del inciso c) y el párrafo primero del inciso d) y se adiciona un último párrafo, al artículo único del Decreto 169/2026, que determina el número de regidurías que integrarán los 106 ayuntamientos de los municipios del estado de Yucatán, para el ejercicio constitucional 2027-2030, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 

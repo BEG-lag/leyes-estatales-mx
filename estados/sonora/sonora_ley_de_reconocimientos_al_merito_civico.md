@@ -159,7 +159,7 @@ CUARTO.- Los premios, estímulos o recompensas que se hubiesen acordado por el E
 
 QUINTO.- Para la integración inicial de la Comisión, el Ejecutivo del Estado deberá enviar la propuesta correspondiente a más tardar el quince de junio del año en curso.
 
-TRANSITORIO DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -171,7 +171,7 @@ DECRETO No.25, B. O. No. 46, sección I, de fecha 10 de junio de 2013, que adici
 
 DECRETO No. 148; B. O. No. 10, sección III, de fecha 03 de agosto de 2017, que reforman los artículos 9 y 10.
 
-I N D I C E
+INDICE
 
 LEY DE RECONOCIMIENTOS AL MERITO CÍVICO…………………………………………………….1
 

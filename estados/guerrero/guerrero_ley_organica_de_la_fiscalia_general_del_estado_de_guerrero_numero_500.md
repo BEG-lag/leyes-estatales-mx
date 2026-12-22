@@ -4,7 +4,7 @@ slug: guerrero_ley_organica_de_la_fiscalia_general_del_estado_de_guerrero_numero
 kind: ley
 jurisdiction: Guerrero
 last_reform: '2024-03-12'
-articles: 64
+articles: 66
 source: https://congresogro.gob.mx/legislacion/organicas/ARCHI/LEY-ORGANICA-DE-LA-FISCALIA-GENERAL-DEL-ESTADO-DE-GUERRERO-500-2024-03-12.pdf
 publisher: H. Congreso del Estado de Guerrero
 captured: '2026-12-19'
@@ -1154,7 +1154,9 @@ V. Contará con un sistema de rotación del personal; y
 
 VI. Generará el sentido de pertenencia institucional;
 
-ARTÍCULO 44. El ingreso al Servicio de Carrera El ingreso al Servicio Público de Carrera será mediante convocatoria pública, cuyos requisitos quedarán establecidos en el Reglamento de la presente Ley.
+###### ARTÍCULO 44.
+
+El ingreso al Servicio de Carrera El ingreso al Servicio Público de Carrera será mediante convocatoria pública, cuyos requisitos quedarán establecidos en el Reglamento de la presente Ley.
 
 Los aspirantes a ingresar deberán cumplir, cuando menos, con los requisitos siguientes:
 
@@ -1196,7 +1198,9 @@ VIII. No hacer uso de sustancias psicotrópicas, de estupefacientes u otras que 
 
 IX. Presentar y aprobar las evaluaciones de control de confianza.
 
-ARTÍCULO 45. Requisitos de permanencia Son requisitos de permanencia del Ministerio Público y de los peritos, los siguientes:
+###### ARTÍCULO 45.
+
+Requisitos de permanencia Son requisitos de permanencia del Ministerio Público y de los peritos, los siguientes:
 
 I. Cumplir los requisitos de ingreso durante el servicio;
 

@@ -640,8 +640,6 @@ III. Ofrecer y hacer accesible información completa y actualizada sobre salud y
 
 IV.- Dar atención prioritaria a jóvenes embarazadas en todo lo relacionado con salud sexual, reproductiva, materna y perinatal
 
-;
-
 V.- Promover y difundir su participación informada en los asuntos públicos así como mejorar los mecanismos de participación, acceso a la información y la libertad de expresión de las personas jóvenes;
 
 VI.- Fomentar e incentivar sus expresiones culturales en todas sus manifestaciones, así como el respeto a las mismas;

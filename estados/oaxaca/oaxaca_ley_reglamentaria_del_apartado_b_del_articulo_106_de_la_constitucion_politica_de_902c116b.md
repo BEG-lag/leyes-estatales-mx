@@ -1162,7 +1162,7 @@ Transcurrido el plazo dado a las partes, con desahogo de la vista o sin ella, la
 
 La sentencia se entenderá cumplida cuando lo sea en su totalidad, sin excesos ni defectos. Si en estos términos la Sala la declara cumplida, ordenará el archivo del expediente.
 
-Si no está cumplida total o parcialmente, no lo está correctamente o se considera de imposible cumplimiento, remitirá los autos al Pleno para los efectos establecidos en el artículo
+Si no está cumplida total o parcialmente, no lo está correctamente o se considera de imposible cumplimiento, remitirá los autos al Pleno para los efectos establecidos en el artículo 155.
 
 ###### ARTÍCULO 159.
 

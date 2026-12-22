@@ -5576,7 +5576,7 @@ Manuel Velasco Coello, Gobernador del Estado de Chiapas.- Oscar Eduardo Ramírez
 
 *REFORMA PUBLICADA EN EL P.O. NÚM 156-3ª. SECCIÓN, DE FECHA 24 DE DICIEMBRE DE 2014).*
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

@@ -22,8 +22,6 @@ audit_date: '2026-12-19'
 
 El presente reglamento es de observancia general, y tiene por objeto regular la organización y funcionamiento del Comité de Radio y Televisión del Instituto Electoral de Tamaulipas, en relación con las atribuciones que, para los órganos electorales locales, contempla la Constitución Política de los Estados Unidos Mexicanos y el Código Federal de Instituciones y Procedimientos Electorales.
 
-.
-
 De los criterios de Aplicación, Interpretación y Supletoriedad
 
 ###### Artículo 2.
@@ -227,5 +225,3 @@ REGLAMENTO PARA LA ORGANIZACIÓN Y FUNCIONAMIENTO DEL COMITÉ DE RADIO Y TELEVIS
 Acuerdo del Consejo General del Instituto Electoral de Tamaulipas, del 19 de noviembre de 2009.
 
 P.O. No. 140, del 24 de noviembre de 2009.
-
-.

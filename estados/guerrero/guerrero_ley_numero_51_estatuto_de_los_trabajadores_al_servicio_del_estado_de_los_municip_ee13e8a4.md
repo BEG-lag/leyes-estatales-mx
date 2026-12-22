@@ -92,9 +92,9 @@ Todos los trabajadores del Estado, deberán ser de nacionalidad mexicana, y sól
 
 En ningún caso serán renunciables las disposiciones de esta Ley que favorezcan a los trabajadores.
 
-T I T U L O II DERECHOS Y OBLIGACIONES INDIVIDUALES DE LOS TRABAJADORES.
+### TITULO II · DERECHOS Y OBLIGACIONES INDIVIDUALES DE LOS TRABAJADORES.
 
-C A P I T U L O I DISPOSICIONES GENERALES.
+CAPITULOI DISPOSICIONES GENERALES.
 
 ###### ARTICULO 9.
 
@@ -148,7 +148,7 @@ El nombramiento aceptado obliga al cumplimiento de las condiciones fijadas confo
 
 En ningún caso el cambio de funcionarios de los Poderes, Municipios y Organismos Públicos Coordinados y Descentralizados del Estado modificará la situación de los trabajadores de base correspondientes.
 
-C A P I T U L O II DE LAS HORAS DE TRABAJO Y DE LOS DESCANSOS LEGALES.
+#### CAPITULO II · DE LAS HORAS DE TRABAJO Y DE LOS DESCANSOS LEGALES.
 
 ###### ARTICULO 16.
 
@@ -246,9 +246,7 @@ Las personas trabajadoras, tendrán derecho a licencia de cinco días hábiles c
 
 El órgano gubernamental que funja como patrón estará obligado a otorgar los días de descanso siempre y cuando el trabajador así lo desee.
 
-C A P I T U L O III.
-
-DE LOS SALARIOS.
+#### CAPITULO III · DE LOS SALARIOS.
 
 ###### ARTICULO 26.
 
@@ -298,9 +296,7 @@ En los días de descanso obligatorio y semanal y en las vacaciones concedidas po
 
 En ningún caso los trabajadores del Estado percibirán un salario inferior al mínimo fijado para los trabajadores en general.
 
-C A P I T U L O IV.
-
-DE LAS OBLIGACIONES DE LOS PODERES, MUNICIPIOS Y DE LOS ORGANISMOS PUBLICOS COORDINADOS Y DESCENTRALIZADOS DEL ESTADO CON SUS TRABAJADORES CONSIDERADOS INDIVIDUALMENTE.
+#### CAPITULO IV · DE LAS OBLIGACIONES DE LOS PODERES, MUNICIPIOS Y DE LOS ORGANISMOS PUBLICOS COORDINADOS Y DESCENTRALIZADOS DEL ESTADO CON SUS TRABAJADORES CONSIDERADOS INDIVIDUALMENTE.
 
 ###### ARTICULO 33.
 
@@ -364,9 +360,7 @@ Para el ejercicio de este derecho, las personas trabajadoras deberán dar aviso 
 
 El tiempo en el que las personas trabajadoras se realicen los exámenes, será considerado como trabajado para todos los efectos legales; asimismo, este permiso no podrá ser compensado en dinero, ni durante ni al término de la relación laboral, entendiéndose por no escrita cualquier estipulación en contrario.
 
-C A P I T U L O V.
-
-DE LAS OBLIGACIONES DE LOS TRABAJADORES.
+#### CAPITULO V · DE LAS OBLIGACIONES DE LOS TRABAJADORES.
 
 ###### ARTICULO 34.
 
@@ -386,9 +380,7 @@ VI.- Asistir puntualmente a sus labores.
 
 VII.- Sustraerse a toda clase de propagandas durante las horas de trabajo.
 
-C A P I T U L O VI.
-
-DE LA SUSPENSION DE LOS EFECTOS DEL NOMBRAMIENTO DE LOS TRABAJADORES.
+#### CAPITULO VI · DE LA SUSPENSION DE LOS EFECTOS DEL NOMBRAMIENTO DE LOS TRABAJADORES.
 
 ###### ARTICULO 35.
 
@@ -402,7 +394,7 @@ II.- La prisión preventiva del trabajador o el arresto impuesto por autoridad j
 
 III.- La motivada por correcciones disciplinarias que en ningún caso podrán exceder de ocho días y que dictará el titular o el jefe de la oficina por faltas cometidas por violación al artículo anterior, debiendo oírse previamente al trabajador.
 
-C A P I T U L O VII DE LA TERMINACION DE LOS EFECTOS DEL NOMBRAMIENTO DE LOS TRABAJADORES.
+#### CAPITULO VII · DE LA TERMINACION DE LOS EFECTOS DEL NOMBRAMIENTO DE LOS TRABAJADORES.
 
 ###### ARTICULO 36.
 
@@ -476,11 +468,11 @@ II. Si la relación de trabajo fuere por tiempo indeterminado, la indemnización
 
 III. Además de las indemnizaciones a que se refieren las fracciones anteriores, en el importe de tres meses de salario y el pago de los salarios vencidos e intereses, en su caso, en los términos previstos en el artículo 36 bis. de esta Ley.
 
-T I T U L O T E R C E R O
+TITULOTERCERO
 
 DE LA ORGANIZACION DE LOS TRABAJADORES AL SERVICIO DE LOS PODERES, MUNICIPIOS Y ORGANISMOS PUBLICOS COORDINADOS Y DESCENTRALIZADOS DEL ESTADO.
 
-C A P I T U L O I DEL SINDICATO.
+CAPITULOI DEL SINDICATO.
 
 ###### ARTICULO 37.
 
@@ -618,7 +610,7 @@ El sindicato reconocido y registrado se regirá también por sus estatutos.
 
 Todos los conflictos que surjan entre los miembros del sindicato de no ser solucionados por su representación serán resueltos por el Tribunal de Arbitraje de acuerdo con las presentes disposiciones.
 
-C A P I T U L O S E G U N D O.
+CAPITULO S E G U N D O.
 
 DE LAS CONDICIONES GENERALES DEL TRABAJO.
 
@@ -650,7 +642,7 @@ VII.- Las condiciones generales de trabajo se registrarán en el Tribunal de Arb
 
 En caso de que el sindicato objetare substancialmente el acuerdo respectivo a las condiciones generales del trabajo, podrán ocurrir ante el Tribunal de Arbitraje, que resolverá en definitiva.
 
-C A P I T U L O T E R C E R O DE LAS HUELGAS.
+#### CAPITULO TERCERO · DE LAS HUELGAS.
 
 ###### ARTICULO 53.
 
@@ -690,7 +682,7 @@ La huelga no suspende los efectos de los nombramientos de los trabajadores al se
 
 La huelga deberá limitarse al mero acto de suspensión de trabajo. Los actos violentos de los huelguistas contra las propiedades o las personas sujetarán a los actores a las responsabilidades penales o civiles correspondientes, perdiendo su calidad de trabajadores al servicio del Estado y por consecuencia todos los derechos contenidos en esta Ley.
 
-C A P I T U L O C U A R T O DEL PROCEDIMIENTO EN MATERIA DE HUELGAS.
+#### CAPITULO CUARTO · DEL PROCEDIMIENTO EN MATERIA DE HUELGAS.
 
 ###### ARTICULO 60.
 
@@ -748,7 +740,7 @@ IV.- Por laudo de la persona o Tribunal que, a solicitud de las partes, se avoqu
 
 Al resolverse que una declaración de huelga es legal, el Tribunal de Arbitraje, a petición de las autoridades correspondientes y tomando en cuenta las pruebas presentadas, fijará el número de trabajadores que los huelguistas están obligados a mantener en el desempeño de sus labores, a fin de que continúen realizándose aquellos servicios cuya suspensión perjudique la estabilidad de las instituciones o a la conservación de las oficinas o talleres o signifiquen un peligro para la salud pública.
 
-T I T U L O C U A R T O DE LAS PRESCRIPCIONES
+### TITULO CUARTO · DE LAS PRESCRIPCIONES
 
 ###### ARTICULO 71.
 
@@ -796,11 +788,11 @@ Una vez transcurrido el lapso antes señalado, el Tribunal de oficio o a petici�
 
 No operará la caducidad, cuando exista pendiente el desahogo de diligencias que deban practicarse fuera del local del Tribunal, cualquier otra promoción no se considerará como actividad de las partes, ni impedirán que la caducidad se realice.
 
-T I T U L O Q U I N T O DEL TRIBUNAL DE ARBITRAJE PARA LOS TRABAJADORES DEL ESTADO,
+TITULO QUINTO DEL TRIBUNAL DE ARBITRAJE PARA LOS TRABAJADORES DEL ESTADO,
 
 MUNICIPIOS Y ORGANISMOS PUBLICOS COORDINADOS Y DESCENTRALIZADOS DEL ESTADO Y DEL PROCEDIMIENTO QUE DEBE SEGUIRSE CON ELLOS.
 
-C A P I T U L O I
+CAPITULOI
 
 ###### ARTICULO 75.
 
@@ -836,7 +828,7 @@ Los empleados del Tribunal estarán sujetos a la presente Ley, pero los conflict
 
 Los gastos que origine el funcionamiento del Tribunal de Arbitraje serán cubiertos por el Estado.
 
-C A P I T U L O II DE LA COMPETENCIA DEL TRIBUNAL DE ARBITRAJE.
+#### CAPITULO II · DE LA COMPETENCIA DEL TRIBUNAL DE ARBITRAJE.
 
 ###### ARTICULO 80.
 
@@ -852,9 +844,7 @@ IV.- Para llevar a cabo el registro del sindicato de trabajadores al servicio de
 
 V.- Para efectuar el registro de las condiciones generales de trabajo.
 
-C A P I T U L O III.
-
-DEL PROCEDIMIENTO ANTE EL TRIBUNAL DE ARBITRAJE
+#### CAPITULO III · DEL PROCEDIMIENTO ANTE EL TRIBUNAL DE ARBITRAJE
 
 *REFORMADO P.O. No. 68 ALCANCE I, DE FECHA MARTES 25 DE AGOSTO DE 2015*
 
@@ -944,7 +934,7 @@ Las resoluciones dictadas por el Tribunal de Arbitraje serán inapelables y debe
 
 Pronunciado el laudo, el Tribunal lo notificará a las partes.
 
-T I T U L O S E X T O.
+TITULO S E X T O.
 
 DE LOS MEDIOS DE APREMIO Y DE LA EJECUCION DE LOS LAUDOS.
 
@@ -968,7 +958,7 @@ El Tribunal tiene la obligación de promover a la eficaz e inmediata ejecución 
 
 Cuando se pida la ejecución de un laudo, el Tribunal despachará auto de ejecución y comisionará a un actuario para que, asociado de la parte que obtuvo, se constituya en el domicilio de la demandada y la requiera para que cumpla la resolución apercibiéndola de que, de no hacerlo, se procederá conforme a lo dispuesto en los artículos anteriores.
 
-T I T U L O S E P T I M O DE LAS JUBILACIONES.
+### TITULO SEPTIMO · DE LAS JUBILACIONES.
 
 ###### ARTICULO 99.
 

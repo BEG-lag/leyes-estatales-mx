@@ -410,7 +410,7 @@ Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la
 
 Residencia del Poder Ejecutivo Estatal, a los veintidós días del mes de diciembre del año dos mil veinte.
 
-A t e n t a m e n t e Cuitláhuac García Jiménez Gobernador del Estado Rúbrica.
+Atentamente Cuitláhuac García Jiménez Gobernador del Estado Rúbrica.
 
 folio 1353
 
@@ -418,7 +418,9 @@ LEY 612 G.O. 24 DE DICIEMBRE DE 2020
 
 Tomo CCII Núm Ext. 514 DEL CENTRO DE CONCILIACIÓN LABORAL DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE
 
-TRANSITORIOS PRIMERO. - La presente Ley iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+**TRANSITORIOS**
+
+PRIMERO. - La presente Ley iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
 SEGUNDO. - El Centro iniciará sus operaciones con posterioridad a la declaratoria que emita el H. Congreso del Estado, prevista en el transitorio cuarto del Decreto 531 que
 

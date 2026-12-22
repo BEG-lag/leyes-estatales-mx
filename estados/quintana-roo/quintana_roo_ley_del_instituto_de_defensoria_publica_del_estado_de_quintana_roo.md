@@ -40,6 +40,8 @@ IV.- Regular la prestación del servicio de la defensoría pública en términos
 
 V.- Establecer y garantizar el servicio profesional de carrera para las personas servidoras públicas adscritas al Instituto de Defensoría Pública del Estado; y
 
+*Fracción reformada POE 08-12-2026*
+
 VI.- Brindar asesoría técnico-legal a las personas servidoras públicas sujetas a procedimientos de responsabilidad administrativa, ante los Órganos Disciplinarios de las Instituciones de Seguridad Pública del Estado.
 
 *Fracción reformada POE 08-12-2026*
@@ -67,6 +69,8 @@ V. Responsabilidad Profesional: Las personas servidoras públicas del Instituto 
 VI. Confidencialidad: El Instituto de Defensoría Pública del Estado, garantizará que la información entre las y los prestadores del servicio y la persona usuaria se clasifique y sea tratada como confidencial.
 
 La persona defensora pública debe guardar reserva o secreto de la información revelada por las personas usuarias o por terceras personas con ocasión del ejercicio de la defensa. La información así obtenida solo puede revelarla con el consentimiento previo de quien se la confió;
+
+*Fracción reformada POE 08-12-2026*
 
 VII. Unidad de Actuación: Los actos y procedimientos en que intervenga la defensoría pública deberán realizarse de manera continua, sin interrupciones en todas las etapas del proceso desde el inicio del caso hasta su conclusión definitiva, salvo por causas de fuerza mayor. Cuando hubiere inactividad en la defensa, conflicto de intereses en un mismo proceso o desavenencia con las personas usuarias, ésta o la persona defensora pública pueden solicitar el cambio de designación.
 
@@ -134,6 +138,8 @@ X. Titular de la Unidad de Atención a Personas Indígenas: Persona Servidora P�
 
 XI. Defensor Público: Servidor Público que presta el servicio de defensoría pública en asuntos de carácter penal, de defensa de personas indígenas., y los especializados en justicia para adolescentes. Así como la asistencia en materia administrativa en los términos de esta ley;
 
+*Fracción reformada POE 22-06-2021, 16-06-2022, 04-06-2024*
+
 XII. Asistente jurídico: Servidor Público que presta el servicio de orientación, asesoría y/o representación jurídica, según corresponda, en defensa de personas indígenas y en los asuntos de carácter civil, familiar, mercantil, laboral;
 
 *Fracción reformada POE 16-06-2022, 04-06-2024*
@@ -179,6 +185,8 @@ X.- Las y los asistentes jurídicos;
 XI.- Las y los peritos;
 
 XII. Zona: Demarcación territorial en que divide el Consejo de la Judicatura el territorio del Estado y que puede abarcar uno o más Distritos Judiciales, donde ejercen su competencia territorial las personas coordinadoras generales de zona;
+
+*Fracción reformada POE 16-06-2022, 08-12-2026*
 
 XIII. Las personas auxiliares y de apoyo técnico y de gestión y trabajadoras sociales necesarias para cubrir todas las áreas de competencia y que determine el Consejo de la Judicatura de acuerdo al presupuesto, y
 
@@ -246,6 +254,8 @@ IX.- Promover la capacitación, actualización y especialización de las persona
 
 X.- Velar por la igualdad ante la ley, por el debido proceso y actuar con profundo respeto por la dignidad humana de las personas usuarias; y
 
+*Fracción reformada POE 08-12-2026*
+
 XI.- Privilegiar la gestión de mecanismos alternativos en la solución de controversias.
 
 ###### Artículo 8.
@@ -294,6 +304,8 @@ IX.- Que posea conocimientos y habilidades en el sistema penal acusatorio, y dem
 
 La persona titular de la dirección del Instituto tendrá las siguientes atribuciones y obligaciones:
 
+*Párrafo reformado POE 08-12-2026*
+
 I.- Representar al Instituto conforme a las atribuciones establecidas en esta ley;
 
 II.- Fijar los criterios de actuación de la defensoría para el cumplimiento de los objetivos establecidos en la ley;
@@ -321,6 +333,8 @@ VIII.- Llevar un sistema de base de datos digitalizado, a través del cual se d�
 IX.- Poner en conocimiento del Órgano competente las acusaciones y quejas en contra de las personas servidoras públicas adscritas al Instituto;
 
 X.- Evaluar periódicamente el desempeño de las y los informadores, personas gestoras, defensoras públicas, y las y los asistentes jurídicos, así como las personas encargadas de los peritajes e investigaciones basándose en los reportes emitidos por las coordinaciones;
+
+*Fracción reformada POE 08-12-2026*
 
 XI.- Imponer las medidas y correcciones disciplinarias de conformidad a lo establecido en la presente Ley;
 
@@ -422,9 +436,13 @@ VII.- No haber sido condenado o condenada por delitos dolosos que amerite pena c
 
 VIII.- No estar inhabilitado o inhabilitada para el desempeño de funciones públicas por resolución firme.
 
+*Fracción reformada POE 08-12-2026*
+
 ###### Artículo 15.
 
 Son facultades y obligaciones de la persona titular de la coordinación general de zona del Instituto, las siguientes:
+
+*Párrafo reformado POE 08-12-2026*
 
 I.- Brindar orientación y asesoría jurídica al público;
 
@@ -526,6 +544,8 @@ V.- Elaborar, en su caso, el calendario de turnos y guardias de las personas def
 
 VI.- Informar a la persona titular de la dirección y de la coordinación general de zona correspondiente, de todas aquellas anomalías en que incurran las personas defensoras públicas y las o los asistentes jurídicos, en el desempeño de sus funciones, para que éstos procedan según la gravedad del caso, conforme a lo establecido por esta Ley;
 
+*Fracción reformada POE 08-12-2026*
+
 VII.- Ejercer la defensa pública en los asuntos del área de su competencia que le encomiende a la persona titular de la dirección o la persona titular de la coordinación general de zona correspondiente;
 
 *Fracción reformada POE 08-12-2026*
@@ -602,6 +622,8 @@ III.- Tener estudios de Licenciatura en Derecho terminados;
 
 IV.- No haber sido condenada o condenado por delito doloso que amerite pena corporal;
 
+*Fracción reformada POE 08-12-2026*
+
 V.- No estar inhabilitado o inhabilitada para el desempeño de funciones públicas, ni estar sujeta o sujeto a proceso para determinar alguna responsabilidad administrativa; y
 
 *Fracción reformada POE 08-12-2026*
@@ -639,6 +661,8 @@ Las personas defensoras públicas y las o los asistentes jurídicos serán nombr
 ###### Artículo 24.
 
 Las personas defensoras públicas y las o los asistentes jurídicos, serán las encargadas de brindar el servicio en el área de su asignación en razón de la materia de su competencia, atendiendo a las áreas delimitadas por Distrito Judicial, distribuidos de la siguiente manera:
+
+*Párrafo reformado POE 08-12-2026*
 
 I.- Sectores Ministeriales;
 
@@ -774,6 +798,8 @@ Las personas defensoras públicas especializados en justicia para adolescentes a
 
 I.- Ejercer la defensa legal de las y los adolescentes a quienes se atribuya la realización de un hecho punible descrito por alguna figura típica prevista en la legislación penal del estado, en igualdad de circunstancias que su contraparte;
 
+*Fracción reformada POE 08-12-2026*
+
 II.- Asistir a la o el adolescente sujeta o sujeto a la aplicación de la Ley de la materia, especialmente en aquellos momentos en los que por decisión de la autoridad, se modifique su situación jurídica o se pongan en riesgo sus derechos o garantías;
 
 *Fracción reformada POE 08-12-2026*
@@ -805,6 +831,8 @@ Para gozar de los servicios de defensa en las materias civil, familiar, y mercan
 El servicio de Asistencia legal de las materias civil, familiar, mercantil y laboral, incluirá el trámite de asuntos que no implique litigio o controversia de derechos, siempre y cuando se refiera a casos de estricta necesidad.
 
 La asignación de la o el asistente jurídico será por turno cuando exista más de uno. En caso de que los servicios de asistencia legal civil, familiar, mercantil y laboral sean solicitados por partes contrarias o con intereses opuestos, se prestará a quien tenga mayor necesidad en el servicio, en términos del artículo siguiente.
+
+*Párrafo reformado POE 22-06-2021*
 
 ###### Artículo 29.
 
@@ -850,9 +878,13 @@ Se retirará el servicio de asistencia jurídica cuando:
 
 I.- La persona usuaria manifieste por escrito que no tiene interés en que se le siga prestando el servicio;
 
+*Fracción reformada POE 08-12-2026*
+
 II.- La persona usuaria del servicio incurra dolosamente en falsedad en los datos proporcionados;
 
 III.- La persona usuaria, sus dependientes económicos o familiares cometan actos de violencia, amenazas o injurias en contra del personal del Instituto;
+
+*Fracción reformada POE 08-12-2026*
 
 IV.- Desaparezcan las causas socioeconómicas que dieron origen a la prestación del servicio; y
 
@@ -926,9 +958,13 @@ II.- Coordinar y supervisar las labores de las personas encargadas de los perita
 
 III.- Coordinar y supervisar que las personas encargadas de los peritajes que vayan a emitir un dictamen, tengan acceso a los indicios a que se refiere el mismo, así como revisar la labor técnico-científica, la metodología desarrollada y el informe que describa las operaciones y estudios realizados, las fuentes consultadas, el tipo de equipo especializado que utilizó y la conclusión a la que arribó;
 
+*Fracción reformada POE 08-12-2026*
+
 IV.- Ordenar la realización de peritajes respecto de datos, vestigios e indicios que puedan reportar dato de prueba sobre los hechos investigados;
 
 V.- Asesorar técnica y científicamente a las personas defensoras públicas cuando así se requiera;
+
+*Fracción reformada POE 08-12-2026*
 
 VI.- Supervisar que los dictámenes se encuentren fundados en procedimientos científicos o técnicos según corresponda;
 
@@ -972,6 +1008,8 @@ III.- Elaborar opiniones especializadas, fundamentando sus dictámenes en los es
 
 IV.- Fungir como persona consultora técnica en los casos que así se requiera; y
 
+*Fracción reformada POE 08-12-2026*
+
 V.- Acudir a las audiencias ante la persona juzgadora o tribunales a las que sean citados y declarar acerca del dictamen que hayan emitido.
 
 *Fracción reformada POE 08-12-2026*
@@ -1006,6 +1044,8 @@ IV.- Aprobar los exámenes, evaluaciones y cursos que se apliquen de acuerdo con
 
 V.- Gozar de buena reputación, prestigio profesional y no haber sido condenada o condenado por delito doloso que amerite sanción privativa de libertad;
 
+*Fracción reformada POE 08-12-2026*
+
 VI.- No estar inhabilitada o inhabilitado por resolución firme para el desempeño de funciones públicas; y
 
 VII.- Los demás requisitos que establezcan los ordenamientos legales conducentes.
@@ -1013,6 +1053,8 @@ VII.- Los demás requisitos que establezcan los ordenamientos legales conducente
 ###### Artículo 39.
 
 La persona titular de la coordinación de investigación tendrá las siguientes atribuciones y obligaciones:
+
+*Párrafo reformado POE 08-12-2026*
 
 I.- Coordinar y dirigir las investigaciones que las personas investigadoras a su cargo realicen a instancia de las personas defensoras públicas en cada caso concreto para esclarecer los hechos;
 
@@ -1049,6 +1091,8 @@ II.- Individualizar o identificar a las personas que fueron testigos del hecho;
 III.- Asesorar a la persona defensora pública en materia de cadena de custodia;
 
 IV.- Comparecer como persona testigo para confirmar o desvirtuar la versión de la policía de investigación y la teoría del caso del ministerio público;
+
+*Fracción reformada POE 08-12-2026*
 
 V.- Confirmar o desvirtuar la versión de la persona testigo de cargo o poner en duda su credibilidad;
 
@@ -1096,6 +1140,8 @@ I.- Apoyar y contribuir con las demás coordinaciones proporcionando los servici
 
 II.- Ordenar en apoyo a las funciones de las personas defensoras públicas y las y los asistentes jurídicos la realización de estudios e investigaciones socioeconómicas y sociales relacionadas con las personas usuarias del servicio;
 
+*Fracción reformada POE 08-12-2026*
+
 III.- Coadyuvar con las personas defensoras públicas en la obtención de informes y documentos, así como en la gestión de trámites administrativos relacionados con los asuntos asignados a la defensoría pública;
 
 *Fracción reformada POE 08-12-2026*
@@ -1130,9 +1176,13 @@ III.- Coadyuvar con las personas defensoras públicas para la comparecencia de p
 
 IV.- Apoyar a las personas defensoras en la realización de trámites administrativos relacionados con asuntos que tengan asignados.
 
+*Fracción reformada POE 08-12-2026*
+
 ###### Artículo 45.
 
 A las personas trabajadoras sociales corresponde:
+
+*Párrafo reformado POE 08-12-2026*
 
 I.- Realizar los estudios e investigaciones socioeconómicas y sociales pertinentes para determinar los factores y circunstancias que influyeron en la conducta de la persona imputada, así como para determinar la aplicación de medidas cautelares y su revisión, y en su caso, para el trámite de los mecanismos alternos de solución de controversias;
 
@@ -1292,6 +1342,8 @@ II.- Descuidar y abandonar injustificadamente el desempeño de las funciones o l
 
 III.- No poner en conocimiento de la persona titular de la dirección o de la coordinación general de zona, y ésta a la dirección, de cualquier acto tendiente a vulnerar la independencia o autonomía de sus funciones;
 
+*Fracción reformada POE 08-12-2026*
+
 IV.- No preservar la dignidad, ética y profesionalismo propios del ejercicio de sus atribuciones;
 
 V.- Negarse injustificadamente a ejercer la defensa de las personas indiciadas, a pesar de la designación del cargo hecha a su favor, por la persona titular del Ministerio Público del Estado o por el Órgano jurisdiccional correspondiente;
@@ -1358,9 +1410,13 @@ I.- Tenga interés personal directo o indirecto en el asunto;
 
 II.- Tenga dicho interés su cónyuge, concubina o concubino, sus parientes consanguíneos en línea recta sin limitaciones de grado, los colaterales dentro del cuarto grado y afines dentro del segundo grado;
 
+*Fracción reformada POE 08-12-2026*
+
 III.- Exista relación de afecto, amistad o enemistad con la parte demandante, víctima u ofendida;
 
 IV.- Por ser persona deudora, arrendataria, heredera presunta o tutora de la parte ofendida;
+
+*Fracción reformada POE 08-12-2026*
 
 V.- Tenga la persona servidora pública de que se trate, su cónyuge, concubino, concubina o sus hijas o hijos, relación de intimidad con alguna de las contrapartes o de sus abogados, abogadas, o personas mandatarias, nacida de algún acto civil o de cualquier otro reconocido o respetado por las costumbres;
 
@@ -1397,6 +1453,8 @@ XIII.- Estar en cualquier situación que pueda afectar la independencia y autono
 Cuando se actualice una causal de excusa, la persona defensora deberá exponer su caso por escrito ante la persona titular de la coordinación general de zona y a falta de ésta, ante la persona titular de la dirección, siguiendo el procedimiento que señale el reglamento de esta Ley. De encontrarse ajustada a derecho la petición, se procederá a designar a otra persona defensora en su lugar.
 
 Si por la premura del caso, no fuere posible el trámite anterior sin que se lesionaran derechos de las personas representadas, el o la defensora pública, deberá excusarse de inmediato para conocer del asunto ante el Ministerio Público, persona juzgadora o Tribunal, a efecto de que sea llamado otra persona defensora pública.
+
+*Párrafo reformado POE 08-12-2026*
 
 #### CAPÍTULO OCTAVO · DEL SERVICIO PROFESIONAL DE CARRERA DE LA PERSONA DEFENSORA PÚBLICA Y LA O EL ASISTENTE JURÍDICO
 

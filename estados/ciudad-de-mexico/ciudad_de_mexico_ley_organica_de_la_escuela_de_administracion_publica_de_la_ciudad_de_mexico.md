@@ -14,6 +14,8 @@ audit_date: '2026-12-19'
 
 # Ley Orgánica de la Escuela de Administración Pública de la Ciudad de México
 
+#### CAPÍTULO PRIMERO · Disposiciones Generales
+
 ###### Artículo 1.
 
 La presente Ley es de orden público y de observancia general y tiene por objeto crear la Escuela de Administración Pública de la Ciudad de México, establecer su estructura orgánica y regular su funcionamiento.
@@ -156,7 +158,7 @@ VIII. El Contralor; y
 
 IX. Los demás que establezca el Estatuto Orgánico.
 
-C A P Í T U L O S E G U N D O D e l a O r g a n i z a c i ó n
+#### CAPÍTULO SEGUNDO · De la Organización
 
 ###### Artículo 8.
 
@@ -380,7 +382,7 @@ XIII. Asesorar y emitir opinión acerca de los procedimientos de titulación y e
 
 XIV. Las que le confieran el Estatuto Orgánico y demás ordenamientos aplicables.
 
-C A P Í T U L O T E R C E R O D e l o s Ó r g a n o s E j e c u t i v o s y A u x i l i a r e s
+#### CAPÍTULO TERCERO · De los Órganos Ejecutivos y Auxiliares
 
 ###### Artículo 32.
 
@@ -462,7 +464,7 @@ V. Coadyuvar con el Director General en la coordinación y la orientación de la
 
 VI. Las demás que le confiera el Estatuto Orgánico.
 
-C A P Í T U L O C U A R T O D e l o s Ó r g a n o s d e F i s c a l i z a c i ó n
+#### CAPÍTULO CUARTO · De los Órganos de Fiscalización
 
 ###### Artículo 36.
 
@@ -528,7 +530,7 @@ XV. Implementar criterios de prevención y combate a la corrupción vinculados a
 
 XVI. Las demás que le atribuya la Ley Federal de Responsabilidades de los Servidores Públicos y demás ordenamientos aplicables.
 
-C A P Í T U L O Q U I N T O D i s p o s i c i o n e s C o m p l e m e n t a r i a s
+#### CAPÍTULO QUINTO · Disposiciones Complementarias
 
 ###### Artículo 38.
 
@@ -558,7 +560,7 @@ El personal técnico son los trabajadores de apoyo que hayan demostrado tener ex
 
 Las bases para la incorporación de personal especializado y para su permanente capacitación, así como para la adopción de nuevas tecnologías tendrán por objeto hacer efectivos los principios de certeza, legalidad, independencia, imparcialidad, simplificación, austeridad, transparencia y racionalidad en las funciones atribuidas a la Escuela.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO.- Publíquese el presente Decreto en la Gaceta Oficial de la Ciudad de México; y para su mayor difusión en el Diario Oficial de la Federación.
 

@@ -936,7 +936,7 @@ Lic. Fernando Antonio Guzmán Pérez Peláez
 
 (Rúbrica)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 26719/LXI/17
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 26719/LXI/17**
 
 PRIMERO. El presente decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial El Estado de Jalisco.
 
@@ -946,7 +946,7 @@ TERCERO. Las obras urbanísticas que hayan sido autorizadas conforme al artícul
 
 CUARTO. Los procesos de elaboración y actualización de los programas y planes de ordenamiento territorial y desarrollo urbano, que hubiesen iniciado previo a la entrada en vigor del presente decreto, continuarán con su elaboración y actualización hasta su conclusión conforme a las disposiciones bajo las cuales fueron autorizadas en su momento. Posteriormente, dichos programas y planes, se regirán bajo las disposiciones aprobadas en el presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27212/LXII/18
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27212/LXII/18**
 
 PRIMERO. El presente decreto entrará en vigor a partir del día 6 de diciembre de 2018, previa su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -978,7 +978,7 @@ OCTAVO. El Congreso del Estado realizará las reformas que, en su caso, resulten
 
 NOVENO. Las disposiciones reglamentarias vigentes, seguirán aplicándose en tanto no se opongan al presente decreto.”
 
-TRANSITORIOS DEL DECRETO 28758/LXIII/22
+**TRANSITORIOS DEL DECRETO 28758/LXIII/22**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

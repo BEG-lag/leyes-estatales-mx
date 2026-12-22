@@ -1390,7 +1390,7 @@ El Secretario General de Gobierno
 
 Dr. Mauricio Limón Aguirre
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 21432
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 21432**
 
 PRIMERO.- El presente Decreto entrará en vigor a partir del 1 de enero del 2007, previa su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -1398,7 +1398,7 @@ SEGUNDO.- Las autoridades obligadas deberán emitir las disposiciones reglamenta
 
 TERCERO.- Las reformas contenidas en el artículo tercero del presente decreto relativas a la Ley del Registro Público de la Propiedad del Estado de Jalisco, entrarán en vigor a partir del día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 21595
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 21595**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”, salvo lo establecido en los artículos siguientes.
 
@@ -1414,7 +1414,7 @@ III. En caso de escrituras sucesivas que se refieren al mismo inmueble, y que se
 
 El Titular del Ejecutivo, a través de la Secretaría General de Gobierno, mediante acuerdo administrativo, podrá establecer, en su caso, las bases para la debida aplicación y cumplimiento del presente artículo.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 21743
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 21743**
 
 PRIMERO.- El presente Decreto entrará en vigor a los treinta días siguientes de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -1422,7 +1422,7 @@ SEGUNDO.- En las sucesiones iniciadas con anterioridad a la entrada en vigor de 
 
 TERCERO.- El Archivo de Instrumentos Públicos adoptará los lineamientos generales que expida el titular del Poder Ejecutivo con relación a los avisos de testamento que remitirá al Registro Nacional de Avisos de Testamento.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 24800/LX/13
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24800/LX/13**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -1444,7 +1444,7 @@ NOVENO. La vigencia de los certificados electrónicos a que se refiere el artíc
 
 DÉCIMO. Los certificados electrónicos, así como los actos realizados con ellos, en los términos de la Ley de Firma Electrónica Certificada para el Estado de Jalisco y sus Municipios, continuarán surtiendo sus efectos legales.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 24952/LX/14
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24952/LX/14**
 
 PRIMERO. El presente decreto, entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -1458,7 +1458,7 @@ QUINTO. La Secretaría de Cultura contará con un término de noventa días para
 
 SEXTO. Los bienes que se encuentren protegidos por la Ley Patrimonio Cultural y Natural del Estado de Jalisco y sus Municipios o, por cualquier otro instrumento legal o convencional, seguirán contando con la protección de la que gozan actualmente, hasta en tanto sean integrados al inventario del Patrimonio Cultural, en los términos de la presente ley.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25436/LX/15
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25436/LX/15**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
@@ -1470,19 +1470,19 @@ CUARTO. Hasta en tanto no inicien sus funciones los jueces especializados en ext
 
 QUINTO. Se autoriza al titular del Poder Ejecutivo del Estado para que, por conducto de la Secretaría de Planeación, Administración y Finanzas, realice las modificaciones y adecuaciones presupuestales y administrativas necesarias para el debido cumplimiento de este decreto
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27332/2019
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27332/2019**
 
 Primero. El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 Segundo. Se concede al Poder Ejecutivo un plazo de noventa días, a partir de la entrada en vigor del presente decreto, para que se realicen las adecuaciones necesarias al Reglamento de la Ley del Registro Civil del Estado de Jalisco.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27840/LXII/20
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27840/LXII/20**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. Se exhorta al Poder Ejecutivo a realizar la reforma correspondiente al Reglamento de la Ley del Registro Público de la Propiedad del Estado de Jalisco, con motivo de los cambios a la Ley del Registro Público de la Propiedad.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 30208/LXIV/26
+**ARTÍCULO TRANSITORIO DEL DECRETO 30208/LXIV/26**
 
 ÚNICO. El presente Decreto entrará en vigor de conformidad con la declaratoria de incorporación del Código Nacional de Procedimientos Civiles y Familiares al orden jurídico del Estado de Jalisco que al efecto emita el Congreso del Estado de Jalisco, previa su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

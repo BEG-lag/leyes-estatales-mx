@@ -1472,13 +1472,13 @@ El Secretario General de Gobierno
 
 Lic. José Luis Leal Sanabria
 
-ARTICULOS TRANSITORIOS DEL DECRETO 20436
+**ARTICULOS TRANSITORIOS DEL DECRETO 20436**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO.- La Unidad Estatal de Protección Civil deberá instalar en su estructura orgánica el Centro de Análisis del Riesgo en un plazo no mayor a noventa días contados a partir del día siguiente de la publicación del presente Decreto.
 
-ARTICULOS TRANSITORIOS DEL DECRETO 21461
+**ARTICULOS TRANSITORIOS DEL DECRETO 21461**
 
 PRIMERO.- La presente Ley entrará en vigor a los treinta días siguientes de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -1488,7 +1488,7 @@ TERCERO.- Los arrendatarios, propietarios y poseedores de inmuebles que por cual
 
 CUARTO.- El Ejecutivo Estatal deberá emitir el Reglamento de la presente Ley dentro de los 30 días posteriores a su publicación en el “Periódico Oficial el Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25325/LX/15
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25325/LX/15**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -1500,7 +1500,7 @@ CUARTO. Las solicitudes y demás trámites que, hasta antes de la entrada en vig
 
 QUINTO. Las dependencias de la Administración Pública Estatal, en el respectivo ámbito de sus competencias, promoverán los productos pirotécnicos jaliscienses y el fortalecimiento de sus organizaciones, así mismo fomentarán su comercialización, considerado integralmente los procesos de fabricación, transportación, almacenamiento y medidas de seguridad.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27303/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27303/LXII/19**
 
 ARTÍCULO PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -1508,13 +1508,13 @@ ARTÍCULO SEGUNDO. A la publicación del presente decreto, las autoridades compe
 
 ARTÍCULO TERCERO. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29163/LXIII/23
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29163/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. Las dependencias del Poder Ejecutivo y los municipios deberán de realizar los convenios y/o acuerdos de colaboración con las instancias correspondientes para dar cumplimiento al presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29585/LXIII/24
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29585/LXIII/24**
 
 PRIMERO. El presente decreto entrará en vigor el día 1 de enero de 2025, previa publicación en el periódico oficial en “El Estado de Jalisco”.
 

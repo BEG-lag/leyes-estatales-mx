@@ -385,7 +385,7 @@ TERCERO. En cumplimiento del presente Decreto, deberán realizarse las modificac
 
 CUARTO. Se autoriza al Titular del Poder Ejecutivo del Estado, por conducto de la Secretaría de la Hacienda Pública, para realizar las adecuaciones presupuestales y administrativas que sean necesarias para el cumplimiento del presente decreto.
 
-TRANSITORIO AL DECRETO 28477/LXII/2021.
+**TRANSITORIO AL DECRETO 28477/LXII/2021.**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

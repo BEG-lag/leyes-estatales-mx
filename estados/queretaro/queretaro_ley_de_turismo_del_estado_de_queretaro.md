@@ -38,7 +38,7 @@ V. Las autoridades estatales y municipales, los prestadores de servicios turíst
 
 ###### Artículo 3.
 
-Para los efectos de la presente Ley se entenderá por: (Ref. P. O. No. 48, 14-VI-
+Para los efectos de la presente Ley se entenderá por: (Ref. P. O. No. 48, 14-VI- 19)
 
 I. COTUQRO: El Consejo Consultivo de Turismo del Estado de Querétaro; (Ref. P. O. No. 93, 24-XI-23)
 
@@ -402,7 +402,7 @@ XIV. Una persona representante de la Cámara Nacional de la Industria de Restaur
 
 XV. Una persona representante de la Cámara Nacional de Comercio, Servicios y Turismo de Querétaro (CANACO SERVYTUR); (Adición P. O. No. 93, 24-XI-23)
 
-XVI. Una persona representante de la Asociación de Ganaderos del Estado de Querétaro;
+XVI. Una persona representante de la Asociación de Ganaderos del Estado de Querétaro; (Adición P. O. No. 93, 24-XI-23)
 
 XVII. Una persona representante del sector hotelero; (Adición P. O. No. 93, 24-XI-23)
 
@@ -448,7 +448,7 @@ IV. Proponer, adoptar y aplicar las medidas para cumplir con las atribuciones de
 
 XI-23)
 
-V. Presentar un informe anual de las acciones y logros realizados por el COTUQRO;
+V. Presentar un informe anual de las acciones y logros realizados por el COTUQRO; (Adición P. O. No. 93, 24-XI-23)
 
 VI. Proponer al pleno del COTUQRO la creación de comisiones o grupos de trabajo que se requieran para el mejor desahogo de los asuntos del mismo; y (Adición P. O. No. 93, 24-XI-23)
 
@@ -482,7 +482,7 @@ II. Proponer temas, estudios y proyectos tendientes a cumplir con las atribucion
 
 III. Formar parte de las comisiones o grupos de trabajo a las que pertenezcan para el mejor desahogo de los asuntos del COTUQRO; (Adición P. O. No. 93, 24-XI-23)
 
-IV. Proveer lo necesario para cumplir con los programas y proyectos del COTUQRO, así como de las comisiones o grupos de trabajo a las que pertenezcan para el mejor deshago de las actividades que les sean encomendadas; (Adición P. O. No. 93, 24-XI-
+IV. Proveer lo necesario para cumplir con los programas y proyectos del COTUQRO, así como de las comisiones o grupos de trabajo a las que pertenezcan para el mejor deshago de las actividades que les sean encomendadas; (Adición P. O. No. 93, 24-XI- 23)
 
 V. Cumplir en tiempo y forma con los trabajos que les sean encomendados por el COTUQRO; (Adición P. O. No. 93, 24-XI-23)
 
@@ -492,7 +492,7 @@ VII. Las demás que se acuerden en las sesiones del COTUQRO y que sean acordes a
 
 ###### Artículo 30 Ter.
 
-La persona titular de la Secretaría Técnica tendrá las siguientes facultades:
+La persona titular de la Secretaría Técnica tendrá las siguientes facultades: (Adición P. O. No. 93, 24-XI-23)
 
 I. Proponer al Presidente del COTUQRO el calendario anual de sesiones para su aprobación; (Adición P. O. No. 93, 24-XI-23)
 
@@ -556,7 +556,7 @@ VI. Generar información para facilitar y orientar la toma de decisiones, así c
 
 Para el cumplimiento de sus objetivos, el Observatorio estará conformado por: (Adición P. O. No. 93, 24-XI-23)
 
-I. Un Coordinador quien tendrá voto de calidad, que será designado por la persona titular de la Secretaría, de entre los titulares de las Direcciones de la Secretaría;
+I. Un Coordinador quien tendrá voto de calidad, que será designado por la persona titular de la Secretaría, de entre los titulares de las Direcciones de la Secretaría; (Adición P. O. No. 93, 24-XI-23)
 
 II. Hasta cinco representantes de instituciones del sector público; (Adición P. O. No. 93, 24-XI-23)
 
@@ -646,7 +646,7 @@ V. Las demás que les confiera el titular de la Secretaría. (Adición P. O. No.
 
 ###### Artículo 32 Ter.
 
-El Secretario Técnico del Observatorio tendrá las siguientes atribuciones:
+El Secretario Técnico del Observatorio tendrá las siguientes atribuciones: (Adición P. O. No. 93, 24-XI-23)
 
 I. Someter a aprobación del Coordinador el calendario de sesiones; (Adición P. O. No. 93, 24-XI-23)
 
@@ -1010,7 +1010,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES DE 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS SEIS DÍAS DEL MES DE FEBRERO DEL AÑO DOS MIL NUEVE.
 
-A T E N T A M E N T E LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. MIGUEL MARTÍNEZ PEÑALOZA.
 
@@ -1046,7 +1046,7 @@ REFORMA, ADICIONA Y DEROGA
 
 • Ley que reforma, adiciona y deroga diversas disposiciones de la Ley de Turismo del Estado de Querétaro: publicada el 14 de junio de 2019 (P. O. No. 48)
 
-• Ley que adiciona la Ley de Turismo del Estado de Querétaro y la Ley de Fomento a la Actividad Artesanal en el Estado de Querétaro: publicada el 17 de enero de 2020 (P. O. No.
+• Ley que adiciona la Ley de Turismo del Estado de Querétaro y la Ley de Fomento a la Actividad Artesanal en el Estado de Querétaro: publicada el 17 de enero de 2020 (P. O. No. 3)
 
 • Ley que reforma, adiciona y deroga diversas disposiciones de la administración pública del Estado de Querétaro: publicada el 30 de septiembre de 2021 (P. O. No. 87)
 

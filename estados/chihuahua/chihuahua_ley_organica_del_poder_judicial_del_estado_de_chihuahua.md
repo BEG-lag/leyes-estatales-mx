@@ -2766,7 +2766,7 @@ Las Juezas y Jueces laborales conocerán de los conflictos individuales y colect
 
 ###### Artículo 223.
 
-Las Juezas y Jueces especializados en violencia de género, adscritos al Tribunal Mixto Especializado en Violencia de Género, tendrán competencia mixta en las materias familiar y penal, con las facultades y atribuciones establecidas en esta Ley Orgánica, en su Reglamento, en los acuerdos y lineamientos respectivos y demás instrumentos aplicables a dichas materias.
+Las Juezas y Jueces especializados en violencia de género, adscritos al Tribunal Mixto Especializado en Violencia de Género, tendrán competencia mixta en las materias familiar y penal, con las facultades y atribuciones establecidas en esta Ley Orgánica, en su Reglamento, en los acuerdos y lineamientos respectivos y demás instrumentos aplicables a dichas materias.
 
 ###### Artículo 224.
 
@@ -4560,7 +4560,7 @@ El estímulo por concepto de antigüedad para el personal sindicalizado se sujet
 
 ###### Artículo 391.
 
-El Órgano de Administración establecerá, de acuerdo con el presupuesto y mediante disposiciones generales, un sistema de estímulos y recompensas para las personas servidoras públicas del Poder Judicial. Dicho sistema podrá incluir estímulos económicos y tomará en cuenta el desempeño en el ejercicio de su función, los cursos realizados dentro del Poder Judicial, la antigüedad, grado académico, arraigo y los demás que estime necesarios. El Órgano de Administración estimulará y recompensará a las personas servidoras públicas del Poder Judicial que se distingan por la eficiencia en el ejercicio de su trabajo, espíritu de servicio, asistencia y puntualidad, además de lo que establece la presente Ley Orgánica en materia de carrera judicial.
+El Órgano de Administración establecerá, de acuerdo con el presupuesto y mediante disposiciones generales, un sistema de estímulos y recompensas para las personas servidoras públicas del Poder Judicial. Dicho sistema podrá incluir estímulos económicos y tomará en cuenta el desempeño en el ejercicio de su función, los cursos realizados dentro del Poder Judicial, la antigüedad, grado académico, arraigo y los demás que estime necesarios. El Órgano de Administración estimulará y recompensará a las personas servidoras públicas del Poder Judicial que se distingan por la eficiencia en el ejercicio de su trabajo, espíritu de servicio, asistencia y puntualidad, además de lo que establece la presente Ley Orgánica en materia de carrera judicial.
 
 ## TRANSITORIOS
 

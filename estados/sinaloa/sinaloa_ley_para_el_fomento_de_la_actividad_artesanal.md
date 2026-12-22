@@ -327,5 +327,3 @@ JAVIER LIZARRAGA MERCADO
 El Secretario de Turismo
 
 MARCO ANTONIO GARCÍA CASTRO
-
-\---------------------------------------------------

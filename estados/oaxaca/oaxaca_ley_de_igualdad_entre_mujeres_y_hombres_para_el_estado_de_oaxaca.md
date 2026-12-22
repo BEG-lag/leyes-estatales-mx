@@ -160,7 +160,7 @@ IX. Implementar en la Administración Pública Estatal, un Enlace, Dirección o 
 
 X. Los demás que esta Ley y otros ordenamientos aplicables le confieren.
 
-2018 y publicado en el Periódico Oficial número 45 Décima Sección del 10 de noviembre del 2018)
+*Artículo reformado mediante decreto número 1635, aprobado por la LXIII Legislatura el 25 de septiembre del 2018 y publicado en el Periódico Oficial número 45 Décima Sección del 10 de noviembre del 2018*
 
 *Artículo reformado mediante decreto número 1678, aprobado por la LXIII Legislatura el 30 de octubre del 2018 y publicado en el Periódico Oficial número 45 Décima Sección del 10 de noviembre del 2018*
 
@@ -588,7 +588,7 @@ IX. Contribuir a un reparto equilibrado de las responsabilidades familiares entr
 
 *Fracción adicionada mediante decreto número 1303, aprobado el 1 de septiembre del 2015 y publicado en el Periódico Oficial Extra del 15 de octubre del 2015*
 
-2018 y publicado en el Periódico Oficial número 45 Décima Sección del 10 de noviembre del 2018)
+*Artículo reformado mediante decreto número 1635, aprobado por la LXIII Legislatura el 25 de septiembre del 2018 y publicado en el Periódico Oficial número 45 Décima Sección del 10 de noviembre del 2018*
 
 #### CAPÍTULO QUINTO · DE LA ELIMINACIÓN DE ESTEREOTIPOS DISCRIMINATORIOS SEXISTAS
 
@@ -738,7 +738,7 @@ ARTÍCULO ÚNICO.- Se REFORMAN los artículos 1,2,3,4,5,10 la fracción II del a
 
 ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Oaxaca.
 
-APROBADO EL 25 DE SEPTIEMBRE DEL 2018 PUBLICADO EN EL PERIÓDICO OFICIAL NÚMERO 45 DÉCIMA SECCIÓN
+DECRETO NÚMERO 1635 APROBADO EL 25 DE SEPTIEMBRE DEL 2018 PUBLICADO EN EL PERIÓDICO OFICIAL NÚMERO 45 DÉCIMA SECCIÓN
 
 DEL 10 DE NOVIEMBRE DEL 2018
 
@@ -764,7 +764,7 @@ SEGUNDO.- El presente Decreto entrará en vigor al día siguiente de su publicac
 
 TERCERO.- Se derogan todas aquellas disposiciones de igual o menor jerarquía, que se opongan al presente Decreto, aun cuando no estén expresamente derogadas.
 
-APROBADO POR LA LXIV LEGISLATURA EL 19 DE JUNIO DEL 2019 PUBLICADO EN EL PERIÓDICO OFICIAL NÚMERO 33 QUINTA SECCIÓN
+DECRETO NÚMERO 655 APROBADO POR LA LXIV LEGISLATURA EL 19 DE JUNIO DEL 2019 PUBLICADO EN EL PERIÓDICO OFICIAL NÚMERO 33 QUINTA SECCIÓN
 
 DE FECHA 17 DE AGOSTO DEL 2019
 
@@ -787,6 +787,8 @@ SEGUNDO.- El Honorable Congreso del Estado Libre y Soberano de Oaxaca, en uso de
 TERCERO.- La Secretaría General de Gobierno del Estado de Oaxaca, girará circular para notificar el contenido de la presente disposición; a partir de su notificación correspondiente a todas las dependencias públicas del Gobierno del Estado de Oaxaca.
 
 CUARTO.- Las autoridades del Gobierno del Estado de Oaxaca, en su respectivo ámbito de competencia, contarán con un plazo de un año contado a partir de la entrada en vigor del presente Decreto, para modificar las disposiciones reglamentarias de igual o menor jerarquía en materia de igualdad entre mujeres y hombres, a fin de lograr el cabal cumplimiento y objetivo del presente Decreto.
+
+DECRETO NÚMERO 2270
 
 APROBADO POR LA LXIV LEGISLATURA DEL ESTADO EL 27 DE ENERO DEL 2021 PUBLICADO EN EL PERIÓDICO OFICIAL NÚMERO 11 DÉCIMO OCTAVA SECCIÓN DE FECHA 13 DE MARZO DEL 2021
 
@@ -820,7 +822,7 @@ PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicac
 
 SEGUNDO.- Publíquese en el Periódico Oficial del Gobierno del Estado de Oaxaca.
 
-APROBADO POR LA LXIV LEGISLATURA EL 29 DE SEPTIEMBRE DEL 2021 PUBLICADO EN EL PERIÓDICO OFICIAL NÚMERO 46 SÉPTIMA SECCIÓN DE FECHA 13 DE NOVIEMBRE DEL 2021
+DECRETO NÚMERO 2817 APROBADO POR LA LXIV LEGISLATURA EL 29 DE SEPTIEMBRE DEL 2021 PUBLICADO EN EL PERIÓDICO OFICIAL NÚMERO 46 SÉPTIMA SECCIÓN DE FECHA 13 DE NOVIEMBRE DEL 2021
 
 ARTÍCULO ÚNICO.- Se REFORMA la fracción III del artículo 28; y se ADICIONA la fracción XII, recorriéndose las subsecuentes al artículo 13 de la Ley de Igualdad entre Mujeres y Hombres para el Estado de Oaxaca.
 
@@ -853,6 +855,8 @@ ARTÍCULO ÚNICO.- Se ADICIONAN la fracción III recorriéndose las subsecuentes
 PRIMERO.- Publíquese en el Periódico Oficial del Gobierno del Estado de Oaxaca.
 
 SEGUNDO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Oaxaca.
+
+DECRETO NÚMERO 1555
 
 APROBADO POR LA LXV LEGISLATURA DEL ESTADO EL 27 DE SEPTIEMBRE DEL 2023 PUBLICADO EN EL PERIÓDICO OFICIAL NÚMERO 41 OCTAVA SECCIÓN
 

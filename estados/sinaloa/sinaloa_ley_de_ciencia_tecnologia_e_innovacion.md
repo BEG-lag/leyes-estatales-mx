@@ -1082,9 +1082,7 @@ El Secretario de Desarrollo Económico
 
 C. Eduardo Ortiz Hernández
 
-\------
-
-TRANSITORIOS DE LAS REFORMAS
+**TRANSITORIOS DE LAS REFORMAS**
 
 (Decreto No. 568, publicado en el P.O. No. 080 del 01 de julio de 2016).
 

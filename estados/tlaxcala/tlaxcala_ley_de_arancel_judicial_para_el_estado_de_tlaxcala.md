@@ -386,11 +386,11 @@ Cuando tengan que trabajar fuera del lugar de su residencia, además de les (sic
 
 ## TRANSITORIOS
 
-Art. 1°.- Se derogan todas las leyes arancelarias de orden judicial expedidas con anterioridad.
+Artículo 1°.- Se derogan todas las leyes arancelarias de orden judicial expedidas con anterioridad.
 
-Art. 2°.- Esta Ley de Arancel Judicial, comenzará a surtir sus efectos desde el día siguiente de su publicación en el Periódico Oficial.
+Artículo 2°.- Esta Ley de Arancel Judicial, comenzará a surtir sus efectos desde el día siguiente de su publicación en el Periódico Oficial.
 
-Art. 3°.- Los asuntos que a la fecha en que se publique esta Ley se estén tramitando, se regirán conforme al Arancel derogado, hasta su terminación, para cuyo único efecto estará en vigor.
+Artículo 3°.- Los asuntos que a la fecha en que se publique esta Ley se estén tramitando, se regirán conforme al Arancel derogado, hasta su terminación, para cuyo único efecto estará en vigor.
 
 Al Ejecutivo para que lo sancione y mande publicar.
 

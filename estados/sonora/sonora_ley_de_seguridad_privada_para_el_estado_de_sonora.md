@@ -764,7 +764,7 @@ A P E N D I C E
 
 LEY No. 196.-B. O. 43 Sección VI, de fecha 27 de noviembre de 2017.
 
-I N D I C E
+INDICE
 
 LEY DE SEGURIDAD PRIVADA PARA EL ESTADO DE SONORA 12
 

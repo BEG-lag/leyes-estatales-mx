@@ -1150,7 +1150,7 @@ Juan Sabines Guerrero, Gobernador del Estado.-Noé Castañón León, Secretario 
 
 *REFORMA PUBLICADA EN EL P.O. NÚM. 343-2ª. SECC. TOMO III DE FECHA 24 DE ENERO DE 2018*
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

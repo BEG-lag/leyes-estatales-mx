@@ -120,8 +120,6 @@ Pesos
 
 I. Museo de los Pintores Oaxaqueños (MUPO): a 100.00
 
-)
-
 II. Museo de Arte Popular “Oaxaca” (MEAPO): 50.00
 
 III. Museo Oaxaqueño de Arqueología “Ervin 50.00
@@ -3562,7 +3560,11 @@ UMA
 
 VI. Estación de Transferencia y Centro Integral de Revalorización de Residuos Sólidos Urbanos:
 
-a) Traslado y Disposición Final de Residuos Sólidos Urbanos, por tonelada:
+a) Traslado y Disposición Final de Residuos
+
+7.05
+
+Sólidos Urbanos, por tonelada:
 
 *Artículo adicionado mediante decreto número 881, aprobado por la LXIV Legislatura el 10 de diciembre de 2019 y publicado en el Periódico Oficial Extra del 24 de diciembre de 2019*
 
@@ -5790,7 +5792,7 @@ SEGUNDO. Se abroga la Ley Estatal de Derechos publicada en la Segunda Sección d
 
 N . d e l E .
 
-A c o n t i n u a c i ó n s e t r a n s c r i b e n l o s d e c r e t o s d e r e f o r m a d e l a L e y E s t a t a l d e D e r e c h o s d e l E s t a d o d e O a x a c a .
+A continuación se transcriben los decretos de reforma de la Ley Estatal de Derechos del Estado de Oaxaca.
 
 DECRETO NÚMERO 1501 APROBADO POR LA LXIII LEGISLATURA EL 14 DEJUNIO DEL 2018 PUBLICADO EN EL PERIÓDICO OFICIAL NÚMERO 26 TERCERA SECCIÓN DEL 30 DE JUNIO DEL 2018
 
@@ -5882,7 +5884,7 @@ DECRETO NÚMERO 19 APROBADO POR LA LXVI LEGISLATURA DEL ESTADO EL 10 DE DICIEMBR
 
 ARTÍCULO ÚNICO: SE REFORMAN los conceptos de las fracciones IV y V del artículo 8; la cuota del inciso d) de la fracción I del artículo 9; el concepto de la fracción V del artículo 11; el encabezado de cobro “Mes” para quedar como “Recorrido”, la cuota de la fracción IV y la fracción VI del artículo 12; el párrafo segundo del artículo 13; las cuotas de los incisos a), b), c), e), f), g), h), i) y j) y los conceptos de los incisos g) e i) de la fracción I, el encabezado de cobro “M2” para quedar como “24 Horas”, los incisos b) y c) de la fracción II del artículo 14; las cuotas de los incisos a) y b) de la fracción II del artículo 15; las fracciones I, II, III, el concepto de la VI y las fracciones VII, IX y X del artículo 18; el encabezado de cobro “1 mes” para quedar como “Turno de 24 horas, por 1 mes”, aplicable a las fracciones I, II y III, las cuotas de los incisos a), b) y e), los conceptos de los incisos c) y g) de la fracción I, las cuotas de los incisos a), b) y c) de la fracción IV del artículo 20; el encabezado de cobro “3 a 6 aulas”, “7 a 12 aulas” y “13 y más aulas” para quedar como “Número de UMA”, la cuota del inciso a) y el inciso b) de la fracción I, la cuota de la fracción II, el párrafo primero y los incisos a), c), d) y e) de la fracción III y la fracción VI del artículo 22; el párrafo primero de la fracción VI del artículo 24; el concepto del numeral 6 del inciso c) de la fracción II del artículo 32 Bis; las fracciones I, III, IV, los conceptos de las fracciones XXIV y XXVI del artículo 35; los párrafos primero, tercero y cuarto del artículo 38; las cuotas de los incisos b), c), g) y h) de la fracción I del artículo 40 A; el concepto del inciso q), el inciso v) y el concepto del inciso w) de la fracción I, los conceptos de los incisos b), c) y d) de la fracción II, las cuotas de los incisos b) y g) de la fracción III del artículo 42 A; el concepto de la fracción IV, la fracción VII, las cuotas de los incisos b) y c) de la fracción VIII, las fracciones IX y X, y las cuotas de las fracciones XIV y XV del artículo 47; la cuota de la fracción VIII del artículo 50; las cuotas de las fracciones III y IX del artículo 51; las cuotas de las fracciones I y II, y la fracción XII del artículo 52; la cuota de la fracción I del artículo 53; la cuota de la fracción I del artículo 54; la cuota de la fracción I del artículo 55; la cuota de la fracción I del artículo 56; la cuota de la fracción I del artículo 56 Bis y la cuota del inciso a) de la fracción I del artículo 57; SE ADICIONAN la fracción VI y un segundo párrafo al artículo 11; la fracción IX al artículo 12; la fracción VIII y se recorre en su orden la actual VIII como IX con los incisos a) y b) al artículo 13; al encabezado de cobro “Hora” a la fracción I, los incisos d), e), f) y g) a la fracción II y la fracción III al artículo 14; el inciso a la fracción II del artículo 15; el artículo 15 Bis; el encabezado de cobro para quedar como “Número de UMA” aplicables a las fracciones IV, V, VI, VII, IX y X del artículo 18; la fracción X al artículo 21; los incisos f), g), h), i), j), k) y l) a la fracción III del artículo 22; el inciso b) a la fracción IX del artículo 27; los incisos a), b) y c) a la fracción I, los incisos a), b) y c) a la fracción III, los incisos a) y b) a la fracción IV y las fracciones XXVIII, XXIX y XXX al artículo 35; el inciso b) a la fracción IV del artículo 42 A; un segundo párrafo al artículo 47 y el CAPÍTULO XVII denominado “SECRETARÍA DE EDUCACIÓN PÚBLICA” al TÍTULO TERCERO con un artículo 47 Bis; SE DEROGAN la fracción I del artículo 12; el inciso d) de la fracción I del artículo 14; las fracciones VIII, XI, XII y XIII del artículo 18; los incisos c) de la fracción I y b) de la fracción III y las fracciones IV, V, VII y VIII del artículo 22; las fracciones IX, XXII y XXIII del artículo 35; los incisos e) y f) de la fracción II y el inciso b) de la fracción V del artículo 42 A; los incisos a), b), c) y d) de la fracción X y las fracciones XI, XII y XIII del artículo 47 y el artículo 49, todos de la Ley Estatal de Derechos de Oaxaca.
 
-**T R A N S I T O R I O S :**
+**TRANSITORIOS:**
 
 PRIMERO: Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado.
 

@@ -194,7 +194,7 @@ La Contraloría podrá celebrar convenios con los diferentes Ayuntamientos, que 
 
 Las atribuciones conferidas a la Contraloría en esta Ley, serán ejercidas por los Órganos Internos de Control Municipal, cuando las obras públicas se realicen por los Ayuntamientos con sus propios recursos.
 
-*Artículo reformado mediante decreto número 2758, aprobado por la LXIV Legislatura del Estado el 22 de septiembre del 2021 y publicado en el Periódico Oficial número 42 Quinta sección de fecha 16 de octubre del*
+*Artículo reformado mediante decreto número 2758, aprobado por la LXIV Legislatura del Estado el 22 de septiembre del 2021 y publicado en el Periódico Oficial número 42 Quinta sección de fecha 16 de octubre del 2021*
 
 ###### Artículo 15.
 
@@ -710,7 +710,7 @@ XXIV.- Las condiciones de pago para obra contratada, con base a precios unitario
 
 *Artículo reformado mediante decreto número 2758, aprobado por la LXIV Legislatura del Estado el 22 de septiembre del 2021 y publicado en el Periódico Oficial número 42 Quinta sección de fecha 16 de octubre del 2021*
 
-*Artículo reformado mediante decreto número 2860, aprobado por la LXIV Legislatura del Estado el 22 de octubre del 2021 y publicado en el Periódico Oficial número 47 Quinta sección de fecha 20 de noviembre del*
+*Artículo reformado mediante decreto número 2860, aprobado por la LXIV Legislatura del Estado el 22 de octubre del 2021 y publicado en el Periódico Oficial número 47 Quinta sección de fecha 20 de noviembre del 2021*
 
 ###### Artículo 32.
 
@@ -1372,7 +1372,7 @@ III.- En el caso de que no se rindan las aclaraciones solicitadas o no se corrij
 
 *Artículo reformado mediante decreto número 864, aprobado por la LXIV Legislatura el 4 de diciembre de 2019 y publicado en el Periódico Extra del 30 de diciembre del 2019*
 
-*Artículo reformado mediante decreto número 2758, aprobado por la LXIV Legislatura del Estado el 22 de septiembre del 2021 y publicado en el Periódico Oficial número 42 Quinta sección de fecha 16 de octubre del*
+*Artículo reformado mediante decreto número 2758, aprobado por la LXIV Legislatura del Estado el 22 de septiembre del 2021 y publicado en el Periódico Oficial número 42 Quinta sección de fecha 16 de octubre del 2021*
 
 ###### Artículo 85.
 

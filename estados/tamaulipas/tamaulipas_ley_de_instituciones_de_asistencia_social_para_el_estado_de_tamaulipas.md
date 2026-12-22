@@ -625,7 +625,7 @@ Por tanto, mando se imprima, publique, circule y se le dé el debido cumplimient
 
 Dado en la residencia del Poder Ejecutivo, en Ciudad Victoria, capital del Estado de Tamaulipas, a los cinco días del mes de diciembre de mil novecientos noventa.- El Gobernador Constitucional del Estado, ING. AMÉRICO VILLARREAL GUERRA.- El Secretario General de Gobierno, LIC. ANÍBAL PÉREZ VARGAS.- Rúbricas.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. LXIV-144, DEL 7 DE OCTUBRE DE 2020 Y PUBLICADO EN EL PERIÓDICO OFICIAL EDICIÓN VESPERTINA No. 125, DEL 15 DE OCTUBRE DE 2020.
 

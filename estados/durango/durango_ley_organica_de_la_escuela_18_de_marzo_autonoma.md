@@ -99,8 +99,6 @@ Enrique Calderón R.- El Srio. Gral. de Gobierno.- Lic. Raymundo Álvarez R.- R�
 
 DECRETO 414. 41 LEGISLATURA. PERIÓDICO OFICIAL 39, FECHA 1940/05/16.
 
-\------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 176. 54 LEGISLATURA. PERIÓDICO OFICIAL 34, FECHA 1980/04/27.
 
 REFORMA LOS ARTÍCULOS 1, 2, 3, 4, 5, 6 Y 7.

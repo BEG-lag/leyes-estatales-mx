@@ -4,7 +4,7 @@ slug: jalisco_ley_de_ingresos_del_municipio_de_huejucar_jalisco_para_el_ejercici
 kind: ley
 jurisdiction: Jalisco
 last_reform: '2025-12-25'
-articles: 101
+articles: 102
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Ingresos/Ley%20de%20Ingresos%20del%20Municipio%20de%20Huej%C3%BAcar,%20Jalisco%20para%20el%20ejercicio%20fiscal%202026-300126.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
@@ -2917,7 +2917,11 @@ VIII. Por contravención a las disposiciones de la Ley de Protección Civil del 
 
 ###### Artículo 91.
 
-A quienes adquieran bienes muebles o inmuebles, contraviniendo lo dispuesto en el artículo 301 de la Ley de Hacienda Municipal en vigor, se les sancionará con una multa, de: \$556.31 a \$7,788.30 Artículo 92.- Por violaciones a la Ley de Gestión Integral de los Residuos del Estado de Jalisco, se aplicarán las siguientes sanciones:
+A quienes adquieran bienes muebles o inmuebles, contraviniendo lo dispuesto en el artículo 301 de la Ley de Hacienda Municipal en vigor, se les sancionará con una multa, de: \$556.31 a \$7,788.30
+
+###### Artículo 92.
+
+Por violaciones a la Ley de Gestión Integral de los Residuos del Estado de Jalisco, se aplicarán las siguientes sanciones:
 
 a) Por realizar la clasificación manual de residuos en los rellenos sanitarios;
 

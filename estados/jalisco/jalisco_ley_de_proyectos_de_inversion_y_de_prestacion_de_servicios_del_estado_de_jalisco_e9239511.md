@@ -565,7 +565,7 @@ Se tomarán en consideración para evaluar las propuestas, los mecanismos y solu
 
 ###### Artículo 38.
 
-El Comité de Adjudicación podrá́ adjudicar proyectos, a través del procedimiento de invitación a cuando menos tres personas o adjudicación directa, sin sujetarse al proceso de licitación pública a que se refiere esta ley, en los siguientes casos:
+El Comité de Adjudicación podrá adjudicar proyectos, a través del procedimiento de invitación a cuando menos tres personas o adjudicación directa, sin sujetarse al proceso de licitación pública a que se refiere esta ley, en los siguientes casos:
 
 I. Que en el mercado sólo exista un posible oferente, o se trate de una persona que posea la titularidad exclusiva de las patentes, derechos de autor u otros derechos exclusivos;
 
@@ -787,9 +787,9 @@ Para el desarrollo de un proyecto, las entidades podrán conceder el uso, usufru
 
 Las Entidades podrán adquirir bienes, contratar trabajos y/o estudios previos así como servicios de asesoría que requieran para implementar los Proyectos de conformidad con los procedimientos de contratación previstos en esta Ley, cubriendo con cargo a sus respectivos presupuestos autorizados los gastos necesarios para tales efectos. El importe de estos gastos de proyección, planeación y estructuración preliminares se podrán incluir dentro de las contraprestaciones exigibles al proveedor, en cuyo caso su financiamiento deberá incluirse en las proyecciones financieras del proyecto.
 
-La dependencia o entidad podrá́ optar por celebrar contratos citados a través de invitación a cuando menos tres personas, o mediante adjudicación directa, en adición a los supuestos previstos en la citada Ley de Compras Gubernamentales, Enajenaciones y Contratación de Servicios del Estado de Jalisco y sus Municipios.
+La dependencia o entidad podrá optar por celebrar contratos citados a través de invitación a cuando menos tres personas, o mediante adjudicación directa, en adición a los supuestos previstos en la citada Ley de Compras Gubernamentales, Enajenaciones y Contratación de Servicios del Estado de Jalisco y sus Municipios.
 
-No será́ necesaria la autorización del Comité́ de Adquisiciones, Arrendamientos y Servicios del Sector Público de la dependencia o entidad contratante, siempre que el monto de los honorarios pactados no exceda del equivalente al cuatro por ciento del costo total estimado del proyecto, ni del equivalente a nueve millones quinientas mil Unidades de Inversión, lo que resulte menor.
+No será necesaria la autorización del Comité de Adquisiciones, Arrendamientos y Servicios del Sector Público de la dependencia o entidad contratante, siempre que el monto de los honorarios pactados no exceda del equivalente al cuatro por ciento del costo total estimado del proyecto, ni del equivalente a nueve millones quinientas mil Unidades de Inversión, lo que resulte menor.
 
 Los servicios de asesoría vinculados a la estructuración de asociaciones público privadas se deberán adjudicar a despachos o asesores que acrediten experiencia en proyectos o esquemas de contratación pública similares a los regulados por esta Ley, preferentemente en proyectos ya concluidos y en operación.
 
@@ -991,7 +991,7 @@ Lic. Fernando Antonio Guzmán Pérez Peláez
 
 ARTÍCULOS TRANSTORIOS DE DECRETOS DE REFORMA
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25511/LX/15
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25511/LX/15**
 
 Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -1001,13 +1001,13 @@ Tercero. La Secretaría de Planeación, Administración y Finanzas dentro de los
 
 Cuarto. Los contratos de asociación público privada celebrados con anterioridad a la entrada en vigor del presente Decreto, se regularán por las disposiciones vigentes al momento de su iniciación.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27259/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27259/LXII/19**
 
 PRIMERO. El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28784/LXIII/22
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28784/LXIII/22**
 
 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 

@@ -2930,7 +2930,7 @@ C. José Héctor Hernán Malavé Gamboa, Diputado Presidente.- C. Landy María V
 
 DECRETO 204, QUE ADICIONÓ UN PÁRRAFO CUARTO AL ARTÍCULO 64 DE LA LEY DE SALUD PARA EL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 1886 SEGUNDA SECCIÓN DE FECHA 15 DE MARZO DE 2023.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2960,7 +2960,7 @@ C. María Violeta Bolaños Rodríguez, Diputada Presidenta. - C. Genoveva Morale
 
 DECRETO 243, QUE ADICIONÓ UNA FRACCIÓN IV AL ARTÍCULO 32 DE LA LEY DE SALUD PARA EL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 1965 SEGUNDA SECCIÓN DE FECHA 13 DE JULIO DE 2023.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. - El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
@@ -2970,7 +2970,7 @@ C. Maricela Flores Moo, Diputada Presidenta. Rúbrica.- C. Liliana Idalí Sosa H
 
 DECRETO 269, QUE REFORMÓ LA FRACCIÓN X DEL ARTÍCULO 26 DE LA LEY DE SALUD PARA EL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 2041 TERCERA SECCIÓN DE FECHA 31 DE OCTUBRE DE 2023.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo Primero.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
@@ -2982,7 +2982,7 @@ C. Irayde del Carmen Avilez Kantún, Diputada Presidenta. Rúbrica.- C. Genoveva
 
 DECRETO 275, QUE REFORMÓ EL INCISO L) DEL PÁRRAFO SEGUNDO DE LA FRACCIÓN I DEL ARTÍCULO 2 Y EL ARTÍCULO 187 Y, SE ADICIONARON LAS FRACCIONES I BIS Y III BIS AL ARTÍCULO 62 Y LA FRACCIÓN XIV BIS AL ARTÍCULO 186 DE LA LEY DE SALUD PARA EL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 2053 TERCERA SECCIÓN DE FECHA 22 DE NOVIEMBRE DE 2023.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
@@ -2992,7 +2992,7 @@ Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Franc
 
 C. Irayde del Carmen Avilez Kantún, Diputada Presidenta. Rúbrica.- C. Genoveva Morales Fuentes, Diputada Secretaria. Rúbrica.- C. Abigaíl Gutiérrez Morales, Diputada Secretaria. Rúbrica.- - - - - - - - - - DECRETO 278, QUE REFORMÓ EL PÁRRAFO PRIMERO DEL ARTÍCULO 63; LA FRACCIÓN II DEL ARTÍCULO 115; LA FRACCIÓN III DEL ARTÍCULO 116 Y LOS ARTÍCULOS 117 Y 118 DE LA LEY DE SALUD PARA EL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 2057 SEGUNDA SECCIÓN DE FECHA 28 DE NOVIEMBRE DE 2023.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Primero.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
@@ -3006,7 +3006,7 @@ C. Irayde del Carmen Avilez Kantún, Diputada Presidenta. Rúbrica.- C. Genoveva
 
 DECRETO 280, QUE ADICIONÓ EL ARTÍCULO 68 BIS DE LA LEY DE SALUD PARA EL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 2057 SEGUNDA SECCIÓN DE FECHA 28 DE NOVIEMBRE DE 2023.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo Primero.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 

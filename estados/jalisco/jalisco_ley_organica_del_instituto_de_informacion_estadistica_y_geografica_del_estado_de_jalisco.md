@@ -467,7 +467,7 @@ Arturo Zamora Jiménez
 
 (rúbrica)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27382/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27382/LXII/19**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

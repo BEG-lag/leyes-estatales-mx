@@ -670,7 +670,7 @@ Martha Lilia Chávez González, diputado secretaria.—Rúbrica.
 
 Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/000876 de los diputados Presidente y Secretario de la Sexagésima Segunda Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los ocho días del mes de mayo del año dos mil trece.
 
-A t e n t a m e n t e Sufragio efectivo. No reelección Dr. Javier Duarte de Ochoa Gobernador del Estado Rúbrica.
+Atentamente Sufragio efectivo. No reelección Dr. Javier Duarte de Ochoa Gobernador del Estado Rúbrica.
 
 folio 640 NOTA DEL EDITOR:
 
@@ -686,7 +686,9 @@ QUE ADICIONA UN PÁRRAFO TERCERO AL ARTÍCULO 345 Y REFORMA EL PÁRRAFO SEGUNDO 
 
 1 ARTÍCULO TERCERO. Se agrega la Fracción V, recorriéndose en su orden las fracciones subsecuentes, del Artículo 6 de la Ley de Medios Alternativos para la Solución de Conflictos del Estado de Veracruz de Ignacio de la Llave.
 
-TRANSITORIOS ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave DECRETO: https://sisdti.segobver.gob.mx/siga/doc\_gaceta.php?id=314
+**TRANSITORIOS**
+
+ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave DECRETO: https://sisdti.segobver.gob.mx/siga/doc\_gaceta.php?id=314
 
 DECRETO 766 G.O. 29 DE NOVIEMBRE DE 2018
 
@@ -708,7 +710,9 @@ VIOLENCIA FAMILIAR O DE GÉNERO CONTRA LAS MUJERES Y NIÑAS
 
 3 ARTÍCULO SEGUNDO. Se adiciona un último párrafo al artículo 6 de la Ley de Medios Alternativos para la Solución de Conflictos del Estado de Veracruz de Ignacio de la Llave.
 
-TRANSITORIOS PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado de Veracruz de Ignacio de la Llave.
+**TRANSITORIOS**
+
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado de Veracruz de Ignacio de la Llave.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
@@ -720,7 +724,9 @@ POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE MEDIOS AL
 
 ARTÍCULO ÚNICO. Se reforman los artículos 34, las fracciones I y II del 37, la denominación del Capítulo VII, 38, el párrafo primero, las fracciones III, VI, IX y X del 39, 40, 41, 42 y el párrafo primero, las fracciones I, II, III, IV, VI, VIII, IX, X, XIII y XIV Reforma del 43; y se adicionan el artículo 12 Bis, un párrafo segundo al artículo 37 número recorriéndose el actual como subsecuente, las fracciones XI y XII al artículo 39, los artículos 39 Bis, 39 Ter, 39 Quater, las fracciones VII, VIII y IX al artículo 40, y las 4 fracciones XV a XXIII al artículo 43; todos de la Ley de Medios Alternativos para la Solución de Conflictos del Estado de Veracruz de Ignacio de la Llave;
 
-TRANSITORIOS Primero. Publíquese el presente Decreto en la Gaceta Oficial, Órgano de Gobierno del Estado.
+**TRANSITORIOS**
+
+Primero. Publíquese el presente Decreto en la Gaceta Oficial, Órgano de Gobierno del Estado.
 
 Segundo. El presente Decreto entrará en vigor al día siguiente de su publicación. Tercero. Al inicio de la vigencia del presente Decreto, las personas que en su caso ocupen la titularidad de la Dirección General y de las unidades administrativas de mando o dirección en el Centro Estatal, continuarán en su encargo hasta en tanto no se realicen los nombramientos correspondientes en términos del presente Decreto, con la posibilidad de ser consideradas por la autoridad competente para permanecer en dichas responsabilidades en los términos de la nueva normatividad.
 

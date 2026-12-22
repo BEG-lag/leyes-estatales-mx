@@ -40,6 +40,8 @@ IV.- Promover la cultura tecnológica, científica y humanística estatal, nacio
 
 V.- Desarrollar funciones de vinculación con los sectores público, privado y social para contribuir con el desarrollo de la comunidad;
 
+1 Artículo reformado el 01/dic/2016.
+
 2 Fracción reformada el 01/dic/2016.
 
 3 Fracción reformada el 28/ago/2009 4 Fracción reformada el 28/ago/2009; y el 01/dic/2016.
@@ -322,7 +324,7 @@ Las asociaciones de alumnos que se constituyan en la Institución, serán indepe
 
 ## TRANSITORIOS
 
-(Del Decreto que expide la Ley que crea la Universidad Tecnológica de Puebla, publicado en el Periódico Oficial el 8 de noviembre de 1994, Tomo CCLI, Número 38, Segunda Sección).
+**(Del Decreto que expide la Ley que crea la Universidad Tecnológica de Puebla, publicado en el Periódico Oficial el 8 de noviembre de 1994, Tomo CCLI, Número 38, Segunda Sección).**
 
 Primero. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

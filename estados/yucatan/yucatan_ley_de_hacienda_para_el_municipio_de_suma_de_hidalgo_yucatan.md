@@ -1210,7 +1210,7 @@ DECRETO 565
 
 Publicado el 31 de diciembre de 2004
 
-**T R A N S I T O R I O**
+**TRANSITORIO**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -1230,7 +1230,7 @@ EL SECRETARIO GENERAL DEL GOBIERNO
 
 ABOG. PEDRO FRANCISCO RIVAS GUTIÉRREZ
 
-D E C R E T O 154
+DECRETO 154
 
 Publicado en el Diario Oficial del Estado el 27 de Diciembre de 2008
 
@@ -1258,7 +1258,7 @@ C. ROLANDO RODRIGO ZAPATA BELLO
 
 SECRETARIO GENERAL DE GOBIERNO
 
-D E C R E T O 429
+DECRETO 429
 
 Publicado en el Diario Oficial del Estado el 28 de Diciembre de 2016
 

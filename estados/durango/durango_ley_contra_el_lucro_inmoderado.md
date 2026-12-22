@@ -70,8 +70,6 @@ Dado en el Palacio del Poder Ejecutivo, en Victoria de Durango, Dgo., a los 12 d
 
 DECRETO 14. 41 LEGISLATURA. PERIÓDICO OFICIAL 49. FECHA 1947/12/18.
 
-\-------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 64, LXVII LEGISLATURA, PERIODICO OFICIAL No 19 DE FECHA 5 DE MARZO DE 2017.
 
 ARTÍCULO ÚNICO: Se reforman los artículos 3 en su primer párrafo, 5, 6 en su primer párrafo y 7 todos de la Ley Contra el Lucro Inmoderado, para quedar como sigue:

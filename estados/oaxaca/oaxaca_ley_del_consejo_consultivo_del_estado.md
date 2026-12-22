@@ -118,7 +118,7 @@ Sufragio Efectivo. No Reelección.- El Respeto al Derecho Ajeno es la Paz.- Oaxa
 
 N. del E.
 
-ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMA DE LA LEY DEL CONSEJO CONSULTIVO DEL ESTADO.
+**ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMA DE LA LEY DEL CONSEJO CONSULTIVO DEL ESTADO.**
 
 DECRETO No. 1139 Aprobado el 21 de marzo del 2012 Pendiente su publicación en el Periódico Oficial
 

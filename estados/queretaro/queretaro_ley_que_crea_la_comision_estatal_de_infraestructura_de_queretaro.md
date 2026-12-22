@@ -242,7 +242,7 @@ III. Implementar los mecanismos internos que prevengan actos u omisiones que pud
 
 IV. Presentar denuncias por hechos que las leyes señalen como delitos ante las instancias competentes; y (Ref. P. O. No. 87, 30-IX-21)
 
-V. Las demás que establezcan otras disposiciones aplicables. (Ref. P. O. No. 87, 30-IX-
+V. Las demás que establezcan otras disposiciones aplicables. (Ref. P. O. No. 87, 30-IX- 21)
 
 El órgano Interno de Control, se integrará conforme lo determinen las disposiciones legales vigentes. (Ref. P. O. No. 87, 30-IX-21)
 

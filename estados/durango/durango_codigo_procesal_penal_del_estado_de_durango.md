@@ -4964,13 +4964,11 @@ DIP. MARIBEL AGUILERA CHÁIREZ, PRESIDENTE.- DIP. RENÉ CARREÓN GÓMEZ, SECRETA
 
 DECRETO 232, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 11 EXTRAORDINARIO, DE FECHA 05/12/2008
 
-\----------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 283, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 50, DE FECHA 21 DE JUNIO DE 2009.
 
 SE REFORMAN LOS ARTÍCULOS: 139 FRACCIÓN II; 167 PÁRRAFOS CUARTO Y SEXTO; 176 PRIMER PÁRRAFO; 212; 219; 242; 258 PRIMER PÁRRAFO; 326 FRACCIÓN III; 418 PRIMER PÁRRAFO Y 475 FRACCIÓN III.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo Primero.- Publicación.
 
@@ -4990,8 +4988,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTA.- DIP. JUAN MORENO ESPINOZA, SECRETARIO.- DIP. MA. DE LOURDES BAYONA CALDERÓN, SECRETARIA.- RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 415, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 47, DE FECHA 10 DE DICIEMBRE DE 2009.
 
 ARTÍCULO PRIMERO.- SE REFORMAN LOS ARTÍCULOS: 1, 2, 7, 9, 10, 16, 17, 18, 21, 24, 31, 36, 40, 46, 49, 58, 68, 73, 75, 82, 84, 86, 93, 96, 97, 104, 110, 111, 112, 122, 124, 132, 133, 134, 136, 137, 138, 153, 154, 156, 162, 164, 166, 167, 170, 171, 175, 178, 180, 181, 182, 190, 194, 198, 200, 201 203, 211, 212, 213, 214, 216, 217, 218, 219, 222, 223, 228, 232, 241, 245, 250, 251, 253, 254, 255, 256, 274, 286, 289, 297, 298, 299, 300, 301, 303, 304, 308, 310, 313, 314, 315, 318, 321, 323, 326, 328, 332, 333, 336, 343, 361, 376, 381, 384, 388, 390, 396, 397, 404, 406, 407, 409, 413, 416, 417, 418, 420, 421, 423, 424, 431, 435, 446, 454, 455, 458, 460, 466, 471, 472, 473, 479, 484, 490, 494, 495, 498, LA DENOMINACIÓN DEL TÍTULO SEXTO Y DE LOS CAPÍTULOS II Y IV DEL MISMO TÍTULO.
@@ -5000,7 +4996,7 @@ ARTÍCULO SEGUNDO.- SE REFORMAN LOS ARTÍCULOS: PRIMERO, SEGUNDO, TERCERO, CUART
 
 ARTÍCULO TERCERO.- SE REFORMAN LOS ARTÍCULOS PRIMERO, SEGUNDO Y TERCERO TRANSITORIOS DEL DECRETO, N° 283, DEL 10 DE JUNIO DE 2009, PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO CONSTITUCIONAL DEL ESTADO DE DURANGO, N° 50, DE FECHA 21 DE JUNIO DE 2009.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo Primero.- El presente decreto se publicará en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
 
@@ -5014,13 +5010,11 @@ Dado en el Salón de Sesiones del H. Congreso del Estado, en Victoria de Durango
 
 DIP. MARCO AURELIO ROSALES SARACCO, PRESIDENTE.- DIP. RENÉ CARREÓN GÓMEZ, SECRETARIO.- DIP. JULIO ALBERTO CASTAÑEDA CASTAÑEDA, SECRETARIO.- RÚBRICAS.
 
-\--------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 459, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 26 DE FECHA 1 DE ABRIL DE 2010
 
 ARTÍCULO PRIMERO. SE REFORMAN LOS ARTÍCULOS 175, 176 Y 242 DEL CÓDIGO PROCESAL PENAL DEL ESTADO DE DURANGO.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor una vez que se publique en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
 
@@ -5031,8 +5025,6 @@ El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará y di
 Dado en el Congreso del del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (24) veinticuatro días del mes de febrero del año 2010 (dos mil diez).
 
 DIP. JORGE HERRERA DELGADO, PRESIDENTE.- DIP. SONIA CATALINA MERCADO GALLEGOS, SECRETARIA.- DIP. ROSAURO MEZA SIFUENTES, SECRETARIO.- RÚBRICAS.
-
-\-------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 72, LXV LEGISLATURA, PERIÓDICO OFICIAL No. 15, DE FECHA 20 DE FEBRERO DE 2011.
 
@@ -5047,8 +5039,6 @@ SEGUNDO.- Se derogan todas aquellas disposiciones que contravengan a lo estipula
 El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará y dispondrá se publique, circule y observe.
 
 Dado en el Salón de sesiones del Honorable Congreso del Estado de Durango, a los (17) diecisiete días del mes de febrero de (2011) dos mil once.
-
-\---------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO No. 309 DE LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 18 DE FECHA 30 DE AGOSTO DE 2012.
 
@@ -5065,8 +5055,6 @@ El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará y di
 Dado en el Salón de Sesiones del Honorable Congreso del Estado de Durango, a los (24) veinticuatro días del mes de agosto del año (2012) dos mil doce.
 
 DIP. ADRIAN VALLES MARTÍNEZ.-PRESIDENTE, DIP. JORGE ALEJANDRO SALUM DEL PALACIO.- SECRETARIO, DIP. MIGUEL ÁNGEL OLVERA ESCALERA.-SECRETARIO. RÚBRICAS.
-
-\----------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO No. 326 DE LA LXVI LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 19 DE FECHA 05 DE MARZO DE 2015.
 
@@ -5095,8 +5083,6 @@ El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará y di
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., A los (17) diecisiete días del mes febrero del año (2015) dos mil quince.
 
 DIPUTADO. JULIÁN SALVADOR REYES, PRESIDENTE; DIPUTADA BEATRIZ BARRAGÁN GONZÁLEZ, SECRETARIO; DIPUTADO FELIPE MENA SILVA, SECRETARIO. RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 347, LXVII LEGISLATURA, PERIODICO OFICIAL No. 105 BIS DE FECHA 31 DE DICIEMBRE DE 2017.
 

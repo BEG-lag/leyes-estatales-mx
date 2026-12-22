@@ -742,7 +742,7 @@ Juan Enrique Ibarra Pedroza
 
 Secretario General de Gobierno
 
-ARTÍCULO TRANSITORIO DEL DECRETO 30232/LXIV/26
+**ARTÍCULO TRANSITORIO DEL DECRETO 30232/LXIV/26**
 
 ÚNICO. El presente Decreto entrará en vigor a los ciento ochenta días siguientes a su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

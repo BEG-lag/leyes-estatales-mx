@@ -14,9 +14,9 @@ audit_date: '2026-12-19'
 
 # Ley del Secreto Profesional y Cláusula de Conciencia para el Ejercicio Periodístico en la Ciudad de México
 
-###### Artículo 1.
+#### CAPÍTULO I · Disposiciones Generales
 
-C A P Í T U L O I D i s p o s i c i o n e s G e n e r a l e s
+###### Artículo 1.
 
 La presente Ley es de orden público, interés social y de observancia general en el territorio de la Ciudad de México y tiene como objeto garantizar, desarrollar y proteger los derechos humanos contenidos en el numeral 2, Apartado C, del artículo 7 de la Constitución Política de la Ciudad de México.
 
@@ -36,9 +36,9 @@ IV. Persona periodista: toda persona que hace del ejercicio de las libertades de
 
 Toda persona tiene derecho a la libertad de expresión por cualquier medio. Su ejercicio no podrá ser objeto de censura previa y sólo podrá ser limitado en los casos que señala la Constitución Política de los Estados Unidos Mexicanos y los tratados internacionales de los que México es parte. La cláusula de conciencia y el secreto profesional serán ejercidos de conformidad con esta Ley, y el derecho de réplica será ejercido en los términos dispuestos por la Ley Reglamentaria del artículo 6º, párrafo primero de la Constitución Política de los Estados Unidos Mexicanos.
 
-###### Artículo 4.
+#### CAPÍTULO II · Del Secreto Profesional
 
-C A P Í T U L O I I D e l S e c r e t o P r o f e s i o n a l
+###### Artículo 4.
 
 El secreto profesional es el derecho inalienable que tienen las personas periodistas y personas colaboradoras periodísticas de mantener el secreto de la identidad de las fuentes que hayan facilitado información, con independencia de que ésta se haya o no publicado. Este derecho podrá ser ejercido frente a terceros o autoridad.
 
@@ -56,9 +56,9 @@ III. Que las notas de apuntes, anotaciones, material audiovisual, equipo de grab
 
 IV. Que las personas periodistas y colaboradoras periodísticas no sean sujetas a inspección de sus datos personales relacionados con su quehacer periodístico, por autoridades administrativas o jurisdiccionales, con el propósito de obtener la identificación de la o las fuentes de información.
 
-###### Artículo 6.
+#### CAPÍTULO III · De la Cláusula de Conciencia
 
-C A P Í T U L O I I I D e l a C l á u s u l a d e C o n c i e n c i a
+###### Artículo 6.
 
 La cláusula de conciencia es el derecho que tienen las personas periodistas y personas colaboradoras periodísticas que les permite solicitar la rescisión o terminación de la relación profesional que las une con la empresa editora de un medio de comunicación, cuando éste manifieste un cambio sustancial, objetivo y reiterado de orientación informativa, criterios o principios editoriales o, ideológicos, cuya eficacia se fundamenta en el acuerdo previo que las partes hayan realizado. Su objeto es salvaguardar su dignidad personal, profesional e independencia en el desempeño del ejercicio del derecho fundamental a la libertad de expresión e información.
 
@@ -96,9 +96,9 @@ III. Considerar que, en primera instancia, el conflicto se intentará resolver a
 
 La cláusula de conciencia en ningún caso podrá ser invocada por la empresa o medios de comunicación.
 
-###### Artículo 8.
+#### CAPÍTULO IV · Del Acceso a la Información y Actos Públicos
 
-C A P Í T U L O I V D e l A c c e s o a l a I n f o r m a c i ó n y A c t o s P ú b l i c o s
+###### Artículo 8.
 
 Las personas periodistas y personas colaboradoras periodísticas podrán ejercer su derecho de acceso a la información conforme a la legislación aplicable.
 
@@ -110,9 +110,9 @@ Las personas periodistas y personas colaboradoras periodísticas tendrán acceso
 
 Las autoridades de la Ciudad de México permitirán el acceso a las personas periodistas y personas colaboradoras periodísticas a los inmuebles públicos, sin más restricción que las medidas establecidas en razón de horarios de atención, seguridad o aforo. Asimismo, facilitarán cualquier actividad inherente a su función periodística, con excepción de las restricciones de orden público que establezcan las normas aplicables.
 
-###### Artículo 11.
+#### CAPÍTULO V · De las Sanciones
 
-C A P Í T U L O V D e l a s S a n c i o n e s
+###### Artículo 11.
 
 Las autoridades que contravengan la presente Ley, serán sancionadas conforme a la legislación aplicable.
 

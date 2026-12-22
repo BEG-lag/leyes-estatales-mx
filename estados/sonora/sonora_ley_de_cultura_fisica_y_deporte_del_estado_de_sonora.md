@@ -1240,7 +1240,7 @@ ARTÍCULO SEGUNDO.- Se abroga la Ley de Deporte para el Estado de Sonora, public
 
 ARTÍCULO TERCERO.- El reglamento de la presente ley deberá expedirse dentro de un plazo no mayor a noventa días hábiles siguientes a la fecha en que ésta entre en vigor.
 
-TRANSITORIOS DEL DECRETO No. 41
+**TRANSITORIOS DEL DECRETO No. 41**
 
 ARTICULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -1254,39 +1254,39 @@ De igual manera, por única ocasión, para el ejercicio fiscal del año 2011, lo
 
 ARTÍCULO QUINTO.- Se derogan las disposiciones que se opongan al contenido del presente decreto.
 
-TRANSITORIOS DEL DECRETO No. 121
+**TRANSITORIOS DEL DECRETO No. 121**
 
 ARTICULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIOS DEL DECRETO No. 224
+**TRANSITORIOS DEL DECRETO No. 224**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
 ARTÍCULO SEGUNDO.- La Secretaría y la Comisión del Deporte del Estado de Sonora, cuentan con 90 días a partir de la publicación del presente Decreto, para celebrar el convenio señalado en el párrafo tercero del artículo 78 de la Ley de Educación para el Estado de Sonora.
 
-TRANSITORIO DEL DECRETO No. 58
+**TRANSITORIO DEL DECRETO No. 58**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO No. 69
+**TRANSITORIO DEL DECRETO No. 69**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIO DEL DECRETO No. 70
+**TRANSITORIO DEL DECRETO No. 70**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el boletín oficial del gobierno del Estado.
 
 ARTÍCULO SEGUNDO.- El Ejecutivo del Estado deberá actualizar sus disposiciones reglamentarias, en un plazo de 60 días hábiles a partir de la entrada en vigor del presente Decreto.
 
-TRANSITORIO DEL DECRETO No. 98
+**TRANSITORIO DEL DECRETO No. 98**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 176
+**TRANSITORIO DEL DECRETO 176**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 66
+**TRANSITORIO DEL DECRETO 66**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -1312,7 +1312,7 @@ Decreto 176; B.O No. 17 sección III, de fecha 01 de marzo de 2021, que reforman
 
 Decreto 66; B.O No. 48 sección I, de fecha 15 de diciembre de 2025, que adiciona un artículo 2 Bis.
 
-I N D I C E
+INDICE
 
 LEY DE CULTURA FÍSICA Y DEPORTE DEL ESTADO DE SONORA…………………………10
 

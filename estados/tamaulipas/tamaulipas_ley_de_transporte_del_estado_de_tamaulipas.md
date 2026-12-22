@@ -4,7 +4,7 @@ slug: tamaulipas_ley_de_transporte_del_estado_de_tamaulipas
 kind: ley
 jurisdiction: Tamaulipas
 last_reform: '2026-11-12'
-articles: 159
+articles: 163
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20Transporte%20del%20Estado%20de%20Tamaulipas%2012-11-2026.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
@@ -536,7 +536,7 @@ Se considerará Empresa de Redes de Transporte a las sociedades mercantiles naci
 
 También podrán ser consideradas como Empresas de Redes de Transporte aquellas sociedades mercantiles nacionales o extranjeras que, por virtud de acuerdos comerciales vigentes, promuevan el uso de tecnologías o aplicaciones tecnológicas, propias o de terceros que permitan a usuarios en el Estado acceder al Servicio de Transporte Ejecutivo.
 
-Solo podrán operar en el Estado las Empresas de Redes de Transporte a través de plataformas tecnológicas que cuenten con la Constancia de Registro, la cual será́ expedida y en su caso renovada, por la persona titular de la Secretaría General de Gobierno, previo cumplimiento de los requisitos y procedimiento establecidos por esta Ley.
+Solo podrán operar en el Estado las Empresas de Redes de Transporte a través de plataformas tecnológicas que cuenten con la Constancia de Registro, la cual será expedida y en su caso renovada, por la persona titular de la Secretaría General de Gobierno, previo cumplimiento de los requisitos y procedimiento establecidos por esta Ley.
 
 *Párrafo Adicionado, P.O. Extraordinario No. 30, del 27 de noviembre de 2023*
 
@@ -652,7 +652,7 @@ Las Plataformas facilitarán los sistemas de evaluación y retroalimentación en
 
 El Servicio de Transporte Ejecutivo es aquél servicio de transporte privado que se basa en el desarrollo de tecnologías inteligentes, sistemas de posicionamiento global y Plataformas tecnológicas independientes que permiten conectar a usuarios que demandan un servicio de transporte privado de punto a punto con conductores privados que ofrecen dicho servicio en vehículos particulares.
 
-Dicho servicio no requerirá́ concesiones, ni tampoco estará sujeto a tarifas, itinerarios, frecuencias de paso u horarios fijos. Cada Empresa de Redes de Transporte o sus empresas relacionadas podrán determinar en forma individual sus tarifas, así como el número de vehículos y conductores privados que puedan registrarse en su Plataforma o en la Plataforma de una empresa relacionada para prestar el Servicio de Transporte Ejecutivo.
+Dicho servicio no requerirá concesiones, ni tampoco estará sujeto a tarifas, itinerarios, frecuencias de paso u horarios fijos. Cada Empresa de Redes de Transporte o sus empresas relacionadas podrán determinar en forma individual sus tarifas, así como el número de vehículos y conductores privados que puedan registrarse en su Plataforma o en la Plataforma de una empresa relacionada para prestar el Servicio de Transporte Ejecutivo.
 
 *Párrafo Reformado, P.O. Extraordinario No. 30, del 27 de noviembre de 2023*
 
@@ -688,7 +688,7 @@ https://po.tamaulipas.gob.mx/wp-content/uploads/2023/11/cxlviii-Ext.No\_.30-2711
 
 Los usuarios podrán conocer el costo aproximado del viaje previo a aceptar el mismo. Cualquier modificación o variación en el destino o trayecto por el usuario durante el recorrido, tendrá como consecuencia una modificación en la tarifa cotizada por la Plataforma tecnológica. Al finalizar el viaje los usuarios deberán recibir por correo electrónico un recibo del viaje y podrán solicitar se les envíe a la dirección de correo electrónico una factura fiscal por el Servicio de Transporte Ejecutivo.
 
-En caso de que ocurra un incremento eventual de tarifa como consecuencia de un aumento en la demanda en una zona y hora determinada, esta será́ hecha del conocimiento a la persona usuaria previo a la confirmación de la solicitud del servicio.
+En caso de que ocurra un incremento eventual de tarifa como consecuencia de un aumento en la demanda en una zona y hora determinada, esta será hecha del conocimiento a la persona usuaria previo a la confirmación de la solicitud del servicio.
 
 *Párrafo Adicionado, P.O. Extraordinario No. 30, del 27 de noviembre de 2023*
 
@@ -754,7 +754,7 @@ II.- Abstenerse de prestar el servicio bajo la influencia de alcohol o sustancia
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2023/11/cxlviii-Ext.No\_.30-271123.pdf
 
-III.- Prestar el servicio de conformidad con la tarifa, la ruta de traslado y demás términos y condiciones del contrato, así́ como con las disposiciones establecidas en la Ley de Tránsito del Estado y su reglamento;
+III.- Prestar el servicio de conformidad con la tarifa, la ruta de traslado y demás términos y condiciones del contrato, así como con las disposiciones establecidas en la Ley de Tránsito del Estado y su reglamento;
 
 *Fracción Adicionada, P.O. Extraordinario No. 30, del 27 de noviembre de 2023*
 
@@ -844,7 +844,9 @@ La Constancia prevista en la fracción IV de este artículo, será expedida por 
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2023/11/cxlviii-Ext.No\_.30-271123.pdf
 
-ARTÍCULO 35 Sexdecies.- Cuando los vehículos afectos al Servicio de Transporte Ejecutivo se encuentren prestando dicho servicio, deberán portar lo siguiente:
+###### ARTÍCULO 35 Sexdecies.
+
+Cuando los vehículos afectos al Servicio de Transporte Ejecutivo se encuentren prestando dicho servicio, deberán portar lo siguiente:
 
 I.- Placas de circulación, engomados, hologramas del automóvil y la Constancia de Vehículo Registrado vigente y Certificado de Persona Operadora Titular o Adhesiva expedidas por la Secretaría, de manera visible;
 
@@ -866,11 +868,17 @@ La Póliza de seguro referida en la fracción III, del presente artículo, deber
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2023/11/cxlviii-Ext.No\_.30-271123.pdf
 
-ARTÍCULO 35 Septendecies.- Las Empresas de Redes de Transporte o sus empresas relacionadas que recaben datos personales a través de las Plataformas tecnológicas, deberán publicar su aviso de privacidad detallando la información que recaben y el uso y tratamiento que se da a la información recabada. De igual forma, se otorgará al usuario la opción de excluir su correo de los mensajes promocionales que envíen las Empresas de Redes de Transporte o empresas relacionadas.
+###### ARTÍCULO 35 Septendecies.
 
-ARTÍCULO 35 Octodecies.- Las Empresas de Redes de Transporte o sus empresas relacionadas, deberán tomar las medidas de seguridad necesarias para proteger la información que recaben de los usuarios del Servicio de Transporte Ejecutivo a través de su Plataforma para prevenir filtraciones o un acceso indebido por terceros a dicha información.
+Las Empresas de Redes de Transporte o sus empresas relacionadas que recaben datos personales a través de las Plataformas tecnológicas, deberán publicar su aviso de privacidad detallando la información que recaben y el uso y tratamiento que se da a la información recabada. De igual forma, se otorgará al usuario la opción de excluir su correo de los mensajes promocionales que envíen las Empresas de Redes de Transporte o empresas relacionadas.
 
-ARTÍCULO 35 Novodecies.- Las Empresas de Redes de Transporte estarán obligadas a cumplir con sus obligaciones en materia de privacidad y protección de datos conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.
+###### ARTÍCULO 35 Octodecies.
+
+Las Empresas de Redes de Transporte o sus empresas relacionadas, deberán tomar las medidas de seguridad necesarias para proteger la información que recaben de los usuarios del Servicio de Transporte Ejecutivo a través de su Plataforma para prevenir filtraciones o un acceso indebido por terceros a dicha información.
+
+###### ARTÍCULO 35 Novodecies.
+
+Las Empresas de Redes de Transporte estarán obligadas a cumplir con sus obligaciones en materia de privacidad y protección de datos conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.
 
 ### TÍTULO CUARTO
 
@@ -2170,7 +2178,7 @@ Dado en la residencia del Poder Ejecutivo, en Ciudad Victoria, Capital del Estad
 
 ATENTAMENTE.- SUFRAGIO EFECTIVO. NO REELECCIÓN.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- TOMÁS YARRINGTON RUVALCABA.- Rúbrica.- LA SECRETARIA GENERAL DE GOBIERNO.- MERCEDES DEL CARMEN GUILLÉN VICENTE- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. LIX-563, DEL 8 DE AGOSTO DE 2006 Y PUBLICADO EN EL ANEXO AL PERIÓDICO OFICIAL No. 107, DEL 6 DE SEPTIEMBRE DE 2006.
 

@@ -370,7 +370,7 @@ VI. Cumplir con los demás requisitos que establezca la presente Ley Orgánica.
 
 ###### Artículo 26.
 
-La persona Secretaria General tendrá fe pública en el ejercicio de sus funciones. Son atribuciones de la persona Secretaria General autorizar las actas y resoluciones del Pleno, de la Presidencia, además elaborar y administrar el Padrón Estatal de Personas Deudoras Alimentarias Morosas, el cual se organizará y funcionará de acuerdo con lo que disponga la normatividad interna, así como sistematizar y actualizar la información al Registro Nacional de Obligaciones Alimentarias, y las que señale la normatividad interna.
+La persona Secretaria General tendrá fe pública en el ejercicio de sus funciones. Son atribuciones de la persona Secretaria General autorizar las actas y resoluciones del Pleno, de la Presidencia, además elaborar y administrar el Padrón Estatal de Personas Deudoras Alimentarias Morosas, el cual se organizará y funcionará de acuerdo con lo que disponga la normatividad interna, así como sistematizar y actualizar la información al Registro Nacional de Obligaciones Alimentarias, y las que señale la normatividad interna.
 
 *ADICIONADO P.O. DEL 29 DE JUNIO DE 2026*
 
@@ -2786,9 +2786,9 @@ La persona Administradora General someterá a la aprobación del Órgano de Admi
 
 PRIMERO. El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado. A partir de dicha fecha, quedará abrogada la Ley Orgánica del Poder Judicial del Estado, publicada en el Periódico Oficial del Estado el 15 de octubre de 2005, junto con sus reformas posteriores.
 
-SEGUNDO. Las personas Magistradas del Supremo Tribunal de Justicia, las personas Consejeras del Consejo de la Judicatura, las personas Juzgadoras Primera Instancia del Poder Judicial del Estado, que concluyan su encargo por declinar a la elección extraordinaria del año 2025, serán beneficiarios del haber de retiro cuando hubieren presentado su renuncia antes de la fecha en que se cerró la convocatoria que emitió el Comité de Evaluación Poder Judicial del Estado; el haber de retiro será́́́ proporcional al tiempo de su desempeño.
+SEGUNDO. Las personas Magistradas del Supremo Tribunal de Justicia, las personas Consejeras del Consejo de la Judicatura, las personas Juzgadoras Primera Instancia del Poder Judicial del Estado, que concluyan su encargo por declinar a la elección extraordinaria del año 2025, serán beneficiarios del haber de retiro cuando hubieren presentado su renuncia antes de la fecha en que se cerró la convocatoria que emitió el Comité de Evaluación Poder Judicial del Estado; el haber de retiro será proporcional al tiempo de su desempeño.
 
-Las personas Magistradas del Supremo Tribunal de Justicia, las personas Consejeras del Consejo de la Judicatura, y las personas Juzgadoras de Primera Instancia del Poder Judicial del Estado que se encuentren en funciones, que participaron en el proceso de elección extraordinaria del año 2025 y que no resultaron electas, tendrán derecho al haber de retiro, mismo que será́́́ proporcional al tiempo de su desempeño.
+Las personas Magistradas del Supremo Tribunal de Justicia, las personas Consejeras del Consejo de la Judicatura, y las personas Juzgadoras de Primera Instancia del Poder Judicial del Estado que se encuentren en funciones, que participaron en el proceso de elección extraordinaria del año 2025 y que no resultaron electas, tendrán derecho al haber de retiro, mismo que será proporcional al tiempo de su desempeño.
 
 Las personas Magistradas del Supremo Tribunal de Justicia, las personas Consejeras del Consejo de la Judicatura, y las personas Juzgadoras de Primera Instancia del Poder Judicial del Estado, que hayan participado en el proceso de elección extraordinaria del año 2025 y que hayan resultado electas, no tendrán derecho haber de retiro alguno.
 

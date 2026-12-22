@@ -694,7 +694,7 @@ El Ejecutivo Estatal, con la participación de los gobiernos Municipales y los s
 
 Las acciones y programas que se establezcan para tales propósitos se orientarán a incrementar la productividad y la competitividad en el ámbito rural, a fin de fortalecer el empleo y elevar el ingreso de los productores; a generar clúster regionales así como condiciones favorables para ampliar los mercados agropecuarios; aumentar el capital natural para la producción, y a la constitución y consolidación de empresas rurales.
 
-*Artículo reformado mediante decreto número 1661, aprobado por la LXIV Legislatura del Estado el 2 de septiembre del 2020 y publicado en el Periódico Oficial número 40 Sexta Sección, de fecha 3 de octubre del*
+*Artículo reformado mediante decreto número 1661, aprobado por la LXIV Legislatura del Estado el 2 de septiembre del 2020 y publicado en el Periódico Oficial número 40 Sexta Sección, de fecha 3 de octubre del 2020*
 
 ###### ARTÍCULO 39.
 

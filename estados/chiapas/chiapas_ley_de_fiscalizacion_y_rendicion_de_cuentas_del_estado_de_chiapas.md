@@ -298,7 +298,7 @@ En caso de incumplimiento le será requerido, para que en un término no mayor d
 
 Las cuentas públicas del Estado y municipios serán presentadas a más tardar el día treinta del mes de abril del año siguiente al del ejercicio de que se trate, puede ser de manera física o por Medios Electrónicos.
 
-(Se reforma mediante P.O. Núm. 335 de fecha 06 de Marzo de 2024) El plazo de presentación de la Cuenta Pública solo podrá́ ampliarse cuando medie solicitud del Ejecutivo o del Ayuntamiento, suficientemente justificada a juicio del Congreso o de la Comisión Permanente, debiendo comparecer en todo caso el Secretario del ramo correspondiente o, en su caso, el Presidente Municipal, a informar de las razones que lo motiven. En ningún caso la prórroga excederá́ de treinta días más.
+(Se reforma mediante P.O. Núm. 335 de fecha 06 de Marzo de 2024) El plazo de presentación de la Cuenta Pública solo podrá ampliarse cuando medie solicitud del Ejecutivo o del Ayuntamiento, suficientemente justificada a juicio del Congreso o de la Comisión Permanente, debiendo comparecer en todo caso el Secretario del ramo correspondiente o, en su caso, el Presidente Municipal, a informar de las razones que lo motiven. En ningún caso la prórroga excederá de treinta días más.
 
 En caso de que el secretario del ramo o el Ayuntamiento respectivo no presenten la Cuenta Pública anual, en el plazo legal previsto y no medie autorización de prorroga o, vencida esta, la Auditoría Superior del Estado procederá conforme a lo dispuesto por artículos 9 y 10 de esta Ley.
 
@@ -702,7 +702,7 @@ Dentro de los treinta días hábiles posteriores a la conclusión del plazo a qu
 
 ###### Artículo 43.
 
-La Auditoría Superior del Estado, podrá́ promover, en el momento en que cuente con los elementos necesarios, el informe de presunta responsabilidad ante el Tribunal; así́ como la denuncia de hechos ante la Fiscalía; la denuncia de juicio político ante el Congreso, o las promociones de responsabilidad administrativa sancionatoria ante el Órgano Interno de Control competente, en los términos del Título Quinto de esta Ley y en lo que disponga la Ley de Responsabilidades Administrativas para el Estado de Chiapas.
+La Auditoría Superior del Estado, podrá promover, en el momento en que cuente con los elementos necesarios, el informe de presunta responsabilidad ante el Tribunal; así como la denuncia de hechos ante la Fiscalía; la denuncia de juicio político ante el Congreso, o las promociones de responsabilidad administrativa sancionatoria ante el Órgano Interno de Control competente, en los términos del Título Quinto de esta Ley y en lo que disponga la Ley de Responsabilidades Administrativas para el Estado de Chiapas.
 
 #### Capítulo V · De la conclusión de la revisión de la Cuenta Pública
 

@@ -2522,19 +2522,19 @@ Lic. Heriberto Arias Suárez
 
 DIPUTADO SECRETARIO
 
-TRANSITORIOS DE LAS REFORMAS:
+**TRANSITORIOS DE LAS REFORMAS:**
 
-(Del Decreto 596, de fecha 07 de octubre de 1998, publicado en el Periódico Oficial
+**(Del Decreto 596, de fecha 07 de octubre de 1998, publicado en el Periódico Oficial**
 
 N 126 de 21 de octubre de 1998).
 
 ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial "El Estado de Sinaloa", excepto lo dispuesto en los artículos 80 y 83 modificados, los cuales lo harán al día siguiente del inicio de vigencia de la reforma al artículo 49 de la Constitución Política del Estado de Sinaloa.
 
-(Del Decreto 425, publicado en el Periódico Oficial N 111 de 15 de septiembre del 2000)
+**(Del Decreto 425, publicado en el Periódico Oficial N 111 de 15 de septiembre del 2000)**
 
 ARTÍCULO ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
-(Del Decreto N 718 de fecha 31 de octubre de 2001, publicado en el Periódico Oficial N 144 de fecha 30 de noviembre de 2001).
+**(Del Decreto N 718 de fecha 31 de octubre de 2001, publicado en el Periódico Oficial N 144 de fecha 30 de noviembre de 2001).**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial AEl Estado de Sinaloa@.
 
@@ -2542,7 +2542,7 @@ ARTÍCULO SEGUNDO.- El Reglamento del Instituto de Investigaciones Parlamentaria
 
 ARTÍCULO TERCERO.- El Reglamento para el Servicio Civil de Carrera del H. Congreso del Estado se deberá expedir en un plazo de ciento ochenta días a partir de la publicación del presente decreto.
 
-(Del Decreto No. 39, de fecha 15 de enero y publicado en el P.O. No. 008 de
+**(Del Decreto No. 39, de fecha 15 de enero y publicado en el P.O. No. 008 de**
 
 18 de enero del 2002)
 
@@ -2642,7 +2642,7 @@ La Comisión Permanente de Honor y Disciplina Parlamentaria modifica su denomina
 
 *Fe de Erratas, publicada en el P.O. No. 153, de fecha 14 de diciembre de 2018*
 
-(Del Decreto N°. 469 de fecha 25 de junio de 2020, publicado en el Periódico Oficial N°. 080 de fecha 03 de julio de 2020).
+**(Del Decreto N°. 469 de fecha 25 de junio de 2020, publicado en el Periódico Oficial N°. 080 de fecha 03 de julio de 2020).**
 
 ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
@@ -2656,7 +2656,7 @@ En caso de que se hagan observaciones por parte del Ejecutivo Estatal a las otra
 
 TERCERO. Las disposiciones del presente Decreto relativas a las candidaturas de elección popular por las fórmulas de mayoría relativa y de representación proporcional, serán aplicables a partir del proceso electoral del año 2021 atento también a las disposiciones electorales contenidas en la demás legislación de la materia que sea aplicable.
 
-(Del Decreto No. 527 de fecha 17 de noviembre de 2020, publicado en el P.O.140, Primera Sección de fecha 20 de noviembre de 2020).
+**(Del Decreto No. 527 de fecha 17 de noviembre de 2020, publicado en el P.O.140, Primera Sección de fecha 20 de noviembre de 2020).**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al momento de su aprobación por el Pleno del Congreso del Estado.
 

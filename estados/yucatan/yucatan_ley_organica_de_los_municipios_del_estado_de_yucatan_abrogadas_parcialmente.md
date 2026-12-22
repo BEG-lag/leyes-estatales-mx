@@ -4,7 +4,7 @@ slug: yucatan_ley_organica_de_los_municipios_del_estado_de_yucatan_abrogadas_par
 kind: ley
 jurisdiction: Yucatán
 last_reform: '2006-01-25'
-articles: 147
+articles: 151
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/ley_330.pdf
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
@@ -1121,7 +1121,11 @@ El resultado de las sesiones se hará constar en acta que contendrá una relaci�
 
 #### CAPITULO III · Facultades y Obligaciones de los Ayuntamiento
 
-(\*) Artículo 38.- Los Ayuntamientos tendrán las facultades y obligaciones siguientes:
+(\*)
+
+###### Artículo 38.
+
+Los Ayuntamientos tendrán las facultades y obligaciones siguientes:
 
 I.- DE GOBERNACION:
 
@@ -1275,7 +1279,11 @@ XIII.- Inmiscuirse en asuntos de carácter judicial o en la administración ejid
 
 #### CAPITULO IV · Facultades y Obligaciones de los Presidentes Municipales
 
-(\*) Artículo 40.- El Presidente Municipal es el órgano ejecutivo y político del Ayuntamiento y tiene las siguientes facultades y obligaciones:
+(\*)
+
+###### Artículo 40.
+
+El Presidente Municipal es el órgano ejecutivo y político del Ayuntamiento y tiene las siguientes facultades y obligaciones:
 
 I.-Formular y someter a la aprobación del Ayuntamiento la iniciativa de la Ley de Ingresos Municipales, los reglamentos, circulares y demás disposiciones de observancia general, los cuales deberán promulgar y publicar;
 
@@ -1425,7 +1433,11 @@ Para estudiar, examinar y resolver los problemas Municipales y vigilar que se ej
 
 Las comisiones podrán integrarse de uno o más regidores; tendrán el carácter de permanentes aquellas a las que el Reglamento Interior atribuya tal carácter; son obligatorias las que señalan esta Ley y especiales las que acuerde el Ayuntamiento para asuntos específicos y por tiempo determinado;
 
-(\*) Artículo 48.- La finalidad, el número, las atribuciones y las obligaciones de las Comisiones se establecerán por el Ayuntamiento en su Reglamento Interior, pero en su defecto tendrán el carácter de obligatorias y permanentes las siguientes:
+(\*)
+
+###### Artículo 48.
+
+La finalidad, el número, las atribuciones y las obligaciones de las Comisiones se establecerán por el Ayuntamiento en su Reglamento Interior, pero en su defecto tendrán el carácter de obligatorias y permanentes las siguientes:
 
 I.- De Hacienda y Patrimonio;
 
@@ -1641,7 +1653,11 @@ III.- Los bienes que hayan formado parte del patrimonio de una corporación púb
 
 IV.- Los demás inmuebles y muebles que por cualquier título traslativo de dominio adquiera el Municipio y que no estén comprendidos en el Artículo 75 de esta Ley.
 
-(\*) Artículo 77.- Las adquisiciones, arrendamientos y enajenaciones de todo tipo de bienes muebles y la contratación de obra pública que se realice por parte de los Ayuntamientos, así como las enajenaciones que los Ayuntamientos hicieren a título oneroso de los bienes inmuebles propiedad del Municipio, se adjudicarán o llevarán a cabo mediante licitaciones públicas que serán convocadas por la autoridad municipal correspondiente, a fin de que se presenten en sobre cerrado las respectivas proposiciones. La apertura de las referidas propuestas se hará públicamente y la propia autoridad municipal elegirá de entre ellas la que presente mejores condiciones en cuanto a precio, calidad, financiamiento, oportunidad, eficacia, honestidad, solvencia y liquidez económica.
+(\*)
+
+###### Artículo 77.
+
+Las adquisiciones, arrendamientos y enajenaciones de todo tipo de bienes muebles y la contratación de obra pública que se realice por parte de los Ayuntamientos, así como las enajenaciones que los Ayuntamientos hicieren a título oneroso de los bienes inmuebles propiedad del Municipio, se adjudicarán o llevarán a cabo mediante licitaciones públicas que serán convocadas por la autoridad municipal correspondiente, a fin de que se presenten en sobre cerrado las respectivas proposiciones. La apertura de las referidas propuestas se hará públicamente y la propia autoridad municipal elegirá de entre ellas la que presente mejores condiciones en cuanto a precio, calidad, financiamiento, oportunidad, eficacia, honestidad, solvencia y liquidez económica.
 
 En las convocatorias deberán especificarse los términos, requisitos, importes, condiciones y demás circunstancias particulares según el caso, que deberán cubrir los interesados en participar en la licitación.
 
@@ -2335,4 +2351,4 @@ EL SECRETARIO DE GOBIERNO.
 
 LIC. MARCO ANTONIO MARTINEZ ZAPATA.
 
-LEY ORGÁNICA DEL PODER LEGISLATIVO DEL ESTADO DE YUCATÁN H. Congreso del Estado de Yucatán Oficialía Mayor
+LEY ORGÁNICA DEL PODER LEGISLATIVO DEL ESTADO DE YUCATÁN H. Congreso del Estado de Yucatán Oficialía Mayor Unidad de Servicios Técnico-Legislativos

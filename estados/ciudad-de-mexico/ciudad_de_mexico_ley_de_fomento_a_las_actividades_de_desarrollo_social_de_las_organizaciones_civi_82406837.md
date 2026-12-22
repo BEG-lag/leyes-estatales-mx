@@ -14,9 +14,9 @@ audit_date: '2026-12-19'
 
 # Ley de Fomento a las Actividades de Desarrollo Social de las Organizaciones Civiles para el Distrito Federal
 
-###### Artículo 1.
+#### CAPÍTULO PRIMERO · Disposiciones Generales
 
-C A P Í T U L O P R I M E R O D i s p o s i c i o n e s G e n e r a l e s
+###### Artículo 1.
 
 La presente Ley es de orden público, de interés social y de aplicación en la Ciudad de México y tiene por objeto fomentar las actividades de Desarrollo Social que realicen las organizaciones civiles en beneficio de la población en esta entidad.
 
@@ -120,9 +120,9 @@ La Administración Pública de la Ciudad de México promoverá la celebración d
 
 *Reforma publicada en la GOCDMX el 11 de Noviembre de 2022*
 
-###### Artículo 7.
+#### CAPÍTULO SEGUNDO · Del Registro de las Organizaciones Civiles
 
-C A P Í T U L O S E G U N D O D e l R e g i s t r o d e l a s O r g a n i z a c i o n e s C i v i l e s
+###### Artículo 7.
 
 La Secretaría de Inclusión y Bienestar Social de la Ciudad de México deberá integrar, con la participación de las organizaciones el Registro de Organizaciones Civiles de la Ciudad de México en el que se inscribirán, cuando así lo soliciten, las Organizaciones Civiles que realicen las actividades de Desarrollo Social a que se refiere esta Ley. Dicho Registro será público y tendrá las siguientes funciones:
 
@@ -164,11 +164,9 @@ Recibida la solicitud a que se refiere el artículo anterior, la Secretaría de 
 
 La Secretaría negará la inscripción cuando no se cumpla alguno de los requisitos a que se refiere el artículo anterior, la documentación exhibida presente alguna irregularidad, exista constancia de haber cometido en el desarrollo de sus actividades infracciones graves o reiteradas a esta Ley y a otras disposiciones jurídicas, o cuando haya evidencia de que la organización no cumpla con su objeto.
 
-C A P Í T U L O T E R C E R O
+#### CAPÍTULO TERCERO · De los Derechos y Obligaciones de las Organizaciones Civiles
 
 ###### Artículo 10.
-
-D e l o s D e r e c h o s y O b l i g a c i o n e s d e l a s O r g a n i z a c i o n e s C i v i l e s
 
 Las organizaciones civiles inscritas en el Registro de Organizaciones Civiles de la Ciudad de México adquirirán los derechos siguientes:
 
@@ -222,9 +220,9 @@ V. Proporcionar a la autoridad que otorgue los recursos y fondos públicos a que
 
 *Reforma publicada en la GOCDMX el 11 de Noviembre de 2022*
 
-###### Artículo 12.
+#### CAPÍTULO CUARTO · De las Sanciones
 
-C A P Í T U L O C U A R T O D e l a s S a n c i o n e s
+###### Artículo 12.
 
 La Secretaría de Inclusión y Bienestar Social de la Ciudad de México impondrá a las organizaciones civiles registradas las sanciones siguientes:
 
@@ -246,9 +244,9 @@ b) Incumplimiento de las demás obligaciones a que se refieren las fracciones I 
 
 Las sanciones a que se refiere este artículo, se aplicarán conforme a lo dispuesto por el Reglamento de la presente Ley y sin perjuicio de las de carácter civil o penal que procedan en su caso.
 
-###### Artículo 13.
+#### CAPÍTULO QUINTO · Del Recurso Administrativo
 
-C A P Í T U L O Q U I N T O D e l R e c u r s o A d m i n i s t r a t i v o
+###### Artículo 13.
 
 En contra de los actos y resoluciones de la Administración Pública de la Ciudad de México ordenados o dictados con motivo de la aplicación de la presente Ley y normas jurídicas que de ella emanen, se podrá interponer el recurso de inconformidad, en términos de lo dispuesto por la Ley de Procedimiento Administrativo de la Ciudad de México.
 
@@ -264,11 +262,11 @@ Salón de Sesiones de la Asamblea Legislativa del Distrito Federal, a 13 de abri
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, base segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II del Estatuto de Gobierno del Distrito Federal, y para su debida publicación y observancia, expido el presente Decreto Promulgatorio, en la Residencia de la Jefa de Gobierno del Distrito Federal, en la Ciudad de México, a los veinticuatro días del mes de abril de dos mil.- LA JEFA DE GOBIERNO DEL DISTRITO FEDERAL, ROSARIO ROBLES BERLANGA.- FIRMA.- LA SECRETARÍA DE DESARROLLO SOCIAL, CLARA JUSIDMAN RAPOPORT.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA LA LEY DE FOMENTO A LAS ACTIVIDADES DE DESARROLLO SOCIAL DE LAS ORGANIZACIONES CIVILES PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 6 DE ENERO DE 2006.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA LA LEY DE FOMENTO A LAS ACTIVIDADES DE DESARROLLO SOCIAL DE LAS ORGANIZACIONES CIVILES PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 6 DE ENERO DE 2006.**
 
 ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE FOMENTO A LAS ACTIVIDADES DE DESARROLLO SOCIAL DE LAS ORGANIZACIONES CIVILES PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 05 DE OCTUBRE DE 2017.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE FOMENTO A LAS ACTIVIDADES DE DESARROLLO SOCIAL DE LAS ORGANIZACIONES CIVILES PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 05 DE OCTUBRE DE 2017.**
 
 PRIMERO. - El presente Decreto entrará en vigor el día siguiente al de su publicación.
 
@@ -282,7 +280,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los tres días del mes de octubre del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA LOS ARTÍCULOS 1, 2, FRACCIONES I, V, X Y XVIII, 5, FRACCIÓN VI, PÁRRAFO SEGUNDO, 6, 7, 8, 9, 10, FRACCIONES I, II, III, V, VI Y VIII, 11, FRACCIÓN V, 12 Y 13, ASÍ COMO LA DENOMINACIÓN, DE LA LEY DE FOMENTO A LAS ACTIVIDADES DE DESARROLLO SOCIAL DE LAS ORGANIZACIONES CIVILES PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 11 DE NOVIEMBRE DE 2022.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA LOS ARTÍCULOS 1, 2, FRACCIONES I, V, X Y XVIII, 5, FRACCIÓN VI, PÁRRAFO SEGUNDO, 6, 7, 8, 9, 10, FRACCIONES I, II, III, V, VI Y VIII, 11, FRACCIÓN V, 12 Y 13, ASÍ COMO LA DENOMINACIÓN, DE LA LEY DE FOMENTO A LAS ACTIVIDADES DE DESARROLLO SOCIAL DE LAS ORGANIZACIONES CIVILES PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 11 DE NOVIEMBRE DE 2022.**
 
 PRIMERO. - Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

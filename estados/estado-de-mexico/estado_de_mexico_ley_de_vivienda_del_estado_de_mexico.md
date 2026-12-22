@@ -30,7 +30,7 @@ La vivienda es un sector prioritario para el desarrollo económico y la integrac
 
 ###### Artículo 3.
 
-La política estatal y los programas, así como el conjunto de instrumentos y acciones que señala este ordenamiento, se conducirán al desarrollo y promoción de las actividades de las dependencias y entidades de la administración pública estatal en materia de vivienda, su coordinación con los municipios y la concertación con los sectores social o privado, a fin de sentar las bases para aspirar a un desarrollo estatal más equitativo, que integre entre sí a los centros de población más desarrollados con los centros de desarrollo productivo, considerando también a los de menor desarrollo, para corregir las disparidades regionales y las inequidades sociales derivadas de un desordenado crecimiento de las zonas urbanas.
+La política estatal y los programas, así como el conjunto de instrumentos y acciones que señala este ordenamiento, se conducirán al desarrollo y promoción de las actividades de las dependencias y entidades de la administración pública estatal en materia de vivienda, su coordinación con los municipios y la concertación con los sectores social o privado, a fin de sentar las bases para aspirar a un desarrollo estatal más equitativo, que integre entre sí a los centros de población más desarrollados con los centros de desarrollo productivo, considerando también a los de menor desarrollo, para corregir las disparidades regionales y las inequidades sociales derivadas de un desordenado crecimiento de las zonas urbanas.
 
 ###### Artículo 4.
 

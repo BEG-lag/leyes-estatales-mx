@@ -194,7 +194,7 @@ XI. Inspeccionar que los vehículos todo terreno estén debidamente registrados 
 
 EL PRESIDENTE MUNICIPAL Y LOS CUERPOS DE TRÁNSITO
 
-###### Artículo 19.
+###### Articulo 19.
 
 Compete a los Ayuntamientos de los respectivos municipios:
 

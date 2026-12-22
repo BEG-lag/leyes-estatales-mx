@@ -476,7 +476,7 @@ VI. Plantear la realización de estudios que contribuyan a mejorar la planeació
 
 VII. Promover la implementación de programas en materia de salud y seguridad social, capacitación, educación, cultura, recreación y demás relativos que faciliten el bienestar de las personas adultas mayores; (Ref. P. O. No. 45, 2-VI-21)
 
-VIII. Fomentar la elaboración y difusión de material informativo respecto a las labores y resultados de la operación del Consejo, así como para dar a conocer las condiciones de las personas adultas mayores en el Estado de Querétaro, alternativas de participación, solución de problemas y la mejora de servicios y programas; (Ref. P. O. No. 90, 27-XI-
+VIII. Fomentar la elaboración y difusión de material informativo respecto a las labores y resultados de la operación del Consejo, así como para dar a conocer las condiciones de las personas adultas mayores en el Estado de Querétaro, alternativas de participación, solución de problemas y la mejora de servicios y programas; (Ref. P. O. No. 90, 27-XI- 15)
 
 IX. Apoyar la participación ciudadana en actividades y proyectos dirigidos a la plena integración de las personas adultas mayores en la vida económica, política, social y cultural de la Entidad, principalmente a través del fomento a la conformación de agrupaciones de personas adultas mayores dedicadas a la defensa y promoción del ejercicio de sus derechos; (Ref. P. O. No. 90, 27-XI-15)
 
@@ -582,7 +582,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO Y MANDAR�
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES DE 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO, A LOS VEINTICINCO DÍAS DEL MES DE SEPTIEMBRE DE DOS MIL OCHO.
 
-A T E N T A M E N T E LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. MIGUEL MARTÍNEZ PEÑALOZA PRESIDENTE Rúbrica
 

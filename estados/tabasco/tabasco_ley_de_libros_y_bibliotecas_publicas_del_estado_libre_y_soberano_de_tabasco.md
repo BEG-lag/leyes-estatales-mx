@@ -842,8 +842,6 @@ Para ser depositarias las instituciones deberán contar con las posibilidades de
 
 Son depositarias la Biblioteca y el Archivo a quienes se les hará entrega del número requerido de ejemplares de las publicaciones inherentes al estado de Tabasco, para integrarlos a sus colecciones en los términos señalados en el artículo 53 de esta Ley.
 
-.
-
 #### CAPÍTULO III · De los depositantes
 
 ###### Artículo 56.

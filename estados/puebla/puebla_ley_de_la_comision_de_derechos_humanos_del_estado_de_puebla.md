@@ -702,7 +702,9 @@ El personal que preste sus servicios a la Comisión, se regirá por lo dispuesto
 
 Se consideran trabajadores de confianza de la Comisión: El Presidente, el Secretario Técnico Ejecutivo, los Visitadores Generales y Adjuntos, Directores y Peritos.
 
-(Del Decreto del H. Congreso del Estado, que expide la Ley de la Comisión de Derechos Humanos del Estado de Puebla, publicado en el Periódico Oficial el 24 de marzo de 2000).
+## TRANSITORIOS
+
+**(Del Decreto del H. Congreso del Estado, que expide la Ley de la Comisión de Derechos Humanos del Estado de Puebla, publicado en el Periódico Oficial el 24 de marzo de 2000).**
 
 Artículo primero. Se abroga la Ley que crea la Comisión Estatal de Defensa de los Derechos Humanos, publicada en el Periódico Oficial del Estado el dieciocho de diciembre de mil novecientos noventa y dos.
 
@@ -714,7 +716,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Heroica Puebla de Zaragoza, a los dieciséis días del mes de marzo del año dos mil. El Gobernador Constitucional del Estado. LICENCIADO MELQUIADES MORALES FLORES. Rúbrica. El Secretario de Gobernación. LICENCIADO CARLOS ALBERTO JULIÁN Y NÁCER. Rúbrica.
 
-(Del Decreto del H. Congreso del Estado, por el que reforma la fracción XI del artículo 13 y el segundo párrafo del 62 de la Ley de la Comisión de Derechos Humanos del Estado de Puebla, publicado en el Periódico Oficial el 11 de septiembre de 2006).
+**(Del Decreto del H. Congreso del Estado, por el que reforma la fracción XI del artículo 13 y el segundo párrafo del 62 de la Ley de la Comisión de Derechos Humanos del Estado de Puebla, publicado en el Periódico Oficial el 11 de septiembre de 2006).**
 
 Artículo primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -750,7 +752,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los diecinueve días del mes de mayo de dos mil catorce.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. LUIS MALDONADO VENEGAS.- Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 25, el párrafo primero del 28 y el párrafo primero del 34, de la Ley de la Comisión de Derechos Humanos del Estado de Puebla, en materia de Gobierno Digital e Incorporación del Uso y Aprovechamiento Estratégico de las Tecnologías de la Información; publicado en el Periódico Oficial del Estado de Puebla el día lunes 19 de octubre de 2015, Número 13, Sexta Sección, Tomo CDLXXXVI). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 25, el párrafo primero del 28 y el párrafo primero del 34, de la Ley de la Comisión de Derechos Humanos del Estado de Puebla, en materia de Gobierno Digital e Incorporación del Uso y Aprovechamiento Estratégico de las Tecnologías de la Información; publicado en el Periódico Oficial del Estado de Puebla el día lunes 19 de octubre de 2015, Número 13, Sexta Sección, Tomo CDLXXXVI). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 SEGUNDO. Se derogan todas las disposiciones que contravengan al presente Decreto.
 
@@ -758,7 +760,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los treinta días del mes de julio de dos mil quince. El Gobernador Constitucional del Estado. C. RAFAEL MORENO VALLE ROSAS. Rúbrica. El Encargado de Despacho de la Secretaría General de Gobierno. C. JORGE BENITO CRUZ BERMÚDEZ. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley de Derechos, Cultura y Desarrollo de los Pueblos y Comunidades Indígenas del Estado de Puebla; de la Ley de la Comisión de Derechos Humanos del Estado de Puebla; de la Ley de los Derechos de las Niñas, Niños y Adolescentes del Estado de Puebla; de la Ley Estatal de Salud, y de la Ley Sobre el Sistema Estatal de Asistencia Social; publicado en el Periódico Oficial del Estado, el viernes 27 de julio de 2018, Número 20, Octava Sección, Tomo DXIX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley de Derechos, Cultura y Desarrollo de los Pueblos y Comunidades Indígenas del Estado de Puebla; de la Ley de la Comisión de Derechos Humanos del Estado de Puebla; de la Ley de los Derechos de las Niñas, Niños y Adolescentes del Estado de Puebla; de la Ley Estatal de Salud, y de la Ley Sobre el Sistema Estatal de Asistencia Social; publicado en el Periódico Oficial del Estado, el viernes 27 de julio de 2018, Número 20, Octava Sección, Tomo DXIX).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -768,7 +770,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintisiete días del mes de julio de dos mil dieciocho. El Gobernador Constitucional del Estado. C. JOSÉ ANTONIO GALI FAYAD. Rúbrica. El Secretario General de Gobierno. C. DIÓDORO HUMBERTO CARRASCO ALTAMIRANO. Rúbrica. El Secretario de Cultura y Turismo. C. ROBERTO TRAUWITZ ECHEGUREN. Rúbrica. La Secretaria de Salud. C. ARELY SÁNCHEZ NEGRETE. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones XIV y XV, y adiciona la fracción XVI, todas del artículo 13 de la Ley de la Comisión de Derechos Humanos del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 10 de diciembre de 2018, Número 6, Novena Sección, Tomo DXXIV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones XIV y XV, y adiciona la fracción XVI, todas del artículo 13 de la Ley de la Comisión de Derechos Humanos del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 10 de diciembre de 2018, Número 6, Novena Sección, Tomo DXXIV).**
 
 PRIMERO. El presente Decreto entrará en vigor a los treinta días siguientes al de su publicación en el Periódico Oficial del Estado. SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
@@ -776,9 +778,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintisiete días del mes de noviembre de dos mil dieciocho. El Gobernador Constitucional del Estado. C. JOSÉ ANTONIO GALI FAYAD. Rúbrica. El Secretario General de Gobierno. C. DIÓDORO HUMBERTO CARRASCO ALTAMIRANO. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones XV y XVI y adiciona la fracción XVII al artículo 13 de la
-
-publicado en el Periódico Oficial del Estado, el miércoles 22 de junio de 2022, Número 16, Tercera Sección, Tomo DLXVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones XV y XVI y adiciona la fracción XVII al artículo 13 de la Ley de la Comisión de Derechos Humanos del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 22 de junio de 2022, Número 16, Tercera Sección, Tomo DLXVI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -786,9 +786,7 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los dos días del mes de junio de dos mil veintidós. Diputada Presidenta. AURORA GUADALUPE SIERRA RODRÍGUEZ. Rúbrica. Diputado Vicepresidente. EDUARDO CASTILLO LÓPEZ. Rúbrica. Diputado Vicepresidente. JUAN ENRIQUE RIVERA REYES. Rúbrica. Diputada Secretaria. MÓNICA SILVA RUÍZ. Rúbrica. Diputada Secretaria. AZUCENA ROSAS TAPIA. Rúbrica. Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los tres días del mes de junio de dos mil veintidós. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. La Secretaria de Gobernación. CIUDADANA ANA LUCÍA HILL MAYORAL. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción XI del artículo 13, el 22 y la fracción III del 57; todos de la
-
-publicado en el Periódico Oficial del Estado, el martes 28 de noviembre de 2023, Número 17, Quinta Sección, Tomo DLXXXIII). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción XI del artículo 13, el 22 y la fracción III del 57; todos de la Ley de la Comisión de Derechos Humanos del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 28 de noviembre de 2023, Número 17, Quinta Sección, Tomo DLXXXIII). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
@@ -796,7 +794,7 @@ EL GOBERNADOR SUBSTITUTO hará publicar y cumplir la presente disposición. Dada
 
 Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los seis días del mes de octubre de dos mil veintitrés. El Gobernador Substituto del Estado Libre y Soberano de Puebla. LICENCIADO SERGIO SALOMÓN CÉSPEDES PEREGRINA. Rúbrica. El Secretario de Gobernación. CIUDADANO JAVIER AQUINO LIMÓN. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma los artículos 8 y 10 de la Ley de la Comisión de Derechos Humanos del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 1 de diciembre de 2023, Número 1, Quinta Sección, Tomo DLXXXIV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma los artículos 8 y 10 de la Ley de la Comisión de Derechos Humanos del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 1 de diciembre de 2023, Número 1, Quinta Sección, Tomo DLXXXIV).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -806,7 +804,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los seis días del mes de noviembre de dos mil veintitrés. El Gobernador Substituto del Estado Libre y Soberano de Puebla. LICENCIADO SERGIO SALOMÓN CÉSPEDES PEREGRINA. Rúbrica. El Secretario de Gobernación. CIUDADANO JAVIER AQUINO LIMÓN. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el cuarto párrafo del artículo 10 de la Ley de la Comisión de Derechos Humanos del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 4 de octubre de 2024, Número 3, Quinta Sección, Tomo DXCIV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el cuarto párrafo del artículo 10 de la Ley de la Comisión de Derechos Humanos del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 4 de octubre de 2024, Número 3, Quinta Sección, Tomo DXCIV).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

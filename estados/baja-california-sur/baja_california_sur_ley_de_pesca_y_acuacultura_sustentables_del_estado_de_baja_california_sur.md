@@ -1428,7 +1428,7 @@ ARTÍCULO SEXTO.- Se derogan todas aquellas disposiciones legales en cuanto se o
 
 Dado en el Salón de Sesiones del Poder Legislativo del Estado, en La Paz, Baja California Sur, a los treinta días del mes de junio del 2010. Presidente.- Dip. Ariel Castro Cárdenas.- Rúbrica. Secretaria.- Dip. Ma. Concepción Magaña Martínez.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 2280
 

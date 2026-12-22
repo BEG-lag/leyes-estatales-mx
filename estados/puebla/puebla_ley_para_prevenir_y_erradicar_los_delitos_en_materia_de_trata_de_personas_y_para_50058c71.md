@@ -4,7 +4,7 @@ slug: puebla_ley_para_prevenir_y_erradicar_los_delitos_en_materia_de_trata_de_pe
 kind: ley
 jurisdiction: Puebla
 last_reform: '2021-10-28'
-articles: 54
+articles: 55
 source: https://ojp.puebla.gob.mx/media/k2/attachments/Ley_para_Prevenir_y_Erradicar_los_Delitos_en_Materia_de_Trata_de_Personas_y_para_la_Proteccion_y_Asistencia_a_las_Victimas_de_estos_Delitos_Edo_de_Puebla_T6_28102021.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
@@ -580,6 +580,10 @@ Las autoridades estatales y municipales, en el ámbito de sus respectivas compet
 
 *Fracción reformada el 6/dic/2019.*
 
+*Fracción reformada el 6/dic/2019.*
+
+*Fracción adicionada el 6/dic/2019.*
+
 *Párrafo adicionado el 6/dic/2019.*
 
 *Artículo reformado el 6/dic/2019.*
@@ -638,7 +642,9 @@ Las medidas de protección y los tratamientos médicos y psicológicos que se pr
 
 #### CAPÍTULO SEXTO · DE LA REPARACIÓN DEL DAÑO
 
-ARTÍCULO 42 reparación integral del daño a toda víctima de Trata de Personas deberá ser plena y efectiva, proporcional a la gravedad del daño causado y a la afectación del proyecto de vida, y comprenderá además de lo establecido por la legislación aplicable en la materia, lo siguiente:
+###### ARTÍCULO 42.
+
+reparación integral del daño a toda víctima de Trata de Personas deberá ser plena y efectiva, proporcional a la gravedad del daño causado y a la afectación del proyecto de vida, y comprenderá además de lo establecido por la legislación aplicable en la materia, lo siguiente:
 
 I.- La restitución de los bienes o la cosa obtenida por el delito con sus frutos y accesorios, y el pago, en su caso, de los deterioros que hubiere sufrido, y si no fuese posible la restitución el pago de su valor actualizado;
 
@@ -880,7 +886,7 @@ VI.- Proporcionar los datos necesarios para el desarrollo de investigaciones y e
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, que expide la Ley para Prevenir y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos en el Estado de Puebla, publicado en el Periódico Oficial del Estado el lunes 31 de diciembre de 2012, Número 13, Décima Novena Sección, Tomo CDLII).
+**(Del DECRETO del Honorable Congreso del Estado, que expide la Ley para Prevenir y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos en el Estado de Puebla, publicado en el Periódico Oficial del Estado el lunes 31 de diciembre de 2012, Número 13, Décima Novena Sección, Tomo CDLII).**
 
 PRIMERO.- La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -924,7 +930,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 2 de la Ley para Prevenir y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos en el Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 28 de octubre de 2021, Número 20, Sexta Sección, Tomo DLVIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 2 de la Ley para Prevenir y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos en el Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 28 de octubre de 2021, Número 20, Sexta Sección, Tomo DLVIII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

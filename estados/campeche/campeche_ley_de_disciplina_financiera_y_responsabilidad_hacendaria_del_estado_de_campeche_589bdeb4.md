@@ -214,7 +214,7 @@ Las Secretarías y Dependencias, por conducto de la Secretaría en su carácter 
 
 El propósito de los fideicomisos, señalados en el párrafo anterior, deberá relacionarse invariablemente con alguna de las áreas prioritarias o estratégicas indicadas en la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado de Campeche, en las Leyes estatales, Decretos, o bien con las áreas prioritarias que se establezcan en el Plan Estatal de Desarrollo, en los programas que deriven del mismo, en las previstas en las disposiciones de carácter general emitidas por el Ejecutivo Estatal, así como en las tendientes a la satisfacción de los intereses del Estado y las necesidades de la sociedad.
 
-29 de diciembre de 2023.
+*Nota: Se reformó mediante decreto 325 de la LXIV Legislatura, publicado en el P.O. del Estado No. 2079 Segunda Sección de fecha 29 de diciembre de 2023.*
 
 #### CAPÍTULO V · DE LAS LEYES DE INGRESOS Y DE PRESUPUESTO DE EGRESOS
 
@@ -704,7 +704,7 @@ El Ejecutivo del Estado, por conducto de la Secretaría, autorizará la ministra
 
 Las personas Titulares de las Secretarías, Dependencias y Entidades serán responsables, en el ámbito de sus competencias, de que la ministración de subsidios y transferencias que se les haya autorizado con cargo a sus presupuestos se otorguen y ejerzan conforme a lo establecido en esta Ley y demás disposiciones aplicables.
 
-29 de diciembre de 2023.
+*Nota: Se reformó mediante decreto 325 de la LXIV Legislatura, publicado en el P.O. del Estado No. 2079 Segunda Sección de fecha 29 de diciembre de 2023.*
 
 ###### ARTÍCULO 54.
 

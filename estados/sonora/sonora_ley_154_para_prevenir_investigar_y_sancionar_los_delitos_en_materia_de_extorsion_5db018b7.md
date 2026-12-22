@@ -600,7 +600,7 @@ A P E N D I C E
 
 LEY No. 154.- B.O. No. 32, Sección I, de fecha 20 de abril de 2026.
 
-I N D I C E
+INDICE
 
 LEY 6
 

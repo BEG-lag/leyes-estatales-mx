@@ -2164,7 +2164,7 @@ QUINTO: Dentro de la vacatio legis del transitorio segundo de la Reforma Constit
 
 Sala de Sesiones del Poder Legislativo. La Paz, Baja California Sur a los 17 días del mes de junio del año dos mil once. PRESIDENTE.- DIP. LUIS MARTÍN PÉREZ MURRIETA.- Rúbrica. SECRETARIA.- DIP. ADELA GONZÁLEZ MORENO.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 2915
 

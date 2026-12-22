@@ -158,7 +158,9 @@ La entrega del seguro que instituye esta Ley, se hará a los beneficiarios en el
 
 *Articulo adicionado el 24/enero/1956 y reformado el 25/jun/1965 y 22/oct/1991.*
 
-(Del DECRETO por el cual se expide la Ley del Seguro de Vida para los Servidores del Gobierno del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 14 de marzo de 1952, Número 22, Tomo CLXVIII).
+## TRANSITORIOS
+
+**(Del DECRETO por el cual se expide la Ley del Seguro de Vida para los Servidores del Gobierno del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 14 de marzo de 1952, Número 22, Tomo CLXVIII).**
 
 Artículo 1. La presente ley entrará en vigor desde el día de su publicación en el Periódico Oficial del Estado.
 
@@ -172,7 +174,7 @@ El Gobernador hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por tanto mando se imprima, publique y circule para sus efectos. Palacio del Departamento Ejecutivo; en la Heroica puebla de Zaragoza, a los doce días del mes de marzo de mil novecientos cincuenta y dos. El Gobernador constitucional del Estado, General Rafael Avila Camacho. El Secretario General de Gobierno, Lic. Roberto T. Bonilla. Rubricas.
 
-(Del DECRETO por el cual se REFORMAN los artículos 3º y 8º de la Ley de 6 de marzo de 1952, que estableció en el Estado de Puebla, el Seguro de Vida para los Servidores del Gobierno; publicado en el Periódico Oficial del Estado, el martes 08 de febrero de 1955, Número 11, Tomo CLXXIV).
+**(Del DECRETO por el cual se REFORMAN los artículos 3º y 8º de la Ley de 6 de marzo de 1952, que estableció en el Estado de Puebla, el Seguro de Vida para los Servidores del Gobierno; publicado en el Periódico Oficial del Estado, el martes 08 de febrero de 1955, Número 11, Tomo CLXXIV).**
 
 PRIMERO. Se adrogan los artículos 3 y 8 de la Ley que se reforma, para quedar en la forma que se especifica.
 
@@ -182,7 +184,7 @@ El Gobernador hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por tanto mando se imprima, publique y circule para sus efectos. Palacio del Departamento Ejecutivo; en la Heroica puebla de Zaragoza, a primero de febrero del año mil novecientos cincuenta y cinco. El Gobernador constitucional del Estado, Gral. Rafael Avila Camacho. El Secretario de Gobernación, Roberto T. Bonilla. Rubricas.
 
-(Del DECRETO por el cual se REFORMAN los artículos 3º. 7º. 8º, y 14º y se ADICIONAN los artículos 20, 21, 22 y 23 de la Ley del Seguro de Vida para los Servidores del Gobierno del Estado; publicado en el Periódico Oficial del Estado, el martes 24 de enero de 1956, Número 7, Tomo CLXXVI).
+**(Del DECRETO por el cual se REFORMAN los artículos 3º. 7º. 8º, y 14º y se ADICIONAN los artículos 20, 21, 22 y 23 de la Ley del Seguro de Vida para los Servidores del Gobierno del Estado; publicado en el Periódico Oficial del Estado, el martes 24 de enero de 1956, Número 7, Tomo CLXXVI).**
 
 ARTICULO PRIMERO. Se derogan las disposiciones que se opongan a las reformas y adiciones que contiene el presente Decreto.
 
@@ -192,13 +194,13 @@ El Gobernador hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por tanto, mando se imprima, publique y circule para sus efectos. Palacio del Departamento Ejecutivo; en la Heroica puebla de Zaragoza, a los diez y nueve días del mes de enero de mil novecientos cincuenta y seis. El Gobernador constitucional del Estado, Gral. Rafael Ávila Camacho. El Secretario Gral. de Gobierno, Lic. Roberto T. Bonilla. Rubricas.
 
-(Del DECRETO por el cual se REFORMAN y ADICIONAN los artículos 2º. 3º, 7º, 8º. y 23 de la Ley del Seguro de Vida para los Servidores del Gobierno del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 25 de junio de 1965, Número 51, Tomo CXCIV). PRIMERO. El presente decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado y regirá respecto de las defunciones acaecidas y de las incapacidades declaradas con posterioridad a su entrada en vigor.
+**(Del DECRETO por el cual se REFORMAN y ADICIONAN los artículos 2º. 3º, 7º, 8º. y 23 de la Ley del Seguro de Vida para los Servidores del Gobierno del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 25 de junio de 1965, Número 51, Tomo CXCIV). PRIMERO. El presente decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado y regirá respecto de las defunciones acaecidas y de las incapacidades declaradas con posterioridad a su entrada en vigor.**
 
 SEGUNDO. El fondo del seguro de vida actualmente existente, se invertirá en términos de lo establecido por el Articulo 8 de la Ley del Seguro de Vida para los Servidores del Gobierno del Estado de Puebla. El Gobernador hará publicar y cumplir la presente disposición. Dada el Departamento del Palacio Legislativo, en la Heroica Ciudad de Puebla de Zaragoza, a los 13 días del mes de abril de 1965. Prof.. Alberto Ortega, D. P. Dr. Pablo Camarena O’Farrill, D. S. Juan Castelan Sevilla, D. S. Rúbricas.
 
 Por tanto, mando se imprima, publique y circule para sus efectos. DADO en el Palacio del Departamento Ejecutivo en la Heroica Puebla de Zaragoza, a los diez y nueve días del mes de abril de mil novecientos sesenta y cinco el Gobernador interino del Estado, Ing. Aarón Merino Fernández. Rubrica. El Secretario General de Gobierno, Lic. Enrique Molina Johnson. Rubrica.
 
-(Del DECRETO por el cual se ADICIONA el artículo 17 y se REFORMA el artículo 20 de la Ley del Seguro de Vida para los Servidores del Gobierno del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 14 de septiembre de 1965, Número 22, Tomo CXCV).
+**(Del DECRETO por el cual se ADICIONA el artículo 17 y se REFORMA el artículo 20 de la Ley del Seguro de Vida para los Servidores del Gobierno del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 14 de septiembre de 1965, Número 22, Tomo CXCV).**
 
 PRIMERO. El presente decreto surtirá sus efectos al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -208,15 +210,15 @@ El Gobernador hará publicar y cumplir la presente disposición. DADA en el Depa
 
 Por tanto, mando se imprima, publique y circule para sus efectos. DADO en el Palacio del Departamento Ejecutivo en la Heroica Puebla de Zaragoza, a los catorce días del mes de septiembre de mil novecientos sesenta y cinco. El Gobernador interino del Estado, Ing. Aarón Merino Fernández. Rubrica. El Secretario General de Gobierno, Lic. Enrique Molina Johnson. Rubrica.
 
-## TRANSITORIOS
+**TRANSITORIO**
 
-(Del DECRETO por el cual se REFORMA el artículo 8º, de la Ley del Seguro de Vida para los Servidores del Gobierno del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 21 de marzo de 1967, Número 23, Tomo CXCVIII).
+**(Del DECRETO por el cual se REFORMA el artículo 8º, de la Ley del Seguro de Vida para los Servidores del Gobierno del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 21 de marzo de 1967, Número 23, Tomo CXCVIII).**
 
 El Gobernador hará publicar y cumplir la presente disposición. Dada en el Palacio del Departamento Legislativo, en la Heroica Ciudad de Puebla de Zaragoza, a los dos días del mes de marzo de mil novecientos sesenta y siete. Constantino Sánchez Romano, D. P. Rubrica. Prof. Eloy Salgado Najera, D. S. Rubrica. Dr. Vicente Galindo Luna. D. S. Rúbrica.
 
 Por tanto mando se imprima, publique y circule para sus Efectos. Dado en el Palacio del Departamento Ejecutivo en la Heroica Puebla de Zaragoza, a los siete días del mes de marzo de mil novecientos sesenta y siete. El Gobernador interino del Estado, Ing. Aarón Merino Fernández. Rubrica. El Secretario General de Gobierno, Lic. Enrique Molina Johnson. Rubrica.
 
-(Del DECRETO por el cual se REFORMA el artículo 8º de Ley del Seguro de Vida para los Servidores del Gobierno del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 21 de septiembre de 1973, Número 24, Tomo CCXI).
+**(Del DECRETO por el cual se REFORMA el artículo 8º de Ley del Seguro de Vida para los Servidores del Gobierno del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 21 de septiembre de 1973, Número 24, Tomo CCXI).**
 
 El presente Decreto empezara a surtir efectos a partir del día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -224,7 +226,7 @@ El Gobernador hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por tanto mando se imprima, publique y circule para sus Efectos. Dado en el Palacio del Departamento Ejecutivo en la Heroica Puebla de Zaragoza, a los quince días del mes de septiembre de mil novecientos setenta y tres. El Gobernador interino del Estado, Guillermo Morales Blumenkron. Rubrica. El Secretario General de Gobierno, Lic. Eduardo Langle Martínez. Rubrica.
 
-(Del DECRETO por el cual se REFORMA y ADICIONA el artículo 20 de la Ley del Seguro de Vida para los Servidores del Gobierno del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 18 de diciembre de 1973, Número 49, Tomo CCXI).
+**(Del DECRETO por el cual se REFORMA y ADICIONA el artículo 20 de la Ley del Seguro de Vida para los Servidores del Gobierno del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 18 de diciembre de 1973, Número 49, Tomo CCXI).**
 
 El presente Decreto entrara en vigor a partir de la fecha de su publicación en el Periódico Oficial del Estado.
 
@@ -232,7 +234,7 @@ El Gobernador hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Departamento Ejecutivo en la Heroica Puebla de Zaragoza, a los dieciocho días del mes de diciembre de mil novecientos setenta y tres. El Gobernador interino del Estado, Guillermo Morales Blumenkron. Rubrica. El Secretario General de Gobierno, Lic. Eduardo Langle Martínez. Rubrica.
 
-(Del DECRETO por el cual se DEROGAN los párrafos tercero y cuarto del artículo 20 de la Ley del Seguro de Vida de los Servidores del Gobierno del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 16 de abril de 1974, Número 31, Tomo CCXII). El presente Decreto entrara en vigor a partir de la fecha de su publicación en el Periódico Oficial del Estado.
+**(Del DECRETO por el cual se DEROGAN los párrafos tercero y cuarto del artículo 20 de la Ley del Seguro de Vida de los Servidores del Gobierno del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 16 de abril de 1974, Número 31, Tomo CCXII). El presente Decreto entrara en vigor a partir de la fecha de su publicación en el Periódico Oficial del Estado.**
 
 El Gobernador hará publicar y cumplir la presente disposición. Dada en el Palacio del Departamento Legislativo, en la Heroica Ciudad de Puebla de Zaragoza, a los quince días del mes de abril de mil novecientos setenta y cuatro. Felipe Arroyo Sosa, D. P. Rubrica. Adolfo García Camacho D. S. Rubrica. Amando González Sánchez D.
 
@@ -240,7 +242,7 @@ S. Rúbrica.
 
 Por tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Departamento Ejecutivo en la Heroica Puebla de Zaragoza, a los quince días del mes de abril de mil novecientos setenta y cuatro. El Gobernador interino del Estado, Guillermo Morales Blumenkron. Rubrica. El Secretario General de Gobierno, Lic. Eduardo Langle Martínez. Rubrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que se REFORMAN los artículos 1, 3, 4, 5, 7, 8, 9, 11, 14, 15, 16, 17, 18, 20 y 23 de la LEY DEL SEGURO DE VIDA PARA LOS SERVIDORES DEL GOBIERNO DEL ESTADO DE PUEBLA., publicado en el Periódico Oficial del Estado, el martes 22 de octubre de 1991, Número 33, Tomo CCXLV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que se REFORMAN los artículos 1, 3, 4, 5, 7, 8, 9, 11, 14, 15, 16, 17, 18, 20 y 23 de la LEY DEL SEGURO DE VIDA PARA LOS SERVIDORES DEL GOBIERNO DEL ESTADO DE PUEBLA., publicado en el Periódico Oficial del Estado, el martes 22 de octubre de 1991, Número 33, Tomo CCXLV).**
 
 El presente decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

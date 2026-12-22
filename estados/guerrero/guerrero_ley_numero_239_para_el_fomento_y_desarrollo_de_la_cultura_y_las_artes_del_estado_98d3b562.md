@@ -4,7 +4,7 @@ slug: guerrero_ley_numero_239_para_el_fomento_y_desarrollo_de_la_cultura_y_las_a
 kind: ley
 jurisdiction: Guerrero
 last_reform: '2016-11-08'
-articles: 104
+articles: 106
 source: https://congresogro.gob.mx/legislacion/ordinarias/ARCHI/LEY-PARA-EL-FOMENTO-Y-DESARROLLO-DE-LA-CULTURA-Y-LAS-ARTES-DEL-ESTADO-DE-GUERRERO-239-2021-03-10.pdf
 publisher: H. Congreso del Estado de Guerrero
 captured: '2026-12-19'
@@ -143,9 +143,13 @@ XXIII. Registro: El Registro Estatal de Creadores, Promotores y Difusores de la 
 
 XXIV. Secretaría: La Secretaría de Cultura del Gobierno del Estado.
 
-ARTÍCULO.9o.- Todas las entidades, órganos administrativos desconcentrados, unidades administrativas, establecimientos públicos de bienestar social y organismos públicos descentralizados, cuyas actividades correspondan a la cultura y las artes se regirán por esta ley, el reglamento de la misma y en lo que corresponda a los ordenamientos que les dieron origen, y quedan sectorizados a la Secretaría de Cultura.
+###### ARTÍCULO 9o.
 
-ARTÍCULO.10o.- Los ingresos de Secretaría y los bienes de su propiedad, así como los que obran en su poder para la consecución de su objeto no estarán sujetos a contribuciones estatales. También los bienes inmuebles que formen parte de su patrimonio serán inalienables e imprescriptibles y en ningún caso podrán constituirse gravámenes sobre ellos.
+Todas las entidades, órganos administrativos desconcentrados, unidades administrativas, establecimientos públicos de bienestar social y organismos públicos descentralizados, cuyas actividades correspondan a la cultura y las artes se regirán por esta ley, el reglamento de la misma y en lo que corresponda a los ordenamientos que les dieron origen, y quedan sectorizados a la Secretaría de Cultura.
+
+###### ARTÍCULO 10o.
+
+Los ingresos de Secretaría y los bienes de su propiedad, así como los que obran en su poder para la consecución de su objeto no estarán sujetos a contribuciones estatales. También los bienes inmuebles que formen parte de su patrimonio serán inalienables e imprescriptibles y en ningún caso podrán constituirse gravámenes sobre ellos.
 
 ### TÍTULO SEGUNDO · Del Fomento y Desarrollo de la Cultura y las Artes
 

@@ -1886,7 +1886,7 @@ Rúbrica.
 
 2.- SENTENCIA DICTADA POR EL TRIBUNAL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN EN LA ACCIÓN DE INCONSTITUCIONALIDAD 299/2020, promovida por la Comisión Nacional de los Derechos Humanos en contra de los capítulos VI, denominado “Educación indígena”, conformado por los artículos 39, 40 y 41; y VIII denominado “Educación inclusiva” conformado por los artículos 44, 45, 46, 47 y 48, todos de la Ley Número 464 de Educación del Estado Libre y Soberano de Guerrero, expedida mediante Decreto publicado el veintitrés de octubre del dos mil veinte en el periódico oficial del Estado.
 
-R E S U E L V E
+RESUELVE
 
 PRIMERO. Es procedente y fundada la presente acción de inconstitucionalidad.
 

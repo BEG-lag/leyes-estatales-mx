@@ -374,7 +374,7 @@ Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la
 
 Residencia del Poder Ejecutivo Estatal, a los ocho días del mes de marzo del año dos mil diecinueve.
 
-A t e n t a m e n t e Cuitláhuac García Jiménez Gobernador del Estado Rúbrica.
+Atentamente Cuitláhuac García Jiménez Gobernador del Estado Rúbrica.
 
 folio 272 SECCIÓN DE REGISTRO DE REFORMAS O MODIFICACIONES
 

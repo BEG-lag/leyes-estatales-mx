@@ -762,13 +762,11 @@ Para efectos de la fracción anterior, los servidores públicos que denuncien un
 
 La solicitud deberá ser evaluada y atendida de manera oportuna por el ente público donde presta sus servicios el denunciante.
 
-SECCIÓN DÉCIMA CUARTA
-
-DE LA INJERENCIA SINDICAL
+##### SECCIÓN DÉCIMA CUARTA · DE LA INJERENCIA SINDICAL
 
 ###### Artículo 67 Bis.
 
-Será responsable de injerencia sindical la persona servidora pública que, por sí o por terceros, incurra en las conductas previstas en la Ley del Trabajo de los Servidores Públicos del Estado y Municipios.
+Será responsable de injerencia sindical la persona servidora pública que, por sí o por terceros, incurra en las conductas previstas en la Ley del Trabajo de los Servidores Públicos del Estado y Municipios.
 
 ##### SECCIÓN DÉCIMA QUINTA · DEL NEPOTISMO
 

@@ -2798,7 +2798,7 @@ Por el que se modifica el Código Fiscal del Estado de Yucatán, la Ley de Coord
 
 Artículo Tercero. Se reforman el párrafo segundo del artículo 79 y el párrafo primero del artículo 93 de la Ley del Presupuesto y Contabilidad Gubernamental del Estado de Yucatán, para quedar como sigue:
 
-Artículo transitorio
+**Artículo transitorio**
 
 Único. Entrada en vigor
 

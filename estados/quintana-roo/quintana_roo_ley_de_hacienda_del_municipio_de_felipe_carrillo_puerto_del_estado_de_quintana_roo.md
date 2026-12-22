@@ -152,7 +152,7 @@ En caso de que haya sido cubierto el pago del impuesto predial antes de cualquie
 
 El Impuesto Predial se determinará aplicando al valor considerado conforme al artículo 14 de esta ley, la siguiente tarifa:
 
-T A R I F A
+TARIFA
 
 Se aplicarán las siguientes tasas por cada año:
 
@@ -2176,7 +2176,7 @@ Para efectos de lo dispuesto en el presente capítulo, se dará la reincidencia 
 
 Cuando el Municipio realice los servicios de desmonte, desyerbado o limpieza de inmuebles, se causarán los derechos conforme a la siguiente:
 
-T A R I F A
+TARIFA
 
 a) Por cada metro cuadrado 0.5 U.M.A.
 
@@ -2876,7 +2876,7 @@ Diputado Presidente: Diputada Secretaria:
 
 C. Issac Janix Alanís. Profra. Mildred Concepción Ávila Vera.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 227 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 05 DE JUNIO DE 2024.
 

@@ -122,7 +122,7 @@ Queda prohibido alterar las características legales en la reproducción de la B
 
 ###### Artículo 14.
 
-Cuando se requiera destruir alguna réplica de la Bandera del Estado, se hará́ mediante incineración, en acto respetuoso y solemne.
+Cuando se requiera destruir alguna réplica de la Bandera del Estado, se hará mediante incineración, en acto respetuoso y solemne.
 
 #### Capítulo IV · HIMNO DEL ESTADO
 
@@ -396,7 +396,7 @@ Artículo Cuarto.- Se abrogan todos los decretos relativos a los traslados de Po
 
 DADO EN EL SALON DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, DE BAJA CALIFORNIA SUR, A LOS CATORCE DÍAS DEL MES DE DICIEMBRE DEL AÑO 2017. Presidenta.- Dip. Diana Victoria Von Borstel Luna.- Rúbrica. Secretaria.- Dip. Maritza Muñoz Vargas.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 2572
 

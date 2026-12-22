@@ -756,7 +756,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO TERCERO.- Se reforman los artículos 1, 11 fracciones I, inciso a); 25, 46 y 63 de la Ley Orgánica del Colegio de Bachilleres del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -808,7 +808,7 @@ Publicado en el Periódico Oficial del Estado No. 55 del 12 de julio de 2023
 
 ARTÍCULO ÚNICO.- Se REFORMAN los artículos 5, fracción VIII; y 6, fracción VI; y se ADICIONAN a los artículos 5, la fracción IX; y 6, la fracción VII, ambos de Ley Orgánica del Colegio de Bachilleres del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -817,8 +817,6 @@ ARTÍCULO SEGUNDO.- El Colegio de Bachilleres del Estado de Chihuahua, emitirá 
 ARTÍCULO TERCERO.- El Colegio de Bachilleres del Estado de Chihuahua, realizará las previsiones presupuestales necesarias para brindar viabilidad financiera al programa “Casa de la Cultura COBACH”.
 
 D A D O en el Centro Cultural de las Fronteras, declarado Recinto Oficial del Poder Legislativo, en la Heroica Ciudad Juárez, Chihuahua, a los treinta días del mes de mayo del año dos mil veintitrés
-
-.
 
 PRESIDENTA. DIP. ADRIANA TERRAZAS PORRAS. Rúbrica. EN FUNCIONES DE SECRETARIA. DIP. ROSA ISELA MARTÍNEZ DÍAZ. Rúbrica. SECRETARIA. DIP. ANA GEORGINA ZAPATA LUCERO. Rúbrica.
 

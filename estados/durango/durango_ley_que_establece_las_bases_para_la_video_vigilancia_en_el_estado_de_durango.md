@@ -233,5 +233,3 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 DIP. EMILIANO HERNÁNDEZ CAMARGO.-PRESIDENTE, DIP. JOSÉ ANTONIO OCHOA RODRÍGUEZ.- SECRETARIO, DIP. MARCIAL SAÚL GARCÍA ABRAHAM.-SECRETARIO, RÚBRICAS.
 
 DECRETO N° 291 DE LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE DURANGO N° 2 DE FECHA 5 DE JULIO DE 2012.
-
-\----------------------------------------------------------------------------------------------------------------------------------------

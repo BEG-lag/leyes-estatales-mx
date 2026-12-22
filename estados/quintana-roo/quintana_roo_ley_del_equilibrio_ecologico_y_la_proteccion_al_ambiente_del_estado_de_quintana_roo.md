@@ -4,7 +4,7 @@ slug: quintana_roo_ley_del_equilibrio_ecologico_y_la_proteccion_al_ambiente_del_
 kind: ley
 jurisdiction: Quintana Roo
 last_reform: '2026-12-08'
-articles: 279
+articles: 280
 source: https://documentos.congresoqroo.gob.mx/leyes/L22-XVIII-20261208-L1820261208248-Ley-de-Equilibrio-Ecol%C3%B3gico.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
@@ -44,6 +44,8 @@ VII.- Prevenir y controlar la contaminación del aire, agua y suelo, en el terri
 VIII.- Establecer, regular, administrar y vigilar las áreas naturales protegidas de competencia estatal, considerando en primer término la preservación y protección a la biodiversidad y el aprovechamiento sustentable de los recursos naturales;
 
 IX.- Regular y vigilar los sistemas de recolección, transporte, almacenamiento, manejo, tratamiento y disposición final de los residuos sólidos urbanos y de manejo especial;
+
+*Fracción reformada POE 15-02-2016*
 
 X.- Regular el aprovechamiento y protección de los acahuales;
 
@@ -143,6 +145,8 @@ X. Buenas prácticas: Procesos, proyectos, políticas o acciones desarrolladas, 
 
 XI. Cenote: Accidente geológico característico de las formaciones calizas, consistente en un cuerpo de agua de origen natural y subterráneo que ocupa parcial o totalmente el fondo de una caverna de origen kárstico (formada por la disolución de la roca caliza por efecto de las aguas de lluvia), cuya bóveda en su parte superior puede estar directamente expuesta a la superficie del terreno natural de un modo parcial o total, así como en algunos casos puede no estar expuesta directamente;
 
+*Fracción reformada POE 15-02-2016*
+
 XII. Conservación: La permanencia de los elementos naturales, sociales y culturales beneficiosos holísticamente lograda mediante la planeación del desarrollo sustentable, a fin de asegurar, para las generaciones presentes y futuras, un medio ambiente propicio para su desarrollo y los recursos naturales que les permitan satisfacer sus necesidades;
 
 *Fracción reformada POE 15-02-2016*
@@ -171,6 +175,8 @@ XVIII. Día Multa: Multa equivalente a un día de salario mínimo general vigent
 
 XIX. Distintivo Quintana Roo Verde: Signo cuya marca pertenece al Gobierno del Estado de Quintana Roo y que se otorga en calidad de certificado, a través de la Procuraduría, de conformidad con lo establecido en las normas aplicables;
 
+*Fracción reformada POE 15-02-2016*
+
 XX. Ecoeficiencia: Forma de cumplimiento ambiental que se interna en la operación de las empresas y se sustenta en mecanismos proactivos en la aplicación de tecnologías ambientalmente compatibles para la producción de bienes o servicios, que redunden tanto en el ahorro económico o energético, como en la conservación y protección del ambiente, atendiendo a la premisa del desarrollo sustentable;
 
 *Fracción reformada POE 15-02-2016*
@@ -193,9 +199,15 @@ XXIV. Estudio de Riesgo: Documento mediante el cual se da a conocer a partir del
 
 XXV. Evaluación de la Manifestación de Impacto Ambiental: Procedimiento a través del cual se autoriza la procedencia ambiental de proyectos específicos, así como las condiciones a que se sujetarán los mismos para la realización de las obras o actividades, públicas o privadas, que puedan causar desequilibrio ecológico o rebasar los límites y condiciones establecidos en las disposiciones aplicables para proteger el ambiente, y preservar y restaurar los ecosistemas, a fin de evitar o reducir al mínimo sus efectos negativos;
 
+*Fracción reformada POE 15-02-2016*
+
 XXVI. Instituciones de educación pública: Toda aquella institución de nivel superior que posea especialistas en sustentabilidad, ecología, medio ambiente, recursos naturales, etc., que estén relacionados a asuntos competentes a la Ley del Equilibrio Ecológico y la Protección al Ambiente del Estado de Quintana Roo;
 
+*Fracción reformada POE 15-02-2016, 08-12-2026*
+
 XXVII. Instituto: El Instituto de Impacto y Riesgo Ambiental del Estado de Quintana Roo;
+
+*Fracción reformada POE 15-02-2016*
 
 XXVIII. Ley: La Ley del Equilibrio Ecológico y la Protección al Ambiente del Estado de Quintana Roo;
 
@@ -272,6 +284,8 @@ XLII. Zonas de Restauración Ecológica: Las áreas o sitios en los que se hayan
 Son autoridades ambientales en el Estado de Quintana Roo las siguientes:
 
 I. La Gobernadora o el Gobernador del Estado de Quintana Roo;
+
+*Fracción reformada POE 08-12-2026*
 
 II. La Secretaría;
 
@@ -370,6 +384,8 @@ XX.- La atención coordinada con la Federación de asuntos que afecten el equili
 XXI.- Determinar los criterios ecológicos que deben observarse en la aplicación de la política ambiental estatal y de cambio climático, mismos que guardarán congruencia con los que formula la Federación en la materia;
 
 XXII.- Promover el desarrollo de procesos productivos compatibles con el ambiente y la ecoeficiencia, así como el establecimiento de procesos voluntarios de certificación y autorregulación de las personas productoras, empresas y organizaciones, que fomenten patrones de consumo sustentable a fin de cumplir con los objetivos de preservación ecológica y protección al ambiente previstos en esta ley;
+
+*Fracción reformada POE 15-02-2016, 08-12-2026*
 
 XXIII.- Formular y mantener actualizado el inventario de fuentes fijas de contaminación en el Estado;
 
@@ -999,6 +1015,8 @@ III.- Se trate de instalaciones ubicadas en corredores, parques y zonas industri
 
 IV.- Se considere que las obras o actividades no causarán afectación al ambiente, conforme a los listados o criterios técnicos ambientales que al efecto establezca la Secretaría, mediante acuerdo publicado en el Periódico Oficial del Estado de Quintana Roo.
 
+*Fracción reformada POE 08-12-2026*
+
 En los casos anteriores, el Instituto, una vez analizado el informe preventivo, determinará, en un plazo no mayor de 30 días hábiles, si se requiere la presentación de una manifestación de impacto ambiental en alguna de las modalidades previstas en el Reglamento de la presente ley, o si se está en alguno de los supuestos señalados en el presente artículo, debiendo notificarlo a la persona interesada.
 
 *Párrafo reformado POE 15-02-2016, 08-12-2026*
@@ -1209,6 +1227,8 @@ II. La persona titular de la Procuraduría, como titular de la Secretaría Técn
 
 III. La persona titular del Instituto.
 
+*Fracción reformada POE 08-12-2026*
+
 El Comité Técnico establecerá un arancel de mínimos y máximos por la prestación de servicios ambientales, el cual deberá ser actualizado de forma anual y publicado en el Periódico Oficial del Estado de Quintana Roo.
 
 *Artículo adicionado POE 15-02-2016*
@@ -1369,6 +1389,8 @@ III.- El establecimiento de procesos de certificación y autorregulación de per
 
 IV.- Mecanismos facilitadores para llevar a cabo procesos voluntarios de Auditoría Ambiental y Autorregulación;
 
+*Fracción reformada POE 15-02-2016*
+
 V. Las demás acciones que induzcan a las empresas a alcanzar los objetivos de la política ambiental, e incluso superiores a los previstos en la normatividad ambiental establecida;
 
 *Fracción adicionada POE 15-02-2016*
@@ -1408,6 +1430,8 @@ IV.- Instrumentar sistemas de reconocimientos, estímulos y certificación de la
 *Fracción reformada POE 15-02-2016*
 
 V.- Promover y concertar, en apoyo a la micro, pequeña y mediana empresa, los mecanismos que faciliten a las unidades productivas agrupadas de un mismo ramo o sector económico, su incorporación a los procesos de Autorregulación y de Auditoría Ambiental;
+
+*Fracción reformada POE 15-02-2016*
 
 VI.- Difundir y promover el proceso de Auditoría Ambiental con las instituciones de educación pública.
 
@@ -1574,6 +1598,8 @@ Los actos jurídicos que constituyan derechos adquiridos realizados previos al c
 La declaratoria de áreas naturales protegidas tiene como propósito:
 
 I.- Preservar y conservar los ambientes naturales representativos de los diferentes ecosistemas, regiones biogeográficas y ecológicas, así como sus funciones, para asegurar el equilibrio y la continuidad de los procesos evolutivos y ecológicos;
+
+*Fracción reformada POE 30-10-2015*
 
 II.- Salvaguardar la diversidad genética de las especies silvestres, de las que depende la continuidad evolutiva, así como asegurar la preservación y el aprovechamiento sustentable de la biodiversidad del territorio estatal y, en particular, preservar las especies endémicas, raras, amenazadas, en peligro de extinción o bajo protección especial, así como sus respectivos hábitats;
 
@@ -1919,6 +1945,8 @@ I.- La delimitación de las áreas forestales sujetas a las políticas de aprove
 
 II.- Las vedas por género, especie y subespecie que hayan sido establecidas por decreto para áreas, regiones o ecosistemas específicos, o de las regulaciones expedidas para la protección de la flora silvestre según la NOM-059-SEMARNAT-2010;
 
+*Fracción reformada POE 15-02-2016*
+
 III.- La protección y vigilancia de los hábitats de la flora silvestre, inclusive el control y erradicación del tráfico ilegal de especies, sus productos y derivados;
 
 IV.- El establecimiento de la repoblación natural y la reforestación de las zonas degradadas; y
@@ -2046,6 +2074,8 @@ II.- Aplicar los criterios y lineamientos generales para la protección de la at
 III.- Aplicarán los criterios generales para la protección a la atmósfera en los planes de desarrollo urbano de su competencia, definiendo las zonas en que sea permitida la instalación de industrias contaminantes;
 
 IV.- Requerirán a las personas responsables de la operación de fuentes fijas de jurisdicción local, el cumplimiento de los límites máximos permisibles de emisión de contaminantes, de conformidad con lo dispuesto en el reglamento correspondiente de la presente ley y en las Normas Oficiales Mexicanas;
+
+*Fracción reformada POE 08-12-2026*
 
 V.- Integrarán y mantendrán actualizado el inventario de fuentes de contaminación a la atmósfera;
 
@@ -2399,6 +2429,8 @@ I.- La implantación y mejoramiento de sistemas de recolección, traslado, manej
 
 II.- La identificación de alternativas de reutilización y disposición final de residuos sólidos urbanos y de manejo especial, incluyendo la elaboración de inventarios de los mismos y sus fuentes generadoras.
 
+*Fracción reformada POE 15-02-2016*
+
 ###### Artículo 136.
 
 Los residuos que se acumulen o puedan acumularse y se depositen en el suelo o se infiltren al subsuelo, deberán reunir las condiciones necesarias para prevenir o evitar:
@@ -2569,7 +2601,11 @@ Derogado.
 
 Derogado.
 
-*Artículo derogado POE 15-02-2016 Artículo 160.- Derogado.*
+*Artículo derogado POE 15-02-2016*
+
+###### Artículo 160.
+
+Derogado.
 
 *Artículo derogado POE 15-02-2016*
 
@@ -2657,7 +2693,11 @@ IV.- Secretaría Técnica: la persona Titular de la Dirección General de Planea
 
 V.- Vocalías: dos representantes de cada uno de los sectores educativo, público, privado y social. En el caso de las y los representantes del sector social, éstas se designarán de entre los organismos ecologistas no gubernamentales existentes en la entidad;
 
+*Fracción reformada POE 08-12-2026*
+
 VI.- Una persona representante por cada Municipio.
+
+*Fracción reformada POE 08-12-2026*
 
 ###### Artículo 172.
 
@@ -2698,6 +2738,8 @@ El Estado realizará con la participación de los Municipios las siguientes acci
 I.- Promoverá la difusión de la información ambiental, mediante la aplicación del Sistema Estatal de Información Ambiental y de Recursos Naturales y de los demás instrumentos previstos en esta ley;
 
 II.- Promoverá que las organizaciones civiles e instituciones privadas emprendan acciones ecológicas conjuntas, así como con representantes de organismos ecologistas no gubernamentales o particulares con interés en la protección, preservación y restauración del ambiente;
+
+*Fracción reformada POE 08-12-2026*
 
 III.- Promoverá la celebración de convenios con los diversos medios de comunicación masiva, para la difusión y promoción de acciones ambientales. Para estos efectos se buscará la participación de artistas, intelectuales y en general, de personas cuyos conocimientos y ejemplo contribuyan a formar y orientar a la opinión pública;
 
@@ -2790,6 +2832,8 @@ El Consejo Consultivo de Ecología es un órgano ciudadano de consulta permanent
 El Consejo Consultivo de Ecología se integrara por:
 
 I. Una persona titular de la Presidencia que durará en su encargo tres años, que será una persona ciudadana distinguida por sus conocimientos y experiencia comprobable en los temas ambientales, la cual no será persona servidora pública y será designada por la Legislatura del Estado, a partir de una terna propuesta por la Comisión de Medio Ambiente, Cambio Climático y de Protección y Bienestar Animal de la Legislatura del Estado;
+
+*Fracción reformada POE 08-12-2026*
 
 II. Dos representantes de organizaciones ambientalistas de la sociedad civil en el Estado;
 
@@ -3347,6 +3391,8 @@ V.- Arresto hasta por treinta y seis horas;
 
 VI.- Clausura temporal, parcial o total, cuando la persona infractora no hubiere cumplido en los plazos y condiciones impuestas por la autoridad, con las medidas correctivas o de urgente aplicación ordenadas;
 
+*Fracción reformada POE 08-12-2026*
+
 VII.- Clausura definitiva, parcial o total, cuando exista reincidencia y las infracciones generen efectos negativos al ambiente;
 
 VIII.- Aseguramiento de los instrumentos, bienes, productos o implementos utilizados en la infracción;
@@ -3625,6 +3671,8 @@ III.- El escrito de iniciación del procedimiento, o documento sobre el cual no 
 
 IV.- Los demás documentos y pruebas que la persona recurrente considere conveniente presentar, para efectos de la protección de sus intereses.
 
+*Fracción reformada POE 08-12-2026*
+
 ###### Artículo 253.
 
 El recurso se tendrá por no interpuesto cuando:
@@ -3845,7 +3893,7 @@ Salón de Sesiones del Honorable Poder Legislativo, en la ciudad de Chetumal, ca
 
 Diputado Presidente: Diputada Secretaria:
 
-Profr. Ramón Javier Padilla Balam. C. Eugenia Guadalupe Solís Salazar. DECRETO 136 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 21 DE OCTUBRE DE
+Profr. Ramón Javier Padilla Balam. C. Eugenia Guadalupe Solís Salazar. DECRETO 136 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 21 DE OCTUBRE DE 2021.
 
 **TRANSITORIOS**
 
@@ -3943,7 +3991,7 @@ Diputada Presidenta: Diputada Secretaria:
 
 Profra. Mildred Concepción Avila Vera. Dra. Yohanet Teodula Torres Muñoz.
 
-DECRETO 190 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 21 DE DICIEMBRE DE
+DECRETO 190 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 21 DE DICIEMBRE DE 2023.
 
 **TRANSITORIOS**
 
@@ -3971,7 +4019,7 @@ Diputado Presidente: Diputada Secretaria:
 
 Lic. Renán Eduardo Sánchez Tajonar. Profa. Mildred Concepción Ávila Vera.
 
-DECRETO 001 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 02 DE OCTUBRE DE
+DECRETO 001 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 02 DE OCTUBRE DE 2024.
 
 **ARTÍCULOS TRANSITORIOS**
 

@@ -122,6 +122,8 @@ Los Informes a que se refieren las fracciones XV, XVI y XVII del artículo anter
 
 La fiscalización superior de la Cuenta Pública se lleva a cabo de manera posterior al término de cada ejercicio fiscal; tiene carácter externo y, por tanto, se efectúa de manera independiente y autónoma de cualquier otra forma de control o fiscalización que realicen los órganos internos de control y sin perjuicio de las facultades de Revisión preventiva de la Auditoría Superior establecidas en la
 
+*Fracción reformada el 11/feb/2022.*
+
 *Fracción adicionada el 11/feb/2022.*
 
 *Fracción adicionada el 11/feb/2022.*
@@ -333,6 +335,8 @@ II. Evaluar los resultados de la Gestión Financiera:
 a) La ejecución de las Leyes de Ingresos y de Egresos, así como el ejercicio de los presupuestos de egresos para verificar la forma y términos en que los ingresos fueron recaudados, obtenidos, captados y administrados; constatar que los recursos provenientes de financiamientos y otras obligaciones y empréstitos se contrataron, recibieron y aplicaron de conformidad con lo aprobado; y revisar que los egresos se ejercieron en los conceptos y partidas autorizados, incluidos, entre otros aspectos, la contratación de servicios y obra pública, las adquisiciones, arrendamientos, subsidios, aportaciones, donativos, transferencias, aportaciones a fondos, fideicomisos y demás instrumentos financieros, así como cualquier esquema o instrumento de pago;
 
 b) Si se cumplieron las disposiciones jurídicas y administrativas aplicables en materia de sistemas de registro y contabilidad gubernamental; contratación de servicios, obra pública, adquisiciones, arrendamientos, conservación, uso, destino,
+
+*Fracción reformada el 11/feb/2022.*
 
 Acápite reformado el 11/feb/2022.
 
@@ -1138,7 +1142,7 @@ II. Determinará Reconsideración que todas las notificaciones relacionadas con 
 
 III. Tendrá por no ofrecida prueba alguna, si la prevención se relacionó con el contenido de la fracción IX del artículo 96; y
 
-IV. Tendrá por no admitidas las pruebas ofrecidas o exhibidas, si la prevención se relacionó con el contenido de la fracción IV del artículo
+IV. Tendrá por no admitidas las pruebas ofrecidas o exhibidas, si la prevención se relacionó con el contenido de la fracción IV del artículo 97.
 
 ###### ARTÍCULO 99.
 
@@ -1736,7 +1740,7 @@ Los servidores públicos de la Auditoría Superior que lleven a cabo funciones d
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE RENDICIÓN DE CUENTAS Y FISCALIZACIÓN SUPERIOR DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el martes 27 de diciembre de 2016, Número 19, Trigésima Primera Sección, Tomo D).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE RENDICIÓN DE CUENTAS Y FISCALIZACIÓN SUPERIOR DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el martes 27 de diciembre de 2016, Número 19, Trigésima Primera Sección, Tomo D).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor el día primero de enero del año dos mil diecisiete, sin perjuicio de lo dispuesto en los Artículos Transitorios siguientes.
 
@@ -1770,7 +1774,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que se reforman la fracción I del artículo 2, la fracción I del 4 y la fracción XLIV del 33; y se adiciona la fracción XLV al artículo 33, todos de la Ley de Rendición de Cuentas y Fiscalización Superior del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 17 de febrero de 2020, Número 10, Novena Sección, Tomo DXXXVIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que se reforman la fracción I del artículo 2, la fracción I del 4 y la fracción XLIV del 33; y se adiciona la fracción XLV al artículo 33, todos de la Ley de Rendición de Cuentas y Fiscalización Superior del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 17 de febrero de 2020, Número 10, Novena Sección, Tomo DXXXVIII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1782,7 +1786,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona la fracción XVIII Bis al artículo 4 y la fracción XLVI del artículo 33, y reforma las fracciones XLIII, XLIV y XLV del artículo 33 de la Ley de Rendición de Cuentas y Fiscalización Superior del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 2 de octubre de 2020, Número 2, Vigésima Quinta Sección, Tomo DXLVI). PRIMERO. El presente Decreto entrará en vigor el primero de enero de dos mil veintiuno.
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona la fracción XVIII Bis al artículo 4 y la fracción XLVI del artículo 33, y reforma las fracciones XLIII, XLIV y XLV del artículo 33 de la Ley de Rendición de Cuentas y Fiscalización Superior del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 2 de octubre de 2020, Número 2, Vigésima Quinta Sección, Tomo DXLVI). PRIMERO. El presente Decreto entrará en vigor el primero de enero de dos mil veintiuno.**
 
 SEGUNDO. La Auditoría Superior del Estado, en ejercicio de la autonomía técnica y de gestión que la Constitución Política del Estado Libre y Soberano de Puebla le reconoce, deberá realizar las modificaciones reglamentarias necesarias, normando las facultades, funciones y atribuciones; así como diseñando los procedimientos institucionales de la unidad administrativa cuya encomienda dé cumplimiento al presente Decreto. Por tanto, la Auditoría Superior del Estado deberá asignar los recursos humanos, materiales y financieros suficientes, sin perjuicio al principio de austeridad, para dichos efectos.
 
@@ -1830,7 +1834,7 @@ Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III 
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 114 BIS de la Ley de Rendición de Cuentas y Fiscalización Superior del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 5 de julio de 2024, Número 5, Séptima Sección, Tomo DXCI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 114 BIS de la Ley de Rendición de Cuentas y Fiscalización Superior del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 5 de julio de 2024, Número 5, Séptima Sección, Tomo DXCI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

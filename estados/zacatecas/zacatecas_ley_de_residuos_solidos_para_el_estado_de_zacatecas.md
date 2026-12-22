@@ -624,8 +624,6 @@ Impulsará, además, el reconocimiento público a quienes practiquen las anterio
 
 Las autoridades competentes establecerán condiciones para generar un beneficio económico, en favor de aquellas personas o entidades que desarrollen acciones de minimización, segregación de materiales para su reaprovechamiento, o de inversión en tecnología y utilización de prácticas, métodos o procesos que coadyuven a mejorar el manejo de los residuos en los sectores económicos y actividades vinculadas con su generación.
 
-(
-
 ###### Artículo 39.
 
 El Ejecutivo Estatal, a través de la Secretaría, promoverá la participación del sector privado y académico en la investigación, desarrollo tecnológico, adquisición de equipos, así como en la construcción de infraestructura de tratamiento, transferencia o disposición final de residuos sólidos.
@@ -1510,7 +1508,7 @@ DIRECTOR GENERAL DEL INSTITUTO DE ECOLOGÍA Y MEDIO AMBIENTE
 
 M. en C. JULIO CESAR NAVA DE LA RIVA
 
-ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.
+**ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.**
 
 PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (16 DE OCTUBRE DE 2010). PUBLICACIÓN ORIGINAL.
 

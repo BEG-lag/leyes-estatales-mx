@@ -350,7 +350,7 @@ PRIMERO. El presente decreto entrará en vigor de conformidad con lo dispuesto p
 
 SEGUNDO. Se faculta a la Secretaría de Planeación, Administración y Finanzas del Gobierno del Estado, para que lleve a cabo las adecuaciones administrativas y presupuestales para el cumplimiento del decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27216/LXII/18
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27216/LXII/18**
 
 PRIMERO. El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

@@ -1429,7 +1429,7 @@ I. Coordinar los servicios que otorgue la coordinación, distribuyendo de manera
 
 II. Llevar un registro pormenorizado de las consultas, visitas, asesorías y juicios promovidos ante el Tribunal;
 
-*Fracción reformada mediante decreto número 1464, aprobado por la LXIII Legislatura el 15 de abril del 2018 y publicado en el Periódico Oficial número 25, Décimo Segunda Sección el 23 de junio del*
+*Fracción reformada mediante decreto número 1464, aprobado por la LXIII Legislatura el 15 de abril del 2018 y publicado en el Periódico Oficial número 25, Décimo Segunda Sección el 23 de junio del 2018*
 
 III. Difundir y promover sus actividades y servicios;
 
@@ -1562,8 +1562,6 @@ El titular de cada Sala y el Presidente del Tribunal, a efecto de mantener el bu
 I. Amonestación;
 
 II. Multa de cinco a cien Unidades de Medida y Actualización Diaria;
-
-.
 
 III. Suspensión hasta por quince días;
 
@@ -1783,7 +1781,7 @@ V. Por correo certificado, con acuse de recibo del Servicio Postal Mexicano; y
 
 VI. Derogado.
 
-*Fracción derogada mediante decreto número 1464, aprobado por la LXIII Legislatura el 15 de abril del 2018 y publicado en el Periódico Oficial número 25, Décimo Segunda Sección el 23 de junio del*
+*Fracción derogada mediante decreto número 1464, aprobado por la LXIII Legislatura el 15 de abril del 2018 y publicado en el Periódico Oficial número 25, Décimo Segunda Sección el 23 de junio del 2018*
 
 ###### ARTÍCULO 173.
 
@@ -1803,7 +1801,7 @@ Cuando las autoridades se encuentren fuera del lugar de residencia de la Sala de
 
 III. La lista de acuerdos deberá contener el nombre de la persona a quien se notifica, número de expediente, la fecha y síntesis del contenido de los acuerdos o resoluciones de que se trate. El Actuario autorizará con su firma la lista de estrados, ubicándola en lugar abierto y visible de las Salas que conforman el Tribunal y asentando en autos la constancia correspondiente, misma que se fijará al día siguiente al que le sea turnado el expediente en que conste el acuerdo que se notifica.
 
-*Fracción reformada mediante decreto número 1464, aprobado por la LXIII Legislatura el 15 de abril del 2018 y publicado en el Periódico Oficial número 25, Décimo Segunda Sección el 23 de junio del*
+*Fracción reformada mediante decreto número 1464, aprobado por la LXIII Legislatura el 15 de abril del 2018 y publicado en el Periódico Oficial número 25, Décimo Segunda Sección el 23 de junio del 2018*
 
 Cuando los terceros o el demandado en el juicio de lesividad, después de emplazados no se apersonaren a juicio a deducir sus derechos, las subsecuentes notificaciones, aún las personales, se realizarán por lista de acuerdos, entendiéndose que se les dio oportunidad de señalar domicilio sin que lo hubieren hecho.
 
@@ -2415,7 +2413,7 @@ SÉPTIMO.- Se derogan las disposiciones de igual o menor jerarquía que se opong
 
 N . d e l E .
 
-A c o n t i n u a c i ó n s e t r a n s c r i b e n l o s d e c r e t o s d e r e f o r m a d e l a L e y d e P r o c e d i m i e n t o y J u s t i c i a A d m i n i s t r a t i v a p a r a e l E s t a d o d e O a x a c a
+A continuación se transcriben los decretos de reforma de la Ley de Procedimiento y Justicia Administrativa para el Estado de Oaxaca
 
 DECRETO NÚMERO 1464 APROBADO POR LA LXIII LEGISLATURA EL 15 DE ABRIL DEL 2018
 
@@ -2491,7 +2489,9 @@ APROBADO POR LA LXVI LEGISLATURA DEL ESTADO EL 5 DE AGOSTO DEL 2025 PUBLICADO EN
 
 ARTÍCULO ÚNICO.- Se REFORMA el artículo 179; y se ADICIONAN los párrafos segundo, tercero y cuarto a la fracción V del artículo 178, de la Ley de Procedimientos y Justicia Administrativa.
 
-TRANSITORIOS PRIMERO.- Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado de Oaxaca.
+**TRANSITORIOS**
+
+PRIMERO.- Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado de Oaxaca.
 
 SEGUNDO.- El presente Decreto entrará en vigor al día siguiente de su publicación.
 

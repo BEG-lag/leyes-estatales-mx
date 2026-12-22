@@ -290,6 +290,10 @@ La Secretaría de Planeación y Finanzas proveerá lo conducente para que el CON
 
 Se podrán crear Grupos de Trabajo para apoyar el cumplimiento de las atribuciones del CONSEJO.
 
+*Artículo reformado el 01/dic/2023.*
+
+*Artículo reformado el 01/dic/2023.*
+
 *Articulo reformado el 27/dic/2016 y el 01/dic/2023.*
 
 *Capítulo adicionado el 27/dic/2016.*
@@ -332,7 +336,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley que crea el Consejo de Armonización Contable para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado el martes 27 de diciembre de 2016, número 19, Trigésima segunda Sección, Tomo D.) PRIMERO. El presente Decreto, entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado de Puebla.
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley que crea el Consejo de Armonización Contable para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado el martes 27 de diciembre de 2016, número 19, Trigésima segunda Sección, Tomo D.) PRIMERO. El presente Decreto, entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado de Puebla.**
 
 SEGUNDO. El Consejo de Armonización Contable para el Estado Libre y Soberano de Puebla, en la sesión inmediata posterior a la entrada en vigor del presente Decreto, llevará a cabo su instalación acorde a lo dispuesto en este Decreto, y deberá proponer las modificaciones a su Reglamento Interno.
 
@@ -342,7 +346,7 @@ Por lo tanto, mando se imprima, publique y circule para sus efectos. Dado en el 
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma los párrafos primero, segundo, tercero, cuarto, quinto, sexto y séptimo, y las fracciones I, II, III, IV, V, VI, VII, VIII, IX, X y XI del artículo 2, los artículos 3, 4, 5, 6 y 7, las fracciones VII, X y XIII del 8, el primer párrafo y la fracción V del 9, el primer párrafo y las fracciones I, II, IX, XIII y XV del 10, el primer párrafo del 11, el tercer párrafo del 12, y los artículos 13, 14, 16 y 18, todos de la Ley por la que creó el Consejo de Armonización Contable para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el viernes 1 de diciembre de 2023, Número 1, Cuarta Sección, Tomo DLXXXIV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma los párrafos primero, segundo, tercero, cuarto, quinto, sexto y séptimo, y las fracciones I, II, III, IV, V, VI, VII, VIII, IX, X y XI del artículo 2, los artículos 3, 4, 5, 6 y 7, las fracciones VII, X y XIII del 8, el primer párrafo y la fracción V del 9, el primer párrafo y las fracciones I, II, IX, XIII y XV del 10, el primer párrafo del 11, el tercer párrafo del 12, y los artículos 13, 14, 16 y 18, todos de la Ley por la que creó el Consejo de Armonización Contable para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el viernes 1 de diciembre de 2023, Número 1, Cuarta Sección, Tomo DLXXXIV).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

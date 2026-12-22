@@ -8518,8 +8518,6 @@ V.- Por productos o utilidades de talleres y demás centros de trabajo que opere
 
 VI.- La venta de esquilmos, productos de aparcería, desechos y basuras
 
-.
-
 VII.- La venta de árboles, plantas, flores y demás productos procedentes de viveros y jardines públicos de jurisdicción municipal.
 
 VIII.- Mediante convocatoria pública emitida con anticipación de sesenta días naturales al inicio de la feria, se subastará la concesión anual del palenque, durante el periodo de feria, previo a la acreditación de los permisos correspondientes (tanto Estatales como Federales), a partir de un monto de:
@@ -10263,5 +10261,3 @@ APROBACIÓN: 28 de noviembre de 2025
 PUBLICACIÓN: 25 de diciembre de 2025 sec. LX
 
 VIGENCIA: 1 de enero de 2026
-
-PAGE \\\* MERGEFORMAT228

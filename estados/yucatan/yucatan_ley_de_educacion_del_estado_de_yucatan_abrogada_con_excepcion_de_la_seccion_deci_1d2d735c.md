@@ -2046,7 +2046,7 @@ ARTÍCULO TERCERO.- Se reforma el primer párrafo y la fracción XII del artícu
 
 ARTÍCULO CUARTO.- Se reforma la fracción XI del artículo 7 y la fracción III del artículo 62, ambos de la Ley de Salud del Estado de Yucatán, para quedar de la siguiente manera:
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 ARTÍCULO PRIMERO.- Este Decreto entrará en vigor el 1 de enero del año 2012, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -2078,7 +2078,7 @@ el 22 de Noviembre de 2013
 
 ARTÍCULO ÚNICO.- Se reforman las fracciones VI, VII y VIII, y se adiciona la fracción IX del artículo 4, se reforma los artículos 6, 7 y 8; el primer párrafo y las fracciones I y IV del artículo 11; se reforman las fracciones V y VI, y se adicionan las fracciones VII a la XVI del artículo 17; se adicionan los artículos 17 Bis y 17 Ter; se reforma la fracción I del artículo 18; se reforma el primer párrafo del artículo 21; se reforma la fracción III del artículo 22; se adiciona el artículo 22 Bis; se reforma el segundo párrafo del artículo 24; se reforman las fracciones V, X y XI, y se adiciona la fracción XII, recorriendo el actual contenido de la fracción XI para pasar a ser la XII del artículo 25; se adicionan los artículos 28 Bis, 28 Ter y 28 Quáter; se reforman las fracciones I, IV y V, se adiciona las fracciones VI a la IX del artículo 29; se reforma el artículo 30; se adiciona los artículos 35 Bis y 35 Ter; se reforma el artículo 45; se adiciona los artículos 48 Bis, 48 Ter, 48 Quáter y 48 Quinquies; se reforman los artículos 49 y 53; se adiciona los artículos 53 Bis, 53 Ter, 53 Quáter, 53 Quinquies y 53 Sexies; se reforma el artículo 54; se reforma el primer párrafo y las fracciones III y IV, se adiciona un último párrafo al artículo 56; se reforma el artículo 58; se adiciona el artículo 58 Bis; se reforma el artículo 68, se deroga el artículo 70; se reforma la numeración de la Sección Séptima denominada “De la Educación para los Adultos” del Capítulo IV del Título Tercero, para quedar como Sección Novena; se adiciona una Sección Séptima denominada “De la Educación Especial” al Capítulo IV del Título Tercero, que contiene los artículos 71 Bis y 71 Ter; una Sección Octava denominada “De la Educación Indígena” al Capítulo IV del Título Tercero, que contiene los artículos 71 Quáter, 71 Quinquies, 71 Sexies, 71 Septies, 71 Octies y 71 Nonies; se reforman los artículos 72, 74 y 75; se adiciona una Sección Décima denominada “De la Formación para el Trabajo” al Capítulo IV del Título Tercero, que contiene el artículo 76; los artículos 76 Bis, 76 Ter, 76 Quáter, 76 Quinquies, 76 Sexies y 76 Septies; se reforma la fracción I del artículo 100; y se reforman fracciones I, IV y V, se adiciona la fracción VI al artículo 101, todos de la Ley de Educación del Estado de Yucatán, para quedar como sigue:
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 ARTÍCULO PRIMERO.- Este Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -2406,7 +2406,7 @@ el 21 de junio de 2017
 
 ARTÍCULO ÚNICO.- Se reforman: los artículos 6 y 24; el párrafo primero y la fracción XI del artículo 25; el párrafo primero del artículo 86; y los artículos 89, 90, 91 y 92, y se adicionan: las fracciones XII, XIII y XIV al artículo 25, recorriéndose en su numeración la actual fracción XII para pasar a ser la fracción XV; todos de la Ley de Educación del Estado de Yucatán, para quedar de la siguiente manera:
 
-**T R A N S I T O R I O**
+**TRANSITORIO**
 
 ARTÍCULO ÚNICO. Entrada en vigor
 
@@ -2600,7 +2600,7 @@ Por el que se modifica la Ley de Educación del Estado de Yucatán, en materia d
 
 Artículo Único.- Se reforman las fracciones XVII, XVIII, XIX, XX y se adiciona la fracción XXI al artículo 12; se reforma el artículo 37; se reforma el primer párrafo, las fracciones VII, VIII y se adiciona la fracción IX del artículo 41; se reforma la fracción V del artículo 52; se reforma la fracción II del artículo 55, y se reforman las fracciones V, VI, y se adiciona la fracción VII al artículo 101, todos de la Ley de Educación del Estado de Yucatán, para quedar como sigue:
 
-Artículo transitorio:
+**Artículo transitorio:**
 
 Único.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -2666,7 +2666,7 @@ Por el que se modifica la Ley de Educación del Estado de Yucatán, en materia d
 
 Artículo único. Se reforman los artículos 7, 21, 40 y primer párrafo del artículo 41 de la Ley de Educación del Estado de Yucatán para quedar como sigue:
 
-Artículo transitorio:
+**Artículo transitorio:**
 
 Único.- El presente decreto entrará en vigor el día 1 de enero de 2020, previa publicación en el diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -2698,7 +2698,7 @@ por el que se modifica la Ley de Educación del Estado de Yucatán, en materia d
 
 Artículo único. Se reforma el artículo 36 y se adiciona el párrafo tercero al artículo 37; se reforma la fracción XI, se adiciona la fracción XII, recorriéndose la actual XII para pasar a ser XIII del artículo 38; se reforman las fracciones II y III y se adiciona la fracción IV al artículo 107, todos a la Ley de Educación del Estado de Yucatán, para quedar como sigue:
 
-Artículo transitorio:
+**Artículo transitorio:**
 
 Entrada en vigor.
 

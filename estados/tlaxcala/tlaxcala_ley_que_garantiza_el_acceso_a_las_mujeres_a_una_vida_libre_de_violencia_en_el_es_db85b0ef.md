@@ -1558,8 +1558,6 @@ En contra de los actos y resoluciones administrativas, dictadas con base en esta
 
 (DEROGADO, P.O. 03 DE MAYO DE 2023)
 
-.
-
 ## TRANSITORIOS
 
 ARTÍCULO PRIMERO. Esta ley entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.

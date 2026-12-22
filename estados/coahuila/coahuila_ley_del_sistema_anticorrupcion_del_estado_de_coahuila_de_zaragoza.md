@@ -138,7 +138,7 @@ VII. Conocer el resultado de las evaluaciones que realice la Secretaría Ejecuti
 
 VIII. Requerir información a los Entes Públicos respecto del cumplimiento de la política estatal y las demás políticas integrales implementadas; así como recabar datos, observaciones y propuestas requeridas para su evaluación, revisión o modificación de conformidad con los indicadores generados para tales efectos;
 
-IX. Establecer un Sistema Estatal de Información que integre y conecte los diversos sistemas electrónicos que posean datos e información necesaria para que el Comité́ Coordinador pueda establecer políticas integrales, metodologías de medición y aprobar los indicadores necesarios para que se puedan evaluar las mismas;
+IX. Establecer un Sistema Estatal de Información que integre y conecte los diversos sistemas electrónicos que posean datos e información necesaria para que el Comité Coordinador pueda establecer políticas integrales, metodologías de medición y aprobar los indicadores necesarios para que se puedan evaluar las mismas;
 
 X. Establecer un Sistema Estatal de Información que integre y conecte los diversos sistemas electrónicos que posean datos e información necesaria para que las autoridades competentes tengan acceso a los sistemas a que se refiere el Título Cuarto de esta ley, sin detrimento de los lineamientos que para estos efectos emita el Comité Coordinador del Sistema Nacional Anticorrupción;
 
@@ -526,7 +526,7 @@ VIII. Elaborar los anteproyectos de informes del Sistema Estatal, someterlos a l
 
 IX. Realizar estudios especializados en materias relacionadas con la prevención, detección y disuasión de hechos de corrupción y de faltas administrativas, fiscalización y control de recursos públicos por acuerdo del Comité Coordinador;
 
-X. Administrar el Sistema Estatal de Información que establecerá́ el Comité Coordinador, en términos de esta ley y asegurar el acceso a las mismas de los miembros del Comité Coordinador y la Comisión Ejecutiva;
+X. Administrar el Sistema Estatal de Información que establecerá el Comité Coordinador, en términos de esta ley y asegurar el acceso a las mismas de los miembros del Comité Coordinador y la Comisión Ejecutiva;
 
 XI. Integrar los sistemas de información necesarios para que los resultados de las evaluaciones sean públicos y reflejen los avances o retrocesos en la política estatal anticorrupción, y
 

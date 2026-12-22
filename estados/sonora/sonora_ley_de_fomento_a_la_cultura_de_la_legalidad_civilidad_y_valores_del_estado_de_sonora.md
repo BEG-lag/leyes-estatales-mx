@@ -258,7 +258,7 @@ A P E N D I C E
 
 LEY 80; B. O. No.47, sección I, de fecha 13 de junio de 2013.
 
-I N D I C E
+INDICE
 
 LEY DE FOMENTO A LA CULTURA DE LA LEGALIDAD, CIVILIDAD Y
 

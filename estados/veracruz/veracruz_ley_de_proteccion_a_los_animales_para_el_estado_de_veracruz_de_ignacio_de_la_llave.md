@@ -1094,7 +1094,7 @@ De manera adicional a las sanciones por las infracciones señaladas en el artíc
 
 *REFORMADO, ÚLTIMO PÁRRAFO; G.O. 4 DE FEBERO DE 2020*
 
-En los casos de violación a cualquier otra disposición contenida en esta Ley, que entrañe maltrato a un animal, se aplicará multa de cien a quinientas veces la Unidad de Medida y Actualización vigente; la Secretaría, de manera adicional, podrá́ aplicar las demás sanciones previstas en el artículo 71 de esta ley, atendiendo a la gravedad de la infracción.
+En los casos de violación a cualquier otra disposición contenida en esta Ley, que entrañe maltrato a un animal, se aplicará multa de cien a quinientas veces la Unidad de Medida y Actualización vigente; la Secretaría, de manera adicional, podrá aplicar las demás sanciones previstas en el artículo 71 de esta ley, atendiendo a la gravedad de la infracción.
 
 *REFORMADO, G.O. 10 DE NOVIEMBRE DE 2016*
 
@@ -1154,7 +1154,7 @@ Acela Servín Murrieta Diputada Secretaria Rúbrica
 
 Por lo tanto, en atención a lo dispuesto por el articulo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/001708 de los diputados presidente y secretario de la Sexagésima Primera Legislatura del Honorable Congreso del Estado, mando se publique y se le de cumplimiento. Residencia del Poder Ejecutivo Estatal, a los veintiocho días del mes de octubre del año dos mil diez.
 
-A t e n t a m e n t e
+Atentamente
 
 Sufragio efectivo. No reelección
 

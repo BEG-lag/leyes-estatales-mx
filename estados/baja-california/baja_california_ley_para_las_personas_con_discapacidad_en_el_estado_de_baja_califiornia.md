@@ -4,7 +4,7 @@ slug: baja_california_ley_para_las_personas_con_discapacidad_en_el_estado_de_baj
 kind: ley
 jurisdiction: Baja California
 last_reform: '2025-05-13'
-articles: 78
+articles: 79
 source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_VI/20250513_LEYDISCAPACIDAD.DOC
 publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
@@ -242,7 +242,9 @@ Las personas con discapacidad tienen capacidad jurídica en igualdad de condicio
 
 *Artículo Adicionado*
 
-ARTÍCULO 6 QUARTER.- Las autoridades estatales y municipales competentes, proporcionarán a las personas con discapacidad el apoyo que puedan necesitar en el ejercicio de su capacidad jurídica.
+###### ARTÍCULO 6 QUARTER.
+
+Las autoridades estatales y municipales competentes, proporcionarán a las personas con discapacidad el apoyo que puedan necesitar en el ejercicio de su capacidad jurídica.
 
 *Artículo Adicionado*
 
@@ -1536,7 +1538,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO No. 359, POR EL QUE SE REFORMA EL ARTÍCULO 7, LA DENOMINACIÓN DEL CAPÍTULO IX, ASÍ COMO LOS ARTÍCULOS 35 BIS Y 39; PUBLICADO EN EL PERIÓDICO OFICIAL No. 53, SECCIÓN I, TOMO CXXII, DE FECHA 20 DE NOVIEMBRE DE 2015, EXPEDIDO POR LA H. XXI LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ÚNICO.- Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -1610,7 +1612,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 672, POR EL QUE SE REFORMA LA FRACCIÓN XI DEL ARTÍCULO 37; PUBLICADO EN EL PERIÓDICO OFICIAL No. 47, SECCIÓN V, TOMO CXXIII, DE FECHA 21 DE OCTUBRE DE 2016, EXPEDIDO POR LA H. XXI LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1646,7 +1648,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 161, POR EL QUE SE REFORMA A EL ARTÍCULO 15; PUBLICADO EN EL PERIÓDICO OFICIAL No. 09, SECCIÓN III, TOMO CXXV, DE FECHA 23 DE FEBRERO DE 2018, EXPEDIDO POR LA H. XXII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -1682,7 +1684,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 190, POR EL QUE SE REFORMA A LOS ARTÍCULOS 1, 3, 7 Y 15; ASÍ COMO LA ADICIÓN DEL CAPÍTULO III DENOMINADO “DE LA PERSONALIDAD JURÍDICA” AL TÍTULO PRIMERO, ADICIONANDOSE LOS ARTÍCULOS 6 TER, 6 QUARTER, 6 QUINQUIES Y 6 SEXIES; ADICIONÁNDOSE EL ARTÍCULO 62 BIS; PUBLICADO EN EL PERIÓDICO OFICIAL No. 09, SECCIÓN III, TOMO CXXV, DE FECHA 23 DE FEBRERO DE 2018, EXPEDIDO POR LA H. XXII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 PRIMERO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1722,7 +1724,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 215, POR EL QUE SE REFORMAN LOS ARTÍCULOS 3, 8,15, 27 Y 35; PUBLICADO EN EL PERIÓDICO OFICIAL No. 7, SECCIÓN IV, TOMO CXXVI, DE FECHA 01 DE FEBRERO DE 2019, EXPEDIDO POR LA H. XXII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 PRIMERO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

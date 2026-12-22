@@ -14,6 +14,8 @@ audit_date: '2026-12-19'
 
 # Ley de Planeación Demográfica y Estadística para la Población del Distrito Federal
 
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
 ###### ARTÍCULO 1.
 
 La presente ley es de orden público y observancia general en el Distrito Federal. Su objetivo es regular los fenómenos que afectan la estructura y distribución de la población en el territorio del Distrito Federal; con el fin de que esta se desarrolle integral y sustentablemente en materia económica, política, social y cultural con equidad y justicia, logrando con ello el mejoramiento de las condiciones de vida de la población local.
@@ -66,9 +68,9 @@ Serán auxiliares del Consejo en la implementación de la planeación demográfi
 
 La Administración Pública local, incluirá en todos sus programas, las actividades y los recursos necesarios para ejecutar el programa.
 
-T Í T U L O S E G U N D O D E L A P O B L A C I Ó N Y L A P O L Í T I C A P O B L A C I O N A L
+### TÍTULO SEGUNDO · DE LA POBLACIÓN Y LA POLÍTICA POBLACIONAL
 
-C A P Í T U L O I D e l a P o b l a c i ó n d e l D i s t r i t o F e d e r a l
+#### CAPÍTULO I · De la Población del Distrito Federal
 
 ###### ARTÍCULO 7.
 
@@ -96,7 +98,7 @@ En la aplicación de esta Ley, las autoridades competentes podrán solicitar de 
 
 La acreditación a que se refiere el párrafo anterior podrá hacerse mediante protesta de decir verdad por escrito; exhibiendo constancia dada por la primera autoridad de la Delegación Política del lugar de residencia del propio interesado; por información testimonial ó prueba documental privada, conforme las reglas del Código de Procedimientos Civiles para el Distrito Federal; o por cualquier otro que se considere idóneo o indubitable.
 
-C A P Í T U L O I I D e l a P o l í t i c a d e P o b l a c i ó n y D e s a r r o l l o
+#### CAPÍTULO II · De la Política de Población y Desarrollo
 
 ###### ARTÍCULO 13.
 
@@ -148,9 +150,9 @@ El Jefe de Gobierno, por conducto del Consejo de Población del Distrito Federal
 
 Para el debido cumplimiento de los fines de la política de población del Distrito Federal, el Consejo, según el caso, ejecutará o promoverá ante las dependencias, órganos y entidades de la Administración Publica del Distrito Federal, de conformidad con las atribuciones y competencia de éstas y en su caso, con la participación coordinada de las Entidades Federativas y de los municipios de la zona metropolitana, las medidas que se requiera para desarrollar y cumplir los programas de acciones en materia de población.
 
-T Í T U L O T E R C E R O D E L A P L A N E A C I Ó N D E M O G R Á F I C A
+### TÍTULO TERCERO · DE LA PLANEACIÓN DEMOGRÁFICA
 
-C A P Í T U L O I B a s e s p a r a l a P l a n e a c i ó n
+#### CAPÍTULO I · Bases para la Planeación
 
 ###### ARTÍCULO 18.
 
@@ -188,7 +190,7 @@ XII. Vincular los mecanismos de participación de la comunidad que permitan fort
 
 XIII. Los demás que sean necesarios para conseguir que la población del Distrito Federal alcance mayores niveles de bienestar.
 
-C A P Í T U L O I I D e l P r o g r a m a
+#### CAPÍTULO II · Del Programa
 
 ###### ARTICULO 20.
 
@@ -254,9 +256,9 @@ VIII. Los mecanismos de coordinación entre el Distrito Federal con la federaci�
 
 IX. Los mecanismos específicos para la evaluación, actualización y en su caso, corrección del programa.
 
-T Í T U L O I V D E L A S A U T O R I D A D E S E N M A T E R I A D E P O B L A C I Ó N E N E L D I S T R I T O F E D E R A L
+### TÍTULO IV · DE LAS AUTORIDADES EN MATERIA DE POBLACIÓN EN EL DISTRITO FEDERAL
 
-C A P Í T U L O I
+#### CAPÍTULO I
 
 ###### ARTÍCULO 27.
 
@@ -270,9 +272,9 @@ III. El Consejo de Población del Distrito Federal; y
 
 IV. Los Consejos Delegacionales de cada órgano político administrativo.
 
-C A P Í T U L O I I D e l a s F a c u l t a d e s y O b l i g a c i o n e s d e l a s A u t o r i d a d e s
+#### CAPÍTULO II · De las Facultades y Obligaciones de las Autoridades
 
-S e c c i ó n P r i m e r a D e l J e f e d e G o b i e r n o
+##### Sección Primera · Del Jefe de Gobierno
 
 ###### ARTÍCULO 28.
 
@@ -292,9 +294,9 @@ VI. Se deroga
 
 VII.- Promover, ejecutar, supervisar y evaluar, en coordinación con el Consejo, las acciones necesarias para resolver los problemas demográficos en el Distrito Federal.
 
-S e c c i ó n S e g u n d a D e l C o n s e j o
+##### Sección Segunda · Del Consejo
 
-O b j e t i v o y A t r i b u c i o n e s d e l C o n s e j o
+Objetivo y Atribuciones del Consejo
 
 ###### ARTÍCULO 29.
 
@@ -378,7 +380,7 @@ VI. Las demás que esta u otra Ley disponga.
 
 La presente Ley no es aplicable en los casos de extranjería cuya competencia se le reconoce al Ejecutivo Federal.
 
-C A P Í T U L O I I I D e l a I n t e g r a c i ó n d e l C o n s e j o
+#### CAPÍTULO III · De la Integración del Consejo
 
 ###### ARTÍCULO 38.
 
@@ -562,7 +564,7 @@ III.- Apoyar las campañas de difusión del Consejo, utilizando oportunamente lo
 
 IV.- Integrar de acuerdo a la naturaleza de las acciones programáticas, grupos interinstitucionales con el fin de aglutinar, coordinar e impulsar acciones de población hacia el desarrollo.
 
-C A P Í T U L O I V D e l D i r e c t o r E j e c u t i v o d e l C o n s e j o d e P o b l a c i ó n
+#### CAPÍTULO IV · Del Director Ejecutivo del Consejo de Población
 
 ###### ARTÍCULO 52.
 
@@ -616,7 +618,7 @@ Se deroga
 
 Se deroga
 
-C A P Í T U L O V D e l o s C o n s e j o s D e l e g a c i o n a l e s d e P o b l a c i ó n
+#### CAPÍTULO V · De los Consejos Delegacionales de Población
 
 ###### ARTÍCULO 55.
 
@@ -656,13 +658,13 @@ V.- Proponer al consejo acciones, lineamientos y políticas de población que re
 
 Los Jefes Delegacionales, en su carácter de presidentes de los Consejos de Población correspondientes, informarán anualmente por escrito, a los habitantes de sus demarcaciones y a la Junta Directiva, sobre el avance y los resultados de la ejecución del Programa Delegacional de Población.
 
-T Í T U L O V D E L A S S A N C I O N E S
+### TÍTULO V · DE LAS SANCIONES
 
 ###### ARTÍCULO 60.
 
 La violación de esta Ley, su Reglamento, del Programa o de los Programas Delegacionales, se considerara una infracción administrativa y traerá como consecuencia la imposición de sanciones conforme a las normas que regulen las responsabilidades de los servidores públicos.
 
-T Í T U L O V I S e d e r o g a
+### TÍTULO VI S e d e r o g a
 
 ###### ARTÍCULO 61.
 
@@ -686,7 +688,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veintiocho días 
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida aplicación y observancia, expido el presente decreto promulgatorio en la residencia oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los cinco días del mes de noviembre del año dos mil ocho.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ÁNGEL ÁVILA PÉREZ.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, JESÚS ARTURO AISPURO CORONEL.- FIRMA.- LA SECRETARIA DE DESARROLLO ECONÓMICO, LAURA VELÁZQUEZ ALZÚA.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE FINANZAS, MARIO MARTÍN DELGADO CARRILLO.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, AXEL DIDRIKSSON TAKAYANAGUI.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE DEROGAN, REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE PLANEACIÓN DEMOGRÁFICA Y ESTADÍSTICA PARA LA POBLACIÓN DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 20 DE JULIO DE 2011.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE DEROGAN, REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE PLANEACIÓN DEMOGRÁFICA Y ESTADÍSTICA PARA LA POBLACIÓN DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 20 DE JULIO DE 2011.**
 
 PRIMERO.- Túrnese el presente decreto al Jefe de Gobierno para efectos de su promulgación y publicación.
 
@@ -702,7 +704,7 @@ SEXTO.- En un plazo no mayor a noventa días hábiles, el Titular del Ejecutivo 
 
 SÉPTIMO.- Publíquese en la Gaceta Oficial del Distrito Federal, y para su mayor circulación en el Diario Oficial de la Federación.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE PLANEACIÓN DEMOGRÁFICA Y ESTADÍSTICA PARA LA POBLACIÓN DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 4 DE ENERO DE 2012.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE PLANEACIÓN DEMOGRÁFICA Y ESTADÍSTICA PARA LA POBLACIÓN DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 4 DE ENERO DE 2012.**
 
 PRIMERO.- Túrnese el presente decreto al Jefe de Gobierno para efectos de su promulgación y publicación.
 
@@ -716,7 +718,7 @@ QUINTO.- En un plazo no mayor de noventa días, a partir de la entrada en vigor 
 
 SEXTO.- Publíquese en la Gaceta Oficial del Distrito Federal, y para su mayor circulación en el Diario Oficial de la Federación.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE LOS DERECHOS DE LAS PERSONAS JÓVENES DE LA CIUDAD DE MÉXICO Y DE LA LEY DE PLANEACIÓN DEMOGRÁFICA Y ESTADÍSTICA PARA LA POBLACIÓN DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 19 DE ABRIL DE 2016.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE LOS DERECHOS DE LAS PERSONAS JÓVENES DE LA CIUDAD DE MÉXICO Y DE LA LEY DE PLANEACIÓN DEMOGRÁFICA Y ESTADÍSTICA PARA LA POBLACIÓN DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 19 DE ABRIL DE 2016.**
 
 PRIMERO.- Túrnese el presente Decreto al Jefe de Gobierno para efectos de su promulgación y publicación.
 

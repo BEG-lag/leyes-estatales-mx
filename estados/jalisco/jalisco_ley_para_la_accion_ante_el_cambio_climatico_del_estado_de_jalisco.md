@@ -2072,7 +2072,7 @@ ROBERTO LÓPEZ LARA
 
 (RÚBRICA)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 30189/LXIV/26
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 30189/LXIV/26**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

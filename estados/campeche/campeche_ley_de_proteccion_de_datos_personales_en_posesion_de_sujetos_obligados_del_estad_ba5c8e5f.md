@@ -518,7 +518,7 @@ Tratándose de datos personales concernientes a personas fallecidas, la persona 
 
 ###### Artículo 44.
 
-En la acreditación del titular o su representante, el responsable deberá́ seguir las siguientes reglas:
+En la acreditación del titular o su representante, el responsable deberá seguir las siguientes reglas:
 
 I. El titular podrá acreditar su identidad a través de los siguientes medios:
 

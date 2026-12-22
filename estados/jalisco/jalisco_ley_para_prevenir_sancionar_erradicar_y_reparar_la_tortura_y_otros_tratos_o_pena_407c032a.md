@@ -171,13 +171,13 @@ SÉPTIMO. La Fiscalía General del Estado deberá adoptar y publicar protocolos 
 
 OCTAVO. La Fiscalía General del Estado y los cuerpos de seguridad púbica (sic) municipales deberán capacitar a su personal investigador, peritos y agentes conforme a lo dispuesto en esta Ley dentro de un plazo de 180 días posteriores a la publicación del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27361/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27361/LXII/19**
 
 PRIMERO. El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-ARTÍCULO TRANSITORIOS DEL DECRETO 27738/LXII/19
+**ARTÍCULO TRANSITORIOS DEL DECRETO 27738/LXII/19**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -215,7 +215,7 @@ ROBERTO LÓPEZ LARA
 
 (RÚBRICA)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27361/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27361/LXII/19**
 
 PRIMERO. El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

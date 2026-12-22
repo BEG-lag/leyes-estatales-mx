@@ -1432,7 +1432,9 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Heroica Puebla de Zaragoza, a los veintinueve días del mes de julio del año dos mil cuatro.- El Gobernador Constitucional del Estado.- LICENCIADO MELQUIADES MORALES FLORES.- Rúbrica. El Secretario de Gobernación.- MAESTRO EN DERECHO CARLOS ARREDONDO CONTRERAS.- Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción III del artículo 5 de la Ley de Desarrollo Rural Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 11 de agosto de 2017, Número 9, Séptima Sección, Tomo DVIII).
+## TRANSITORIOS
+
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción III del artículo 5 de la Ley de Desarrollo Rural Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 11 de agosto de 2017, Número 9, Séptima Sección, Tomo DVIII).**
 
 PRIMERO. El presente Decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1444,7 +1446,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 C. DIÓDORO HUMBERTO CARRASCO ALTAMIRANO. Rúbrica. El Secretario de Desarrollo Rural, Sustentabilidad y Ordenamiento Territorial. C. RODRIGO RIESTRA PIÑA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1456,7 +1458,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 C. DIÓDORO HUMBERTO CARRASCO ALTAMIRANO. Rúbrica. El Encargado de Despacho de la Secretaría de Finanzas y Administración. C. ENRIQUE ROBLEDO RUBIO. Rúbrica. El Secretario de Competitividad, Trabajo y Desarrollo Económico. C. MICHEL CHAÍN CARRILLO. Rúbrica. El Secretario de Desarrollo Rural, Sustentabilidad y Ordenamiento Territorial. C. RODRIGO RIESTRA PIÑA. Rúbrica. El Secretario de Desarrollo Social. C. GERARDO ISLAS MALDONADO. Rúbrica. La Secretaria de Infraestructura, Movilidad y Transportes. C. MARTHA VÉLEZ XAXALPA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma los artículos 2, 4 fracciones I, XXIV y XXV, 36, 86 primer párrafo, 90 segundo párrafo, 146 fracción XI; y adiciona la fracción XXVI al artículo 4, todos de la Ley de Desarrollo Rural Sustentable del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el lunes 25 de noviembre de 2019, Número 15, Cuarta Sección, Tomo DXXXV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma los artículos 2, 4 fracciones I, XXIV y XXV, 36, 86 primer párrafo, 90 segundo párrafo, 146 fracción XI; y adiciona la fracción XXVI al artículo 4, todos de la Ley de Desarrollo Rural Sustentable del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el lunes 25 de noviembre de 2019, Número 15, Cuarta Sección, Tomo DXXXV).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1474,7 +1476,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los quince días del mes de noviembre de dos mil veinte. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. El Secretario de Gobernación. CIUDADANO DAVID MÉNDEZ MÁRQUEZ. Rúbrica. La Secretaria de Desarrollo Rural. CIUDADANA ANA LAURA ALTAMIRANO PÉREZ. Rúbrica. La Secretaria de Medio Ambiente, Desarrollo Sustentable y Ordenamiento Territorial. CIUDADANA BEATRIZ MANRIQUE GUEVARA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones XVIII y XIX del artículo 16, el acápite y la fracción II del artículo 176, y adiciona las fracciones XX y XXI al artículo 16, y el artículo 99 Bis, todos de la Ley para la Protección del Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla; asimismo adiciona un segundo párrafo al artículo 35 de la Ley de Desarrollo Rural Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 19 de mayo de 2021, Número 12, Edición Vespertina, Tomo DLIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones XVIII y XIX del artículo 16, el acápite y la fracción II del artículo 176, y adiciona las fracciones XX y XXI al artículo 16, y el artículo 99 Bis, todos de la Ley para la Protección del Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla; asimismo adiciona un segundo párrafo al artículo 35 de la Ley de Desarrollo Rural Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 19 de mayo de 2021, Número 12, Edición Vespertina, Tomo DLIII).**
 
 PRIMERO. El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1486,7 +1488,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los doce días del mes de marzo de dos mil veintiuno. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. La Secretaria de Gobernación. CIUDADANA ANA LUCÍA HILL MAYORAL. Rúbrica. La Secretaria de Desarrollo Rural. CIUDADANA ANA LAURA ALTAMIRANO PÉREZ. Rúbrica. La Secretaria de Medio Ambiente, Desarrollo Sustentable y Ordenamiento Territorial. CIUDADANA BEATRIZ MANRIQUE GUEVARA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción III del artículo 5 de la Ley de Desarrollo Rural Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 5 de noviembre de 2021, Número 4, Quinta Sección, Tomo DLIX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción III del artículo 5 de la Ley de Desarrollo Rural Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 5 de noviembre de 2021, Número 4, Quinta Sección, Tomo DLIX).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1496,7 +1498,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los dieciséis días del mes de agosto de dos mil veintiuno. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. La Secretaria de Gobernación. CIUDADANA ANA LUCÍA HILL MAYORAL. Rúbrica. La Secretaria de Desarrollo Rural. CIUDADANA ANA LAURA ALTAMIRANO PÉREZ. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones I, XXV y XXVI, y adiciona la fracción XXVII del artículo 4 de la Ley de Desarrollo Rural Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 8 de noviembre de 2021, Número 5, Cuarta Sección, Tomo DLIX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones I, XXV y XXVI, y adiciona la fracción XXVII del artículo 4 de la Ley de Desarrollo Rural Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 8 de noviembre de 2021, Número 5, Cuarta Sección, Tomo DLIX).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1506,7 +1508,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los dieciséis días del mes de agosto de dos mil veintiuno. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. La Secretaria de Gobernación. CIUDADANA ANA LUCÍA HILL MAYORAL. Rúbrica. La Secretaria de Desarrollo Rural. CIUDADANA ANA LAURA ALTAMIRANO PÉREZ. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción III del artículo 30 y el segundo párrafo del 79, ambos de la Ley de Desarrollo Rural Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 22 de diciembre de 2022, Número 16, Trigésima Cuarta Sección, Tomo DLXXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción III del artículo 30 y el segundo párrafo del 79, ambos de la Ley de Desarrollo Rural Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 22 de diciembre de 2022, Número 16, Trigésima Cuarta Sección, Tomo DLXXII).**
 
 PRIMERO. E l presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1516,7 +1518,7 @@ EL GOBERNADOR INTERINO hará publicar y cumplir la presente disposición. Dada e
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintiún días del mes de diciembre de dos mil veintidós. El Gobernador Substituto del Estado Libre y Soberano de Puebla. LICENCIADO SERGIO SALOMÓN CÉSPEDES PEREGRINA. Rúbrica. El Secretario de Gobernación. CIUDADANO JULIO MIGUEL HUERTA GÓMEZ. Rúbrica. La Secretaria de Desarrollo Rural. CIUDADANA ANA LAURA ALTAMIRANO PÉREZ. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma los artículos 109 y 115 de la Ley de Desarrollo Rural Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 22 de diciembre de 2022, Número 16, Trigésima Cuarta Sección, Tomo DLXXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma los artículos 109 y 115 de la Ley de Desarrollo Rural Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 22 de diciembre de 2022, Número 16, Trigésima Cuarta Sección, Tomo DLXXII).**
 
 PRIMERO. E l presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

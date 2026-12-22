@@ -154,6 +154,8 @@ III. Definir y organizar en sus extensiones territoriales el sentido de la viali
 
 IV. Conocer y resolver las faltas o infracciones de tránsito consideradas en esta Ley o su Reglamento, cometidas dentro de su jurisdicción, incluidas, las contenidas en la fracción V, del artículo 5 de la presente Ley;
 
+*Reformado P.O. 8412 Spto. B 19-Abril-2023*
+
 V. Dirigir y administrar a la Policía de Tránsito y Vialidad Municipal, así como coordinar sus acciones con las demás autoridades federales, estatales y municipales, a efecto de garantizar la debida circulación y organización del Tránsito de Vehículos, Personas peatonas y animales en el municipio, de igual manera coadyuvará en la procuración y salvaguarda del orden e interés público; y
 
 VI. Las demás que les confiera expresamente esta Ley y demás ordenamientos legales.
@@ -360,6 +362,8 @@ V. Clase de licencia especificando los tipos de vehículos que le autorizan a co
 
 VI. Fecha de otorgamiento y vencimiento;
 
+*Reformado P.O. 8412 Spto. B 19-Abril-2023*
+
 VII. Apellidos, nombre o nombres, firma, cargo del responsable de autorizar la licencia y Dependencia expedidora;
 
 *Reformado P.O. 8412 Spto. B 19-Abril-2023*
@@ -470,6 +474,8 @@ Para los efectos de esta Ley y su Reglamento no se considerará habilitado al co
 
 En los casos de suspensión, el titular de la licencia deberá aprobar los exámenes que determine la Dirección General de la Policía Estatal de Caminos, para la reactivación de la misma.
 
+*Reformado P.O. 8412 Spto. B 19-Abril-2023*
+
 ###### ARTÍCULO 30.
 
 La autoridad competente de la expedición de la Licencia de conducir podrá cancelar la vigencia de la misma, bajo los siguientes supuestos:
@@ -511,6 +517,8 @@ III. Estar al corriente del pago de sus impuestos de tenencia y refrendo de la u
 *Reformado P.O. 6916 Spto. R 17-Dic-2008*
 
 IV. Contar con instructores que hayan acreditado los cursos especiales para impartir clases de manejo y cuenten con la autorización de la Dirección General de la Policía Estatal de Caminos, para realizar dicha actividad;
+
+*Reformado P.O. 8412 Spto. B 19-Abril-2023*
 
 V. Los instructores de manejo deberán contar con Licencia de conducir vigente;
 
@@ -663,6 +671,8 @@ Cuando por causa legalmente sustentada, la autoridad competente Estatal o Munici
 Son responsabilidad del conductor, y solidariamente del concesionario o permisionario transportista, los resultados que se den con motivo de accidentes de tránsito, la distribución o descarga de mercancías fuera de la vía pública, y la que exceda las dimensiones o peso máximo permitidos.
 
 Cuando una carga excepcional no pueda ser transportada en otra forma o por otro medio, la autoridad competente, con intervención de la autoridad responsable en materia de transportes, así como de obra pública, determinarán la procedencia del tránsito en el modo solicitado, otorgando un permiso provisional para exceder los pesos y dimensiones máximos permitidos, lo cual no exime de responsabilidad por los daños que se causen a terceros y a la vía pública. La autoridad Estatal o Municipal, dentro del ámbito de su competencia, será la facultada para expedir los permisos a los que se refiere el párrafo anterior.
+
+*Reformado P.O. 8412 Spto. B 19-Abril-2023*
 
 ###### ARTÍCULO 43.
 
@@ -887,6 +897,8 @@ La autoridad competente puede disponer la suspensión temporal de la circulació
 ###### ARTÍCULO 55.
 
 El uso de la vía pública para fines ajenos al tránsito, tales como desfiles, manifestaciones, mítines, exhibiciones, competencias de velocidad pedestre, ciclísticas, ecuestres, automovilísticas, entre otras, deben ser notificados con antelación a la autoridad correspondiente, a efecto de evitar congestionamientos viales mayores e implementar operativos que permitan proteger la integridad física de quienes intervengan en esos eventos.
+
+*Reformado P.O. 8412 Spto. B 19-Abril-2023*
 
 Respecto a manifestaciones, mítines o similares, cuando estas se realicen de forma tal que hagan imposible el uso de vías alternas para Vehículos y Personas peatonas, quienes intervengan en estas movilizaciones, con la debida protección de las autoridades competentes, deberán desplazarse sobre la derecha de la vía permitiendo, al menos el libre paso de un Vehículo sobre la extrema izquierda de la vía, y no podrán impedir el libre paso de Personas peatonas.
 
@@ -1500,11 +1512,11 @@ placa, tarjeta de 2024
 
 circulación y 01 al 28 de febrero de
 
+15%
+
 calcomanía. 2024.
 
-01 al 31 de marzo de
-
-01 al 30 de abril de
+01 al 31 de marzo de 10% 2024. 01 al 30 de abril de 5% 2024.
 
 OCTAVO. Por el periodo comprendido del 1 de enero al 30 de abril de 2024, se otorgan estímulos fiscales consistentes en descuentos en el pago por conceptos de multas, recargos, actualización, honorarios de notificación y gastos de ejecución, causados por la omisión del pago por los conceptos de refrendo anual de placa de circulación, tarjeta de circulación y calcomanía, así como por el concepto de canje de placas y emisión de documentos que amparan a la unidad para que circule legalmente en la vía pública, establecidos en los artículos 85 fracciones IV y V, 86 fracciones IV y V de la Ley de Hacienda del Estado de Tabasco, causados en los ejercicios anteriores al 2024; los contribuyentes que se adhieran al presente estímulo deberán realizar el pago del derecho de refrendo anual de placas, tarjeta de circulación, dentro del periodo en comento, conforme a la siguiente tabla:
 
@@ -1550,7 +1562,7 @@ recargos y actualizaciones.
 
 Honorarios de notificación y gastos de ejecución. 30% 30 de abril de
 
-anteriores
+anteriores 2024.
 
 Se realizará el cobro del derecho por concepto de Baja por Deterioro Natural, establecido en el artículo 85, fracción VI, inciso m) de la Ley de Hacienda del Estado de Tabasco.
 

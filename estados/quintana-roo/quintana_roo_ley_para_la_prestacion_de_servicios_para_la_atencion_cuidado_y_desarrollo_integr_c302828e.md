@@ -44,6 +44,8 @@ III. Consejo Estatal: Consejo de Prestación de Servicios para la Atención, Cui
 
 IV. Desarrollo Integral Infantil: Es el derecho que tienen niñas y niños a formarse física, mental, emocional y socialmente en condiciones de igualdad;
 
+*Fracción reformada POE 28-05-2019*
+
 V. Ley: Ley para la Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil de Quintana Roo;
 
 *Fracción reformada POE 28-05-2019*
@@ -270,6 +272,8 @@ X. Celebrar convenios de coordinación en la materia con los demás órdenes de 
 
 XI. Promover y celebrar convenios de concertación con los sectores privado y social, las acciones tendientes a favorecer la prestación de servicios para la atención, cuidado y desarrollo integral infantil, en los términos de la presente Ley así como las demás disposiciones normativas que resulten aplicables;
 
+*Fracción reformada POE 20-04-2022*
+
 XII. Fomentar, realizar y difundir estudios e investigaciones en la materia;
 
 XIII. Implementar, en coordinación con el Consejo Nacional, el Programa Integral de Supervisión, Acompañamiento, Monitoreo y Evaluación del funcionamiento;
@@ -331,6 +335,8 @@ X. Decretar las medidas precautorias necesarias a los Centros de Atención, corr
 *Fracción reformada POE 28-05-2019*
 
 XI. Imponer las sanciones, en el ámbito de su competencia, a las que se refieren la presente Ley y las legislaciones municipales que de ella deriven, así como las demás disposiciones normativas que resulten aplicables respecto de los prestadores de servicios para la atención, cuidado y desarrollo integral infantil, en cualquiera de sus Modalidades y Tipos;
+
+*Fracción reformada POE 20-04-2022*
 
 XII. Hacer del conocimiento de la autoridad competente toda aquella información que pueda constituir un hecho ilícito, y
 
@@ -449,6 +455,8 @@ I. Pública: Aquella financiada y administrada, ya sea por la Federación, los E
 II. Privada: Aquélla cuya creación, financiamiento, operación y administración sólo corresponde a particulares, y
 
 III. Mixta: Aquella en que la Federación o los Estados o los Municipios o la Ciudad de México y las alcaldías de sus demarcaciones territoriales o en su conjunto, participan en el financiamiento, instalación o administración con instituciones sociales o privadas.
+
+*Fracción reformada POE 28-05-2019*
 
 ###### Artículo 25 BIS.
 
@@ -878,11 +886,11 @@ Diputado Presidente: Diputada Secretaria:
 
 Lic. José de la Peña Ruíz de Chávez. Lic. Alondra Maribell Herrera Pavón.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 319 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUINTANA ROO EL 28 DE MAYO DE 2019.
 
-ARTÍCULO TRANSITORIO:
+**ARTÍCULO TRANSITORIO:**
 
 ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 

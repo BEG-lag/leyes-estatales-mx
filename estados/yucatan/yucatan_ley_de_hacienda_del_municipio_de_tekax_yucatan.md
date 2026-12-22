@@ -4981,7 +4981,7 @@ Gobierno del Estado el 27 de Diciembre de 2019
 
 ARTÍCULO SEXTO.- Se reforma los párrafos segundo y tercero del artículo 48; el párrafo segundo del artículo 49; la fracción I del artículo 62; las fracciones I y VIII del artículo 63; las fracciones I y VII del artículo 66; las fracción I del artículo 67; el párrafo primero del artículo 68; el artículo 72; se adiciona el artículo 72 bis; se adiciona el artículo 95 bis después de la Sección segunda del Capítulo III del Título Segundo; se adiciona los artículos 100 Bis y 100 Ter después de la Sección tercera del Capítulo III del Título Segundo; se adicionan los artículos 101 Bis y 102 Bis después de la Sección cuarta del Capítulo III del Título Segundo; se adiciona el artículo 105 bis; se adiciona los artículo 107 Bis y 107 Ter; se deroga el artículo 108; se adiciona el artículo 108 Bis; 109 Bis y 109 Ter; se reforma el artículo 111; se reforma el artículo 112; se deroga el artículo 113; se adiciona el artículo 113 Bis; se reforma el artículo 115; se deroga el artículo 117; se adiciona el artículo 117 Bis; se reforma el artículo 118; se agrega un segundo párrafo al artículo 121; se reforman las fracciones I a la III del artículo 122; se adiciona un párrafo segundo al artículo 124; se deroga el artículo 126; se adicionan los artículos 126 Bis y 126 Ter; se reforma el párrafo segundo y se adiciona un tercer párrafo al artículo 127; se adicionan los artículos 147 bis y 149 Bis; se adiciona el articulo 149 Ter después de la Sección Décima Cuarta del Capítulo III del Título Segundo; se adiciona el artículo 151 Bis; se adiciona el artículo 151 Ter después de la Sección Décima Quinta del Capítulo III del Título Segundo; se reforma el último párrafo del artículo 152; se adiciona un segundo párrafo al artículo 153; se adiciona un segundo párrafo al artículo 154; se adiciona el artículo 156 Bis; ; se adiciona el artículo 158 Bis después de la Sección Décima Octava del Capítulo III del Título Segundo; se adiciona el artículo 158 Ter después de la Sección Décima Novena del Capítulo III del Título Segundo; se adicionan las fracciones XI y XII del artículo 159; se adicionan los artículos 159 Bis y 159 Ter; se adiciona el artículo 160 Bis; después de la Sección vigésima del Capítulo III del Título Segundo; se adiciona el artículo 162 Bis; después de la Sección vigésima primera del Capítulo III del Título Segundo y se adiciona el artículo 163 Bis después de la Sección vigésima segunda del Capítulo III del Título Segundo, todos de la Ley de Hacienda del Municipio de Tekax, Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s:**
+**Transitorio s:**
 
 Artículo primero.- Este Decreto entrará en vigor el día primero de enero del año 2020, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -5083,7 +5083,7 @@ ARTÍCULO DÉCIMO SEXTO.- Se reforma la tabla relativa a predios rústicos conte
 
 ARTÍCULO DÉCIMO SÉPTIMO.- Se reforman la denominación de la Sección Segunda, Capitulo Segundo, Título Segundo y el artículo 74, ambos de la Ley de Hacienda del Municipio de Yaxcabá, Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo Primero.- Este decreto entrará en vigor el día siguiente de su publicación, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -5177,7 +5177,7 @@ Artículo décimo segundo.- Se reforman los artículos 31, 32, 41, 67; se adicio
 
 Artículo décimo tercero. Se reforma la fracción V y se adicionan las fracciones VII y VIII al artículo 27; se reforma el cuarto párrafo del artículo 37; se adiciona el artículo 118 bis; se reforma el artículo 119, se adicionan los artículos 124-I, 124-J y 124-K, todos de la Ley de Hacienda del municipio de Ticul, Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero.- Este decreto entrará en vigor el día primero de enero del año dos mil veintiséis, previa publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 

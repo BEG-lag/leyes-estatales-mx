@@ -14,7 +14,13 @@ audit_date: '2026-12-19'
 
 # Decreto que Crea la Medalla de Honor "Héctor Victoria Aguilar
 
-H. CONGRESO DEL ESTADO DE YUCATÁNH. CONGRESO DEL ESTADO DE YUCATÁNSE CREA LA MEDALLA DE HONOR “HÉCTOR VICTORIA AGUILAR DEL H. CONGRESO DEL ESTADO DE YUCATÁN” Y SE ESTABLECEN LAS BASES PARA OTORGARLASE CREA LA MEDALLA DE HONOR “HÉCTOR VICTORIA AGUILAR DEL H. CONGRESO DEL ESTADO DE YUCATÁN” Y SE ESTABLECEN LAS BASES PARA OTORGARLAÚltima Reforma: 13-Febrero-2008Última Reforma: 13-Febrero-2008
+H. CONGRESO DEL ESTADO DE YUCATÁN
+
+SE CREA LA MEDALLA DE HONOR “HÉCTOR VICTORIA AGUILAR DEL
+
+H. CONGRESO DEL ESTADO DE YUCATÁN” Y SE ESTABLECEN LAS BASES PARA OTORGARLA
+
+Última Reforma: 13-Febrero-2008
 
 DECRETO NÚMERO 41
 
@@ -110,7 +116,7 @@ Publicado en el Diario Oficial el 11 de Abril r2007
 
 ARTÍCULO ÚNICO.- Se reforma el Decreto 41/988 en el que se creó la Medalla de Honor “Héctor Victoria Aguilar, del H. Congreso del Estado de Yucatán”, y se establecieron las bases para otorgarla, quedando en los siguientes términos:
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 PRIMERO.- Por esta única ocasión, la entrega de la Medalla de Honor “Héctor Victoria Aguilar, del H. Congreso del Estado de Yucatán”, se llevará a cabo el 30 de marzo del 2007, en Sesión Solemne.
 
@@ -144,7 +150,7 @@ Publicado en el Diario Oficial del Estado el 13 de Febrero 2008
 
 ARTÍCULO ÚNICO.- Se reforman los artículos TERCERO, CUARTO, QUINTO Y SEXTO, del Decreto 41/988 que crea la Medalla de Honor “Héctor Victoria Aguilar, del H. Congreso del Estado de Yucatán” publicado en el Diario Oficial el día 10 de agosto de 1988, para quedar como siguen:
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 ARTÍCULO PRIMERO.- Publíquese el presente Decreto en el Diario Oficial del Gobierno del Estado de Yucatán.
 

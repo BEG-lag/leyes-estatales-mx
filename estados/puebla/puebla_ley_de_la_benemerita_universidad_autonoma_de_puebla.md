@@ -364,7 +364,9 @@ La contratación o remoción del personal académico y personal no académico, c
 
 Las relaciones laborales de la Universidad con su personal académico y personal no académico, se regirán por lo dispuesto en la fracción VII del artículo 3 y por el Apartado "A" del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, así como por la Ley Federal del Trabajo como un trabajo especial, y por los contratos colectivos de trabajo pactados entre la Institución y sus sindicatos.
 
-(Del Decreto que aprueba la Ley de la Benemérita Universidad Autónoma de Puebla, publicado en el Periódico Oficial el 23 de abril de 1991, Número 23, Segunda sección, Tomo CCXLIV).
+## TRANSITORIOS
+
+**(Del Decreto que aprueba la Ley de la Benemérita Universidad Autónoma de Puebla, publicado en el Periódico Oficial el 23 de abril de 1991, Número 23, Segunda sección, Tomo CCXLIV).**
 
 Artículo primero. La presente Ley entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -380,7 +382,7 @@ EL GOBERNADOR hará publicar y cumplir la presente Ley. Dada en el Palacio del P
 
 Por tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Heroica Puebla de Zaragoza, a los 19 días de mes de Abril de 1991. El Gobernador del Estado. Lic. Mariano Piña Olaya. Rúbrica. El Secretario de Gobernación. Lic. Héctor Jiménez y Meneses. Rúbrica.
 
-(Del Decreto del H. Congreso del Estado, por el que se reforman los artículos 3, 7, la fracción II del 8, el primer párrafo del 19, las fracciones 6, 7 y 8 del 14, el primer párrafo del 15, las fracciones II, III y IV del 16, la fracción III del 17 y el 19, se adicionan las fracciones VIII al XVI y un segundo párrafo al 22; de la Ley de la Benemérita Universidad Autónoma de Puebla, publicado en el Periódico Oficial el 28 de diciembre de 1998, Número 11, Sexta sección, Tomo CCLXXXIV).
+**(Del Decreto del H. Congreso del Estado, por el que se reforman los artículos 3, 7, la fracción II del 8, el primer párrafo del 19, las fracciones 6, 7 y 8 del 14, el primer párrafo del 15, las fracciones II, III y IV del 16, la fracción III del 17 y el 19, se adicionan las fracciones VIII al XVI y un segundo párrafo al 22; de la Ley de la Benemérita Universidad Autónoma de Puebla, publicado en el Periódico Oficial el 28 de diciembre de 1998, Número 11, Sexta sección, Tomo CCLXXXIV).**
 
 ARTICULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -390,7 +392,7 @@ EL GOBERNADOR hará publicar y cumplir la presente Ley. Dada en el Palacio del P
 
 Por tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Heroica Puebla de Zaragoza, a los diez días de mes de diciembre de mil novecientos noventa y ocho.- El Gobernador del Estado. LICENCIADO MANUEL BARTLETT DIAZ.- Rúbrica.- El Secretario de Gobernación. LICENCIADO CARLOS MANUEL MEZA VIVEROS.- Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma de manera integral la Ley de la Benemérita Universidad Autónoma de Puebla, y adiciona los artículos del 26 al 29; publicado en el Periódico Oficial del Estado, el martes 13 de junio de 2023, Número 8, Cuarta Sección, Tomo DLXXVIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma de manera integral la Ley de la Benemérita Universidad Autónoma de Puebla, y adiciona los artículos del 26 al 29; publicado en el Periódico Oficial del Estado, el martes 13 de junio de 2023, Número 8, Cuarta Sección, Tomo DLXXVIII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -402,7 +404,7 @@ Dado en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Z
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los nueve días del mes de junio de dos mil veintitrés. El Gobernador Substituto del Estado Libre y Soberano de Puebla. LICENCIADO SERGIO SALOMÓN CÉSPEDES PEREGRINA. Rúbrica. El Secretario de Gobernación. CIUDADANO JULIO MIGUEL HUERTA GÓMEZ. Rúbrica. La Secretaria de Educación. CIUDADANA MARÍA ISABEL MERLO TALAVERA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que deroga la fracción XI del artículo 18 de la Ley de la Benemérita Universidad Autónoma de Puebla; publicado en el Periódico Oficial del Estado, el martes 28 de noviembre de 2023, Número 17, Tomo DLXXXIII). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del DECRETO del Honorable Congreso del Estado, por el que deroga la fracción XI del artículo 18 de la Ley de la Benemérita Universidad Autónoma de Puebla; publicado en el Periódico Oficial del Estado, el martes 28 de noviembre de 2023, Número 17, Tomo DLXXXIII). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 SEGUNDO. Se derogan las disposiciones que se opongan al presente Decreto.
 

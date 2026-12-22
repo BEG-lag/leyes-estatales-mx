@@ -610,15 +610,15 @@ ARTÍCULO SEXTO.- El Titular del Poder Ejecutivo incluirá en el presupuesto de 
 
 ARTÍCULO SÉPTIMO.- Se derogan todas aquellas disposiciones normativas, administrativas o reglamentarias que en lo conducente se opongan al contenido, efectos y alcances de la presente Ley.
 
-T R A N S I T O R I O DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-T R A N S I T O R I O DEL DECRETO 120
+**TRANSITORIO DEL DECRETO 120**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-T R A N S I T O R I O DEL DECRETO 195
+**TRANSITORIO DEL DECRETO 195**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -642,7 +642,7 @@ DECRETO No. 120; B. O. No. 9, sección IV, de fecha 29 de enero de 2018, que ref
 
 DECRETO No. 195; B. O. Edición Especial, de fecha 14 de mayo de 2021, que reforma fracción I, incisos e) y f) y se adicionan los incisos g) y h), todos del artículo 8º.
 
-I N D I C E
+INDICE
 
 LEY DE PREVENCIÓN Y ATENCIÓN DE LA VIOLENCIA FAMILIAR 1
 
@@ -702,6 +702,6 @@ CAPÍTULO III 16
 
 DE LOS MEDIOS DE DEFENSA 16
 
-T R A N S I T O R I O S 16
+TRANSITORIOS 16
 
 A P E N D I C E 17

@@ -860,7 +860,7 @@ En todo momento el Titular del Poder Ejecutivo del Estado podrá presidir sesion
 
 ###### Artículo 63.
 
-El Consejo aprobará los Reglamentos Internos de los Consejos Regionales que normarán su integración, funcionamiento y supervisará que los beneficiarios de los programas sociales sean quienes realmente lo necesiten.
+El Consejo aprobará los Reglamentos Internos de los Consejos Regionales que normarán su integración, funcionamiento y supervisará que los beneficiarios de los programas sociales sean quienes realmente lo necesiten.
 
 #### CAPÍTULO XVIII · DE LA PARTICIPACIÓN SOCIAL
 

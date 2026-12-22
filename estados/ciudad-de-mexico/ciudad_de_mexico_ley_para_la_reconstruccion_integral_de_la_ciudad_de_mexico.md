@@ -14,6 +14,8 @@ audit_date: '2026-12-19'
 
 # Ley para la Reconstrucción Integral de la Ciudad de México
 
+### TÍTULO I · DISPOSICIONES GENERALES
+
 ###### Artículo 1.
 
 Esta Ley es aplicable en el territorio de la Ciudad de México, sus disposiciones son de orden público e interés general y tiene por objeto:
@@ -102,7 +104,7 @@ Con la finalidad de garantizar que las instancias del Gobierno de la Ciudad de M
 
 Participarán en el proceso de Reconstrucción: el Congreso, la sociedad civil, las instituciones educativas, los Colegios, las Cámaras y expertos en la materia, así como la iniciativa privada, quienes serán coadyuvantes siempre bajo la directriz de la Comisión.
 
-T Í T U L O I I D E L A S F A C U L T A D E S G E N E R A L E S D E L A C O M I S I Ó N
+### TÍTULO II · DE LAS FACULTADES GENERALES DE LA COMISIÓN
 
 ###### Artículo 4.
 
@@ -132,9 +134,9 @@ La Comisión conformará un Comité Científico Asesor, quien tendrá la tarea d
 
 La Comisión se apoyará en un Comité de Transparencia, conformado por representantes de instituciones educativas y organizaciones de la sociedad civil, para garantizar la rendición de cuentas, el acceso a la información y la máxima publicidad del proceso de reconstrucción en la Ciudad.
 
-T Í T U L O I I I D E L A P L A N E A C I Ó N Y C O O R D I N A C I Ó N
+### TÍTULO III · DE LA PLANEACIÓN Y COORDINACIÓN
 
-C A P Í T U L O I C e n s o S o c i a l y T é c n i c o
+#### CAPÍTULO I · Censo Social y Técnico
 
 ###### Artículo 11.
 
@@ -144,7 +146,7 @@ Para fortalecer la planificación y determinar los montos de apoyo para el proce
 
 El Censo Social y Técnico será el inicio y buscará la incorporación de las personas al procedimiento de rehabilitación, reconstrucción y recuperación, y siempre estará disponible en el Portal para la Reconstrucción.
 
-C A P Í T U L O I I P l a n I n t e g r a l p a r a l a R e c o n s t r u c c i ó n
+#### CAPÍTULO II · Plan Integral para la Reconstrucción
 
 ###### Artículo 13.
 
@@ -220,7 +222,7 @@ Su intervención se detallará en el Plan Integral para la Reconstrucción.
 
 La Comisión, el Congreso y el Tribunal Superior de Justicia de la Ciudad de México, coordinarán acciones, esfuerzos e información, para beneficio de los damnificados en el proceso de Reconstrucción. Además, la Comisión remitirá informes mensuales al Congreso de la Ciudad de México.
 
-C A P Í T U L O I I I D e l a A t e n c i ó n a l o s D a m n i f i c a d o s
+#### CAPÍTULO III · De la Atención a los Damnificados
 
 ###### Artículo 18.
 
@@ -242,7 +244,7 @@ El Gobierno de la Ciudad de México creará el Programa de Asistencia a Deudos d
 
 Se garantizará el apoyo en renta para las personas damnificadas desplazadas, hasta que recuperen su vivienda, tomando en consideración el resultado del Censo Social y Técnico y los apoyos que anteriormente hayan recibido por el mismo inmueble, en concordancia con el mecanismo que al efecto se establezca en el Plan Integral para la Reconstrucción.
 
-T Í T U L O I V D E L O S M O D E L O S D E A T E N C I Ó N A L A V I V I E N D A
+### TÍTULO IV · DE LOS MODELOS DE ATENCIÓN A LA VIVIENDA
 
 ###### Artículo 22.
 
@@ -320,9 +322,7 @@ Las dependencias de la Administración Pública de la Ciudad de México y las Al
 
 Para garantizar la inversión de los recursos públicos, evitar la especulación inmobiliaria y proteger la vivienda de las Personas Damnificadas, los inmuebles que sean reconstruidos con participación de recursos públicos no podrán ser enajenados por un periodo de 5 años a partir de la entrega material del mismo.
 
-T Í T U L O V
-
-D E L A A T E N C I Ó N A L A I N F R A E S T R U C T U R A , E Q U I P A M I E N T O , P A T R I M O N I O C U L T U R A L Y D E M Á S I N M U E B L E S
+### TÍTULO V · DE LA ATENCIÓN A LA INFRAESTRUCTURA, EQUIPAMIENTO, PATRIMONIO CULTURAL Y DEMÁS INMUEBLES
 
 ###### Artículo 32.
 
@@ -352,7 +352,7 @@ La micro, pequeña y mediana empresas que sufrieron afectaciones en sus edificac
 
 La Comisión podrá solicitar a las instancias correspondientes su intervención con la finalidad de salvaguardar la vida y seguridad de las Personas Damnificadas que habiten inmuebles que se encuentren en riesgo de colapso.
 
-T Í T U L O V I D E L P O R T A L Y D E L A T R A N S P A R E N C I A
+### TÍTULO VI · DEL PORTAL Y DE LA TRANSPARENCIA
 
 ###### Artículo 37.
 
@@ -370,7 +370,7 @@ Las acciones, los montos de recursos públicos, las aportaciones, las empresas, 
 
 La Comisión dará máxima publicidad a las acciones del proceso de Reconstrucción a través de lonas en los predios, reuniones informativas de Personas Damnificadas en los pueblos, barrios, colonias y unidades habitacionales.
 
-T Í T U L O V I I S U P L E T O R I E D A D
+### TÍTULO VII · SUPLETORIEDAD
 
 ###### Artículo 40.
 
@@ -418,7 +418,7 @@ La Ciudad de México, a través de la Comisión, el Fideicomiso, la Secretaría 
 
 El incumplimiento a la presente Ley podrá ser sancionado de acuerdo a las leyes y en las instancias correspondientes.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. Publíquese en la Gaceta Oficial de la Ciudad de México.
 
@@ -456,7 +456,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los dos días del me
 
 Con fundamento en lo dispuesto por los artículos 122, Apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7, 10 fracción II y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los ocho días del mes de mayo del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE DESARROLLO URBANO Y VIVIENDA, ILEANA AUGUSTA VILLALOBOS ESTRADA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICAN LOS INCISOS K., M., N., S., U. Y W. DEL ARTÍCULO 16; EL SEGUNDO PÁRRAFO DEL ARTÍCULO 41; Y SE ADICIONA LA FRACCIÓN X AL ARTÍCULO 16; EL INCISO B) Y CINCO PÁRRAFOS AL ARTÍCULO 26; DE LA LEY PARA LA RECONSTRUCCIÓN INTEGRAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 22 DE JUNIO DE 2020.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICAN LOS INCISOS K., M., N., S., U. Y W. DEL ARTÍCULO 16; EL SEGUNDO PÁRRAFO DEL ARTÍCULO 41; Y SE ADICIONA LA FRACCIÓN X AL ARTÍCULO 16; EL INCISO B) Y CINCO PÁRRAFOS AL ARTÍCULO 26; DE LA LEY PARA LA RECONSTRUCCIÓN INTEGRAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 22 DE JUNIO DE 2020.**
 
 PRIMERO. - Publíquese en la Gaceta Oficial de la Ciudad de México.
 
@@ -470,7 +470,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los diecinueve días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los diecinueve días del mes de junio del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- LA SECRETARIA DE DESARROLLO URBANO Y VIVIENDA, ILEANA AUGUSTA VILLALOBOS ESTRADA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 40 DE LA LEY PARA LA RECONSTRUCCIÓN INTEGRAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE OCTUBRE DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 40 DE LA LEY PARA LA RECONSTRUCCIÓN INTEGRAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE OCTUBRE DE 2022.**
 
 PRIMERO. - Remítase a la Persona Titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

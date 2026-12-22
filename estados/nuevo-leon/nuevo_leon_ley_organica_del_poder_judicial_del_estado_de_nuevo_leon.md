@@ -4,7 +4,7 @@ slug: nuevo_leon_ley_organica_del_poder_judicial_del_estado_de_nuevo_leon
 kind: ley
 jurisdiction: Nuevo León
 last_reform: '2022-05-20'
-articles: 184
+articles: 185
 source: https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY%20ORGANICA%20DEL%20PODER%20JUDICIAL%20DEL%20ESTADO%20DE%20NUEVO%20LEON.doc
 publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
@@ -1292,7 +1292,9 @@ Sin perjuicio de lo que disponen las leyes procesales respectivas acerca de las 
 
 *REFORMADO, P.O. 20 DE MAYO DE 2022*
 
-ARTÍCULO 79 BlS. - El Centro Estatal de Convivencia Familiar será un órgano del Consejo de la Judicatura del Estado, con autonomía técnica y operativa, que tiene por objetivo facilitar la convivencia paterno-filial en los casos que a juicio de los titulares de los Juzgados y Salas de lo Familiar, así como del Sistema para el Desarrollo lntegral de la Familia, ésta no pueda cumplirse de manera libre y se considere necesario velar por el interés superior del menor.
+###### ARTÍCULO 79 BlS.
+
+El Centro Estatal de Convivencia Familiar será un órgano del Consejo de la Judicatura del Estado, con autonomía técnica y operativa, que tiene por objetivo facilitar la convivencia paterno-filial en los casos que a juicio de los titulares de los Juzgados y Salas de lo Familiar, así como del Sistema para el Desarrollo lntegral de la Familia, ésta no pueda cumplirse de manera libre y se considere necesario velar por el interés superior del menor.
 
 *REFORMADO, P.O. 20 DE MAYO DE 2022*
 

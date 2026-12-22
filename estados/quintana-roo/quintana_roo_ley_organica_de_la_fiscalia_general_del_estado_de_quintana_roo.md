@@ -4,7 +4,7 @@ slug: quintana_roo_ley_organica_de_la_fiscalia_general_del_estado_de_quintana_ro
 kind: ley
 jurisdiction: Quintana Roo
 last_reform: '2026-12-07'
-articles: 142
+articles: 143
 source: https://documentos.congresoqroo.gob.mx/leyes/L204-XVIII-20261207-L1820261207155-Ley-Organica-Fiscal%C3%ADa.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
@@ -179,7 +179,7 @@ V Ter. Celebrar convenios de coordinación y seguimiento con la Secretaría de S
 
 *Fracción adicionada POE 12-02-2025*
 
-VI. Dirigir las actividades de los peritos de la Fiscalía General en la investigación y persecución de los delitos, así́ como de cualquier otro personal profesional o técnico que en los mismos términos brinde auxilio, colaboración o coadyuvancia con la Fiscalía General;
+VI. Dirigir las actividades de los peritos de la Fiscalía General en la investigación y persecución de los delitos, así como de cualquier otro personal profesional o técnico que en los mismos términos brinde auxilio, colaboración o coadyuvancia con la Fiscalía General;
 
 *Fracción reformada POE 02-06-2023*
 
@@ -210,6 +210,8 @@ XVIII. Solicitar a la autoridad judicial la imposición de las penas o medidas d
 XIX. Interponer los recursos legales que procedan, formulando los agravios o alegatos correspondientes para la substanciación de los mismos, así como intervenir en las audiencias de modificación y duración de las penas;
 
 XX. Otorgar las órdenes y medidas de protección previstas en los ordenamientos aplicables, cuando de acuerdo a las mismas resulte legalmente procedente, tomando en cuenta la evaluación de riesgos para la protección de las personas ofendidas, víctimas, testigos y demás sujetos procesales, en los casos que existan amenazas o riesgos a sus integridad o vida;
+
+*Fracción reformada POE 08-09-2020*
 
 XXI. Ordenar la detención de los imputados cuando resulte procedente y poner a las personas detenidas a disposición de la autoridad competente, en los términos previstos por las leyes;
 
@@ -309,6 +311,8 @@ V. Intervenir en la entrega de los imputados, acusados y sentenciados, así como
 
 VI. Instrumentar y aplicar mecanismos de coordinación con las instituciones de seguridad pública y de seguridad ciudadana de los tres órdenes de gobierno, para la prevención e investigación de los delitos;
 
+*Fracción reformada POE 02-06-2023*
+
 VII. Administrar y ejecutar con autonomía los fondos de la Fiscalía General, así como realizar las funciones que deriven de las disposiciones aplicables, respecto de la constitución y administración de los fondos que le competan;
 
 VIII. Establecer mecanismos e indicadores que sirvan para que la sociedad pueda coadyuvar en la evaluación de las políticas en materia de procuración de justicia, en los términos de los ordenamientos legales aplicables;
@@ -357,7 +361,7 @@ XIX. Prestar al Poder Judicial el auxilio necesario para el debido ejercicio de 
 
 XX. Instruir el procedimiento de responsabilidad que corresponda para el personal de la Fiscalía General, por incumplimiento de los requisitos de permanencia o de sus obligaciones en el ejercicio de sus funciones, de conformidad con la normatividad aplicable;
 
-XXI. Proporcionar al Consejo Nacional de Seguridad Pública, a la Secretaría de Seguridad Ciudadana del Estado de Quintana Roo y demás instituciones competentes, los informes y datos que sean solicitados para el registro del personal de la Fiscalía General, armamento y equipo relacionados con la función policial;
+XXI. Proporcionar al Consejo Nacional de Seguridad Pública, a la Secretaría de Seguridad Ciudadana del Estado de Quintana Roo y demás instituciones competentes, los informes y datos que sean solicitados para el registro del personal de la Fiscalía General, armamento y equipo relacionados con la función policial;
 
 *Fracción reformada POE 02-06-2023*
 
@@ -588,6 +592,8 @@ VII. Adscribir y rotar por sí o por conducto de la Dirección General de Admini
 VIII. Dirigir a los órganos, áreas, direcciones, fiscalías, unidades administrativas y personal a su cargo, para el cumplimiento de sus fines, así como para el manejo y administración de la información contenida en bases de datos de la Fiscalía General;
 
 IX. Delegar en las personas Titulares de las Fiscalías de Distrito, Fiscalías Especializadas o personas bajo su mando, las facultades y atribuciones no contempladas en el artículo 17 de esta Ley;
+
+*Fracción reformada POE 03-11-2023*
 
 X. Otorgar poderes generales y especiales en términos de las disposiciones legales aplicables en el ámbito de su competencia;
 
@@ -873,7 +879,11 @@ VII. Las demás que le confieran el Reglamento de esta Ley y las que le encomien
 
 #### Capítulo Segundo · De las Fiscalías de Distrito
 
-Capítulo adicionado POE 03-11-2023 Artículo 23. Las Fiscalías de Distrito, son órganos ministeriales integrantes de la estructura orgánica de la Fiscalía General, que como institución del Ministerio Público serán las encargadas de investigar y perseguir por conducto de las personas Fiscales del Ministerio Público adscritas, los delitos que sean competencia del orden común, no reservados a las Fiscalías Especializadas.
+*Capítulo adicionado POE 03-11-2023*
+
+###### Artículo 23.
+
+Las Fiscalías de Distrito, son órganos ministeriales integrantes de la estructura orgánica de la Fiscalía General, que como institución del Ministerio Público serán las encargadas de investigar y perseguir por conducto de las personas Fiscales del Ministerio Público adscritas, los delitos que sean competencia del orden común, no reservados a las Fiscalías Especializadas.
 
 Las Fiscalías de Distrito estarán a cargo de una persona denominada Fiscal de Distrito, que será nombrada por la persona titular de la Fiscalía General, y desarrollarán las facultades conferidas al Ministerio Público en la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado Libre y Soberano de Quintana Roo, el Código Nacional y demás ordenamientos aplicables, en todas las etapas del procedimiento penal.
 
@@ -1075,6 +1085,8 @@ XIII. Realizar las solicitudes de extradiciones y asistencias jurídicas interna
 
 XIV. Solicitar las fichas, alertas migratorias y demás notificaciones correspondientes a la Dirección de Asuntos Policiales Internacionales e INTERPOL, y
 
+*Fracción reformada POE 22-12-2023*
+
 XV. Las demás que le confieran las disposiciones legales aplicables, el Reglamento de esta Ley y las que le encomiende la persona titular de la Fiscalía General.
 
 *Artículo reformado POE 03-11-2023*
@@ -1202,6 +1214,8 @@ IV. Tratar con respeto y dignidad a todas las personas que comparezcan, quedando
 V. Ejercer las facultades que, en materia de aseguramiento de bienes, se deriven del Código Nacional;
 
 VI. Remitir a la Dirección de Bienes Asegurados y Extinción de Dominio, los expedientes necesarios para solicitar la extinción de dominio de los bienes de las personas imputadas o sentenciadas, así como de aquellos respecto de los cuales se conduzcan como personas propietarias, o propietarias beneficiarias o beneficiaria controladora, cuyo valor equivalga a los bienes desaparecidos o no localizados por causa atribuible a la persona imputada o sentenciada, cuando estos bienes estén vinculados con hechos que la ley considera como delitos de su competencia que sean susceptibles de la acción de extinción de dominio, en los términos de la legislación aplicable;
+
+*Fracción reformada POE 22-12-2023*
 
 VII. Dictar las medidas precautorias y promover los mecanismos necesarios para la reparación del daño;
 
@@ -2037,7 +2051,11 @@ VII. Desempeñar las funciones de acuerdo a la naturaleza de su cargo, determina
 
 VIII. Ejercer las funciones que le sean delegadas por la persona titular de la Fiscalía General con estricta responsabilidad, dando cuenta al mismo por los medios de comunicación existentes;
 
+*Fracción reformada POE 03-11-2023*
+
 IX. Girar las indicaciones al personal a su cargo para el debido cumplimiento de sus funciones y objetivos institucionales;
+
+*Fracción reformada POE 03-11-2023*
 
 X. Instruir a las personas Fiscales a su cargo, y al personal Ministerial adscrito, para que durante el desarrollo de las visitas de supervisión, vigilancia y evaluación técnico jurídica proporcione al personal de la Fiscalía Especializada en Asuntos Internos o Fiscalía Especializada en Combate a los Delitos Cometidos por Servidores Públicos y Tortura, el apoyo institucional necesario para el adecuado desempeño de sus funciones, y
 
@@ -2072,6 +2090,8 @@ IV. Aplicar y ejecutar los protocolos de actuación nacionales, así como los em
 *Fracción reformada POE 03-11-2023*
 
 V. Determinar el archivo temporal de la investigación, así como ejercer la facultad de no investigar, previa aprobación del superior jerárquico de que se trate; así como solicitar a la persona titular de la Fiscalía General o de la persona servidora pública en quien se haya delegado la facultad, la autorización de no ejercicio de la acción penal, conforme a las disposiciones legales aplicables;
+
+*Fracción reformada POE 03-11-2023*
 
 VI. SE DEROGA.
 
@@ -2553,6 +2573,8 @@ III. Tener acreditado, en su caso, el Servicio Militar Nacional;
 
 IV. Acreditar que se han concluido por lo menos los estudios correspondientes a la preparatoria;
 
+*Fracción reformada POE 03-11-2023*
+
 V. Aprobar el curso de ingreso, formación inicial o básica que establezcan los ordenamientos correspondientes;
 
 VI. Contar con los requisitos del perfil de ingreso que exijan las disposiciones aplicables;
@@ -2586,6 +2608,8 @@ IV. Cumplir con los programas de formación continua, que establezcan las dispos
 V. Aprobar los procesos de evaluación de control de confianza y de evaluación del desempeño que establezcan el reglamento respectivo y las demás disposiciones aplicables;
 
 VI. No ausentarse del servicio sin causa justificada por más de tres días consecutivos, o cinco discontinuos, dentro de un período de treinta días naturales;
+
+*Fracción reformada POE 03-11-2023*
 
 VII. Participar en los procesos de promoción o ascenso que se convoquen, conforme a las disposiciones aplicables;
 
@@ -2829,6 +2853,8 @@ El Consejo de Honor y Justicia se integrará por:
 
 I. La persona titular de la Fiscalía General, quien lo presidirá y en su ausencia será suplido por la persona en quien ésta delegue esta facultad, que podrá ser una persona Fiscal de Distrito o Fiscal Especializado;
 
+*Fracción reformada POE 03-11-2023*
+
 II. La persona Titular o a quien designe como suplente, de las Fiscalías de Distrito Norte, Distrito Centro y Distrito Sur;
 
 *Fracción reformada POE 03-11-2023*
@@ -2864,6 +2890,8 @@ III. Iniciar el procedimiento administrativo correspondiente, derivado de las qu
 IV. Dictar la resolución en la que deberá determinarse, de ser el caso, la responsabilidad administrativa del servidor público, imponiendo las sanciones administrativas que correspondan;
 
 V. Coordinar con la Fiscalía Especializada Jurídica y de los Derechos Humanos la formulación de los informes previos y justificados en los juicios de amparo promovidos contra actos del Consejo, así como la presentación de las promociones y los recursos que deban interponerse;
+
+*Fracción reformada POE 03-11-2023*
 
 VI. Atender los requerimientos o peticiones de información, dirigidos a la Oficina de Información Pública de la dependencia, de acuerdo a los lineamientos que se establezcan y de conformidad con la Ley de Transparencia y Acceso a la Información Pública para el Estado de Quintana Roo y demás normatividad aplicable, y
 
@@ -2943,6 +2971,8 @@ X. Actualizarse en el empleo de métodos de investigación que garanticen la rec
 
 XI. Utilizar los protocolos de investigación y de cadena de custodia adoptados por la Fiscalía General e Instituciones de Seguridad Ciudadana;
 
+*Fracción reformada POE 02-06-2023*
+
 XII. Participar en operativos y mecanismos de coordinación con otras Instituciones de Seguridad Ciudadana, así como brindarles, en su caso, el apoyo que conforme a derecho proceda;
 
 *Fracción reformada POE 02-06-2023*
@@ -3014,6 +3044,8 @@ XLIV. Ejercer sus funciones y atribuciones en correspondencia con el mando, cate
 XLV. Expedir por escrito las órdenes cuando lo solicite un subalterno, con objeto de salvaguardar la seguridad de éste, por la naturaleza de las mismas. Esta solicitud deberá formularse dentro de la disciplina y subordinación debida;
 
 XLVI. Abstenerse de emitir órdenes que menoscaben la dignidad de quien las reciba, o que sean contradictorias, injustas o impropias, o que limiten, anulen o menoscaben el ejercicio de su función pública, o que representen violencia contra las mujeres en razón de género;
+
+*Fracción reformada POE 08-09-2020*
 
 XLVII. Abstenerse de realizar conductas que desacrediten su persona o la imagen de la Fiscalía General, dentro o fuera del servicio;
 
@@ -3114,6 +3146,8 @@ V. Rendimientos por servicios prestados, inversiones o su valuación;
 VI. Arrendamientos;
 
 VII. Extinción de dominio;
+
+*Fracción reformada POE 22-10-2021*
 
 VIII. Otros ingresos que dispongan los ordenamientos aplicables.
 
@@ -3309,7 +3343,7 @@ Diputado Presidente: Diputado Secretario:
 
 Lic. Eduardo Lorenzo Martínez Arcila. C. Carlos Mario Villanueva Tenorio ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
 
-DECRETO 042 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 08 DE SEPTIEMBRE DE
+DECRETO 042 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 08 DE SEPTIEMBRE DE 2020.
 
 **TRANSITORIOS**
 
@@ -3339,7 +3373,7 @@ Diputada Presidenta: Diputada Secretaria:
 
 L.A.E. Euterpe Alicia Gutiérrez Valasis. Lic. Kira Iris San.
 
-DECRETO 143 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 22 DE OCTUBRE DE
+DECRETO 143 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 22 DE OCTUBRE DE 2021.
 
 **ARTÍCULOS TRANSITORIOS**
 
@@ -3409,7 +3443,7 @@ Diputado Presidente: Diputada Secretaria:
 
 Lic. Renán Eduardo Sánchez Tajonar. Profra. Mildred Concepción Avila Vera.
 
-DECRETO 198 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 22 DE DICIEMBRE DE
+DECRETO 198 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 22 DE DICIEMBRE DE 2023.
 
 **TRANSITORIOS**
 
@@ -3429,7 +3463,7 @@ Diputado Presidente: Diputada Secretaria:
 
 C. Issac Janix Alanis. Dra. Yohanet Teodula Torres Muñoz.
 
-DECRETO 003 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 18 DE SEPTIEMBRE DE
+DECRETO 003 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 18 DE SEPTIEMBRE DE 2024.
 
 **TRANSITORIOS**
 
@@ -3457,7 +3491,7 @@ Diputada Presidenta: Diputado Secretario:
 
 Lic. Luz Gabriela Mora Castillo. Lic. Saulo Aguilar Bernés.
 
-DECRETO 182 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 10 DE DICIEMBRE DE
+DECRETO 182 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 10 DE DICIEMBRE DE 2025.
 
 **ARTÍCULOS TRANSITORIOS**
 
@@ -3481,7 +3515,7 @@ SÉPTIMO. La Secretaría de Seguridad Ciudadana deberá establecer y poner en op
 
 OCTAVO. El Gobierno del Estado de Quintana Roo, a través de sus dependencias y organismos auxiliares, y los Ayuntamientos deberán proveer lo necesario para el correcto y eficaz cumplimiento de lo previsto en el presente Decreto.
 
-NOVENO. Las erogaciones que, en su caso, se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo al presupuesto aprobado de los sujetos obligados por este instrumento, lo cual se llevará a cabo de manera progresiva, conforme a la disponibilidad presupuestal, con el objeto de cumplir con las obligaciones que tendrán a su cargo las autoridades competentes, por lo que no incrementarán su presupuesto y no se autorizarán recursos adicionales para el presente ejercicio fiscal.
+NOVENO. Las erogaciones que, en su caso, se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo al presupuesto aprobado de los sujetos obligados por este instrumento, lo cual se llevará a cabo de manera progresiva, conforme a la disponibilidad presupuestal, con el objeto de cumplir con las obligaciones que tendrán a su cargo las autoridades competentes, por lo que no incrementarán su presupuesto y no se autorizarán recursos adicionales para el presente ejercicio fiscal.
 
 Salón de Sesiones del Honorable Poder Legislativo, en la ciudad de Chetumal, capital del Estado de Quintana Roo, a los diez días del mes de diciembre el año dos mil veinticinco.
 
@@ -3503,7 +3537,7 @@ Diputada Presidenta: Diputado Secretario:
 
 Profa. Lilia Inés Mis Martínez. Lic. Jorge Armando Cabrera Tinajero.
 
-DECRETO 155 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 07 DE DICIMBRE DE
+DECRETO 155 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 07 DE DICIMBRE DE 2026.
 
 **TRANSITORIOS**
 

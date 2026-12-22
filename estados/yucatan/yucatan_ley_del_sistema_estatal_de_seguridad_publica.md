@@ -2158,7 +2158,7 @@ servicio de escolta
 
 Artículo único. Se reforman el párrafo primero del artículo 45 y el artículo 47, ambos de la Ley del Sistema Estatal de Seguridad Pública, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 

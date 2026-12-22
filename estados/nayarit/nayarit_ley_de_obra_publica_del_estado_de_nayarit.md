@@ -1914,21 +1914,21 @@ IV. En el caso de que persista la infracción, se impondrán multas por cada dí
 
 ###### Artículo 108.
 
-No se impondrán sanciones o multas cuando se haya incurrido en la infracción por causa de fuerza mayor o de caso fortuito, o cuando se observe en forma espontánea el precepto que se hubiese dejado de cumplir. No se considerará que el cumplimiento es espontáneo, cuando la omisión sea descubierta por las autoridades o medie requerimiento, visita, excitativa o cualquier otra gestión efectuada por las mismas.
+No se impondrán sanciones o multas cuando se haya incurrido en la infracción por causa de fuerza mayor o de caso fortuito, o cuando se observe en forma espontánea el precepto que se hubiese dejado de cumplir. No se considerará que el cumplimiento es espontáneo, cuando la omisión sea descubierta por las autoridades o medie requerimiento, visita, excitativa o cualquier otra gestión efectuada por las mismas.
 
 ###### Artículo 109.
 
 En el procedimiento para la aplicación de las sanciones o multas a que se refiere este Título, se observarán las siguientes reglas:
 
-I. Se comunicará por escrito al presunto infractor, los hechos constitutivos de la infracción, para que dentro del término que para tal efecto se señale y que no podrá́ ser menor de diez días hábiles, exponga lo que a su derecho convenga y aporte las pruebas que estime pertinentes;
+I. Se comunicará por escrito al presunto infractor, los hechos constitutivos de la infracción, para que dentro del término que para tal efecto se señale y que no podrá ser menor de diez días hábiles, exponga lo que a su derecho convenga y aporte las pruebas que estime pertinentes;
 
-II. Transcurrido él término a que se refiere la fracción anterior, se resolverá́ considerando los argumentos y pruebas que se hubieren hecho valer;
+II. Transcurrido él término a que se refiere la fracción anterior, se resolverá considerando los argumentos y pruebas que se hubieren hecho valer;
 
-III. La resolución será́ debidamente fundada y motivada, y se comunicará por escrito al afectado, y
+III. La resolución será debidamente fundada y motivada, y se comunicará por escrito al afectado, y
 
-IV. Tratándose de multas se remitirá́ el acuerdo a la Secretaría de Finanzas para su ejecución.
+IV. Tratándose de multas se remitirá el acuerdo a la Secretaría de Finanzas para su ejecución.
 
-En lo conducente, este artículo será́ aplicable en las rescisiones administrativas que lleven a cabo las dependencias y entidades por causas imputables a los contratistas.
+En lo conducente, este artículo será aplicable en las rescisiones administrativas que lleven a cabo las dependencias y entidades por causas imputables a los contratistas.
 
 ###### Artículo 110.
 
@@ -1962,15 +1962,15 @@ III. La declaración de improcedencia de la inconformidad.
 
 ###### Artículo 115.
 
-El inconforme, en el escrito a que se refiere el artículo 112, deberá manifestar, bajo protesta de decir verdad, los hechos que le consten relativos al acto o actos impugnados y acompañar la documentación que sustente su petición. La falta de protesta indicada será́ causa de desechamiento de la inconformidad.
+El inconforme, en el escrito a que se refiere el artículo 112, deberá manifestar, bajo protesta de decir verdad, los hechos que le consten relativos al acto o actos impugnados y acompañar la documentación que sustente su petición. La falta de protesta indicada será causa de desechamiento de la inconformidad.
 
-La manifestación de hechos falsos se sancionará conforme a las disposiciones legales aplicables.
+La manifestación de hechos falsos se sancionará conforme a las disposiciones legales aplicables.
 
 ### TÍTULO SEXTO · DEL RECURSO ADMINISTRATIVO DE INCONFORMIDAD
 
 ###### Artículo 116.
 
-Contra las resoluciones y actos administrativos de las autoridades que contravengan lo previsto en este ordenamiento, podrá́ interponerse el recurso administrativo de inconformidad o el juicio contencioso administrativo ante el Tribunal de Justicia Administrativa, en términos de la Ley de Justicia y Procedimientos Administrativos del Estado de Nayarit.
+Contra las resoluciones y actos administrativos de las autoridades que contravengan lo previsto en este ordenamiento, podrá interponerse el recurso administrativo de inconformidad o el juicio contencioso administrativo ante el Tribunal de Justicia Administrativa, en términos de la Ley de Justicia y Procedimientos Administrativos del Estado de Nayarit.
 
 ## TRANSITORIOS
 

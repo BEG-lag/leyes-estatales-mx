@@ -986,7 +986,7 @@ Publicado en el Periódico Oficial del Estado No. 15 del 22 de febrero de 2017
 
 ARTÍCULO CUADRAGÉSIMO SÉPTIMO.- Se reforma el artículo 74, fracción V de la Ley para la Prevención y Gestión Integral de los Residuos del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de conformidad a lo dispuesto por el último párrafo del artículo 202 de la Constitución Política del Estado de Chihuahua.
 
@@ -1010,7 +1010,7 @@ Publicado en el Periódico Oficial del Estado No. 69 del 29 de agosto de 2018
 
 ARTÍCULO ÚNICO.- Se adiciona la fracción IX al artículo 21 de la Ley para la Prevención y Gestión Integral de los Residuos del Estado de Chihuahua.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- El presente Decreto entrará en vigor al año posterior al de su publicación en el Periódico Oficial del Estado.
 
@@ -1082,8 +1082,8 @@ TÍTULO SÉPTIMO INFRACCIONES Y SANCIONES | DEL 68 AL 77
 
 TRANSITORIOS | PRIMERO Y SEGUNDO
 
-TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.E. | PRIMERO Y TERCERO
+**TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.E. | PRIMERO Y TERCERO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0838/2018 XIV P.E. | ÚNICO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0838/2018 XIV P.E. | ÚNICO**
 
-TRANSITORIO DEL DECRETO No. LXV/RFLEY/0890/2018 XVIII P.E. | PRIMERO Y SEGUNDO
+**TRANSITORIO DEL DECRETO No. LXV/RFLEY/0890/2018 XVIII P.E. | PRIMERO Y SEGUNDO**

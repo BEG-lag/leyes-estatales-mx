@@ -712,8 +712,6 @@ El Servicio Estatal Forestal propiciará la celebración de acuerdos y convenios
 
 ###### ARTÍCULO 61.
 
-.
-
 El Servicio Estatal Forestal promoverá la ejecución de programas de cooperación internacional en materia forestal que coadyuven a la conservación y desarrollo de los recursos forestales en el Estado.
 
 ###### ARTÍCULO 62.

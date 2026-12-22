@@ -562,7 +562,7 @@ Las responsabilidades en la ejecución de todo programa o medio para regularizar
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY PARA LA REGULARIZACIÓN DE PREDIOS RÚSTICOS URBANOS Y SUBURBANOS EN EL RÉGIMEN DE PROPIEDAD PRIVADA DEL ESTADO DE PUEBLA., publicado en el Periódico Oficial del Estado, el martes 12 de enero de 2021, Número 7, Tercera Sección, Tomo DXLIX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY PARA LA REGULARIZACIÓN DE PREDIOS RÚSTICOS URBANOS Y SUBURBANOS EN EL RÉGIMEN DE PROPIEDAD PRIVADA DEL ESTADO DE PUEBLA., publicado en el Periódico Oficial del Estado, el martes 12 de enero de 2021, Número 7, Tercera Sección, Tomo DXLIX).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Puebla.
 
@@ -576,7 +576,7 @@ Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III 
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el párrafo segundo del artículo 17, de la Ley para la Regularización de Predios Rústicos, Urbanos y Suburbanos en el Régimen de Propiedad Privada del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 20 de junio de 2022, Número 14, Edición Vespertina, Tomo DLXVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el párrafo segundo del artículo 17, de la Ley para la Regularización de Predios Rústicos, Urbanos y Suburbanos en el Régimen de Propiedad Privada del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 20 de junio de 2022, Número 14, Edición Vespertina, Tomo DLXVI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día hábil siguiente de su publicación en el Periódico Oficial del Estado.
 

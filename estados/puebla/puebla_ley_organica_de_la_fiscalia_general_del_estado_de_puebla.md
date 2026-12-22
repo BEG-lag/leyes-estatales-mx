@@ -4,7 +4,7 @@ slug: puebla_ley_organica_de_la_fiscalia_general_del_estado_de_puebla
 kind: ley
 jurisdiction: Puebla
 last_reform: '2023-08-18'
-articles: 83
+articles: 84
 source: https://ojp.puebla.gob.mx/media/k2/attachments/Ley_Organica_de_la_Fiscalia_General_del_Estado_de_Puebla_EV_18082023.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
@@ -405,7 +405,7 @@ Las personas titulares de los órganos o unidades administrativas a que se refie
 
 ###### ARTÍCULO 11.
 
-La Fiscalía General contará con fiscales, agentes del Ministerio Público, agentes investigadores y peritos, así como con el personal profesional, técnico y administrativo necesario para la realización de sus funciones, en términos de las disposiciones jurídicas aplicables y del presupuesto aprobado por el Congreso del Estado.
+La Fiscalía General contará con fiscales, agentes del Ministerio Público, agentes investigadores y peritos, así como con el personal profesional, técnico y administrativo necesario para la realización de sus funciones, en términos de las disposiciones jurídicas aplicables y del presupuesto aprobado por el Congreso del Estado.
 
 Las personas que aspiren a ingresar y permanecer en la Fiscalía General como agentes del Ministerio Público, peritos o agentes investigadores, deberán cumplir, respectivamente, con los mismos requisitos que para ingresar al Servicio de Carrera de Procuración de Justicia y a la Carrera Policial establece la Ley General del Sistema
 
@@ -415,7 +415,7 @@ Las personas que aspiren a ingresar y permanecer en la Fiscalía General como ag
 
 Nacional de Seguridad Pública. En los demás casos, deberán cumplir con los requisitos que el Reglamento de esta Ley contenga.
 
-Los agentes del Ministerio Público, agentes investigadores y peritos, así como los integrantes de otros cuerpos que realicen funciones sustantivas para la Fiscalía General en términos del procedimiento penal, podrán ser nombrados por designación especial del Fiscal General, sin sujetarse a todos los requisitos de ese cargo, pero en ese caso no serán miembros del servicio profesional de carrera. El Reglamento determinará los casos y condiciones en que proceda tal designación.
+Los agentes del Ministerio Público, agentes investigadores y peritos, así como los integrantes de otros cuerpos que realicen funciones sustantivas para la Fiscalía General en términos del procedimiento penal, podrán ser nombrados por designación especial del Fiscal General, sin sujetarse a todos los requisitos de ese cargo, pero en ese caso no serán miembros del servicio profesional de carrera. El Reglamento determinará los casos y condiciones en que proceda tal designación.
 
 ###### ARTÍCULO 12.
 
@@ -579,7 +579,7 @@ X. Emitir las políticas y disposiciones generales para la aplicación de los cr
 
 XI. Solicitar la intervención de comunicaciones privadas en términos del artículo 16 de la Constitución General y del Código Nacional de Procedimientos Penales;
 
-XII. Autorizar, previos requisitos legales y normativos, qué agentes investigadores bajo su conducción y mando posean, compren, adquieran o reciban la transmisión material de algún narcótico para lograr la detención del probable responsable de delitos contra la salud en su modalidad de narcomenudeo a que se refiere la Ley General de Salud;
+XII. Autorizar, previos requisitos legales y normativos, qué agentes investigadores bajo su conducción y mando posean, compren, adquieran o reciban la transmisión material de algún narcótico para lograr la detención del probable responsable de delitos contra la salud en su modalidad de narcomenudeo a que se refiere la Ley General de Salud;
 
 XIII. Autorizar la aplicación de recursos para investigaciones confidenciales;
 
@@ -610,6 +610,8 @@ II. Suministrar reglas y conocimientos técnicos o científicos de su experienci
 III. A través del Servicio Médico Forense y de los peritos que lo integren, emitir estudios de carácter médico forense, identificación de cadáveres, químicos toxicológicos, histopatológicos, genéticos, antropométricos, odontológicos, dactiloscópicos, entomológicos, valoraciones psiquiátricas y psicológicas y demás estudios de esta naturaleza que resulten necesarios para el esclarecimiento de los hechos en materia de procuración e impartición de justicia, y
 
 IV. Las demás que le sean asignadas por el Fiscal General del Estado.
+
+*Fracción adicionada el 29/dic/2017.*
 
 *Fracción reformada el 6/dic/2019.*
 
@@ -1085,6 +1087,12 @@ Son faltas no graves al régimen disciplinario, las siguientes:
 
 *Fracción adicionada el 29/dic/2017.*
 
+*Fracción adicionada el 29/dic/2017.*
+
+*Fracción adicionada el 29/dic/2017.*
+
+*Fracción adicionada el 29/dic/2017.*
+
 *Artículo adicionado el 17/mar/2020.*
 
 *Artículo adicionado el 17/mar/2020.*
@@ -1215,9 +1223,9 @@ IX. Concluido el desahogo de las pruebas ofrecidas por las partes, y si no exist
 
 X. Una vez trascurrido el periodo de alegatos, la autoridad substanciadora, de oficio, declarará cerrada la instrucción y elaborará proyecto de resolución;
 
-XI. Tratándose de agentes investigadores, el Órgano Interno de Control y Visitaduría, a través de las unidades administrativas que lo integran, conocerá, investigará y substanciará las faltas administrativas en la Fiscalía General y será la Comisión de Honor y Justicia la que resuelva respecto del proyecto de resolución turnado por la autoridad substanciadora;
+XI. Tratándose de agentes investigadores, el Órgano Interno de Control y Visitaduría, a través de las unidades administrativas que lo integran, conocerá, investigará y substanciará las faltas administrativas en la Fiscalía General y será la Comisión de Honor y Justicia la que resuelva respecto del proyecto de resolución turnado por la autoridad substanciadora;
 
-XII. En caso de servidores públicos distintos a la fracción anterior, el Órgano Interno de Control y Visitaduría, a través de las unidades administrativas que lo integran, conocerá, investigará, substanciará y resolverá de las faltas administrativas en la Fiscalía General;
+XII. En caso de servidores públicos distintos a la fracción anterior, el Órgano Interno de Control y Visitaduría, a través de las unidades administrativas que lo integran, conocerá, investigará, substanciará y resolverá de las faltas administrativas en la Fiscalía General;
 
 XIII. La autoridad resolutora que corresponda, conforme las fracciones XI y XII de este artículo, citará a las partes para oír la resolución que corresponda, la cual deberá dictarse en un plazo no mayor a treinta días hábiles, el cual podrá ampliarse por una sola vez por otros treinta días hábiles más, cuando la complejidad del asunto así lo requiera, debiendo expresar los motivos para ello, y
 
@@ -1385,6 +1393,8 @@ Para realizar las funciones del proceso presupuestario y administrativo, la Fisc
 
 Las relaciones jurídicas entre la Fiscalía General y los agentes del Ministerio Público, agentes investigadores y peritos, serán de carácter administrativo y se regirán por lo dispuesto en la fracción XIII, del
 
+*Fracción adicionada el 29/dic/2017.*
+
 *Párrafo adicionado el 29/dic/2017.*
 
 *Articulo reformado el 29/dic/2017.*
@@ -1489,7 +1499,11 @@ XXII. Asignar a algún agente del Ministerio Público o área de su adscripción
 
 XXIII. Participar en el Sistema Nacional y Local Anticorrupción, en términos de las disposiciones legales correspondientes, y
 
-XXIV. Las demás que en su caso le confieran otras disposiciones legales aplicables. ARTÍCULO 60 Los delitos cometidos por los servidores públicos adscritos a la Fiscalía Especializada de Combate a la Corrupción serán investigados por la o el agente del Ministerio Público en quien delegue dicha atribución la o el Fiscal General.
+XXIV. Las demás que en su caso le confieran otras disposiciones legales aplicables.
+
+###### ARTÍCULO 60.
+
+Los delitos cometidos por los servidores públicos adscritos a la Fiscalía Especializada de Combate a la Corrupción serán investigados por la o el agente del Ministerio Público en quien delegue dicha atribución la o el Fiscal General.
 
 ### TÍTULO OCTAVO · PREVENCIÓN DE ACTOS DE CORRUPCIÓN
 
@@ -1605,7 +1619,7 @@ XIII. Las demás que en su caso le confieran otras disposiciones legales aplicab
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la Ley Orgánica de la Fiscalía General del Estado de Puebla; publicado en el Periódico Oficial del Estado, el sábado 20 de febrero de 2016, Tercera Edición Extraordinaria, Tomo CDXC).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la Ley Orgánica de la Fiscalía General del Estado de Puebla; publicado en el Periódico Oficial del Estado, el sábado 20 de febrero de 2016, Tercera Edición Extraordinaria, Tomo CDXC).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación.
 
@@ -1627,7 +1641,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley Orgánica de la Fiscalía General del Estado de Puebla; asimismo reforma, adiciona y deroga diversas disposiciones del Código Penal del Estado Libre y Soberano de Puebla, en materia del Sistema Anticorrupción del Estado; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Octava Sección, Tomo DXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley Orgánica de la Fiscalía General del Estado de Puebla; asimismo reforma, adiciona y deroga diversas disposiciones del Código Penal del Estado Libre y Soberano de Puebla, en materia del Sistema Anticorrupción del Estado; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Octava Sección, Tomo DXII).**
 
 PRIMERO. El presente Decreto entrará en vigor a los quince días hábiles siguientes de su publicación en el Periódico Oficial del Estado. SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
@@ -1645,7 +1659,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona dos párrafos al artículo 16 de la Ley Orgánica de la Fiscalía General del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 10 de septiembre de 2018, Número 6, Tercera Sección, Tomo DXXI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona dos párrafos al artículo 16 de la Ley Orgánica de la Fiscalía General del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 10 de septiembre de 2018, Número 6, Tercera Sección, Tomo DXXI).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día de su publicación.
 
@@ -1657,7 +1671,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que deroga la fracción IV del artículo 113, la SECCIÓN CUARTA del CAPÍTULO IV, y el artículo 120 de la Ley Orgánica del Poder Judicial del Estado de Puebla; y reforma las fracciones I y II del artículo 23, y adiciona las fracciones III y IV al 23 de la Ley Orgánica de la Fiscalía General del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 6 de diciembre de 2019, Número 5, Décima Sección, Tomo DXXXVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que deroga la fracción IV del artículo 113, la SECCIÓN CUARTA del CAPÍTULO IV, y el artículo 120 de la Ley Orgánica del Poder Judicial del Estado de Puebla; y reforma las fracciones I y II del artículo 23, y adiciona las fracciones III y IV al 23 de la Ley Orgánica de la Fiscalía General del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 6 de diciembre de 2019, Número 5, Décima Sección, Tomo DXXXVI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1679,7 +1693,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 30 de la Ley Orgánica de la Fiscalía General del Estado; publicado en el Periódico Oficial del Estado, el jueves 23 de enero de 2020, Número 16, Cuarta Sección, Tomo DXXXVII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 30 de la Ley Orgánica de la Fiscalía General del Estado; publicado en el Periódico Oficial del Estado, el jueves 23 de enero de 2020, Número 16, Cuarta Sección, Tomo DXXXVII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1711,7 +1725,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que deroga el Capítulo IX, del Título Tercero y los artículos 34, 35, 36, 37 y 38 de la Ley Orgánica de la Fiscalía General del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 4 de noviembre de 2021, Número 3, Tercera Sección, Tomo DLIX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que deroga el Capítulo IX, del Título Tercero y los artículos 34, 35, 36, 37 y 38 de la Ley Orgánica de la Fiscalía General del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 4 de noviembre de 2021, Número 3, Tercera Sección, Tomo DLIX).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1761,7 +1775,7 @@ Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III 
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones XI a XXVIII del apartado A) del artículo 9; y adiciona la fracción XXIX al apartado A) del artículo 9, el Título Noveno y los artículos 67, 68 y 69 todos de la Ley Orgánica de la Fiscalía General del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 26 de julio de 2023, Número 18, Edición Vespertina, Tomo DLXXIX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones XI a XXVIII del apartado A) del artículo 9; y adiciona la fracción XXIX al apartado A) del artículo 9, el Título Noveno y los artículos 67, 68 y 69 todos de la Ley Orgánica de la Fiscalía General del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 26 de julio de 2023, Número 18, Edición Vespertina, Tomo DLXXIX).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor a partir del primero de enero del año dos mil veinticuatro.
 
@@ -1779,7 +1793,7 @@ Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones XXVIII y XXIX del inciso A) del artículo 9, y adiciona la fracción XXX al inciso A) del artículo 9 de la Ley Orgánica de la Fiscalía General del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 18 de agosto de 2023, Número 14, Edición Vespertina, Tomo DLXXX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones XXVIII y XXIX del inciso A) del artículo 9, y adiciona la fracción XXX al inciso A) del artículo 9 de la Ley Orgánica de la Fiscalía General del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 18 de agosto de 2023, Número 14, Edición Vespertina, Tomo DLXXX).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Puebla.
 

@@ -455,5 +455,3 @@ GONZALO GÓMEZ FLORES
 El Secretario de Desarrollo Social
 
 RAÚL CARRILLO CASTAÑOS
-
-\----------------------------------------------------

@@ -90,8 +90,6 @@ II. Intermedia: La cual se da en los casos de licencias, remociones, renuncias d
 
 Asimismo, se da en los casos de desaparición o suspensión de un Poder del Estado o un Órgano Público Autónomo.
 
-.
-
 #### CAPÍTULO III · SUJETOS OBLIGADOS Y SU RESPONSABILIDAD
 
 ###### Artículo 7.

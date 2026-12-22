@@ -969,5 +969,3 @@ PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicaci
 SEGUNDO. En los niveles de educación básica, normal, media superior y superior, las autoridades educativas, en el ámbito de su competencia, establecerán en un plazo no mayor a 180 días, criterios generales para realizar los ajustes razonables que garanticen la educación inclusiva, con atención al principio de progresividad.
 
 TERCERO. Se derogan todas aquellas disposiciones que se opongan al presente Decreto.
-
-\- - - - - - - - -

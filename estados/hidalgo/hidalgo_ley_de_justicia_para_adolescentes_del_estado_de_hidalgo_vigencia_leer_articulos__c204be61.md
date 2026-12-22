@@ -868,8 +868,6 @@ I. La presentación de una garantía económica suficiente;
 
 II. La prohibición de salir, sin autorización, del país, de la localidad en la cual reside o del ámbito territorial que fije el Juez de Adolescentes
 
-;
-
 III. La obligación de someterse al cuidado o vigilancia de una persona o institución determinada, que informe regularmente al Juez de Adolescentes;
 
 IV. La obligación de presentarse periódicamente ante el Juez de Adolescentes o ante la autoridad que él designe;
@@ -1467,8 +1465,6 @@ IV. Participar en programas especiales para la prevención y tratamiento de adic
 V. Comenzar o finalizar la escolaridad básica, aprender un oficio o seguir cursos de capacitación, en el lugar o la institución que determine el Juez de Adolescentes;
 
 VI. Prestar servicio social a favor del Estado o de instituciones de beneficencia pública
-
-;
 
 VII. Permanecer en un trabajo o empleo;
 

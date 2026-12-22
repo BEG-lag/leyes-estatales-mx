@@ -1583,7 +1583,7 @@ Secretaria de Medio Ambiente para
 
 el Desarrollo Sustentable
 
-ARTÍCULOS TRANSITORIOS DEL ACUERDO DIGELAG ACU 053/2012
+**ARTÍCULOS TRANSITORIOS DEL ACUERDO DIGELAG ACU 053/2012**
 
 PRIMERO. El presente Acuerdo entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

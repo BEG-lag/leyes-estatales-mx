@@ -266,7 +266,7 @@ En caso de no excusarse y continuar prestando la Asistencia Jurídica se estará
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY ORGÁNICA DE LA DEFENSORÍA PÚBLICA DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el jueves 23 de marzo de 2023, Número 16, Quinta Sección, Tomo DLXXV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY ORGÁNICA DE LA DEFENSORÍA PÚBLICA DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el jueves 23 de marzo de 2023, Número 16, Quinta Sección, Tomo DLXXV).**
 
 PRIMERO. La presente Ley entrará en vigor al día hábil siguiente de su publicación en el Periódico Oficial del Estado.
 

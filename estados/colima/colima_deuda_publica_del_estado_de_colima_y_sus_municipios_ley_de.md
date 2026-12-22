@@ -226,8 +226,6 @@ Atribuciones del Ejecutivo del Estado
 
 1\. Corresponde al Ejecutivo del Estado, las siguientes atribuciones:
 
-.
-
 I. Incluir en las iniciativas de Ley de Ingresos y Presupuesto de Egresos del Estado, que presente al Congreso del Estado para su aprobación, los montos de ingresos que se pretendan obtener por la contratación de Financiamientos u Obligaciones, así como en las partidas presupuestales para su destino y pago correspondiente;
 
 II. Presentar al Congreso del Estado las solicitudes de autorización de contratación de Financiamientos u Obligaciones a cargo del Estado y, en su caso, la afectación de las participaciones o aportaciones que en ingresos federales le correspondan, en los términos y hasta por los montos previstos en la Ley de Coordinación Fiscal y en la Ley de Disciplina Financiera;

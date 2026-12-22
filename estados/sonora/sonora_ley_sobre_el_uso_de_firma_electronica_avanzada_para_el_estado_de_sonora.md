@@ -526,7 +526,7 @@ ARTÍCULO SEGUNDO.- Los Poderes Ejecutivo, Legislativo y Judicial, los órganos 
 
 ARTÍCULO TERCERO.- Los entes públicos deberán, en el término a que se refiere el artículo primero transitorio, obtener los medios tecnológicos necesarios para ofrecer la infraestructura y servicios correspondientes al uso de la firma electrónica avanzada.
 
-TRANSITORIOS DEL DECRETO 212
+**TRANSITORIOS DEL DECRETO 212**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al siguiente día de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -538,7 +538,7 @@ LEY 250; B. O. No. 2 sección II, de fecha 6 de julio de 2006.
 
 Decreto No. 212; B. O. No. 42, sección III, de fecha 22 de noviembre de 2018, que reforma el artículo 8 y se adiciona una fracción V Bis al artículo 6 y un artículo 7 Bis.
 
-I N D I C E
+INDICE
 
 LEY SOBRE EL USO DE FIRMA ELECTRONICA AVANZADA PARA EL ESTADO DE SONORA……….6
 
@@ -588,4 +588,4 @@ CAPITULO XI……………………………………………………………
 
 RESPONSABILIDADES Y SANCIONES…………………………………………………………………………..17
 
-T R A N S I T O R I O S ……………………………………………………………………………………………..17
+TRANSITORIOS ……………………………………………………………………………………………..17

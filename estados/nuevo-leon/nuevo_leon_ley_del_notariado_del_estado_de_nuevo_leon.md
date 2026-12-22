@@ -852,7 +852,7 @@ f) La fecha o fechas en que firmaron la escritura los comparecientes o la person
 
 *ADICIONADA, P.O. 17 DE ENERO DE 2025*
 
-XII.- En el caso de actos jurídicos traslativos de dominio, el Notario deberá́ validar los antecedentes de la escritura con quien se haya realizado la operación previa, ya sea mediante título de propiedad original o en su caso con copia certificada del título, expedida por la autoridad competente, así como, con recibos que demuestren que se encuentra al corriente en el pago del impuesto predial y del servicio público de agua y drenaje, en caso de contar con dicho servicio.
+XII.- En el caso de actos jurídicos traslativos de dominio, el Notario deberá validar los antecedentes de la escritura con quien se haya realizado la operación previa, ya sea mediante título de propiedad original o en su caso con copia certificada del título, expedida por la autoridad competente, así como, con recibos que demuestren que se encuentra al corriente en el pago del impuesto predial y del servicio público de agua y drenaje, en caso de contar con dicho servicio.
 
 Los testimonios que provengan de Notarios Públicos de otras Entidades Federativas cuando se trate de inmuebles, deberán ser avalados por quien tenga el Libro en su poder, ya sea la Dirección de Archivo General de Notarias o la dependencia que haga sus veces de la Entidad Federativa a la que pertenezca el Notario, o en su caso el Notario correspondiente.
 
@@ -878,7 +878,7 @@ En el supuesto de fuerza mayor, caso fortuito, o que la autoridad que emitió el
 
 *ADICIONADO, P.O. 17 DE ENERO DE 2025*
 
-En el caso de personas de nacionalidad extranjera y que estos manifiestan bajo protesta de decir verdad que no cuentan con documentos de identificación oficial expedida por autoridades mexicanas que permitan su identificación a través de biométricos, el Notario bajo su más estricta responsabilidad, deberá identificar al o los comparecientes con su pasaporte vigente. Además, deberá́ adjuntar al apéndice copia certificada de dicho documento, en el cual los comparecientes estamparán las huellas digitales de sus dedos índices y estamparán su firma.
+En el caso de personas de nacionalidad extranjera y que estos manifiestan bajo protesta de decir verdad que no cuentan con documentos de identificación oficial expedida por autoridades mexicanas que permitan su identificación a través de biométricos, el Notario bajo su más estricta responsabilidad, deberá identificar al o los comparecientes con su pasaporte vigente. Además, deberá adjuntar al apéndice copia certificada de dicho documento, en el cual los comparecientes estamparán las huellas digitales de sus dedos índices y estamparán su firma.
 
 *ADICIONADO, P.O. 17 DE ENERO DE 2025*
 
@@ -992,7 +992,7 @@ Los Instrumentos públicos extranjeros sólo deberán protocolizarse en el Estad
 
 ###### Artículo 126.
 
-Cuando ante su fe se otorgue, revoque, modifique, termine o renuncie un poder o mandato para actos de dominio, de actos de administración para dar en arrendamiento o comodato bienes inmuebles, así ́ como de actos de administración otorgados por personas morales, cuando entre el objeto social de éstas, se encuentre la administración y/o enajenación de bienes inmuebles el Notario deberá́ de inscribir el aviso en la Plataforma del Registro Nacional de Avisos de Poderes Notariales, perteneciente a la Secretaría de Gobernación, dentro de los cinco días hábiles posteriores. Debiendo dejar constancia de ello con una anotación al pie de la escritura en los casos aplicables, así como en el apéndice de dicho instrumento notarial.
+Cuando ante su fe se otorgue, revoque, modifique, termine o renuncie un poder o mandato para actos de dominio, de actos de administración para dar en arrendamiento o comodato bienes inmuebles, así como de actos de administración otorgados por personas morales, cuando entre el objeto social de éstas, se encuentre la administración y/o enajenación de bienes inmuebles el Notario deberá de inscribir el aviso en la Plataforma del Registro Nacional de Avisos de Poderes Notariales, perteneciente a la Secretaría de Gobernación, dentro de los cinco días hábiles posteriores. Debiendo dejar constancia de ello con una anotación al pie de la escritura en los casos aplicables, así como en el apéndice de dicho instrumento notarial.
 
 El aviso de otorgamiento o modificación de un mandato o poder deberá contener los datos requeridos por la plataforma anteriormente descrita.
 

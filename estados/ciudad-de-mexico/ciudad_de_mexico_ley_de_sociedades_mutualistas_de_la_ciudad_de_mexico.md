@@ -70,8 +70,6 @@ X. Secretaría: A la Secretaría de Trabajo y Fomento al Empleo de la Ciudad de 
 
 Las Sociedades Mutualistas que regula esta Ley, funcionarán de manera que las actividades que practiquen no produzcan lucro o utilidad para la Sociedad ni para sus socios, debiendo cobrar solamente lo indispensable para cubrir los gastos generales que ocasione su gestión y para constituir las reservas necesarias a fin de cumplir los compromisos derivados de su función, así como constituir los Fondos de Organización y de Reserva, que establece esta Ley.
 
-.
-
 ###### Artículo 5.
 
 Para organizarse y funcionar como Sociedades Mutualistas, deberá constituirse en asociación civil en términos del Código Civil y deberá recabar la autorización correspondiente de la Secretaría, quien resolverá en un plazo que no excederá de treinta días naturales, contados a partir de la fecha en que la interesada presente la solicitud correspondiente.
@@ -414,7 +412,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veintiocho días 
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio, en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los dieciocho días del mes de septiembre del año dos mil ocho.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO, BENITO MIRÓN LINCE.- FIRMA.- EL SECRETARIO DE FINANZAS, MARIO M. DELGADO CARRILLO.-FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.**
 
 PRIMERO. - Publíquese en la Gaceta Oficial del Distrito Federal.
 
@@ -424,7 +422,7 @@ TERCERO. - Las reformas contenidas en el presente decreto no se aplicarán de ma
 
 CUARTO. - Las referencias que se hagan del salario mínimo en las normas locales vigentes, incluso en aquellas pendientes de publicar o de entrar en vigor, se entenderán hechas a la Unidad de Cuenta de la Ciudad de México, a partir de la entrada en vigor del presente Decreto.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA LA DENOMINACIÓN DE LA LEY DE SOCIEDADES MUTUALISTAS DEL DISTRITO FEDERAL POR LEY DE SOCIEDADES MUTUALISTAS DE LA CIUDAD DE MÉXICO Y SE REFORMA EL ARTÍCULO 1; 3, FRACCIONES VI, VIII Y X; 4; 5, TERCER PÁRRAFO; 6, FRACCIÓN V; 8; 10, FRACCIÓN VI; 27, PRIMER PÁRRAFO; 32, ÚLTIMO PÁRRAFO; 37 Y 38, PRIMER PÁRRAFO, PUBLICADO EN LA GACETA OFICIAL EL DÍA 23 DE ABRIL DE 2021.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA LA DENOMINACIÓN DE LA LEY DE SOCIEDADES MUTUALISTAS DEL DISTRITO FEDERAL POR LEY DE SOCIEDADES MUTUALISTAS DE LA CIUDAD DE MÉXICO Y SE REFORMA EL ARTÍCULO 1; 3, FRACCIONES VI, VIII Y X; 4; 5, TERCER PÁRRAFO; 6, FRACCIÓN V; 8; 10, FRACCIÓN VI; 27, PRIMER PÁRRAFO; 32, ÚLTIMO PÁRRAFO; 37 Y 38, PRIMER PÁRRAFO, PUBLICADO EN LA GACETA OFICIAL EL DÍA 23 DE ABRIL DE 2021.**
 
 PRIMERO. – Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

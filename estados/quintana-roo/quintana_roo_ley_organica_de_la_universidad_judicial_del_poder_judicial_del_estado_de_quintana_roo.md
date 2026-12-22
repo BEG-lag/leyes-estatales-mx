@@ -344,7 +344,7 @@ El presupuesto del Poder Judicial del Estado debe incluir las aportaciones que s
 
 ## TRANSITORIOS
 
-PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
 SEGUNDO. El Consejo de la Judicatura del Poder Judicial del Estado llevará a cabo las acciones administrativas necesarias para el funcionamiento de la Universidad Judicial del Poder Judicial del Estado de Quintana Roo.
 
@@ -374,7 +374,7 @@ Diputada Presidenta: Diputado Secretario:
 
 Lic. Luz Gabriela Mora Castillo. Lic. Saulo Aguilar Bernés.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 134 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 12 DE AGOSTO DE 2025.
 

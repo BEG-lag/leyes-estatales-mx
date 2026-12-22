@@ -1946,8 +1946,6 @@ C. FELIPE DE J. MANZANAREZ RODRÍGUEZ
 
 DIPUTADO SECRETARIO
 
-\--------------------
-
 **TRANSITORIOS**
 
 (Del Decreto No. 501 publicado en el P.O. No. 015 de fecha 03 de Febrero de 2016).

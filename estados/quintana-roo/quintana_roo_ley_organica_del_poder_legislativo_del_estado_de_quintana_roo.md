@@ -4,7 +4,7 @@ slug: quintana_roo_ley_organica_del_poder_legislativo_del_estado_de_quintana_roo
 kind: ley
 jurisdiction: Quintana Roo
 last_reform: '2026-12-08'
-articles: 214
+articles: 215
 source: https://documentos.congresoqroo.gob.mx/leyes/L198-XVIII-20261208-L1820261208247-Ley-Org%C3%A1nica-del-Poder-Legislativo.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
@@ -194,6 +194,8 @@ Para la renovación de la Legislatura, quienes ocupen la Presidencia y la primer
 
 Para efecto de lo anterior, a más tardar el día 1 de septiembre del año que corresponda al inicio del primer año de ejercicio constitucional de una nueva Legislatura, la Presidencia de la Comisión Permanente saliente deberá contar con los resultados definitivos de la elección de diputados y diputadas con la indicación del porcentaje de votación por partido político, así como la relación de las diputadas y los diputados electos por ambos principios con la especificación del partido político del que procedan o en el que hayan determinado permanecer durante el ejercicio del cargo. Dicha información deberá ser requerida por la Presidencia de la Comisión Permanente saliente a la autoridad electoral que corresponda.
 
+*Artículo reformado POE 28-08-2024*
+
 ###### Artículo 20.
 
 A más tardar el día 2 de septiembre del año que corresponda al inicio del primer año de ejercicio constitucional de una nueva Legislatura, las diputadas y los diputados electos deberán presentar a Presidencia de la Comisión Permanente saliente su constancia emitida por la autoridad electoral y los grupos legislativos deberán acreditar su conformación mediante acta suscrita por las diputadas y los diputados que aceptan constituirse en Grupo Legislativo. El documento deberá contener el nombre del grupo legislativo, los nombres de las diputadas y los diputados que la integran, así como la determinación de la persona que se desempeñará como titular de la coordinación del Grupo Legislativo, de conformidad con las normas internas del partido político que corresponda o por acuerdo del grupo legislativo, en caso de que no se encuentre regulado.
@@ -320,6 +322,8 @@ IV. Rendir homenaje a personajes ilustres o ampliamente reconocidos por su traye
 
 V. Recibir a personas invitadas distinguidas, nacionales o extranjeras;
 
+*Fracción reformada POE 04-12-2025*
+
 VI. Entrega de reconocimientos aprobados por la Legislatura;
 
 VII. Las demás que determine la Legislatura.
@@ -353,6 +357,8 @@ V. Expedir el Bando Solemne para dar a conocer en todo el Estado la Declaratoria
 VI. Legislar sobre la protección, conservación y restauración del patrimonio histórico, cultural y artístico del Estado;
 
 VII. Convocar a elecciones extraordinarias para la Gobernatura, en caso de falta absoluta de la persona Titular de esta, ocurrida dentro de los primeros dos años del período constitucional, conforme al Artículo 83 de la Constitución;
+
+*Fracción reformada POE 19-08-2025*
 
 VIII. Convocar a elecciones extraordinarias para cubrir las vacantes de diputadas y diputados en el poder legislativo;
 
@@ -389,6 +395,8 @@ XVI. Elegir a la comisión permanente;
 XVII. Convocar a elecciones de las personas titulares de las Magistraturas y de los Juzgados del Poder Judicial e integrantes del Tribunal de Disciplina Judicial en términos de lo previsto en la Constitución. La convocatoria deberá expedirse dentro de los treinta días naturales siguientes a la instalación del primer periodo ordinario de sesiones del año anterior al de la elección que corresponda.
 
 Asimismo, resolver sobre las renuncias de las Magistraturas del Tribunal Superior de Justicia y del Tribunal de Disciplina Judicial, así como de Juezas y Jueces del Poder Judicial, cuando las ausencias excedan del término que establece la Constitución;
+
+*Fracción reformada POE 19-08-2025*
 
 XVIII. Legislar con perspectiva de género en todo lo relativo a la administración pública, planeación y desarrollo económico y social, así como para la programación y ejecución de acciones de orden económico, en la esfera de la competencia estatal y otras cuya finalidad sea la producción suficiente y oportuna de bienes y servicios, social y estatalmente necesarios;
 
@@ -448,6 +456,8 @@ XXX. Decretar la Ley de los Municipios del Estado;
 
 XXXI. Crear o suprimir municipios, y reformar la división política del Estado mediante el voto de las dos terceras partes de la totalidad de las Diputadas y los Diputados y la mayoría de los ayuntamientos en los términos del artículo 129 de la Constitución;
 
+*Fracción reformada POE 19-08-2025*
+
 XXXII. Resolver los conflictos que surjan entre los ayuntamientos entre sí, y entre éstos y el Poder Ejecutivo Estatal, salvo cuando tengan carácter contencioso;
 
 *Fracción reformada POE 19-08-2025*
@@ -471,6 +481,8 @@ XXXVIII. Determinar el patrimonio familiar señalando los bienes que lo integran
 XXXIX. Legislar en materia de seguridad social, teniendo como objetivo la permanente superación del nivel de vida de la población, el mejoramiento de su salud y la conservación del medio ambiente;
 
 XL. Integrar la lista de personas candidatas a ocupar la titularidad de la Fiscalía General del Estado; designar, tomar la protesta y removerla de conformidad con la Constitución y la ley en la materia. Así como designar a la persona titular de la Fiscalía Especializada en Combate a la Corrupción, tomarle su protesta y removerla en los términos que establezca la constitución y la ley;
+
+*Fracción reformada POE 19-08-2025*
 
 XLI. Designar, mediante el procedimiento que la Ley determine, a la persona Titular de la Presidencia y a las personas integrantes del Consejo Consultivo de la Comisión de los Derechos Humanos del Estado de Quintana Roo, así como recibirles la protesta de ley;
 
@@ -582,6 +594,8 @@ Las diputadas y los diputados tienen la facultad de gestoría en apoyo a las dem
 
 En ejercicio de esta facultad, las diputadas y los diputados procurarán la atención de los asuntos de carácter social prioritario de los sectores desprotegidos, observando los principios de equidad, justicia y correcta aplicación de las leyes, para lo cual podrán establecer casas de atención ciudadana, contarán con recursos de acuerdo con las partidas que en esta materia determine la Junta siempre y cuando cuenten con dichas casas en funcionamiento.
 
+*Artículo reformado POE 28-08-2024*
+
 ###### Artículo 37.
 
 Las dependencias del Ejecutivo del Estado, los municipios, así como sus organismos descentralizados y empresas de participación y fideicomisos públicos, observando las disposiciones legales respectivas, están obligadas a proporcionar las diputadas y los diputados la orientación e información necesarias para la realización de sus gestiones.
@@ -626,6 +640,8 @@ II. Cumplir con las comisiones que la presidencia de la Legislatura les encomien
 
 III. Presentar un informe anual a la Legislatura de los trabajos realizados en su gestión como diputada o diputado durante el año de ejercicio legislativo, así como dentro y fuera de sus distritos durante los recesos respectivos, en las tres primeras sesiones siguientes a la apertura del primer período ordinario del año siguiente de ejercicio constitucional;
 
+*Fracción reformada POE 28-08-2024*
+
 IV. El informe correspondiente al tercer año de ejercicio constitucional se rendirá ante la comisión permanente en el mes de agosto del año que corresponda;
 
 V. Visitar periódicamente el distrito en el que hayan sido electos e informar a los habitantes de sus labores legislativas y de gestión del año de ejercicio constitucional anterior, dentro del periodo comprendido entre el 15 de septiembre al 15 de octubre del año que corresponda, ya sea en actos públicos o por los medios de comunicación más idóneos. El informe correspondiente al tercer año de ejercicio constitucional se llevará a cabo en el mes de agosto del año que corresponda;
@@ -655,6 +671,8 @@ I. Cuando la diputada o diputado propietario electo, solicite ante la Presidenci
 *Fracción reformada POE 28-08-2024*
 
 II. Cuando fuere separada de su encargo la diputada o diputado propietario;
+
+*Fracción reformada POE 28-08-2024, 04-12-2025*
 
 III. Cuando falleciese estando en ejercicio de su encargo la diputada o el diputado propietario, y
 
@@ -930,6 +948,8 @@ X. Suscribir, con autorización de la Junta, las operaciones y convenios financi
 
 XI. Administrar el presupuesto de egresos de la Legislatura, tomando en cuenta las opiniones de las y los integrantes de la Junta, además de remitir a las y los integrantes de la Legislatura el Informe de Avance de Gestión Financiera establecido en la Ley de Fiscalización y Rendición de Cuentas del Estado de Quintana Roo;
 
+*Fracción reformada POE 21-12-2021, 04-12-2025*
+
 XII. Informar anualmente a la Legislatura del Estado de las actividades de la Junta, dando a conocer tanto la estadística de los decretos aprobados como la correspondiente a las iniciativas pendientes de ser dictaminadas, y
 
 XIII. Las demás que le confieran la ley, otras disposiciones legales, la Legislatura del Estado o la Junta.
@@ -975,6 +995,8 @@ Las y los integrantes de la Mesa Directiva sólo podrán ser removidos de sus ca
 ###### Artículo 64.
 
 Corresponde a la Mesa Directiva, bajo la autoridad de quien la preside, preservar la libertad de las deliberaciones, cuidar de la efectividad del trabajo legislativo y aplicar con imparcialidad las disposiciones de esta Ley, de su reglamento y de las determinaciones que apruebe la Legislatura.
+
+*Artículo reformado POE 28-08-2024*
 
 ##### SECCIÓN SEGUNDA · De la Presidencia y Vicepresidencia de la Mesa Directiva
 
@@ -1023,6 +1045,8 @@ XI. Firmar con la Secretaría de la Mesa las leyes, decretos, reglamentos, acuer
 XII. Expresar consideraciones generales al informe que rinda anualmente la persona Titular del Poder Ejecutivo y encargar a las comisiones que correspondan el análisis del mismo, para ser discutido en las subsecuentes sesiones.
 
 En la sesión en que la persona titular del Poder Ejecutivo rinda el Informe Anual sobre el estado que guarda la Administración Pública, se le concederá el uso de la palabra a una o un integrante de cada órgano de representación legislativa antes de la presentación del informe;
+
+*Fracción reformada POE 28-08-2024*
 
 *Párrafo reformado POE 04-12-2025*
 
@@ -1150,6 +1174,8 @@ XV. Comisión de Derechos Humanos;
 
 XVI. Comisión para la Igualdad Sustantiva de Género;
 
+*Fracción reformada POE 12-05-2026*
+
 XVII. Comisión de Educación, Ciencia y Tecnología;
 
 XVIII. Comisión de Medio Ambiente, Cambio Climático y de Protección y Bienestar Animal;
@@ -1237,6 +1263,8 @@ VII. Dar seguimiento a los acuerdos tomados por las y los integrantes de la comi
 VIII. Realizar el informe de actividades y de los asuntos pendientes de atención y prepararlos para su entrega a la siguiente Legislatura, y
 
 IX. Las demás que le ordene la Presidencia de la comisión respectiva, o que deban ser atendidos de acuerdo a la naturaleza de la misma.
+
+*Fracción reformada POE 04-12-2025*
 
 ###### Artículo 76.
 
@@ -1466,6 +1494,8 @@ La Secretaría General es el órgano del Poder Legislativo encargado de coordina
 
 La Secretaría General estará a cargo de una persona titular que será nombrada y removida libremente por la Junta.
 
+*Artículo reformado POE 04-12-2025*
+
 ###### Artículo 101.
 
 Para ocupar y desempeñar el cargo de persona titular de la Secretaría General del Poder Legislativo, se requiere:
@@ -1689,6 +1719,8 @@ XIV. El informe semestral del ejercicio presupuestal del uso y destino de los re
 XV. La dirección donde se encuentren ubicadas las casas de atención ciudadana de aquellas diputadas o diputados que cuenten con una;
 
 XVI. Los informes de actividades que presentan las diputadas o diputados, en términos de lo dispuesto en esta Ley;
+
+*Fracción reformada POE 04-12-2025*
 
 XVII. Los resultados de los estudios o investigaciones de naturaleza económica, política y social que realice el Instituto de Investigaciones Legislativas,
 
@@ -1928,9 +1960,13 @@ La persona titular de la Subsecretaría de Servicios Legislativos tendrá entre 
 
 I. Asistir a la persona titular de la Secretaría General en el cumplimiento de sus funciones, acordar con ella los asuntos de su responsabilidad y suplirla cuando no pueda concurrir a las reuniones de la Mesa Directiva;
 
+*Fracción reformada POE 28-08-2024, 04-12-2025*
+
 II. Verificar que Las Sesiones del Pleno, de la Comisión Permanente y de las Comisiones, se desarrollen con normalidad coadyuvando con las presidencias de éstas;
 
 III. Otorgar el apoyo logístico y jurídico que requieran las diputadas y los diputados, las comisiones, el pleno y la comisión permanente;
+
+*Fracción reformada POE 04-12-2025*
 
 IV. Dirigir los trabajos de las áreas adscritas a ésta y acordar con las y los titulares de cada una de ellas los asuntos de su competencia, y
 
@@ -1969,6 +2005,8 @@ VII. Auxiliar a las comisiones ordinarias o transitorias en el desempeño de sus
 VIII. Realizar notificaciones por estrados, personales o de cualquier índole en relación a temas correspondiente a su área o delegadas por las comisiones, y
 
 IX. Las demás inherentes a la consecución de las anteriores y las que expresamente le señalen la Legislatura, las comisiones, la persona titular de la Secretaría General o de la Subsecretaría de Servicios Legislativos.
+
+*Fracción reformada POE 04-12-2025*
 
 ##### SECCIÓN SEGUNDA · De la Dirección de Control del Proceso Legislativo
 
@@ -2076,7 +2114,7 @@ En él se consignarán la fecha, el sumario, el nombre de la diputada o el diput
 
 ### TÍTULO NOVENO · Del Órgano Interno de Control del Poder Legislativo
 
-CAPÍTULO ÚNICO De la elección y funcionamiento del Órgano Interno de Control
+#### CAPÍTULO ÚNICO · De la elección y funcionamiento del Órgano Interno de Control
 
 ###### Artículo 134.
 
@@ -2114,6 +2152,8 @@ II. Prevenir, corregir, investigar y calificar actos u omisiones que pudieran co
 
 III. Resolver sobre la responsabilidad de las personas servidoras públicas del Poder Legislativo e imponer, en su caso, las sanciones administrativas que correspondan;
 
+*Fracción reformada POE 19-08-2025*
+
 IV. Presentar las denuncias por hechos u omisiones que pudieran ser constitutivos de delito ante la Fiscalía Especializada en Combate a la Corrupción o ante la Fiscalía General del Estado, según corresponda;
 
 V. Verificar que el ejercicio del gasto del Poder Legislativo se realice conforme a la normatividad aplicable, los programas aprobados y montos autorizados;
@@ -2149,6 +2189,8 @@ XVII. Proponer los proyectos de modificación o actualización de su estructura 
 XVIII. Formular su anteproyecto de presupuesto ante la Junta;
 
 XIX. Presentar a la Junta en la primera semana hábil del ejercicio fiscal siguiente que corresponda, un informe anual de resultados de su gestión, y comparecer ante el mismo, cuando así lo requiera la Presidencia de la Junta;
+
+*Fracción reformada POE 28-08-2024*
 
 XX. Inscribir y mantener actualizada la información correspondiente del Sistema de Evolución Patrimonial, de declaración de intereses y constancia de presentación de declaración fiscal; de todas las personas servidoras públicas del Poder Legislativo, excepto de las personas servidoras públicas adscritas a la Auditoría Superior del Estado, de conformidad con las leyes aplicables;
 
@@ -2234,7 +2276,7 @@ Las responsabilidades administrativas no graves en que incurran las personas Tit
 
 *Título adicionado POE 21-12-2023*
 
-CAPÍTULO ÚNICO De la elección y funcionamiento del Órgano para la Igualdad de Género,
+CAPÍTULO ÚNICO De la elección y funcionamiento del Órgano para la Igualdad de Género,
 
 Prevención y Atención de la Violencia contra las Mujeres del Poder Legislativo
 
@@ -2256,7 +2298,7 @@ Será el órgano rector de la política en materia de igualdad de género, que f
 
 ###### Artículo 139 Quater.
 
-El Órgano para la Igualdad de Género, Prevención y Atención de la Violencia contra las Mujeres del Poder Legislativo del Estado, tendrá́ las atribuciones siguientes:
+El Órgano para la Igualdad de Género, Prevención y Atención de la Violencia contra las Mujeres del Poder Legislativo del Estado, tendrá las atribuciones siguientes:
 
 I. Formular e implementar su Programa Anual de Trabajo;
 
@@ -2418,7 +2460,7 @@ DEROGADO.
 
 Toda iniciativa para convertirse en Ley o Decreto, se sujetará al procedimiento establecido en el presente Título, salvo los casos que expresamente acuerde la Legislatura con arreglo a esta Ley.
 
-Se dará́ cuenta a la Legislatura de las Iniciativas promovidas por quienes tienen derecho a ello, de conformidad con el artículo 68 de la Constitución, dando inicio el proceso legislativo.
+Se dará cuenta a la Legislatura de las Iniciativas promovidas por quienes tienen derecho a ello, de conformidad con el artículo 68 de la Constitución, dando inicio el proceso legislativo.
 
 ###### Artículo 141.
 
@@ -2464,13 +2506,13 @@ La Presidencia de la Mesa Directiva en turno, que reciba una iniciativa con car�
 
 *Párrafo reformado POE 28-08-2024*
 
-Transcurrido el plazo de treinta días naturales siguientes a su turno, sin que se formule el dictamen, se tendrá́ por precluída la facultad de la comisión o comisiones para analizar y dictaminar la iniciativa, observándose lo siguiente:
+Transcurrido el plazo de treinta días naturales siguientes a su turno, sin que se formule el dictamen, se tendrá por precluída la facultad de la comisión o comisiones para analizar y dictaminar la iniciativa, observándose lo siguiente:
 
 a) La Presidencia de la Mesa Directiva deberá comunicar de forma inmediata a la comisión o comisiones que ha concluido el plazo para llevar a cabo el análisis y dictaminación de la iniciativa respectiva;
 
 *Inciso reformado POE 28-08-2024*
 
-b) De manera inmediata la mesa directiva deberá́ incluir las iniciativas preferentes, en el orden del día de la siguiente sesión a celebrarse para que el pleno del Poder Legislativo únicamente lleve a cabo la discusión y votación de la misma, y
+b) De manera inmediata la mesa directiva deberá incluir las iniciativas preferentes, en el orden del día de la siguiente sesión a celebrarse para que el pleno del Poder Legislativo únicamente lleve a cabo la discusión y votación de la misma, y
 
 c) La iniciativa con carácter preferente en caso de ser aprobada por el pleno, deberá turnarse de inmediato a la Dirección de Control del Proceso Legislativo para que se realicen las modificaciones que en su caso se hubieren planteado y a efecto de que sean corregidas cuestiones de forma. Por último, deberá ser remitida a la instancia competente para su publicación de forma inmediata en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -2606,6 +2648,8 @@ Al iniciar el primer año de ejercicio constitucional de la legislatura entrante
 
 Toda iniciativa de ley o Decreto se someterá a debate. Las diputadas y los diputados podrán hacer uso de la voz a favor o en contra en tribuna o desde su curul, en el orden en que solicitaron su intervención ya sea a través del Sistema de Asistencia Legislativa y Votación Electrónica o levantando la mano.
 
+*Artículo reformado POE 28-08-2024*
+
 ###### Artículo 156.
 
 Quien tenga la palabra, ya sea en tribuna o desde su curul, no podrá ser interrumpida o interrumpido mientras tenga la palabra, a menos de que se trate de moción de orden solicitada por alguna diputada o algún diputado a la Presidencia en los casos previstos en el reglamento.
@@ -2694,7 +2738,7 @@ En aquellos casos en los que el Sistema de Asistencia Legislativa y Votación El
 
 Suficientemente discutido un proyecto de ley o decreto, se votará en lo general y en lo particular, luego de ser discutido en tales sentidos. Si no fuera aprobado en lo general, se someterá a votación del pleno si vuelve o no a la comisión o comisiones que dictaminaron. Si la votación fuere en sentido negativo se tendrá por desechado.
 
-Las iniciativas de ley o decreto que fueren desechadas por el pleno, no podráń volver a ser presentadas en el mismo período de sesiones.
+Las iniciativas de ley o decreto que fueren desechadas por el pleno, no podráń volver a ser presentadas en el mismo período de sesiones.
 
 La votación podrá ser a favor o en contra, sin posibilidad de abstenerse, salvo que la diputada o diputado se encuentre impedido legalmente en el asunto de que se trate, por lo que deberá excusarse, siempre que no se trate de disposiciones de carácter general.
 
@@ -2796,7 +2840,7 @@ En la interpretación, reforma, derogación o abrogación de las leyes o decreto
 
 *Título recorrido (antes décimo primero) POE 21-12-2023*
 
-CAPÍTULO ÚNICO Disposiciones Generales
+#### CAPÍTULO ÚNICO · Disposiciones Generales
 
 Numeración reformada POE 16-12-2021
 
@@ -2926,7 +2970,11 @@ DEROGADO.
 
 DEROGADO.
 
-*Artículo derogado POE 16-12-2021 Artículo 192. DEROGADO.*
+*Artículo derogado POE 16-12-2021*
+
+###### Artículo 192.
+
+DEROGADO.
 
 *Artículo derogado POE 16-12-2021*
 
@@ -3040,11 +3088,11 @@ Diputada Presidenta: Diputado Secretario:
 
 C. María Yamina Rosado Ibarra. Profr. Ramón Javier Padilla Balam
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 348 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 12 DE AGOSTO DE 2019.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor el mismo día de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -3068,7 +3116,7 @@ Diputada Presidenta: Diputada Secretaria:
 
 M.E. Ana Ellamin Pamplona Ramírez. Ing. Linda Saray Cobos Castro.
 
-DECRETO 148 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 09 DE DICIEMBRE DE
+DECRETO 148 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 09 DE DICIEMBRE DE 2021.
 
 **TRANSITORIOS**
 
@@ -3096,7 +3144,7 @@ Diputada Presidenta: Diputada Secretaria:
 
 L.A.E. Euterpe Alicia Gutiérrez Valasis. Lic. Kira Iris San
 
-DECRETO 164 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 21 DE DICIEMBRE DE
+DECRETO 164 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 21 DE DICIEMBRE DE 2021.
 
 **TRANSITORIOS**
 
@@ -3178,7 +3226,7 @@ C. Issac Janix Alanís Profa. Mildred Concepción Ávila Vera.
 
 DECRETO 263 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 28 DE AGOSTO DE 2024.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 

@@ -4912,7 +4912,7 @@ Dado en la residencia del Poder Ejecutivo, en Victoria, Capital del Estado de Ta
 
 ATENTAMENTE.- "SUFRAGIO EFECTIVO. NO REELECCIÓN.".- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- EGIDIO TORRE CANTÚ.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.-MORELOS CANSECO GÓMEZ.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS Y OTROS, A PARTIR DE LA EXPEDICIÓN DEL PRESENTE CÓDIGO.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS Y OTROS, A PARTIR DE LA EXPEDICIÓN DEL PRESENTE CÓDIGO.**
 
 1\. ARTÍCULO TRANSITORIO DEL DECRETO No. LXI-862, DEL 6 DE JUNIO DE 2013, Y PUBLICADO EN EL P.O. EXTRAORDINARIO No. 3, DEL 7 DE JUNIO DE 2013.
 
@@ -4930,7 +4930,7 @@ ARTÍCULO SEGUNDO. A partir de la entrada en vigor del sistema procesal penal ac
 
 ARTÍCULO TERCERO. De conformidad a lo establecido en el artículo cuarto transitorio del Decreto publicado en el Diario Oficial de la Federación de fecha 18 de junio de 2008, mediante el cual se reforman y adicionan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, los procedimientos penales iniciados en el Primer Distrito Judicial del Estado con anterioridad a la entrada en vigor del nuevo sistema procesal penal acusatorio, serán concluidos conforme a las disposiciones vigentes con anterioridad al inicio de la vigencia del Código de Procedimientos Penales del Estado de Tamaulipas referido en el artículo primero de este Decreto, en el propio Primer Distrito Judicial del Estado.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. El presente Decreto se publicará en el Periódico Oficial del Estado y entrará en vigor el 1º de julio de 2013.
 

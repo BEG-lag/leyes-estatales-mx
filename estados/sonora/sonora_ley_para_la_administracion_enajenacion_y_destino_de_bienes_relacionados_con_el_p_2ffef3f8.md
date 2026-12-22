@@ -460,7 +460,7 @@ ARTÍCULO PRIMERO.- La presente Ley entrará en vigor, previa su publicación en
 
 ARTÍCULO SEGUNDO.- Se abrogan todas las disposiciones que contravengan la presente Ley.
 
-TRANSITORIOS DEL DECRETO 103
+**TRANSITORIOS DEL DECRETO 103**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Sonora.
 
@@ -506,7 +506,7 @@ Ley 5; B. O. No. 49 sección II, de fecha 17 de Diciembre de 2015.
 
 DECRETO 103; B. O. No. 38, sección III, de fecha 11 de mayo de 2026, que se reforman la denominación de la Ley, y los artículos 1; 2; 3; 4; 5; 6; el párrafo primero, las fracciones I, II y IV del artículo 7; el artículo 8; el párrafo primero, las fracciones I, II, III, V, VI, VII, VIII, X, XI, XII y XIII del Apartado A, y la fracción V y VI del Apartado B del artículo 9; los artículos 10; 11; 12; 14; 15; 18; 19; el párrafo primero del artículo 20; los artículos 21; 24; 26; y 27; y se adicionan los artículos 7 Bis, 7 Ter y 7 Quáter; un párrafo cuarto al artículo 16; los artículos 26 BIS; 26 TER; 26 QUÁTER; y se adiciona un Capítulo Noveno integrado por los artículos 28 al 32.
 
-Í N D I C E
+ÍNDICE
 
 LEY PARA LA ADMINISTRACIÓN, ENAJENACIÓN Y DESTINO DE BIENES RELACIONADOS CON EL PROCEDIMIENTO PENAL Y DE EXTINCIÓN DE DOMINIO DEL ESTADO DE SONORA…………..5
 

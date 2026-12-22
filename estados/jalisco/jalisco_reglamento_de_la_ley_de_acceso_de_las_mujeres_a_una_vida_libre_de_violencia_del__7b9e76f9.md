@@ -673,7 +673,7 @@ Secretario General de Gobierno
 
 TABLA DE REFORMAS Y ADICIONES
 
-ARTÍCULOS TRANSITORIOS DEL ACU DIGELAG 02382018
+**ARTÍCULOS TRANSITORIOS DEL ACU DIGELAG 02382018**
 
 ARTÍCULO PRIMERO. El presente acuerdo entrará en vigor al día siguiente de su publicación
 
@@ -694,8 +694,6 @@ ARTÍCULO QUINTO. En virtud del cambio de administración pública estatal 2013 
 TABLA DE REFORMAS Y ADICIONES
 
 DIGELAG ACU 023/2018.- Se reforman, adicionan y derogan diversos artículos del Reglamento de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Jalisco.- Jun. 12 de 2018 sec. IV.
-
-.
 
 REGLAMENTO DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL ESTADO DE JALISCO
 

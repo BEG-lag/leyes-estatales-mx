@@ -1444,8 +1444,6 @@ VI.- La ocupación de la vía pública, con el objeto de realizar alguna activid
 
 VII.- No proporcionar la información a que se refiere el último párrafo del artículo 28 de esta Ley, en los plazos que establece;
 
-.
-
 ###### Artículo 145.
 
 I. Para las señaladas en las fracciones I y II:
@@ -1548,7 +1546,7 @@ Los subsidios otorgados a los privados se aplicarán, sin excepción alguna, com
 
 Artículo único.- Se abroga la Ley de Hacienda del Municipio de Ucú, Yucatán, publicada en el Diario Oficial del Gobierno del Estado el día 30 de diciembre de 2022 con el Decreto 587.
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 

@@ -4,7 +4,7 @@ slug: nuevo_leon_ley_de_asentamientos_humanos_ordenamiento_territorial_y_desarro
 kind: ley
 jurisdiction: Nuevo León
 last_reform: '2026-03-09'
-articles: 435
+articles: 439
 source: https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY%20DE%20ASENTAMIENTOS%20HUMANOS%20ORDENAMIENTO%20TERRITORIAL%20Y%20DESARROLLO%20URBANO%20PARA%20EL%20ESTADO%20DE%20NUEVO%20LEON.docx
 publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
@@ -25,7 +25,7 @@ La presente Ley es de orden público e interés social y de observancia general 
 
 Las disposiciones de esta Ley tienen por objeto:
 
-I. Fijar las normas básicas e instrumentos de gestión de observancia general, para planear, regular y ordenar el uso del territorio y los Asentamientos Humanos en el Estado, con pleno respeto a los derechos humanos, así́ como el cumplimiento de las obligaciones que tiene el Estado para promoverlos, respetarlos, protegerlos y garantizarlos plenamente;
+I. Fijar las normas básicas e instrumentos de gestión de observancia general, para planear, regular y ordenar el uso del territorio y los Asentamientos Humanos en el Estado, con pleno respeto a los derechos humanos, así como el cumplimiento de las obligaciones que tiene el Estado para promoverlos, respetarlos, protegerlos y garantizarlos plenamente;
 
 II. Establecer la concurrencia del Estado y de los Municipios, para la ordenación y regulación de los Asentamientos Humanos en el territorio estatal;
 
@@ -33,7 +33,7 @@ III. Fijar los criterios para que, en el ámbito de sus respectivas competencias
 
 IV. Definir los principios para determinar las Provisiones, Reservas, Usos de suelo y Destinos de áreas y predios que regulan la propiedad en los Centros de Población;
 
-V. Propiciar mecanismos que permitan la participación ciudadana en particular para las mujeres, jóvenes y personas en situación de vulnerabilidad, en los procesos de planeación y gestión del territorio con base en el acceso a información transparente, completa y oportuna, así́ como la creación de espacios e instrumentos que garanticen la corresponsabilidad del gobierno y la ciudadanía en la formulación, seguimiento y evaluación de la política pública en la materia;
+V. Propiciar mecanismos que permitan la participación ciudadana en particular para las mujeres, jóvenes y personas en situación de vulnerabilidad, en los procesos de planeación y gestión del territorio con base en el acceso a información transparente, completa y oportuna, así como la creación de espacios e instrumentos que garanticen la corresponsabilidad del gobierno y la ciudadanía en la formulación, seguimiento y evaluación de la política pública en la materia;
 
 VI. Establecer las bases que regirán la participación del Estado y los Municipios en la planeación de las zonas metropolitanas y conurbaciones en el Estado, así como las bases de coordinación para la ejecución de acciones, inversiones, obras y servicios en materia de desarrollo urbano y ordenamiento territorial, en dichas zonas;
 
@@ -57,7 +57,7 @@ Es obligación del Estado y de los Municipios, promover una cultura de correspon
 
 Para los efectos de esta Ley, se entenderá por:
 
-I. Acción Urbanística: actos o actividades tendientes al uso o aprovechamiento del suelo dentro de Áreas Urbanizadas o Urbanizables y áreas rurales, tales como: subdivisiones, parcelaciones, fusiones, relotificaciones, fraccionamientos, condominios, conjuntos urbanos o urbanizaciones en general, así́ como de construcción, ampliación, remodelación, reparación, demolición o reconstrucción de inmuebles, de propiedad pública o privada, que por su naturaleza están determinadas en los planes o programas de Desarrollo Urbano o cuentan con los permisos correspondientes. Comprende también la realización de obras de equipamiento, infraestructura o Servicios Urbanos;
+I. Acción Urbanística: actos o actividades tendientes al uso o aprovechamiento del suelo dentro de Áreas Urbanizadas o Urbanizables y áreas rurales, tales como: subdivisiones, parcelaciones, fusiones, relotificaciones, fraccionamientos, condominios, conjuntos urbanos o urbanizaciones en general, así como de construcción, ampliación, remodelación, reparación, demolición o reconstrucción de inmuebles, de propiedad pública o privada, que por su naturaleza están determinadas en los planes o programas de Desarrollo Urbano o cuentan con los permisos correspondientes. Comprende también la realización de obras de equipamiento, infraestructura o Servicios Urbanos;
 
 II. Aprovechamiento: el uso de suelo, destino de suelo, giro, clasificación o actividad en específico a que se dedica o puede dedicarse un lote, predio, edificación o parte de ella;
 
@@ -107,7 +107,7 @@ XXIV. Derecho de vía: es el área de suelo o terreno que se establece en un pla
 
 XXV. Desarrollo Metropolitano: proceso de planeación, regulación, gestión, financiamiento y ejecución de acciones, obras y servicios, en Zonas Metropolitanas, que por su población, extensión y complejidad, deberán participar en forma coordinada los tres órdenes de gobierno de acuerdo a sus atribuciones;
 
-XXVI. Desarrollo Regional: el proceso de Crecimiento económico en dos o más centros de determinados, garantizando el Mejoramiento de la calidad de vida de la población, la del ambiente, así́ como la conservación y reproducción de los recursos naturales;
+XXVI. Desarrollo Regional: el proceso de Crecimiento económico en dos o más centros de determinados, garantizando el Mejoramiento de la calidad de vida de la población, la del ambiente, así como la conservación y reproducción de los recursos naturales;
 
 XXVII. Desarrollo Urbano: el proceso de planeación y regulación de la Fundación, Conservación, Mejoramiento, Consolidación y Crecimiento de los Centros de Población;
 
@@ -129,7 +129,7 @@ XXXV. Estudio de Movilidad: Es el estudio que analiza las características, cond
 
 XXXVI. Fundación: la acción de establecer un nuevo Asentamiento Humano;
 
-XXXVII. Gestión Integral de Riesgos: el conjunto de acciones encaminadas a la identificación, análisis, evaluación, control y reducción de los riesgos, considerándolos por su origen multifactorial y en un proceso permanente de construcción que involucra a los tres órdenes de gobierno, así́ como a los sectores de la sociedad, lo que facilita la implementación de políticas públicas, estrategias y procedimientos que combatan las causas estructurales de los desastres y fortalezcan las capacidades de Resiliencia o resistencia de la sociedad. Comprende la identificación de los riesgos y, en su caso, su proceso de formación, previsión, prevención, mitigación, preparación, auxilio, recuperación y reconstrucción;
+XXXVII. Gestión Integral de Riesgos: el conjunto de acciones encaminadas a la identificación, análisis, evaluación, control y reducción de los riesgos, considerándolos por su origen multifactorial y en un proceso permanente de construcción que involucra a los tres órdenes de gobierno, así como a los sectores de la sociedad, lo que facilita la implementación de políticas públicas, estrategias y procedimientos que combatan las causas estructurales de los desastres y fortalezcan las capacidades de Resiliencia o resistencia de la sociedad. Comprende la identificación de los riesgos y, en su caso, su proceso de formación, previsión, prevención, mitigación, preparación, auxilio, recuperación y reconstrucción;
 
 *REFORMADA, P.O. 15 DE JUNIO DE 2023*
 
@@ -205,7 +205,7 @@ LXXII. Secretaría: la Secretaría de Desarrollo Sustentable, dependencia estata
 
 LXXIII. Servicios Urbanos: las actividades operativas y servicios públicos prestadas directamente por la autoridad competente o concesionada para satisfacer necesidades colectivas en los Centros de Población;
 
-LXXIV. Sistema Estatal Territorial: delimita las regiones y Sistemas Urbano Rurales que las integran y establece la jerarquización y caracterización de las Zonas Metropolitanas, Conurbaciones y Centros de Población, así́ como sus interrelaciones funcionales;
+LXXIV. Sistema Estatal Territorial: delimita las regiones y Sistemas Urbano Rurales que las integran y establece la jerarquización y caracterización de las Zonas Metropolitanas, Conurbaciones y Centros de Población, así como sus interrelaciones funcionales;
 
 LXXV. Sistema del manejo integral de aguas pluviales: es el conjunto de infraestructura existente, cañadas, arroyos, las acciones y proyectos que se describen en el programa sectorial de infraestructura para el manejo sustentable de aguas pluviales respecto a una cuenca, subcuenca o grupo de cuencas correspondiente;
 
@@ -247,11 +247,11 @@ XCIII. Zonas: son las superficies de suelo en que se divide un Centro de Poblaci
 
 XCIV. Zonas de riesgo: son las superficies de suelo de un Centro de Población o de un Municipio, identificadas como tales por los atlas de riesgos, que por su ubicación representan peligro, debido a factores antropogénicos o naturales, que pueden causar daños o perjuicios a las personas o a sus bienes;
 
-XCV. Zonificación: la determinación de las áreas que integran y delimitan un territorio; sus aprovechamientos predominantes y las Reservas, Usos y Destinos, así́ como la delimitación de las áreas de Crecimiento, Conservación, consolidación y Mejoramiento;
+XCV. Zonificación: la determinación de las áreas que integran y delimitan un territorio; sus aprovechamientos predominantes y las Reservas, Usos y Destinos, así como la delimitación de las áreas de Crecimiento, Conservación, consolidación y Mejoramiento;
 
-XCVI. Zonificación Primaria: la determinación de las áreas que integran y delimitan un Centro de Población; comprendiendo las Áreas Urbanizadas y Áreas Urbanizables, incluyendo las Reservas de Crecimiento, las áreas no urbanizables y las áreas naturales protegidas, así́ como la red de vialidades primarias; y
+XCVI. Zonificación Primaria: la determinación de las áreas que integran y delimitan un Centro de Población; comprendiendo las Áreas Urbanizadas y Áreas Urbanizables, incluyendo las Reservas de Crecimiento, las áreas no urbanizables y las áreas naturales protegidas, así como la red de vialidades primarias; y
 
-XCVII. Zonificación Secundaria: la determinación de los Usos de suelo en un espacio edificable y no edificable, así́ como la definición de los Destinos específicos.
+XCVII. Zonificación Secundaria: la determinación de los Usos de suelo en un espacio edificable y no edificable, así como la definición de los Destinos específicos.
 
 *ADICIONADA, P.O. 15 DE JUNIO DE 2023*
 
@@ -271,25 +271,25 @@ I. Derecho a la ciudad: garantizar a todos los habitantes de un asentamiento hum
 
 II. Equidad e inclusión: garantizar el ejercicio pleno de derechos en condiciones de igualdad, promoviendo la cohesión social a través de medidas que impidan la discriminación, segregación o marginación de individuos o grupos. Promover el respeto de los derechos de los grupos vulnerables y que todos los habitantes puedan decidir entre una oferta diversa de suelo, viviendas, servicios, equipamientos, infraestructura y actividades económicas de acuerdo a sus preferencias, necesidades y capacidades;
 
-III. Derecho a la propiedad urbana: garantizar los derechos de propiedad inmobiliaria con la intención de que los propietarios tengan protegidos sus derechos, pero también asuman responsabilidades especificas con el estado y con la sociedad, respetando los derechos y limites previstos en la Constitución Política de los Estados Unidos Mexicanos y esta Ley. El interés público prevalecerá́ en la ocupación y aprovechamiento del territorio;
+III. Derecho a la propiedad urbana: garantizar los derechos de propiedad inmobiliaria con la intención de que los propietarios tengan protegidos sus derechos, pero también asuman responsabilidades especificas con el estado y con la sociedad, respetando los derechos y limites previstos en la Constitución Política de los Estados Unidos Mexicanos y esta Ley. El interés público prevalecerá en la ocupación y aprovechamiento del territorio;
 
-IV. Coherencia y racionalidad: adoptar perspectivas que promuevan el ordenamiento territorial y el Desarrollo Urbano de manera equilibrada, armónica, racional y congruente, acorde a los planes y políticas nacionales; así́ como procurar la eficiencia y transparencia en el uso de los recursos públicos;
+IV. Coherencia y racionalidad: adoptar perspectivas que promuevan el ordenamiento territorial y el Desarrollo Urbano de manera equilibrada, armónica, racional y congruente, acorde a los planes y políticas nacionales; así como procurar la eficiencia y transparencia en el uso de los recursos públicos;
 
-V. Participación democrática y transparencia: proteger el derecho de todas las personas a participar en la formulación, seguimiento y evaluación de las políticas, planes y programas que determinan el desarrollo de las ciudades y territorio. Para lograrlo se garantizará la transparencia y el acceso a la información pública de conformidad con lo dispuesto en la presente Ley y demás legislación aplicable en la materia;
+V. Participación democrática y transparencia: proteger el derecho de todas las personas a participar en la formulación, seguimiento y evaluación de las políticas, planes y programas que determinan el desarrollo de las ciudades y territorio. Para lograrlo se garantizará la transparencia y el acceso a la información pública de conformidad con lo dispuesto en la presente Ley y demás legislación aplicable en la materia;
 
 VI. Productividad y eficiencia: fortalecer la productividad y eficiencia de las ciudades como eje del crecimiento económico, a través de la consolidación de redes de vialidad y Movilidad Urbana, energía y comunicaciones, creación y mantenimiento de infraestructura productiva, equipamientos y servicios públicos de calidad. Maximizar la capacidad de las ciudades para atraer y retener talentos e inversiones, minimizar costos y facilitar la actividad económica;
 
-VII. Protección y progresividad del Espacio público: crear condiciones de habitabilidad de los Espacios Públicos, como elementos fundamentales para el derecho a una vida sana, la convivencia, recreación y seguridad de los ciudadanos, considerando las necesidades diferenciadas por personas y grupos. Se fomentará el rescate, la creación y el mantenimiento de los Espacios Públicos, los que podrán ampliarse, o mejorarse, pero nunca destruirse o verse disminuidos. En caso de utilidad pública, estos espacios deberán ser sustituidos por otros que generen beneficios equivalentes;
+VII. Protección y progresividad del Espacio público: crear condiciones de habitabilidad de los Espacios Públicos, como elementos fundamentales para el derecho a una vida sana, la convivencia, recreación y seguridad de los ciudadanos, considerando las necesidades diferenciadas por personas y grupos. Se fomentará el rescate, la creación y el mantenimiento de los Espacios Públicos, los que podrán ampliarse, o mejorarse, pero nunca destruirse o verse disminuidos. En caso de utilidad pública, estos espacios deberán ser sustituidos por otros que generen beneficios equivalentes;
 
 VIII. Resiliencia, seguridad urbana y riesgos: propiciar y fortalecer todas las instituciones y medidas de prevención, mitigación, atención, adaptación y Resiliencia que tengan por objetivo proteger a las personas y su patrimonio, frente a los riesgos naturales y antropogénicos; así como evitar la ocupación de zonas de alto riesgo;
 
-IX. Sustentabilidad ambiental: promover prioritariamente, el uso racional de recursos naturales renovables y no renovables, para evitar comprometer la capacidad de futuras generaciones. Así́ como evitar rebasar la capacidad de carga de los ecosistemas y que el Crecimiento urbano ocurra sobre suelos agropecuarios de alta calidad, áreas naturales protegidas o bosques; y
+IX. Sustentabilidad ambiental: promover prioritariamente, el uso racional de recursos naturales renovables y no renovables, para evitar comprometer la capacidad de futuras generaciones. Así como evitar rebasar la capacidad de carga de los ecosistemas y que el Crecimiento urbano ocurra sobre suelos agropecuarios de alta calidad, áreas naturales protegidas o bosques; y
 
 X. Accesibilidad y Movilidad urbana: consiste en promover una adecuada accesibilidad universal que genere cercanía y favorezca la relación entre diferentes actividades urbanas, a través de medidas como la flexibilidad de Usos del suelo compatibles y densidades sustentables, una red vial operativa y funcional, la distribución jerarquizada de los equipamientos, una efectiva movilidad urbana que privilegie las calles completas, el transporte público, peatonal y no motorizado, generando incentivos a quienes generen cercanía entre las viviendas y fuentes de empleo. Consiste además en garantizar la accesibilidad a todas las personas sin importar su edad, género, discapacidad, condición social, creencias, opiniones y cualquier otra que de no tomar en cuenta atente contra la dignidad humana.
 
 ###### Artículo 5.
 
-Toda política pública de ordenamiento territorial, desarrollo y planeación urbana y coordinación metropolitana deberá́ observar los principios señalados en el artículo anterior, sin importar el orden de gobierno de donde emana.
+Toda política pública de ordenamiento territorial, desarrollo y planeación urbana y coordinación metropolitana deberá observar los principios señalados en el artículo anterior, sin importar el orden de gobierno de donde emana.
 
 #### Capítulo Tercero · Causas de Utilidad Pública
 
@@ -307,13 +307,13 @@ III. La constitución de Reservas territoriales para el Desarrollo Urbano;
 
 IV. La regularización de la tenencia de la tierra en los Centros de Población;
 
-V. La ejecución de obras de infraestructura, de equipamiento y de Servicios Urbanos y metropolitanos, así́ como el impulso de aquellas destinadas para la Movilidad urbana;
+V. La ejecución de obras de infraestructura, de equipamiento y de Servicios Urbanos y metropolitanos, así como el impulso de aquellas destinadas para la Movilidad urbana;
 
 VI. La protección del patrimonio, natural y cultural de los Centros de Población;
 
 VII. La preservación y restauración del equilibrio ecológico y la protección del ambiente en centros de población;
 
-VIII. La creación, recuperación, mantenimiento y defensa del Espacio Público para Uso comunitario y para la Movilidad urbana;
+VIII. La creación, recuperación, mantenimiento y defensa del Espacio Público para Uso comunitario y para la Movilidad urbana;
 
 IX. La atención de situaciones de emergencia debidas al cambio climático y fenómenos naturales;
 
@@ -329,7 +329,7 @@ XIV. La regeneración urbana de las zonas deterioradas y zonas históricas de lo
 
 XV. El aprovechamiento en beneficio social de los elementos naturales susceptibles de apropiación, procurando el desarrollo sustentable y la conservación del equilibrio ecológico, estableciendo zonas de veda, parques naturales y jardines, tomando las medidas necesarias para evitar y controlar la erosión.
 
-En términos de la Constitución Política de los Estados Unidos Mexicanos, las expropiaciones sólo podrán hacerse por causa de utilidad pública y mediante indemnización. El Estado a través de la Secretaría garantizará que los promoventes al invocar estas causas de utilidad pública para la ejecución de proyectos de desarrollo o infraestructura, bajo el principio de reparación integral del daño, respeten los derechos humanos a la información, participación y consulta.
+En términos de la Constitución Política de los Estados Unidos Mexicanos, las expropiaciones sólo podrán hacerse por causa de utilidad pública y mediante indemnización. El Estado a través de la Secretaría garantizará que los promoventes al invocar estas causas de utilidad pública para la ejecución de proyectos de desarrollo o infraestructura, bajo el principio de reparación integral del daño, respeten los derechos humanos a la información, participación y consulta.
 
 ### TÍTULO SEGUNDO · DE LA CONCURRENCIA ENTRE ÓRDENES DE GOBIERNO, COORDINACIÓN Y CONCERTACIÓN.
 
@@ -337,7 +337,7 @@ En términos de la Constitución Política de los Estados Unidos Mexicanos, las 
 
 ###### Artículo 7.
 
-Las atribuciones en materia de ordenamiento territorial, asentamientos humanos, desarrollo urbano y desarrollo metropolitano, serán ejercidos de manera concurrente por la federación, el Estado y los Municipios, en el ámbito de la competencia que les otorga la Constitución Política de los Estados Unidos Mexicanos y esta Ley, así́ como a través de los mecanismos de coordinación y concertación que se generen.
+Las atribuciones en materia de ordenamiento territorial, asentamientos humanos, desarrollo urbano y desarrollo metropolitano, serán ejercidos de manera concurrente por la federación, el Estado y los Municipios, en el ámbito de la competencia que les otorga la Constitución Política de los Estados Unidos Mexicanos y esta Ley, así como a través de los mecanismos de coordinación y concertación que se generen.
 
 #### Capitulo Segundo · Atribuciones del Estado
 
@@ -345,9 +345,9 @@ Las atribuciones en materia de ordenamiento territorial, asentamientos humanos, 
 
 Corresponde al Congreso del Estado:
 
-I. Legislar en materia de Asentamientos Humanos, Desarrollo Urbano y ordenamiento territorial, así́ como para la planeación, gestión, coordinación y desarrollo de las Zonas Conurbadas y Zonas Metropolitanas, atendiendo a las facultades concurrentes previstas en la Constitución Política de los Estados Unidos Mexicanos y en lo dispuesto por esta Ley;
+I. Legislar en materia de Asentamientos Humanos, Desarrollo Urbano y ordenamiento territorial, así como para la planeación, gestión, coordinación y desarrollo de las Zonas Conurbadas y Zonas Metropolitanas, atendiendo a las facultades concurrentes previstas en la Constitución Política de los Estados Unidos Mexicanos y en lo dispuesto por esta Ley;
 
-II. Emitir y, en su caso, modificar la legislación local en materia de desarrollo urbano que permita contribuir al financiamiento e instrumentación del ordenamiento territorial y el desarrollo urbano y metropolitano en condiciones de equidad, así́ como para la recuperación de las inversiones públicas y del incremento de valor de la propiedad inmobiliaria generado por la consolidación y el crecimiento urbano;
+II. Emitir y, en su caso, modificar la legislación local en materia de desarrollo urbano que permita contribuir al financiamiento e instrumentación del ordenamiento territorial y el desarrollo urbano y metropolitano en condiciones de equidad, así como para la recuperación de las inversiones públicas y del incremento de valor de la propiedad inmobiliaria generado por la consolidación y el crecimiento urbano;
 
 III. Establecer en las Leyes los lineamientos a los que habrán de sujetarse las autorizaciones, licencias o permisos relacionados con las diferentes Acciones Urbanísticas. En dichas Leyes se debe prever por lo menos las formalidades y requisitos, procedimientos, causas de improcedencia, tiempos de respuesta, medios de impugnación, medidas de seguridad y sanciones, causas de revocación y efectos para la aplicación de afirmativas o negativas fictas, tendientes a garantizar la seguridad jurídica y la máxima transparencia en los actos de autoridad en la materia;
 
@@ -547,13 +547,15 @@ XXXII.- Propiciar la coordinación entre los distintos órdenes de gobierno, los
 
 XXXIII.- Concesionar los derechos para la instalación, operación, ampliación y protección de la infraestructura municipal de telecomunicaciones.
 
-Capítulo Cuarto
+#### Capítulo Cuarto · Coordinación y concertación
 
-Coordinación y concertación
+###### Artículo 12.
 
-Artículo 12. La Secretaría con la participación, en su caso, de otras dependencias y entidades de la Administración Pública Estatal, promoverá la celebración de convenios y acuerdos de coordinación con otras entidades federativas y la Federación con la intervención de los Municipios y demarcaciones territoriales respectivas, así́ como de convenios de concertación con los sectores social y privado.
+La Secretaría con la participación, en su caso, de otras dependencias y entidades de la Administración Pública Estatal, promoverá la celebración de convenios y acuerdos de coordinación con otras entidades federativas y la Federación con la intervención de los Municipios y demarcaciones territoriales respectivas, así como de convenios de concertación con los sectores social y privado.
 
-Artículo 13. Los gobiernos municipales y el Estado, podrán suscribir convenios de coordinación, con el propósito de asuman el ejercicio de funciones que en materia de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano le corresponden a los Municipios, o bien para que los Municipios asuman las funciones o servicios que les corresponden al Estado.
+###### Artículo 13.
+
+Los gobiernos municipales y el Estado, podrán suscribir convenios de coordinación, con el propósito de asuman el ejercicio de funciones que en materia de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano le corresponden a los Municipios, o bien para que los Municipios asuman las funciones o servicios que les corresponden al Estado.
 
 ### TÍTULO TERCERO · ÓRGANOS DELIBERATIVOS Y AUXILIARES
 
@@ -569,13 +571,17 @@ II. El Consejo Consultivo de Desarrollo Metropolitano o de zona conurbada; y
 
 III. Los consejos municipales de Desarrollo Urbano y vivienda cuando estos sean necesarios.
 
-Corresponderá́ al Gobernador del Estado y a los Ayuntamientos la creación y apoyo para la operación de tales órganos, en sus respectivos ámbitos territoriales.
+Corresponderá al Gobernador del Estado y a los Ayuntamientos la creación y apoyo para la operación de tales órganos, en sus respectivos ámbitos territoriales.
 
 #### Capítulo Segundo · Consejo Estatal de Ordenamiento Territorial y Desarrollo Urbano
 
-Artículo 15. El Consejo Estatal de Ordenamiento Territorial y Desarrollo Urbano es la instancia de participación social en el Desarrollo Urbano del Estado, su conformación será incluyente, de carácter honorifico y representativo de todos los sectores de la sociedad civil; contarán con el apoyo técnico necesario para realizar su labor, y tendrán por objeto el análisis, diagnostico, aportación, difusión y evaluación de los programas, proyectos, obras, acciones e inversiones que se lleven a cabo conforme las disposiciones de esta Ley.
+###### Artículo 15.
 
-Artículo 16. El Consejo Estatal de Ordenamiento Territorial y Desarrollo Urbano, se integrará como sigue:
+El Consejo Estatal de Ordenamiento Territorial y Desarrollo Urbano es la instancia de participación social en el Desarrollo Urbano del Estado, su conformación será incluyente, de carácter honorifico y representativo de todos los sectores de la sociedad civil; contarán con el apoyo técnico necesario para realizar su labor, y tendrán por objeto el análisis, diagnostico, aportación, difusión y evaluación de los programas, proyectos, obras, acciones e inversiones que se lleven a cabo conforme las disposiciones de esta Ley.
+
+###### Artículo 16.
+
+El Consejo Estatal de Ordenamiento Territorial y Desarrollo Urbano, se integrará como sigue:
 
 I. Un Presidente Honorario, que será el Gobernador del Estado;
 
@@ -733,9 +739,7 @@ La autoridad municipal integrará los consejos a que se refiere este artículo, 
 
 El Gobierno Municipal deberá de proveer al Consejo Municipal de Participación Ciudadana para el Desarrollo Urbano y Vivienda de información oportuna y veraz para el ejercicio de sus funciones, todas las opiniones y recomendaciones de este Consejo serán públicas y deberán de estar disponibles en medios de comunicación electrónica.
 
-Capítulo Tercero
-
-De la Comisión Estatal de Desarrollo Urbano
+#### Capítulo Tercero · De la Comisión Estatal de Desarrollo Urbano
 
 ###### Artículo 22.
 
@@ -1349,7 +1353,7 @@ La Secretaría, conforme a los criterios del Centro de Colaboración Geoespacial
 
 Para la aprobación, expedición, modificación o actualización de los planes y programas de desarrollo urbano, una vez que las autoridades competentes autoricen que sean sometidos a consulta pública, deberán seguir el siguiente procedimiento:
 
-I. La Autoridad Estatal o Municipal Competente dará aviso público del inicio del proceso de planeación y formulará el proyecto de plan o programa de Desarrollo Urbano o sus modificaciones, difundiéndolo ampliamente tratándose de una modificación parcial, el aviso se publicara en uno de los periódicos de mayor circulación en el Estado;
+I. La Autoridad Estatal o Municipal Competente dará aviso público del inicio del proceso de planeación y formulará el proyecto de plan o programa de Desarrollo Urbano o sus modificaciones, difundiéndolo ampliamente tratándose de una modificación parcial, el aviso se publicara en uno de los periódicos de mayor circulación en el Estado;
 
 II. Las autoridades correspondientes autorizarán que sean sometidos a consulta pública, en el caso de los Municipios esta autorización deberá será otorgada por sus Ayuntamientos, debiéndose enviar para su publicación estas autorizaciones en la Gaceta Municipal en un término de 5-cinco días;
 
@@ -1583,7 +1587,7 @@ Los programas sectoriales en materia de servicios, equipamiento e infraestructur
 
 ###### Artículo 68.
 
-Los programas sectoriales deberán ser congruentes y estarán supeditados en sus disposiciones y alcances al Plan Estatal de Desarrollo, al Programa Estatal de Ordenamiento Territorial y Desarrollo Urbano así́ como al Programa de la Zona Metropolitana o Conurbada, como a los planes y programas de desarrollo urbano municipal y de centros de población, serán vinculantes para efectos de planeación y desarrollo de proyectos, para lo cual deberán contener lo siguiente:
+Los programas sectoriales deberán ser congruentes y estarán supeditados en sus disposiciones y alcances al Plan Estatal de Desarrollo, al Programa Estatal de Ordenamiento Territorial y Desarrollo Urbano así como al Programa de la Zona Metropolitana o Conurbada, como a los planes y programas de desarrollo urbano municipal y de centros de población, serán vinculantes para efectos de planeación y desarrollo de proyectos, para lo cual deberán contener lo siguiente:
 
 I. La referencia al programa de desarrollo urbano del cual derivan y su congruencia con el mismo;
 
@@ -1603,7 +1607,7 @@ VIII. Los demás requisitos que establezca esta Ley y los demás ordenamientos j
 
 ###### Artículo 69.
 
-Los proyectos de los programas sectoriales serán formulados por las dependencias competentes, o bien, por los organismos públicos paraestatales del sector de que se trate en coordinación con la Secretaria y dando la participación que corresponda a los Municipios y a los sectores social y privado, en los términos de la presente Ley. Una vez elaborados los proyectos de los programas sectoriales, se someterán a la aprobación de la Comisión Estatal de Desarrollo Urbano, previa verificación por parte de la Secretaría de que guarden congruencia con el Sistema Estatal de Planeación del Desarrollo Urbano, se someterán al procedimiento que establece el artículo 56 de esta Ley; una vez aprobados se ordenará su publicación en el Periódico Oficial del Estado y su inscripción en la dirección del Registro Público de la Propiedad y el Comercio del Instituto Registral y Catastral del Estado de Nuevo León en los términos de la presente Ley.
+Los proyectos de los programas sectoriales serán formulados por las dependencias competentes, o bien, por los organismos públicos paraestatales del sector de que se trate en coordinación con la Secretaria y dando la participación que corresponda a los Municipios y a los sectores social y privado, en los términos de la presente Ley. Una vez elaborados los proyectos de los programas sectoriales, se someterán a la aprobación de la Comisión Estatal de Desarrollo Urbano, previa verificación por parte de la Secretaría de que guarden congruencia con el Sistema Estatal de Planeación del Desarrollo Urbano, se someterán al procedimiento que establece el artículo 56 de esta Ley; una vez aprobados se ordenará su publicación en el Periódico Oficial del Estado y su inscripción en la dirección del Registro Público de la Propiedad y el Comercio del Instituto Registral y Catastral del Estado de Nuevo León en los términos de la presente Ley.
 
 En el caso que el dictamen sea desfavorable o improcedente, se devolverá el proyecto de plan o programa sectorial a la dependencia responsable de su elaboración para que realice los ajustes correspondientes y se presente nuevamente al dictamen de la Comisión Estatal de Desarrollo Urbano. El proceso podrá repetirse en tres ocasiones y si en la tercera ocasión persiste el dictamen de improcedencia el proyecto será desechado o cancelado.
 
@@ -1611,7 +1615,7 @@ En el caso que el dictamen sea desfavorable o improcedente, se devolverá el pro
 
 ###### Artículo 70.
 
-El programa Sectorial de Vivienda tendrá por objeto articular el desarrollo ordenado de los programas habitacionales en la Entidad, con la planeación del desarrollo urbano y la participación de los sectores público, privado y social. Por lo que se refiere a su contenido y reglas generales de aprobación se sujetará a las disposiciones de esta Ley, así como a las demás ordenamientos establecidos de la materia.
+El programa Sectorial de Vivienda tendrá por objeto articular el desarrollo ordenado de los programas habitacionales en la Entidad, con la planeación del desarrollo urbano y la participación de los sectores público, privado y social. Por lo que se refiere a su contenido y reglas generales de aprobación se sujetará a las disposiciones de esta Ley, así como a las demás ordenamientos establecidos de la materia.
 
 Los organismos e instituciones de vivienda orientarán prioritariamente sus inversiones a la edificación en las zonas consideradas de mejoramiento urbano en los términos de esta Ley y los planes o programas de desarrollo urbano municipales. Tenderán a vincular la vivienda con la movilidad, los centros de trabajo y orientarán la planeación de sus programas hacia políticas de bienestar social, destinando espacios para la recreación y construyendo el equipamiento educativo elemental y comercial que genere la autosuficiencia funcional de los conjuntos habitacionales.
 
@@ -1625,7 +1629,7 @@ I. Análisis de la situación habitacional en el Estado, especificando las princ
 
 II. Análisis de las oportunidades y obstáculos para el desarrollo del sector habitacional;
 
-III. Los mecanismos para fomentar la producción de vivienda sustentable con la participación de los sectores público, social y privado, así́ como la estimación de los recursos necesarios y sus fuentes de financiamiento;
+III. Los mecanismos para fomentar la producción de vivienda sustentable con la participación de los sectores público, social y privado, así como la estimación de los recursos necesarios y sus fuentes de financiamiento;
 
 IV. Estrategias específicas y líneas de acción para facilitar el acceso a:
 
@@ -1635,7 +1639,7 @@ b) La adquisición, autoproducción, autoconstrucción, ampliación y mejoramien
 
 c) La incorporación de tecnologías sustentables al proceso constructivo de la vivienda.
 
-V. Lineamientos para la incorporación de suelo para uso mixto, constitución de reservas territoriales, tanto para vivienda, como del suelo necesario para todo el equipamiento que requiera la población que residirá́ en las viviendas y presentar en el programa previsiones para la dotación de infraestructura y servicios;
+V. Lineamientos para la incorporación de suelo para uso mixto, constitución de reservas territoriales, tanto para vivienda, como del suelo necesario para todo el equipamiento que requiera la población que residirá en las viviendas y presentar en el programa previsiones para la dotación de infraestructura y servicios;
 
 VI. La articulación del programa con el gasto público y su vinculación presupuestal; y
 
@@ -1643,7 +1647,7 @@ VII. Lineamientos de concertación y colaboración con los productores de vivien
 
 ###### Artículo 72.
 
-El organismo promotor oficial de la vivienda de urbanización progresiva en el Estado formulará su plan operativo anual de vivienda que servirá́ de base para la integración de los anteproyectos anuales de presupuesto que, cuando menos, deberán contener, además de lo estipulado en artículo anterior, lo siguiente:
+El organismo promotor oficial de la vivienda de urbanización progresiva en el Estado formulará su plan operativo anual de vivienda que servirá de base para la integración de los anteproyectos anuales de presupuesto que, cuando menos, deberán contener, además de lo estipulado en artículo anterior, lo siguiente:
 
 I. La vinculación con las políticas, objetivos, metas y prioridades previstos en el Plan Estatal de Desarrollo, el plan sectorial de vivienda, y en su caso, el plan municipal de vivienda correspondiente;
 
@@ -1667,11 +1671,11 @@ IX. El establecimiento de las acciones de vivienda que se concertaran con los se
 
 ###### Artículo 73.
 
-El Programa Sectorial del Agua tendrá́ por objeto articular el desarrollo ordenado de los programas, obras y acciones para el servicio de agua potable, drenaje sanitario y diseño de la red integral para el manejo de aguas pluviales en la Entidad, en congruencia con los planes y programas de desarrollo Urbano, que correspondan.
+El Programa Sectorial del Agua tendrá por objeto articular el desarrollo ordenado de los programas, obras y acciones para el servicio de agua potable, drenaje sanitario y diseño de la red integral para el manejo de aguas pluviales en la Entidad, en congruencia con los planes y programas de desarrollo Urbano, que correspondan.
 
 ###### Artículo 74.
 
-El Programa Sectorial del Agua deberá́ contener, además lo dispuesto en los artículos 60 y 69 de esta Ley, lo siguiente:
+El Programa Sectorial del Agua deberá contener, además lo dispuesto en los artículos 60 y 69 de esta Ley, lo siguiente:
 
 I. La estrategia general, para atender la demanda del servicio y comercialización del agua;
 
@@ -1723,11 +1727,11 @@ X. Capacitación y transferencia de tecnología, en el cual implique un modelo o
 
 ###### Artículo 76.
 
-El Programa Sectorial de Movilidad tendrá por objeto articular el desarrollo ordenado de los programas, obras y acciones en materia de movilidad en la Entidad, con la planeación del desarrollo urbano y la participación de los sectores público, privado y social. Por lo que se refiere a su contenido y reglas generales de aprobación se sujetará a las disposiciones de esta Ley, así como a las disposiciones específicas que establezca la Ley de la materia.
+El Programa Sectorial de Movilidad tendrá por objeto articular el desarrollo ordenado de los programas, obras y acciones en materia de movilidad en la Entidad, con la planeación del desarrollo urbano y la participación de los sectores público, privado y social. Por lo que se refiere a su contenido y reglas generales de aprobación se sujetará a las disposiciones de esta Ley, así como a las disposiciones específicas que establezca la Ley de la materia.
 
 ###### Artículo 77.
 
-El Programa Sectorial de Movilidad, además de lo dispuesto en los artículos 60 y 66 de esta Ley, deberá́ contener lo siguiente:
+El Programa Sectorial de Movilidad, además de lo dispuesto en los artículos 60 y 66 de esta Ley, deberá contener lo siguiente:
 
 I. El diagnóstico y pronóstico de la movilidad en el Estado;
 
@@ -1803,7 +1807,7 @@ II. Fomentar la distribución equitativa del Espacio público de vialidades que 
 
 III. Promover los Usos de suelo mixtos, la distribución jerárquica de equipamientos, favorecer una mayor flexibilidad en las alturas y densidades de las edificaciones y evitar la imposición de cajones de estacionamiento;
 
-IV. Promover la innovación tecnológica de punta, para almacenar, procesar y distribuir información que permita contar con nuevos sistemas, aplicaciones y servicios que contribuyan a una gestión eficiente, así́ como a la reducción de las externalidades negativas en la materia;
+IV. Promover la innovación tecnológica de punta, para almacenar, procesar y distribuir información que permita contar con nuevos sistemas, aplicaciones y servicios que contribuyan a una gestión eficiente, así como a la reducción de las externalidades negativas en la materia;
 
 V. Incrementar la oferta de opciones de servicios y modos de transporte integrados, a los diferentes grupos de usuarios, que proporcionen disponibilidad, velocidad, densidad y accesibilidad, que permitan reducir la dependencia del uso del automóvil particular;
 
@@ -1857,7 +1861,7 @@ y Equipamiento Urbano
 
 ###### Artículo 82.
 
-El programa sectorial de espacios públicos y equipamiento urbano tendrá por objeto estructurar junto con la movilidad el desarrollo ordenado de los programas y acciones en materia de equipamiento en la entidad, con la planeación del desarrollo urbano y la participación de los sectores público, privado y social. Por lo que se refiere a su contenido y reglas generales de aprobación se sujetará a las disposiciones de esta Ley.
+El programa sectorial de espacios públicos y equipamiento urbano tendrá por objeto estructurar junto con la movilidad el desarrollo ordenado de los programas y acciones en materia de equipamiento en la entidad, con la planeación del desarrollo urbano y la participación de los sectores público, privado y social. Por lo que se refiere a su contenido y reglas generales de aprobación se sujetará a las disposiciones de esta Ley.
 
 ###### Artículo 83.
 
@@ -1905,9 +1909,9 @@ VI. Los Municipios serán los encargados de velar, vigilar y proteger la segurid
 
 ###### Artículo 85.
 
-El uso, aprovechamiento y custodia del Espacio Público se sujetará a los lineamientos siguientes:
+El uso, aprovechamiento y custodia del Espacio Público se sujetará a los lineamientos siguientes:
 
-I. Prevalecerá́ el interés general sobre el particular;
+I. Prevalecerá el interés general sobre el particular;
 
 II. Se deberá promover la equidad en su uso y disfrute;
 
@@ -1915,13 +1919,13 @@ III. Se deberá asegurar la accesibilidad y libre circulación de todas las pers
 
 IV. En el caso de los bienes de dominio público, éstos son inalienables;
 
-V. Se procurará mantener el equilibrio entre las áreas verdes y la construcción de la infraestructura, tomando como base de cálculo las normas nacionales en la materia;
+V. Se procurará mantener el equilibrio entre las áreas verdes y la construcción de la infraestructura, tomando como base de cálculo las normas nacionales en la materia;
 
 VI. Los Espacios Públicos originalmente destinados a la recreación, el deporte y zonas verdes destinados a parques, jardines o zonas de esparcimiento, no podrán ser destinados a otro uso;
 
 VII. Los instrumentos en los que se autorice la ocupación del espacio Público solo confiere a sus titulares el derecho sobre la ocupación temporal y para el uso definido; y no podrán ser de goce exclusivo;
 
-VIII. Se promoverá́ la adecuación de los reglamentos municipales que garanticen comodidad y seguridad en el espacio público, sobre todo para los peatones, con una equidad entre los espacios edificables y los no edificables;
+VIII. Se promoverá la adecuación de los reglamentos municipales que garanticen comodidad y seguridad en el espacio público, sobre todo para los peatones, con una equidad entre los espacios edificables y los no edificables;
 
 IX. Se deberán definir los instrumentos, públicos o privados, que promuevan la creación de espacios públicos de dimensiones adecuadas para integrar barrios, de tal manera que su ubicación y beneficios sean accesibles a distancias peatonales para sus habitantes;
 
@@ -1937,7 +1941,7 @@ Todos los habitantes tienen el derecho de denunciar, ante las autoridades corres
 
 ###### Artículo 86.
 
-Los programas de desarrollo urbano de centros de población son los instrumentos que integran el conjunto de disposiciones y normas para ordenar y regular su zonificación, reservas, usos y destinos del suelo y sus compatibilidades, las especificaciones de las densidades de población, construcción y ocupación, que tiendan a mejorar el funcionamiento y organización de sus áreas de conservación, mejoramiento y crecimiento, así́ como establecer las bases para la programación de acciones, obras y servicios.
+Los programas de desarrollo urbano de centros de población son los instrumentos que integran el conjunto de disposiciones y normas para ordenar y regular su zonificación, reservas, usos y destinos del suelo y sus compatibilidades, las especificaciones de las densidades de población, construcción y ocupación, que tiendan a mejorar el funcionamiento y organización de sus áreas de conservación, mejoramiento y crecimiento, así como establecer las bases para la programación de acciones, obras y servicios.
 
 Los programas de desarrollo urbano de los centros de población deberán contener, además de lo estipulado en el artículo 56 de esta Ley, lo siguiente:
 
@@ -2025,7 +2029,7 @@ Se promoverán políticas y acciones de movilidad residencial que faciliten la v
 
 ###### Artículo 87.
 
-La dependencia encargada del desarrollo urbano del Municipio o en su caso de planeación urbana previstos en el artículo 20 de esta Ley, formulará el proyecto del plan o programa y lo someterá́ a la consulta pública, de acuerdo al artículo 56 del presente ordenamiento. Concluido lo anterior se presentara el proyecto definitivo al Ayuntamiento para su consideración y aprobación.
+La dependencia encargada del desarrollo urbano del Municipio o en su caso de planeación urbana previstos en el artículo 20 de esta Ley, formulará el proyecto del plan o programa y lo someterá a la consulta pública, de acuerdo al artículo 56 del presente ordenamiento. Concluido lo anterior se presentara el proyecto definitivo al Ayuntamiento para su consideración y aprobación.
 
 Tratándose de Municipios con una población menor a cincuenta mil habitantes, se podrán expedir el plan o programa de desarrollo urbano municipal y el programa de desarrollo urbano del Centro de Población en un solo documento.
 
@@ -2079,7 +2083,7 @@ El Municipio podrá realizar el plan o programa de desarrollo urbano municipal y
 
 El Presidente Municipal y la autoridad municipal promoverán la participación social en la elaboración, actualización y ejecución del Plan o Programa de Desarrollo Urbano Municipal y con la intervención de los órganos auxiliares de participación ciudadana y conformación plural.
 
-El presidente municipal, anualmente, presentará en su informe anual de actividades lo relativo a la ejecución y seguimiento de planes y programas de desarrollo urbano municipal.
+El presidente municipal, anualmente, presentará en su informe anual de actividades lo relativo a la ejecución y seguimiento de planes y programas de desarrollo urbano municipal.
 
 #### Capítulo Quinto · De los Programas Parciales
 
@@ -2285,7 +2289,7 @@ Los planes o programas municipales de Desarrollo Urbano señalarán las acciones
 
 Las áreas consideradas de conformidad con el artículo 136 de esta Ley, como no urbanizables en los planes o programas de Desarrollo Urbano y ordenamiento territorial, de Conurbaciones o de Zonas Metropolitanas, sólo podrán utilizarse de acuerdo a su vocación agropecuaria, forestal o ambiental, en los términos que determinan esta Ley y otras Leyes aplicables.
 
-Las tierras agrícolas, pecuarias y forestales, las zonas de Patrimonio Natural y Cultural, así́ como las destinadas a la preservación ecológica, deberán utilizarse en dichas actividades o fines de acuerdo con la legislación en la materia.
+Las tierras agrícolas, pecuarias y forestales, las zonas de Patrimonio Natural y Cultural, así como las destinadas a la preservación ecológica, deberán utilizarse en dichas actividades o fines de acuerdo con la legislación en la materia.
 
 ###### Artículo 109.
 
@@ -2299,17 +2303,17 @@ En todo caso, las obras de cabecera o redes de infraestructura del proyecto corr
 
 Corresponderá a los Municipios formular, aprobar y administrar la zonificación de su territorio y de los Centros de Población ubicados en el mismo.
 
-La zonificación primaria, con visión de mediano y largo plazo, deberá́ establecerse en los programas municipales de desarrollo urbano, en congruencia con los programas metropolitanos en su caso, en la que se determinarán:
+La zonificación primaria, con visión de mediano y largo plazo, deberá establecerse en los programas municipales de desarrollo urbano, en congruencia con los programas metropolitanos en su caso, en la que se determinarán:
 
 I. Las áreas que integran y delimitan los Centros de Población, previendo las secuencias y condicionantes del Crecimiento de la ciudad;
 
 II. Las áreas de valor ambiental y de alto riesgo no urbanizables, conforme el artículo 136 de esta Ley, localizadas en los Centros de Población;
 
-III. La red de vialidades primarias que estructure la conectividad, la Movilidad Urbana y la accesibilidad, así́ como a los Espacios Públicos y equipamientos de mayor jerarquía;
+III. La red de vialidades primarias que estructure la conectividad, la Movilidad Urbana y la accesibilidad, así como a los Espacios Públicos y equipamientos de mayor jerarquía;
 
 IV. Las zonas de Conservación, Mejoramiento, Consolidación y Crecimiento de los Centros de Población;
 
-V. La identificación y las medidas necesarias para la custodia, rescate y ampliación del Espacio público, así́ como para la protección de los derechos de vía;
+V. La identificación y las medidas necesarias para la custodia, rescate y ampliación del Espacio público, así como para la protección de los derechos de vía;
 
 VI. Las Reservas territoriales, priorizando las destinadas a la urbanización progresiva en los Centros de Población;
 
@@ -2335,7 +2339,7 @@ c) Las Reservas territoriales, priorizando las destinadas a la urbanización pro
 
 II. La Zonificación Secundaria, se determinará en las matrices de compatibilidad que se contemplen en los Planes y Programas Municipales de Desarrollo Urbano de acuerdo a los criterios siguientes:
 
-a) En las Zonas de Conservación se regulará la mezcla de Usos del suelo y sus actividades, estableciendo:
+a) En las Zonas de Conservación se regulará la mezcla de Usos del suelo y sus actividades, estableciendo:
 
 1\. Los usos y destinos del suelo permitidos, prohibidos y condicionados;
 
@@ -2345,11 +2349,11 @@ a) En las Zonas de Conservación se regulará la mezcla de Usos del suelo y sus
 
 b) En las zonas que no se determinen de Conservación:
 
-1\. Se consideraran compatibles y, por lo tanto, no se podrá́ establecer una separación entre los Usos residenciales, los usos comerciales y centros de trabajo, siempre y cuando éstos no amenacen la seguridad, salud y la integridad de las personas, o se rebasen la capacidad de los servicios de agua, drenaje y electricidad o la movilidad urbana;
+1\. Se consideraran compatibles y, por lo tanto, no se podrá establecer una separación entre los Usos residenciales, los usos comerciales y centros de trabajo, siempre y cuando éstos no amenacen la seguridad, salud y la integridad de las personas, o se rebasen la capacidad de los servicios de agua, drenaje y electricidad o la movilidad urbana;
 
 2\. Se permitirá la Densificación, siempre y cuando no se rebase la capacidad de los servicios de agua, drenaje y electricidad o la Movilidad urbana. Los interesados en densificar deberán asumir el costo que el incremento represente. La autoridad competente establecerá los mecanismos necesarios para aplicar dicho costo, el cual será utilizado en mejorar la capacidad de infraestructuras y equipamientos que permita una adecuada densificación y mezcla de usos; y
 
-3\. Se garantizará que se consolide una red de vialidades operativa y funcional y una dotación de espacios públicos y equipamientos suficientes y de calidad.
+3\. Se garantizará que se consolide una red de vialidades operativa y funcional y una dotación de espacios públicos y equipamientos suficientes y de calidad.
 
 ###### Artículo 112.
 
@@ -2363,7 +2367,7 @@ Las áreas que conforme a los programas de Desarrollo Urbano municipal queden fu
 
 ###### Artículo 113.
 
-El aprovechamiento de áreas y predios ejidales o comunales comprendidos dentro de los límites de los Centros de Población o que formen parte de las zonas de urbanización ejidal y de las tierras del Asentamiento Humano en ejidos y comunidades, se sujetará a lo dispuesto en esta Ley, en la Ley Agraria, en la legislación estatal de Desarrollo Urbano, en los planes o programas de Desarrollo Urbano aplicables, así́ como en las Reservas, Usos y Destinos de áreas y predios.
+El aprovechamiento de áreas y predios ejidales o comunales comprendidos dentro de los límites de los Centros de Población o que formen parte de las zonas de urbanización ejidal y de las tierras del Asentamiento Humano en ejidos y comunidades, se sujetará a lo dispuesto en esta Ley, en la Ley Agraria, en la legislación estatal de Desarrollo Urbano, en los planes o programas de Desarrollo Urbano aplicables, así como en las Reservas, Usos y Destinos de áreas y predios.
 
 La urbanización, fraccionamiento, transmisión o incorporación al Desarrollo Urbano de predios ejidales o comunales deberá contar con las autorizaciones favorables de impacto urbano, fraccionamiento o edificación por parte de las autoridades estatales y municipales correspondientes, de acuerdo a esta Ley. Dichas autorizaciones deberán ser públicas, en los términos de este ordenamiento y otras disposiciones en la materia.
 
@@ -2373,7 +2377,7 @@ Los notarios públicos no podrán dar fe ni intervenir en ese tipo de operacione
 
 ###### Artículo 114.
 
-Para constituir, ampliar y delimitar la zona de urbanización ejidal y su Reserva de Crecimiento; así́ como para regularizar la tenencia de predios en los que se hayan constituido Asentamientos Humanos irregulares, la asamblea ejidal o de comuneros respectiva deberá ajustarse a esta Ley, a las disposiciones jurídicas locales de Desarrollo Urbano, a la zonificación contenida en los planes o programas aplicables en la materia y a las normas mexicanas o normas oficiales mexicanas aplicables en la materia. En estos casos, se requiere la intervención del Municipio en que se encuentre ubicado el ejido o comunidad.
+Para constituir, ampliar y delimitar la zona de urbanización ejidal y su Reserva de Crecimiento; así como para regularizar la tenencia de predios en los que se hayan constituido Asentamientos Humanos irregulares, la asamblea ejidal o de comuneros respectiva deberá ajustarse a esta Ley, a las disposiciones jurídicas locales de Desarrollo Urbano, a la zonificación contenida en los planes o programas aplicables en la materia y a las normas mexicanas o normas oficiales mexicanas aplicables en la materia. En estos casos, se requiere la intervención del Municipio en que se encuentre ubicado el ejido o comunidad.
 
 ###### Artículo 115.
 
@@ -2399,7 +2403,7 @@ e) Para la densificación se podrán aplicar los instrumentos de fomento al desa
 
 ###### Artículo 116.
 
-Es de utilidad pública la adquisición de tierra por el Estado o los Municipios para la creación de reservas para el crecimiento urbano o territoriales patrimoniales que satisfagan las necesidades de suelo urbano para la fundación, conservación, mejoramiento y crecimiento de los centros de población, así́ como para la vivienda, su infraestructura y equipamiento
+Es de utilidad pública la adquisición de tierra por el Estado o los Municipios para la creación de reservas para el crecimiento urbano o territoriales patrimoniales que satisfagan las necesidades de suelo urbano para la fundación, conservación, mejoramiento y crecimiento de los centros de población, así como para la vivienda, su infraestructura y equipamiento
 
 ###### Artículo 117.
 
@@ -2427,9 +2431,9 @@ I. Establecer y desarrollar una política integral de suelo urbano y reservas te
 
 II. Diseñar y aplicar los instrumentos operativos, administrativos, fiscales y financieros para la generación de suelo con infraestructura, equipamientos y servicios con oportunidad, calidad y precio que requiere el desarrollo urbano;
 
-III. Asegurar la disponibilidad de suelo para los diferentes usos y destinos que determinen los planes y programas de desarrollo urbano y así́ garantizar su cumplimiento;
+III. Asegurar la disponibilidad de suelo para los diferentes usos y destinos que determinen los planes y programas de desarrollo urbano y así garantizar su cumplimiento;
 
-IV. Combatir la especulación inmobiliaria, así́ como para revertir en favor de la sociedad las plusvalías generadas por el crecimiento urbano;
+IV. Combatir la especulación inmobiliaria, así como para revertir en favor de la sociedad las plusvalías generadas por el crecimiento urbano;
 
 V. Reducir y abatir los procesos de ocupación irregular de áreas y predios, mediante la oferta de tierra que atienda preferentemente, las necesidades de los grupos de bajos ingresos; y
 
@@ -2437,7 +2441,7 @@ VI. Fortalecer el Instituto Registral y Catastral del Estado de Nuevo León y la
 
 ###### Artículo 121.
 
-Para los efectos del artículo anterior, el Gobernador del Estado a través de la Secretaría podrá́ suscribir acuerdos de coordinación con los Municipios, las entidades y dependencias federales y, en su caso, convenios de concertación con los sectores social y privado, en los que se especificarán:
+Para los efectos del artículo anterior, el Gobernador del Estado a través de la Secretaría podrá suscribir acuerdos de coordinación con los Municipios, las entidades y dependencias federales y, en su caso, convenios de concertación con los sectores social y privado, en los que se especificarán:
 
 I. Los requerimientos de suelo y reservas territoriales para el desarrollo urbano para sus distintos usos y destinos, conforme a lo previsto en los planes y programas en la materia;
 
@@ -2453,7 +2457,7 @@ VI. Las medidas y estímulos que propicien el aprovechamiento de áreas y predio
 
 VII. La incorporación de suelo social para el desarrollo urbano y la vivienda con su equipamiento;
 
-VIII. Los compromisos para la modernización de procedimientos y trámites administrativos en materia de desarrollo urbano, del Instituto Registral y Catastral del Estado de Nuevo León, así́ como para la producción y titulación de vivienda;
+VIII. Los compromisos para la modernización de procedimientos y trámites administrativos en materia de desarrollo urbano, del Instituto Registral y Catastral del Estado de Nuevo León, así como para la producción y titulación de vivienda;
 
 IX. Los mecanismos e instrumentos financieros para la dotación de infraestructura, equipamiento y servicios urbanos; y
 
@@ -2471,11 +2475,11 @@ III. La adquisición o expropiación de terrenos ejidales o comunales, en coordi
 
 ###### Artículo 123.
 
-Para garantizar la disponibilidad de suelo prioritario, así́ como para constituir reservas territoriales patrimoniales, el Estado y los Municipios, a través de las autoridades que correspondan deberán:
+Para garantizar la disponibilidad de suelo prioritario, así como para constituir reservas territoriales patrimoniales, el Estado y los Municipios, a través de las autoridades que correspondan deberán:
 
 I. Integrar la propiedad requerida o asegurar su disponibilidad, a través de su adquisición, vía derecho público o privado, o de asociación con propietarios;
 
-II. Formular un programa parcial de desarrollo urbano para una parte o la totalidad de las zonas de reserva para el crecimiento urbano que consigne el plan o programa de Centro de Población, el cual una vez aprobado, publicado e inscrito delimitará el área afectada y regirá́ la habilitación, urbanización y aprovechamiento de los predios;
+II. Formular un programa parcial de desarrollo urbano para una parte o la totalidad de las zonas de reserva para el crecimiento urbano que consigne el plan o programa de Centro de Población, el cual una vez aprobado, publicado e inscrito delimitará el área afectada y regirá la habilitación, urbanización y aprovechamiento de los predios;
 
 III. Promover el financiamiento y ejecución de las obras de urbanización o habilitación con infraestructura primaria; y
 
@@ -2491,7 +2495,7 @@ El Estado y los Municipios podrán transmitir a organismos públicos cuyo objeto
 
 El organismo promotor oficial de la vivienda de urbanización progresiva en el Estado, podrá adquirir y enajenar predios para destinarlos a programas de vivienda de interés social y de autoconstrucción, incluido su equipamiento urbano y las áreas verdes correspondientes mediante la autorización técnica de la Secretaría, para que se otorgue con las condiciones siguientes:
 
-I. La adquisición o enajenación esté prevista en el correspondiente plan operativo anual autorizado;
+I. La adquisición o enajenación esté prevista en el correspondiente plan operativo anual autorizado;
 
 II. Sea compatible con lo previsto en los planes y programas de desarrollo urbano y vivienda;
 
@@ -2507,13 +2511,13 @@ La asignación o enajenación de suelo de propiedad estatal o municipal, para la
 
 I. Las condiciones de pago se determinarán en atención al ingreso de los solicitantes;
 
-II. El tamaño y el frente de los lotes para la vivienda de interés social y de autoconstrucción no podrá́ ser inferior al mínimo establecido en esta Ley;
+II. El tamaño y el frente de los lotes para la vivienda de interés social y de autoconstrucción no podrá ser inferior al mínimo establecido en esta Ley;
 
-III. El precio máximo de venta de los lotes no excederá́ del que señale el organismo promotor oficial de la vivienda de urbanización progresiva del Estado; y
+III. El precio máximo de venta de los lotes no excederá del que señale el organismo promotor oficial de la vivienda de urbanización progresiva del Estado; y
 
 IV. Cumplir con las normas de planeación urbana y demás disposiciones aplicables.
 
-Cuando en los términos del presente artículo se enajenen inmuebles de propiedad pública para la ejecución de programas de vivienda, la asignación de los mismos se hará́ mediante licitación pública de conformidad con las disposiciones legales estatales y municipales en materia de enajenación y disposición de bienes públicos, constituyéndose con los recursos obtenidos un fondo para adquisición de nuevas reservas.
+Cuando en los términos del presente artículo se enajenen inmuebles de propiedad pública para la ejecución de programas de vivienda, la asignación de los mismos se hará mediante licitación pública de conformidad con las disposiciones legales estatales y municipales en materia de enajenación y disposición de bienes públicos, constituyéndose con los recursos obtenidos un fondo para adquisición de nuevas reservas.
 
 ###### Artículo 127.
 
@@ -2537,13 +2541,13 @@ Las dependencias o entidades estatales o municipales que enajenen vivienda o sue
 
 ###### Artículo 129.
 
-La regularización de la tenencia de la tierra, cualquiera que sea el régimen jurídico de tenencia, se sujetará a las normas de la presente Ley, así como las contenidas en los planes y programas de desarrollo urbano aplicables.
+La regularización de la tenencia de la tierra, cualquiera que sea el régimen jurídico de tenencia, se sujetará a las normas de la presente Ley, así como las contenidas en los planes y programas de desarrollo urbano aplicables.
 
-La regularización de la tenencia de la tierra para su incorporación al desarrollo urbano deberá sujetarse invariablemente a las disposiciones de planeación urbana y derivarse como una acción de mejoramiento urbano señalada en el plan de desarrollo urbano municipal correspondiente, con la finalidad de que se dé un crecimiento urbano ordenado y que los beneficiarios cuenten con el título de propiedad del área que les corresponda, sujetándose a las reglas y procedimientos de este capítulo.
+La regularización de la tenencia de la tierra para su incorporación al desarrollo urbano deberá sujetarse invariablemente a las disposiciones de planeación urbana y derivarse como una acción de mejoramiento urbano señalada en el plan de desarrollo urbano municipal correspondiente, con la finalidad de que se dé un crecimiento urbano ordenado y que los beneficiarios cuenten con el título de propiedad del área que les corresponda, sujetándose a las reglas y procedimientos de este capítulo.
 
 Lo dispuesto en el párrafo anterior será aplicable inclusive a la tenencia de la tierra sujeta al régimen agrario, tal como lo dispone la Ley de la materia.
 
-El Estado promoverá la coordinación necesaria con el Gobierno Federal para asegurar el ejercicio de las atribuciones locales de regulación y control urbano en la constitución de las zonas de urbanización ejidal, así́ como en los procesos de privatización y extinción del régimen ejidal o comunal que contempla la Ley Agraria.
+El Estado promoverá la coordinación necesaria con el Gobierno Federal para asegurar el ejercicio de las atribuciones locales de regulación y control urbano en la constitución de las zonas de urbanización ejidal, así como en los procesos de privatización y extinción del régimen ejidal o comunal que contempla la Ley Agraria.
 
 ###### Artículo 130.
 
@@ -2553,19 +2557,19 @@ La regularización de la tenencia de la tierra como una acción de mejoramiento 
 
 ###### Artículo 131.
 
-La autoridad competente se abstendrá de dar trámite a solicitudes de regularización de la tierra en predios que previamente hayan sido ocupados irregularmente o invadidos por terceros, salvo que exista dictamen favorable de organismo o instancia de gobierno y/o denuncia o querella en contra de los presuntos invasores, en cuyo caso la autoridad esperará a que la resolución definitiva sea dictada por la autoridad jurisdiccional, sin perjuicio de que el particular cumpla con lo establecido en esta Ley.
+La autoridad competente se abstendrá de dar trámite a solicitudes de regularización de la tierra en predios que previamente hayan sido ocupados irregularmente o invadidos por terceros, salvo que exista dictamen favorable de organismo o instancia de gobierno y/o denuncia o querella en contra de los presuntos invasores, en cuyo caso la autoridad esperará a que la resolución definitiva sea dictada por la autoridad jurisdiccional, sin perjuicio de que el particular cumpla con lo establecido en esta Ley.
 
 ###### Artículo 132.
 
-La regularización de la tenencia de la tierra en el territorio del Estado se sujetará a las siguientes normas:
+La regularización de la tenencia de la tierra en el territorio del Estado se sujetará a las siguientes normas:
 
-I. Se ajustará a lo que establezcan los planes o programas de desarrollo urbano aplicables;
+I. Se ajustará a lo que establezcan los planes o programas de desarrollo urbano aplicables;
 
 II. Estar ubicados en áreas factibles de urbanizar y en ningún caso podrá regularizarse la tenencia de la tierra ubicada en áreas o zonas de riesgo o de preservación ecológica, de conformidad con lo que señalen los planes o programas de desarrollo urbano correspondientes;
 
 III. La regularización será promovida por el Estado a través de sus organismos o áreas competentes, quienes darán cumplimiento de las obligaciones establecidas en esta Ley;
 
-IV. Que se trate de asentamientos humanos que tengan un mínimo de diez años de haberse formado, lo cual deberá́ acreditarse fehacientemente ante la autoridad municipal con las documentales públicas y privadas correspondientes;
+IV. Que se trate de asentamientos humanos que tengan un mínimo de diez años de haberse formado, lo cual deberá acreditarse fehacientemente ante la autoridad municipal con las documentales públicas y privadas correspondientes;
 
 V. Solo podrán ser beneficiarios de la regularización quienes ocupen un predio y no sean propietarios de otro inmueble en el territorio estatal, teniendo preferencia los poseedores de buena fe, de acuerdo a la antigüedad de la posesión cuando el asentamiento humano irregular se haya formado por invasión;
 
@@ -2573,11 +2577,11 @@ VI. Ninguna persona podrá resultar beneficiada por la regularización con más 
 
 VII. Los precios de venta para los lotes tipo se fijarán atendiendo a sus costos reales, a la oferta de desarrollos legítimos, a la capacidad económica de los adquirentes, y para el caso de lotes mayores o dedicados a otros usos, atendiendo a su valor comercial;
 
-VIII. El ancho mínimo de las vías locales se analizará en cada caso a fin de ajustarlo en lo posible a la norma correspondiente, siempre que no implique ningún riesgo de ningún tipo para las personas o sus bienes y sea factible, técnica y financieramente, la introducción de los servicios básicos;
+VIII. El ancho mínimo de las vías locales se analizará en cada caso a fin de ajustarlo en lo posible a la norma correspondiente, siempre que no implique ningún riesgo de ningún tipo para las personas o sus bienes y sea factible, técnica y financieramente, la introducción de los servicios básicos;
 
 IX. Para su autorización los lotes tendrán una superficie en congruencia con las densidades previstas en los planes o programas de desarrollo urbano o en su defecto de los lotes promedio de las áreas colindantes, o menores, siempre y cuando en ellos habite una familia;
 
-X. La ejecución de las obras de urbanización que se requieran, se hará de manera progresiva con cargo a los propios adquirentes de los lotes, a través del organismo promotor del desarrollo, quien se constituye en responsable solidario del buen resultado del proyecto, quien promoverá y apoyará los programas de autoconstrucción técnicamente dirigidos, dichas obras serán entregadas a los Municipios correspondientes para su administración;
+X. La ejecución de las obras de urbanización que se requieran, se hará de manera progresiva con cargo a los propios adquirentes de los lotes, a través del organismo promotor del desarrollo, quien se constituye en responsable solidario del buen resultado del proyecto, quien promoverá y apoyará los programas de autoconstrucción técnicamente dirigidos, dichas obras serán entregadas a los Municipios correspondientes para su administración;
 
 XI. Las obras de infraestructura y urbanización necesarias deberán ser realizadas en su totalidad en un término que no deberá exceder de diez años;
 
@@ -7103,7 +7107,7 @@ El Estado y los Municipios, promoverán la participación ciudadana en todas las
 
 Las autoridades deberán promover la participación social al menos en las materias siguientes:
 
-I. La formulación, seguimiento y evaluación del cumplimiento de los planes o programas de Desarrollo Urbano y sus modificaciones, así́ como en aquellos mecanismos de planeación simplificada, en los términos de esta Ley;
+I. La formulación, seguimiento y evaluación del cumplimiento de los planes o programas de Desarrollo Urbano y sus modificaciones, así como en aquellos mecanismos de planeación simplificada, en los términos de esta Ley;
 
 II. La supervisión del financiamiento, construcción y operación de proyectos de infraestructura, equipamiento y prestación de servicios públicos urbanos;
 
@@ -7125,9 +7129,9 @@ y Rendición de Cuentas
 
 Constituye un derecho de las personas obtener información oportuna, veraz, pertinente, completa y en formatos abiertos de las disposiciones de planeación urbana y zonificación que regulan el aprovechamiento de predios en sus propiedades, Barrios y colonias.
 
-Las autoridades de los tres órdenes de gobierno tienen la obligación de informar con oportunidad y veracidad de tales disposiciones, así́ como de reconocer y respetar las formas de organización social, de conformidad con la legislación correspondiente aplicable en materia de transparencia y acceso a la información pública.
+Las autoridades de los tres órdenes de gobierno tienen la obligación de informar con oportunidad y veracidad de tales disposiciones, así como de reconocer y respetar las formas de organización social, de conformidad con la legislación correspondiente aplicable en materia de transparencia y acceso a la información pública.
 
-Por su parte, es obligación de las autoridades difundir y poner a disposición para su consulta en medios remotos y físicos la información relativa a los planes y programas de ordenamiento territorial, Desarrollo Urbano y Metropolitano aprobados, validados y registrados, así́ como los datos relativos a las autorizaciones, inversiones y proyectos en la materia, resguardando en su caso los datos personales protegidos por las Leyes correspondientes. Que deberá publicarse en los 10 días hábiles a partir de su emisión.
+Por su parte, es obligación de las autoridades difundir y poner a disposición para su consulta en medios remotos y físicos la información relativa a los planes y programas de ordenamiento territorial, Desarrollo Urbano y Metropolitano aprobados, validados y registrados, así como los datos relativos a las autorizaciones, inversiones y proyectos en la materia, resguardando en su caso los datos personales protegidos por las Leyes correspondientes. Que deberá publicarse en los 10 días hábiles a partir de su emisión.
 
 ###### Artículo 428.
 
@@ -7147,9 +7151,9 @@ Se promoverá programas permanentes de capacitación en las materias de esta Ley
 
 La Secretaría establecerá los lineamientos para la certificación de especialistas en gestión territorial, que coadyuven y tengan una participación responsable en el proceso de evaluación del impacto territorial, así como en otros temas para el cumplimiento y aplicación del presente ordenamiento.
 
-Se impulsará programas y apoyos para la mejora regulatoria en la administración y gestión del desarrollo urbano que propicien la uniformidad en trámites, permisos y autorizaciones en la materia, para disminuir sus costos, tiempos e incrementar la transparencia.
+Se impulsará programas y apoyos para la mejora regulatoria en la administración y gestión del desarrollo urbano que propicien la uniformidad en trámites, permisos y autorizaciones en la materia, para disminuir sus costos, tiempos e incrementar la transparencia.
 
-Igualmente fomentará la adopción de tecnologías de la información y comunicación en los procesos administrativos que se relacionen con la gestión y administración territorial y los servicios urbanos.
+Igualmente fomentará la adopción de tecnologías de la información y comunicación en los procesos administrativos que se relacionen con la gestión y administración territorial y los servicios urbanos.
 
 #### Capítulo Cuarto · Observatorios Ciudadanos
 
@@ -7179,7 +7183,7 @@ VII. Compartir información y conocimientos con todos los interesados en el Desa
 
 VIII. Garantizar la interoperabilidad y la consulta pública remota de los sistemas de información.
 
-Las entidades federativas establecerán las regulaciones específicas a que se sujetará la creación y operación de observatorios urbanos y para el ordenamiento territorial con base en esta Ley.
+Las entidades federativas establecerán las regulaciones específicas a que se sujetará la creación y operación de observatorios urbanos y para el ordenamiento territorial con base en esta Ley.
 
 ## TRANSITORIOS
 

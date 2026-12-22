@@ -1362,7 +1362,7 @@ En el procedimiento de constitución de estas garantías se observarán en cuant
 
 Artículo primero.- El cobro de los derechos, así como las tasas, cuotas y tarifas aplicables a los servicios que a la fecha de la publicación de la presente Ley, no hayan sido transferidos formalmente al Ayuntamiento por el Gobierno del Estado, entrarán en vigor hasta la celebración del convenio respectivo.
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 

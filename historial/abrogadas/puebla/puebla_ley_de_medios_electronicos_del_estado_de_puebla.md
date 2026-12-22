@@ -569,7 +569,7 @@ Las sanciones por infracciones administrativas serán independientes de las de o
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, que expide la LEY DE MEDIOS ELECTRÓNICOS DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el 9 de mayo de 2012, Número 4 Quinta Sección, Tomo CDXLV).
+**(Del DECRETO del Honorable Congreso del Estado, que expide la LEY DE MEDIOS ELECTRÓNICOS DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el 9 de mayo de 2012, Número 4 Quinta Sección, Tomo CDXLV).**
 
 ARTÍCULO PRIMERO.- La presente Ley entrará en vigor al día hábil siguiente de su publicación en el Periódico Oficial del Estado.
 

@@ -4,7 +4,7 @@ slug: puebla_ley_de_adquisiciones_arrendamientos_y_servicios_del_sector_publico_
 kind: ley
 jurisdiction: Puebla
 last_reform: '2024-03-13'
-articles: 170
+articles: 172
 source: https://ojp.puebla.gob.mx/media/k2/attachments/Ley_de_Adquisiciones_Arrendamientos_y_Servicios_del_Sector_Publico_Estatal_y_Municipal_T6_13032024.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
@@ -53,6 +53,8 @@ X. La automatización y simplificación de los procesos administrativos e inform
 ###### Artículo 3.
 
 La aplicación de esta Ley corresponde, en sus respectivas competencias y jurisdicciones, al Gobernador del Estado, a través de la Secretaría de Administración y la Secretaría de la Función Pública, y a los Ayuntamientos, a través de los Presidentes Municipales, las Contralorías Municipales y las áreas encargadas de los servicios administrativos de cada Gobierno Municipal; lo anterior sin perjuicio de las atribuciones que esta Ley confiera de manera específica a otras dependencias y entidades.
+
+*Fracción reformada el 16/mar/2005.*
 
 *Fracción reformada el 31/dic/2007.*
 
@@ -192,6 +194,8 @@ Sólo podrá convenirse compromiso arbitral respecto de aquéllas controversias 
 
 Lo dispuesto por este artículo se aplicará a las entidades paraestatales y paramunicipales, excepto si sus ordenamientos de creación regulan de manera expresa la forma en que podrán resolver sus controversias.
 
+*Párrafo reformado el 16/mar/2005.*
+
 *Párrafo reformado el 18/ene/2021.*
 
 *Párrafo reformado el 16/mar/2005 y el 18/ene/2021.*
@@ -246,6 +250,8 @@ EXCEPCIONES AL PROCEDIMIENTO DE LICITACIÓN PÚBLICA
 
 En los supuestos que de manera excepcional prevé esta Sección, las dependencias y las entidades, bajo la responsabilidad de sus titulares y con sujeción a las formalidades que los mismos preceptos
 
+*Párrafo reformado el 16/mar/2005.*
+
 *Artículo reformado el 16/mar/2005.*
 
 *Artículo adicionado el 22/ene/2020 y derogado el 22/sep/2021.*
@@ -287,6 +293,8 @@ IV. Derivado de caso fortuito o fuerza mayor, no sea posible obtener bienes o se
 V. Se hubiere rescindido el contrato respectivo por causas imputables al proveedor que hubiere resultado ganador en una licitación; en estos casos la Secretaría o Comité Municipal verificará si existen otra u otras proposiciones aceptables, en cuyo caso deberá adjudicar el contrato al licitante que haya presentado la siguiente proposición solvente más baja, siempre que la diferencia en precio con respecto a la propuesta que inicialmente hubiere resultado ganadora no sea superior al monto autorizado;
 
 VI. No existan por lo menos tres proveedores idóneos, previa investigación que al efecto se hubiere realizado, o se realicen dos
+
+*Párrafo reformado el 16/mar/2005.*
 
 *Párrafo adicionado el 30/mar/2012.*
 
@@ -670,7 +678,9 @@ Las especificaciones técnicas para la selección y adquisición o arrendamiento
 
 Las dependencias y entidades o los Ayuntamientos, en su caso, previamente al arrendamiento de bienes muebles, deberán realizar los estudios de factibilidad, considerando la posible adquisición mediante arrendamiento con opción a compra. De estipularse esta condición en el contrato, la misma deberá ejercerse invariablemente.
 
-Aetículo 49 Bis Para determinar la conveniencia de la adquisición de bienes muebles usados o reconstruidos, la Secretaría o el Comité Municipal respectivo deberán realizar un estudio de costo beneficio, con el que se demuestre la conveniencia de su adquisición comparativamente con bienes nuevos; el citado estudio deberá efectuarse mediante avalúo conforme a las disposiciones aplicables, expedido dentro de los seis meses previos, cuando el bien tenga un valor superior a cien mil veces el salario mínimo general vigente para el Estado de Puebla, el cual deberá integrarse al expediente de la contratación respectiva.
+###### Artículo 49 Bis.
+
+Para determinar la conveniencia de la adquisición de bienes muebles usados o reconstruidos, la Secretaría o el Comité Municipal respectivo deberán realizar un estudio de costo beneficio, con el que se demuestre la conveniencia de su adquisición comparativamente con bienes nuevos; el citado estudio deberá efectuarse mediante avalúo conforme a las disposiciones aplicables, expedido dentro de los seis meses previos, cuando el bien tenga un valor superior a cien mil veces el salario mínimo general vigente para el Estado de Puebla, el cual deberá integrarse al expediente de la contratación respectiva.
 
 ###### Artículo 50.
 
@@ -703,6 +713,8 @@ En los procedimientos de adjudicación y contratación de carácter nacional e i
 En la planeación de las adquisiciones, arrendamientos y servicios, el sector público deberá ajustarse a:
 
 *Párrafo adicionado el 31/dic/2007.*
+
+*Párrafo reformado el 16/mar/2005.*
 
 *Párrafo reformado el 18/ene/2021.*
 
@@ -877,6 +889,10 @@ Se entenderá que existe fraccionamiento cuando los montos autorizados por los o
 III. En los casos de arrendamientos y de prestación de servicios, se podrán llevar a cabo los mismos procedimientos cuando el monto de una mensualidad corresponda a un doceavo de los límites señalados; pero si no existieren mensualidades, se tomarán como base los límites indicados para cada operación; y
 
 IV. Los montos máximos y límites, se fijarán atendiendo a la cuantía de la adquisición, arrendamiento y servicio, y en función de la
+
+*Fracción reformada el 16/mar/2005.*
+
+*Fracción reformada el 16/mar/2005.*
 
 *Párrafo adicionado el 31/dic/2007.*
 
@@ -1177,6 +1193,8 @@ La convocante, para hacer la evaluación de las proposiciones referidas en el ar
 I. No serán objeto de evaluación, las condiciones establecidas en la convocatoria que tengan señalada la característica de no esenciales, de manera que la inobservancia por parte de los licitantes respecto a dichas condiciones o requisitos no será motivo para desechar sus propuestas;
 
 II. En la evaluación de las propuestas, en ningún caso podrán utilizarse mecanismos de puntos o porcentajes, excepto cuando se trate de servicios, en los que se demuestre la conveniencia de aplicar dichos mecanismos para evaluar objetivamente la solvencia de las propuestas, de acuerdo con los lineamientos que para tal efecto emita la Secretaría o el Comité Municipal respectivo;
+
+*Párrafo reformado el 16/mar/2005.*
 
 *Párrafo reformado el 30/ago/2002.*
 
@@ -1610,6 +1628,8 @@ IV. Cuando los servicios a contratar tengan por objeto la promoción a la cultur
 
 La garantía de cumplimiento del contrato deberá presentarse a más tardar dentro de los cinco días naturales siguientes al que se firme, salvo que la entrega de los bienes o la prestación de los servicios se realice dentro del citado plazo, en tanto que la correspondiente al anticipo se presentará previamente a la entrega de éste, a más tardar en la fecha en que se firme el contrato.
 
+*Párrafo reformado el 16/mar/2005.*
+
 *Fracción reformada el 31/dic/2007.*
 
 *Fracción reformada el 31/dic/2007.*
@@ -1804,7 +1824,9 @@ XVI. Los demás que de acuerdo a la naturaleza de los servicios a contratar, res
 
 Para el caso de que en el Contrato se prevea que el precio se encontrará sujeto a ajustes anuales, deberá establecerse la metodología de comprobación de incrementos, así como el mecanismo de ajuste y/o el índice o índices aplicables.
 
-Artículo 130-Ñ El Contrato podrá prever la posibilidad de que el Proveedor subcontrate alguno o varios de los servicios materia del proyecto para prestación de servicios a largo plazo, especificando, en su caso, las garantías de cumplimiento que los contratistas o subcontratistas o proveedores de éste, deban otorgar.
+###### Artículo 130-Ñ.
+
+El Contrato podrá prever la posibilidad de que el Proveedor subcontrate alguno o varios de los servicios materia del proyecto para prestación de servicios a largo plazo, especificando, en su caso, las garantías de cumplimiento que los contratistas o subcontratistas o proveedores de éste, deban otorgar.
 
 ###### Artículo 130-O.
 
@@ -1881,6 +1903,8 @@ Para los efectos de la revisión a que se refiere este artículo, las Dependenci
 ###### Artículo 134.
 
 Las Secretarías, las Contralorías Municipales y los Comités Municipales podrán verificar la calidad de las especificaciones de los bienes muebles, a través de los laboratorios, instituciones educativas y de investigación, empresas o personas que ellos mismos determinen y que podrán ser aquéllos con los que cuente el Estado o el Municipio
+
+*Párrafo reformado el 16/mar/2005.*
 
 *Párrafo reformado el 16/mar/2005 y el 18/ene/2021.*
 
@@ -2102,7 +2126,7 @@ La Secretaría de la Función Pública dará seguimiento a los acuerdos de volun
 
 ## TRANSITORIOS
 
-(Del Decreto que expide la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público Estatal y Municipal; publicado en el Periódico Oficial del Estado, el viernes 9 de febrero de 2001, Número 3, Segunda Sección, Tomo CCCX).
+**(Del Decreto que expide la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público Estatal y Municipal; publicado en el Periódico Oficial del Estado, el viernes 9 de febrero de 2001, Número 3, Segunda Sección, Tomo CCCX).**
 
 Artículo primero. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2142,7 +2166,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 **TRANSITORIOS**
 
-(Del Decreto por virtud del cual Se reforman el párrafo segundo del artículo 19, las fracciones VI y VII del 20, el 23, el 25, la fracción III del 26, el 28, el párrafo primero y las fracciones II, III y IV del 29, la fracción VII del 37, la fracción XI del 39, el 40, 52, 54, 58, las fracciones I y II del 63, párrafo primero del 74, la fracción IV del 77, la fracción II del 79, la fracción XX del 80, el párrafo primero y la fracción II del 81, el párrafo segundo del 83, el 84, el párrafo primero y la fracción I del 87, la fracción I del 98, el párrafo primero del 103, las fracciones IV y IX del 107, el 110, las fracciones I, II y III del 122; y se adicionan un párrafo segundo al artículo 8, la fracción XIV y un penúltimo párrafo al 20, la fracción V al 29, las fracciones XI y XII al 31, un último párrafo al 34, las fracciones VIII y IX al 37, la fracción XII al 39, el artículo 40 Bis, el 40 Ter, las fracciones IX, X, XI, XII y XIII al 45, un párrafo segundo a la fracción II del 68, un último párrafo al 133, todos de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público Estatal y Municipal; publicado en el Periódico Oficial del Estado, el viernes 30 de agosto de 2002, Número 13, Tercera Sección, Tomo CCCXXVIII).
+**(Del Decreto por virtud del cual Se reforman el párrafo segundo del artículo 19, las fracciones VI y VII del 20, el 23, el 25, la fracción III del 26, el 28, el párrafo primero y las fracciones II, III y IV del 29, la fracción VII del 37, la fracción XI del 39, el 40, 52, 54, 58, las fracciones I y II del 63, párrafo primero del 74, la fracción IV del 77, la fracción II del 79, la fracción XX del 80, el párrafo primero y la fracción II del 81, el párrafo segundo del 83, el 84, el párrafo primero y la fracción I del 87, la fracción I del 98, el párrafo primero del 103, las fracciones IV y IX del 107, el 110, las fracciones I, II y III del 122; y se adicionan un párrafo segundo al artículo 8, la fracción XIV y un penúltimo párrafo al 20, la fracción V al 29, las fracciones XI y XII al 31, un último párrafo al 34, las fracciones VIII y IX al 37, la fracción XII al 39, el artículo 40 Bis, el 40 Ter, las fracciones IX, X, XI, XII y XIII al 45, un párrafo segundo a la fracción II del 68, un último párrafo al 133, todos de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público Estatal y Municipal; publicado en el Periódico Oficial del Estado, el viernes 30 de agosto de 2002, Número 13, Tercera Sección, Tomo CCCXXVIII).**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2158,7 +2182,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del Decreto por virtud del cual se reforma la fracción IV del artículo 2, el primer párrafo del 3, la fracción XX del 6; el párrafo segundo del 8, el párrafo segundo del 10, el 13, el primer párrafo del 15, el 16, el 18, el primer y segundo párrafo y la fracción V del 20, el primer párrafo del 21, el 23, el primer y tercer párrafo del 24, el 25; el primer párrafo del 26, el 27, el 28, el primer y último párrafo y la fracción V del 29, el 30, el primer párrafo del 31, el 42, el 44, las fracciones II, IX, X, XI, XII y XIII del 45, el 46, el primer párrafo y los incisos a) y b) de la fracción IV del 47, el primer párrafo del 51, el primer párrafo del 55, el 56, el 61, el 64, el primer párrafo del 65, el 66; las fracciones I, III, IV y V del 67; el párrafo segundo de la fracción II del 68, el 69, el primer párrafo del 74, el primer párrafo y la fracción IV del 77, el primer párrafo del 78, la fracción I del 79, la fracción I del 80, la fracción III del 81, el segundo párrafo del 82; las fracciones I y VI del 85, el primer párrafo del 86, la fracción II del 87, el primer y tercer párrafo del 88, el 89, el 90, el 91, el primer párrafo del 92, el 93, el 95, la fracción VI del 96, las fracciones I y II del 98, el primer párrafo y la fracción I del 99, el primer párrafo y la fracción I del 100, el 101, el primer párrafo del 103, la fracción IV del 107, el primer párrafo del 127, el primer párrafo del 130, el primer párrafo del 131, el segundo párrafo del 132, el primer y segundo párrafo del 133, el primer párrafo del 134, el segundo párrafo del 135, los párrafos segundo, tercero y cuarto del 136, el último párrafo del 145 y la fracción V del 147; SE DEROGA la fracción IV del artículo 6; el Capítulo I del Título Segundo; los artículos 33, 34, 35, 36, 37, 38, 39, 40, 40 Bis, 40 Ter y 41; todos de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público Estatal y Municipal; publicado en el Periódico Oficial del Estado, el miércoles 16 de marzo de 2005, Número 7, Cuarta Sección, Tomo CCCLIX).
+**(Del Decreto por virtud del cual se reforma la fracción IV del artículo 2, el primer párrafo del 3, la fracción XX del 6; el párrafo segundo del 8, el párrafo segundo del 10, el 13, el primer párrafo del 15, el 16, el 18, el primer y segundo párrafo y la fracción V del 20, el primer párrafo del 21, el 23, el primer y tercer párrafo del 24, el 25; el primer párrafo del 26, el 27, el 28, el primer y último párrafo y la fracción V del 29, el 30, el primer párrafo del 31, el 42, el 44, las fracciones II, IX, X, XI, XII y XIII del 45, el 46, el primer párrafo y los incisos a) y b) de la fracción IV del 47, el primer párrafo del 51, el primer párrafo del 55, el 56, el 61, el 64, el primer párrafo del 65, el 66; las fracciones I, III, IV y V del 67; el párrafo segundo de la fracción II del 68, el 69, el primer párrafo del 74, el primer párrafo y la fracción IV del 77, el primer párrafo del 78, la fracción I del 79, la fracción I del 80, la fracción III del 81, el segundo párrafo del 82; las fracciones I y VI del 85, el primer párrafo del 86, la fracción II del 87, el primer y tercer párrafo del 88, el 89, el 90, el 91, el primer párrafo del 92, el 93, el 95, la fracción VI del 96, las fracciones I y II del 98, el primer párrafo y la fracción I del 99, el primer párrafo y la fracción I del 100, el 101, el primer párrafo del 103, la fracción IV del 107, el primer párrafo del 127, el primer párrafo del 130, el primer párrafo del 131, el segundo párrafo del 132, el primer y segundo párrafo del 133, el primer párrafo del 134, el segundo párrafo del 135, los párrafos segundo, tercero y cuarto del 136, el último párrafo del 145 y la fracción V del 147; SE DEROGA la fracción IV del artículo 6; el Capítulo I del Título Segundo; los artículos 33, 34, 35, 36, 37, 38, 39, 40, 40 Bis, 40 Ter y 41; todos de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público Estatal y Municipal; publicado en el Periódico Oficial del Estado, el miércoles 16 de marzo de 2005, Número 7, Cuarta Sección, Tomo CCCLIX).**
 
 ARTÍCULO PRIMERO.- El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor el día 1 de abril de 2005.
 
@@ -2180,7 +2204,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del Decreto por virtud del cual se reforman y adicionan diversas disposiciones de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público Estatal y Municipal; publicado en el Periódico Oficial del Estado, el lunes 31 de diciembre de 2007, Número 13, Novena Sección, Tomo CCCXCII).
+**(Del Decreto por virtud del cual se reforman y adicionan diversas disposiciones de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público Estatal y Municipal; publicado en el Periódico Oficial del Estado, el lunes 31 de diciembre de 2007, Número 13, Novena Sección, Tomo CCCXCII).**
 
 Primero. El presente Decreto entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2194,7 +2218,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del Decreto por virtud del cual Se ADICIONA un segundo párrafo a las fracciones I y VII del artículo 20, de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público Estatal y Municipal; publicado en el Periódico Oficial del Estado, el viernes 30 de marzo de 2012, Número 12, Séptima Sección, Tomo CDXLIII).
+**(Del Decreto por virtud del cual Se ADICIONA un segundo párrafo a las fracciones I y VII del artículo 20, de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público Estatal y Municipal; publicado en el Periódico Oficial del Estado, el viernes 30 de marzo de 2012, Número 12, Séptima Sección, Tomo CDXLIII).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2206,7 +2230,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del Decreto por virtud del cual se reforman el artículo 19, el 22, el primer párrafo del 42, el 54, el 60 y el 148 y se adiciona el artículo 49 Bis, y un tercer párrafo al 82, todos de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público Estatal y Municipal; publicado en el Periódico Oficial del Estado, el viernes 2 de agosto de 2013, Número 1, Tercera Sección, Tomo CDLX).
+**(Del Decreto por virtud del cual se reforman el artículo 19, el 22, el primer párrafo del 42, el 54, el 60 y el 148 y se adiciona el artículo 49 Bis, y un tercer párrafo al 82, todos de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público Estatal y Municipal; publicado en el Periódico Oficial del Estado, el viernes 2 de agosto de 2013, Número 1, Tercera Sección, Tomo CDLX).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2218,7 +2242,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2232,7 +2256,7 @@ C. DIÓDORO HUMBERTO CARRASCO ALTAMIRANO. Rúbrica. El Encargado de Despacho de 
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona el artículo 16 Bis de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público Estatal y Municipal; así como reforma el artículo 27 Bis y adiciona el artículo 42 Bis de la Ley de Obra Pública y Servicios Relacionados con la Misma para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 22 de enero de 2020, Número 15, Tercera Sección, Tomo DXXXVII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona el artículo 16 Bis de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público Estatal y Municipal; así como reforma el artículo 27 Bis y adiciona el artículo 42 Bis de la Ley de Obra Pública y Servicios Relacionados con la Misma para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 22 de enero de 2020, Número 15, Tercera Sección, Tomo DXXXVII).**
 
 PRIMERO. El presente Decreto entrará en vigor a los seis meses siguientes de su publicación en el Periódico Oficial del Estado.
 
@@ -2246,7 +2270,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma diversas disposiciones de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público Estatal y Municipal; publicado en el Periódico Oficial del Estado, el lunes 18 de enero de 2021, Número 11, Tercera Sección, Tomo DXLIX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma diversas disposiciones de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público Estatal y Municipal; publicado en el Periódico Oficial del Estado, el lunes 18 de enero de 2021, Número 11, Tercera Sección, Tomo DXLIX).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.
 
@@ -2258,7 +2282,7 @@ Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III 
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que deroga el artículo 16 Bis de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público Estatal y Municipal; así mismo deroga el artículo 42 Bis de la Ley de Obra Pública y Servicios Relacionados con la Misma para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 22 de septiembre de 2021, Número 12, Edición Vespertina, Tomo DLVII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que deroga el artículo 16 Bis de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público Estatal y Municipal; así mismo deroga el artículo 42 Bis de la Ley de Obra Pública y Servicios Relacionados con la Misma para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 22 de septiembre de 2021, Número 12, Edición Vespertina, Tomo DLVII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2306,7 +2330,7 @@ Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III 
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 22 de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público Estatal y Municipal; publicado en el Periódico Oficial del Estado, el jueves 22 de diciembre de 2022, Número 16, Trigésima Quinta Sección, Tomo DLXXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 22 de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público Estatal y Municipal; publicado en el Periódico Oficial del Estado, el jueves 22 de diciembre de 2022, Número 16, Trigésima Quinta Sección, Tomo DLXXII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2318,7 +2342,7 @@ Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el segundo párrafo del artículo 46, la fracción VII del artículo 55, la denominación de la Sección Uno del Capítulo I del Título Cuarto, las fracciones I y II del artículo 63, el 64 y el 66, y adiciona la fracción XIX Bis al artículo 6, un tercer párrafo al 46 y la fracción III al 63, todos de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público Estatal y Municipal; publicado en el Periódico Oficial del Estado, el miércoles 13 de marzo de 2024, Número 9, Tomo DLXXXVII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el segundo párrafo del artículo 46, la fracción VII del artículo 55, la denominación de la Sección Uno del Capítulo I del Título Cuarto, las fracciones I y II del artículo 63, el 64 y el 66, y adiciona la fracción XIX Bis al artículo 6, un tercer párrafo al 46 y la fracción III al 63, todos de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público Estatal y Municipal; publicado en el Periódico Oficial del Estado, el miércoles 13 de marzo de 2024, Número 9, Tomo DLXXXVII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

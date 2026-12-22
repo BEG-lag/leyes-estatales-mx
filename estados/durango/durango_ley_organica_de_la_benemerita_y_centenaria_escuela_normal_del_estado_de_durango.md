@@ -472,19 +472,15 @@ El Gobernador Constitucional del Estado.- Héctor Mayagoitia Domínguez.- El Sec
 
 DECRETO 175. 53 LEGISLATURA. PERIÓDICO OFICIAL 1. FECHA 1977/07/03.
 
-\-----------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 50. 57 LEGISLATURA. PERIÓDICO OFICIAL 20. FECHA 1987/09/06.
 
 REFORMA EL ARTÍCULO 1, AGREGA EL ARTÍCULO 2 BIS.
-
-\------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO No. 469, LXV LEGISLATURA, PERIÓDICO OFICIAL No. 20, DE FECHA 10 DE MARZO DE 2013.
 
 ARTÍCULO ÚNICO: Se modifica el nombre de la Ley Orgánica de la Escuela Normal del Estado de Durango, la denominación del Capítulo II, Capítulo III, Capítulo III, Capítulo IV, Capítulo V, Capítulo VI, Capítulo IX, Capítulo X; se reforman los artículos 1, 2 bis, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35 y 36 de la Ley Orgánica de la Escuela Normal del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 

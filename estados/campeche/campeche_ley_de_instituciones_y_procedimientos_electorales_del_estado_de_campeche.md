@@ -134,8 +134,6 @@ Es derecho de la ciudadanía campechana constituir partidos políticos y agrupac
 
 Es obligación de la ciudadanía campechana integrar las mesas directivas de casillas, libre de discriminación alguna por razones de género, discapacidad o por ser parte de una comunidad o pueblo indígena, en los términos de esta Ley de Instituciones.
 
-.
-
 *Nota: Se reformó mediante decreto 135 de la LXIII Legislatura, publicado en el P.O 1185 Segunda Sección de fecha 29 de mayo de 2020.*
 
 ###### ARTÍCULO 9º.
@@ -275,8 +273,6 @@ Si se declarase nula la elección de Gobernador, se estará a lo dispuesto en el
 En el caso de vacantes de miembros del Congreso electos por el principio de Mayoría Relativa, la propia asamblea legislativa convocará a elecciones extraordinarias.
 
 Las vacantes de las diputaciones, asignados por el principio de Representación Proporcional, serán cubiertas por candidaturas del mismo Partido Político y género que les sigan en el orden de la lista respectiva, después de habérsele asignado las diputaciones que le hubieren correspondido.
-
-.
 
 *Nota: Se reformó mediante decreto 135 de la LXIII Legislatura, publicado en el P.O 1185 Segunda Sección de fecha 29 de mayo de 2020.*
 
@@ -7850,7 +7846,7 @@ C. Sandra Guadalupe Sánchez Díaz, Diputada Presidenta.- C. Fredy Fernando Mart
 
 DECRETO 184, QUE REFORMÓ LA DENOMINACIÓN DEL TITULO SEGUNDO “DE LOS ÓRGANOS CENTRALES DEL INSTITUTO ELECTORAL” PARA QUEDAR COMO TÍTULO SEGUNDO “DE LOS ÓRGANOS CENTRALES, DIRECCIONES EJECUTIVAS, ÓRGANOS TÉCNICOS, Y ÓRGANO INTERNO DE CONTROL DEL INSTITUTO ELECTORAL”; EL ARTÍCULO 266; LAS FRACCIONES V Y XXIV DEL ARTÍCULO 278; LAS FRACCIONES VI Y IX DEL ARTÍCULO 280; Y SE ADICIONA UN CAPÍTULO SEXTO DENOMINADO “DEL ÓRGANO INTERNO DE CONTROL” CON LOS ARTÍCULOS 290-1, 290-2, 290-3, 290- 4, 290-5, 290-6, 290-7, 290-8, 290-9, 290-10; Y SE DEROGA LA FRACCIÓN I DEL ARTÍCULO 257, EXPEDIDO POR LA LXII LEGISLATURA, PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO No. 0478 SEGUNDA SECCIÓN DE FECHA 13 DE JULIO DE 2017.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente hábil a la declaración de la conclusión del Proceso Electoral Estatal Ordinario 2017-2018.
 

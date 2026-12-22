@@ -526,8 +526,6 @@ En el caso de los municipios con población indígena originaria asentada en com
 
 Los Consejos Municipales y los intermunicipales, definirán los instrumentos y acciones provenientes de los diversos programas sectoriales y regionales, mismos que se integrarán al programa concurrente.
 
-.
-
 ###### Artículo 39.
 
 Ningún núcleo rural está obligado a pagar contraprestación alguna, en efectivo o especie, a los servidores de dependencias y entidades públicas con motivo de la tramitación de sus peticiones, salvo en aquellos casos que las disposiciones legales lo establezcan.
@@ -1382,7 +1380,7 @@ C.P. JOSÉ RAFAEL RÍOS MARTÍNEZ
 
 (rúbrica)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25538/LX/15
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25538/LX/15**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial El Estado de Jalisco.
 
@@ -1394,17 +1392,17 @@ CUARTO. La Ley de Ingresos del Gobierno del Estado para el ejercicio fiscal de 2
 
 QUINTO. Para efectos de este decreto, las credenciales únicas agroalimentarias que se expidan durante el año 2015 tendrán vigencia por tres años.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27283/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27283/LXII/19**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. La Secretaría del Trabajo y Previsión Social tendrá 180 días naturales para elaborar y presentar a los municipios el Convenio de Colaboración.
 
-TRANSITORIOS DEL DECRETO 28266/LXII/20
+**TRANSITORIOS DEL DECRETO 28266/LXII/20**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente al de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-TRANSITORIOS DEL DECRETO 28408/LXII/21
+**TRANSITORIOS DEL DECRETO 28408/LXII/21**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

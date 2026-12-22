@@ -14,6 +14,8 @@ audit_date: '2026-12-19'
 
 # Ley para Prevenir, Eliminar y Sancionar la Desaparición Forzada de Personas y la Desaparición por Particulares en la Ciudad de México
 
+#### CAPÍTULO I · Disposiciones Generales
+
 ###### Artículo 1.
 
 Las disposiciones de esta Ley son de orden público, interés social y de observancia general en la Ciudad de México.
@@ -64,7 +66,7 @@ Todos los habitantes y personas que se encuentren en la Ciudad de México sin di
 
 El gobierno de la Ciudad de México tendrá la obligación de crear instrumentos jurídicos de colaboración interinstitucional, así como de concertación con la sociedad civil, en los que se impulse la participación ciudadana de forma activa conforme a lo dispuesto en la ley de la materia, con el fin de que se generen políticas o acciones encaminadas a mecanismos de atención y protección, además de consolidar el sistema de información y difusión de las personas víctimas de los delitos previstos en la presente Ley.
 
-C A P Í T U L O I I D e l o s D e l i t o s
+#### CAPÍTULO II · De los Delitos
 
 ###### Artículo 7.
 
@@ -136,9 +138,7 @@ IV. Libere espontáneamente, durante las veinticuatro horas siguientes de la pri
 
 La obediencia jerárquica o el cumplimiento de un deber, en ningún momento y bajo ninguna circunstancia serán excluyentes ni atenuantes de la responsabilidad penal en que incurra al servidor público que comenta los delitos previstos en esta Ley.
 
-C A P Í T U L O I I I
-
-D e l a P r e v e n c i ó n , C a p a c i t a c i ó n y S e n s i b i l i z a c i ó n d e S e r v i d o r e s P ú b l i c o s
+#### CAPÍTULO III · De la Prevención, Capacitación y Sensibilización de Servidores Públicos
 
 ###### Artículo 17.
 
@@ -152,7 +152,7 @@ III. Que el o los servidores públicos que conozcan fehacientemente de hechos qu
 
 IV. Tácticas para la persecución de los delitos previstos en esta Ley.
 
-C A P Í T U L O I V D e l a D e c l a r a c i ó n d e A u s e n c i a p o r D e s a p a r i c i ó n
+#### CAPÍTULO IV · De la Declaración de Ausencia por Desaparición
 
 ###### Artículo 18.
 
@@ -198,9 +198,7 @@ La sentencia que declare la ausencia por desaparición, pone término a la relac
 
 La declaración de ausencia por desaparición de persona, sólo tendrá efectos de carácter civil de conformidad al presente Título; en este sentido, no producirá efectos de prescripción penal, ni eximirá a las autoridades de continuar con las investigaciones dirigidas al esclarecimiento de los hechos y la búsqueda de la víctima hasta que ésta o sus restos aparezcan y haya sido plenamente identificada.
 
-C A P Í T U L O V
-
-D e l a A d m i n i s t r a c i ó n d e l a I n f o r m a c i ó n s o b r e l a s P e r s o n a s D e s a p a r e c i d a s
+#### CAPÍTULO V · De la Administración de la Información sobre las Personas Desaparecidas
 
 ###### Artículo 29.
 
@@ -234,7 +232,7 @@ VI. En caso de fallecimiento de la persona desaparecida, las circunstancias y ca
 
 La Fiscalía General de Justicia del Distrito Federal de conformidad con lo que disponga su ley, la Secretaría de Seguridad Ciudadana de la Ciudad de México y el Tribunal Superior de Justicia de la Ciudad de México, intercambiarán y compartirán la información de personas que se encuentran desaparecidas con las Procuradurías o Fiscalías Generales de Justicia de los Estados, con demás autoridades colaboradoras y/o con la Procuraduría General de la República cuando así lo soliciten, para hacer más eficiente la localización de las víctimas de los delitos contemplados en esta ley, a través del Sistema de Información de Víctimas de Desaparición.
 
-C A P Í T U L O V I D e l a P r o t e c c i ó n y D e r e c h o s d e l a s V í c t i m a s
+#### CAPÍTULO VI · De la Protección y Derechos de las Víctimas
 
 ###### Artículo 34.
 
@@ -256,7 +254,7 @@ III. La compensación, la cual se otorgará por todos los perjuicios, sufrimient
 
 IV. Aquellas que se contemplen en otras disposiciones legales aplicables.
 
-C A P Í T U L O V I I D i s p o s i c i o n e s C o m p l e m e n t a r i a s
+#### CAPÍTULO VII · Disposiciones Complementarias
 
 ###### Artículo 37.
 
@@ -266,7 +264,7 @@ No podrán invocarse circunstancias de excepción, tales como el estado o amenaz
 
 El Gobierno de la Ciudad de México tiene la obligación a través del Jefe de Gobierno, encabezar el proceso de reparación del daño, a las víctimas directas y/o indirectas, así como el desarrollo y oportuna ejecución de acciones, programas y políticas públicas para prevenir este delito y castigar a los responsables.
 
-A R T Í C U L O S T R A N S I T O R I OS
+## TRANSITORIOS
 
 PRIMERO.- Publíquese el presente decreto en la Gaceta Oficial de la Ciudad de México, y para su mayor difusión publíquese en el Diario Oficial de la Federación.
 

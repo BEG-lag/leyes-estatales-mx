@@ -406,7 +406,7 @@ La Secretaría de la Contraloría del Gobierno del Estado de México y el órgan
 
 El órgano de gobierno, estará integrado por los integrantes del Comité Coordinador y será presidido por el Presidente del Comité de Participación Ciudadana.
 
-El órgano de gobierno, celebrará por lo menos seis sesiones ordinarias por año, además de las extraordinarias que se consideren convenientes para desahogar los asuntos de su competencia. Las sesiones serán convocadas por su Presidente o a propuesta de cuando menos cuatro integrantes de dicho órgano.
+El órgano de gobierno, celebrará por lo menos seis sesiones ordinarias por año, además de las extraordinarias que se consideren convenientes para desahogar los asuntos de su competencia. Las sesiones serán convocadas por su Presidente o a propuesta de cuando menos cuatro integrantes de dicho órgano.
 
 Para poder sesionar válidamente el órgano de gobierno requerirá la asistencia de la mayoría de sus integrantes. Sus acuerdos, resoluciones y determinaciones se tomarán por mayoría de votos de los integrantes presentes, en caso de empate, el Presidente tendrá voto de calidad.
 
@@ -794,7 +794,7 @@ III. Actualización y difusión de la información que sobre estas materias gene
 
 IV. La elaboración de informes trimestrales y un informe anual que contenga los avances y resultados del ejercicio de sus funciones y de la aplicación de políticas y programas en la materia.
 
-V. Elaboración y entrega de informes trimestrales y un informe anual al Comité́ Coordinador del Sistema Estatal Anticorrupción de las acciones realizadas, las políticas aplicadas y del avance de éstas con respecto del ejercicio de sus funciones, además informar al mismo Comité de la probable comisión de hechos de corrupción y faltas administrativas para que en su caso, emita recomendaciones no vinculantes a las autoridades competentes, a fin de adoptar medidas dirigidas al fortalecimiento institucional para la prevención y erradicación de tales conductas.
+V. Elaboración y entrega de informes trimestrales y un informe anual al Comité Coordinador del Sistema Estatal Anticorrupción de las acciones realizadas, las políticas aplicadas y del avance de éstas con respecto del ejercicio de sus funciones, además informar al mismo Comité de la probable comisión de hechos de corrupción y faltas administrativas para que en su caso, emita recomendaciones no vinculantes a las autoridades competentes, a fin de adoptar medidas dirigidas al fortalecimiento institucional para la prevención y erradicación de tales conductas.
 
 VI. Las demás señaladas en otros ordenamientos jurídicos aplicables.
 

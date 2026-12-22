@@ -4,7 +4,7 @@ slug: san_luis_potosi_ley_de_presupuesto_y_responsabilidad_hacendaria_del_estado
 kind: ley
 jurisdiction: San Luis Potosí
 last_reform: '2026-04-20'
-articles: 90
+articles: 91
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/04/Ley%20de%20Presupuesto%20y%20Responsabilidad%20Hacendaria%20%28al%2016%20de%20abril%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
@@ -462,7 +462,9 @@ III. Se tenga la necesidad de prever un costo mayor al 2 por ciento del gasto no
 
 *ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2021*
 
-ARTÍCULO 23 Quinque. El Gasto total propuesto por los municipios de la Entidad, en sus respectivos Presupuestos de Egresos, el aprobado, y el que se ejerza en el año fiscal, deberán contribuir al Balance presupuestario sostenible.
+###### ARTÍCULO 23 Quinque.
+
+El Gasto total propuesto por los municipios de la Entidad, en sus respectivos Presupuestos de Egresos, el aprobado, y el que se ejerza en el año fiscal, deberán contribuir al Balance presupuestario sostenible.
 
 Los municipios deberán generar Balances presupuestarios sostenibles. Se considerará que el Balance presupuestario cumple con el principio de sostenibilidad, cuando al final del ejercicio fiscal y bajo el momento contable devengado, dicho balance sea mayor o igual a cero. Igualmente, el Balance presupuestario de recursos disponibles es sostenible, cuando al final del ejercicio y bajo el momento contable devengado, dicho balance sea mayor o igual a cero. El Financiamiento Neto que, en su caso, se contrate por parte del Municipio y se utilice para el cálculo del Balance presupuestario de recursos disponibles sostenible, deberá estar dentro del Techo de Financiamiento Neto que resulte de la aplicación del Sistema de Alertas, de acuerdo con el artículo 46 de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
 

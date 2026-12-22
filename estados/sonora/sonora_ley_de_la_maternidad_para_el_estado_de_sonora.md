@@ -330,7 +330,7 @@ A P Ë N D I C E
 
 Ley 86; B. O. No. 50 sección III, de fecha 21de Diciembre de 2015.
 
-Í N D I C E
+ÍNDICE
 
 LEY DE LA MATERNIDAD PARA EL ESTADO DE SONORA…………………………….…………………6
 

@@ -594,7 +594,7 @@ El otorgamiento de apoyos, financiamientos y recursos de los fondos y del Fideic
 
 I. Existencia de recursos;
 
-II. Se procurará observar el principio de paridad de género;
+II. Se procurará observar el principio de paridad de género;
 
 III. Celebración del convenio correspondiente;
 

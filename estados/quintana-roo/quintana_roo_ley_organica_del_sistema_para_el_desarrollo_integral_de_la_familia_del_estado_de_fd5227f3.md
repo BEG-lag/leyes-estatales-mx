@@ -532,7 +532,7 @@ Profr. Juan Carlos Huchín Serralta. Lic. Suemy Graciela Fuentes Manrique.
 
 DECRETO 060 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUINTANA ROO EL 28 DE JUNIO DE 2017.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 

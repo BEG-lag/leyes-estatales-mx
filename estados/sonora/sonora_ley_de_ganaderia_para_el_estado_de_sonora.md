@@ -2056,19 +2056,19 @@ ARTÍCULO TERCERO.- Se abroga la Ley de Ganadería para el Estado de Sonora, pub
 
 ARTÍCULO CUARTO.- Se derogan todas las disposiciones que se opongan a la presente ley.
 
-TRANSITORIO DEL DECRETO 193
+**TRANSITORIO DEL DECRETO 193**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-T R A N S I T O R I O DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-T R A N S I T O R I O DEL DECRETO 45
+**TRANSITORIO DEL DECRETO 45**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-T R A N S I T O R I O S DEL DECRETO 176
+**TRANSITORIOS DEL DECRETO 176**
 
 ARTICULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -2088,7 +2088,7 @@ DECRETO No. 45; B. O. No. 3, sección IV, de fecha 08 de julio de 2019, que dero
 
 DECRETO No. 176; B. O. Edición Especial, de fecha 15 de octubre de 2024, que reforman los artículos 70, fracciones XXV y XXVI; y 142; y se adicionan una fracción XXXIII Bis al artículo 20, un artículo 50 BIS y las fracciones XXVII y XXVIII, al articulo 70.
 
-I N D I C E
+INDICE
 
 LEY DE GANADERÍA PARA EL ESTADO DE SONORA 8
 
@@ -2294,4 +2294,4 @@ CAPÍTULO II 52
 
 DEL RECURSO DE RECONSIDERACIÓN 52
 
-T R A N S I T O R I O S 53
+TRANSITORIOS 53

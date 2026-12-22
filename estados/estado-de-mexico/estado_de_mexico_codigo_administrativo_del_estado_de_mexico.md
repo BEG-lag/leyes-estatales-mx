@@ -4,7 +4,7 @@ slug: estado_de_mexico_codigo_administrativo_del_estado_de_mexico
 kind: codigo
 jurisdiction: Estado de México
 last_reform: '2026-10-01'
-articles: 1167
+articles: 1168
 source: https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/doc/codvig008.doc
 publisher: Legislatura del Estado de México
 captured: '2026-12-19'
@@ -1129,45 +1129,45 @@ Derogado.
 
 Derogada
 
-###### Artículo 2.48.
+###### Artículo 2.48 Sexdecies.
 
-Sexdecies. Derogado.
+Derogado.
 
-###### Artículo 2.48.
+###### Artículo 2.48 Septdecies.
 
-Septdecies. Derogado.
+Derogado.
 
-###### Artículo 2.48.
+###### Artículo 2.48 Octodecies.
 
-Octodecies. Derogado.
+Derogado.
 
-###### Artículo 2.48.
+###### Artículo 2.48 Novodecies.
 
-Novodecies. Derogado.
+Derogado.
 
-###### Artículo 2.48.
+###### Artículo 2.48 Vicies.
 
-Vicies. Derogado.
+Derogado.
 
 ##### SECCIÓN TERCERA · DE LA MASTECTOMÍA Y LA MAMOPLASTIA RECONSTRUCTIVA DE CALIDAD
 
 Derogada
 
-###### Artículo 2.48.
+###### Artículo 2.48 Unvicies.
 
-Unvicies. Derogado.
+Derogado.
 
-###### Artículo 2.48.
+###### Artículo 2.48 Duovicies.
 
-Duovicies. Derogado.
+Derogado.
 
-###### Artículo 2.48.
+###### Artículo 2.48 Tervicies.
 
-Tervicies. Derogado.
+Derogado.
 
-###### Artículo 2.48.
+###### Artículo 2.48 Quatervicies.
 
-Quatervicies. Derogado.
+Derogado.
 
 ### TITULO CUARTO · De la salubridad local
 
@@ -4839,7 +4839,9 @@ El prestador de servicios tecnológicos tendrá la obligación del pago por conc
 
 El registro de padrones de unidades vehiculares estará a cargo de la Secretaria de Finanzas.
 
-Articulo 7.57 Quáter. La calidad de proveedor privado de transporte no autoriza la prestación del servicio concesionado individual o colectivo, ni se asimila a un taxi, solamente podrán celebrar contratos de transporte privado en términos de la legislación civil, a través de aplicaciones tecnológicas.
+###### Articulo 7.57 Quáter.
+
+La calidad de proveedor privado de transporte no autoriza la prestación del servicio concesionado individual o colectivo, ni se asimila a un taxi, solamente podrán celebrar contratos de transporte privado en términos de la legislación civil, a través de aplicaciones tecnológicas.
 
 La prestación del servicio en sitios, bases, lanzaderas o en cualquier otro lugar incluyendo la vía pública, por parte de los proveedores privados de transporte, sin la vinculación directa a una aplicación tecnológica o sin la calidad de proveedor privado de transporte constituye la prestación ilegal del servicio público de transporte de conformidad con lo establecido en el Código Penal del Estado de México.
 
@@ -5507,9 +5509,9 @@ Derogado.
 
 Derogado.
 
-###### Artículo 8.17.
+###### Artículo 8.17 Quáterdecies.
 
-Quáterdecies.- Derogado.
+Derogado.
 
 ### TITULO CUARTO · De las infracciones y sanciones
 

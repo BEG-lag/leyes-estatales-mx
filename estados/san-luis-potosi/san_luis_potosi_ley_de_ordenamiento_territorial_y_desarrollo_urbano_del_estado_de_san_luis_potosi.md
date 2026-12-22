@@ -5364,7 +5364,7 @@ La densidad que establece este artículo, podrá disminuirse o aumentarse en cas
 
 Los interesados en densificar deberán asumir el costo que el incremento represente. La autoridad competente establecerá los mecanismos necesarios para aplicar dicho costo, el cual será utilizado en mejorar la capacidad de infraestructuras y equipamientos que permita una adecuada densificación y mezcla de usos.
 
-En todos los casos se garantizará que se consolide una red de vialidades operativa y funcional y una dotación de espacios públicos y equipamientos suficientes y de calidad.
+En todos los casos se garantizará que se consolide una red de vialidades operativa y funcional y una dotación de espacios públicos y equipamientos suficientes y de calidad.
 
 ###### ARTÍCULO 325.
 
@@ -6000,8 +6000,6 @@ La proporción del predio a fraccionar que se donará para equipamiento será a 
 
 DONACIÓN (% del área vendible) TIPO DE FRACCIONAMIENTO EQUIPAMIENTO ÁREA VERDE
 
-% %
-
 DENSIDAD MÍNIMA 5 5
 
 DENSIDAD BAJA O CAMPESTRE 5 5
@@ -6280,7 +6278,7 @@ La información a que se refiere el presente artículo, podrá resguardarse en m
 
 ###### ARTÍCULO 407.
 
-El ayuntamiento mandará a publicar en el Periódico Oficial del Estado “Plan de San Luis”, dentro de los noventa días siguientes a la aprobación de un fraccionamiento, la autorización definitiva de éste en versión abreviada, así como en la Gaceta Municipal respectiva y en los estrados municipales.
+El ayuntamiento mandará a publicar en el Periódico Oficial del Estado “Plan de San Luis”, dentro de los noventa días siguientes a la aprobación de un fraccionamiento, la autorización definitiva de éste en versión abreviada, así como en la Gaceta Municipal respectiva y en los estrados municipales.
 
 La referencia de ésta autorización deberá incluirse en la publicidad que los promotores hagan del fraccionamiento respectivo.
 
@@ -6974,7 +6972,7 @@ En tanto no se realicen las obras a que se refiere el artículo anterior de la p
 
 ###### ARTÍCULO 498.
 
-Para efectos de su publicidad, el Ayuntamiento tramitará a costa del solicitante la publicación de la constancia de municipalización y del acta de entrega-recepción del fraccionamiento en el Periódico Oficial del Estado “Plan de San Luis”, lo que deberá realizar dentro de los siguientes cinco días hábiles de su expedición.
+Para efectos de su publicidad, el Ayuntamiento tramitará a costa del solicitante la publicación de la constancia de municipalización y del acta de entrega-recepción del fraccionamiento en el Periódico Oficial del Estado “Plan de San Luis”, lo que deberá realizar dentro de los siguientes cinco días hábiles de su expedición.
 
 ### TÍTULO VIGÉSIMO TERCERO · DENUNCIA CIUDADANA Y NULIDADES
 

@@ -638,8 +638,6 @@ DIP. JORGE HERRERA DELGADO, PRESIDENTE.- DIP. ADÁN SORIA RAMÍREZ, SECRETARIO.-
 
 DECRETO 258, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 17 BIS, DE FECHA 26 DE FEBRERO DE 2009.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 92, LXVII LEGISLATURA, PERIODICO OFICIAL No. 23 DE FECHA 19 DE MARZO DE 2017.
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 24 y 43 de la Ley de Seguridad Privada del Estado de Durango, para quedar como sigue:

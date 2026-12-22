@@ -360,7 +360,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma los artículos 3 y 8 de la Ley para la Venta y Suministro de Bebidas Alcohólicas del Estado de Puebla, publicado en el Periódico Oficial del Estado, el viernes11 de diciembre de 2020, Número 9, Tercera Sección, Tomo DXLVIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma los artículos 3 y 8 de la Ley para la Venta y Suministro de Bebidas Alcohólicas del Estado de Puebla, publicado en el Periódico Oficial del Estado, el viernes11 de diciembre de 2020, Número 9, Tercera Sección, Tomo DXLVIII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

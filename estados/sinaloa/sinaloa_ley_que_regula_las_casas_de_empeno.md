@@ -658,7 +658,7 @@ C. Armando Villareal Ibarra
 
 0-0-0-0-0-0-0-0-0-0
 
-ARTÍCULOS TRANSITORIOS DE LAS REFORMAS
+**ARTÍCULOS TRANSITORIOS DE LAS REFORMAS**
 
 (Decreto 436, publicado en el P.O. NO. 156 BIS, quinta sección, del 25 de diciembre de 2019). NOTA: La reforma contenida en el Decreto referido inherente a la presente Ley se encuentra incluida en el artículo cuarto de contenido.
 

@@ -254,8 +254,6 @@ VI. Las demás que le señale esta Ley, su Reglamento y las disposiciones legale
 
 Corresponde a la Secretaría de Seguridad Pública:
 
-.
-
 I. Intervenir y, en su caso, dar parte a las autoridades correspondientes, en situaciones flagrantes de violencia en el entorno escolar;
 
 II. Coadyuvar con las acciones en materia de prevención, tratamiento y erradicación de la violencia en el entorno escolar referidas en esta Ley;
@@ -978,7 +976,7 @@ Dado en la residencia del Poder Ejecutivo, en Victoria, Capital del Estado de Ta
 
 ATENTAMENTE.- SUFRAGIO EFECTIVO. NO REELECCIÓN.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- EGIDIO TORRE CANTÚ.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.- HERMINIO GARZA PALACIOS.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. LXIV-554, DEL 30 DE JUNIO DE 2021 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 83, DEL 14 DE JULIO DE 2021.
 

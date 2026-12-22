@@ -152,6 +152,8 @@ I. La ley, decreto o acuerdo de creación o acta constitutiva, sus reformas o mo
 
 II. El decreto de la Legislatura o decreto o acuerdo del Poder Ejecutivo que señale las bases de la fusión, transformación, extinción, disolución o liquidación, de conformidad con las leyes o decretos que ordenen las mismas.
 
+*Fracción reformada POE 22-01-2025*
+
 III. Las enajenaciones de acciones que realice el Estado.
 
 ###### Artículo 19.
@@ -193,6 +195,8 @@ III. El objeto del organismo.
 IV. Las aportaciones y fuentes de recursos para integrar su patrimonio, así como aquellas que se determinen para su incremento.
 
 V. La manera de integrar el órgano de gobierno y de designar a la persona titular de la Dirección General, en todo caso, deberá señalarse como persona integrante de dicho órgano a una persona representante de la Secretaría de Finanzas y Planeación;
+
+*Fracción reformada POE 19-08-2013, 16-07-2021, 22-01-2025*
 
 VI. Las facultades y obligaciones del órgano de gobierno, señalando cuales de dichas facultades son indelegables.
 
@@ -275,6 +279,8 @@ El nombramiento de la persona titular de la Dirección General deberá recaer en
 *Párrafo reformado POE 22-01-2025*
 
 I. Ser persona ciudadana mexicana en pleno goce de sus derechos políticos;
+
+*Fracción reformada POE 28-06-2017, 22-01-2025*
 
 II. Haber desempeñado cargos de alto nivel decisorio, cuyo ejercicio requiera conocimientos y experiencia en materia administrativa;
 
@@ -604,6 +610,8 @@ XI. Autorizar la creación de comités de apoyo.
 
 XII. Nombrar y remover a propuesta de la persona Titular de la Dirección General, en todo aquello que no contravenga a la Ley, reglamento, decreto o acuerdo de creación, a las personas servidoras públicas de la entidad paraestatal que ocupen cargos con las dos jerarquías administrativas inferiores a la de aquella y, aprobar la fijación de suelos y prestaciones, así como el concederles licencias.
 
+*Fracción reformada POE 22-01-2025*
+
 XIII. Aprobar la constitución de reservas y aplicación de las utilidades en espera del destino que determine la persona Titular del Poder Ejecutivo a través de la Persona Titular de Secretaría de Finanzas y Planeación;
 
 *Fracción reformada POE 19-08-2013, 22-01-2025*
@@ -701,6 +709,8 @@ I. Trabajará coordinadamente con el órgano de gobierno o la persona Titular de
 II. Realizará sus actividades de acuerdo a reglas y bases que le permitan cumplir su cometido con independencia, autosuficiencia y autonomía; y
 
 III. Examinará y evaluará los sistemas, mecanismos y procedimientos de control; efectuarán revisiones y auditorias, vigilarán que el manejo y aplicación de los recursos públicos se efectúe conforme a las disposiciones aplicables; presentarán a la persona Titular de la Dirección General, al órgano colegiado de gobierno, en su caso, y a las demás instancias internas de decisión, los informes resultantes de las auditorias, exámenes y evaluaciones realizados.
+
+*Fracción reformada POE 22-01-2025*
 
 ###### Artículo 68.
 
@@ -826,7 +836,7 @@ Diputada Presidenta: Diputada Secretaria:
 
 Lic. Marilyn Rodríguez Marrufo Lic. Alondra Maribell Herrera Pavón DECRETO 059 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUINTANA ROO EL 28 DE JUNIO DE 2017.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor el mismo día de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -908,7 +918,7 @@ Diputada Presidenta: Diputado Secretario:
 
 Lic. Luz Gabriela Mora Castillo. C. Ricardo Velazco Rodríguez.
 
-DECRETO 014 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 22 DE ENERO DE
+DECRETO 014 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 22 DE ENERO DE 2025.
 
 **ARTÍCULOS TRANSITORIOS**
 

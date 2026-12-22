@@ -3449,7 +3449,7 @@ Artículo Segundo.- Se derogan las disposiciones de igual o menor rango que se o
 
 Artículo Tercero. - En lo no previsto en esta Ley, se aplicará supletoriamente, lo establecido por el Código Fiscal del Estado de Yucatán.
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 

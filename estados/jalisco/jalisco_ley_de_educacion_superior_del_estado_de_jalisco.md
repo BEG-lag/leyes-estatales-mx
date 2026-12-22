@@ -1347,17 +1347,17 @@ Secretario General de Gobierno
 
 (RÚBRICA)
 
-TRANSITORIO DEL DECRETO 29177/LXIII/23
+**TRANSITORIO DEL DECRETO 29177/LXIII/23**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-TRANSITORIOS DEL DECRETO 29224/LXIII/23
+**TRANSITORIOS DEL DECRETO 29224/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO. Las personas titulares del Poder Ejecutivo y de la Secretaría de Innovación, Ciencia y Tecnología del Estado de Jalisco, emitirán y adecuarán los reglamentos, acuerdos, lineamientos y demás disposiciones de carácter general conforme a lo establecido en el presente decreto, en un plazo no mayor a ciento ochenta días hábiles contados a partir de la entrada en vigor del presente decreto.
 
-TRANSITORIOS DEL DECRETO 29844/LXIV/25
+**TRANSITORIOS DEL DECRETO 29844/LXIV/25**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

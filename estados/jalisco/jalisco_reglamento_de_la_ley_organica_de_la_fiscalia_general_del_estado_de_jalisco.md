@@ -1228,7 +1228,7 @@ Fiscal General
 
 (rúbrica)
 
-ARTÍCULOS TRANSITORIOS DEL ACUERDO
+**ARTÍCULOS TRANSITORIOS DEL ACUERDO**
 
 31 DE ENERO DE 2015.
 
@@ -1250,7 +1250,7 @@ Octavo. La Fiscalía General deberá aplicar el presupuesto autorizado y disponi
 
 Noveno. Las referencias hechas al Código Nacional de Procedimientos Penales en los artículos que se reforman a través de este Acuerdo, se entenderán al Código de Procedimientos Penales para el Estado Libre y Soberano de Jalisco, en tanto entre en vigor dicho Código Nacional de Procedimientos Penales en términos de las disposiciones legales aplicables.
 
-ARTÍCULOS TRANSITORIOS DEL ACUERDO DIGELAG ACU 004/2016
+**ARTÍCULOS TRANSITORIOS DEL ACUERDO DIGELAG ACU 004/2016**
 
 **TRANSITORIOS**
 
@@ -1270,7 +1270,7 @@ QUINTO. Se instruye a la Fiscalía General a través de su Dirección General de
 
 Para el cumplimiento de la instrucción del párrafo precedente, la Contraloría del Estado y la Secretaría de Planeación, Administración y Finanzas aplicarán supletoriamente la Ley de Entrega-Recepción del Estado de Jalisco y sus Municipios, y proveerán administrativamente la documentación, procesos y personal necesario para tal efecto.
 
-ARTÍCULOS TRANSITORIOS DEL ACU 031/2017
+**ARTÍCULOS TRANSITORIOS DEL ACU 031/2017**
 
 Primero. El presente Acuerdo entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

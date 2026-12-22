@@ -265,8 +265,6 @@ Tipo 1: Con capacidad instalada para dar servicio hasta a 10 menores.
 
 Tipo 2: Con capacidad instalada para dar servicio de 11 hasta 50 menores.
 
-.
-
 Tipo 3: Con capacidad instalada para dar servicio de 51 hasta 100 menores.
 
 Tipo 4: Con capacidad instalada para dar servicio a más de 100 menores.
@@ -569,7 +567,7 @@ Será sancionada la comisión de delitos en contra de niñas y niños en los Cen
 
 PRIMERO.- El Presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-SEGUNDO.- Se abroga la Ley Estatal de Centros de Educación Inicial y Cuidado Infantil, expedida por la Quincuagésima Novena Legislatura mediante Decreto 229, publicado en el Suplemento “U” al Periódico Oficial 7023, de fecha 26 de diciembre de
+SEGUNDO.- Se abroga la Ley Estatal de Centros de Educación Inicial y Cuidado Infantil, expedida por la Quincuagésima Novena Legislatura mediante Decreto 229, publicado en el Suplemento “U” al Periódico Oficial 7023, de fecha 26 de diciembre de 2009.
 
 TERCERO.- El Titular del Poder Ejecutivo del Estado deberá expedir el Reglamento de esta Ley en el término de 180 días posteriores al de su entrada en vigor.
 

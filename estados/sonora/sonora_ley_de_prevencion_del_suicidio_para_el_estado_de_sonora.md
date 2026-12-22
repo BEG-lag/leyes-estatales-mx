@@ -186,7 +186,7 @@ ARTÍCULO TERCERO.- El Consejo Estatal para la Prevención del Suicidio, deberá
 
 ARTÍCULO CUARTO.- El Ejecutivo del Estado dentro de los 60 días siguientes a la entrada en vigor de la presente Ley, deberá de expedir el Reglamento de la misma.
 
-TRANSITORIO DEL DECRETO 46
+**TRANSITORIO DEL DECRETO 46**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -196,7 +196,7 @@ LEY 292.- B.O. No. 26, SECCIÓN IX, de fecha 27 de septiembre de 2018.
 
 Decreto No. 46; B.O. 50, sección IV, de fecha 23 de junio de 2025, que reforman las fracciones III y IV y se adiciona una fracción V al artículo 6.
 
-I N D I C E
+INDICE
 
 LEYDE PREVENCIÓN DEL SUICIDIO PARA EL ESTADO DE SONORA 7
 

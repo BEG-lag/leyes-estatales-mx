@@ -1372,7 +1372,7 @@ Publicado en el Periódico Oficial del Estado No. 15 del 22 de febrero de 2017
 
 ARTÍCULO DECIMONOVENO.- Se reforman los artículos 105, fracción I, párrafos segundo, tercero, cuarto, quinto y sexto; 106, fracciones II, VI y VII; y se deroga el artículo 108, de la Ley de Profesiones para el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de conformidad a lo dispuesto por el último párrafo del artículo 202 de la Constitución Política del Estado de Chihuahua.
 
@@ -1424,4 +1424,4 @@ SECCIÓN SEGUNDA PREVENCIONES GENERALES | DEL 108 AL 112
 
 TRANSITORIOS | DEL PRIMERO AL NOVENO
 
-TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.E. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.E. | DEL PRIMERO AL TERCERO**

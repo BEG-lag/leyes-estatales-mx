@@ -64,7 +64,7 @@ ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de s
 
 ARTÍCULO SEGUNDO.- Para efectos de lo que se señala en el Artículo Segundo del presente Decreto, se instruye al Oficial Mayor del Congreso del Estado, para que realice las gestiones necesarias y se le dé cumplimento a más tardar el 24 de marzo del 2021.
 
-TRANSITORIO DEL DRECTO 185
+**TRANSITORIO DEL DRECTO 185**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado.
 

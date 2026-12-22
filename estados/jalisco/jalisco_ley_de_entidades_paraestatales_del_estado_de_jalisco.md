@@ -790,7 +790,7 @@ Secretario General de Gobierno
 
 (RÚBRICA)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 30173/LXIV/26
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 30173/LXIV/26**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

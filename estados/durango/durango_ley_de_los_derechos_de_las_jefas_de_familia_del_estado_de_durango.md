@@ -349,8 +349,6 @@ DIP. BERNABÉ AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SEC
 
 DECRETO 361, LXIX LEGISLATURA, PERIODICO OFICIAL No. 37 DE FECHA 07 DE MAYO DE 2023.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 386, LXX LEGISLATURA, PERIODICO OFICIAL No. 34 DE FECHA 26 DE ABRIL DE 2026.
 
 ARTÍCULO ÚNICO. –Se reforman las fracciones IV y V del artículo 7 y la fracción V del artículo 8; se adiciona la fracción VI al artículo 7 todos de la Ley de los Derechos de las Jefas de Familia del Estado de Durango.

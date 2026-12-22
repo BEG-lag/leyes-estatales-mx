@@ -4,7 +4,7 @@ slug: guerrero_ley_numero_812_para_la_proteccion_de_los_derechos_de_ninas_ninos_
 kind: ley
 jurisdiction: Guerrero
 last_reform: '2024-03-12'
-articles: 155
+articles: 156
 source: https://congresogro.gob.mx/legislacion/ordinarias/ARCHI/LEY-PARA-LA-PROTECCION-DE-LOS-DERECHOS-DE-NINAS-NINOS-Y-ADOLESCENTES-DEL-ESTADO-DE-GUERRERO-812.pdf
 publisher: H. Congreso del Estado de Guerrero
 captured: '2026-12-19'
@@ -1181,7 +1181,7 @@ Las niñas, niños y adolescentes tienen derecho a la alimentación cuantitativa
 
 ###### Artículo 99 Ter.
 
-Quienes ejerzan la patria potestad, tutela, guarda y custodia o cuidados de niñas, niños y adolescentes garantizarán este derecho, fomentarán su alimentación saludable, equilibrada, suficiente y nutritiva. Martes 12 de Marzo de 2024
+Quienes ejerzan la patria potestad, tutela, guarda y custodia o cuidados de niñas, niños y adolescentes garantizarán este derecho, fomentarán su alimentación saludable, equilibrada, suficiente y nutritiva. Martes 12 de Marzo de 2024 29
 
 ###### Artículo 99 Quáter.
 
@@ -1375,7 +1375,11 @@ X. Dar puntual seguimiento a las recomendaciones emitidas por las autoridades co
 
 XI. Las demás obligaciones establecidas en la presente Ley y demás disposiciones aplicables.
 
-(REFORMADO, P.O. EDICIÓN No. 21, DE FECHA MARTES 12 DE MARZO DE 2024)DECRETO 685 Artículo 114. La Procuraduría de Protección del Estado en coordinación con la Procuraduría Federal, serán las autoridades competentes para autorizar, registrar, certificar y supervisar los centros de asistencia social destinados a brindar los servicios descritos en el presente capítulo, para lo cual conformarán el Registro Estatal y Nacional de los Centros de Asistencia Social.
+*REFORMADO, P.O. EDICIÓN No. 21, DE FECHA MARTES 12 DE MARZO DE 2024)DECRETO 685*
+
+###### Artículo 114.
+
+La Procuraduría de Protección del Estado en coordinación con la Procuraduría Federal, serán las autoridades competentes para autorizar, registrar, certificar y supervisar los centros de asistencia social destinados a brindar los servicios descritos en el presente capítulo, para lo cual conformarán el Registro Estatal y Nacional de los Centros de Asistencia Social.
 
 Al efecto, la Procuraduría de Protección del Estado de Guerrero, deberá reportar semestralmente a la Procuraduría de Protección Federal, la actualización de sus registros, así como los resultados de las visitas de supervisión efectuadas como coadyuvantes, que serán igualmente remitidos al Congreso del Estado de Guerrero, por conducto de la Comisión de Derechos de niñas, niños y adolescentes.
 

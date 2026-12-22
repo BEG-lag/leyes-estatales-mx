@@ -534,7 +534,7 @@ I. La Presidencia, que será la persona Titular del Poder Ejecutivo del Estado;
 
 II. La Secretaría Técnica, que será a persona Titular de la Secretaría de Medio Ambiente, Desarrollo Sustentable y Ordenamiento Territorial;
 
-III. La Secretaría Ejecutiva, que deberá ser una persona destacada en el área ambiental que no sea del servicio público, misma que será́ nombrada por la Asamblea del Consejo;
+III. La Secretaría Ejecutiva, que deberá ser una persona destacada en el área ambiental que no sea del servicio público, misma que será nombrada por la Asamblea del Consejo;
 
 IV. Las personas Titulares de las Secretarías de Gobernación, de Planeación y Finanzas, de Educación, de Trabajo, de Economía, de Salud y de Desarrollo Rural, así como personas representantes de la Comisión Estatal de Agua y Saneamiento y del Sistema Estatal de Protección Civil;
 
@@ -554,13 +554,13 @@ A las sesiones del Consejo podrán asistir invitadas, con voz pero sin voto, las
 
 ###### ARTÍCULO 8 Bis.
 
-Las personas Titulares del Consejo Estatal de Ecología podrán nombrar a las personas suplentes, quienes tendrán las mismas facultades que les correspondan y deberán tener cuando menos nivel de Dirección de Área o su equivalente. La Presidencia será́ suplida en su ausencia por la persona Titular de la Secretaría de Medio Ambiente, Desarrollo Sustentable y Ordenamiento Territorial, en cuyo caso entrará en funciones la persona suplente de la Secretaría Técnica.
+Las personas Titulares del Consejo Estatal de Ecología podrán nombrar a las personas suplentes, quienes tendrán las mismas facultades que les correspondan y deberán tener cuando menos nivel de Dirección de Área o su equivalente. La Presidencia será suplida en su ausencia por la persona Titular de la Secretaría de Medio Ambiente, Desarrollo Sustentable y Ordenamiento Territorial, en cuyo caso entrará en funciones la persona suplente de la Secretaría Técnica.
 
 ###### ARTÍCULO 9.
 
 Las y los Presidentes Municipales serán invitados a participar en el Consejo cuando se trate de acciones ambientales que incidan en su ámbito territorial.
 
-Cuando así́ se juzgue conveniente y con acuerdo de las y los consejeros, podrán ser invitadas personas de los sectores social y privado distintos a las ya representadas.
+Cuando así se juzgue conveniente y con acuerdo de las y los consejeros, podrán ser invitadas personas de los sectores social y privado distintos a las ya representadas.
 
 La Secretaría podrá desarrollar los programas y proyectos que el Consejo acuerde procedentes y que sean de su competencia, incorporándolos a su presupuesto y gasto público, ajustándose a las
 
@@ -2502,7 +2502,7 @@ La resolución dictada en el procedimiento administrativo con motivo de la aplic
 
 ###### ARTÍCULO 187.
 
-Para los efectos del presente Capitulo la autoridad competente que resolverá́ el recurso, será́ la Secretaría.
+Para los efectos del presente Capitulo la autoridad competente que resolverá el recurso, será la Secretaría.
 
 ###### ARTÍCULO 188.
 
@@ -2660,7 +2660,9 @@ Sin perjuicio de las sanciones administrativas o penales que procedan, toda pers
 
 El término para demandar la responsabilidad civil del ambiente natural, será de tres años contados a partir del momento en que se produzca el acto u omisión correspondiente.
 
-(Del DECRETO del Honorable Congreso del Estado, se expide la Ley para la Protección del Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 18 de septiembre de 2002, Número 7, Tercera Sección, Tomo CCCXXIX).
+## TRANSITORIOS
+
+**(Del DECRETO del Honorable Congreso del Estado, se expide la Ley para la Protección del Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 18 de septiembre de 2002, Número 7, Tercera Sección, Tomo CCCXXIX).**
 
 Artículo primero. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2704,7 +2706,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Heroica Puebla de Zaragoza, a los dos días del mes de agosto de dos mil diez.- El Gobernador Constitucional del Estado.- LICENCIADO MARIO P. MARÍN TORRES.- Rúbrica.- El Secretario de Gobernación.- LICENCIADO VALENTÍN JORGE MENESES ROJAS.- Rúbrica.
 
-(Del Decreto del Honorable Congreso del Estado, por el que reforma diversas disposiciones de la Ley para la Protección del Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 27 de febrero de 2012, Número 11, Segunda Sección, Tomo CDXLII).
+**(Del Decreto del Honorable Congreso del Estado, por el que reforma diversas disposiciones de la Ley para la Protección del Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 27 de febrero de 2012, Número 11, Segunda Sección, Tomo CDXLII).**
 
 PRIMERO.- El Presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Puebla.
 
@@ -2742,7 +2744,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los diez días del mes de julio de dos mil catorce.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. LUIS MALDONADO VENEGAS.- Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, que emite Minuta de Decreto, por el que reforma, adiciona y deroga diversas disposiciones de la Ley para la Protección del Medio Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 4 de agosto de 2014, Número 2, Cuarta Sección, Tomo CDLXXII).
+**(Del DECRETO del Honorable Congreso del Estado, que emite Minuta de Decreto, por el que reforma, adiciona y deroga diversas disposiciones de la Ley para la Protección del Medio Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 4 de agosto de 2014, Número 2, Cuarta Sección, Tomo CDLXXII).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Puebla.
 
@@ -2754,7 +2756,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, al primer día del mes de agosto de dos mil catorce.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. LUIS MALDONADO VENEGAS.- Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción VI del artículo 6 y el segundo párrafo del artículo 142 de la Ley para la Protección del Medio Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 12 de agosto de 2016, Número 10, Tercera Sección, Tomo CDXCVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción VI del artículo 6 y el segundo párrafo del artículo 142 de la Ley para la Protección del Medio Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 12 de agosto de 2016, Número 10, Tercera Sección, Tomo CDXCVI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2774,7 +2776,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 C. DIÓDORO HUMBERTO CARRASCO ALTAMIRANO. Rúbrica. El Encargado de Despacho de la Secretaría de Finanzas y Administración. C. ENRIQUE ROBLEDO RUBIO. Rúbrica. El Secretario de Competitividad, Trabajo y Desarrollo Económico. C. MICHEL CHAÍN CARRILLO. Rúbrica. El Secretario de Desarrollo Rural, Sustentabilidad y Ordenamiento Territorial. C. RODRIGO RIESTRA PIÑA. Rúbrica. El Secretario de Desarrollo Social. C. GERARDO ISLAS MALDONADO. Rúbrica. La Secretaria de Infraestructura, Movilidad y Transportes. C. MARTHA VÉLEZ XAXALPA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga diversas disposiciones de la Ley para la Protección del Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 14 de marzo de 2019, Número 10, Segunda Sección, Tomo DXXVII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga diversas disposiciones de la Ley para la Protección del Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 14 de marzo de 2019, Número 10, Segunda Sección, Tomo DXXVII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2788,7 +2790,7 @@ EL GOBERNADOR INTERINO hará publicar y cumplir la presente disposición. Dada e
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los ocho días del mes de marzo de dos mil diecinueve. El Gobernador Interino del Estado Libre y Soberano de Puebla. C. GUILLERMO PACHECO PULIDO. Rúbrica. El Secretario General de Gobierno. C. FERNANDO LUIS MANZANILLA PRIETO. Rúbrica. El Secretario de Medio Ambiente y Ordenamiento Territorial. C. RAFAEL REYNOSO MORA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona los párrafos segundo y tercero al artículo 143 Bis de la Ley para la Protección del Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 1 de julio de 2019, Número 1, Tercera Sección, Tomo DXXXI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona los párrafos segundo y tercero al artículo 143 Bis de la Ley para la Protección del Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 1 de julio de 2019, Número 1, Tercera Sección, Tomo DXXXI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día de su publicación en el Periódico Oficial del Estado.
 
@@ -2796,7 +2798,7 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 EL GOBERNADOR INTERINO hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veinte días del mes de mayo de dos mil diecinueve. Diputado Presidente. JOSÉ JUAN ESPINOSA TORRES. Rúbrica. Diputado Vicepresidente. HÉCTOR EDUARDO ALONSO GRANADOS. Rúbrica. Diputada Secretaria. JOSEFINA GARCÍA HERNÁNDEZ. Rúbrica. Diputada Secretaria. MARÍA DEL CARMEN CABRERA CAMACHO. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones XVII y XVIII y adiciona la fracción XIX del artículo 16 de la Ley para la Protección del Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 26 de noviembre de 2019,Número 16, Tercera Sección, Tomo DXXXV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones XVII y XVIII y adiciona la fracción XIX del artículo 16 de la Ley para la Protección del Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 26 de noviembre de 2019,Número 16, Tercera Sección, Tomo DXXXV).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2806,7 +2808,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los cuatro días del mes de octubre de dos mil diecinueve. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. El Secretario de Gobernación. CIUDADANO FERNANDO LUIS MANZANILLA PRIETO. Rúbrica. La Secretaria de Medio Ambiente, Desarrollo Sustentable y Ordenamiento Territorial. CIUDADANA BEATRIZ MANRIQUE GUEVARA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley para la Protección del Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 12 de marzo de 2020, Número 9, Octava Sección, Tomo DXXXIX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley para la Protección del Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 12 de marzo de 2020, Número 9, Octava Sección, Tomo DXXXIX).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado, y entrará en vigor al día hábil siguiente de su publicación. SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
@@ -2816,7 +2818,7 @@ CUARTO. El Ejecutivo del Estado, la Secretaría y los Ayuntamientos emitirán la
 
 QUINTO. Las licencias, autorizaciones y permisos otorgadas hasta antes de la entrada en vigor del presente Decreto, continuarán vigentes y surtiendo efectos jurídicos en los términos y condiciones bajo los cuales fueron expedidos por la Autoridad facultada para ello. EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los once días del mes de marzo de dos mil veinte. Diputada Presidenta. JOSEFINA GARCÍA HERNÁNDEZ. Rúbrica. Diputado Vicepresidente. JUAN PABLO KURI CARBALLO. Rúbrica. Diputado Vicepresidente. RAÚL ESPINOSA MARTÍNEZ. Rúbrica. Diputado Secretario. URUVIEL GONZÁLEZ VIEYRA. Rúbrica. Diputada Secretaria. BÁRBARA DIMPNA MORÁN AÑORVE. Rúbrica. Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los doce días del mes de marzo de dos mil veinte. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. El Secretario de Gobernación. CIUDADANO DAVID MÉNDEZ MÁRQUEZ. Rúbrica. La Secretaria de Medio Ambiente, desarrollo sustentable y Ordenamiento Territorial. CIUDADANA BEATRIZ MANRIQUE GUEVARA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones LX y LXI del artículo 4, el primer párrafo del a 143 Bis; y adiciona la fracción LXII al artículo 4 de la Ley para la Protección del Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 24 de julio de 2020, Número 18, Cuarta Sección, Tomo DXLIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones LX y LXI del artículo 4, el primer párrafo del a 143 Bis; y adiciona la fracción LXII al artículo 4 de la Ley para la Protección del Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 24 de julio de 2020, Número 18, Cuarta Sección, Tomo DXLIII).**
 
 RIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día hábil siguiente de su publicación.
 
@@ -2836,7 +2838,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los diecinueve días del mes de marzo de dos mil veintiuno. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. La Secretaria de Gobernación. CIUDADANA ANA LUCÍA HILL MAYORAL. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones XVIII y XIX del artículo 16, el acápite y la fracción II del artículo 176, y adiciona las fracciones XX y XXI al artículo 16, y el artículo 99 Bis, todos de la Ley para la Protección del Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla; asimismo adiciona un segundo párrafo al artículo 35 de la Ley de Desarrollo Rural Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 19 de mayo de 2021, Número 12, Edición Vespertina, Tomo DLIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones XVIII y XIX del artículo 16, el acápite y la fracción II del artículo 176, y adiciona las fracciones XX y XXI al artículo 16, y el artículo 99 Bis, todos de la Ley para la Protección del Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla; asimismo adiciona un segundo párrafo al artículo 35 de la Ley de Desarrollo Rural Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 19 de mayo de 2021, Número 12, Edición Vespertina, Tomo DLIII).**
 
 PRIMERO. El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2848,7 +2850,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los doce días del mes de marzo de dos mil veintiuno. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. La Secretaria de Gobernación. CIUDADANA ANA LUCÍA HILL MAYORAL. Rúbrica. La Secretaria de Desarrollo Rural. CIUDADANA ANA LAURA ALTAMIRANO PÉREZ. Rúbrica. La Secretaria de Medio Ambiente, Desarrollo Sustentable y Ordenamiento Territorial. CIUDADANA BEATRIZ MANRIQUE GUEVARA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción IX del artículo 5 y el artículo 152 de la Ley para la Protección del Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 8 de julio de 2021, Número 6, Edición vespertina, Tomo DLV). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción IX del artículo 5 y el artículo 152 de la Ley para la Protección del Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 8 de julio de 2021, Número 6, Edición vespertina, Tomo DLV). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
@@ -2882,7 +2884,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veinte días del mes de octubre de dos mil veintidós. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. La Secretaria de Gobernación. CIUDADANA ANA LUCÍA HILL MAYORAL. Rúbrica. La Secretaria de Movilidad y Transporte. CIUDADANA ELSA MARÍA BRACAMONTES GONZÁLEZ. Rúbrica. La Secretaria de Medio Ambiente, Desarrollo Sustentable y Ordenamiento Territorial. CIUDADANA BEATRIZ MANRIQUE GUEVARA. Rúbrica. El Secretario de Seguridad Pública. CIUDADANO DANIEL IVÁN CRUZ LUNA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones XXVI y XXVII del artículo 5 y el acápite del artículo 166, y adiciona las fracciones VI Bis, XIX Bis, LIII Bis y LVII Bis al artículo 4, las fracciones XXVIII y XXIX al artículo 5, la Sección Primera Bis al Capítulo II del Título Primero, los artículos 5 Bis, 125 Bis, 125 Ter, 125 Quáter, 125 Quinquies, el Capítulo II Bis al Título Séptimo y el artículo 175 Bis, todos de la Ley para la Protección del Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 28 de diciembre de 2023, Número 19, Segunda Edición Vespertina, Tomo DLXXXIV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones XXVI y XXVII del artículo 5 y el acápite del artículo 166, y adiciona las fracciones VI Bis, XIX Bis, LIII Bis y LVII Bis al artículo 4, las fracciones XXVIII y XXIX al artículo 5, la Sección Primera Bis al Capítulo II del Título Primero, los artículos 5 Bis, 125 Bis, 125 Ter, 125 Quáter, 125 Quinquies, el Capítulo II Bis al Título Séptimo y el artículo 175 Bis, todos de la Ley para la Protección del Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 28 de diciembre de 2023, Número 19, Segunda Edición Vespertina, Tomo DLXXXIV).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2900,7 +2902,7 @@ Al pie el logotipo del Congreso, con una leyenda que dice: Honorable Congreso de
 
 Dado en la Cuatro Veces Heroica Puebla de Zaragoza, a 16 de enero de 2024. La Secretaria General del Honorable Congreso del Estado Libre y Soberano de Puebla. Mtra. FERNANDA ABDEYAN GODOS BALDERAS. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el último párrafo del artículo 162 de la Ley para la Protección del Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla; publicado en el Periódico oficial del Estado, el martes 19 de agosto de 2025, Número 13, Segunda Edición Vespertina, Tomo DCIV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el último párrafo del artículo 162 de la Ley para la Protección del Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla; publicado en el Periódico oficial del Estado, el martes 19 de agosto de 2025, Número 13, Segunda Edición Vespertina, Tomo DCIV).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

@@ -766,7 +766,7 @@ Decreto publicado el 25 de septiembre de 2010 en el P.O.E. No. 77
 
 ARTÍCULO VIGÉSIMO PRIMERO.- Se reforman los artículos 3, tercer párrafo; 4, en su tercer párrafo; 43, fracción II del primer párrafo. Todos de la Ley de Extinción de Dominio del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- La reforma prevista en el presente Decreto, entrará en vigor el día cinco de octubre de dos mil diez, previa su publicación en el Periódico Oficial del Estado.
 
@@ -860,7 +860,7 @@ Publicado en el Periódico Oficial del Estado No. 49 del 18 de junio de 2016
 
 ARTÍCULO TERCERO.- Se REFORMAN los artículos 12; primer párrafo; 15, así como su denominación; 17, primer párrafo; 21, así como su denominación; 56 y 57, primer párrafo, incluyendo su denominación; se DEROGAN las fracciones IV, V y VI del párrafo segundo del artículo 12; los párrafos segundo y tercero del artículo 57; y los artículos 58, 59 y 71; así mismo, se ADICIONAN una fracción V, compuesta de dos párrafos, al artículo 3 y un párrafo tercero al artículo 12; todos ellos de la Ley de Extinción de Dominio del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo Primero.- Inicio de Vigencia.
 
@@ -912,10 +912,10 @@ CAPÍTULO VIII DEL FONDO | 71
 
 TRANSITORIOS | DEL PRIMERO AL SEGUNDO
 
-TRANSITORIOS DEL DECRETO No. 1142-2010 XII P.E. | DEL PRIMERO AL NOVENO
+**TRANSITORIOS DEL DECRETO No. 1142-2010 XII P.E. | DEL PRIMERO AL NOVENO**
 
-TRANSITORIOS DEL DECRETO No. 436-2011 IV P.E. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 436-2011 IV P.E. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. 714-2014 I P.O. | PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. 714-2014 I P.O. | PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO No. 1390-2016 XIV P.E. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO No. 1390-2016 XIV P.E. | DEL PRIMERO AL CUARTO**

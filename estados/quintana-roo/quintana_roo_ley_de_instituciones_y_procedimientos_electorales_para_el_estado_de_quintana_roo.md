@@ -4,7 +4,7 @@ slug: quintana_roo_ley_de_instituciones_y_procedimientos_electorales_para_el_est
 kind: ley
 jurisdiction: Quintana Roo
 last_reform: '2026-05-29'
-articles: 503
+articles: 505
 source: https://documentos.congresoqroo.gob.mx/leyes/L185-XVIII-20260529-L1820260529251-Ley-de-Instituciones-y-Proced-Elctorales.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
@@ -105,9 +105,9 @@ XX. Tribunal Electoral: El Tribunal Electoral de Quintana Roo;
 
 *Fracción reformada POE 08-09-2022*
 
-XXI. La violencia política contra las mujeres en razón de género: es toda acción u omisión, incluida la tolerancia, basada en elementos de género y ejercida dentro de la esfera pública o privada, que tenga por objeto o resultado limitar, anular o menoscabar el ejercicio efectivo de los derechos políticos y electorales de una o varias mujeres, el acceso al pleno ejercicio de las atribuciones inherentes a su cargo, labor o actividad, el libre desarrollo de la función pública, la toma de decisiones, la libertad de organización, así́ como el acceso y ejercicio a las prerrogativas, tratándose de precandidaturas, candidaturas, funciones o cargos públicos del mismo tipo.
+XXI. La violencia política contra las mujeres en razón de género: es toda acción u omisión, incluida la tolerancia, basada en elementos de género y ejercida dentro de la esfera pública o privada, que tenga por objeto o resultado limitar, anular o menoscabar el ejercicio efectivo de los derechos políticos y electorales de una o varias mujeres, el acceso al pleno ejercicio de las atribuciones inherentes a su cargo, labor o actividad, el libre desarrollo de la función pública, la toma de decisiones, la libertad de organización, así como el acceso y ejercicio a las prerrogativas, tratándose de precandidaturas, candidaturas, funciones o cargos públicos del mismo tipo.
 
-Se entenderá́ que las acciones u omisiones se basan en elementos de género, cuando se dirijan a una mujer por ser mujer; le afecten desproporcionadamente o tengan un impacto diferenciado en ella.
+Se entenderá que las acciones u omisiones se basan en elementos de género, cuando se dirijan a una mujer por ser mujer; le afecten desproporcionadamente o tengan un impacto diferenciado en ella.
 
 Puede manifestarse en cualquiera de los tipos de violencia reconocidos en la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, Ley de Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Quintana Roo y puede ser perpetrada indistintamente por agentes estatales, por superiores jerárquicos, colegas de trabajo, personas dirigentes de partidos políticos, militantes, personas simpatizantes, personas precandidatas o personas candidatas postuladas por los partidos políticos o representantes de los mismos; medios de comunicación y sus integrantes, por un particular o por un grupo de personas particulares; y,
 
@@ -155,7 +155,7 @@ La interpretación de esta Ley se hará conforme a los criterios gramatical, sis
 
 ###### Artículo 7.
 
-Para los efectos de la presente Ley, así́ como para la renovación periódica de los cargos de Gobernadora o Gobernador, Diputada o Diputado e integrantes de los Ayuntamientos, el territorio del Estado de Quintana Roo se divide en secciones electorales, distritos, municipios y circunscripción.
+Para los efectos de la presente Ley, así como para la renovación periódica de los cargos de Gobernadora o Gobernador, Diputada o Diputado e integrantes de los Ayuntamientos, el territorio del Estado de Quintana Roo se divide en secciones electorales, distritos, municipios y circunscripción.
 
 *Artículo reformado POE 08-09-2020*
 
@@ -271,7 +271,7 @@ Se deroga.
 
 ###### Artículo 22.
 
-A ninguna persona podrá́ registrársele como persona candidata a distintos cargos de elección popular en el mismo proceso electoral. Tampoco podrá́ registrársele a ninguna persona a una candidatura para un cargo local de elección popular y simultáneamente para otro federal o municipal, en su caso. En este supuesto, si el registro para el cargo de la elección federal o de otro estado ya estuviere hecho, se procederá́ a la cancelación automática del registro estatal.
+A ninguna persona podrá registrársele como persona candidata a distintos cargos de elección popular en el mismo proceso electoral. Tampoco podrá registrársele a ninguna persona a una candidatura para un cargo local de elección popular y simultáneamente para otro federal o municipal, en su caso. En este supuesto, si el registro para el cargo de la elección federal o de otro estado ya estuviere hecho, se procederá a la cancelación automática del registro estatal.
 
 *Artículo reformado POE 08-09-2020*
 
@@ -359,7 +359,7 @@ V. Por ausencia definitiva de la fórmula de diputaciones independientes por el 
 
 ###### Artículo 29.
 
-Las convocatorias relativas a elecciones extraordinarias no podrán restringir los derechos de la ciudadanía y de los partidos políticos, ni alterar los procedimientos y formalidades instituidos, más allá́, de lo que al efecto establece la Constitución del Estado y esta Ley; se sujetaran a las disposiciones de esta Ley y a las que contenga la propia convocatoria que al efecto se expida.
+Las convocatorias relativas a elecciones extraordinarias no podrán restringir los derechos de la ciudadanía y de los partidos políticos, ni alterar los procedimientos y formalidades instituidos, más allá, de lo que al efecto establece la Constitución del Estado y esta Ley; se sujetaran a las disposiciones de esta Ley y a las que contenga la propia convocatoria que al efecto se expida.
 
 *Artículo reformado POE 08-09-2020*
 
@@ -485,17 +485,21 @@ Los partidos políticos son entidades de interés público con personalidad jur�
 
 Tratándose del proceso electoral de personas juzgadoras, los partidos políticos no podrán participar en las etapas, acciones, actividades y sesiones relacionadas a este proceso, ni solicitar el registro de candidaturas.
 
-*Párrafo adicionado POE 04-02-2025 Artículo 39. Solo la ciudadanía podrán formar partidos políticos y afiliarse libre e individualmente a ellos; por tanto, quedan prohibidas las intervenciones de organizaciones civiles, sociales o gremiales o con objeto social diferente a la creación de partidos políticos y cualquier forma de afiliación corporativa.*
+*Párrafo adicionado POE 04-02-2025*
+
+###### Artículo 39.
+
+Solo la ciudadanía podrán formar partidos políticos y afiliarse libre e individualmente a ellos; por tanto, quedan prohibidas las intervenciones de organizaciones civiles, sociales o gremiales o con objeto social diferente a la creación de partidos políticos y cualquier forma de afiliación corporativa.
 
 *Artículo reformado POE 08-09-2020*
 
 ###### Artículo 40.
 
-Los partidos políticos promoverán los valores cívicos, la cultura democrática y garantizarán la participación efectiva de ambos géneros en la integración de sus órganos, así́ como en la postulación de candidaturas.
+Los partidos políticos promoverán los valores cívicos, la cultura democrática y garantizarán la participación efectiva de ambos géneros en la integración de sus órganos, así como en la postulación de candidaturas.
 
 *Párrafo reformado POE 08-09-2020*
 
-Cada partido político determinará y hará́ públicos los criterios para garantizar la paridad de género en las candidaturas a diputaciones locales e integrantes de los ayuntamientos, estos deberán ser objetivos y asegurar condiciones de igualdad entre géneros.
+Cada partido político determinará y hará públicos los criterios para garantizar la paridad de género en las candidaturas a diputaciones locales e integrantes de los ayuntamientos, estos deberán ser objetivos y asegurar condiciones de igualdad entre géneros.
 
 *Párrafo reformado POE 08-09-2020*
 
@@ -955,7 +959,7 @@ b) El resultado de las operaciones realizadas en el inciso anterior constituye e
 
 c) Las cantidades que, en su caso, se determinen para cada partido político, serán entregadas en ministraciones mensuales conforme al calendario presupuestal que se apruebe anualmente;
 
-d) Cada partido político deberá́ destinar anualmente por lo menos el dos por ciento del financiamiento público que reciba, para la capacitación, promoción y el desarrollo del liderazgo político de las mujeres, y aplicar dicho recurso en términos de lo dispuesto por el artículo 73 de la Ley General de Partido Políticos.
+d) Cada partido político deberá destinar anualmente por lo menos el dos por ciento del financiamiento público que reciba, para la capacitación, promoción y el desarrollo del liderazgo político de las mujeres, y aplicar dicho recurso en términos de lo dispuesto por el artículo 73 de la Ley General de Partido Políticos.
 
 *Inciso reformado POE 08-09-2020*
 
@@ -1627,9 +1631,9 @@ Los aspirantes o candidatos independientes que incumplan con la normatividad ele
 
 ###### Artículo 120.
 
-El Instituto Electoral de Quintana Roo, es el organismo público autónomo responsable de la función estatal de preparar, desarrollar, organizar y vigilar las elecciones locales e instrumentar las formas de participación ciudadana que prevé́ la ley, estará́ dotado de personalidad jurídica y patrimonio propios. Gozará de autonomía en su funcionamiento e independencia en sus decisiones, en los términos previstos en la Constitución Federal, la Constitución del Estado y esta Ley. Será profesional en su desempeño y se regirá́ por los principios de certeza, legalidad, independencia, imparcialidad, objetividad, máxima publicidad, probidad, paridad y se realizarán con perspectiva de género.
+El Instituto Electoral de Quintana Roo, es el organismo público autónomo responsable de la función estatal de preparar, desarrollar, organizar y vigilar las elecciones locales e instrumentar las formas de participación ciudadana que prevé la ley, estará dotado de personalidad jurídica y patrimonio propios. Gozará de autonomía en su funcionamiento e independencia en sus decisiones, en los términos previstos en la Constitución Federal, la Constitución del Estado y esta Ley. Será profesional en su desempeño y se regirá por los principios de certeza, legalidad, independencia, imparcialidad, objetividad, máxima publicidad, probidad, paridad y se realizarán con perspectiva de género.
 
-La conformación del mismo deberá́ garantizar el principio de paridad de género.
+La conformación del mismo deberá garantizar el principio de paridad de género.
 
 El Instituto Electoral adoptará para el ejercicio de sus atribuciones el modelo de Justicia Abierta, que contemplará cuando menos, la transparencia, la perspectiva de género y de derechos humanos, la rendición de cuentas, la participación ciudadana y la implementación de tecnologías de información.
 
@@ -1657,7 +1661,7 @@ II. Una Junta General;
 
 III. Una Secretaría Ejecutiva;
 
-IV. Un Órgano Interno de Control;
+IV. Un Órgano Interno de Control;
 
 V. La Dirección de Organización;
 
@@ -1715,7 +1719,7 @@ VII. Imprimir los documentos y producir los materiales electorales, en términos
 
 VIII. Efectuar el escrutinio y cómputo total de las elecciones que se lleven a cabo en la entidad, con base en los resultados consignados en las actas de cómputos distritales y municipales;
 
-IX. Expedir las constancias de mayoría y declarar la validez de la elección a las candidaturas que hubiesen obtenido la mayoría de votos, así́ como la constancia de asignación a las fórmulas de representación proporcional de la legislatura local y de los Ayuntamientos, conforme al cómputo y declaración de validez que efectúe el propio organismo;
+IX. Expedir las constancias de mayoría y declarar la validez de la elección a las candidaturas que hubiesen obtenido la mayoría de votos, así como la constancia de asignación a las fórmulas de representación proporcional de la legislatura local y de los Ayuntamientos, conforme al cómputo y declaración de validez que efectúe el propio organismo;
 
 *Fracción reformada POE 08-09-2020*
 
@@ -1743,7 +1747,7 @@ XVIII. Informar a la Unidad Técnica de Vinculación con los Organismos Público
 
 *Fracción reformada POE 08-09-2020*
 
-XIX. Garantizar el cumplimiento del principio de paridad de género, así́ como el respeto de los derechos políticos y electorales de las mujeres, y
+XIX. Garantizar el cumplimiento del principio de paridad de género, así como el respeto de los derechos políticos y electorales de las mujeres, y
 
 *Fracción adicionada POE 08-09-2020*
 
@@ -1769,15 +1773,15 @@ II. La Junta General.
 
 ###### Artículo 128.
 
-El Consejo General es el órgano superior de dirección del Instituto Estatal, al que corresponde la preparación, desarrollo y vigilancia de los procesos electorales de carácter estatal. Responsable de vigilar el cumplimiento de las disposiciones constitucionales y legales en materia electoral, así́ como de velar porque los principios de certeza, legalidad, independencia, imparcialidad, máxima publicidad, objetividad y paridad. En su desempeño aplicará la perspectiva de género.
+El Consejo General es el órgano superior de dirección del Instituto Estatal, al que corresponde la preparación, desarrollo y vigilancia de los procesos electorales de carácter estatal. Responsable de vigilar el cumplimiento de las disposiciones constitucionales y legales en materia electoral, así como de velar porque los principios de certeza, legalidad, independencia, imparcialidad, máxima publicidad, objetividad y paridad. En su desempeño aplicará la perspectiva de género.
 
-Su domicilio estará́ ubicado en la ciudad de Chetumal capital del Estado de Quintana Roo.
+Su domicilio estará ubicado en la ciudad de Chetumal capital del Estado de Quintana Roo.
 
 *Artículo reformado POE 08-09-2020*
 
 ###### Artículo 129.
 
-El Consejo General estará́ integrado por una Presidencia y seis consejerías electorales, con derecho a voz y voto; una o un titular de la Secretaría Ejecutiva y las representaciones de los partidos políticos con registro nacional y estatal, quienes concurrirán a las sesiones solo con derecho a voz.
+El Consejo General estará integrado por una Presidencia y seis consejerías electorales, con derecho a voz y voto; una o un titular de la Secretaría Ejecutiva y las representaciones de los partidos políticos con registro nacional y estatal, quienes concurrirán a las sesiones solo con derecho a voz.
 
 En la integración de sus consejerías deberá garantizarse el principio de paridad de género.
 
@@ -1835,7 +1839,7 @@ X. No ser declarada persona deudora alimentaria morosa.
 
 *Fracción adicionada POE 13-07-2023*
 
-En caso que ocurra una vacante de consejería electoral local, el Consejo General del Instituto Nacional hará́ la designación correspondiente de acuerdo a lo establecido en la Ley General.
+En caso que ocurra una vacante de consejería electoral local, el Consejo General del Instituto Nacional hará la designación correspondiente de acuerdo a lo establecido en la Ley General.
 
 Concluido su encargo, no podrán asumir un cargo público en los órganos emanados de las elecciones sobre las cuales en cuya organización y desarrollo hubieren participado, ni ser objeto de postulación para un cargo de elección popular o asumir un cargo de dirigencia partidista, durante los dos años posteriores al término de su encargo.
 
@@ -1875,7 +1879,7 @@ I. Serán convocadas por la Presidencia del Consejo General, por lo menos con ve
 
 *Fracción reformada POE 08-09-2020*
 
-II. A la convocatoria deberá́ adjuntarse el orden del día y copias de los documentos indispensables, relativos a los asuntos a tratar;
+II. A la convocatoria deberá adjuntarse el orden del día y copias de los documentos indispensables, relativos a los asuntos a tratar;
 
 III. Cuando no se reúna el quórum establecido en la fracción anterior, la sesión se realizará dentro de las veinticuatro horas siguientes con las consejeras y los consejeros, así como con las personas representantes de los partidos políticos, coalición o candidatura independiente o candidatura común que asistan, debiendo estar presente la Consejera presidenta o el Consejero Presidente, y
 
@@ -1887,7 +1891,7 @@ IV. En caso de que no asistiera la Consejera presidenta o el Consejero President
 
 ###### Artículo 136.
 
-Para que el Consejo General pueda sesionar es necesario que esté presente la mayoría de sus integrantes con derecho a voto, entre los que deberá́ estar la Consejera Presidenta o el Consejero Presidente, quien será́ suplido en sus ausencias momentáneas por la consejera electoral o el consejero electoral que ella o él mismo designe. En el supuesto de que la Consejera Presidenta o Consejero Presidente no asista o se ausente en forma definitiva de la sesión, el Consejo General designará a una consejera o consejero electoral presentes para que presida para la sesión de que se trate.
+Para que el Consejo General pueda sesionar es necesario que esté presente la mayoría de sus integrantes con derecho a voto, entre los que deberá estar la Consejera Presidenta o el Consejero Presidente, quien será suplido en sus ausencias momentáneas por la consejera electoral o el consejero electoral que ella o él mismo designe. En el supuesto de que la Consejera Presidenta o Consejero Presidente no asista o se ausente en forma definitiva de la sesión, el Consejo General designará a una consejera o consejero electoral presentes para que presida para la sesión de que se trate.
 
 En caso de que no se reúna la mayoría a la que se refiere el párrafo anterior de este artículo, la sesión tendrá lugar dentro de las veinticuatro horas siguientes, con las consejeras y los consejeros electorales, así como representantes que asistan.
 
@@ -1953,7 +1957,7 @@ XVI. Registrar la plataforma electoral que para cada proceso electoral deben pre
 
 *Fracción reformada POE 08-09-2020*
 
-XVII. Efectuar el cómputo de la votación estatal de la elección a Gobernadora o Gobernador del Estado y de la emitida para los efectos de la asignación de diputaciones, según el principio de representación proporcional, aplicando la fórmula que esta Ley determina; así́ como expedir las constancias de mayoría y de asignación correspondiente y las declaratorias de validez;
+XVII. Efectuar el cómputo de la votación estatal de la elección a Gobernadora o Gobernador del Estado y de la emitida para los efectos de la asignación de diputaciones, según el principio de representación proporcional, aplicando la fórmula que esta Ley determina; así como expedir las constancias de mayoría y de asignación correspondiente y las declaratorias de validez;
 
 *Fracción reformada POE 08-09-2020*
 
@@ -2069,7 +2073,7 @@ II. Vigilar el cumplimiento de los acuerdos y resoluciones del Consejo General y
 
 III. Velar por la legalidad, procurar la unidad y coordinación de las actividades de las autoridades electorales;
 
-IV. Proponer al Consejo General las ternas para el nombramiento de la persona titular de la Secretaría Ejecutiva, las direcciones y de las personas titulares de las unidades técnicas en términos de la Ley General, así́ como las demás disposiciones normativas en la materia;
+IV. Proponer al Consejo General las ternas para el nombramiento de la persona titular de la Secretaría Ejecutiva, las direcciones y de las personas titulares de las unidades técnicas en términos de la Ley General, así como las demás disposiciones normativas en la materia;
 
 *Fracción reformada POE 08-09-2020*
 
@@ -2097,7 +2101,7 @@ XI. Ordenar la publicación en el Periódico Oficial del Gobierno del Estado de 
 
 XII. Representar legalmente al Instituto Estatal;
 
-XIII. Otorgar poderes a nombre del Instituto Estatal, para actos de administración y de representación. Para otorgar actos de dominio, este deberá́ ser especial y requerirá́ de la aprobación del Consejo General;
+XIII. Otorgar poderes a nombre del Instituto Estatal, para actos de administración y de representación. Para otorgar actos de dominio, este deberá ser especial y requerirá de la aprobación del Consejo General;
 
 XIV. Coordinar la administración y la estructura administrativa del Instituto Estatal;
 
@@ -2165,11 +2169,11 @@ El Consejo General designará a los integrantes de cada comisión y a la Conseje
 
 *Párrafo reformado POE 08-09-2020*
 
-Las comisiones permanentes contarán con una secretaría técnica que será́ la persona titular de la Dirección o Unidad correspondiente.
+Las comisiones permanentes contarán con una secretaría técnica que será la persona titular de la Dirección o Unidad correspondiente.
 
 *Párrafo reformado POE 08-09-2020*
 
-La persona titular de la Dirección o de la Unidad podrá́ ser suplida en sus funciones de secretaría técnica, por la persona servidora pública de nivel inmediato inferior que determine.
+La persona titular de la Dirección o de la Unidad podrá ser suplida en sus funciones de secretaría técnica, por la persona servidora pública de nivel inmediato inferior que determine.
 
 *Párrafo reformado POE 08-09-2020*
 
@@ -2181,7 +2185,7 @@ La persona titular de la Secretaría Ejecutiva colaborará con las comisiones pa
 
 *Párrafo reformado POE 08-09-2020*
 
-El Consejo General, de acuerdo con la disponibilidad presupuestal del Instituto Estatal, podrá́ crear comités técnicos especiales para actividades o programas específicos, en que requiera del auxilio o asesoría técnico-científica de especialistas en las materias en que así́ lo estime conveniente.
+El Consejo General, de acuerdo con la disponibilidad presupuestal del Instituto Estatal, podrá crear comités técnicos especiales para actividades o programas específicos, en que requiera del auxilio o asesoría técnico-científica de especialistas en las materias en que así lo estime conveniente.
 
 *Párrafo reformado POE 08-09-2020*
 
@@ -2195,7 +2199,7 @@ El Consejo General integrará las comisiones transitorias que considere para el 
 
 ###### Artículo 143.
 
-La Junta General es un órgano ejecutivo, técnico y de naturaleza colegiada, estará́ integrada por la Consejera Presidenta o Consejero Presidente quien la coordinará y presidirá́, por la persona titular de la Secretaría Ejecutiva, así́ como por las personas titulares de las direcciones de Organización, de Cultura Política, Jurídico, de Partidos Políticos y de Administración, así́ como las personas titulares de las Unidades Técnicas de Comunicación Social, de Informática y Estadística, así́ como de Transparencia y Archivo Electoral del Instituto Estatal.
+La Junta General es un órgano ejecutivo, técnico y de naturaleza colegiada, estará integrada por la Consejera Presidenta o Consejero Presidente quien la coordinará y presidirá, por la persona titular de la Secretaría Ejecutiva, así como por las personas titulares de las direcciones de Organización, de Cultura Política, Jurídico, de Partidos Políticos y de Administración, así como las personas titulares de las Unidades Técnicas de Comunicación Social, de Informática y Estadística, así como de Transparencia y Archivo Electoral del Instituto Estatal.
 
 En su conformación deberá garantizarse el principio de paridad de género.
 
@@ -2233,7 +2237,7 @@ IX. Las demás que le confiera esta Ley y los demás ordenamientos electorales.
 
 ###### Artículo 145.
 
-La Junta General se reunirá́́ por lo menos una vez al mes en sesiones ordinarias y en forma extraordinaria a convocatoria de la Consejera Presidenta o Consejero Presidente cuando así́ lo considere necesario; sus acuerdos o resoluciones se tomaran por mayoría de votos y la Consejera Presidenta o Consejero Presidente tendrá́́ voto de calidad en caso de empate.
+La Junta General se reunirá por lo menos una vez al mes en sesiones ordinarias y en forma extraordinaria a convocatoria de la Consejera Presidenta o Consejero Presidente cuando así lo considere necesario; sus acuerdos o resoluciones se tomaran por mayoría de votos y la Consejera Presidenta o Consejero Presidente tendrá voto de calidad en caso de empate.
 
 *Artículo reformado POE 08-09-2020*
 
@@ -2243,7 +2247,7 @@ La Junta General se reunirá́́ por lo menos una vez al mes en sesiones ordinar
 
 ###### Artículo 146.
 
-La persona titular de la Secretaría Ejecutiva será también titular de la Secretaría de Acuerdos del Consejo General, cuando así́ lo determine la Consejera Presidenta o Consejero Presidente, orientará a los Consejos Municipales, los Distritales, las Juntas Municipales Ejecutivas y las Juntas Distritales Ejecutivas con el Órgano Superior de Dirección para el cumplimiento de sus acuerdos.
+La persona titular de la Secretaría Ejecutiva será también titular de la Secretaría de Acuerdos del Consejo General, cuando así lo determine la Consejera Presidenta o Consejero Presidente, orientará a los Consejos Municipales, los Distritales, las Juntas Municipales Ejecutivas y las Juntas Distritales Ejecutivas con el Órgano Superior de Dirección para el cumplimiento de sus acuerdos.
 
 *Artículo reformado POE 08-09-2020*
 
@@ -2251,19 +2255,19 @@ La persona titular de la Secretaría Ejecutiva será también titular de la Secr
 
 Para ser titular de la Secretaría Ejecutiva se requiere cumplir con los mismos requisitos para ser consejera o consejero electoral y además contar con conocimientos que le permitan el desempeño de sus funciones, con licenciatura en derecho o carrera afín.
 
-La persona titular de la Secretaría Ejecutiva del Instituto Estatal durará en su cargo dos procesos electorales ordinarios sucesivos y no podrá́ ser reelecto.
+La persona titular de la Secretaría Ejecutiva del Instituto Estatal durará en su cargo dos procesos electorales ordinarios sucesivos y no podrá ser reelecto.
 
 *Artículo reformado POE 08-09-2020*
 
 ###### Artículo 148.
 
-La persona titular de la Secretaría Ejecutiva será́ sustituida en sus ausencias no mayores a quince días por la persona titular de la Dirección Jurídica; en caso de ausencia la persona titular de la Secretaría Ejecutiva que exceda de quince días el Consejo General del Instituto Estatal acordará lo conducente.
+La persona titular de la Secretaría Ejecutiva será sustituida en sus ausencias no mayores a quince días por la persona titular de la Dirección Jurídica; en caso de ausencia la persona titular de la Secretaría Ejecutiva que exceda de quince días el Consejo General del Instituto Estatal acordará lo conducente.
 
 *Artículo reformado POE 08-09-2020*
 
 ###### Artículo 149.
 
-La persona titular de la Secretaría Ejecutiva será́ removida de su cargo, por las dos terceras partes de las personas integrantes del Consejo General con derecho a voto, cuando se considere que ha incurrido en conductas contrarias a los principios rectores de la función electoral, deje de reunir los requisitos de elegibilidad o incurra en responsabilidad, en términos de lo que dispongan las leyes aplicables, en su caso. Invariablemente se le otorgará la garantía de audiencia.
+La persona titular de la Secretaría Ejecutiva será removida de su cargo, por las dos terceras partes de las personas integrantes del Consejo General con derecho a voto, cuando se considere que ha incurrido en conductas contrarias a los principios rectores de la función electoral, deje de reunir los requisitos de elegibilidad o incurra en responsabilidad, en términos de lo que dispongan las leyes aplicables, en su caso. Invariablemente se le otorgará la garantía de audiencia.
 
 *Artículo reformado POE 08-09-2020*
 
@@ -2351,7 +2355,7 @@ A más tardar, la semana siguiente del inicio del proceso electoral, el Consejo 
 
 El Instituto Estatal contará, dentro de sus Órganos Centrales, con las Direcciones de Organización, de Cultura Política, Jurídica, de Partidos Políticos y de Administración, las que estarán adscritas a la Presidencia del Instituto Estatal.
 
-Al frente de cada una de estas direcciones de área habrá́ un Director que será nombrado y removido por el Consejo General, a propuesta del Consejero Presidente.
+Al frente de cada una de estas direcciones de área habrá un Director que será nombrado y removido por el Consejo General, a propuesta del Consejero Presidente.
 
 ###### Artículo 153.
 
@@ -2389,7 +2393,7 @@ Aunado a lo anterior, en la designación de las personas titulares de las direcc
 
 Los directores serán sustituidos en sus ausencias temporales, por el funcionario que designe el Consejero Presidente.
 
-En caso de ausencia definitiva, se procederá́ al nombramiento de un nuevo director en términos de esta Ley.
+En caso de ausencia definitiva, se procederá al nombramiento de un nuevo director en términos de esta Ley.
 
 Podrán ser removidos de su cargo por el Consejo General del Instituto Estatal cuando dejen de reunir los requisitos previstos en el artículo anterior de la presente Ley.
 
@@ -2419,7 +2423,7 @@ IX. Las demás que le confiera esta Ley, el Consejo General y la Junta General.
 
 ###### Artículo 156.
 
-La Dirección de Cultura Política tendrá́ las siguientes atribuciones:
+La Dirección de Cultura Política tendrá las siguientes atribuciones:
 
 I. Elaborar y proponer a la Junta General los programas de educación cívica, paridad de género y respeto a los derechos humanos de las mujeres en el ámbito político, capacitación electoral y difusión de la cultura política y democrática, que desarrollarán los Órganos del Instituto Estatal, debiendo someterse a la aprobación del Consejo General, a través de la Consejera Presidenta o el Consejero Presidente en apego a los lineamientos que en la materia emita el Instituto Nacional;
 
@@ -2455,7 +2459,7 @@ X. Realizar campañas de información para la prevención, atención y erradicac
 
 *Fracción adicionada POE 08-09-2020*
 
-XI. Capacitar al personal del Instituto, partidos políticos y ciudadanía en general para prevenir, atender y erradicar la violencia política contra las mujeres en razón de género, así́ como en igualdad sustantiva, y
+XI. Capacitar al personal del Instituto, partidos políticos y ciudadanía en general para prevenir, atender y erradicar la violencia política contra las mujeres en razón de género, así como en igualdad sustantiva, y
 
 *Fracción adicionada POE 08-09-2020*
 
@@ -2465,7 +2469,7 @@ XII. Las demás que le confiera esta Ley, el Consejo General y la Junta General.
 
 ###### Artículo 157.
 
-La Dirección Jurídica tendrá́ las siguientes atribuciones:
+La Dirección Jurídica tendrá las siguientes atribuciones:
 
 I. Apoyar a la Presidencia del Consejo General en la elaboración de proyectos de resolución y los acuerdos previstos en esta Ley, así como en la defensa legal del Instituto Estatal ante las distintas autoridades jurisdiccionales y administrativas;
 
@@ -2501,7 +2505,7 @@ XI. Las demás que le señale esta Ley, el Consejo General y la Junta General.
 
 ###### Artículo 158.
 
-La Dirección de Partidos Políticos tendrá́ las siguientes atribuciones:
+La Dirección de Partidos Políticos tendrá las siguientes atribuciones:
 
 I. Tramitar las solicitudes que formulen las organizaciones que pretendan constituirse como agrupaciones políticas estatales y partidos políticos locales, de los partidos políticos nacionales que soliciten su acreditación ante el Instituto Estatal, para que sean sometidas en su oportunidad al Consejo General;
 
@@ -2605,13 +2609,13 @@ Para ser titular de las Unidades Técnicas, deberán satisfacer los mismos requi
 
 Los titulares de las Unidades Técnicas serán sustituidos en sus ausencias temporales, por el funcionario que designe el Consejero Presidente.
 
-En caso de ausencia definitiva, se procederá́ al nombramiento de un nuevo Titular en términos de esta Ley.
+En caso de ausencia definitiva, se procederá al nombramiento de un nuevo Titular en términos de esta Ley.
 
 Podrán ser removidos de su cargo por el Consejo General del Instituto Estatal cuando dejen de reunir los requisitos previstos en la presente Ley.
 
 ###### Artículo 163.
 
-La Unidad de Comunicación Social, estará́ adscrita a la Junta General bajo la coordinación de la Presidencia del Consejo General y tendrá́ las siguientes atribuciones:
+La Unidad de Comunicación Social, estará adscrita a la Junta General bajo la coordinación de la Presidencia del Consejo General y tendrá las siguientes atribuciones:
 
 *Fracción reformada POE 08-09-2020*
 
@@ -2647,7 +2651,7 @@ IX. Las demás que le confiera esta Ley, el Consejo General, la Junta General y 
 
 ###### Artículo 164.
 
-La Unidad Técnica de Informática y Estadística, estará́ adscrita a la Junta General, y su titular tendrá́ las siguientes atribuciones:
+La Unidad Técnica de Informática y Estadística, estará adscrita a la Junta General, y su titular tendrá las siguientes atribuciones:
 
 I. Coordinar las actividades informáticas, estableciendo lineamientos de procesamiento de datos para eficientar el desarrollo de las actividades de los Órganos del Instituto Estatal;
 
@@ -3011,7 +3015,7 @@ A los Consejos Municipales les será aplicables, en lo conducente y en su esfera
 
 ###### Artículo 177.
 
-Las Juntas Distritales y Municipales Ejecutivas, se integran por una Consejera Presidenta o Consejero Presidente quien fungirá́ como titular de la Vocalía Ejecutiva, la Vocalía Secretarial y las Vocalías de Organización y de Capacitación; sesionará por lo menos una vez al mes durante los procesos electorales y le serán aplicables, en lo conducente, los mismos lineamientos que esta Ley dispone para la Junta General.
+Las Juntas Distritales y Municipales Ejecutivas, se integran por una Consejera Presidenta o Consejero Presidente quien fungirá como titular de la Vocalía Ejecutiva, la Vocalía Secretarial y las Vocalías de Organización y de Capacitación; sesionará por lo menos una vez al mes durante los procesos electorales y le serán aplicables, en lo conducente, los mismos lineamientos que esta Ley dispone para la Junta General.
 
 *Párrafo reformado POE 08-09-2020*
 
@@ -3037,7 +3041,7 @@ VII. Las demás que le confiere el Consejo General, el Consejo Distrital o Munic
 
 ###### Artículo 178.
 
-La Vocalía Secretarial de las Juntas Distritales y Municipales Ejecutivas del Instituto Estatal, tendrá́ las siguientes atribuciones:
+La Vocalía Secretarial de las Juntas Distritales y Municipales Ejecutivas del Instituto Estatal, tendrá las siguientes atribuciones:
 
 *Párrafo reformado POE 08-09-2020*
 
@@ -3053,7 +3057,7 @@ III. Informar a la Consejera Presidenta o Consejero Presidente sobre el cumplimi
 
 IV. Recibir, tramitar y turnar, los medios de impugnación que se interpongan en contra de los actos o resoluciones del Consejo Distrital o Municipal, en los términos que señala la Ley de Medios;
 
-V. Recibir y remitir las quejas y denuncias que se presenten ante el Consejo Distrital o Municipal por las personas representantes de los partidos políticos, candidatura independiente o ciudadanía, por la probable comisión de conductas infractoras en los términos que prevé́ la presente Ley y remitirlas inmediatamente a la Dirección Jurídica del Instituto Estatal;
+V. Recibir y remitir las quejas y denuncias que se presenten ante el Consejo Distrital o Municipal por las personas representantes de los partidos políticos, candidatura independiente o ciudadanía, por la probable comisión de conductas infractoras en los términos que prevé la presente Ley y remitirlas inmediatamente a la Dirección Jurídica del Instituto Estatal;
 
 *Fracción reformada POE 08-09-2020*
 
@@ -3077,7 +3081,7 @@ XI. Las demás que le sean conferidas por el presente ordenamiento, la Ley de Me
 
 ###### Artículo 179.
 
-Las Vocalías de Organización y de Capacitación de las Juntas Distritales y Municipales Ejecutivas de los Consejos Distritales del Instituto Estatal, tendrá́ las siguientes atribuciones:
+Las Vocalías de Organización y de Capacitación de las Juntas Distritales y Municipales Ejecutivas de los Consejos Distritales del Instituto Estatal, tendrá las siguientes atribuciones:
 
 I. La Vocalía de Organización:
 
@@ -3483,9 +3487,9 @@ Durante los procesos electorales, el Tribunal Electoral se integrará además co
 
 ###### Artículo 209.
 
-La presidencia del Tribunal Electoral tomará las medidas que sean necesarias para cubrir las ausencias temporales de las personas servidoras públicas y podrá́ designar provisionalmente a las personas sustitutas.
+La presidencia del Tribunal Electoral tomará las medidas que sean necesarias para cubrir las ausencias temporales de las personas servidoras públicas y podrá designar provisionalmente a las personas sustitutas.
 
-Tratándose de ausencias definitivas, el Pleno del Tribunal Electoral tendrá́ la atribución de designar a las personas servidoras públicas sustitutas, observando el cumplimiento de los requisitos que para cada cargo prevé́ la presente Ley.
+Tratándose de ausencias definitivas, el Pleno del Tribunal Electoral tendrá la atribución de designar a las personas servidoras públicas sustitutas, observando el cumplimiento de los requisitos que para cada cargo prevé la presente Ley.
 
 *Artículo reformado POE 08-09-2020*
 
@@ -3981,7 +3985,7 @@ XIII. Las demás que le correspondan de acuerdo a la naturaleza de su cargo.
 
 ###### Artículo 238.
 
-Cualquier defecto o irregularidad en los expedientes que advierta el encargado del Archivo Jurisdiccional, lo comunicará de inmediato a la Presidencia del Tribunal Electoral por conducto de la Secretaría General de Acuerdos y el Pleno resolverá́ lo conducente.
+Cualquier defecto o irregularidad en los expedientes que advierta el encargado del Archivo Jurisdiccional, lo comunicará de inmediato a la Presidencia del Tribunal Electoral por conducto de la Secretaría General de Acuerdos y el Pleno resolverá lo conducente.
 
 #### CAPÍTULO TERCERO · De las Unidades
 
@@ -4043,7 +4047,7 @@ IX. No ser titular de Secretaría, Fiscalía General del Estado, Subsecretaría 
 
 ###### Artículo 241.
 
-La Unidad de Legislación y Jurisprudencia, tendrá́ las siguientes atribuciones:
+La Unidad de Legislación y Jurisprudencia, tendrá las siguientes atribuciones:
 
 I. Recopilar y analizar las sentencias que se dicten en los medios de impugnación, para identificar los criterios sustentados en ellas;
 
@@ -4097,7 +4101,7 @@ VII. Las demás que le encomiende el Presidente del Tribunal Electoral y la Ley.
 
 ###### Artículo 244.
 
-La Unidad de Administración, tendrá́ las siguientes atribuciones:
+La Unidad de Administración, tendrá las siguientes atribuciones:
 
 I. Proveer y administrar los recursos materiales, financieros y técnicos que se requieran para el funcionamiento del Tribunal Electoral;
 
@@ -4117,7 +4121,7 @@ VIII. Las demás que le encomiende el Presidente del Tribunal Electoral y la Ley
 
 ###### Artículo 245.
 
-La Unidad de Capacitación e Investigación, tendrá́ las siguientes atribuciones:
+La Unidad de Capacitación e Investigación, tendrá las siguientes atribuciones:
 
 I. Impartir cursos, seminarios y otras actividades docentes, a fin de formar y capacitar al personal jurídico especializado que requiere el Tribunal Electoral;
 
@@ -4127,7 +4131,7 @@ II. Llevar a cabo cursos y jornadas de divulgación de Derecho Electoral, de cul
 
 III. Organizar y realizar investigaciones orientadas a la comprensión de la actividad política, la función jurisdiccional y la normatividad electoral;
 
-IV. Difundir el conocimiento en materia electoral y su área contenciosa, así́ como la educación cívica, la cultura democrática, paridad de género y el respeto de los derechos humanos de las mujeres en el ámbito político y electoral, a través de publicaciones y la realización de diversos eventos académicos con el objeto de contribuir al fomento de la cultura política;
+IV. Difundir el conocimiento en materia electoral y su área contenciosa, así como la educación cívica, la cultura democrática, paridad de género y el respeto de los derechos humanos de las mujeres en el ámbito político y electoral, a través de publicaciones y la realización de diversos eventos académicos con el objeto de contribuir al fomento de la cultura política;
 
 *Fracción reformada POE 08-09-2020*
 
@@ -4537,7 +4541,7 @@ A la persona titular de la Defensoría, así como las y los Defensores, les est�
 
 I.- Recibir contraprestación alguna por los servicios propios de la Defensoría;
 
-II.- El ejercicio particular de la profesión de abogado, salvo de que se trate de causa propia, la de su cónyuge o su concubina o concubino, así́ como parientes consanguíneos en línea recta sin limitación de grado y colaterales hasta el cuarto grado, por afinidad o civil;
+II.- El ejercicio particular de la profesión de abogado, salvo de que se trate de causa propia, la de su cónyuge o su concubina o concubino, así como parientes consanguíneos en línea recta sin limitación de grado y colaterales hasta el cuarto grado, por afinidad o civil;
 
 III.- Desempeñar otro empleo, cargo o comisión remunerados en alguno de los tres órdenes de gobierno, salvo el desempeño de actividades docentes y de investigación;
 
@@ -4673,7 +4677,7 @@ Ningún ciudadano podrá participar simultáneamente en procesos de selección i
 
 Cada partido político determinará conforme a sus Estatutos, el procedimiento aplicable para la selección de sus candidaturas a cargos de elección popular, según la elección de que se trate.
 
-Los partidos políticos deberán dar aviso por escrito al Consejo General del Instituto Estatal del inicio de sus procesos de selección de candidaturas, dentro de los cinco días anteriores al inicio de los mismos, a través de la dirigencia o persona representante del partido político respectivo, señalando la fecha de inicio del proceso interno; el método o métodos que serán utilizados; la fecha para la expedición de la convocatoria correspondiente; los plazos que comprenderá́ cada fase del proceso interno; los órganos de dirección responsables de su conducción y vigilancia; la fecha de celebración de la asamblea interna o, en su caso, de realización de la jornada comicial interna. Asimismo, deberán presentar su normatividad interna, lineamientos y/o acuerdos a los que estarán sujetas las personas aspirantes a precandidatas.
+Los partidos políticos deberán dar aviso por escrito al Consejo General del Instituto Estatal del inicio de sus procesos de selección de candidaturas, dentro de los cinco días anteriores al inicio de los mismos, a través de la dirigencia o persona representante del partido político respectivo, señalando la fecha de inicio del proceso interno; el método o métodos que serán utilizados; la fecha para la expedición de la convocatoria correspondiente; los plazos que comprenderá cada fase del proceso interno; los órganos de dirección responsables de su conducción y vigilancia; la fecha de celebración de la asamblea interna o, en su caso, de realización de la jornada comicial interna. Asimismo, deberán presentar su normatividad interna, lineamientos y/o acuerdos a los que estarán sujetas las personas aspirantes a precandidatas.
 
 Posteriormente, los partidos políticos, por cada candidatura que pretendan registrar respecto a un mismo cargo de elección popular, deberán presentar en forma impresa y digital en un mismo momento, lo siguiente:
 
@@ -4689,11 +4693,11 @@ V. Nombre de la persona responsable de la obtención, administración y gasto de
 
 VI. Domicilio para oír y recibir notificaciones de la persona aspirante a precandidata; o su representante.
 
-El Instituto Estatal, a través de la Dirección de Partidos Políticos verificará el cumplimiento de los requisitos señalados, de satisfacerlos, dicha Dirección procederá́ a notificar tanto a los partidos políticos como a sus personas aspirantes a precandidata, las obligaciones a que quedan sujetos conforme a lo previsto por esta Ley.
+El Instituto Estatal, a través de la Dirección de Partidos Políticos verificará el cumplimiento de los requisitos señalados, de satisfacerlos, dicha Dirección procederá a notificar tanto a los partidos políticos como a sus personas aspirantes a precandidata, las obligaciones a que quedan sujetos conforme a lo previsto por esta Ley.
 
 Si se advierten omisiones de uno o varios requisitos, se notificará de inmediato al partido político correspondiente para que, en un término de tres días, contados a partir de la legal notificación, subsane el o los requisitos omitidos.
 
-En caso de incumplimiento a lo anterior, la Dirección de Partidos Políticos lo hará́ del conocimiento del Consejo General para que éste determine que dichas personas aspirantes a precandidatas no podrán desarrollar sus actos de precampaña por el partido político que se trate.
+En caso de incumplimiento a lo anterior, la Dirección de Partidos Políticos lo hará del conocimiento del Consejo General para que éste determine que dichas personas aspirantes a precandidatas no podrán desarrollar sus actos de precampaña por el partido político que se trate.
 
 *Artículo reformado POE 08-09-2020*
 
@@ -4729,7 +4733,7 @@ Los partidos políticos, precandidatos y simpatizantes están obligados a retira
 
 ###### Artículo 274.
 
-Corresponde a los partidos políticos, coaliciones o candidatura común, el derecho de solicitar el registro de candidaturas a cargo de elección popular, así́ como a la ciudadanía que aspire a ser registrada como personas candidatas independientes y que hayan obtenido ese derecho en los términos de esta Ley.
+Corresponde a los partidos políticos, coaliciones o candidatura común, el derecho de solicitar el registro de candidaturas a cargo de elección popular, así como a la ciudadanía que aspire a ser registrada como personas candidatas independientes y que hayan obtenido ese derecho en los términos de esta Ley.
 
 *Artículo reformado POE 08-09-2020, 04-11-2020*
 
@@ -4739,9 +4743,9 @@ Las candidaturas a diputaciones e integrantes de los Ayuntamientos que presenten
 
 *Párrafo reformado POE 04-11-2020*
 
-Los partidos políticos promoverán y garantizarán en los términos que señale la Ley, la igualdad de oportunidades y la paridad entre mujeres y hombres en la vida política del Estado, a través de postulaciones a cargo de elección popular, tanto de mayoría relativa como de representación proporcional, así́ como un ambiente libre de cualquier tipo de violencia política contra la mujer por razones de género. Corresponde a los partidos políticos el derecho de solicitar el registro de candidaturas a cargos de elección popular por ambos principios. La ciudadanía tendrá́ el derecho de solicitar su registro como personas candidatas independientes a cargos de elección popular únicamente por el principio de mayoría relativa.
+Los partidos políticos promoverán y garantizarán en los términos que señale la Ley, la igualdad de oportunidades y la paridad entre mujeres y hombres en la vida política del Estado, a través de postulaciones a cargo de elección popular, tanto de mayoría relativa como de representación proporcional, así como un ambiente libre de cualquier tipo de violencia política contra la mujer por razones de género. Corresponde a los partidos políticos el derecho de solicitar el registro de candidaturas a cargos de elección popular por ambos principios. La ciudadanía tendrá el derecho de solicitar su registro como personas candidatas independientes a cargos de elección popular únicamente por el principio de mayoría relativa.
 
-En todo caso, será́ obligación de los partidos políticos postular candidaturas de ambos géneros, procurando, siempre que el número de postulaciones lo permita, que ninguno de éstos obtenga una cantidad mayor al cincuenta por ciento en las candidaturas a diputaciones locales, así como en las candidaturas a integrantes que conformen las planillas de Ayuntamientos. En la integración de las planillas de los Ayuntamientos se deberá́ postular una fórmula de candidaturas jóvenes. En la postulación de candidaturas a diputaciones locales y a integrantes de los ayuntamientos, se deberá́ respetar el principio de paridad de género, tanto en su dimensión vertical como en su dimensión horizontal, cuyos supuestos serán regulados en la ley. En ambos casos, no se admitirá́ la postulación de candidaturas, tanto a diputaciones locales como a integrantes de los ayuntamientos, en detrimento de la sub- representación y/o sobre-representación de cualquiera de los géneros, en la medida que esto sea posible.
+En todo caso, será obligación de los partidos políticos postular candidaturas de ambos géneros, procurando, siempre que el número de postulaciones lo permita, que ninguno de éstos obtenga una cantidad mayor al cincuenta por ciento en las candidaturas a diputaciones locales, así como en las candidaturas a integrantes que conformen las planillas de Ayuntamientos. En la integración de las planillas de los Ayuntamientos se deberá postular una fórmula de candidaturas jóvenes. En la postulación de candidaturas a diputaciones locales y a integrantes de los ayuntamientos, se deberá respetar el principio de paridad de género, tanto en su dimensión vertical como en su dimensión horizontal, cuyos supuestos serán regulados en la ley. En ambos casos, no se admitirá la postulación de candidaturas, tanto a diputaciones locales como a integrantes de los ayuntamientos, en detrimento de la sub- representación y/o sobre-representación de cualquiera de los géneros, en la medida que esto sea posible.
 
 Para efectos del registro de candidaturas a diputaciones por el principio de representación proporcional, cada partido político registrará de manera directa una lista preliminar de cinco candidaturas propietarias conforme a su normatividad interna, misma que deberá encabezarse alternamente entre mujeres y hombres en cada periodo electivo, así como alternada por género para garantizar la paridad, misma que se integrará a la lista definitiva que deberá conformar el Consejo General del Instituto Estatal de conformidad con el artículo 374 de esta Ley.
 
@@ -4751,13 +4755,13 @@ Para efectos del registro de candidaturas a diputaciones por el principio de rep
 
 Los plazos y órganos competentes para el registro de candidaturas, son los siguientes:
 
-I. Para Gobernadora o Gobernador del Estado, del 18 al 22 de febrero del año de la elección, por el Consejo General;
+I. Para Gobernadora o Gobernador del Estado, del 18 al 22 de febrero del año de la elección, por el Consejo General;
 
 *Fracción reformada POE 08-09-2020*
 
 II. Para Ayuntamientos, del 2 al 7 de marzo del año de la elección, por los consejos municipales electorales correspondientes o en su caso, de manera supletoria ante el Consejo General, y
 
-III. Para diputaciones electas por el principio de mayoría relativa, del 9 al 13 de marzo del año de la elección, por los consejos distritales correspondientes o en su caso, de manera supletoria ante el Consejo General, y
+III. Para diputaciones electas por el principio de mayoría relativa, del 9 al 13 de marzo del año de la elección, por los consejos distritales correspondientes o en su caso, de manera supletoria ante el Consejo General, y
 
 *Fracción reformada POE 08-09-2020*
 
@@ -4775,11 +4779,11 @@ Las candidaturas a diputaciones electas por el principio de representación prop
 
 ###### Artículo 277.
 
-Una vez fenecido el plazo para el registro de candidaturas, si un partido político no cumple con las reglas de paridad de género anteriormente citadas, el Consejo General le requerirá́ en primera instancia para que en el plazo de cuarenta y ocho horas, contadas a partir de la notificación, rectifique la solicitud de registro de candidatura y le apercibirá de que, en caso de no hacerlo, le hará una amonestación pública.
+Una vez fenecido el plazo para el registro de candidaturas, si un partido político no cumple con las reglas de paridad de género anteriormente citadas, el Consejo General le requerirá en primera instancia para que en el plazo de cuarenta y ocho horas, contadas a partir de la notificación, rectifique la solicitud de registro de candidatura y le apercibirá de que, en caso de no hacerlo, le hará una amonestación pública.
 
 *Párrafo reformado POE 08-09-2020*
 
-Transcurrido el plazo a que se refiere el párrafo anterior, si el partido político no realiza la sustitución de candidaturas, será acreedor a una amonestación pública y el Consejo General le requerirá́ de nueva cuenta, para que en un plazo de veinticuatro horas, contadas a partir de la notificación, haga la corrección.
+Transcurrido el plazo a que se refiere el párrafo anterior, si el partido político no realiza la sustitución de candidaturas, será acreedor a una amonestación pública y el Consejo General le requerirá de nueva cuenta, para que en un plazo de veinticuatro horas, contadas a partir de la notificación, haga la corrección.
 
 *Párrafo reformado POE 08-09-2020*
 
@@ -4797,7 +4801,7 @@ Los ciudadanos que aspiren a ser registrados como candidatos independientes debe
 
 ###### Artículo 279.
 
-La solicitud de registro de candidaturas deberá́ ser firmada de manera autógrafa por la persona titular de la presidencia del partido o su equivalente al interior del instituto político o coalición de que se trate, quien podrá́ delegar dicha facultad en la persona representante del partido político, tal solicitud deberá́ contener los siguientes datos de las personas candidatas:
+La solicitud de registro de candidaturas deberá ser firmada de manera autógrafa por la persona titular de la presidencia del partido o su equivalente al interior del instituto político o coalición de que se trate, quien podrá delegar dicha facultad en la persona representante del partido político, tal solicitud deberá contener los siguientes datos de las personas candidatas:
 
 *Párrafo reformado POE 08-09-2020*
 
@@ -6433,7 +6437,7 @@ b) Con multa de cinco mil hasta diez mil veces el valor diario de la Unidad de M
 
 c) Según la gravedad de la falta, con la reducción de hasta del cincuenta por ciento de las ministraciones del financiamiento público que les corresponda a los partidos políticos, por el periodo que señale la resolución.
 
-Tratándose de infracciones relacionadas con el incumplimiento de las obligaciones para prevenir, atender y erradicar la violencia política contra las mujeres en razón de género, según la gravedad de la falta, podrá́ sancionarse con la reducción de hasta el 50% de las ministraciones del financiamiento público que les corresponda, por el periodo que señale la resolución;
+Tratándose de infracciones relacionadas con el incumplimiento de las obligaciones para prevenir, atender y erradicar la violencia política contra las mujeres en razón de género, según la gravedad de la falta, podrá sancionarse con la reducción de hasta el 50% de las ministraciones del financiamiento público que les corresponda, por el periodo que señale la resolución;
 
 *Inciso reformado POE 08-09-2020*
 
@@ -6453,7 +6457,7 @@ a) Con amonestación pública;
 
 b) Con multa de hasta mil veces el valor diario de la Unidad Medida y Actualización vigente, y
 
-c) Con la pérdida del derecho de la persona precandidata infractora a ser registrado como persona candidata, en su caso, si ya está hecho el registro, con la cancelación del mismo. Cuando las infracciones cometidas por personas aspirantes o personas precandidatas a cargos de elección popular, sean imputables exclusivamente a aquéllos, no procederá́ sanción alguna en contra del partido político de que se trate. Así́ como en el caso de la persona precandidata que resulte electo en el proceso interno, el partido político no podrá́ registrarlo como persona candidata.
+c) Con la pérdida del derecho de la persona precandidata infractora a ser registrado como persona candidata, en su caso, si ya está hecho el registro, con la cancelación del mismo. Cuando las infracciones cometidas por personas aspirantes o personas precandidatas a cargos de elección popular, sean imputables exclusivamente a aquéllos, no procederá sanción alguna en contra del partido político de que se trate. Así como en el caso de la persona precandidata que resulte electo en el proceso interno, el partido político no podrá registrarlo como persona candidata.
 
 *Inciso reformado POE 08-09-2020*
 
@@ -6499,7 +6503,7 @@ a) Con amonestación pública, y
 
 b) Con multa de hasta cinco mil veces el valor de la Unidad de Medida y Actualización vigente, según la gravedad de la falta.
 
-VII. Respecto a las personas servidoras públicas de cualquiera de los poderes públicos del Estado y de la Federación, del órgano de gobierno municipal, de los organismos autónomos, de las dependencias y entidades de la administración pública estatal y municipal, y cualquier otro ente público estatal o municipal, se estará́ a lo siguiente:
+VII. Respecto a las personas servidoras públicas de cualquiera de los poderes públicos del Estado y de la Federación, del órgano de gobierno municipal, de los organismos autónomos, de las dependencias y entidades de la administración pública estatal y municipal, y cualquier otro ente público estatal o municipal, se estará a lo siguiente:
 
 *Párrafo reformado POE 08-09-2020*
 
@@ -6803,7 +6807,7 @@ En el desahogo de los puntos del orden del día en que el Consejo General deba r
 
 ###### Artículo 425.
 
-Sólo dentro de los procesos electorales, la Secretaría Ejecutiva por conducto de la Dirección Jurídica del Instituto Estatal, instruirá́ el procedimiento especial establecido por el presente Capítulo, cuando se denuncie la comisión de conductas que:
+Sólo dentro de los procesos electorales, la Secretaría Ejecutiva por conducto de la Dirección Jurídica del Instituto Estatal, instruirá el procedimiento especial establecido por el presente Capítulo, cuando se denuncie la comisión de conductas que:
 
 *Párrafo reformado POE 08-09-2020*
 
@@ -6839,9 +6843,9 @@ V. Ofrecer y exhibir las pruebas con que se cuente; o en su caso, mencionar las 
 
 VI. En su caso, las medidas cautelares y de Protección que se soliciten de acuerdo con la Ley de Acceso de las Mujeres a una Vida libre de Violencia del Estado de Quintana Roo y la presente ley.
 
-La Dirección Jurídica del Instituto Estatal deberá́ admitir o desechar la denuncia en un plazo no mayor a 24 horas posteriores a su recepción; en caso de desechamiento, tal resolución deberá ser notificada a la persona denunciante por el medio más expedito a su alcance dentro del plazo de doce horas; tal resolución deberá́ ser informada por escrito al Consejo General y al Tribunal Electoral, en el mismo plazo.
+La Dirección Jurídica del Instituto Estatal deberá admitir o desechar la denuncia en un plazo no mayor a 24 horas posteriores a su recepción; en caso de desechamiento, tal resolución deberá ser notificada a la persona denunciante por el medio más expedito a su alcance dentro del plazo de doce horas; tal resolución deberá ser informada por escrito al Consejo General y al Tribunal Electoral, en el mismo plazo.
 
-Cuando la Dirección Jurídica del Instituto Estatal admita la denuncia, emplazará a la persona denunciante y a la persona denunciada para que comparezcan a una audiencia de pruebas y alegatos, que tendrá́ lugar dentro del plazo de cuarenta y ocho horas posteriores a la admisión. En el escrito respectivo se le informará a la persona denunciada de la infracción que se le imputa y se le correrá́ traslado de la denuncia con sus anexos.
+Cuando la Dirección Jurídica del Instituto Estatal admita la denuncia, emplazará a la persona denunciante y a la persona denunciada para que comparezcan a una audiencia de pruebas y alegatos, que tendrá lugar dentro del plazo de cuarenta y ocho horas posteriores a la admisión. En el escrito respectivo se le informará a la persona denunciada de la infracción que se le imputa y se le correrá traslado de la denuncia con sus anexos.
 
 La Dirección Jurídica del Instituto Estatal desechará la denuncia cuando:
 
@@ -6851,7 +6855,7 @@ b) Sea notoriamente frívola o improcedente.
 
 La Comisión de Quejas y Denuncias expedirá las medidas cautelares que considere necesarias dentro del plazo de veinticuatro horas, para que los actos denunciados no generen mayor afectación, en tanto se resuelve el fondo del procedimiento.
 
-La medida cautelar decretada, podrá́ ser impugnada ante el Tribunal Electoral, quien deberá́ resolver en un plazo no mayor a cinco días después de recibir el medio de impugnación respectivo.
+La medida cautelar decretada, podrá ser impugnada ante el Tribunal Electoral, quien deberá resolver en un plazo no mayor a cinco días después de recibir el medio de impugnación respectivo.
 
 *Artículo reformado POE 08-09-2020*
 
@@ -6877,11 +6881,13 @@ II. Acto seguido, se dará el uso de la voz a la persona denunciada, a fin de qu
 
 III. La Dirección Jurídica del Instituto Estatal resolverá sobre la admisión de pruebas y acto seguido procederá a su desahogo, y
 
-IV. Concluido el desahogo de las pruebas, la Dirección Jurídica del Instituto Estatal concederá́ en forma sucesiva el uso de la voz a la persona denunciante y a la persona denunciada, o a sus representantes, quienes podrán alegar en forma escrita, o verbal por una sola vez y en tiempo no mayor a quince minutos cada uno lo que a su derecho convenga
+IV. Concluido el desahogo de las pruebas, la Dirección Jurídica del Instituto Estatal concederá en forma sucesiva el uso de la voz a la persona denunciante y a la persona denunciada, o a sus representantes, quienes podrán alegar en forma escrita, o verbal por una sola vez y en tiempo no mayor a quince minutos cada uno lo que a su derecho convenga
 
 *Fracción reformada POE 08-09-2020*
 
-Artículo 429. Al término de la audiencia de pruebas y alegatos, la Dirección Jurídica del Instituto Estatal, dentro del término de las veinticuatro horas siguientes, remitirá el expediente completo, con un informe circunstanciado, al Tribunal Electoral, para que emita la resolución que corresponda.
+###### Artículo 429.
+
+Al término de la audiencia de pruebas y alegatos, la Dirección Jurídica del Instituto Estatal, dentro del término de las veinticuatro horas siguientes, remitirá el expediente completo, con un informe circunstanciado, al Tribunal Electoral, para que emita la resolución que corresponda.
 
 *Párrafo reformado POE 08-09-2020*
 
@@ -6941,7 +6947,7 @@ Cuando las denuncias presentadas sean en contra de alguna persona servidora púb
 
 ###### Artículo 433.
 
-La denuncia podrá ser presentada por escrito o comparecencia y deberá́ contener lo siguiente:
+La denuncia podrá ser presentada por escrito o comparecencia y deberá contener lo siguiente:
 
 a) Nombre de la persona agraviada y de la persona denunciante en su caso, con firma autógrafa o huella digital de quien presente la queja o denuncia;
 
@@ -6953,11 +6959,11 @@ d) Ofrecer y exhibir las pruebas con que se cuente; o en su caso, mencionar las 
 
 e) En su caso, las medidas cautelares y de protección que se soliciten, de acuerdo con la Ley de Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Quintana Roo y la presente ley.
 
-La Dirección Jurídica del Instituto Estatal, deberá́ admitir o desechar la queja o denuncia en un plazo no mayor a veinticuatro horas posteriores a su recepción. Salvo que de la revisión y análisis de la misma, se advierta la falta de alguno de los requisitos de procedencia a, b, c, ó e de este artículo, entonces se prevendrá a la persona promovente para que subsane en cualquier momento el requisito omitido; satisfecho el requisito, comenzará a contar el termino para admitir o desechar la demanda.
+La Dirección Jurídica del Instituto Estatal, deberá admitir o desechar la queja o denuncia en un plazo no mayor a veinticuatro horas posteriores a su recepción. Salvo que de la revisión y análisis de la misma, se advierta la falta de alguno de los requisitos de procedencia a, b, c, ó e de este artículo, entonces se prevendrá a la persona promovente para que subsane en cualquier momento el requisito omitido; satisfecho el requisito, comenzará a contar el termino para admitir o desechar la demanda.
 
 En caso de desechamiento, tal resolución deberá ser notificada a la persona denunciante en un término de doce horas, por el medio más idóneo. Mismo término en que se informará al Consejo General y al Tribunal Electoral, para su conocimiento.
 
-Cuando la Dirección Jurídica del Instituto Estatal admita la denuncia, dentro de las doce horas siguientes emplazará a la persona denunciante y a la persona denunciada para que comparezcan a una audiencia de pruebas y alegatos, que tendrá lugar dentro del plazo de cuarenta y ocho horas posteriores a la admisión de la queja o denuncia. En el escrito respectivo se le informará a la persona denunciada de la infracción que se le imputa y se le correrá́ traslado de la denuncia con sus anexos.
+Cuando la Dirección Jurídica del Instituto Estatal admita la denuncia, dentro de las doce horas siguientes emplazará a la persona denunciante y a la persona denunciada para que comparezcan a una audiencia de pruebas y alegatos, que tendrá lugar dentro del plazo de cuarenta y ocho horas posteriores a la admisión de la queja o denuncia. En el escrito respectivo se le informará a la persona denunciada de la infracción que se le imputa y se le correrá traslado de la denuncia con sus anexos.
 
 La Dirección Jurídica del Instituto Estatal, tendrá doce horas, a partir de la admisión de la denuncia, para analizar la solicitud de las medidas cautelares o de protección solicitada y/o que considere necesaria, en relación con los hechos denunciados, y elaborar una propuesta que remitirá a la Comisión de Quejas y Denuncias, para su conocimiento, estudio, modificación y/o aprobación; dicha comisión dentro del plazo de doce horas, a partir de recibida la propuesta, emitirá el acuerdo conducente. Esta decisión podrá ser impugnada ante el Tribunal Electoral, quien deberá resolver en un plazo no mayor a tres días después de recibir el medio de impugnación respectivo.
 
@@ -6971,17 +6977,17 @@ La medida de protección y/o cautelar otorgada deberá ser notificada a las part
 
 La audiencia de pruebas y alegatos se llevará a cabo de manera ininterrumpida y en forma oral, ante la Comisión de Quejas y Denuncias, dejándose constancia de su desahogo.
 
-En este procedimiento, no serán admitidas más pruebas que la documental y la técnica, esta última será́ desahogada siempre y cuando la persona oferente aporte los medios para tal efecto en el curso de la audiencia.
+En este procedimiento, no serán admitidas más pruebas que la documental y la técnica, esta última será desahogada siempre y cuando la persona oferente aporte los medios para tal efecto en el curso de la audiencia.
 
-La falta de asistencia de las partes, no impedirá́ la celebración de la audiencia en el día y hora señalados. La audiencia se desarrollará en los siguientes términos:
+La falta de asistencia de las partes, no impedirá la celebración de la audiencia en el día y hora señalados. La audiencia se desarrollará en los siguientes términos:
 
-I. Integrada la Comisión la Presidenta o el Presidente de la misma abrirá la audiencia, y dará́ el uso de la voz a la persona denunciante a fin de que, en una intervención no mayor a treinta minutos, resuma el hecho que motivó la denuncia y haga una relación de las pruebas que a su juicio la corroboran. En caso de que el procedimiento se haya iniciado en forma oficiosa por el órgano electoral, se deberá́ nombrar una delegada o delegado especial para que actúe como persona denunciante.
+I. Integrada la Comisión la Presidenta o el Presidente de la misma abrirá la audiencia, y dará el uso de la voz a la persona denunciante a fin de que, en una intervención no mayor a treinta minutos, resuma el hecho que motivó la denuncia y haga una relación de las pruebas que a su juicio la corroboran. En caso de que el procedimiento se haya iniciado en forma oficiosa por el órgano electoral, se deberá nombrar una delegada o delegado especial para que actúe como persona denunciante.
 
-II. Acto seguido, se dará́ el uso de la voz a la persona denunciada, a fin de que en un tiempo no mayor a treinta minutos, responda a la denuncia, pudiendo presentar en ese acto incluso por escrito, la contestación y el ofrecimiento de las pruebas que a su juicio desvirtúen la imputación que se realiza. En caso de que alguna de las partes no se presentara a audiencia, la presidenta o el presidente de la Comisión, hará obrar en autos la demanda o contestación, así como los documentos, pruebas y mecanismos de desahogo en su caso, presentados por escrito, dentro de los términos legales, conforme a derecho corresponda.
+II. Acto seguido, se dará el uso de la voz a la persona denunciada, a fin de que en un tiempo no mayor a treinta minutos, responda a la denuncia, pudiendo presentar en ese acto incluso por escrito, la contestación y el ofrecimiento de las pruebas que a su juicio desvirtúen la imputación que se realiza. En caso de que alguna de las partes no se presentara a audiencia, la presidenta o el presidente de la Comisión, hará obrar en autos la demanda o contestación, así como los documentos, pruebas y mecanismos de desahogo en su caso, presentados por escrito, dentro de los términos legales, conforme a derecho corresponda.
 
 Seguidamente, la comisión a través de su presidenta o presidente, irá acordando una por una la admisión o desechamiento de las pruebas presentadas, primero de la parte actora y después de la parte demandada, así como su mecanismo de desahogo; en caso de que la parte oferente no se presente y no ofrezca los medios idóneos para su desahogo, ésta será desechada, y
 
-III. Concluido el desahogo de las pruebas, se concederá́ en forma sucesiva el uso de la voz a la persona denunciante y a la persona denunciada, o a sus representantes, quienes podrán alegar en forma escrita, o verbal por una sola vez y en tiempo no mayor a quince minutos cada uno lo que a su derecho convenga.
+III. Concluido el desahogo de las pruebas, se concederá en forma sucesiva el uso de la voz a la persona denunciante y a la persona denunciada, o a sus representantes, quienes podrán alegar en forma escrita, o verbal por una sola vez y en tiempo no mayor a quince minutos cada uno lo que a su derecho convenga.
 
 *Artículo adicionado POE 08-09-2020*
 
@@ -6989,7 +6995,7 @@ III. Concluido el desahogo de las pruebas, se concederá́ en forma sucesiva el 
 
 Al término de la audiencia de pruebas y alegatos, la Comisión de Quejas y Denuncias, dentro del término de las cuarenta y ocho horas siguientes, remitirá el expediente completo, con un informe circunstanciado, al Tribunal Electoral de Quintana Roo, para que emita la resolución que corresponda.
 
-El informe circunstanciado deberá́ contener por lo menos, lo siguiente:
+El informe circunstanciado deberá contener por lo menos, lo siguiente:
 
 I. La relatoría de los hechos que dieron motivo a la queja o denuncia;
 
@@ -7037,7 +7043,7 @@ d) Cualquier otra requerida para la protección de la mujer en situación de vio
 
 ###### Artículo 438.
 
-En la resolución del Procedimiento Especial Sancionador en materia de violencia política contra las mujeres en razón de género, la autoridad resolutora deberá́ considerar ordenar las sanciones previstas en el artículo 406 y las de la especialidad, así como las medidas de reparación integral que correspondan considerando al menos las siguientes:
+En la resolución del Procedimiento Especial Sancionador en materia de violencia política contra las mujeres en razón de género, la autoridad resolutora deberá considerar ordenar las sanciones previstas en el artículo 406 y las de la especialidad, así como las medidas de reparación integral que correspondan considerando al menos las siguientes:
 
 a) Indemnización de la víctima;
 
@@ -7635,11 +7641,11 @@ Diputada Presidenta: Diputada Secretaria:
 
 M.E. Ana Ellamin Pamplona Ramírez. Ing. Linda Saray Cobos Castro.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 198 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 21 DE JUNIO DE 2018.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -7663,7 +7669,7 @@ Diputado Presidente: Diputada Secretaria:
 
 C. Luis Ernesto Mis Balam. Mtra. Adriana del Rosario Chan Canul. DECRETO 019 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 03 DE ENERO DE 2020.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -7689,7 +7695,7 @@ Diputado Presidente: Diputada Secretaria:
 
 Lic. Eduardo Lorenzo Martínez Arcila. Lic. Iris Adriana Mora Vallejo.
 
-DECRETO 053 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 04 DE NOVIEMBRE DE
+DECRETO 053 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 04 DE NOVIEMBRE DE 2020.
 
 **TRANSITORIOS**
 
@@ -7719,7 +7725,7 @@ Lic. Eduardo Lorenzo Martínez Arcila. Lic. Iris Adriana Mora Vallejo.
 
 DECRETO 126 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 11 DE JULIO DE 2021.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO. El presente Decreto entrará en vigor el mismo día de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -7747,7 +7753,7 @@ L.A.E. Euterpe Alicia Gutiérrez Valasis C. Luis Fernando Chávez Zepeda
 
 DECRETO 151 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 7 DE OCTUBRE DE 2021.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO. El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -7771,7 +7777,7 @@ Diputada Presidenta: Diputado Secretario:
 
 L.A.E. Euterpe Alicia Gutiérrez Valasis. Lic. Edgar Humberto Gasca Arceo.
 
-DECRETO 269 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 08 DE SEPTIEMBRE DE
+DECRETO 269 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 08 DE SEPTIEMBRE DE 2022.
 
 **TRANSITORIOS**
 
@@ -8037,7 +8043,7 @@ PRIMERO. SE REFORMAN: La fracción IV del artículo 17; la fracción VII del art
 
 SEGUNDO. SE REFORMAN: el párrafo segundo del artículo 1; el artículo 195; el párrafo primero, la fracción I, el segundo párrafo de la fracción III y la fracción IV del artículo 196; el párrafo primero del artículo 198; los párrafos primero, segundo, tercero y quinto del artículo 199; el párrafo segundo del artículo 206; 09 de octubre de 2024 Decreto No. 012 XVIII el artículo 255; el párrafo primero y la fracción IV del artículo 256; el párrafo Legislatura primero del artículo 258; los párrafos segundo y cuarto del artículo 259; SE DEROGAN: el párrafo sexto del artículo 199; el último párrafo del artículo 259; SE ADICIONAN: una fracción XV bis al artículo 3; un párrafo tercero al artículo 120.
 
-PRIMERO. Se reforman el párrafo primero del artículo 1; el párrafo segundo del artículo 2; el párrafo primero del artículo 4; los párrafos primero y segundo del artículo 5; el artículo 6; el artículo 8; la fracción I del artículo 28; la fracción VII del artículo 140; se adicionan el párrafo tercero al artículo 1; la fracción XVIII Bis al artículo 3; el artículo 10 Bis; el artículo 24 Bis; el párrafo cuarto al artículo 27; el párrafo segundo al artículo 29; el párrafo segundo al artículo 38; el párrafo quinto al artículo 129; El Libro Octavo Denominado “De la Integración del Poder Judicial del Estado”, conteniendo el Título Primero denominado “De la Participación de la Ciudadanía en la Renovación del Poder Judicial del Estado”; un Capítulo Único denominado “Disposiciones Generales” Que Comprende del artículo 439 al artículo 441; el Título Segundo denominado “Del Proceso Electoral de las Personas Juzgadoras del Poder Judicial del Estado”; el Capítulo Primero denominado “Reglas Generales” que comprende del artículo 442 al artículo 443; el Capítulo Segundo denominado “De la Convocatoria, Comités de Evaluación y Postulación de Candidaturas” que comprende del artículo 444 al artículo 447; el Capítulo Tercero denominado “De la Organización de la Elección” que comprende del artículo 448 al artículo 449; la Sección Primera 04 de febrero de 2025 Decreto No. 093 XVIII denominada “De la Propaganda” que comprende del artículo 450 al artículo Legislatura 454; la Sección Segunda denominada “Encuestas y Sondeos de Opinión” que comprende el artículo 455; la Sección Tercera denominada “De la Elección Judicial” que comprende del artículo 456 al artículo 457; La Sección Cuarta Denominada “De las Mesas Directivas de Casilla” que comprende el artículo 458; La Sección Quinta Denominada “De las Boletas y Materiales Electorales” que comprende del artículo 459 al artículo 460; La Sección Sexta Denominada “De la Observación Electoral” que comprende el artículo 461; La Sección Séptima Denominada “De las Campañas Electorales” que comprende del artículo 462 al artículo 465; La Sección Octava Denominada “Del Listado Nominal” que comprende el artículo 466; La Sección Novena Denominada “De las Actividades del Instituto Estatal para la Promoción de la Participación Ciudadana” que comprende el artículo 467; El Capítulo Cuarto Denominado “De la Jornada Electoral” que comprende del artículo 468 al artículo 470; El Capítulo Quinto denominado “De los Cómputos y Sumatoria” que comprende del artículo 471 al artículo 472; El Capítulo Sexto Denominado “De la Asignación de Cargos, entrega de Constancias de Mayoría y Declaración de Validez de la Elección” que comprende del artículo 473 al artículo 474.
+PRIMERO. Se reforman el párrafo primero del artículo 1; el párrafo segundo del artículo 2; el párrafo primero del artículo 4; los párrafos primero y segundo del artículo 5; el artículo 6; el artículo 8; la fracción I del artículo 28; la fracción VII del artículo 140; se adicionan el párrafo tercero al artículo 1; la fracción XVIII Bis al artículo 3; el artículo 10 Bis; el artículo 24 Bis; el párrafo cuarto al artículo 27; el párrafo segundo al artículo 29; el párrafo segundo al artículo 38; el párrafo quinto al artículo 129; El Libro Octavo Denominado “De la Integración del Poder Judicial del Estado”, conteniendo el Título Primero denominado “De la Participación de la Ciudadanía en la Renovación del Poder Judicial del Estado”; un Capítulo Único denominado “Disposiciones Generales” Que Comprende del artículo 439 al artículo 441; el Título Segundo denominado “Del Proceso Electoral de las Personas Juzgadoras del Poder Judicial del Estado”; el Capítulo Primero denominado “Reglas Generales” que comprende del artículo 442 al artículo 443; el Capítulo Segundo denominado “De la Convocatoria, Comités de Evaluación y Postulación de Candidaturas” que comprende del artículo 444 al artículo 447; el Capítulo Tercero denominado “De la Organización de la Elección” que comprende del artículo 448 al artículo 449; la Sección Primera 04 de febrero de 2025 Decreto No. 093 XVIII denominada “De la Propaganda” que comprende del artículo 450 al artículo Legislatura 454; la Sección Segunda denominada “Encuestas y Sondeos de Opinión” que comprende el artículo 455; la Sección Tercera denominada “De la Elección Judicial” que comprende del artículo 456 al artículo 457; La Sección Cuarta Denominada “De las Mesas Directivas de Casilla” que comprende el artículo 458; La Sección Quinta Denominada “De las Boletas y Materiales Electorales” que comprende del artículo 459 al artículo 460; La Sección Sexta Denominada “De la Observación Electoral” que comprende el artículo 461; La Sección Séptima Denominada “De las Campañas Electorales” que comprende del artículo 462 al artículo 465; La Sección Octava Denominada “Del Listado Nominal” que comprende el artículo 466; La Sección Novena Denominada “De las Actividades del Instituto Estatal para la Promoción de la Participación Ciudadana” que comprende el artículo 467; El Capítulo Cuarto Denominado “De la Jornada Electoral” que comprende del artículo 468 al artículo 470; El Capítulo Quinto denominado “De los Cómputos y Sumatoria” que comprende del artículo 471 al artículo 472; El Capítulo Sexto Denominado “De la Asignación de Cargos, entrega de Constancias de Mayoría y Declaración de Validez de la Elección” que comprende del artículo 473 al artículo 474.
 
 ÚNICO. Se reforma el numeral ocho del Artículo Segundo Transitorio del Decreto Número 093, por el que se reforman y adicionan diversas disposiciones 13 de marzo de 2025 Decreto No. 107 XVIII de la Ley de Instituciones y Procedimientos Electorales para el Estado de Legislatura Quintana Roo; y se reforman y derogan diversas disposiciones a la Ley Orgánica del Poder Judicial del Estado de Quintana Roo.
 

@@ -2108,7 +2108,7 @@ III. Las demás contravenciones a lo dispuesto en esta Ley.
 
 ###### Artículo 131.
 
-A quienes incurran en las infracciones previstas en el artículo anterior, se les impondrá́ multa del valor diario de ciento cincuenta hasta mil quinientas Unidades de Medida y Actualización vigente al momento de realizarse la conducta sancionada.
+A quienes incurran en las infracciones previstas en el artículo anterior, se les impondrá multa del valor diario de ciento cincuenta hasta mil quinientas Unidades de Medida y Actualización vigente al momento de realizarse la conducta sancionada.
 
 En casos de reincidencia, la multa podrá aplicarse hasta por el doble de lo previsto en este artículo. Se considerará reincidente al que:
 
@@ -2176,7 +2176,7 @@ Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la
 
 Residencia del Poder Ejecutivo Estatal, a los veintitrés días del mes de junio del año dos mil quince.
 
-A t e n t a m e n t e Dr. Javier Duarte de Ochoa Gobernador del Estado Rúbrica.
+Atentamente Dr. Javier Duarte de Ochoa Gobernador del Estado Rúbrica.
 
 folio 896 SECCIÓN DE REGISTRO DE REFORMAS O MODIFICACIONES
 
@@ -2330,7 +2330,9 @@ ARTÍCULO ÚNICO. Se reforman la fracción XIII y XIV del artículo 6; el párra
 
 un inciso g) a la fracción I del artículo 41; una nueva fracción, que será la XXII, con el corrimiento de las actuales XXII y XXIII a XXIII y XXIV, del artículo 48, y una fracción XXVI al artículo 99, todos de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Veracruz de Ignacio de la Llave, para quedar como sigue:
 
-TRANSITORIOS PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+**TRANSITORIOS**
+
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 

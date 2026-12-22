@@ -4,7 +4,7 @@ slug: jalisco_ley_para_la_promocion_de_inversiones_en_el_estado_de_jalisco
 kind: ley
 jurisdiction: Jalisco
 last_reform: '2023-10-07'
-articles: 52
+articles: 53
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20para%20la%20Promoci%C3%B3n%20de%20Inversiones%20en%20el%20Estado%20de%20Jalisco-170626.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
@@ -16,6 +16,18 @@ numbering_gaps:
 ---
 
 # Ley para la Promoción de Inversiones en el Estado de Jalisco
+
+### Título Primero · De las Autoridades Sujetas a esta Ley
+
+#### Capítulo I · Disposiciones Generales
+
+###### Artículo 1.
+
+En el Estado de Jalisco es de interés público la promoción de inversiones productivas y la creación, expansión y consolidación de empresas que, dentro del marco legal y conforme a los principios establecidos en esta Ley, tengan o establezcan sus instalaciones en el territorio del Estado y contribuyan al crecimiento económico, al desarrollo sustentable y a la generación de empleos en la entidad.
+
+Los poderes del Estado y los ayuntamientos, en el ámbito de sus respectivas competencias, adoptarán las medidas y realizarán las acciones necesarias para el cabal y oportuno cumplimiento de los objetivos de la promoción de inversiones, previstos en esta Ley.
+
+El conjunto de actividades que realicen los Poderes del Estado y los Ayuntamientos de la entidad para la atracción, captación y concreción de proyectos empresariales constituirá la política estatal de promoción de inversiones.
 
 ###### Artículo 2.
 
@@ -563,7 +575,7 @@ VÍCTOR MANUEL GONZÁLEZ ROMERO
 
 (RÚBRICA)
 
-ARTICULOS TRANSITORIOS DEL DECRETO 24890/LX/14
+**ARTICULOS TRANSITORIOS DEL DECRETO 24890/LX/14**
 
 Primero. El presente decreto entrara en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
@@ -579,27 +591,27 @@ Sexto. Para los efectos del artículo anterior, deberán respetarse íntegrament
 
 Séptimo. Se derogan todas las disposiciones legales y reglamentarias que se opongan al presente decreto.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 25840/LXI/16
+**ARTÍCULO TRANSITORIO DEL DECRETO 25840/LXI/16**
 
 ARTÍCULO ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 26728/LXI/17
+**ARTÍCULO TRANSITORIO DEL DECRETO 26728/LXI/17**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 27394/LXII/19
+**ARTÍCULO TRANSITORIO DEL DECRETO 27394/LXII/19**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 28427/LXII/21
+**ARTÍCULO TRANSITORIO DEL DECRETO 28427/LXII/21**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 28787/LXIII/22
+**ARTÍCULO TRANSITORIO DEL DECRETO 28787/LXIII/22**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29250/LXIII/23
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29250/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

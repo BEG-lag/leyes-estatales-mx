@@ -72,6 +72,8 @@ IV. Comité: El de adquisiciones, arrendamientos, servicios y enajenaciones que,
 
 V. Compras consolidadas: Aquellas que efectúen dos o más Dependencias de un mismo Ente Público o dos o más entidades;
 
+*REFORMADA, G.O. 21 DE DICIEMBRE DE 2017*
+
 VI. Conflicto de Interés: La posible afectación del desempeño imparcial y objetivo de las funciones de los Servidores Públicos en razón de intereses personales, familiares o de negocios;
 
 *ADICIONADA, G.O. 21 DE DICIEMBRE DE 2017*
@@ -167,6 +169,8 @@ V. Analizar, cuando sean requeridos, los dictámenes y fallos que emitan los ser
 VI. Elaborar y aprobar el manual que rija su integración y funcionamiento.
 
 En el caso de los ayuntamientos, las atribuciones conferidas al comité serán ejercidas por sus respectivos cabildos.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 ###### Artículo 5°.
 
@@ -584,6 +588,8 @@ IX. Porcentajes de anticipos que en su caso se vayan a otorgar; y
 
 X. Los demás datos que sean necesarios a criterio de la convocante.
 
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
+
 ###### Artículo 38.
 
 Si conforme a las características especiales de la licitación no existen en el país los bienes o servicios a contratar y el Ente Público tiene conocimiento que existen en el extranjero proveedores específicos, se les invitará a participar en la misma enviándoles copia de la convocatoria a través de sus representaciones diplomáticas acreditadas en el país o por cualquier otro medio.
@@ -836,6 +842,8 @@ XII. Se trate de servicios de consultoría;
 
 XIII. Se trate de bienes provenientes de personas, que por encontrarse en estado de liquidación o disolución, o bien bajo intervención judicial, ofrezcan condiciones excepcionalmente favorables; y
 
+*REFORMADA, G.O. 21 DE DICIEMBRE DE 2017*
+
 XIV. Los Entes Públicos se adhieran a un proceso de licitación celebrado por otra.
 
 #### CAPÍTULO VI · Licitación Simplificada y Adjudicación Directa
@@ -972,6 +980,8 @@ Las contrataciones realizadas fuera de los procedimientos aquí previstos, será
 
 También incurrirá en responsabilidad, quien autorice o efectúe operaciones parciales con el fin de no celebrar una licitación pública.
 
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
+
 ###### Artículo 68.
 
 Los subcomités no autorizarán condiciones desfavorables para el patrimonio del Ente Público, tal como autorizar modificaciones a los precios, anticipos o pagos predeterminados.
@@ -1027,6 +1037,8 @@ A los proveedores o licitantes que infrinjan esta Ley se les aplicarán las sanc
 I. Multa de cien a mil UMAS; y
 
 II. Prohibición para participar en los procesos de licitación durante dos años.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 ###### Artículo 74.
 
@@ -1117,6 +1129,8 @@ III. La unidad administrativa rendirá el informe al órgano de control interno 
 IV. Se admitirán toda clase de pruebas, excepto la confesional y aquellas que atenten contra la moral o las buenas costumbres; y
 
 V. El órgano de control interno resolverá en un término de cinco días hábiles siguientes a la fecha de interposición del recurso.
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 ###### Artículo 84.
 
@@ -1260,6 +1274,8 @@ II. El monto de los bienes no exceda del equivalente a quinientas UMAS;
 
 III. Que la enajenación se realice con municipios, Entes públicos de beneficencia educativa y cultural, a quienes proporcionen servicios sociales y asistenciales, a las comunidades agrarias o entidades paraestatales que los requieran para el cumplimiento de sus propios fines; y
 
+*REFORMADA, G.O. 21 DE DICIEMBRE DE 2017*
+
 IV. Cuando se celebre con personal al servicio del Ente Público convocante.
 
 ###### Artículo 101.
@@ -1338,7 +1354,7 @@ Dada en el salón de sesiones de la H. LIX Legislatura del Congreso del Estado, 
 
 Por tanto, en atención a lo dispuesto por los artículos 35, párrafo segundo, y 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio número 00249, de los diputados, presidente y secretario de la Quincuagésima Novena Legislatura del Honorable Congreso del Estado mando se publique, y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los veintiún días del mes de Febrero del año dos mil tres.
 
-A t e n t a m e n t e
+Atentamente
 
 Sufragio efectivo. No reelección
 

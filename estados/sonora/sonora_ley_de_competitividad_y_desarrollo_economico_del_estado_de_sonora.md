@@ -774,7 +774,7 @@ ARTÍCULO NOVENO.- El Ejecutivo del Estado, dentro de los sesenta días siguient
 
 ARTÍCULO DÉCIMO.- Se derogan todas las disposiciones que se opongan a la presente Ley.
 
-TRANSITORIOS DEL DECRETO 175
+**TRANSITORIOS DEL DECRETO 175**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Sonora.
 
@@ -782,7 +782,7 @@ ARTÍCULO SEGUNDO.- El Registro de Apertura de Confianza se creará en un plazo 
 
 ARTÍCULO TERCERO.- Los convenios de colaboración correspondientes se celebrarán dentro de los 30 días hábiles siguientes a la entrada en vigor del presente Decreto.
 
-TRANSITORIOS DEL DECRETO 181
+**TRANSITORIOS DEL DECRETO 181**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -794,7 +794,7 @@ Decreto No. 175; B.O. número 17, Sección III; de fecha 01 de marzo de 2021, qu
 
 Decreto No. 181; B.O. número 20, Sección V; de fecha 11 de marzo de 2021, que adicionan el Capítulo I Bis y los artículos 5º Bis, 5º Bis 1, 5º Bis 2, 5º Bis 3 y 5º Bis 4.
 
-I N D I C E
+INDICE
 
 LEY DE COMPETITIVIDAD Y DESARROLLO ECONÓMICO 7
 
@@ -856,6 +856,6 @@ CAPÍTULO XII 25
 
 DEL RECURSO 25
 
-T R A N S I T O R I O S 26
+TRANSITORIOS 26
 
 A P E N D I C E 27

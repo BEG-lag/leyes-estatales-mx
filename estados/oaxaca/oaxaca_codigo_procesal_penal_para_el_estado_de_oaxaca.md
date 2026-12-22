@@ -4962,7 +4962,7 @@ ARTÍCULO PRIMERO.- Se REFORMA el artículo 60, primer párrafo, se ADICIONAN lo
 
 ARTÍCULO SEGUNDO.- Se ADICIONAN, una fracción VIII al artículo 127, recorriéndose en su orden las subsecuentes y el artículo 255 BIS, denominado “Procedimiento para establecer la actuación del Ministerio Público para autorizar la interrupción no punible del embarazo por causa de violación” del Código Procesal Penal para el Estado de Oaxaca.
 
-**T R A N S I T O R I O :**
+**TRANSITORIO:**
 
 ÚNICO.- El presente Decreto entrará en vigor a partir de los treinta días siguientes de su publicación en el Periódico Oficial del Gobierno del Estado.
 
@@ -4970,7 +4970,7 @@ P.O. del 23 DE AGOSTO DE 2010 Decreto 1991
 
 ÚNICO.- Se REFORMA el Artículo Primero Transitorio del Código Procesal Penal para el Estado de Oaxaca.
 
-**T R A N S I T O R I O :**
+**TRANSITORIO:**
 
 ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
@@ -5014,7 +5014,7 @@ Al Periódico Oficial Extra de fecha 4 de octubre de 2012 que contiene el decret
 
 DICE:
 
-ARTÍCULO 411.- …
+ARTÍCULO 411.- … …
 
 I.- …
 
@@ -5048,7 +5048,7 @@ ARTÍCULO 23 BIS A… A)… B)…
 
 C)… Párrafo siguiente a penúltimo… EL FEMINICIDIO, previsto en el artículo 411 y sancionado en el artículo 412.
 
-DICE:
+Página 4 DICE:
 
 ARTÍCULO TERCERO. Se REFORMAN las fracciones II y III del artículo 90; las fracciones VII y VIII del artículo 126; las fracciones X y XI del artículo 170 bis; el último párrafo del artículo 196 y; el primer párrafo del artículo 216 y el tercer párrafo del artículo 414; y se ADICIONAN las fracciones IV y V al artículo 90; las fracciones V y VI al artículo 126; las fracciones de la XIV a la XX al artículo 127; y la fracción XIII al artículo 180 bis; todos del Código Procesal Penal para el Estado de Oaxaca, para quedar como sigue:
 

@@ -40,7 +40,7 @@ VII. La Fiscalía General del Estado;
 
 VIII. Las dependencias del Estado;
 
-IX. Los organismos, empresas y fideicomisos del sector paraestatal y aquellos entes no sujetos al régimen paraestatal cuando la remuneración respectiva de este afecta directa o indirectamente al presupuesto estatal; y,
+IX. Los organismos, empresas y fideicomisos del sector paraestatal y aquellos entes no sujetos al régimen paraestatal cuando la remuneración respectiva de este afecta directa o indirectamente al presupuesto estatal; y, 8..
 
 X. El Ayuntamiento, la administración municipal y paramunicipal, sus fideicomisos públicos, instituciones y cualquier otro ente público.
 
@@ -70,7 +70,9 @@ VII. Transparencia y rendición de cuentas: La remuneración es pública y toda 
 
 Se considera remuneración o retribución toda percepción en efectivo o en especie, incluyendo dietas, aguinaldos, gratificaciones, premios, recompensas, bonos, estímulos, comisiones, compensaciones y cualquier otra, con excepción de los apoyos y gastos sujetos a comprobación que sean propios del desarrollo del trabajo y los gastos de viaje en actividades oficiales.
 
-No forman parte de la remuneración los recursos que perciban los servidores públicos, en términos de ley, decreto legislativo, contrato colectivo o condiciones generales de trabajo, relacionados con jubilaciones, pensiones o haberes de retiro, liquidaciones por servicios prestados, préstamos o créditos, ni los servicios de seguridad que requieran los servidores públicos por razón del cargo desempeñado.
+No forman parte de la remuneración los recursos que perciban los servidores públicos, en términos de ley, decreto legislativo, contrato colectivo o condiciones generales de trabajo, 8..
+
+relacionados con jubilaciones, pensiones o haberes de retiro, liquidaciones por servicios prestados, préstamos o créditos, ni los servicios de seguridad que requieran los servidores públicos por razón del cargo desempeñado.
 
 ###### Artículo 5.
 
@@ -97,6 +99,8 @@ La remuneración de las personas servidoras públicas del Estado de Guerrero, se
 I. Las personas servidoras públicas recibirán una remuneración adecuada e irrenunciable por el desempeño de su función, empleo, cargo o comisión, proporcional al nivel de responsabilidad y a las funciones encomendadas, en los términos del artículo 127 de la Constitución Política de los Estados Unidos Mexicanos y de esta Ley
 
 II. Ninguna persona servidora pública podrá recibir una remuneración mayor a la establecida para el Presidente de la República en el Presupuesto de Egresos de la Federación, considerando la totalidad de las percepciones en efectivo y en especie, incluyendo dietas, aguinaldos, gratificaciones, premios, recompensas, bonos, estímulos, comisiones, compensaciones y cualquier otra, con excepción de los apoyos y gastos sujetos a comprobación que sean propios del desarrollo del trabajo y los gastos de viajes en actividades oficiales.
+
+8..
 
 III. La remuneración de la persona titular del Poder Ejecutivo del Estado se determinará como el referente máximo local para la fijación de las remuneraciones de las demás personas servidoras públicas de la entidad, con base en:
 
@@ -130,6 +134,8 @@ h) Costo de oportunidad de desempeñar el cargo público frente a posiciones equ
 
 i) Posibilidad de obtener otros ingresos compatibles con el cargo sin conflicto de interés, en los términos de la legislación aplicable.
 
+8..
+
 V. Ninguna persona servidora pública podrá tener una remuneración igual o mayor que su superior jerárquico, salvo en los supuestos siguientes, que deberán justificarse mediante dictamen técnico emitido por el Comité Técnico de Remuneraciones del Estado:
 
 a) Que el excedente sea consecuencia del desempeño de dos o más empleos públicos compatibles, previo dictamen de compatibilidad de jornada y funciones;
@@ -152,7 +158,9 @@ b) Personas expertas independientes en economía, administración pública, dere
 
 El Comité emitirá lineamientos, metodologías y fórmulas de cálculo para la determinación de remuneraciones y bandas salariales, mismos que serán de observancia obligatoria para los entes públicos de la entidad.
 
-No forman parte de la remuneración las jubilaciones, pensiones, haberes de retiro, liquidaciones por servicios prestados, préstamos, créditos ni demás prestaciones de naturaleza análoga que perciban las personas servidoras públicas, las cuales únicamente podrán concederse y cubrirse cuando estén expresamente previstas en ley, decreto legislativo, contrato colectivo o condiciones generales de trabajo aplicables. En todo caso, dichos conceptos deberán registrarse y reportarse en la cuenta pública correspondiente, sin que se computen para efectos de los límites y topes remunerativos establecidos en esta Ley y en el artículo 127 de la Constitución Política de los Estados Unidos Mexicanos.
+No forman parte de la remuneración las jubilaciones, pensiones, haberes de retiro, liquidaciones por servicios prestados, préstamos, créditos ni demás prestaciones de naturaleza análoga que perciban las personas servidoras públicas, las cuales únicamente 8..
+
+podrán concederse y cubrirse cuando estén expresamente previstas en ley, decreto legislativo, contrato colectivo o condiciones generales de trabajo aplicables. En todo caso, dichos conceptos deberán registrarse y reportarse en la cuenta pública correspondiente, sin que se computen para efectos de los límites y topes remunerativos establecidos en esta Ley y en el artículo 127 de la Constitución Política de los Estados Unidos Mexicanos.
 
 *REFORMADO NOMBRE DEL CAPÍTULO, P.O. EDICIÓN No. 28 ALCANCE I, MARTES 07*
 
@@ -179,6 +187,8 @@ d) La remuneración total anual de la persona titular del Poder Ejecutivo del Es
 e) La remuneración total anual de los entes públicos que a continuación se indican y los tabuladores correspondientes a las percepciones ordinarias y extraordinarias de los servidores públicos de estos, y demás entes públicos estatales, así como los tabuladores correspondientes de su personal:
 
 a) Congreso del Estado;
+
+8..
 
 b) Auditoría Superior del Estado;
 
@@ -214,6 +224,8 @@ c) Mantener la correspondencia jerárquica entre niveles, de manera que a mayor 
 
 d) Precisar la diferencia entre componentes fijos (percepciones ordinarias) y componentes variables (percepciones extraordinarias), así como los supuestos en que estos últimos pueden ser autorizados.
 
+8..
+
 III. En la aprobación del Presupuesto de Egresos del Estado, el Congreso deberá pronunciarse expresamente sobre:
 
 a) La congruencia de los tabuladores con los criterios objetivos de la presente Ley;
@@ -243,6 +255,8 @@ b) La clasificación de plazas por grupos, niveles y rangos;
 c) El análisis del impacto presupuestario y de sostenibilidad financiera a corto y mediano plazos.
 
 II. Los proyectos de tabuladores y de remuneraciones serán:
+
+8..
 
 a) Aprobados por el órgano de gobierno competente de cada ente público; y
 
@@ -276,6 +290,8 @@ VI. Las personas servidoras públicas tendrán derecho a conocer, de manera clar
 
 Las remuneraciones y sus tabuladores son públicos, por lo que no pueden clasificarse como información reservada o confidencial, y especifican la totalidad de los elementos fijos y variables, tanto en efectivo como en especie.
 
+8..
+
 Para los efectos del párrafo anterior, los ejecutores de gasto público y demás entes públicos publicarán en sus respectivas páginas de Internet, de manera permanente, las remuneraciones y sus tabuladores.
 
 Las contribuciones que generan las remuneraciones se desglosan en los tabuladores a efecto de permitir el cálculo de la cantidad neta que conforma la percepción.
@@ -300,6 +316,8 @@ Los recursos efectivamente erogados por los conceptos definidos en los dos párr
 
 Los créditos, préstamos y anticipos de remuneraciones sólo podrán concederse cuando una ley o decreto, contrato colectivo o condiciones generales de trabajo así lo permitan. Los recursos erogados por estos conceptos se informan en la cuenta pública, haciendo expreso señalamiento de las disposiciones legales, contractuales o laborales que les dan fundamento.
 
+8..
+
 N. DE E. SUPREMA CORTE DE JUSTICIA DE LA NASCIÓN ACCIÓN DE INCONSTITUCIONALIDAD 7/2019 Se declara la invalidez del artículo 12 párrafo segundo.
 
 PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO, EDICIÓN NO. 51 ALCANCE IV, DE FECHA VIERNES 27 DE JUNIO DE 2025.
@@ -321,6 +339,8 @@ Lo dispuesto en el párrafo primero se exceptuará en aquellos casos que se encu
 Los funcionarios públicos podrán disfrutar de este derecho, siempre y cuando sus remuneraciones se mantengan en la medida en que la remuneración total que perciban no exceda los límites máximos previstos en el artículo 127 de la Constitución Federal y el Presupuesto de Egresos del Estado.
 
 Los extitulares del Ejecutivo Estatal únicamente tendrán acceso al seguro de retiro, cesantía en edad avanzada y vejez que otorga la Ley número 912 de Seguridad Social de los Servidores Públicos del Estado de Guerrero, cuando se cumplan con los requisitos previstos en la misma.
+
+8..
 
 #### Capítulo V · Del Comportamiento Austero y Probo de los Servidores Públicos
 
@@ -354,6 +374,8 @@ PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO, EDICIÓN NO. 51 ALCANCE IV, DE FE
 
 Los servidores públicos que por cualquier motivo se separen de su cargo, no podrán ocupar puestos en empresas que hayan supervisado, regulado o que pertenezcan al sector en el que se hayan desempeñado, salvo que hubiesen transcurrido al menos diez años, de conformidad con lo previsto en la Ley de Responsabilidades Administrativas para el Estado de Guerrero.
 
+8..
+
 ###### Artículo 19.
 
 Queda prohibido el ejercicio de los cabilderos en el proceso legislativo que ofrezca, implique o prometa cualquier beneficio, dádiva, pago en efectivo o especie, al legislador, familiar hasta cuarto grado o círculo cercano, que comprometa la actuación de los legisladores directa o indirectamente; así también, las prerrogativas y las subvenciones de los grupos parlamentarios deberán reducirse a lo mínimo indispensable.
@@ -384,6 +406,8 @@ N. DE E. SUPREMA CORTE DE JUSTICIA DE LA NASCIÓN ACCIÓN DE INCONSTITUCIONALIDA
 
 PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO, EDICIÓN NO. 51 ALCANCE IV, DE FECHA VIERNES 27 DE JUNIO DE 2025.
 
+8..
+
 ###### Artículo 22.
 
 La Auditoría Superior del Estado, de conformidad con sus propias atribuciones, con relación a actos u omisiones que implican alguna irregularidad o conducta ilícita en cuanto al cumplimiento de esta Ley:
@@ -412,7 +436,9 @@ PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO, EDICIÓN NO. 51 ALCANCE IV, DE FE
 
 ###### Artículo 24.
 
-Si el beneficio obtenido u otorgado en contradicción con las disposiciones de esta Ley no excede del equivalente de mil veces el valor de la Unidad de Medida y Actualización, se impondrá destitución e inhabilitación de seis meses a cuatro años para desempeñar otro empleo, cargo o comisión públicos. Y si excede del equivalente a la cantidad antes señalada se impondrá destitución e inhabilitación de cuatro a catorce años.
+Si el beneficio obtenido u otorgado en contradicción con las disposiciones de esta Ley no excede del equivalente de mil veces el valor de la Unidad de Medida y Actualización, se impondrá destitución e inhabilitación de seis meses a cuatro años para 8..
+
+desempeñar otro empleo, cargo o comisión públicos. Y si excede del equivalente a la cantidad antes señalada se impondrá destitución e inhabilitación de cuatro a catorce años.
 
 Siempre procederá el resarcimiento del daño o perjuicio causado a la Hacienda Pública Estatal o Municipal aplicado de conformidad con las disposiciones conducentes en cada caso.
 
@@ -452,6 +478,8 @@ EL GOBERNADOR CONSTITUCIONAL DEL ESTADO DE GUERRERO.
 
 LIC. HÉCTOR ANTONIO ASTUDILLO FLORES.
 
+8..
+
 Rúbrica.
 
 EL SECRETARIO GENERAL DE GOBIERNO.
@@ -484,6 +512,8 @@ SEGUNDO. Se desestima en la presente acción de inconstitucionalidad respecto de
 
 TERCERO. Se reconoce la validez de los artículos 12, párrafos primero y tercero (al tenor de la interpretación conforme propuesta), y 22, fracciones I, IV y V, de la indicada Ley Número 18 de Remuneraciones de los Servidores Públicos del Estado de Guerrero.
 
+8..
+
 CUARTO. Se declara fundada la omisión legislativa atribuida a los artículos 6, 7 y 8 de la indicada Ley Número 18 de Remuneraciones de los Servidores Públicos del Estado de Guerrero, en términos de lo dispuesto en el apartado VII de esta determinación.
 
 QUINTO. Se declara la invalidez de los artículos 5, párrafo segundo, 12, párrafo segundo, 18, 20, 21, 22 fracciones II y III, 23 y 24 de la referida Ley Número 18 de Remuneraciones de los Servidores Públicos del Estado de Guerrero, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de dicho Estado.
@@ -505,5 +535,7 @@ PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicaci
 SEGUNDO. Remítase el presente Decreto a la Titular del Poder Ejecutivo Estatal, para su conocimiento y para los efectos legales conducentes.
 
 TERCERO. Notifíquese el presente Dictamen a la Sección de Trámite de Controversias Constitucionales y de Acciones de Constitucionalidad de la Suprema Corte de Justicia de la Nación, para dar cumplimiento al considerando VIII y el punto resolutivo sexto de la sentencia de Acción de Inconstitucionalidad 07/2019.
+
+8..
 
 CUARTO. Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado de Guerrero, así como en la página oficial del Congreso del Estado, para el conocimiento general y efectos legales procedentes.

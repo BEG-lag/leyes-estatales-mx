@@ -1022,7 +1022,7 @@ Hugo Alberto Vásquez Zárate Diputado Secretario Rúbrica
 
 Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la constitución Política del Estado, y en cumplimiento del oficio SG/1944 de los diputados presidente y secretario de la Sexagésima Primera Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal a los diecisiete días del mes de noviembre del año dos mil nueve.
 
-A t e n t a m e n t e Sufragio efectivo. No reelección
+Atentamente Sufragio efectivo. No reelección
 
 Lic. Fidel Herrera Beltrán Gobernador del Estado.
 

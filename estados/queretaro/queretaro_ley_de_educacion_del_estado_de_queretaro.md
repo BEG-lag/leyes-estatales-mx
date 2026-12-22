@@ -28,7 +28,7 @@ Todo individuo tiene derecho a recibir educación de calidad en condiciones de e
 
 La aplicación y vigilancia del cumplimiento de esta Ley, corresponden al Poder Ejecutivo del Estado y a los ayuntamientos de los municipios del Estado, en sus respectivas competencias.
 
-El Gobernador del Estado ejercerá sus atribuciones y la rectoría del desarrollo educativo en la Entidad, por medio de la Secretaría de Educación del Poder Ejecutivo. (Ref. P. O. No. 13, 12-III-
+El Gobernador del Estado ejercerá sus atribuciones y la rectoría del desarrollo educativo en la Entidad, por medio de la Secretaría de Educación del Poder Ejecutivo. (Ref. P. O. No. 13, 12-III- 14)
 
 Para efectos de la presente Ley, se entenderá por:
 
@@ -184,7 +184,7 @@ Además de impartir la educación básica y la media superior, el Estado y sus m
 
 ###### Artículo 13.
 
-Corresponden a la Secretaría, las atribuciones siguientes: (Ref. P. O. No. 13,
+Corresponden a la Secretaría, las atribuciones siguientes: (Ref. P. O. No. 13, 12-III-14)
 
 I. Prestar los servicios de educación inicial, preescolar, primaria, incluyendo la indígena, especial, la secundaria, la media superior, así como la normal y demás para la formación de maestros, así como regular la organización y funcionamiento de los planteles educativos que presten dichos servicios; (Ref. P. O. No. 13, 12-III-14)
 
@@ -342,7 +342,7 @@ V. Las instituciones educativas del Estado, de los municipios y sus respectivos 
 
 VI. Las instituciones particulares con autorización o con reconocimiento de validez oficial de estudios; (Ref. P. O. No. 13, 12-III-14)
 
-VII.Las instituciones de educación superior a las que la ley otorga autonomía; (Ref. P. O. No.
+VII.Las instituciones de educación superior a las que la ley otorga autonomía; (Ref. P. O. No. 13, 12-III-14)
 
 VIII.La evaluación educativa; (Ref. P. O. No. 13, 12-III-14)
 
@@ -524,7 +524,7 @@ Se deroga. (P. O. No. 13, 12-III-14)
 
 ###### Artículo 32.
 
-Las autoridades educativas del Estado y de los municipios, tomarán medidas tendientes a establecer condiciones que permitan el ejercicio pleno del derecho a la educación de calidad de cada individuo, una mayor equidad educativa, así como el logro de la efectiva igualdad en oportunidades de acceso y permanencia en los servicios educativos. (Ref. P. O. No. 13, 12-III- Dichas medidas estarán dirigidas, de manera preferente a los grupos y regiones con mayor rezago educativo, dispersos o que enfrentan situaciones de vulnerabilidad por circunstancias específicas de carácter socioeconómico, físico, mental, de identidad cultural, origen étnico o nacional, situación migratoria o bien, relacionadas con aspectos de género, preferencial sexual, creencias religiosas o prácticas culturales, en términos de lo dispuesto en este ordenamiento y demás leyes aplicables. (Ref. P. O. No. 39, 18-V-18)
+Las autoridades educativas del Estado y de los municipios, tomarán medidas tendientes a establecer condiciones que permitan el ejercicio pleno del derecho a la educación de calidad de cada individuo, una mayor equidad educativa, así como el logro de la efectiva igualdad en oportunidades de acceso y permanencia en los servicios educativos. (Ref. P. O. No. 13, 12-III- 14) Dichas medidas estarán dirigidas, de manera preferente a los grupos y regiones con mayor rezago educativo, dispersos o que enfrentan situaciones de vulnerabilidad por circunstancias específicas de carácter socioeconómico, físico, mental, de identidad cultural, origen étnico o nacional, situación migratoria o bien, relacionadas con aspectos de género, preferencial sexual, creencias religiosas o prácticas culturales, en términos de lo dispuesto en este ordenamiento y demás leyes aplicables. (Ref. P. O. No. 39, 18-V-18)
 
 A tal efecto, las autoridades educativas del Estado y de los municipios, procurarán celebrar actos jurídicos para formalizar la colaboración y coordinación con el Instituto, relacionadas con las atribuciones que conciernen a dicho órgano constitucional, en el diseño e implementación de evaluaciones que contribuyan a mejorar la calidad de los aprendizajes de los educandos, con especial atención a los diversos grupos regionales, a minorías culturales y lingüísticas y a quienes tienen algún tipo de discapacidad. (Adición P. O. No. 13, 12-III-14)
 
@@ -1018,7 +1018,7 @@ En las instituciones de tipo superior, no será necesario contar con asociación
 
 ###### Artículo 64.
 
-Las autoridades educativas promoverán, de conformidad con las leyes educativas federales y los lineamientos que establezca la autoridad educativa federal, la participación de la sociedad en actividades que tengan por objeto fortalecer y elevar la calidad de la educación pública, así como ampliar la cobertura de los servicios educativos. (Ref. P. O. No. 13,
+Las autoridades educativas promoverán, de conformidad con las leyes educativas federales y los lineamientos que establezca la autoridad educativa federal, la participación de la sociedad en actividades que tengan por objeto fortalecer y elevar la calidad de la educación pública, así como ampliar la cobertura de los servicios educativos. (Ref. P. O. No. 13, 12-III-14)
 
 ###### Artículo 65.
 
@@ -1100,7 +1100,7 @@ Las sanciones serán aplicadas de manera indistinta, dependiendo de la gravedad 
 
 ###### Artículo 68.
 
-Cuando la Secretaría haya otorgado la autorización o el reconocimiento de validez oficial de estudios y considere que existen causas justificadas que ameriten la imposición de sanciones, lo hará del conocimiento del presunto infractor para que, dentro de un plazo de quince días naturales, manifieste lo que a su derecho convenga y proporcione los datos y documentos que le sean requeridos, mediante el siguiente procedimiento: (Ref. P. O. No. 13, 12-III-
+Cuando la Secretaría haya otorgado la autorización o el reconocimiento de validez oficial de estudios y considere que existen causas justificadas que ameriten la imposición de sanciones, lo hará del conocimiento del presunto infractor para que, dentro de un plazo de quince días naturales, manifieste lo que a su derecho convenga y proporcione los datos y documentos que le sean requeridos, mediante el siguiente procedimiento: (Ref. P. O. No. 13, 12-III- 14)
 
 I. Se les citará por escrito a una audiencia, en el que se mencionará día, ho ra y lugar de la reunión, así como las infracciones que se les imputan. Ésta se llevará a cabo en un plazo no menor de cinco días hábiles, ni mayor de quince días naturales siguientes a la citación;
 
@@ -1226,7 +1226,7 @@ La Secretaría, en el ámbito de su competencia y en los términos que se establ
 
 ###### Artículo 81.
 
-Para el Ingreso y promoción en los cargos en el Servicio en la Educación Básica y media superior, se realizarán mediante concurso, en los términos previstos por la Leg islación Federal aplicable, atendiendo al principio de publicidad, que la misma establece. (Adición P. O. No.
+Para el Ingreso y promoción en los cargos en el Servicio en la Educación Básica y media superior, se realizarán mediante concurso, en los términos previstos por la Leg islación Federal aplicable, atendiendo al principio de publicidad, que la misma establece. (Adición P. O. No. 13, 12-III-14)
 
 ###### Artículo 82.
 
@@ -1260,7 +1260,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES DE 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS NUEVE DÍAS DEL MES DE DICIEMBRE DEL AÑO DOS MIL OCHO.
 
-A T E N T A M E N T E LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. MIGUEL MARTÍNEZ PEÑALOZA PRESIDENTE Rúbrica
 

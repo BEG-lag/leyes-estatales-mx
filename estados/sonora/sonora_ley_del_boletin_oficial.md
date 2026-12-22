@@ -114,7 +114,7 @@ ARTICULO PRIMERO.- La presente Ley entrará en vigor, al día siguiente de su pu
 
 ARTICULO SEGUNDO.- Se derogan todas aquellas disposiciones que se opongan a las contenidas en la presente Ley.
 
-TRANSITORIOS DEL DECRETO 75
+**TRANSITORIOS DEL DECRETO 75**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor a partir del día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 

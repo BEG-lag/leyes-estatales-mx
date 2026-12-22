@@ -137,7 +137,7 @@ El derecho a una alimentación adecuada es el derecho humano de las personas, ya
 
 Para garantizar su relación con la Nutrición Adecuada y los Estilos de Vida saludables se debe:
 
-I. Satisfacer las necesidades alimentarias, como es la combinación de productos nutritivos para el crecimiento físico y mental, el desarrollo y el mantenimiento, y la actividad física que sea suficiente para satisfacer las necesidades fisiológicas humanas en todas las etapas del ciclo vital;
+I. Satisfacer las necesidades alimentarias, como es la combinación de productos nutritivos para el crecimiento físico y mental, el desarrollo y el mantenimiento, y la actividad física que sea suficiente para satisfacer las necesidades fisiológicas humanas en todas las etapas del ciclo vital;
 
 II. Ofrecer disponibilidad de alimentos, sea directamente por el trabajo de la tierra, por el manejo sostenible de la biodiversidad, el agua y conocimientos, o bien a través de sistemas eficientes y asequibles de abasto;
 
@@ -365,7 +365,7 @@ Los integrantes del Consejo tendrán carácter honorario y contarán con derecho
 
 Las sesiones del Consejo tendrán el carácter de ordinarias y extraordinarias, podrán ser presenciales o telemáticas y serán válidas con la concurrencia de la mitad más uno del número total de sus integrantes, los acuerdos se adoptarán por mayoría simple de votos y en caso de empate, el Presidente del Consejo tendrá voto de calidad. Estas sesiones deberán celebrarse en la fecha y hora que previamente fueran convocadas por el Presidente del Consejo, a través del o la Secretaria Técnica, y durarán el tiempo necesario para resolver todos los asuntos incluidos en la agenda.
 
-Las sesiones ordinarias del Consejo deberán realizarse cuando menos una vez de manera semestral, y las extraordinarias podrán efectuarse las veces que se estime necesario.
+Las sesiones ordinarias del Consejo deberán realizarse cuando menos una vez de manera semestral, y las extraordinarias podrán efectuarse las veces que se estime necesario.
 
 El Consejo estará asistido por una o un Secretario Técnico, quien deberá estar presente en las sesiones y será el encargado de llevar a cabo las acciones necesarias para el logro de las mismas.
 

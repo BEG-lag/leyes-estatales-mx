@@ -1072,25 +1072,25 @@ Artículo Sexto.- Los bienes inmuebles así como la reserva territorial destinad
 
 Artículo Séptimo.- Las referencias que se hagan al Instituto de Vivienda del Estado de Sonora en cualquier ordenamiento normativo del Estado de Sonora, convenios, acuerdos, contratos o cualquier otro acto jurídico de cualquier naturaleza, se entenderán referidas a la Comisión de Vivienda del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 80
+**TRANSITORIO DEL DECRETO 80**
 
 ARTÍCULO ÚNICO. - El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 92
+**TRANSITORIO DEL DECRETO 92**
 
 ARTÍCULO ÚNICO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIOS DEL DECRETO 180
+**TRANSITORIOS DEL DECRETO 180**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
 ARTÍCULO SEGUNDO.- Las disposiciones reglamentarias necesarias para la efectiva aplicación de esta Ley, deberán emitirse por las autoridades correspondientes dentro de un plazo no mayor a 90 días naturales, contado a partir del día en que entre en vigor el presente ordenamiento jurídico.
 
-TRANSITORIOS DEL DECRETO 213
+**TRANSITORIOS DEL DECRETO 213**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -1108,7 +1108,7 @@ DECRETO No. 180; B. O. No. 51, sección V, de fecha 26 de diciembre de 2017, que
 
 DECRETO No. 213; B. O. No. 34, sección I, de fecha 26 de abril de 2018, que reforman las fracciones VI y VII y se adicionan las fracciones VIII y IX al artículo 16.
 
-I N D I C E
+INDICE
 
 LEY DE VIVIENDA PARA EL ESTADO DE SONORA 6
 

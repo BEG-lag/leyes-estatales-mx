@@ -1853,7 +1853,7 @@ Son sujetos de este derecho y, consecuentemente, obligados a su pago, todas las 
 
 Es base de este derecho el gasto total anual que le genere al Ayuntamiento del Municipio en el ejercicio fiscal inmediato anterior la prestación del servicio de alumbrado público en el territorio municipal, traído a valor presente con la aplicación de un factor de actualización.
 
-El factor de actualización a que se refiere el párrafo anterior, se aplicará por el transcurso del tiempo y con motivo de los cambios de precios en el país. Dicho factor se obtendrá́ dividiendo el Índice de Precios del Genérico Electricidad del Índice Nacional de Precios al Consumidor del mes de noviembre del año anterior, al mes de noviembre más reciente.
+El factor de actualización a que se refiere el párrafo anterior, se aplicará por el transcurso del tiempo y con motivo de los cambios de precios en el país. Dicho factor se obtendrá dividiendo el Índice de Precios del Genérico Electricidad del Índice Nacional de Precios al Consumidor del mes de noviembre del año anterior, al mes de noviembre más reciente.
 
 Para los efectos del presente artículo, se entiende como gasto total del servicio de alumbrado público, la suma de las siguientes erogaciones anuales que haya realizado el Ayuntamiento en el ejercicio fiscal inmediato anterior para la prestación de este servicio:
 
@@ -2210,8 +2210,6 @@ SECRETARIO DE GOBIERNO
 LUIS ANTONIO RAMÍREZ HERNÁNDEZ
 
 Rúbrica y sello
-
-
 
 ANEXOS
 

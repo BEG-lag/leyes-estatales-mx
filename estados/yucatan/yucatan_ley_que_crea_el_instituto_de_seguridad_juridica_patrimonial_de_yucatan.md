@@ -4,7 +4,7 @@ slug: yucatan_ley_que_crea_el_instituto_de_seguridad_juridica_patrimonial_de_yuc
 kind: ley
 jurisdiction: Yucatán
 last_reform: '2024-07-31'
-articles: 271
+articles: 276
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/1679b4_LEY%20QUE%20CREA%20EL%20INSTITUTO%20DE%20SEGURIDAD%20JUR%C3%8DDICA%20PATRIMONIAL%20DE%20YUCAT%C3%81N%20(%C3%BAlt%20ref%2031-julio%20-24).doc
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
@@ -1320,15 +1320,21 @@ El tener bajo el mando, dirección o cualquier otro vínculo jurídico que impli
 
 *Artículo adicionado DO 31-07-2024*
 
-Artículo 123 Sexdecies. Las licencias Tipo A. Asesor Inmobiliario Certificado tendrán una vigencia de 5 años, y para su renovación se deberá además de actualizar los datos e información que se hubieren modificado, acreditar haber cursado 30 horas de cursos de actualización en el año calendario inmediato anterior a la solicitud de la renovación.
+###### Artículo 123 Sexdecies.
+
+Las licencias Tipo A. Asesor Inmobiliario Certificado tendrán una vigencia de 5 años, y para su renovación se deberá además de actualizar los datos e información que se hubieren modificado, acreditar haber cursado 30 horas de cursos de actualización en el año calendario inmediato anterior a la solicitud de la renovación.
 
 *Artículo adicionado DO 31-07-2024*
 
-Artículo 123 Septendecies. La licencia tipo B. Agencia Inmobiliaria Certificada tendrá una vigencia de 6 años. Tratándose de Personas Morales, para la renovación de dicha licencia bastará con la actualización de la información proporcionada en la solicitud de origen, en los formatos aprobados por la Dirección General del Instituto, así como la actualización de la información sobre la capacitación de los Asesores Inmobiliarios a su cargo que acrediten contar con la licencia tipo C. Asesor Inmobiliario Afiliado al haber cursado 30 horas de cursos de actualización en el año calendario. Tratándose de personas físicas deberán acreditar la renovación previa de su licencia tipo A. Asesor Inmobiliario Certificado.
+###### Artículo 123 Septendecies.
+
+La licencia tipo B. Agencia Inmobiliaria Certificada tendrá una vigencia de 6 años. Tratándose de Personas Morales, para la renovación de dicha licencia bastará con la actualización de la información proporcionada en la solicitud de origen, en los formatos aprobados por la Dirección General del Instituto, así como la actualización de la información sobre la capacitación de los Asesores Inmobiliarios a su cargo que acrediten contar con la licencia tipo C. Asesor Inmobiliario Afiliado al haber cursado 30 horas de cursos de actualización en el año calendario. Tratándose de personas físicas deberán acreditar la renovación previa de su licencia tipo A. Asesor Inmobiliario Certificado.
 
 *Artículo adicionado DO 31-07-2024*
 
-Artículo 123 Octodecies. La licencia tipo C. Asesor Inmobiliario Afiliado, tendrá una vigencia de 1 año y no podrá ser renovada. En todo caso, la Agencia solicitante, o cualquier otra que haga suya la responsabilidad de los actos del personal que desarrolle actividades de intermediación inmobiliaria en cuestión, podrá solicitar una prórroga de dicha licencia, que no podrá exceder de 12 meses y una vez vencidos se tendrá por cancelada dicha licencia y no podrá ser expedida nuevamente bajo esta misma modalidad.
+###### Artículo 123 Octodecies.
+
+La licencia tipo C. Asesor Inmobiliario Afiliado, tendrá una vigencia de 1 año y no podrá ser renovada. En todo caso, la Agencia solicitante, o cualquier otra que haga suya la responsabilidad de los actos del personal que desarrolle actividades de intermediación inmobiliaria en cuestión, podrá solicitar una prórroga de dicha licencia, que no podrá exceder de 12 meses y una vez vencidos se tendrá por cancelada dicha licencia y no podrá ser expedida nuevamente bajo esta misma modalidad.
 
 *Artículo adicionado DO 31-07-2024*
 
@@ -1336,7 +1342,9 @@ Artículo 123 Octodecies. La licencia tipo C. Asesor Inmobiliario Afiliado, tend
 
 *Capítulo adicionado DO 01-06-2024*
 
-Artículo 123 Novodecies. Los asesores inmobiliarios y agencias deberán observar, en la prestación de sus servicios de intermediación inmobiliaria, un comportamiento basado en principios y valores universales, tales como la honestidad, eficiencia, transparencia, rectitud y ética, evitando toda práctica que desacredite la actividad profesional, teniendo las siguientes obligaciones:
+###### Artículo 123 Novodecies.
+
+Los asesores inmobiliarios y agencias deberán observar, en la prestación de sus servicios de intermediación inmobiliaria, un comportamiento basado en principios y valores universales, tales como la honestidad, eficiencia, transparencia, rectitud y ética, evitando toda práctica que desacredite la actividad profesional, teniendo las siguientes obligaciones:
 
 I. Solicitar y obtener las licencias a que se refiere el artículo 123 Nonies de esta Ley y sus renovaciones, siempre que cubra los requisitos establecidos en esta Ley;
 
@@ -1382,7 +1390,9 @@ XXI. Las demás que señale la presente Ley y demás disposiciones aplicables.
 
 *Artículo adicionado DO 31-07-2024*
 
-Artículo 123 Vicies. Los asesores inmobiliarios y las agencias tendrán, en el ejercicio de su actividad profesional, los siguientes derechos:
+###### Artículo 123 Vicies.
+
+Los asesores inmobiliarios y las agencias tendrán, en el ejercicio de su actividad profesional, los siguientes derechos:
 
 I. Obtener las licencias previstas en el artículo 123 Nonies de esta Ley y sus renovaciones en términos de la presente Ley y su reglamento;
 
@@ -3386,7 +3396,7 @@ Artículo cuadragésimo tercero. Se reforma el inciso d) y se adiciona el inciso
 
 Artículo cuadragésimo cuarto. Se deroga el inciso c) de la fracción IV del artículo 25 de la Ley de Salud Mental del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s:**
+**Transitorio s:**
 
 Artículo primero. Entrada en vigor
 
@@ -3482,7 +3492,7 @@ Decreto 443/2021 Por el que se modifica la Ley General de Hacienda del Estado de
 
 Publicado en el Diario Oficial del Gobierno del Estado el 30 de diciembre de 2021
 
-D E C R E T O
+DECRETO
 
 Por el que se modifica la Ley General de Hacienda del Estado de Yucatán, el Código Fiscal del Estado de Yucatán y la Ley que Crea el Instituto de Seguridad Jurídica Patrimonial de Yucatán, en materia de avalúos, como parte del paquete fiscal 2022.
 

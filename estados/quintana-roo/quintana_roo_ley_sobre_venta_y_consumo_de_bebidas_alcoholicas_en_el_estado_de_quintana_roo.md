@@ -614,6 +614,8 @@ VII.- Cuando el solicitante pretenda domiciliar la Licencia de Bebidas Alcohóli
 
 VIII. Cuando el solicitante sea servidor público de los señalados en el artículo 3 fracción XXV de la Ley General de Responsabilidades Administrativas.
 
+*Fracción reformada POE 22-12-2021*
+
 ###### ARTÍCULO 27.
 
 Para efectos de lo señalado en el Artículo 26 fracción VI de esta Ley, la Secretaria no admitirá recurso alguno.
@@ -643,6 +645,8 @@ IV.- Hacer del conocimiento de la autoridad competente cuando detecte actos que 
 *Fracción reformada POE 10-01-2019, 22-04-2019*
 
 V.- No vender, bajo ninguna circunstancia, bebidas alcohólicas a menores de 18 años, ni permitirles la entrada en los giros señalados en las fracciones I y II del Artículo 17 de esta Ley.
+
+*Fracción reformada POE 17-12-2007, 22-04-2019*
 
 VI.- No permitir el consumo dentro de los límites del establecimiento, estacionamiento o sus alrededores, en los casos de venta de bebidas alcohólicas en envase cerrado, salvo los casos que permita la ley expresamente, y
 
@@ -677,6 +681,8 @@ Las personas designadas para efectuar la visita, la podrán hacer conjunta o sep
 El procedimiento de inspección se desarrollará conforme a lo siguiente:
 
 I.- Se llevará a cabo en el establecimiento en donde se vendan, almacenen, consuman, distribuyan y exhiban bebidas alcohólicas.
+
+*Fracción reformada POE 13-12-2010*
 
 II.- Al presentarse los inspectores al lugar en donde deba practicarse la diligencia, entregarán la orden de inspección al titular de la Licencia de Bebidas Alcohólicas, administrador, responsable o a quien se encuentre al frente del establecimiento, indistintamente, y con dicha persona se entenderá la visita de inspección. Asimismo, la requerirán en el acto para que si así lo considera designe a dos testigos, quienes firmarán el acta que al efecto se levante. En caso de que no se designen testigos, se hará constar esta circunstancia en el acta respectiva, sin que esto afecte su validez;
 
@@ -1314,7 +1320,7 @@ Ing. Mario Félix Rivero Leal. Lic. Juan Carlos Pallares Bueno. ARTÍCULOS TRANS
 
 DECRETO 253 DE LA XI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 17 DE DICIEMBRE DE 2007.
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 PRIMERO.- El presente decreto entrará en vigor a partir del 1° de enero del año 2008, previa publicación en el Periódico Oficial del Gobierno del Estado de Quintana Roo.
 
@@ -1344,7 +1350,7 @@ Diputada Presidenta: Diputada Secretaria:
 
 Lic. Laura Lynn Fernández Piña. C. Marisol Ávila Lagos. DECRETO 045 DE LA XIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 16 DE DICIEMBRE DE 2011.
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 PRIMERO.- Se dejan sin efecto todas las disposiciones legales de que se opongan al presente Decreto.
 
@@ -1434,7 +1440,7 @@ Lic. Marilyn Rodríguez Marrufo Lic. Alondra Maribell Herrera Pavón
 
 DECRETO 061 DE LA XIV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 04 DE DICIEMBRE DE 2013.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor a partir del día de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -1610,9 +1616,7 @@ Lic. Silvia Dzul Sánchez. Lic. Jorge Armando Cabrera Tinajero.
 
 HISTORIAL DE DECRETOS DE REFORMA:
 
-Ley Sobre Venta y Consumo de Bebidas Alcohólicas en el
-
-(Ley Publicada POE 18-06-2007 Decreto 180)
+Ley Sobre Venta y Consumo de Bebidas Alcohólicas en el Estado de Quintana Roo (Ley Publicada POE 18-06-2007 Decreto 180)
 
 Fecha de publicación en Decreto y
 

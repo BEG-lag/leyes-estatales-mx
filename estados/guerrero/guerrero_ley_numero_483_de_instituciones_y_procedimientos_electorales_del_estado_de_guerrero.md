@@ -4,7 +4,7 @@ slug: guerrero_ley_numero_483_de_instituciones_y_procedimientos_electorales_del_
 kind: ley
 jurisdiction: Guerrero
 last_reform: '2026-06-02'
-articles: 481
+articles: 489
 source: https://congresogro.gob.mx/legislacion/ordinarias/ARCHI/LEY-DE-INSTITUCIONES-Y-PROCEDIMIENTOS-ELECTORALES-DEL-ESTADO-DE-GUERRERO-483.pdf
 publisher: H. Congreso del Estado de Guerrero
 captured: '2026-12-19'
@@ -346,7 +346,11 @@ A ninguna persona podrá registrársele como candidato a distintos cargos de ele
 
 El ejercicio del Poder Ejecutivo, se deposita en un solo individuo que se denomina “GOBERNADOR CONSTITUCIONAL DEL ESTADO DE GUERRERO”, electo cada seis años por mayoría relativa y voto directo en todo el Estado.
 
-(REFORMADO P.O. EDICIÓN No. 42 ALCANCE I, FECHA MARTES 02 DE JUNIO DE 2020) D 462 Artículo 13. El Congreso del Estado se integra por 28 diputados electos por el principio de mayoría relativa, conforme al número de distritos electorales y 18 diputados electos por el principio de representación proporcional. Por cada diputado propietario se elegirá un suplente del mismo género. El Congreso del Estado se renovará, en su totalidad cada tres años.
+*REFORMADO P.O. EDICIÓN No. 42 ALCANCE I, FECHA MARTES 02 DE JUNIO DE 2020) D 462*
+
+###### Artículo 13.
+
+El Congreso del Estado se integra por 28 diputados electos por el principio de mayoría relativa, conforme al número de distritos electorales y 18 diputados electos por el principio de representación proporcional. Por cada diputado propietario se elegirá un suplente del mismo género. El Congreso del Estado se renovará, en su totalidad cada tres años.
 
 La autoridad electoral observará el número de hombres y mujeres que resultaron ganadores por el principio de mayoría relativa, a fin de que, de conformidad con la ley, al llevar a cabo la asignación de aquellos que correspondan al principio de representación proporcional, garantice una conformación paritaria de mujeres y de hombres, excepto en aquellos casos en que por los triunfos de mayoría relativa de un género igual o mayor a 24 Distritos electorales, sea materialmente imposible garantizar una conformación paritaria.
 
@@ -2432,7 +2436,9 @@ Para los efectos de la integración de los órganos electorales, del financiamie
 
 *ADICIONADO, P.O. No. 44 ALCANCE III. DE FECHA 02 DE JUNIO DE 2017*
 
-ARTÍCULO 165 OCTO. El cómputo en casilla de la votación obtenida por el candidato, planilla o fórmula común, se sujetará al siguiente procedimiento;
+###### ARTÍCULO 165 OCTO.
+
+El cómputo en casilla de la votación obtenida por el candidato, planilla o fórmula común, se sujetará al siguiente procedimiento;
 
 a) Si la boleta apareciera marcada en más de uno de los respectivos emblemas, se asignará el voto al candidato, fórmula o planilla común, en el apartado correspondiente del acta de escrutinio y cómputo en casilla, pero no se computará a favor de partido alguno;
 
@@ -2816,7 +2822,7 @@ VII. Mesas Directivas de Casilla.
 
 Atendiendo a su misión y visión, el Instituto Electoral podrá contar con Unidades Desconcentradas Regionales, de acuerdo a las necesidades del servicio y a la disponibilidad presupuestal.
 
-(SE REFORMAN LAS DENOMINACIONES DEL CAPÍTULO II DEL TITULO SEGUNDO DEL LIBRO TERCERO, P.O. No. 74 ALCANCE II, DE FECHA 13 DE SEPTIEMBRE DE
+(SE REFORMAN LAS DENOMINACIONES DEL CAPÍTULO II DEL TITULO SEGUNDO DEL LIBRO TERCERO, P.O. No. 74 ALCANCE II, DE FECHA 13 DE SEPTIEMBRE DE 2016)
 
 #### CAPÍTULO II · DE LA INTEGRACIÓN DEL CONSEJO GENERAL
 
@@ -2842,7 +2848,7 @@ De producirse una ausencia definitiva de la Consejera Presidenta o Consejero Pre
 
 La Secretaria o Secretario Ejecutivo será designada y removida por el voto de al menos cinco Consejeras y Consejeros Electorales, a propuesta de la Consejera Presidenta o Consejero Presidente y, deberá reunir los requisitos previsto en el artículo 200 de la presente Ley. Durará en su encargo seis años y podrá ser reelecta por una sola ocasión.
 
-*REFORMADO PÁRRAFO PRIMERO P.O. No. 74 ALCANCE II, 13 DE SEPTIEMBRE DE*
+*REFORMADO PÁRRAFO PRIMERO P.O. No. 74 ALCANCE II, 13 DE SEPTIEMBRE DE 2016*
 
 ###### ARTÍCULO 182.
 
@@ -2879,6 +2885,8 @@ Los representantes, propietario y suplente, podrán ser sustituidos en todo tiem
 …..Se deroga
 
 *REFORMADA (SIC) LA DENOMINACIÓN DEL CAPÍTULO III DEL TÍTULO SEGUNDO DEL LIBRO TERCERO, P.O. NO. 74 ALCANCE II, MARTES 13 DE SEPTIEMBRE DE*
+
+2016\)
 
 #### CAPÍTULO III · DEL FUNCIONAMIENTO DEL CONSEJO GENERAL
 
@@ -4404,7 +4412,11 @@ VI. De la terna el Congreso del Estado designará a la persona Titular del Órga
 
 *REFORMADO TERCER PÁRRAFO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471 En su desempeño, el Órgano Interno de Control se sujetará a los principios de certeza, legalidad, independencia, imparcialidad, máxima publicidad y objetividad.*
 
-(REFORMADO PRIMER PÁRRAFO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471 ARTÍCULO 212 La persona Titular del Órgano Interno de Control podrá́ ser sancionada por responsabilidad administrativa, mediante procedimiento que se iniciará de oficio o a petición de parte, por queja o denuncia, presentada por cualquier persona, por el servidor público que tenga conocimiento de los hechos. Las responsabilidades administrativas, prescribirán en tres años.
+*REFORMADO PRIMER PÁRRAFO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471*
+
+###### ARTÍCULO 212.
+
+La persona Titular del Órgano Interno de Control podrá ser sancionada por responsabilidad administrativa, mediante procedimiento que se iniciará de oficio o a petición de parte, por queja o denuncia, presentada por cualquier persona, por el servidor público que tenga conocimiento de los hechos. Las responsabilidades administrativas, prescribirán en tres años.
 
 Procede la aplicación de sanciones cuando se configuren las siguientes causas graves:
 
@@ -4420,19 +4432,23 @@ d) Conducirse con parcialidad en los procedimientos de supervisión e imposició
 
 e) Incurrir en alguna de las infracciones mencionadas en la Ley de Responsabilidades de los Servidores Públicos.
 
-(REFORMADO, TERCER PÁRRAFO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471 A solicitud del Consejo General, el Congreso del Estado resolverá́ sobre la aplicación de las sanciones a la persona titular del Órgano interno de Control, incluida entre éstas la remoción por causas graves de responsabilidad administrativa, debiendo garantizar el derecho de audiencia. La remoción requerirá del voto de las dos terceras partes de los miembros presentes en la sesión.
+(REFORMADO, TERCER PÁRRAFO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471 A solicitud del Consejo General, el Congreso del Estado resolverá sobre la aplicación de las sanciones a la persona titular del Órgano interno de Control, incluida entre éstas la remoción por causas graves de responsabilidad administrativa, debiendo garantizar el derecho de audiencia. La remoción requerirá del voto de las dos terceras partes de los miembros presentes en la sesión.
 
-*REFORMADO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471 ARTÍCULO 213. El Órgano Interno de Control tendrá́ las facultades siguientes:*
+*REFORMADO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471*
+
+###### ARTÍCULO 213.
+
+El Órgano Interno de Control tendrá las facultades siguientes:
 
 I. Fijar los criterios para la realización de las auditorías, procedimientos, métodos y sistemas, necesarios para la revisión y fiscalización de los recursos a cargo de las áreas y órganos del Instituto Electoral;
 
-II. Establecer las normas, procedimientos, métodos y sistemas de contabilidad y de archivo, de los libros y documentos justificativos y comprobatorios del ingreso y del gasto, así́ como, aquellos elementos que permitan la práctica idónea de las auditorías y revisiones, que realice el Órgano Interno de Control en el cumplimiento de sus funciones;
+II. Establecer las normas, procedimientos, métodos y sistemas de contabilidad y de archivo, de los libros y documentos justificativos y comprobatorios del ingreso y del gasto, así como, aquellos elementos que permitan la práctica idónea de las auditorías y revisiones, que realice el Órgano Interno de Control en el cumplimiento de sus funciones;
 
 III. Evaluar los informes de avance de la gestión financiera, respecto de los programas autorizados, así como, los relativos a procesos concluidos;
 
 IV. Evaluar el cumplimiento de los objetivos y metas fijadas en los programas de naturaleza administrativa contenidos en el presupuesto de egresos del Instituto Electoral;
 
-V. Verificar que las diversas áreas administrativas del Instituto Electoral que hubieren recibido, manejado, administrado o ejercido recursos, lo hagan conforme a la normatividad aplicable, los programas aprobados y montos autorizados, así́ como, en el caso de los egresos, con cargo a las partidas correspondientes y con apego a las disposiciones legales, reglamentarias y administrativas conducentes;
+V. Verificar que las diversas áreas administrativas del Instituto Electoral que hubieren recibido, manejado, administrado o ejercido recursos, lo hagan conforme a la normatividad aplicable, los programas aprobados y montos autorizados, así como, en el caso de los egresos, con cargo a las partidas correspondientes y con apego a las disposiciones legales, reglamentarias y administrativas conducentes;
 
 VI. Revisar que las operaciones presupuestales que realice el Instituto Electoral se hagan con apego a las disposiciones legales y administrativas aplicables;
 
@@ -4460,7 +4476,7 @@ XVII. Fincar las responsabilidades a los servidores públicos e imponer las sanc
 
 XVIII. Presentar al Consejo General su programa anual de trabajo y de auditorías internas;
 
-XIX. Presentar al Consejo General los informes previo y anual de resultados de su gestión, y acudir ante el mismo cuando así́ se le requiera;
+XIX. Presentar al Consejo General los informes previo y anual de resultados de su gestión, y acudir ante el mismo cuando así se le requiera;
 
 XX. Participar con derecho a voz cuando así se le requiera en las reuniones del Consejo General;
 
@@ -4470,11 +4486,23 @@ XXII. Intervenir en los procesos de entrega-recepción por inicio o conclusión 
 
 XXIII. Las demás que le otorgue esta Ley o las leyes aplicables en la materia
 
-(REFORMADO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471 ARTÍCULO 214. Los servidores públicos adscritos al Órgano Interno de Control del Instituto Electoral y, en su caso, los profesionales contratados para la práctica de auditorías, deberán guardar estricta reserva sobre la información y documentos que conozcan con motivo del desempeño de sus facultades así́ como de sus actuaciones y observaciones, conforme a las disposiciones en materia de transparencia, acceso a la información pública y protección de datos personales.
+*REFORMADO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471*
 
-(REFORMADO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471 ARTÍCULO 215. Los órganos, áreas ejecutivas y servidores públicos del Instituto Electoral estarán obligados a proporcionar la información, permitir la revisión y atender los requerimientos del Órgano Interno de Control, sin que dicha revisión interfiera u obstaculice el ejercicio de las funciones o atribuciones que esta Ley o las leyes aplicables les confieren.
+###### ARTÍCULO 214.
 
-*REFORMADO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471 ARTÍCULO 216. Si el órgano o área fiscalizada no entrega la información solicitada dentro el plazo establecido por el Órgano Interno de Control, éste procederá a fincar las responsabilidades que correspondan.*
+Los servidores públicos adscritos al Órgano Interno de Control del Instituto Electoral y, en su caso, los profesionales contratados para la práctica de auditorías, deberán guardar estricta reserva sobre la información y documentos que conozcan con motivo del desempeño de sus facultades así como de sus actuaciones y observaciones, conforme a las disposiciones en materia de transparencia, acceso a la información pública y protección de datos personales.
+
+*REFORMADO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471*
+
+###### ARTÍCULO 215.
+
+Los órganos, áreas ejecutivas y servidores públicos del Instituto Electoral estarán obligados a proporcionar la información, permitir la revisión y atender los requerimientos del Órgano Interno de Control, sin que dicha revisión interfiera u obstaculice el ejercicio de las funciones o atribuciones que esta Ley o las leyes aplicables les confieren.
+
+*REFORMADO, EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471*
+
+###### ARTÍCULO 216.
+
+Si el órgano o área fiscalizada no entrega la información solicitada dentro el plazo establecido por el Órgano Interno de Control, éste procederá a fincar las responsabilidades que correspondan.
 
 El Órgano Interno de Control, además de imponer la sanción respectiva, requerirá al infractor para que dentro del plazo no mayor a cuarenta y cinco días, cumpla con la obligación omitida.
 
@@ -6826,7 +6854,11 @@ V. Señalar la elección sobre la que se solicita el recuento de votos.
 
 El recuento parcial de votos procederá única y exclusivamente por las causas previstas en las fracciones III y IV del artículo 363 de esta Ley.
 
-(REFORMADO, P.O. EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471 ARTÍCULO 396. Cuando exista indicio de que la diferencia entre el candidato presunto ganador de la elección de que se trate y el que haya obtenido el segundo lugar en votación es igual o menor a medio punto porcentual y, siempre que al inicio de la sesión, exista petición expresa del representante del partido, coalición, candidatura común o candidato independiente que postuló al candidato que obtuvo el segundo lugar de los votos, el Consejo Distrital deberá realizar el recuento de votos en la totalidad de las casillas. Para estos efectos se considerará indicio suficiente la presentación ante el Consejo de la sumatoria de resultados por partido consignados en la copia de las actas de escrutinio y cómputo de casilla de todo el municipio o distrito, en su caso.
+*REFORMADO, P.O. EDICIÓN No. 46 ALCANCE III, VIERNES 09 DE JUNIO DE 2023)DECRETO 471*
+
+###### ARTÍCULO 396.
+
+Cuando exista indicio de que la diferencia entre el candidato presunto ganador de la elección de que se trate y el que haya obtenido el segundo lugar en votación es igual o menor a medio punto porcentual y, siempre que al inicio de la sesión, exista petición expresa del representante del partido, coalición, candidatura común o candidato independiente que postuló al candidato que obtuvo el segundo lugar de los votos, el Consejo Distrital deberá realizar el recuento de votos en la totalidad de las casillas. Para estos efectos se considerará indicio suficiente la presentación ante el Consejo de la sumatoria de resultados por partido consignados en la copia de las actas de escrutinio y cómputo de casilla de todo el municipio o distrito, en su caso.
 
 Para el caso del cómputo municipal de los municipios que estén en dos distritos electorales, la petición para el recuento de votos podrá ser al inicio de la sesión o antes de la conclusión del cómputo general.
 
@@ -7934,7 +7966,7 @@ Para Diputados Locales:
 
 I. La Precampaña electoral se establece de la tercera semana de enero a la primera semana de marzo de 2015;
 
-II. El Registro de Candidatos a diputados de mayoria se llevará a cabo del veintiseis de marzo al primero de abril y de Representación proporcional del dos al nueve de abril de
+II. El Registro de Candidatos a diputados de mayoria se llevará a cabo del veintiseis de marzo al primero de abril y de Representación proporcional del dos al nueve de abril de 2015;
 
 III. La aprobación del registro se llevará a cabo del dos al cuatro de abril para diputados de mayoría y del trece al quince de abril de 2015; y
 

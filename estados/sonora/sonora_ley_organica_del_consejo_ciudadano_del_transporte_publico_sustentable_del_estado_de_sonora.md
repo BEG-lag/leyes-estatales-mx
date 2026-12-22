@@ -297,7 +297,7 @@ A P E N D I C E
 
 Ley 96, B. O. 51, sección I, de fecha 23 de diciembre de 2013.
 
-I N D I C E
+INDICE
 
 LEY ORGÁNICA DEL CONSEJO CIUDADANO DEL TRANSPORTE PÚBLICO
 

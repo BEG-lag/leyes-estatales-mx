@@ -4,7 +4,7 @@ slug: guerrero_ley_sobre_el_sistema_estatal_de_asistencia_social_numero_332
 kind: ley
 jurisdiction: Guerrero
 last_reform: '2015-02-20'
-articles: 46
+articles: 47
 source: https://congresogro.gob.mx/legislacion/ordinarias/ARCHI/LEY-SOBRE-EL-SISTEMA-ESTATAL-DE-ASISTENCIA-SOCIAL-332-2024-03-12.pdf
 publisher: H. Congreso del Estado de Guerrero
 captured: '2026-12-19'
@@ -193,7 +193,9 @@ Cuando en esta Ley se haga mención al Organismo, se entenderá hecha al Sistema
 
 *REFORMADO P. O. EDICIÓN No. 21 ALCANCE I, DE FECHA MARTES 12 DE MARZO- DE 2024*
 
-ARTICIULO 17o.- El organismo, para el logro de sus objetivos, realizará las siguientes funciones:
+###### ARTÍCULO 17o.
+
+El organismo, para el logro de sus objetivos, realizará las siguientes funciones:
 
 I.- Promover y prestar servicios de asistencia social;
 

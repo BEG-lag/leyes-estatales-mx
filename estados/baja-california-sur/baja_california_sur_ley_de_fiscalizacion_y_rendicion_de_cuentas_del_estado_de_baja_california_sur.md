@@ -1224,7 +1224,7 @@ DÉCIMO SEGUNDO.- Para efectos de las erogaciones que se generen con motivo de l
 
 DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 29 DÍAS DEL MES DE JUNIO DEL AÑO DOS MIL DIECISIETE. Presidente.- Dip. Edson Jonathan Gallo Zavala.- Rúbrica. Secretaria.- Dip. Maritza Muñoz Vargas.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 2573
 

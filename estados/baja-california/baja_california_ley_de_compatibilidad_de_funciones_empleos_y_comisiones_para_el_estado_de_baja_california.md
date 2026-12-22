@@ -226,7 +226,7 @@ ARTICULO 10o.- Fue reformado por Decreto No. 25, publicado en el Periódico Ofic
 
 ARTICULO 11.- Fue reformado por Decreto No. 25, publicado en el Periódico Oficial No. 8, de fecha 22 de febrero de 2002, Sección III, expedido por la Honorable XVII Legislatura, siendo Gobernador Constitucional el C. Eugenio Elorduy Walther 2001-2007;
 
-ARTICULO TRANSITORIO DEL DECRETO No. 208, POR EL QUE SE REFORMA EL ARTICULO 6o., PUBLICADO EN EL PERIODICO OFICIAL No. 27, DE FECHA 30 DE SEPTIEMBRE DE 1989, EXPEDIDO POR LA H. XII LEGISLATURA Y SIENDO GOBERNADOR CONSTITUCIONAL EL C. ING. OSCAR BAYLON CHACON, 1989-OCT-1989.
+**ARTICULO TRANSITORIO DEL DECRETO No. 208, POR EL QUE SE REFORMA EL ARTICULO 6o., PUBLICADO EN EL PERIODICO OFICIAL No. 27, DE FECHA 30 DE SEPTIEMBRE DE 1989, EXPEDIDO POR LA H. XII LEGISLATURA Y SIENDO GOBERNADOR CONSTITUCIONAL EL C. ING. OSCAR BAYLON CHACON, 1989-OCT-1989.**
 
 ARTICULO UNICO.- El presente Decreto entrará en vigor, el día siguiente al de su publicación en el Periódico Oficial, Organo del Gobierno del Estado.
 

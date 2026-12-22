@@ -1079,7 +1079,7 @@ II. Dirigir al Archivo Histórico del Estado y al Archivo General de Concentraci
 
 III. Establecer mecanismos de cooperación y asesoría con otras instituciones gubernamentales y privadas;
 
-IV. Publicar y distribuir obras y colecciones para apoyar el conocimiento de su acervo, así como para promover la cultura archivística, de consulta y aprovechamiento del patrimonio documental de la nación;
+IV. Publicar y distribuir obras y colecciones para apoyar el conocimiento de su acervo, así como para promover la cultura archivística, de consulta y aprovechamiento del patrimonio documental de la nación;
 
 V. Diseñar e implementar programas de capacitación en materia de archivos;
 
@@ -1265,7 +1265,7 @@ IX. Elaborar el informe anual sobre las bajas documentales y las transferencias 
 
 X. Coadyuvar con las actividades solicitadas por la persona titular de la Dirección General del Archivo General del Estado; y
 
-XI. Las demás establecidas en esta Ley y en otras disposiciones legales aplicables.
+XI. Las demás establecidas en esta Ley y en otras disposiciones legales aplicables.
 
 #### Capítulo III · Del Archivo Histórico del Estado
 
@@ -1277,7 +1277,7 @@ El Archivo Histórico de Jalisco se integrará con los documentos de valor hist�
 
 El Archivo Histórico del Estado tendrá las siguientes atribuciones y obligaciones:
 
-I. Organizar, conservar y difundir el acervo documental, gráfico, bibliográfico y hemerográfico que resguarda, con base en las mejores prácticas y las disposiciones jurídicas aplicables;
+I. Organizar, conservar y difundir el acervo documental, gráfico, bibliográfico y hemerográfico que resguarda, con base en las mejores prácticas y las disposiciones jurídicas aplicables;
 
 II. Elaborar, actualizar y publicar en formatos abiertos los inventarios documentales de cada fondo en su acervo;
 
@@ -1295,19 +1295,19 @@ VIII. Establecer técnicas de reproducción que no afecten la integridad física
 
 IX. Proveer, cuando los documentos históricos presenten un deterioro físico que impida acceder a ellos directamente, su conservación y restauración que permita su posterior reproducción que no afecte la integridad del documento;
 
-X. Desarrollar investigaciones encaminadas a la organización, conservación y difusión del patrimonio documental que resguarda;
+X. Desarrollar investigaciones encaminadas a la organización, conservación y difusión del patrimonio documental que resguarda;
 
-XI. Establecer mecanismos de cooperación y asesoría con otras instituciones gubernamentales y privadas;
+XI. Establecer mecanismos de cooperación y asesoría con otras instituciones gubernamentales y privadas;
 
-XII. Publicar y distribuir obras y colecciones para apoyar el conocimiento de su acervo, así como para promover la cultura archivística, de consulta y aprovechamiento del patrimonio documental del Estado;
+XII. Publicar y distribuir obras y colecciones para apoyar el conocimiento de su acervo, así como para promover la cultura archivística, de consulta y aprovechamiento del patrimonio documental del Estado;
 
 Xlll. Custodiar el patrimonio documental del Estado;
 
-XIV. Expedir copias certificadas, transcripciones paleográficas y dictámenes de autenticidad de los documentos existentes en sus acervos;
+XIV. Expedir copias certificadas, transcripciones paleográficas y dictámenes de autenticidad de los documentos existentes en sus acervos;
 
 XV. Elaborar su plan estratégico y su programa anual en los términos del capítulo II del Título Tercero de esta Ley;
 
-XVI. Determinar los procedimientos para proporcionar servicios archivísticos al público usuario;
+XVI. Determinar los procedimientos para proporcionar servicios archivísticos al público usuario;
 
 XVII. Elaborar su reglamento interior;
 
@@ -1695,13 +1695,13 @@ Secretario General de Gobierno
 
 (Rúbrica)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28841/LXIII/22
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28841/LXIII/22**
 
 PRIMERO. El presente decreto entrará en vigor a partir del día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. La Dirección del Archivo de Instrumentos Públicos deberá realizar ante la Contraloría del Estado la correspondiente acta de entrega - recepción a la Dirección del Archivo Histórico del Estado, de conformidad con lo que señala la Ley de Entrega Recepción del Estado de Jalisco y sus Municipios, el artículo 30 fracción X de la Ley de Archivos del Estado de Jalisco y sus Municipios, y demás normas aplicables en materia de archivos de los documentos denominados como "Tierras y Aguas", "Libros de Gobierno de la Audiencia de Guadalajara", y los archivos de "Escribanos Públicos", en un plazo no mayor a 180 días a partir de la entrada en vigor del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29260/LXIII/23
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29260/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor el 1 de enero de 2024.
 
@@ -1740,5 +1740,3 @@ APROBACIÓN: 7 de noviembre de 2019
 PUBLICACIÓN: 19 de noviembre de 2019 sec. IV.
 
 VIGENCIA: 20 de noviembre de 2019
-
-PAGE \\\* MERGEFORMAT41

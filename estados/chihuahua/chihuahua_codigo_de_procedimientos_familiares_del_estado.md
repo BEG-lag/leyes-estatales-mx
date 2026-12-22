@@ -3949,7 +3949,7 @@ Publicado en el Periódico Oficial del Estado No. 84 del 21 de octubre de 2015
 
 ARTÍCULO ÚNICO.- Se reforma de manera integral el Código de Procedimientos Familiares del Estado de Chihuahua.
 
-**T R A N S I T O R I O**
+**TRANSITORIO**
 
 ARTÍCULO ÚNICO.- El presente Código de Procedimientos Familiares del Estado, atendiendo a lo dispuesto por el Artículo Único del Decreto número 967/2015 XI P.E., de fecha 21 de septiembre de 2015, y previa publicación en el Periódico Oficial del Estado, iniciará su vigencia, en el Distrito Judicial Morelos, el día veintiocho de octubre de dos mil quince; en el resto de los Distritos Judiciales, el veinticuatro de febrero de dos mil dieciséis.
 
@@ -3969,7 +3969,7 @@ Publicado en el Periódico Oficial del Estado No. 15 del 22 de febrero de 2017
 
 ARTÍCULO TERCERO.- Se reforman los artículos 94, párrafo primero, fracción II; 96, párrafo primero, fracción II y 336 del Código de Procedimientos Familiares del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de conformidad a lo dispuesto por el último párrafo del artículo 202 de la Constitución Política del Estado de Chihuahua.
 
@@ -4115,4 +4115,4 @@ TRANSITORIOS | DEL PRIMERO AL TERCERO
 
 DECRETO 1019-2015 I P.O. | ARTÍCULO PRIMERO TRANSITORIO ÚNICO
 
-TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.E. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.E. | DEL PRIMERO AL TERCERO**

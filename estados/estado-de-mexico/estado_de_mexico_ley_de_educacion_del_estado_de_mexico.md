@@ -1108,7 +1108,7 @@ En materia de inclusión se realizarán las acciones y ajustes razonables, orien
 
 Se promoverá, a partir de diagnósticos de seguridad, la instalación de sistemas de videovigilancia adentro y en los alrededores de las escuelas públicas y privadas, priorizando a los municipios en los que se ha declarado la alerta de género y con un alto índice de violencia, con la finalidad de preservar la seguridad de la comunidad escolar, garantizando el derecho a la privacidad y a la intimidad de las niñas, niños y adolescentes.
 
-A partir de los programas que emita la Federación, se garantizará la existencia de baños y de agua potable para consumo humano con suministro continuo en cada inmueble de uso escolar público conforme a los lineamientos que emita la Secretaría de Salud en coordinación con la autoridad educativa federal, así como de espacios para la activación física, la recreación, la práctica del deporte y la educación física.
+A partir de los programas que emita la Federación, se garantizará la existencia de baños y de agua potable para consumo humano con suministro continuo en cada inmueble de uso escolar público conforme a los lineamientos que emita la Secretaría de Salud en coordinación con la autoridad educativa federal, así como de espacios para la activación física, la recreación, la práctica del deporte y la educación física.
 
 ###### Artículo 112.
 
@@ -1720,9 +1720,9 @@ En el Estado de México las acciones de vigilancia a las que se refiere el artí
 
 ###### Artículo 156.
 
-En contra de las resoluciones emitidas por la autoridad educativa estatal en materia de autorización y reconocimiento de validez oficial de estudios y los trámites y procedimientos relacionados con los mismos, con fundamento en las disposiciones de la Ley General y las normas que deriven de ella, el afectado podrá́ optar entre interponer el recurso de inconformidad o acudir a la autoridad jurisdiccional que corresponda.
+En contra de las resoluciones emitidas por la autoridad educativa estatal en materia de autorización y reconocimiento de validez oficial de estudios y los trámites y procedimientos relacionados con los mismos, con fundamento en las disposiciones de la Ley General y las normas que deriven de ella, el afectado podrá optar entre interponer el recurso de inconformidad o acudir a la autoridad jurisdiccional que corresponda.
 
-También podrá́ interponerse el recurso de cuando la autoridad no dé respuesta en un plazo de sesenta días hábiles siguientes a la presentación de las solicitudes de autorización o de reconocimiento de validez oficial de estudios.
+También podrá interponerse el recurso de cuando la autoridad no dé respuesta en un plazo de sesenta días hábiles siguientes a la presentación de las solicitudes de autorización o de reconocimiento de validez oficial de estudios.
 
 ###### Artículo 157.
 
@@ -1740,7 +1740,7 @@ CUARTO. Hasta la publicación de las disposiciones normativas a las que se refie
 
 QUINTO. Los procedimientos y trámites que se iniciaron con anterioridad a la entrada en vigor de este Decreto, continuarán, hasta su conclusión, regidos con los reglamentos, acuerdos y demás disposiciones en los cuales se fundamentaron.
 
-SEXTO. Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo a la disponibilidad presupuestaria que se apruebe para tal fin al sector educativo en el ejercicio fiscal de que se trate, lo cual se llevará a cabo de manera progresiva con el objeto de cumplir con las obligaciones que tendrán a su cargo las autoridades competentes.
+SEXTO. Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo a la disponibilidad presupuestaria que se apruebe para tal fin al sector educativo en el ejercicio fiscal de que se trate, lo cual se llevará a cabo de manera progresiva con el objeto de cumplir con las obligaciones que tendrán a su cargo las autoridades competentes.
 
 SÉPTIMO. El Sistema Integral de Formación, Capacitación y Actualización del Estado de México, previsto en el artículo 101 de este Decreto deberá constituirse antes de finalizar el año 2024.
 

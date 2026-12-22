@@ -4,7 +4,7 @@ slug: ciudad_de_mexico_ley_registral_para_la_ciudad_de_mexico
 kind: ley
 jurisdiction: Ciudad de México
 last_reform: '2024-09-27'
-articles: 104
+articles: 105
 source: https://www.congresocdmx.gob.mx/archivo-3d5c5d4fcdffe0ad41990bca5b0c6ed1bba57b5a.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
@@ -16,6 +16,10 @@ numbering_gaps:
 ---
 
 # Ley Registral para la Ciudad de México
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 ###### Artículo 1.
 
@@ -189,7 +193,7 @@ Para ser Registrador se requiere ser licenciado en derecho y cumplir con los req
 
 Los términos previstos en esta Ley, salvo disposición en contrario, se contarán por días hábiles y comenzarán a correr a partir del día hábil siguiente al en que surta sus efectos la publicación de la notificación o desde aquél en que se extienda la constancia de recibo si se trata de notificaciones por oficio.
 
-C A P Í T U L O S E G U N D O D E L O S P R I N C I P I O S R E G I S T R A L E S
+#### CAPÍTULO SEGUNDO · DE LOS PRINCIPIOS REGISTRALES
 
 ###### Artículo 12.
 
@@ -233,7 +237,9 @@ En el caso de cualquier procedimiento judicial o administrativo en el que se afe
 
 Todo lo inscrito o anotado goza de la presunción de autenticidad, veracidad, legalidad y exactitud. En tanto no se declare judicialmente la falsedad o nulidad de un asiento del Registro Público, en cuanto se refieran a derechos inscribibles o anotables, producen todos sus efectos. Los errores materiales o de concepto, se rectificarán en términos del Código y de la presente Ley.
 
-T Í T U L O S E G U N D O C A P Í T U L O Ú N I C O D E L S E R V I C I O P R O F E S I O N A L D E C A R R E R A R E G I S T R A L
+### TÍTULO SEGUNDO
+
+#### CAPÍTULO ÚNICO · DEL SERVICIO PROFESIONAL DE CARRERA REGISTRAL
 
 ###### Artículo 15.
 
@@ -273,7 +279,9 @@ IV. Procurar la permanencia, superación y consolidación de su personal, sin qu
 
 V. Evaluar periódicamente la labor de su personal y retribuirlo adecuadamente.
 
-T Í T U L O T E R C E R O D E L S I S T E M A R E G I S T R A L C A P Í T U L O P R I M E R O D I S P O S I C I O N E S G E N E R A L E S
+### TÍTULO TERCERO · DEL SISTEMA REGISTRAL
+
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 ###### Artículo 19.
 
@@ -357,7 +365,7 @@ e) Clave Única de Registro de Población (CURP) y Registro Federal de Contribuy
 
 f) Nombre y firma del registrador.
 
-C A P Í T U L O S E G U N D O D E L S I S T E M A I N F O R M Á T I C O
+#### CAPÍTULO SEGUNDO · DEL SISTEMA INFORMÁTICO
 
 ###### Artículo 26.
 
@@ -443,7 +451,7 @@ Cuando la autorización a que se refiere el artículo anterior se otorgue a nota
 
 Para garantizar la integridad, confidencialidad y disponibilidad de la información registral, el sistema informático contará con las medidas de seguridad necesarias, autorizaciones y procedimientos según la Ley de Firma Electrónica de la Ciudad de México y las demás disposiciones aplicables.
 
-C A P Í T U L O T E R C E R O D E L A C O N S U L T A
+#### CAPÍTULO TERCERO · DE LA CONSULTA
 
 ###### Artículo 37.
 
@@ -479,7 +487,9 @@ La información registral deberá ser consultada para la calificación de los do
 
 La consulta electrónica externa podrá hacerse por notarios a través de la utilización de la firma electrónica notarial, y por las personas que así lo soliciten y cumplan con los requisitos para ello, en términos de ésta Ley. Se llevará una bitácora de las consultas efectuadas.
 
-T Í T U L O C U A R T O D E L P R O C E D I M I E N T O R E G I S T R A L C A P Í T U L O P R I M E R O D I S P O S I C I O N E S G E N E R A L E S
+### TÍTULO CUARTO · DEL PROCEDIMIENTO REGISTRAL
+
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 ###### Artículo 40.
 
@@ -689,7 +699,7 @@ Si la omisión fuere de un Registrador que hubiese cesado en el ejercicio de su 
 
 En todo caso, la falta de nombre y/o firma del registrador, podrá ser subsanada de oficio.
 
-C A P Í T U L O S E G U N D O D E L R E G I S T R O I N M O B I L I A R I O
+#### CAPÍTULO SEGUNDO · DEL REGISTRO INMOBILIARIO
 
 ###### Artículo 59.
 
@@ -761,7 +771,7 @@ Cuando se trate de la inscripción de actos relativos a las diversas unidades re
 
 En estos casos, las notas de presentación a que se refiere el artículo 3016 del Código, se harán en el folio del inmueble de que provengan, debiendo el Registro expresarlo así en los certificados o constancias que expida y trasladarlo así al folio de la unidad objeto del acto, en cuanto el mismo sea creado. Lo mismo se aplicará para el caso de fusiones y subdivisiones.
 
-C A P Í T U L O T E R C E R O D E L R E G I S T R O D E L A S P E R S O N A S M O R A L E S
+#### CAPÍTULO TERCERO · DEL REGISTRO DE LAS PERSONAS MORALES
 
 ###### Artículo 67.
 
@@ -777,7 +787,7 @@ Las inscripciones de la constitución de fundaciones o asociaciones de asistenci
 
 Para los casos no previstos en este capítulo, serán aplicables a los asientos a que el mismo se refiere, las demás disposiciones del Código y de esta Ley, en lo que fueren compatibles.
 
-C A P Í T U L O C U A R T O D E L A R E C T I F I C A C I Ó N , R E P O S I C I Ó N Y C A N C E L A C I Ó N D E L O S A S I E N T O S
+#### CAPÍTULO CUARTO · DE LA RECTIFICACIÓN, REPOSICIÓN Y CANCELACIÓN DE LOS ASIENTOS
 
 ###### Artículo 70.
 
@@ -851,7 +861,7 @@ Las anotaciones preventivas que se originen por resoluciones judiciales o admini
 
 *Articulo reformado G.O.CDMX 27/09/24*
 
-C A P Í T U L O Q U I N T O D E L A P U B L I C I D A D Y D E L A S N O T I F I C A C I O N E S
+#### CAPÍTULO QUINTO · DE LA PUBLICIDAD Y DE LAS NOTIFICACIONES
 
 ###### Artículo 80.
 
@@ -863,7 +873,7 @@ El Boletín se publicará de manera electrónica.
 
 Los informes a las autoridades se harán mediante oficio. Las notificaciones que procedan se harán mediante el Boletín.
 
-C A P Í T U L O S E X T O D E L A S C E R T I F I C A C I O N E S
+#### CAPÍTULO SEXTO · DE LAS CERTIFICACIONES
 
 ###### Artículo 81.
 
@@ -913,7 +923,7 @@ Cuando la solicitud de expedición de certificados de no inscripción tenga omis
 
 Una vez recibida la solicitud del certificado de no inscripción, se expedirá en un plazo, que no exceda de ciento ochenta días.
 
-C A P Í T U L O S É P T I M O D E L A C U S T O D I A D E F O L I O S
+#### CAPÍTULO SÉPTIMO · DE LA CUSTODIA DE FOLIOS
 
 ###### Artículo 90.
 
@@ -977,7 +987,7 @@ En todo momento el interesado podrá aportar nuevos elementos para liberar la cu
 
 El interesado en cualquier momento podrá recurrir a la Autoridad Judicial competente a solicitar la liberación correspondiente.
 
-C A P Í T U L O O C T A V O D E L R E C U R S O D E I N C O N F O R M I D A D
+#### CAPÍTULO OCTAVO · DEL RECURSO DE INCONFORMIDAD
 
 ###### Artículo 95.
 
@@ -1029,9 +1039,13 @@ d) Cuando no subsista el acto impugnado.
 
 Si la resolución del Titular del Registro Público de la Propiedad de la Ciudad de México fuese favorable al recurrente, o se ordenare la modificación del acto impugnado, se remitirá al Registrador para su inmediato cumplimiento. En caso contrario el documento será puesto a disposición del inconforme quedando sin efecto la anotación preventiva correspondiente.
 
-T Í T U L O Q U I N T O C A P Í T U L O Ú N I C O
+### TÍTULO QUINTO
 
-D E L A R E S P O N S A B I L I D A D D E L P E R S O N A L D E L R E G I S T R O P Ú B L I C O Artículo 100.- El Titular del Registro, los Registradores y demás servidores públicos adscritos al Registro, son responsables por los delitos o faltas que cometan en el ejercicio de su función, en los términos que previenen las leyes penales del fuero común y federales.
+#### CAPÍTULO ÚNICO · DE LA RESPONSABILIDAD DEL PERSONAL DEL REGISTRO PÚBLICO
+
+###### Artículo 100.
+
+El Titular del Registro, los Registradores y demás servidores públicos adscritos al Registro, son responsables por los delitos o faltas que cometan en el ejercicio de su función, en los términos que previenen las leyes penales del fuero común y federales.
 
 De la responsabilidad civil en que incurran en el ejercicio de sus funciones conocerán los Tribunales del fuero común. De la responsabilidad administrativa en que incurran por violación a los preceptos del Código y de esta Ley y su Reglamento, conocerán las autoridades competentes.
 
@@ -1077,7 +1091,7 @@ V. Por permitir la suplantación de su persona y firma.
 
 El trámite, procedimiento y emisión de las resoluciones respectivas que se consignan en este Capítulo se tramitarán ante el órgano de control interno correspondiente.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO.- Remítase al Jefe de Gobierno para su promulgación y su publicación en la Gaceta Oficial de la Ciudad de México, y para su mayor difusión en el Diario Oficial de la Federación.
 
@@ -1093,7 +1107,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veintiséis días
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los treinta y un días del mes de mayo del año dos mil dieciocho.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, JOSÉ RAMÓN AMIEVA GÁLVEZ, FIRMA.- EL SECRETARIO DE GOBIERNO, GUILLERMO OROZCO LORETO.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, FELIPE DE JESÚS GUTIÉRREZ GUTIÉRREZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL PÁRRAFO SEGUNDO DEL ARTÍCULO 3044 DEL CÓDIGO CIVIL PARA EL DISTRITO FEDERAL Y SE REFORMA LA FRACCIÓN V DEL ARTÍCULO 50 Y EL ARTÍCULO 79 DE LA LEY REGISTRAL PARA LA CIUDAD DE MÉXICO, PÚBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE SEPTIEMBRE DE 2024.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL PÁRRAFO SEGUNDO DEL ARTÍCULO 3044 DEL CÓDIGO CIVIL PARA EL DISTRITO FEDERAL Y SE REFORMA LA FRACCIÓN V DEL ARTÍCULO 50 Y EL ARTÍCULO 79 DE LA LEY REGISTRAL PARA LA CIUDAD DE MÉXICO, PÚBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE SEPTIEMBRE DE 2024.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

@@ -1368,7 +1368,7 @@ TERCERO. La persona Titular del Poder Ejecutivo del Estado, en coordinación con
 
 CUARTO. Los Municipios en el ámbito de sus respectivas competencias deberán reglamentar las atribuciones otorgadas por la presente Ley en un término no mayor de ciento ochenta días naturales, contados a partir de la entrada en vigor de la misma.
 
-QUINTO. Las erogaciones que se llegaran a generar con motivo de la entrada en vigor de la presente Ley, se realizarán con cargo a la disponibilidad presupuestaría que se apruebe para tal fin a los ejecutores del gasto correspondiente en el ejercicio fiscal de que se trate, lo cual se llevará a cabo de manera progresiva con el objeto de cumplir con las obligaciones que tendrán a su cargo las autoridades competentes, debiendo quedar cumplimentado en su totalidad en el ejercicio fiscal 2024.
+QUINTO. Las erogaciones que se llegaran a generar con motivo de la entrada en vigor de la presente Ley, se realizarán con cargo a la disponibilidad presupuestaría que se apruebe para tal fin a los ejecutores del gasto correspondiente en el ejercicio fiscal de que se trate, lo cual se llevará a cabo de manera progresiva con el objeto de cumplir con las obligaciones que tendrán a su cargo las autoridades competentes, debiendo quedar cumplimentado en su totalidad en el ejercicio fiscal 2024.
 
 SEXTO. Se derogan todas aquellas disposiciones normativas que contravengan a lo dispuesto en la presente Ley.
 
@@ -1378,7 +1378,7 @@ Diputada Presidenta: Diputado Secretario:
 
 L.A.E. Euterpe Alicia Gutiérrez Valasis. C. Luis Fernando Chávez Zepeda.
 
-ARTÍCULO TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULO TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 178 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUINTANA ROO EL 21 DE DICIEMBRE DE 2023.
 

@@ -4,7 +4,7 @@ slug: veracruz_ley_de_desarrollo_urbano_ordenamiento_territorial_y_vivienda_para
 kind: ley
 jurisdiction: Veracruz
 last_reform: '2025-02-04'
-articles: 123
+articles: 125
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/LDUOTV04022025.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
@@ -1072,11 +1072,15 @@ VII. Armonización. Intervenir y opinar en las políticas de desarrollo metropol
 
 *ADICIONADO, G.O. 26 DE FEBRERO DE 2020*
 
-Artículo 39 Sexdecies. Las obras de infraestructura o equipamiento de las Zonas Metropolitanas obedecerán a los criterios de economía, eficacia, eficiencia, imparcialidad, honradez y transparencia.
+###### Artículo 39 Sexdecies.
+
+Las obras de infraestructura o equipamiento de las Zonas Metropolitanas obedecerán a los criterios de economía, eficacia, eficiencia, imparcialidad, honradez y transparencia.
 
 *ADICIONADO, G.O. 26 DE FEBRERO DE 2020*
 
-Artículo 39 Sepdecies. El objetivo de la planeación metropolitana es que los integrantes de cada una de las Zonas Metropolitanas se coordinen con la finalidad de elaborar y someter al pleno de su Comisión o Consejo correspondiente, los planes y programas de cuando menos los siguientes puntos:
+###### Artículo 39 Sepdecies.
+
+El objetivo de la planeación metropolitana es que los integrantes de cada una de las Zonas Metropolitanas se coordinen con la finalidad de elaborar y someter al pleno de su Comisión o Consejo correspondiente, los planes y programas de cuando menos los siguientes puntos:
 
 I. El plan de ordenamiento territorial metropolitano;
 
@@ -1812,7 +1816,7 @@ Rúbrica Rúbrica
 
 Por lo tanto en atención a lo dispuesto por el articulo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/000899 de los diputados presidente y secretario de la Sexagésima Segunda Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los ocho días del mes de abril del año dos mil once.
 
-A T E N T A M E N T E
+ATENTAMENTE
 
 Sufragio efectivo. No reelección
 

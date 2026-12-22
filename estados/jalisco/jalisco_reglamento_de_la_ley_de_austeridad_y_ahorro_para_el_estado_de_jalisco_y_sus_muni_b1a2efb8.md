@@ -306,7 +306,7 @@ Secretario de Planeación, Administración y Finanzas
 
 (RÚBRICA)
 
-ARTICULOS TRANSITORIOS DEL ACUERDO DIGELAG ACU 085/2015
+**ARTICULOS TRANSITORIOS DEL ACUERDO DIGELAG ACU 085/2015**
 
 PRIMERO. El presente acuerdo entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

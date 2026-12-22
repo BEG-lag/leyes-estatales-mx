@@ -2539,7 +2539,7 @@ Artículo primero.- Esta Ley entrará en vigor el 1 de enero de 2026, previa su 
 
 Artículo segundo.- En lo no previsto en esta ley, se aplicará supletoriamente, lo establecido por el Código Fiscal del Estado de Yucatán.
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 

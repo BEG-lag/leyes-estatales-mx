@@ -1063,8 +1063,6 @@ La inobservancia a esta disposición será motivo de responsabilidad de los serv
 
 Las infracciones y faltas cometidas por los ciudadanos contenidas en leyes y reglamentos, tales como el Bando de Policía y Gobierno, Reglamento Ecológico Municipal y Reglamento de Protección Civil, todos del Municipio y demás ordenamientos de observancia obligatoria, en las que se incluyen las sanciones económicas, materiales y corporales, se impondrán de conformidad con la presente Ley.
 
-.
-
 ###### Artículo 91.
 
 En el caso de que la multa se pague dentro de los 45 días hábiles siguientes a la fecha en que se notifique al infractor la resolución por la cual se le imponga la sanción, la multa se reducirá en un 20 por ciento de su monto, sin necesidad de que la autoridad que la impuso dicte nueva resolución.

@@ -258,6 +258,12 @@ Acápite reformado el 29/dic/2017.
 
 *Fracción reformada el 29/dic/2017.*
 
+*Fracción reformada el 29/dic/2017.*
+
+*Fracción reformada el 29/dic/2017.*
+
+*Fracción reformada el 29/dic/2017.*
+
 *Fracción derogada el 29/dic/2017.*
 
 *Fracción derogada el 29/dic/2017.*
@@ -483,6 +489,8 @@ IX. Solicitar a la Secretaría la inscripción en el Registro de sus operaciones
 X.- Emitir dentro del ámbito de su competencia en los casos que proceda, Títulos de Deuda Pública en términos de lo dispuesto por esta Ley; y
 
 XI. Las demás facultades que les confieren esta Ley, la Ley de Disciplina Financiera, así como otras disposiciones legales.
+
+*Fracción reformada el 29/dic/2017.*
 
 *Fracción reformada el 29/dic/2017.*
 
@@ -732,6 +740,10 @@ b) El acreditante;
 
 c) El destino, plazo, tasa de interés y monto;
 
+*Articulo adicionado el 29/dic/2017.*
+
+*Fracción reformada el 29/dic/2017.*
+
 *Párrafo reformado el 29/dic/2017.*
 
 *Inciso reformado el 29/dic/2017.*
@@ -806,7 +818,7 @@ Acápite reformado el 29/dic/2017.
 
 ## TRANSITORIOS
 
-(Del Decreto que expide la Ley de Deuda Pública para el Estado Libre y Soberano de Puebla, publicado en el Periódico Oficial el día lunes 8 de diciembre de 2006, Tomo CCCLXXX, Número 7, Tercera Sección). PRIMERO.-La presente Ley deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente a su publicación.
+**(Del Decreto que expide la Ley de Deuda Pública para el Estado Libre y Soberano de Puebla, publicado en el Periódico Oficial el día lunes 8 de diciembre de 2006, Tomo CCCLXXX, Número 7, Tercera Sección). PRIMERO.-La presente Ley deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente a su publicación.**
 
 SEGUNDO.- Se abroga Ley de Deuda Pública para el Estado Libre y Soberano de Puebla, publicada en el Periódico Oficial del Estado el quince de noviembre de mil novecientos setenta y siete.
 
@@ -822,7 +834,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del Decreto por el que se reforma la Ley de Deuda Pública para el Estado Libre y Soberano de Puebla, publicado en el Periódico Oficial el día miércoles 19 de septiembre de 2012, Tomo CDXLIX, Número 8, Tercera Sección) PRIMERO.-El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación. SEGUNDO.-Se derogan todas las disposiciones legales que se opongan al presente Decreto.
+**(Del Decreto por el que se reforma la Ley de Deuda Pública para el Estado Libre y Soberano de Puebla, publicado en el Periódico Oficial el día miércoles 19 de septiembre de 2012, Tomo CDXLIX, Número 8, Tercera Sección) PRIMERO.-El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación. SEGUNDO.-Se derogan todas las disposiciones legales que se opongan al presente Decreto.**
 
 EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Heroica Ciudad de Puebla de Zaragoza, a los diecinueve días del mes de septiembre de dos mil doce.- Diputado Presidente.- ENRIQUE NACER HERNÁNDEZ.- Rúbrica.- Diputado Vicepresidente.- JESÚS SALVADOR ZALDÍVAR BENAVIDES.- Rúbrica.- Diputado Secretario.- ALEJANDRO OAXACA CARREÓN.- Rúbrica.- Diputado Secretario.- HUGO ALEJO DOMÍNGUEZ.- Rúbrica.
 
@@ -830,7 +842,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma, deroga y adiciona diversas disposiciones de la Ley de Deuda Pública para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado el Viernes 29 de diciembre de 2017, Número 20, Décima Cuarta Sección, Tomo DXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma, deroga y adiciona diversas disposiciones de la Ley de Deuda Pública para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado el Viernes 29 de diciembre de 2017, Número 20, Décima Cuarta Sección, Tomo DXII).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación. SEGUNDO. Se dejan sin efectos todas las disposiciones que se opongan al presente Decreto.
 

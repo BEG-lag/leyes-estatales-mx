@@ -1374,7 +1374,7 @@ P.O. 18 DE MAYO DE 2022. DEC. 126. ART. 14
 
 P.O. 12 DE FEBRERO DE 2024. DEC. 196. ARTS. 2, 10, 33 BIS Y 33 BIS I.
 
-PRIMERO. - El Presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+PRIMERO. - El Presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 SEGUNDO.- Se establece un plazo de hasta 60 días naturales contados a partir del día siguiente de la entrada en vigor del presente Decreto, para que el Fiscal General del Estado designe a la persona que ocupará la titularidad de la Fiscalía Especializada en Inteligencia Financiera.
 

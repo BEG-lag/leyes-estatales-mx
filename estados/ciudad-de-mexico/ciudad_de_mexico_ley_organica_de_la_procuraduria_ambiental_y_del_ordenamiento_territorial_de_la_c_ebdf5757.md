@@ -14,6 +14,8 @@ audit_date: '2026-12-19'
 
 # Ley Orgánica de la Procuraduría Ambiental y del Ordenamiento Territorial de la Ciudad de México
 
+#### CAPÍTULO PRIMERO · De las Disposiciones Generales
+
 ###### Artículo 1.
 
 La presente Ley es de orden público e interés social y tiene por objeto establecer la estructura, atribuciones y procedimientos de la Procuraduría Ambiental y del Ordenamiento Territorial de la Ciudad de México.
@@ -68,9 +70,9 @@ El patrimonio de la Procuraduría se integra con los bienes muebles e inmuebles 
 
 La Procuraduría administrará su patrimonio conforme a las disposiciones legales aplicables y a los presupuestos y programas aprobados.
 
-C A P Í T U L O S E G U N D O D e l a P r o c u r a d u r í a
+#### CAPÍTULO SEGUNDO · De la Procuraduría
 
-S e c c i ó n I D e l a s A t r i b u c i o n e s
+##### Sección I · De las Atribuciones
 
 ###### Artículo 5.
 
@@ -158,7 +160,7 @@ XXXIII. Desarrollar y operar sistemas de información, principalmente geográfic
 
 XXXIV. Las demás que le confieran otros ordenamientos legales.
 
-S e c c i ó n I I D e l a E s t r u c t u r a d e l a P r o c u r a d u r í a
+##### Sección II · De la Estructura de la Procuraduría
 
 ###### Artículo 6.
 
@@ -542,9 +544,9 @@ Los cargos que se designen en la Procuraduría deberán atender el principio de 
 
 \- La Procuraduría deberá promover la más amplia difusión de sus funciones y servicios entre los habitantes de la Ciudad de México, así como de sus programas, a efecto de lograr el mayor acceso de la ciudadanía a las instancias de gestoría y denuncia. Asimismo difundirá ampliamente sus recomendaciones y sugerencias, así como las resoluciones que considere de importancia para promover y propiciar la aplicación y el cumplimiento de la legislación ambiental y del ordenamiento territorial, así como sus informes periódicos.
 
-C A P Í T U L O T E R C E R O D e l o s P r o c e d i m i e n t o s
+#### CAPÍTULO TERCERO · De los Procedimientos
 
-S e c c i ó n I D i s p o s i c i o n e s G e n e r a l e s
+##### Sección I · Disposiciones Generales
 
 ###### Artículo 18.
 
@@ -578,7 +580,7 @@ En todas las diligencias y actuaciones llevadas a cabo durante la investigación
 
 La formulación de denuncias, así como las resoluciones, recomendaciones y sugerencias que emita la Procuraduría, no afectarán el ejercicio de otros derechos y medios de defensa que puedan corresponder a los afectados conforme a las leyes, no suspenderán ni interrumpirán sus plazos preclusivos, de prescripción o caducidad. Esta circunstancia deberá señalarse a los interesados en el acuerdo de admisión de la instancia.
 
-S e c c i ó n I I D e l a D e n u n c i a C i u d a d a n a e I n v e s t i g a c i ó n
+##### Sección II · De la Denuncia Ciudadana e Investigación
 
 ###### Artículo 22.
 
@@ -766,7 +768,7 @@ Las conclusiones del expediente, que serán la base de las resoluciones, Recomen
 
 Concluida la investigación respectiva, se deberán analizar los actos, hechos u omisiones, los argumentos y pruebas, así como los elementos de convicción y las diligencias practicadas, a fin de determinar si existen o han existido violaciones, incumplimientos o falta de aplicación de las disposiciones jurídicas en materia ambiental y del ordenamiento territorial, con el propósito de formular el proyecto de resolución, recomendación o sugerencia que corresponda.
 
-S e c c i ó n I I I D e l a s R e c o m e n d a c i o n e s y S u g e r e n c i a s
+##### Sección III · De las Recomendaciones y Sugerencias
 
 ###### Artículo 31.
 
@@ -848,9 +850,7 @@ II. Incumplan total o parcialmente esas Recomendaciones.
 
 Las Recomendaciones y Sugerencias, se referirán a casos concretos. Las autoridades no podrán aplicarlos a otros casos por analogía o mayoría de razón.
 
-S e c c i ó n I I I B i s
-
-D e l o s M e c a n i s m o s A l t e r n a t i v o s d e S o l u c i ó n d e C o n t r o v e r s i a s
+##### Sección III Bis · De los Mecanismos Alternativos de Solución de Controversias
 
 ###### Artículo 34 BIS 4.
 
@@ -872,7 +872,7 @@ La Procuraduría podrá actuar como árbitro en los casos en los que así le sea
 
 El procedimiento arbitral se substanciará conforme a lo establecido en el Reglamento, aplicándose supletoriamente el Código de Procedimientos Civiles del Distrito Federal, las disposiciones jurídicas de carácter internacional y demás normatividad aplicable.
 
-S e c c i ó n I V D e l o s R e c u r s o s
+##### Sección IV · De los Recursos
 
 ###### Artículo 35.
 
@@ -882,7 +882,7 @@ En contra de las resoluciones que dicte la Procuraduría, con motivo de la impos
 
 En contra de las Recomendaciones, Sugerencias, acuerdos o resoluciones que se dicten dentro del procedimiento de investigación no procederá ningún recurso ni medio de impugnación.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. La presente Ley entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -898,7 +898,7 @@ ASAMBLEA LEGISLATIVA DEL DISTRITO FEDERAL II LEGISLATURA.- Recinto Legislativo, 
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos ; 48, 49, y 67,fracción II del Estatuto de Gobierno del Distrito Federal, y para su debida publicación y observancia, expido el presente Decreto Promulgatorio, en la residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los nueve días del mes de abril del año dos mil uno. JEFE DE GOBIERNO DEL DISTRITO FEDERAL. II LEGISLATURA- ANDRÉS MANUEL LÓPEZ OBRADOR.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, CLAUDIA SHEINBAUM PARDO.- FIRMA.-EL SECRETARIO DE FINANZAS, CARLOS MANUEL URZÚA MACÍAS.-FIRMA.-LA SECRETARIA DE DESARROLLO URBANO Y VIVIENDA, LAURA ITZEL CASTILLO JUÁREZ.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL DEL 09 DE ENERO DE 2006.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL DEL 09 DE ENERO DE 2006.**
 
 PRIMERO. El presente Decreto entrará en vigor el 1º de enero de 2006.
 
@@ -914,7 +914,7 @@ SEXTO. Durante el mes de enero de 2006, las Comisiones Unidas de Preservación d
 
 SÉPTIMO. Se derogan todas las disposiciones jurídicas que se opongan al presente Decreto.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA Y ADICIONA LA LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL DEL 31 DE OCTUBRE DE 2008.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA Y ADICIONA LA LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL DEL 31 DE OCTUBRE DE 2008.**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -928,19 +928,19 @@ QUINTO.- El Jefe de Gobierno realizará las reformas pertinentes al Reglamento d
 
 SEXTO.- Se derogan todas aquellas disposiciones que se opongan al presente Decreto.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 35 DE LA LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL DEL 26 DE JUNIO DE 2009 PRIMERO.- El presente decreto entrará en vigor el día siguiente al de su publicación en la Gaceta Oficial del Distrito Federal.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 35 DE LA LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL DEL 26 DE JUNIO DE 2009 PRIMERO.- El presente decreto entrará en vigor el día siguiente al de su publicación en la Gaceta Oficial del Distrito Federal.**
 
 SEGUNDO.- Túrnese al Jefe de Gobierno del Distrito Federal para su debida promulgación y publicación en la Gaceta Oficial del Distrito Federal.
 
 TERCERO.- Se derogan todas las disposiciones jurídicas que se opongan al presente Decreto.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 15 DE DICIEMBRE DE 2011.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 15 DE DICIEMBRE DE 2011.**
 
 PRIMERO: Publíquese en la Gaceta Oficial del Distrito Federal y para su mayor difusión en el Diario Oficial de la Federación.
 
 SEGUNDO: El presente Decreto entrará en vigor a partir del día siguiente al de su publicación en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 25 DE JULIO DE 2012.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 25 DE JULIO DE 2012.**
 
 PRIMERO: Publíquese en la Gaceta Oficial del Distrito Federal y para su mayor difusión en el Diario Oficial de la Federación.
 
@@ -950,7 +950,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veinticuatro día
 
 En cumplimiento a lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veinte días del mes de julio de dos mil doce.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, HÉCTOR SERRANO CORTÉS. FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARTHA TERESA DELGADO PERALTA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY REGISTRAL PARA EL DISTRITO FEDERAL, DE LA LEY ORGÁNICA DEL TRIBUNAL DE LO CONTENCIOSO ADMINISTRATIVO DEL DISTRITO FEDERAL, DE LA LEY DEL INSTITUTO DE VERIFICACIÓN ADMINISTRATIVA DEL DISTRITO FEDERAL, DE LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL Y DE LA LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 10 DE ENERO DE 2014
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY REGISTRAL PARA EL DISTRITO FEDERAL, DE LA LEY ORGÁNICA DEL TRIBUNAL DE LO CONTENCIOSO ADMINISTRATIVO DEL DISTRITO FEDERAL, DE LA LEY DEL INSTITUTO DE VERIFICACIÓN ADMINISTRATIVA DEL DISTRITO FEDERAL, DE LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL Y DE LA LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 10 DE ENERO DE 2014**
 
 ARTÍCULO PRIMERO. – Publíquese en la Gaceta Oficial del Distrito Federal.
 
@@ -974,7 +974,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veinticinco días
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veintiocho días del mes de noviembre del año dos mil catorce.-EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, DR. MIGUEL ÁNGEL MANCERA ESPINOSA.-FIRMA.-EL SECRETARIO DE GOBIERNO, HÉCTOR SERRANO CORTÉS.-FIRMA.-EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.-FIRMA.-LA SECRETARIA DE DESARROLLO SOCIAL, ROSAÍCELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.-EL SECRETARIO DE DESARROLLO ECONÓMICO, SALOMÓN CHERTORIVSKI WOLDENBERG.-LA SECRETARIA DE EDUCACIÓN, MARA NADIEZHDA ROBLES VILLASEÑOR.-FIRMA.-EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, FELIPE DE JESÚS GUTIÉRREZ GUTIÉRREZ .-FIRMA.-EL SECRETARIO DE SEGURIDAD PÚBLICA, JESÚS RODRÍGUEZ ALMEIDA.-FIRMA.-ELSECRETARIO DE FINANZAS, EDGAR ABRAHAM AMADOR ZAMORA.-FIRMA.-LA SECRETARIA DE MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.-FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL Y DE LA LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 13 DE JULIO DE 2017.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL Y DE LA LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 13 DE JULIO DE 2017.**
 
 PRIMERO.- Publíquese el presente Decreto en la Gaceta Oficial del Distrito Federal y para mayor difusión en el Diario Oficial de la Federación.
 
@@ -988,13 +988,13 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los treinta días del mes noviembre del año dos mil dieciséis.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE CAMBIA EL NOMBRE DE LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL, POR EL DE LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DE LA CIUDAD DE MÉXICO; SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DE LA CIUDAD DE MÉXICO Y DE LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 20 DE JULIO DE 2017.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE CAMBIA EL NOMBRE DE LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL, POR EL DE LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DE LA CIUDAD DE MÉXICO; SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DE LA CIUDAD DE MÉXICO Y DE LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 20 DE JULIO DE 2017.**
 
 PRIMERO. El presente Decreto entrará en vigor a los treinta días hábiles siguientes a su publicación en la Gaceta Oficial de la Ciudad de México.
 
 SEGUNDO. La sustanciación y resolución de los asuntos que se encuentren en trámite en la Procuraduría al momento de esta Ley, se concluirán de conformidad con las disposiciones vigentes al momento de iniciarse los procedimientos respectivos.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DE LA CIUDAD DE MÉXICO PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 14 DE ENERO DE 2021.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DE LA CIUDAD DE MÉXICO PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 14 DE ENERO DE 2021.**
 
 PRIMERO. Remítase a la persona Titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

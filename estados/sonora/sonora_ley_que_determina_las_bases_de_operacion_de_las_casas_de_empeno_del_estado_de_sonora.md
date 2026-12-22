@@ -295,17 +295,17 @@ ARTÍCULO TERCERO.- Las casas de empeño que regula esta ley y que a la fecha de
 
 ARTICULO CUARTO.- Las casas de empeño que regula esta ley que se encuentren operando al momento de la entrada en vigor de esta ley, deberán solicitar su inscripción en el Registro Estatal de Casas de Empeño conforme a la misma, en un plazo no mayor de sesenta días hábiles, contados a partir de su entrada en vigor.
 
-TRANSITORIO DEL DECRETO 34
+**TRANSITORIO DEL DECRETO 34**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 147
+**TRANSITORIOS DEL DECRETO 147**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor en un plazo de sesenta días naturales, contado a partir de su publicación en el Boletín Oficial del Gobierno del Estado.
 
 ARTÍCULO SEGUNDO.- Dentro de los 180 días siguientes a la entrada en vigor del presente Decreto, la Secretaría de Hacienda del Estado, deberá modificar los reglamentos correspondientes para adecuarlos a las disposiciones contenidas en este ordenamiento jurídico.
 
-TRANSITORIO DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -319,7 +319,7 @@ Decreto 147; B. O. No. 4, sección III, de fecha 13 de julio de 2017, que reform
 
 Decreto No. 148; B. O. No. 10, sección III, de fecha 03 de agosto de 2017, que reforman los artículos 10, párrafo primero, 23, fracción II y 25 párrafo primero.
 
-I N D I C E
+INDICE
 
 LEY QUE DETERMINA LAS BASES DE OPERACIÓN DE LAS CASAS DE EMPEÑO DEL ESTADO DE
 

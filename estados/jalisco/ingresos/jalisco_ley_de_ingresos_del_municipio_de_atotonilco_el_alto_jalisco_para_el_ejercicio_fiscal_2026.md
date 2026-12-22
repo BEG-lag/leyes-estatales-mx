@@ -2940,10 +2940,6 @@ CONTAMINANTES METALES
 
 MAYOR DE 0.0 0 Y HASTA 0.50:
 
-\$
-
-\$
-
 MAYOR DE 0.51 Y HASTA 0.75:
 
 MAYOR DE 0.76 Y HASTA 1.00:
@@ -4493,8 +4489,6 @@ H. Participaciones
 \$ 128,345,839.08
 
 I. Incentivos Derivados de la Colaboración Fiscal
-
-\$
 
 J. Transferencias y Asignaciones
 

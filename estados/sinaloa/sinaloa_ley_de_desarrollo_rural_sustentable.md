@@ -1288,7 +1288,7 @@ El Secretario General de Gobierno
 
 C. Gerardo O. Vargas Landeros
 
-ARTÍCULOS TRANSITORIOS DE LAS REFROMAS
+**ARTÍCULOS TRANSITORIOS DE LAS REFROMAS**
 
 (Decreto No. 60, publicado en el P.O. No. 001 del 02 de enero de 2017).
 

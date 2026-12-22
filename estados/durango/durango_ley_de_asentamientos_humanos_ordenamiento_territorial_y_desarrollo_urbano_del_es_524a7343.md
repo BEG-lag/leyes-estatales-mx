@@ -4013,7 +4013,7 @@ Las resoluciones definitivas serán notificadas personalmente al recurrente o a 
 
 Lo que no se contemple en esta Ley será resuelto por las autoridades federales, estatales y municipales en el ámbito de su competencia y de acuerdo a las disposiciones jurídicas legales.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -4041,13 +4041,11 @@ DIP. ALEJANDRO MOJICA NARVAEZ PRESIDENTE. DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ 
 
 DECRETO 141, LXIX LEGISLATURA, PERIODICO OFICIAL No. 44 DE FECHA 02 DE JUNIO DE 2022.
 
-\----------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 305, LXIX LEGISLATURA, PERIODICO OFICIAL No. 102 DE FECHA 22 DE DICIEMBRE DE 2022.
 
 Artículo Único. - Se reforman las fracciones LXVI y LXVII del artículo 3 de la Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado de Durango.
 
-## TRANSITORIOS
+**ARTÍCULOS TRANSITORIOS**
 
 PRIMERO. - El presente decreto entrará en vigor en día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
@@ -4058,8 +4056,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (14) catorce días del mes de diciembre del año (2022) dos mil veintidós.
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
-
-\----------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 480, LXIX LEGISLATURA, PERIODICO OFICIAL No. 99 DE FECHA 10 DE DICIEMBRE DE 2023.
 

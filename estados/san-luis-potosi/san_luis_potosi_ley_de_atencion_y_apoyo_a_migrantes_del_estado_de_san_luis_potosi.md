@@ -4,7 +4,7 @@ slug: san_luis_potosi_ley_de_atencion_y_apoyo_a_migrantes_del_estado_de_san_luis
 kind: ley
 jurisdiction: San Luis Potosí
 last_reform: '2026-11-23'
-articles: 42
+articles: 43
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/11/Ley%20de%20Atencion%20y%20Apoyo%20a%20Migrantes%20%28al%2023%20de%20noviembre%20de%20%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
@@ -582,7 +582,9 @@ El Ayuntamiento de que se trate, extenderá un certificado de inscripción en fo
 
 *ADICIONADO EN EL PER. OFIC. DEL EDO. EL 12 DE FEBRERO 2025*
 
-ARTÍCULO 39 Bis. Con el objeto de facilitar la consulta de la información, cada ayuntamiento deberá́ publicar en su portal de internet, el padrón de prestadores de servicios relacionados con las personas migrantes, debiéndolo actualizar en forma inmediata ante cada alta, baja o modificación que se le realice.
+###### ARTÍCULO 39 Bis.
+
+Con el objeto de facilitar la consulta de la información, cada ayuntamiento deberá publicar en su portal de internet, el padrón de prestadores de servicios relacionados con las personas migrantes, debiéndolo actualizar en forma inmediata ante cada alta, baja o modificación que se le realice.
 
 ### TÍTULO SEXTO · DE LAS SANCIONES
 
@@ -650,13 +652,13 @@ SEGUNDO. Se derogan todas las disposiciones legales que se opongan al presente D
 
 P.O. 12 DE FEBRERO DE 2025
 
-PRIMERO. Este Decreto será vigente al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
+PRIMERO. Este Decreto será vigente al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
 
 SEGUNDO. Se derogan las disposiciones que se opongan al presente Decreto.
 
 P.O. 10 DE MARZO DE 2025
 
-PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
