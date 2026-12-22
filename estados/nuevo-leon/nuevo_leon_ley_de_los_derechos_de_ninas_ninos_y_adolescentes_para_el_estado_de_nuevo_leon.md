@@ -10,9 +10,6 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Ley de los Derechos de Niñas, Niños y Adolescentes para el Estado de Nuevo León

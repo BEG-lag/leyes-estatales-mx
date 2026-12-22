@@ -1,5 +1,5 @@
 ---
-title: Ley de Mejor Regulatoria para la Ciudad de México
+title: Ley de Mejora Regulatoria para la Ciudad de México
 slug: ciudad_de_mexico_ley_de_mejor_regulatoria_para_la_ciudad_de_mexico
 kind: ley
 jurisdiction: Ciudad de México
@@ -12,7 +12,7 @@ audit: coincide
 audit_date: '2026-12-19'
 ---
 
-# Ley de Mejor Regulatoria para la Ciudad de México
+# Ley de Mejora Regulatoria para la Ciudad de México
 
 ### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 

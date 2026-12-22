@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+audit_note: 'El documento oficial no trae escrito el número del artículo 3: se dedujo por el orden.'
 ---
 
 # Ley de Justicia Administrativa

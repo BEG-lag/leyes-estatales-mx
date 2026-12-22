@@ -11,9 +11,6 @@ captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '2018-01-24'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Ley de Coordinación de Sanidad e Inocuidad Agrícola

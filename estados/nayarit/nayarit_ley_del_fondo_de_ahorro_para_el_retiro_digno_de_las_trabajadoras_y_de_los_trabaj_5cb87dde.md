@@ -10,9 +10,6 @@ publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Ley del Fondo de Ahorro para el Retiro Digno de las Trabajadoras y de los Trabajadores del Estado Libre y Soberano de Nayarit

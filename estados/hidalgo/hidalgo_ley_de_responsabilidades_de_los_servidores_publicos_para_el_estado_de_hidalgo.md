@@ -10,6 +10,9 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+numbering_gaps:
+  missing: 1
+  duplicated: 0
 ---
 
 # Ley de Responsabilidades de los Servidores Públicos para el Estado de Hidalgo

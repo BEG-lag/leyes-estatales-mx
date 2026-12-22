@@ -1,5 +1,5 @@
 ---
-title: Ley del Registro de Agentes Inmobliarios del Estado de San Luis Potosi
+title: Ley del Registro de Agentes Inmobiliarios del Estado de San Luis Potosi
 slug: san_luis_potosi_ley_del_registro_de_agentes_inmobliarios_del_estado_de_san_luis_potosi
 kind: ley
 jurisdiction: San Luis Potosí
@@ -12,7 +12,7 @@ audit: coincide
 audit_date: '2026-12-19'
 ---
 
-# Ley del Registro de Agentes Inmobliarios del Estado de San Luis Potosi
+# Ley del Registro de Agentes Inmobiliarios del Estado de San Luis Potosi
 
 ### TITULO PRIMERO · DISPOSICIONES GENERALES
 

@@ -91,6 +91,9 @@ pending_reforms:
   - '355'
   - '361'
   - '379'
+numbering_gaps:
+  missing: 0
+  duplicated: 1
 ---
 
 # Código Financiero del Estado de México y Municipios

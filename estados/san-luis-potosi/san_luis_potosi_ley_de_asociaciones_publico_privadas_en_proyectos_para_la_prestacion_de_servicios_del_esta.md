@@ -1,5 +1,5 @@
 ---
-title: Ley de Asociaciones Publico Privadas en Proyectos para la Prestacion de Servicios del Estado y Municipiios de San Luis Potosi
+title: Ley de Asociaciones Publico Privadas en Proyectos para la Prestacion de Servicios del Estado y Municipios de San Luis Potosi
 slug: san_luis_potosi_ley_de_asociaciones_publico_privadas_en_proyectos_para_la_prestacion_de_servicios_del_esta
 kind: ley
 jurisdiction: San Luis Potosí
@@ -12,7 +12,7 @@ audit: coincide
 audit_date: '2026-12-19'
 ---
 
-# Ley de Asociaciones Publico Privadas en Proyectos para la Prestacion de Servicios del Estado y Municipiios de San Luis Potosi
+# Ley de Asociaciones Publico Privadas en Proyectos para la Prestacion de Servicios del Estado y Municipios de San Luis Potosi
 
 ### TÍTULO PRIMERO · DE LAS DISPOSICIONES GENERALES
 

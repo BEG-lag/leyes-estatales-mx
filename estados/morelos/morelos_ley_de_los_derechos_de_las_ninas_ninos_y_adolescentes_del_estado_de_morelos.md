@@ -11,9 +11,6 @@ captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '2026-10-07'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Ley de los Derechos de las Niñas, Niños y Adolescentes del Estado de Morelos

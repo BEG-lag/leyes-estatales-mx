@@ -1,5 +1,5 @@
 ---
-title: Ley para la Retribución por la Protección de los Servidores Ambientales del Suelo de Conservación de la Ciudad de México
+title: Ley para la Retribución por la Protección de los Servicios Ambientales del Suelo de Conservación de la Ciudad de México
 slug: ciudad_de_mexico_ley_para_la_retribucion_por_la_proteccion_de_los_servidores_ambientales_del_suel_a8b2e5c7
 kind: ley
 jurisdiction: Ciudad de México
@@ -12,7 +12,7 @@ audit: coincide
 audit_date: '2026-12-19'
 ---
 
-# Ley para la Retribución por la Protección de los Servidores Ambientales del Suelo de Conservación de la Ciudad de México
+# Ley para la Retribución por la Protección de los Servicios Ambientales del Suelo de Conservación de la Ciudad de México
 
 ###### Artículo 1.
 

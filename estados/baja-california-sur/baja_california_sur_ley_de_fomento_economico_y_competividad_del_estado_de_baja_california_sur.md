@@ -1,5 +1,5 @@
 ---
-title: Ley de Fomento Económico y Competividad del Estado de Baja California Sur
+title: Ley de Fomento Económico y Competitividad del Estado de Baja California Sur
 slug: baja_california_sur_ley_de_fomento_economico_y_competividad_del_estado_de_baja_california_sur
 kind: ley
 jurisdiction: Baja California Sur
@@ -12,7 +12,7 @@ audit: publicado
 audit_date: '2026-12-19'
 ---
 
-# Ley de Fomento Económico y Competividad del Estado de Baja California Sur
+# Ley de Fomento Económico y Competitividad del Estado de Baja California Sur
 
 #### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 

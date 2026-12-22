@@ -11,9 +11,6 @@ captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
 audit_note: Ley del Sistema Estatal de Seguridad Pública para el Estado de Veracruz de Ignacio de la Llave. (Ley Abrogada por el artículo Segundo Transitorio de la Ley núme
-numbering_gaps:
-  missing: 3
-  duplicated: 0
 ---
 
 # Ley del Sistema Estatal de Seguridad Pública para el Estado de Veracruz de Ignacio de la Llave. (Ley Abrogada por el artículo Segundo Transitorio de la Ley número 489 del Sistema Estatal de Seguridad Pública para el Estado de Veracruz de Ignacio de la Llave, publicada en la Gaceta Oficial Extraordinaria # 502 de fecha 17 de diciembre de 2025)

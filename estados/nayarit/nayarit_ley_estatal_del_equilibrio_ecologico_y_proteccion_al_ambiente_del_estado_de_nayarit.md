@@ -10,6 +10,9 @@ publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
+numbering_gaps:
+  missing: 0
+  duplicated: 2
 ---
 
 # Ley Estatal del Equilibrio Ecológico y Protección al Ambiente del Estado de Nayarit

@@ -12,7 +12,7 @@ audit: publicado
 audit_date: '2026-12-19'
 numbering_gaps:
   missing: 1
-  duplicated: 0
+  duplicated: 1
 ---
 
 # Ley de Fomento al Turismo del Estado de Nayarit

@@ -10,9 +10,6 @@ publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Reglamento Interior del Sistema para el Desarrollo Integral de la Familia del Estado de Colima

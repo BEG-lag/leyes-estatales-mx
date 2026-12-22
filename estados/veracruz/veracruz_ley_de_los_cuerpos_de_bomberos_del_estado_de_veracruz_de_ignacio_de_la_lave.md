@@ -1,5 +1,5 @@
 ---
-title: Ley de los Cuerpos de Bomberos del Estado de Veracruz de Ignacio de la Lave
+title: Ley de los Cuerpos de Bomberos del Estado de Veracruz de Ignacio de la Llave
 slug: veracruz_ley_de_los_cuerpos_de_bomberos_del_estado_de_veracruz_de_ignacio_de_la_lave
 kind: ley
 jurisdiction: Veracruz
@@ -16,7 +16,7 @@ numbering_gaps:
   duplicated: 0
 ---
 
-# Ley de los Cuerpos de Bomberos del Estado de Veracruz de Ignacio de la Lave
+# Ley de los Cuerpos de Bomberos del Estado de Veracruz de Ignacio de la Llave
 
 ### Título I · Disposiciones Generales
 

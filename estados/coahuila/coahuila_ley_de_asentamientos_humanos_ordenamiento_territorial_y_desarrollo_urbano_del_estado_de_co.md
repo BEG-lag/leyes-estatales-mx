@@ -10,9 +10,7 @@ publisher: H. Congreso del Estado de Coahuila de Zaragoza
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+audit_note: 'El documento oficial no trae escrito el número del artículo 1: se dedujo por el orden.'
 ---
 
 # Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado de Coahuila de Zaragoza

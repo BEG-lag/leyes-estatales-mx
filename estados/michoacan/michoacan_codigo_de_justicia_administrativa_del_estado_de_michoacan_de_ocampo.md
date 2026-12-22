@@ -12,6 +12,9 @@ audit: atrasado
 audit_date: '2026-12-19'
 congress_last_reform: '2023-07-06'
 audit_note: El archivo que publica el congreso no incluye la última reforma que anuncia su propia lista.
+numbering_gaps:
+  missing: 0
+  duplicated: 1
 ---
 
 # Código de Justicia Administrativa del Estado de Michoacán de Ocampo

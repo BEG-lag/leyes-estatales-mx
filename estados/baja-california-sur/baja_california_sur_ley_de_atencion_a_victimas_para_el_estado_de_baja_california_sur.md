@@ -10,6 +10,9 @@ publisher: H. Congreso del Estado de Baja California Sur
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
+numbering_gaps:
+  missing: 5
+  duplicated: 0
 ---
 
 # Ley de Atención a Víctimas para el Estado de Baja California Sur

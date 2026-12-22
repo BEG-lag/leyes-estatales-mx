@@ -1,5 +1,5 @@
 ---
-title: Ley de Interculturidad, Atención a Migrantes y Movilidad Humana en el Distrito Federal
+title: Ley de Interculturalidad, Atención a Migrantes y Movilidad Humana en el Distrito Federal
 slug: ciudad_de_mexico_ley_de_interculturidad_atencion_a_migrantes_y_movilidad_humana_en_el_distrito_federal
 kind: ley
 jurisdiction: Ciudad de México
@@ -12,7 +12,7 @@ audit: coincide
 audit_date: '2026-12-19'
 ---
 
-# Ley de Interculturidad, Atención a Migrantes y Movilidad Humana en el Distrito Federal
+# Ley de Interculturalidad, Atención a Migrantes y Movilidad Humana en el Distrito Federal
 
 #### CAPÍTULO I · De las disposiciones generales
 

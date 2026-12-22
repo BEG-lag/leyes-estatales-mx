@@ -1,5 +1,5 @@
 ---
-title: Ley para la Atención Integral de las Personas con Síndrome de Down de la Cuidad de México
+title: Ley para la Atención Integral de las Personas con Síndrome de Down de la Ciudad de México
 slug: ciudad_de_mexico_ley_para_la_atencion_integral_de_las_personas_con_sindrome_de_down_de_la_cuidad_de_mexico
 kind: ley
 jurisdiction: Ciudad de México
@@ -12,7 +12,7 @@ audit: coincide
 audit_date: '2026-12-19'
 ---
 
-# Ley para la Atención Integral de las Personas con Síndrome de Down de la Cuidad de México
+# Ley para la Atención Integral de las Personas con Síndrome de Down de la Ciudad de México
 
 ### TÍTULO PRIMERO
 

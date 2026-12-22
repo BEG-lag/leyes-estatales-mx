@@ -10,9 +10,6 @@ publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Ley en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema de Búsqueda de Personas para el Estado de Nayarit

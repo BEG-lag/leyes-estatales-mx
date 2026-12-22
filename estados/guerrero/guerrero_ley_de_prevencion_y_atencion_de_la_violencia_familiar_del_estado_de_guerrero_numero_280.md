@@ -10,9 +10,6 @@ publisher: H. Congreso del Estado de Guerrero
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Ley de Prevención y Atención de la Violencia Familiar del Estado de Guerrero Número 280

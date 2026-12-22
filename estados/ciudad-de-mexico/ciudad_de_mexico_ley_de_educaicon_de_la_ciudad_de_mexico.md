@@ -1,5 +1,5 @@
 ---
-title: Ley de Educaicón de la Ciudad de México
+title: Ley de Educación de la Ciudad de México
 slug: ciudad_de_mexico_ley_de_educaicon_de_la_ciudad_de_mexico
 kind: ley
 jurisdiction: Ciudad de México
@@ -12,7 +12,7 @@ audit: coincide
 audit_date: '2026-12-19'
 ---
 
-# Ley de Educaicón de la Ciudad de México
+# Ley de Educación de la Ciudad de México
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 

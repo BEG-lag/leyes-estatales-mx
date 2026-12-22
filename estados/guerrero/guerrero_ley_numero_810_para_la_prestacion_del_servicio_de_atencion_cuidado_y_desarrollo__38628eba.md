@@ -10,9 +10,6 @@ publisher: H. Congreso del Estado de Guerrero
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Ley Número 810 para la Prestación del Servicio de Atención, Cuidado y Desarrollo Integral Infantil para el Estado de Guerrero

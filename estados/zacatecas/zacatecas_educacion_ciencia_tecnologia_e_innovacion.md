@@ -1,5 +1,5 @@
 ---
-title: Educación, Ciencia, Tecnología E Innovación
+title: Ley de Educación del Estado de Zacatecas
 slug: zacatecas_educacion_ciencia_tecnologia_e_innovacion
 kind: ley
 jurisdiction: Zacatecas
@@ -15,7 +15,7 @@ numbering_gaps:
   duplicated: 0
 ---
 
-# Educación, Ciencia, Tecnología E Innovación
+# Ley de Educación del Estado de Zacatecas
 
 ### Título Primero · Derecho a la educación
 

@@ -13,6 +13,9 @@ captured: '2026-10-15'
 audit: mas_reciente
 audit_date: '2026-12-19'
 audit_note: Incluye una reforma posterior a la que muestra el congreso del estado en su propia versión.
+numbering_gaps:
+  missing: 1
+  duplicated: 2
 ---
 
 # Código Civil del Estado de Chihuahua

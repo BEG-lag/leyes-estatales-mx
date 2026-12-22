@@ -1,5 +1,5 @@
 ---
-title: Ley para las Personas con Discapacidad en el Estado de Baja Califiornia
+title: Ley para las Personas con Discapacidad en el Estado de Baja California
 slug: baja_california_ley_para_las_personas_con_discapacidad_en_el_estado_de_baja_califiornia
 kind: ley
 jurisdiction: Baja California
@@ -12,7 +12,7 @@ audit: coincide
 audit_date: '2026-12-19'
 ---
 
-# Ley para las Personas con Discapacidad en el Estado de Baja Califiornia
+# Ley para las Personas con Discapacidad en el Estado de Baja California
 
 ### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 

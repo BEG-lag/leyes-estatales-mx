@@ -11,6 +11,7 @@ captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '2018-11-01'
+audit_note: 'El documento oficial no trae escritos los números de los artículos 1 a 19: se dedujo por el orden.'
 ---
 
 # Ley de Vivienda del Estado de Durango

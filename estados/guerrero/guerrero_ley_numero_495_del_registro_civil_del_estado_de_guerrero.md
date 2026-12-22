@@ -10,9 +10,6 @@ publisher: H. Congreso del Estado de Guerrero
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 3
-  duplicated: 0
 ---
 
 # Ley Número 495 del Registro Civil del Estado de Guerrero

@@ -15,6 +15,9 @@ audit_date: '2026-12-19'
 congress_source: https://ojp.puebla.gob.mx/media/k2/attachments/Codigo_Civil_para_el_Estado_Libre_y_Soberano_de_Puebla.pdf
 corrected_articles:
 - '334'
+numbering_gaps:
+  missing: 1
+  duplicated: 1
 ---
 
 # Código Civil para el Estado Libre y Soberano de Puebla

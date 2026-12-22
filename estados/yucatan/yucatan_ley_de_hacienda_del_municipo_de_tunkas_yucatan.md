@@ -1,5 +1,5 @@
 ---
-title: Ley de Hacienda del Municipo de Tunkás, Yucatán
+title: Ley de Hacienda del Municipio de Tunkás, Yucatán
 slug: yucatan_ley_de_hacienda_del_municipo_de_tunkas_yucatan
 kind: ley
 jurisdiction: Yucatán
@@ -13,7 +13,7 @@ audit_date: '2026-12-19'
 audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
-# Ley de Hacienda del Municipo de Tunkás, Yucatán
+# Ley de Hacienda del Municipio de Tunkás, Yucatán
 
 ### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 

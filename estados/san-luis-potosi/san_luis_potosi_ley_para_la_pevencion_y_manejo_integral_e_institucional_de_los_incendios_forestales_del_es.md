@@ -1,5 +1,5 @@
 ---
-title: Ley para la Pevencion y Manejo Integral e Institucional de los Incendios Forestales del Estado de San Luis Potosi
+title: Ley para la Prevención y Manejo Integral e Institucional de los Incendios Forestales del Estado de San Luis Potosi
 slug: san_luis_potosi_ley_para_la_pevencion_y_manejo_integral_e_institucional_de_los_incendios_forestales_del_es
 kind: ley
 jurisdiction: San Luis Potosí
@@ -12,7 +12,7 @@ audit: coincide
 audit_date: '2026-12-19'
 ---
 
-# Ley para la Pevencion y Manejo Integral e Institucional de los Incendios Forestales del Estado de San Luis Potosi
+# Ley para la Prevención y Manejo Integral e Institucional de los Incendios Forestales del Estado de San Luis Potosi
 
 ### TÍTULO PRIMERO · DE LAS DISPOSICIONES GENERALES
 

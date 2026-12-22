@@ -20,6 +20,9 @@ updated_articles:
 - Artículo 66 Bis
 corrected_articles:
 - '665'
+numbering_gaps:
+  missing: 4
+  duplicated: 3
 ---
 
 # Código Civil para el Estado de Oaxaca

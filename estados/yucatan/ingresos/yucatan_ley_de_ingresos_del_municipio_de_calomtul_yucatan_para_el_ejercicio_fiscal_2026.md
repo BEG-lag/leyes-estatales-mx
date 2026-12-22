@@ -1,5 +1,5 @@
 ---
-title: Ley de Ingresos del Municipio de Calomtul, Yucatán, para el Ejercicio Fiscal 2026
+title: Ley de Ingresos del Municipio de Calotmul, Yucatán, para el Ejercicio Fiscal 2026
 slug: yucatan_ley_de_ingresos_del_municipio_de_calomtul_yucatan_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Yucatán
@@ -13,7 +13,7 @@ audit_date: '2026-12-19'
 audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
-# Ley de Ingresos del Municipio de Calomtul, Yucatán, para el Ejercicio Fiscal 2026
+# Ley de Ingresos del Municipio de Calotmul, Yucatán, para el Ejercicio Fiscal 2026
 
 ### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 

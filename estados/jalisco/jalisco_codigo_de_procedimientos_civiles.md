@@ -22,6 +22,9 @@ updated_articles:
 - Artículo 284
 - Artículo 290
 audit_note: La Suprema Corte invalidó el decreto 28327/LXII/21, que había reformado los artículos 52, 82, 282 bis, 284 y 290 y adicionado el Título Decimoquinto, y parte del artículo 66.
+numbering_gaps:
+  missing: 1
+  duplicated: 1
 ---
 
 # Código de Procedimientos Civiles del Estado de Jalisco

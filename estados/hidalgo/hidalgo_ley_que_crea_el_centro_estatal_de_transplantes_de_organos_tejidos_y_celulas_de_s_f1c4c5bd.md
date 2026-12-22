@@ -1,5 +1,5 @@
 ---
-title: Ley que Crea el Centro Estatal de Transplantes de Órganos, Tejidos y Células de Seres Humanos para el Estado de Hidalgo
+title: Ley que Crea el Centro Estatal de Trasplantes de Órganos, Tejidos y Células de Seres Humanos para el Estado de Hidalgo
 slug: hidalgo_ley_que_crea_el_centro_estatal_de_transplantes_de_organos_tejidos_y_celulas_de_s_f1c4c5bd
 kind: ley
 jurisdiction: Hidalgo
@@ -12,7 +12,7 @@ audit: coincide
 audit_date: '2026-12-19'
 ---
 
-# Ley que Crea el Centro Estatal de Transplantes de Órganos, Tejidos y Células de Seres Humanos para el Estado de Hidalgo
+# Ley que Crea el Centro Estatal de Trasplantes de Órganos, Tejidos y Células de Seres Humanos para el Estado de Hidalgo
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 

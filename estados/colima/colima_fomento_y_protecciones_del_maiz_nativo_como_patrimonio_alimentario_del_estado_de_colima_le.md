@@ -1,5 +1,5 @@
 ---
-title: Ley de Fomento y Protecciones del Maíz Nativo como Patrimonio Alimentario del Estado de Colima
+title: Ley de Fomento y Protección del Maíz Nativo como Patrimonio Alimentario del Estado de Colima
 slug: colima_fomento_y_protecciones_del_maiz_nativo_como_patrimonio_alimentario_del_estado_de_colima_le
 kind: otro
 jurisdiction: Colima
@@ -12,7 +12,7 @@ audit: coincide
 audit_date: '2026-12-19'
 ---
 
-# Ley de Fomento y Protecciones del Maíz Nativo como Patrimonio Alimentario del Estado de Colima
+# Ley de Fomento y Protección del Maíz Nativo como Patrimonio Alimentario del Estado de Colima
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 

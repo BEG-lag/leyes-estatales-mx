@@ -11,9 +11,6 @@ captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
 audit_note: 'Ley de Protección de Datos Personales en Posesión de Sujetos Obligados para el Estado de Veracruz de Ignacio de la Llave. (Ley abrogada por el artículo segundo '
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Ley de Protección de Datos Personales en Posesión de Sujetos Obligados para el Estado de Veracruz de Ignacio de la Llave. (Ley abrogada por el artículo segundo transitorio de la Ley 251 de protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Veracruz de Ignacio de la Llave, publicada el 30 de junio de 2025)

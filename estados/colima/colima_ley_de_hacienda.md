@@ -33,6 +33,9 @@ pending_reforms:
   - 57 A
   - 62 Bis
   - 62 Bis 1
+numbering_gaps:
+  missing: 0
+  duplicated: 1
 ---
 
 # Ley de Hacienda del Estado de Colima

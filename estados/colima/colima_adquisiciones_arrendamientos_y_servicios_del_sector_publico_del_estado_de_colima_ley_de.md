@@ -10,9 +10,6 @@ publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 2
-  duplicated: 0
 ---
 
 # Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público del Estado de Colima

@@ -12,9 +12,6 @@ audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '2006-01-25'
 audit_note: LEY ORGÁNICA DE LOS MUNICIPIOS DEL ESTADO DE YUCATÁN (ABROGADAS PARCIALMENTE)
-numbering_gaps:
-  missing: 4
-  duplicated: 0
 ---
 
 # Ley Orgánica de los Municipios del Estado de Yucatán (Abrogadas Parcialmente)

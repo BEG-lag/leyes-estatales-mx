@@ -1,5 +1,5 @@
 ---
-title: Reglamento que Regula la Integración y Operación de la Comisión Tarifaria del Sistema Intermunicipal de los Servidos de Agua Potable y Alcantarillado, SIAPA
+title: Reglamento que Regula la Integración y Operación de la Comisión Tarifaria del Sistema Intermunicipal de los Servicios de Agua Potable y Alcantarillado, SIAPA
 slug: jalisco_reglamento_que_regula_la_integracion_y_operacion_de_la_comision_tarifaria_del_si_7d55474a
 kind: reglamento
 jurisdiction: Jalisco
@@ -12,7 +12,7 @@ audit: coincide
 audit_date: '2026-12-19'
 ---
 
-# Reglamento que Regula la Integración y Operación de la Comisión Tarifaria del Sistema Intermunicipal de los Servidos de Agua Potable y Alcantarillado, SIAPA
+# Reglamento que Regula la Integración y Operación de la Comisión Tarifaria del Sistema Intermunicipal de los Servicios de Agua Potable y Alcantarillado, SIAPA
 
 #### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 

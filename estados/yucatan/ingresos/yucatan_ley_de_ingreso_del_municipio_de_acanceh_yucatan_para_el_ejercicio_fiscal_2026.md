@@ -11,6 +11,9 @@ captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
 audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
+numbering_gaps:
+  missing: 2
+  duplicated: 0
 ---
 
 # Ley de Ingreso del Municipio de Acanceh, Yucatán, para el Ejercicio Fiscal 2026

@@ -22,6 +22,9 @@ pending_reforms:
   in_force: '2026-12-18'
   articles:
   - '166'
+numbering_gaps:
+  missing: 0
+  duplicated: 1
 ---
 
 # Ley Orgánica Municipal del Estado de México

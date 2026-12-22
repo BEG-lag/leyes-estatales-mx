@@ -10,6 +10,9 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+numbering_gaps:
+  missing: 0
+  duplicated: 1
 ---
 
 # Ley de Catastro para el Estado de Oaxaca

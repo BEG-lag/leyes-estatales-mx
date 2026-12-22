@@ -1,5 +1,5 @@
 ---
-title: Ley de Inscripciones de Honor para el Reconocimiento de Muejeres Hidalguenses Destacadas
+title: Ley de Inscripciones de Honor para el Reconocimiento de Mujeres Hidalguenses Destacadas
 slug: hidalgo_ley_de_inscripciones_de_honor_para_el_reconocimiento_de_muejeres_hidalguenses_destacadas
 kind: ley
 jurisdiction: Hidalgo
@@ -12,7 +12,7 @@ audit: coincide
 audit_date: '2026-12-19'
 ---
 
-# Ley de Inscripciones de Honor para el Reconocimiento de Muejeres Hidalguenses Destacadas
+# Ley de Inscripciones de Honor para el Reconocimiento de Mujeres Hidalguenses Destacadas
 
 #### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 

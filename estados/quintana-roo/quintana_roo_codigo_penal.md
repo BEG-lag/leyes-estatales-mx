@@ -24,6 +24,9 @@ updated_articles:
 - Artículo 179-Ter-4
 - ARTICULO 196
 audit_note: La vigencia del artículo 179-Ter-4 depende de que entren en vigor sus disposiciones reglamentarias.
+numbering_gaps:
+  missing: 0
+  duplicated: 1
 ---
 
 # Código Penal para el Estado Libre y Soberano de Quintana Roo

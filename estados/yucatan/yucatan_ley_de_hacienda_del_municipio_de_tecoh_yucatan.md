@@ -11,6 +11,9 @@ captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
 audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
+numbering_gaps:
+  missing: 5
+  duplicated: 0
 ---
 
 # Ley de Hacienda del Municipio de Tecoh, Yucatán

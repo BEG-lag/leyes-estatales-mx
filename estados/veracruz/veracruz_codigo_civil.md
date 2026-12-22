@@ -12,6 +12,9 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+numbering_gaps:
+  missing: 3
+  duplicated: 0
 ---
 
 # Código Civil para el Estado de Veracruz de Ignacio de la Llave

@@ -10,9 +10,6 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Ley Estatal de Acceso de las Mujeres a una Vida Libre de Violencia de Género

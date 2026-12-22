@@ -1,5 +1,5 @@
 ---
-title: Ley que Extingue la Pretensión Punitiva y la Potestad de Ejercer Penas y Medidas de Seguridad Contra Todas Aquellas Ciudadanas y Ciudadanos a Quienes se Le Imputaron Delitos Durante la Celebración de Manifestaciones en la Ciudad de México
+title: Ley que Extingue la Pretensión Punitiva y la Potestad de Ejecutar Penas y Medidas de Seguridad Contra Todas Aquellas Ciudadanas y Ciudadanos a Quienes se Le Imputaron Delitos Durante la Celebración de Manifestaciones en la Ciudad de México
 slug: ciudad_de_mexico_ley_que_extingue_la_pretension_punitiva_y_la_potestad_de_ejercer_penas_y_medidas_dd7f7e66
 kind: ley
 jurisdiction: Ciudad de México
@@ -12,7 +12,7 @@ audit: coincide
 audit_date: '2026-12-19'
 ---
 
-# Ley que Extingue la Pretensión Punitiva y la Potestad de Ejercer Penas y Medidas de Seguridad Contra Todas Aquellas Ciudadanas y Ciudadanos a Quienes se Le Imputaron Delitos Durante la Celebración de Manifestaciones en la Ciudad de México
+# Ley que Extingue la Pretensión Punitiva y la Potestad de Ejecutar Penas y Medidas de Seguridad Contra Todas Aquellas Ciudadanas y Ciudadanos a Quienes se Le Imputaron Delitos Durante la Celebración de Manifestaciones en la Ciudad de México
 
 ###### Artículo 1.
 

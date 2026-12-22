@@ -11,9 +11,6 @@ captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '2024-10-29'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Ley de Desarrollo Forestal Sustentable del Estado de Morelos

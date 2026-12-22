@@ -12,6 +12,9 @@ publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-07'
 audit: coincide
 audit_date: '2026-12-19'
+numbering_gaps:
+  missing: 23
+  duplicated: 4
 ---
 
 # Código Civil del Estado de Durango

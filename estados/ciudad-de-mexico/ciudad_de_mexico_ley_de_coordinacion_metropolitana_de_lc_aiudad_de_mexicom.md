@@ -1,5 +1,5 @@
 ---
-title: Ley de Coordinación Metropolitana de Lc Aiudad de Méxicom
+title: Ley de Coordinación Metropolitana de la Ciudad de México
 slug: ciudad_de_mexico_ley_de_coordinacion_metropolitana_de_lc_aiudad_de_mexicom
 kind: ley
 jurisdiction: Ciudad de México
@@ -12,7 +12,7 @@ audit: coincide
 audit_date: '2026-12-19'
 ---
 
-# Ley de Coordinación Metropolitana de Lc Aiudad de Méxicom
+# Ley de Coordinación Metropolitana de la Ciudad de México
 
 ### TíTULO ÚNICO · DISPOSICIONES GENERALES
 

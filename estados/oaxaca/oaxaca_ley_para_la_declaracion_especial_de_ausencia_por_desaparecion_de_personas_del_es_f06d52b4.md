@@ -1,5 +1,5 @@
 ---
-title: Ley para la Declaración Especial de Ausencia por Desapareción de Personas del Estado de Oaxaca
+title: Ley para la Declaración Especial de Ausencia por Desaparición de Personas del Estado de Oaxaca
 slug: oaxaca_ley_para_la_declaracion_especial_de_ausencia_por_desaparecion_de_personas_del_es_f06d52b4
 kind: ley
 jurisdiction: Oaxaca
@@ -12,7 +12,7 @@ audit: coincide
 audit_date: '2026-12-19'
 ---
 
-# Ley para la Declaración Especial de Ausencia por Desapareción de Personas del Estado de Oaxaca
+# Ley para la Declaración Especial de Ausencia por Desaparición de Personas del Estado de Oaxaca
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 

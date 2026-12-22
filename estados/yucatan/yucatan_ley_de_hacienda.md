@@ -41,6 +41,9 @@ pending_reforms:
   - 85-AE
   - 85-AF
   - 85-AG
+numbering_gaps:
+  missing: 0
+  duplicated: 2
 ---
 
 # Ley General de Hacienda del Estado de Yucatán

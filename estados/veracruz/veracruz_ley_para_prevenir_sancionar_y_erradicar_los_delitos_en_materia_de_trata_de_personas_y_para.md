@@ -10,6 +10,9 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+numbering_gaps:
+  missing: 1
+  duplicated: 0
 ---
 
 # Ley para Prevenir , Sancionar y Erradicar los Delitos en Materia de Trata de Personas y Para la Protección y Asistencia a las Víctimas de estos Delitos del Estado de Veracruz de Ignacio de la Llave

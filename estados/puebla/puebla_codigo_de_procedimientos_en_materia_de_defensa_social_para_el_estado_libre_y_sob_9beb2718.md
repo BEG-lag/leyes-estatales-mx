@@ -10,9 +10,6 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Código de Procedimientos en Materia de Defensa Social para el Estado Libre y Soberano de Puebla

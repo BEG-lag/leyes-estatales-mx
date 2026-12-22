@@ -11,9 +11,6 @@ captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
 superseded_by: CNPCF
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Código de Procedimientos Familiares para el Estado de Hidalgo

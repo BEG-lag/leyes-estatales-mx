@@ -10,9 +10,6 @@ publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 superseded_by: Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes
 audit_note: Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes (DOF 2016-06-16) abrogó las leyes locales de esta materia. Puede seguir rigiendo asuntos anteriores.
 ---

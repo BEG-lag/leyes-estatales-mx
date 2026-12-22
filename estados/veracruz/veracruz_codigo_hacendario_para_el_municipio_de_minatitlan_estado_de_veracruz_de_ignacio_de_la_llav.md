@@ -10,9 +10,6 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 5
-  duplicated: 0
 ---
 
 # Código Hacendario para el Municipio de Minatitlán, Estado de Veracruz de Ignacio de la Llave

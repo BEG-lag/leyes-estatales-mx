@@ -1,5 +1,5 @@
 ---
-title: Código Hacendario para el Municipio de Córdoba, Estado de Veracruz de Ignacio de la Lave
+title: Código Hacendario para el Municipio de Córdoba, Estado de Veracruz de Ignacio de la Llave
 slug: veracruz_codigo_hacendario_para_el_municipio_de_cordoba_estado_de_veracruz_de_ignacio_de_la_lave
 kind: codigo
 jurisdiction: Veracruz
@@ -10,13 +10,10 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 7
-  duplicated: 0
 audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
-# Código Hacendario para el Municipio de Córdoba, Estado de Veracruz de Ignacio de la Lave
+# Código Hacendario para el Municipio de Córdoba, Estado de Veracruz de Ignacio de la Llave
 
 ## LIBRO PRIMERO · DISPOSICIONES GENERALES
 

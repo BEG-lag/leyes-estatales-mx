@@ -10,6 +10,9 @@ publisher: H. Congreso del Estado de Chihuahua
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
+numbering_gaps:
+  missing: 91
+  duplicated: 0
 ---
 
 # Código Administrativo del Estado

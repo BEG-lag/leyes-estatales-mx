@@ -11,6 +11,9 @@ captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '2023-10-07'
+numbering_gaps:
+  missing: 1
+  duplicated: 0
 ---
 
 # Se crea el Organismo Público Descentralizado denominado Instituto de Formación para el Trabajo en el Estado de Jalisco

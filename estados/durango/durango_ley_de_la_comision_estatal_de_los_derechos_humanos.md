@@ -11,9 +11,6 @@ captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '2025-11-16'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Ley de la Comisión Estatal de los Derechos Humanos

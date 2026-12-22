@@ -10,9 +10,6 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 0
-  duplicated: 1
 ---
 
 # Ley que Crea el Instituto de Control Vehicular del Estado de Nuevo León

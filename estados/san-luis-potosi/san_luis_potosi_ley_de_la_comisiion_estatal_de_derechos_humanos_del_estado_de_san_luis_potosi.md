@@ -1,5 +1,5 @@
 ---
-title: Ley de la Comisiion Estatal de Derechos Humanos del Estado de San Luis Potosi
+title: Ley de la Comisión Estatal de Derechos Humanos del Estado de San Luis Potosi
 slug: san_luis_potosi_ley_de_la_comisiion_estatal_de_derechos_humanos_del_estado_de_san_luis_potosi
 kind: ley
 jurisdiction: San Luis Potosí
@@ -12,7 +12,7 @@ audit: coincide
 audit_date: '2026-12-19'
 ---
 
-# Ley de la Comisiion Estatal de Derechos Humanos del Estado de San Luis Potosi
+# Ley de la Comisión Estatal de Derechos Humanos del Estado de San Luis Potosi
 
 ### TITULO PRIMERO · DISPOSICIONES GENERALES
 

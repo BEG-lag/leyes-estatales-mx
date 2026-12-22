@@ -14,6 +14,9 @@ audit: mas_reciente
 audit_date: '2026-12-19'
 congress_last_reform: '2021-02-26'
 audit_note: Incluye una reforma posterior a la que muestra el congreso del estado en su propia versión.
+numbering_gaps:
+  missing: 1
+  duplicated: 0
 ---
 
 # Ley de Transparencia para el Acceso y Socialización de la Información de la Ciudad de México

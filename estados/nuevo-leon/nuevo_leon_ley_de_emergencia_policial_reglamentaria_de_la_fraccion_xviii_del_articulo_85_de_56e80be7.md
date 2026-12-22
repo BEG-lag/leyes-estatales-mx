@@ -10,6 +10,9 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+numbering_gaps:
+  missing: 0
+  duplicated: 1
 ---
 
 # Ley de Emergencia Policial, Reglamentaria de la Fracción XVIII del Artículo 85 de la Constitución Política del Estado Libre y Soberano de Nuevo León

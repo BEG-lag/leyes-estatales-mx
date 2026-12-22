@@ -16,6 +16,9 @@ superseded_by: CNPCF
 congress_source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/Codigos/codigo_procedimiento_civiles_17JUL2021.docx
 corrected_articles:
 - '688'
+numbering_gaps:
+  missing: 0
+  duplicated: 2
 ---
 
 # Código de Procedimientos Civiles para el Estado de Colima

@@ -15,6 +15,9 @@ audit_date: '2026-12-19'
 congress_source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3755/CCG_REF_25Nov2026.doc
 corrected_articles:
 - '473'
+numbering_gaps:
+  missing: 1
+  duplicated: 0
 ---
 
 # Código Civil para el Estado de Guanajuato

@@ -1,5 +1,5 @@
 ---
-title: Ley de los Derechos de las Niñas, Niños y Adolecentes del Estado de Querétaro
+title: Ley de los Derechos de las Niñas, Niños y Adolescentes del Estado de Querétaro
 slug: queretaro_ley_de_los_derechos_de_las_ninas_ninos_y_adolecentes_del_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
@@ -12,7 +12,7 @@ audit: publicado
 audit_date: '2026-12-19'
 ---
 
-# Ley de los Derechos de las Niñas, Niños y Adolecentes del Estado de Querétaro
+# Ley de los Derechos de las Niñas, Niños y Adolescentes del Estado de Querétaro
 
 ### Título Primero · Disposiciones generales
 

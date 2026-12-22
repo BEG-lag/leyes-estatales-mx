@@ -1,5 +1,5 @@
 ---
-title: Ley de Bienes para el Estado de Hidalgo
+title: Ley de Bienes del Estado de Hidalgo
 slug: hidalgo_no_118_25_marzo_1991_f_de_e_31_mayo_1991
 kind: ley
 jurisdiction: Hidalgo
@@ -10,12 +10,9 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 2
-  duplicated: 0
 ---
 
-# Ley de Bienes para el Estado de Hidalgo
+# Ley de Bienes del Estado de Hidalgo
 
 #### CAPITULO PRIMERO · DISPOSICIONES GENERALES
 

@@ -1,5 +1,5 @@
 ---
-title: Reglamento Interior de la Secretaría de Desarollo Urbano y Medio Ambiente
+title: Reglamento Interior de la Secretaría de Desarrollo Urbano y Medio Ambiente
 slug: tamaulipas_reglamento_interior_de_la_secretaria_de_desarollo_urbano_y_medio_ambiente
 kind: reglamento
 jurisdiction: Tamaulipas
@@ -12,7 +12,7 @@ audit: coincide
 audit_date: '2026-12-19'
 ---
 
-# Reglamento Interior de la Secretaría de Desarollo Urbano y Medio Ambiente
+# Reglamento Interior de la Secretaría de Desarrollo Urbano y Medio Ambiente
 
 #### CAPÍTULO I · DE LAS DISPOSICIONES GENERALES
 

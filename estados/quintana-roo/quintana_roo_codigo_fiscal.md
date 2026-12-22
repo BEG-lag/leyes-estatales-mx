@@ -35,6 +35,9 @@ updated_articles:
 - ARTÍCULO 37 BIS
 audit_note: La reforma del 16-12-2026 entra en vigor el 01-01-2027. Antes de esa fecha aplica el texto anterior.
 in_force: '2027-01-01'
+numbering_gaps:
+  missing: 1
+  duplicated: 1
 ---
 
 # Código Fiscal del Estado de Quintana Roo

@@ -10,9 +10,6 @@ publisher: H. Congreso del Estado de Guerrero
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Ley Numero 696 de la Comisión de los Derechos Humanos del Estado de Guerrero

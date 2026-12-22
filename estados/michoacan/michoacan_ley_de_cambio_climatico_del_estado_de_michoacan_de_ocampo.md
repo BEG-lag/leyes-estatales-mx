@@ -12,9 +12,6 @@ audit: atrasado
 audit_date: '2026-12-19'
 congress_last_reform: '2022-02-18'
 audit_note: El archivo que publica el congreso no incluye la última reforma que anuncia su propia lista.
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Ley de Cambio Climático del Estado de Michoacán de Ocampo

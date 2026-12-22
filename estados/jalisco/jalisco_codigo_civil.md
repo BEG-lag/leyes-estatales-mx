@@ -12,6 +12,9 @@ publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-11-23'
 audit: coincide
 audit_date: '2026-12-19'
+numbering_gaps:
+  missing: 2
+  duplicated: 0
 ---
 
 # Código Civil del Estado de Jalisco

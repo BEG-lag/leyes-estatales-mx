@@ -11,9 +11,6 @@ captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '1999-12-02'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Condiciones Generales de Trabajo del Poder Legislativo del Gobierno del Estado de Campeche

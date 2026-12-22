@@ -29,6 +29,9 @@ pending_reforms:
   - '53'
   - 71 Ter
   - 136 Bis
+numbering_gaps:
+  missing: 0
+  duplicated: 1
 ---
 
 # Ley de Gobierno de los Municipios del Estado de Yucatán

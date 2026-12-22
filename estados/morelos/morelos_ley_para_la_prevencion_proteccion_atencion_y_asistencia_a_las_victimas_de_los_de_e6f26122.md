@@ -11,6 +11,9 @@ captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '2024-10-29'
+numbering_gaps:
+  missing: 2
+  duplicated: 0
 ---
 
 # Ley para la Prevención, Protección, Atención y Asistencia a las Víctimas de los Delitos en Materia de Trata de Personas del Estado de Morelos

@@ -10,9 +10,6 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Ley de los Derechos, Protección e Integración de las Personas Adultas Mayores en el Estado de Baja California

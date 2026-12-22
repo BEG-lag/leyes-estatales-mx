@@ -10,9 +10,6 @@ publisher: H. Congreso del Estado de Guerrero
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 4
-  duplicated: 0
 ---
 
 # Ley Número 562 para Prevenir, Investigar y Sancionar la Desaparición de Personas del Estado Libre y Soberano de Guerrero

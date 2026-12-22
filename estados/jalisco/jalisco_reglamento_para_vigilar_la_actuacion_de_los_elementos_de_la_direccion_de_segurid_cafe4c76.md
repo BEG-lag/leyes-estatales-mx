@@ -11,6 +11,9 @@ captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '2000-12-13'
+numbering_gaps:
+  missing: 1
+  duplicated: 0
 ---
 
 # Reglamento para Vigilar la Actuación de los Elementos de la Dirección de Seguridad Pública de Guadalajara

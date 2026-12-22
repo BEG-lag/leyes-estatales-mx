@@ -1,5 +1,5 @@
 ---
-title: Reglamento para el Acceso de Tiempos en Radio y Televisión del Instituto Electoral y de Parcicipación ciudada del Estado de Jalisco
+title: Reglamento para el Acceso de Tiempos en Radio y Televisión del Instituto Electoral y de Participación Ciudadana del Estado de Jalisco
 slug: jalisco_reglamento_para_el_acceso_de_tiempos_en_radio_y_television_del_instituto_elector_1a6f1d53
 kind: reglamento
 jurisdiction: Jalisco
@@ -13,7 +13,7 @@ audit_date: '2026-12-19'
 congress_last_reform: '2012-05-08'
 ---
 
-# Reglamento para el Acceso de Tiempos en Radio y Televisión del Instituto Electoral y de Parcicipación ciudada del Estado de Jalisco
+# Reglamento para el Acceso de Tiempos en Radio y Televisión del Instituto Electoral y de Participación Ciudadana del Estado de Jalisco
 
 #### CAPÍTULO PRIMERO · DISPOSICIONES PRELIMINARES
 

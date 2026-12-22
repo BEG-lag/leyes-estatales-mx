@@ -10,10 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
-audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial. El documento oficial no trae escrito el número del artículo 34: se dedujo por el orden.'
 ---
 
 # Ley de Aranceles de los Licenciados en Derecho, Arbitros, Depositarios, Intérpretes, Traductores y Peritos en Asuntos Jurídicos de cualquier Naturaleza para el Estado de Durango

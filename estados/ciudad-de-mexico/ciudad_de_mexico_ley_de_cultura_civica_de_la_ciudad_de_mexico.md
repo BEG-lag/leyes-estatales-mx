@@ -10,9 +10,6 @@ publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 3
-  duplicated: 0
 ---
 
 # Ley de Cultura Cívica de la Ciudad de México

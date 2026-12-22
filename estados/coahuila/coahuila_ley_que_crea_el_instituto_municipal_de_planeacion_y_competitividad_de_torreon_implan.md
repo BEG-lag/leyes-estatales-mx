@@ -10,9 +10,6 @@ publisher: H. Congreso del Estado de Coahuila de Zaragoza
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Ley que crea el Instituto Municipal de Planeación y Competitividad de Torreón (IMPLAN)

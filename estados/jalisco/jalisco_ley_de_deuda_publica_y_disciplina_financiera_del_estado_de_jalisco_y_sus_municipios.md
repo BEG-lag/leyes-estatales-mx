@@ -11,9 +11,6 @@ captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '2021-07-06'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Ley de Deuda Pública y Disciplina Financiera del Estado de Jalisco y sus Municipios

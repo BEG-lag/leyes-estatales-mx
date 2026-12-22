@@ -11,9 +11,6 @@ captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '2025-10-30'
-numbering_gaps:
-  missing: 0
-  duplicated: 1
 ---
 
 # Ley de Fomento Económico para el Estado de Durango

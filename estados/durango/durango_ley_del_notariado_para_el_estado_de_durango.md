@@ -11,9 +11,6 @@ captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '2026-04-26'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Ley del Notariado para el Estado de Durango

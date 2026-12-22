@@ -10,9 +10,6 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 4
-  duplicated: 0
 ---
 
 # Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano para el Estado de Nuevo León

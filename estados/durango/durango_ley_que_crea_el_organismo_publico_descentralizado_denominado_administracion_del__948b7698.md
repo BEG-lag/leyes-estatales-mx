@@ -1,5 +1,5 @@
 ---
-title: Ley que crea el Organismo Público Descentralizado denominado “Administración del Patrimonio de la Beneficiencia Pública del Estado de Durango”
+title: Ley que crea el Organismo Público Descentralizado denominado “Administración del Patrimonio de la Beneficencia Pública del Estado de Durango”
 slug: durango_ley_que_crea_el_organismo_publico_descentralizado_denominado_administracion_del__948b7698
 kind: ley
 jurisdiction: Durango
@@ -12,7 +12,7 @@ audit: coincide
 audit_date: '2026-12-19'
 ---
 
-# Ley que crea el Organismo Público Descentralizado denominado “Administración del Patrimonio de la Beneficiencia Pública del Estado de Durango”
+# Ley que crea el Organismo Público Descentralizado denominado “Administración del Patrimonio de la Beneficencia Pública del Estado de Durango”
 
 ###### ARTICULO 1°.
 

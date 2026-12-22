@@ -10,9 +10,6 @@ publisher: H. Congreso del Estado de Coahuila de Zaragoza
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 2
-  duplicated: 0
 ---
 
 # Ley para la Regulación de la Venta y Consumo de Alcohol en el Estado de Coahuila de Zaragoza

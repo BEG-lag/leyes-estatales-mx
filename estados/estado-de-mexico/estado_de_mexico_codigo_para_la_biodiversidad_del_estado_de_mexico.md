@@ -11,7 +11,7 @@ captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
 numbering_gaps:
-  missing: 6
+  missing: 5
   duplicated: 0
 ---
 

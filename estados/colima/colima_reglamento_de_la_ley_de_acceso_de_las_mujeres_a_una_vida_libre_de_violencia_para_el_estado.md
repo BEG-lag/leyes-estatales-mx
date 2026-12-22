@@ -10,6 +10,9 @@ publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
+numbering_gaps:
+  missing: 2
+  duplicated: 0
 ---
 
 # Reglamento de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Colima
