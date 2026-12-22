@@ -3,7 +3,7 @@ title: Ley de Adquisiciones del Estado de San Luis Potosi
 slug: san_luis_potosi_ley_de_adquisiciones_del_estado_de_san_luis_potosi
 kind: ley
 jurisdiction: San Luis Potosí
-last_reform: '2026-04-83'
+last_reform: '2026-04-30'
 articles: 71
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/05/Ley%20de%20Adquisiciones%20del%20Estado%20de%20San%20Luis%20Potosi%20%2830%20Abril%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí

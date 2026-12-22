@@ -13,7 +13,7 @@
 | [Código Penal del Estado de San Luis Potosí](san_luis_potosi_codigo_penal.md) | 2026-12-01 | 441 | **Atrasado** (2026-12-17) |
 | [Ley Agricola para el Estado de San Luis Potosi](san_luis_potosi_ley_agricola_para_el_estado_de_san_luis_potosi.md) | 2026-03-03 | 98 | Coincide |
 | [Ley Ambiental del Estado de San Luis Potosi](san_luis_potosi_ley_ambiental_del_estado_de_san_luis_potosi.md) | 2026-12-03 | 218 | Coincide |
-| [Ley de Adquisiciones del Estado de San Luis Potosi](san_luis_potosi_ley_de_adquisiciones_del_estado_de_san_luis_potosi.md) | 2026-04-83 | 71 | Coincide |
+| [Ley de Adquisiciones del Estado de San Luis Potosi](san_luis_potosi_ley_de_adquisiciones_del_estado_de_san_luis_potosi.md) | 2026-04-30 | 71 | Coincide |
 | [Ley de Aguas para el Estado de San Luis Potosi](san_luis_potosi_ley_de_aguas_para_el_estado_de_san_luis_potosi.md) | 2026-11-24 | 268 | Coincide |
 | [Ley de Archivos para el Estado de San Luis Potosi](san_luis_potosi_ley_de_archivos_para_el_estado_de_san_luis_potosi.md) | 2024-06-07 | 125 | Coincide |
 | [Ley de Asistencia Social para el Estado y Municipios de San Luis Potosi](san_luis_potosi_ley_de_asistencia_social_para_el_estado_y_municipios_de_san_luis_potosi.md) | 2025-10-20 | 86 | Coincide |
