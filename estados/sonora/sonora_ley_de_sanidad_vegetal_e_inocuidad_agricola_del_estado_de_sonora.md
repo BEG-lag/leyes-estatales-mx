@@ -3,7 +3,7 @@ title: Ley de Sanidad Vegetal e Inocuidad Agrícola del Estado de Sonora
 slug: sonora_ley_de_sanidad_vegetal_e_inocuidad_agricola_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2018-12-12'
+last_reform: '2018-09-27'
 articles: 101
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/nWH2bGvQDj7rYgdzBU8Fyi0wsjTxchE.doc
 publisher: H. Congreso del Estado de Sonora

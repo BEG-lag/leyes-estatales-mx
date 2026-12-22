@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1994-12-14'
 ---
 
 # Reglamento para el Funcionamiento del Subcomité de Compras y Operaciones Patrimoniales del Sector Salud

@@ -3,6 +3,7 @@ title: Ley de Cambio Climático del Estado de Chihuahua
 slug: chihuahua_ley_de_cambio_climatico_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2017-02-22'
 articles: 67
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/887.doc
 publisher: H. Congreso del Estado de Chihuahua

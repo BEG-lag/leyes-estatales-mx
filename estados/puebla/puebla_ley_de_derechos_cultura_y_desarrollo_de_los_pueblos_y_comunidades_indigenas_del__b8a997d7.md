@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-12-05'
 ---
 
 # Ley de Derechos, Cultura y Desarrollo de los Pueblos y Comunidades Indígenas del Estado de Puebla

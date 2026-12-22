@@ -3,13 +3,14 @@ title: Ley de Prevención, Tratamiento, Rehabilitación y Control de Adicciones 
 slug: sonora_ley_de_prevencion_tratamiento_rehabilitacion_y_control_de_adicciones_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2020-01-08'
+last_reform: '2019-06-19'
 articles: 66
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/VtB0md4NERAx7VAb9F4p7zngRrv8EXpm.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2020-01-08'
 ---
 
 # Ley de Prevención, Tratamiento, Rehabilitación y Control de Adicciones del Estado de Sonora

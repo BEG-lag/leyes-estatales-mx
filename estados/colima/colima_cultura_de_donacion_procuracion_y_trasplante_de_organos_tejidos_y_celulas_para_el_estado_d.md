@@ -8,8 +8,9 @@ articles: 89
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/donacion_organos_23nov2013.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2013-01-26'
 ---
 
 # Ley para el Fomento de una Cultura de Donación, Procuración y Trasplante de Órganos, Tejidos y Células para el Estado de Colima

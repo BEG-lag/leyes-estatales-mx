@@ -3,7 +3,7 @@ title: Ley Orgánica del Poder Legislativo
 slug: chihuahua_ley_organica_del_poder_legislativo
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2021-11-04'
+last_reform: '2026-11-21'
 articles: 260
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1131.doc
 publisher: H. Congreso del Estado de Chihuahua

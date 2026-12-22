@@ -3,6 +3,7 @@ title: Ley para Prevenir, Sancionar y Erradicar la Tortura en el Estado de Chihu
 slug: chihuahua_ley_para_prevenir_sancionar_y_erradicar_la_tortura_en_el_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2014-11-15'
 articles: 18
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/800.doc
 publisher: H. Congreso del Estado de Chihuahua

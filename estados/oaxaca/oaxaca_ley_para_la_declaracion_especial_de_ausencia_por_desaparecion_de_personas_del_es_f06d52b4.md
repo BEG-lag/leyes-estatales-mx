@@ -8,8 +8,9 @@ articles: 37
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_para_la_Declaracion_Especial_de_Ausencia_por_Desaparicion_de_Personas_del_Estado_de_Oaxaca_(txt_orig_dto_2342_aprob_LXV_Legis_17_julio_2024_PO_Extra_28_ago_2024).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2024-08-24'
 ---
 
 # Ley para la Declaración Especial de Ausencia por Desaparición de Personas del Estado de Oaxaca

@@ -3,13 +3,14 @@ title: Ley de Fomento Pecuario para el Estado de Campeche
 slug: campeche_ley_de_fomento_pecuario_para_el_estado_de_campeche
 kind: ley
 jurisdiction: Campeche
-last_reform: '2021-01-01'
+last_reform: '2020-12-03'
 articles: 227
 source: https://legislacion.congresocam.gob.mx/~documents/leyes/ley-de-fomento-pecuario-para-el-estado-de-campeche/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-12-03'
 ---
 
 # Ley de Fomento Pecuario para el Estado de Campeche

@@ -8,8 +8,9 @@ articles: 44
 source: https://legislacion.congresocam.gob.mx/~documents/leyes/ley-para-igualdad-entre-mujeres-y-hombres/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2023-06-21'
 ---
 
 # Ley para la Igualdad entre Mujeres y Hombres del Estado de Campeche

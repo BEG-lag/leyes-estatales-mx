@@ -3,7 +3,7 @@ title: Ley de Fiscalización y Rendición de Cuentas del Estado de Zacatecas
 slug: zacatecas_ley_de_fiscalizacion_y_rendicion_de_cuentas_del_estado_de_zacatecas
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2026-06-22'
+last_reform: '2025-03-26'
 articles: 121
 source: https://www.congresozac.gob.mx/65/ley&cual=212&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

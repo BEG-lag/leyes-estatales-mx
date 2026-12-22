@@ -3,13 +3,14 @@ title: Ley de Firma Electrónica Avanzada y Uso de Medios Electrónicos del Esta
 slug: campeche_ley_de_firma_electronica_avanzada_y_uso_de_medios_electronicos_del_estado_de_campeche
 kind: ley
 jurisdiction: Campeche
-last_reform: '2017-04-01'
+last_reform: '2016-12-22'
 articles: 45
 source: https://legislacion.congresocam.gob.mx/~documents/leyes/ley-de-firma-electronica-avanzada-y-uso-de-medios-electronicos-del-estado-de-campeche/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-12-22'
 ---
 
 # Ley de Firma Electrónica Avanzada y Uso de Medios Electrónicos del Estado de campeche

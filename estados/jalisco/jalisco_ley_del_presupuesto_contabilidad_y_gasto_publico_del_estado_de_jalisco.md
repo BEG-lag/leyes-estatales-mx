@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-10-12'
 ---
 
 # Ley del Presupuesto, Contabilidad y Gasto Público del Estado de Jalisco

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-08-03'
 ---
 
 # Ley Anticorrupción en Contrataciones Públicas para el Estado de Sonora

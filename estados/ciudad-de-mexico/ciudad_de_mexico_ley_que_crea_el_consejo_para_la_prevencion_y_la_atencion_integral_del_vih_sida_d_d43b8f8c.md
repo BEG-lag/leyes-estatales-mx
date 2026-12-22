@@ -10,6 +10,7 @@ publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2008-10-24'
 ---
 
 # Ley que Crea el Consejo para la Prevención y la Atención Integral del VIH-sida del Distrito Federal

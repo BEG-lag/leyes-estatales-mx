@@ -3,7 +3,7 @@ title: Ley para la Protección, Apoyo y Promoción a la Lactancia Materna del Es
 slug: chihuahua_ley_para_la_proteccion_apoyo_y_promocion_a_la_lactancia_materna_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2023-11-15'
+last_reform: '2025-07-09'
 articles: 25
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1441.doc
 publisher: H. Congreso del Estado de Chihuahua

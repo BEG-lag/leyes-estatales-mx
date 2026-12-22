@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-12-31'
 ---
 
 # Ley de Fomento a las Actividades de las Organizaciones de la Sociedad Civil

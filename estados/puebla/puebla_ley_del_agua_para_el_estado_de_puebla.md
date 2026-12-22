@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-12-26'
 ---
 
 # Ley del Agua para el Estado de Puebla

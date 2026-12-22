@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-03-27'
 ---
 
 # Ley que Reglamenta las Candidaturas Independientes en el Estado de Baja California

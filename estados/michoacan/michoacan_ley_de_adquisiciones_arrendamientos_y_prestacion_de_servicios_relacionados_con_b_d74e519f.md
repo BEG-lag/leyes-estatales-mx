@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Michoacán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-11-05'
 ---
 
 # Ley de Adquisiciones, Arrendamientos y Prestación de Servicios Relacionados con Bienes Muebles e Inmueble del Estado de Michoacán de Ocampo

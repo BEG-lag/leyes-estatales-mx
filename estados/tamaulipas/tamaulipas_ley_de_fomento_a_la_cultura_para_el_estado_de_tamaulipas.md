@@ -3,13 +3,14 @@ title: Ley de Fomento a la Cultura para el Estado de Tamaulipas
 slug: tamaulipas_ley_de_fomento_a_la_cultura_para_el_estado_de_tamaulipas
 kind: ley
 jurisdiction: Tamaulipas
-last_reform: '2026-12-18'
+last_reform: '2026-12-04'
 articles: 61
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20Fomento%20a%20la%20Cultura%2004-12-2026.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-04'
 ---
 
 # Ley de Fomento a la Cultura para el Estado de Tamaulipas

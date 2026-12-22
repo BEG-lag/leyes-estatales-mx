@@ -3,7 +3,7 @@ title: Ley de Participación Ciudadana del Estado de Querétaro
 slug: queretaro_ley_de_participacion_ciudadana_del_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2012-08-19'
+last_reform: '2025-02-21'
 articles: 116
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-044.pdf
 publisher: Legislatura del Estado de Querétaro

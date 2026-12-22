@@ -3,7 +3,7 @@ title: Ley de Búsqueda de Personas para el Estado de Morelos
 slug: morelos_ley_de_busqueda_de_personas_para_el_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2026-01-21'
+last_reform: '2025-12-31'
 articles: 134
 source: https://marcojuridico.morelos.gob.mx/documentos/2850/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

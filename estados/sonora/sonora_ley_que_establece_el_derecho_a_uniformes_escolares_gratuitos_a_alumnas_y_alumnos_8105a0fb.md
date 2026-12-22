@@ -3,13 +3,14 @@ title: Ley que Establece el Derecho a Uniformes Escolares Gratuitos a Alumnas y 
 slug: sonora_ley_que_establece_el_derecho_a_uniformes_escolares_gratuitos_a_alumnas_y_alumnos_8105a0fb
 kind: ley
 jurisdiction: Sonora
-last_reform: '2021-01-23'
+last_reform: '2020-12-24'
 articles: 7
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/j5K8miV0a_jnxVM4B8QuI7INkt2_i3lI.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2021-01-23'
 ---
 
 # Ley que Establece el Derecho a Uniformes Escolares Gratuitos a Alumnas y Alumnos Inscritos en Escuelas Públicas de Nivel Básico en el Estado de Sonora

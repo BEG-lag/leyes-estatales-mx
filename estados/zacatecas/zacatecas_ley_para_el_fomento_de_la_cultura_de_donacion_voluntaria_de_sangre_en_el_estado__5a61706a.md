@@ -3,7 +3,7 @@ title: Ley para el Fomento de la Cultura de Donación Voluntaria de Sangre en el
 slug: zacatecas_ley_para_el_fomento_de_la_cultura_de_donacion_voluntaria_de_sangre_en_el_estado__5a61706a
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2021-02-07'
+last_reform: '2021-02-06'
 articles: 31
 source: https://www.congresozac.gob.mx/65/ley&cual=339&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

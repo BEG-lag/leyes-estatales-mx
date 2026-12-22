@@ -3,7 +3,7 @@ title: Ley del Notariado para el Estado de Durango
 slug: durango_ley_del_notariado_para_el_estado_de_durango
 kind: ley
 jurisdiction: Durango
-last_reform: '2026-04-26'
+last_reform: '2026-10-29'
 articles: 237
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DEL%20NOTARIADO.docx
 publisher: H. Congreso del Estado de Durango

@@ -10,6 +10,7 @@ publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-10-06'
 ---
 
 # Ley del Sistema de Alerta Social de la Ciudad de México

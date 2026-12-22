@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-03-13'
 ---
 
 # Ley para Prevenir, Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de Estos Delitos en el Estado de Baja California

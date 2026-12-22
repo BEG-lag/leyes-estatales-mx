@@ -3,7 +3,7 @@ title: LEY Orgánica del Centro de Conciliación Laboral del Estado de Baja Cali
 slug: baja_california_sur_ley_organica_del_centro_de_conciliacion_laboral_del_estado_de_baja_california_sur
 kind: ley
 jurisdiction: Baja California Sur
-last_reform: '2022-10-03'
+last_reform: '2022-04-29'
 articles: 59
 source: https://www.cbcs.gob.mx/LEYES-BCS/LOrgCentroConciliacionLaboralBCS.doc
 publisher: H. Congreso del Estado de Baja California Sur

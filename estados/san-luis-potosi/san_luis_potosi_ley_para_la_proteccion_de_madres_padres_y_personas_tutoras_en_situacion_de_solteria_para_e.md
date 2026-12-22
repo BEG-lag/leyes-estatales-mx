@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-09-10'
 ---
 
 # Ley para la Proteccion de Madres Padres y Personas Tutoras en Situacion de Solteria para el Estado de San Luis Potosi

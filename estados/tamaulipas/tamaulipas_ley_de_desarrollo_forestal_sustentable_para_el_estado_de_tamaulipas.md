@@ -3,13 +3,14 @@ title: Ley de Desarrollo Forestal Sustentable para el Estado de Tamaulipas
 slug: tamaulipas_ley_de_desarrollo_forestal_sustentable_para_el_estado_de_tamaulipas
 kind: ley
 jurisdiction: Tamaulipas
-last_reform: '2026-12-18'
+last_reform: '2026-12-04'
 articles: 124
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20Desarrollo%20Forestal%20Sustentable%2004-12-2026.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-04'
 ---
 
 # Ley de Desarrollo Forestal Sustentable para el Estado de Tamaulipas

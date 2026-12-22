@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2013-08-20'
 ---
 
 # Reglamento para la Constitución, Registro, Organización y Funcionamiento de las Asociaciones de Padres de Familia del Estado de Tamaulipas

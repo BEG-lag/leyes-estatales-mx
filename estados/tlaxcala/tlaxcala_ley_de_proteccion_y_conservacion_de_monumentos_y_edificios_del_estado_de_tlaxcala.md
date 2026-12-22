@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1956-01-18'
 ---
 
 # Ley de Protección y Conservación de Monumentos y Edificios del Estado de Tlaxcala

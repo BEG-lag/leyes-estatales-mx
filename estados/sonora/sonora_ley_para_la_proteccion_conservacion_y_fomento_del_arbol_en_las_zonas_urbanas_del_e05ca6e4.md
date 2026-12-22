@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-01-16'
 ---
 
 # Ley para la Protección, Conservación y Fomento del Árbol en las Zonas Urbanas del Estado de Sonora

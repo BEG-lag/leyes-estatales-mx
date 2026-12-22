@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-12-30'
 ---
 
 # Ley sobre el uso de medios electrónicos y firma electrónica para el estado de Guanajuato y sus Municipios

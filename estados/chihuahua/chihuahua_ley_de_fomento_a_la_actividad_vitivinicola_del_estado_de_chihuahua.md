@@ -3,7 +3,7 @@ title: Ley de Fomento a la Actividad Vitivinícola del Estado de Chihuahua
 slug: chihuahua_ley_de_fomento_a_la_actividad_vitivinicola_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2021-09-04'
+last_reform: '2023-11-22'
 articles: 22
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/967.doc
 publisher: H. Congreso del Estado de Chihuahua

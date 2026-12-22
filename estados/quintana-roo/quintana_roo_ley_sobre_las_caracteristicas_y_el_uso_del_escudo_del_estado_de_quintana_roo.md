@@ -3,13 +3,14 @@ title: Ley sobre las Características y el Uso del Escudo del Estado de Quintana
 slug: quintana_roo_ley_sobre_las_caracteristicas_y_el_uso_del_escudo_del_estado_de_quintana_roo
 kind: ley
 jurisdiction: Quintana Roo
-last_reform: '2016-01-06'
+last_reform: '2015-12-30'
 articles: 16
 source: https://documentos.congresoqroo.gob.mx/leyes/L1420151230377.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2015-12-30'
 ---
 
 # Ley sobre las Características y el Uso del Escudo del Estado de Quintana Roo

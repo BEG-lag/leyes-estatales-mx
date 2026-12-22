@@ -3,13 +3,14 @@ title: Ley General de Ingresos Municipales del Estado de Oaxaca para el Ejercici
 slug: oaxaca_ley_general_de_ingresos_municipales_del_estado_de_oaxaca_para_el_ejercicio_fiscal_2023
 kind: ley
 jurisdiction: Oaxaca
-last_reform: '2023-01-01'
+last_reform: '2022-12-15'
 articles: 14
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_General_de_Ingresos_Municipales_del_Estado_de_Oax_para_el_ejercicio_fiscal_2023_(txt_orig_dto_752_aprob_LXV_Legis_14_dic_2022_PO_Extra_15_dic_2022).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-12-15'
 ---
 
 # Ley General de Ingresos Municipales del Estado de Oaxaca para el Ejercicio Fiscal 2023

@@ -3,7 +3,6 @@ title: Ley de Presupuesto Participativo del Estado de Morelos
 slug: morelos_ley_de_presupuesto_participativo_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
 articles: 28
 source: https://marcojuridico.morelos.gob.mx/documentos/2833/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

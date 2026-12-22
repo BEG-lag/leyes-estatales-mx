@@ -3,13 +3,14 @@ title: Ley Orgánica del Poder Judicial del Estado de Yucatán
 slug: yucatan_ley_organica_del_poder_judicial_del_estado_de_yucatan
 kind: ley
 jurisdiction: Yucatán
-last_reform: '2025-09-01'
+last_reform: '2025-08-28'
 articles: 217
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/5ebb15_Ley%20Org%C3%A1nica%20del%20Poder%20Judicial%20del%20Estado%20de%20Yucat%C3%A1n%20(%C3%BAltima%20ref-28-agosto-2025).doc
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-08-28'
 ---
 
 # Ley Orgánica del Poder Judicial del Estado de Yucatán

@@ -3,13 +3,14 @@ title: Ley de Responsabilidades de los Servidores Públicos del Estado de Yucat�
 slug: yucatan_ley_de_responsabilidades_de_los_servidores_publicos_del_estado_de_yucatan
 kind: ley
 jurisdiction: Yucatán
-last_reform: '2017-07-19'
+last_reform: '2017-07-18'
 articles: 79
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/84764f_L-RESPONSABILIDADES-SERV-PUB%20(ultima%20ref.%2018-julio-17).doc
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-07-18'
 ---
 
 # Ley de Responsabilidades de los Servidores Públicos del Estado de Yucatán

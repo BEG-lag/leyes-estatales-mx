@@ -8,8 +8,9 @@ articles: 14
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Austeridad_Colima_06mar2021.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2018-12-21'
 ---
 
 # Ley de Austeridad del Estado de Colima

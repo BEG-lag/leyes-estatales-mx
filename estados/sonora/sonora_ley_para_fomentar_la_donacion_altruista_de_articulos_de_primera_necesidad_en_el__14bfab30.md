@@ -3,7 +3,7 @@ title: Ley para Fomentar la Donación Altruista de Artículos de Primera Necesid
 slug: sonora_ley_para_fomentar_la_donacion_altruista_de_articulos_de_primera_necesidad_en_el__14bfab30
 kind: ley
 jurisdiction: Sonora
-last_reform: '2020-03-02'
+last_reform: '2016-08-08'
 articles: 20
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/WtgFwjsADESCgMQ8r9kfQ8twjlknMoxt.doc
 publisher: H. Congreso del Estado de Sonora

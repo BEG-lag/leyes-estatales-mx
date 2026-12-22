@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2015-10-14'
 ---
 
 # Ley de Fomento al Desarrollo Científico, Tecnológico y a la Innovación del Estado de Yucatán

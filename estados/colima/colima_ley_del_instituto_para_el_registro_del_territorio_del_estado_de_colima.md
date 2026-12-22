@@ -8,8 +8,9 @@ articles: 204
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/instituto_registro_territorio_29_DICIEMBRE_2025_.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2012-08-25'
 ---
 
 # Ley del Instituto para el Registro del Territorio del Estado de Colima

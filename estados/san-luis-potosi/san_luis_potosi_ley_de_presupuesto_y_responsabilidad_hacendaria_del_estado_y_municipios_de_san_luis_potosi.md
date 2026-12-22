@@ -3,13 +3,14 @@ title: Ley de Presupuesto y Responsabilidad Hacendaria del Estado y Municipios d
 slug: san_luis_potosi_ley_de_presupuesto_y_responsabilidad_hacendaria_del_estado_y_municipios_de_san_luis_potosi
 kind: ley
 jurisdiction: San Luis Potosí
-last_reform: '2026-04-20'
+last_reform: '2026-04-16'
 articles: 91
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/04/Ley%20de%20Presupuesto%20y%20Responsabilidad%20Hacendaria%20%28al%2016%20de%20abril%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-04-16'
 ---
 
 # Ley de Presupuesto y Responsabilidad Hacendaria del Estado y Municipios de San Luis Potosi

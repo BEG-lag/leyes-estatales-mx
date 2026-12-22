@@ -10,6 +10,7 @@ publisher: Legislatura del Estado de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-11-24'
 ---
 
 # Ley de la Universidad Autónoma del Estado de México

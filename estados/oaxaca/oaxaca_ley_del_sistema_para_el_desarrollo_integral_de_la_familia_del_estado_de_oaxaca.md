@@ -8,8 +8,9 @@ articles: 58
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_del_Sistema_para_el_Desarrollo_Integral_de_la_Familia_del_Estado_de_Oaxaca_Decreto_(Dto_ref_610_aprob_LXV_Legis_13_abr_2022_PO_20_4a_secc_14_may_2022).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2022-04-13'
 numbering_gaps:
   missing: 1
   duplicated: 0

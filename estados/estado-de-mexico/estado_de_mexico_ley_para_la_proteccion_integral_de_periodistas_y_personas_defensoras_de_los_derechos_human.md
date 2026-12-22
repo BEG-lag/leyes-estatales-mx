@@ -10,6 +10,7 @@ publisher: Legislatura del Estado de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-20'
 ---
 
 # Ley para la Protección Integral de Periodistas y Personas Defensoras de los Derechos Humanos del Estado de México

@@ -3,7 +3,7 @@ title: Ley del Expediente Clínico Universal para el Estado de Zacatecas
 slug: zacatecas_ley_del_expediente_clinico_universal_para_el_estado_de_zacatecas
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2014-03-31'
+last_reform: '2013-07-24'
 articles: 53
 source: https://www.congresozac.gob.mx/65/ley&cual=182&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

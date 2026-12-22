@@ -3,7 +3,7 @@ title: Ley de Bienestar Animal para el Estado de Chihuahua
 slug: chihuahua_ley_de_bienestar_animal_para_el_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2017-01-01'
+last_reform: '2026-11-21'
 articles: 99
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1151.doc
 publisher: H. Congreso del Estado de Chihuahua

@@ -3,7 +3,7 @@ title: Ley de Respeto Vecinal para el Estado de Querétaro
 slug: queretaro_ley_de_respeto_vecinal_para_el_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2022-07-01'
+last_reform: '2022-06-10'
 articles: 124
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-052.pdf
 publisher: Legislatura del Estado de Querétaro

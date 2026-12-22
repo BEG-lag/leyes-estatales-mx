@@ -8,8 +8,9 @@ articles: 607
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Codigos/Codigo%20de%20Procedimientos%20Penales%20FF.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2014-11-25'
 superseded_by: Código Nacional de Procedimientos Penales
 audit_note: Tiene cambios posteriores a la ley nacional de la materia (Código Nacional de Procedimientos Penales, DOF 2014-03-05), que abrogó las locales. Confirma si rige.
 ---

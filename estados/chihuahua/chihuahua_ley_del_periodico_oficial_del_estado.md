@@ -3,6 +3,7 @@ title: Ley del Periodico Oficial del Estado
 slug: chihuahua_ley_del_periodico_oficial_del_estado
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2013-06-29'
 articles: 25
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/455.doc
 publisher: H. Congreso del Estado de Chihuahua

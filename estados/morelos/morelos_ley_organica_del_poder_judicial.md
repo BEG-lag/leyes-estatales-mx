@@ -3,7 +3,7 @@ title: Ley Orgánica del Poder Judicial
 slug: morelos_ley_organica_del_poder_judicial
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2024-09-04'
 articles: 229
 source: https://marcojuridico.morelos.gob.mx/documentos/2741/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-09-23'
 ---
 
 # Ley de Mecanismos de Control Constitucional del Estado de Tamaulipas

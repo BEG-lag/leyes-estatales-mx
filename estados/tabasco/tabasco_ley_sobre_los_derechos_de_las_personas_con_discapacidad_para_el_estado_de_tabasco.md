@@ -8,8 +8,9 @@ articles: 167
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2022/11/Ley-sobre-los-Derechos-de-las-Personas-con-Discapacidad-para-el-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2022-09-07'
 ---
 
 # Ley sobre los Derechos de las Personas con Discapacidad para el Estado de Tabasco

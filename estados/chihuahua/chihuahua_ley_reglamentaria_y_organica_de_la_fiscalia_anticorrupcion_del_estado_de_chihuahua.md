@@ -3,7 +3,7 @@ title: Ley Reglamentaria y Orgánica de la Fiscalía Anticorrupción del Estado 
 slug: chihuahua_ley_reglamentaria_y_organica_de_la_fiscalia_anticorrupcion_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2020-12-26'
+last_reform: '2024-01-10'
 articles: 100
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1422.doc
 publisher: H. Congreso del Estado de Chihuahua

@@ -3,7 +3,7 @@ title: Ley que Crea la Zona Económica Especial para el Río Sonora
 slug: sonora_ley_que_crea_la_zona_economica_especial_para_el_rio_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2020-03-02'
+last_reform: '2017-02-20'
 articles: 26
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/g9bsR3Id_PJevkXx9UZpnLaWa0HDtFCi.doc
 publisher: H. Congreso del Estado de Sonora

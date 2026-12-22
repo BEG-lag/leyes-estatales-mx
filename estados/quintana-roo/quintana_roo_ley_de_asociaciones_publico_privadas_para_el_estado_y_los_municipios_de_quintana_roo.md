@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-06-29'
 ---
 
 # Ley de Asociaciones Público-Privadas para el Estado y los Municipios de Quintana Roo

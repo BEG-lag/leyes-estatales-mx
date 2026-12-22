@@ -3,13 +3,14 @@ title: Ley para la Administración y disposición de bienes relacionados con hec
 slug: guanajuato_ley_para_la_administracion_y_disposicion_de_bienes_relacionados_con_hechos_delic_f7767294
 kind: ley
 jurisdiction: Guanajuato
-last_reform: '2016-06-01'
+last_reform: '2014-11-28'
 articles: 42
 source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/1245/20141128.doc
 publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2014-11-28'
 numbering_gaps:
   missing: 1
   duplicated: 0

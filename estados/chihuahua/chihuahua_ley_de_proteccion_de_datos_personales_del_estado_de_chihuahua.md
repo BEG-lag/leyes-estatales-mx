@@ -3,7 +3,7 @@ title: Ley de Protección de Datos Personales del Estado de Chihuahua
 slug: chihuahua_ley_de_proteccion_de_datos_personales_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2018-01-27'
+last_reform: '2017-11-11'
 articles: 178
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1235.doc
 publisher: H. Congreso del Estado de Chihuahua

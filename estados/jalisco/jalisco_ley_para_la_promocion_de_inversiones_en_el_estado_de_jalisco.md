@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-10-07'
 audit_note: 'El documento oficial no trae escrito el número del artículo 1: se dedujo por el orden.'
 ---
 

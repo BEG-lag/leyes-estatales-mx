@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-12-30'
 ---
 
 # Ley que establece las Bases de Organización del Gobierno de Coalición del Estado de Puebla

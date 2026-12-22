@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-08-29'
 ---
 
 # Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Sonora

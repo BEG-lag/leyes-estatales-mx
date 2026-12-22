@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-05-08'
 ---
 
 # Ley de Cultura de la Legalidad del Estado Libre y Soberano de Quintana Roo

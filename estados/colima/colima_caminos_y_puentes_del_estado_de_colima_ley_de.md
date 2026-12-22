@@ -8,8 +8,9 @@ articles: 85
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/caminos_y_puentes_04marzo2023.doc
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2015-08-08'
 ---
 
 # Ley de Caminos y Puentes del Estado de Colima

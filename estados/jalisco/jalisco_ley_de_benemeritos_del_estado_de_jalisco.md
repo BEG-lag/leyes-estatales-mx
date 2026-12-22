@@ -8,7 +8,7 @@ articles: 21
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20de%20Benem%C3%A9ritos%20del%20Estado%20de%20Jalisco-220124.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2023-01-14'
 ---

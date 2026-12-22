@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-02-04'
 ---
 
 # Reglamento de la Ley para Prevenir, Atender, Sancionar y Erradicar la Violencia contra las Mujeres en el Estado de Tamaulipas

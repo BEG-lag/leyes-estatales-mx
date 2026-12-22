@@ -3,13 +3,14 @@ title: Ley de Extinción de dominio para el Estado de Veracruz de Ignacio de la 
 slug: veracruz_ley_de_extincion_de_dominio_para_el_estado_de_veracruz_de_ignacio_de_la_llave_ley_abrogada
 kind: ley
 jurisdiction: Veracruz
-last_reform: '2020-08-09'
+last_reform: '2020-02-04'
 articles: 64
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/LEXTINCIONDOMINIO09082020.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2020-02-04'
 audit_note: Ley Nacional de Extinción de Dominio (DOF 2019-08-09) abrogó las leyes locales de esta materia. Puede seguir rigiendo asuntos anteriores.
 superseded_by: Ley Nacional de Extinción de Dominio
 ---

@@ -10,6 +10,7 @@ publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-07-15'
 ---
 
 # Ley del Derecho al Bienestar e Igualdad Social para la Ciudad de México

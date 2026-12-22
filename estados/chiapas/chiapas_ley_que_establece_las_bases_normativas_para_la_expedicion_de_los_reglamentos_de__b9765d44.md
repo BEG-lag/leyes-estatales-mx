@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2010-09-22'
 ---
 
 # Ley que Establece las Bases Normativas para la Expedición de los Reglamentos de Construcción en el Estado de Chiapas

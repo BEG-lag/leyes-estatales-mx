@@ -3,7 +3,7 @@ title: Ley de Fomento y Protección Pecuaria del Estado de Morelos
 slug: morelos_ley_de_fomento_y_proteccion_pecuaria_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2025-04-16'
+last_reform: '2025-04-09'
 articles: 212
 source: https://marcojuridico.morelos.gob.mx/documentos/2768/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

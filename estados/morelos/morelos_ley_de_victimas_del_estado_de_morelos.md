@@ -3,7 +3,7 @@ title: Ley de Víctimas del Estado de Morelos
 slug: morelos_ley_de_victimas_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2026-02-03'
+last_reform: '2026-02-06'
 articles: 189
 source: https://marcojuridico.morelos.gob.mx/documentos/2735/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

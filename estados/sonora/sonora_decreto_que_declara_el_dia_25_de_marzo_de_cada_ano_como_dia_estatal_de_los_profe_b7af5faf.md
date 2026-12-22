@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-03-16'
 ---
 
 # Decreto Que Declara el día 25 de marzo de cada año, como “Día Estatal de los Profesionales de la Salud, que Dieron y Arriesgaron su Vida por los Sonorenses Combatiendo la Pandemia del COVID-19

@@ -3,7 +3,7 @@ title: Ley del Subsistema de Preparatoria Abierta y Telebachillerato del Estado 
 slug: chihuahua_ley_del_subsistema_de_preparatoria_abierta_y_telebachillerato_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2016-10-03'
+last_reform: '2025-10-29'
 articles: 39
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/789.doc
 publisher: H. Congreso del Estado de Chihuahua

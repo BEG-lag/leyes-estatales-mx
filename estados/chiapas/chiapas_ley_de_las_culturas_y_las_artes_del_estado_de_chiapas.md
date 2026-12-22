@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2009-01-28'
 ---
 
 # Ley de las Culturas y las Artes del Estado de Chiapas

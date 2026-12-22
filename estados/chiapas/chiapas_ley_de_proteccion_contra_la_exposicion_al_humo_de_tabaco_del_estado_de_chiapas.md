@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2019-06-12'
 ---
 
 # Ley de Protección Contra la Exposición al Humo de Tabaco del Estado de Chiapas

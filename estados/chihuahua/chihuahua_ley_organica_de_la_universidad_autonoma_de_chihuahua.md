@@ -3,7 +3,7 @@ title: Ley Orgánica de la Universidad Autónoma de Chihuahua
 slug: chihuahua_ley_organica_de_la_universidad_autonoma_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2008-02-02'
+last_reform: '2022-07-16'
 articles: 103
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/132.doc
 publisher: H. Congreso del Estado de Chihuahua

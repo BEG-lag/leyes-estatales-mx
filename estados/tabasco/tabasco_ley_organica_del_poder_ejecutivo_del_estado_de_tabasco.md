@@ -3,13 +3,14 @@ title: Ley Orgánica del Poder Ejecutivo del Estado de Tabasco
 slug: tabasco_ley_organica_del_poder_ejecutivo_del_estado_de_tabasco
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2026-10-22'
+last_reform: '2026-10-24'
 articles: 49
 source: https://congresotabasco.gob.mx/wp-content/uploads/2026/10/Ley-Organica-del-Poder-Ejecutivo-del-Estado-de-Tabasco-Nueva.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-10-22'
 ---
 
 # Ley Orgánica del Poder Ejecutivo del Estado de Tabasco

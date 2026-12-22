@@ -10,6 +10,7 @@ publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-01-14'
 ---
 
 # Ley para la Atención, Visibilización e Inclusión Social de las Personas con la Condición del Espectro Autista de la Ciudad de México

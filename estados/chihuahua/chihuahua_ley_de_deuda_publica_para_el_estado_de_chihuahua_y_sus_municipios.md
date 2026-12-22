@@ -3,7 +3,7 @@ title: Ley de Deuda Pública para el Estado de Chihuahua y sus Municipios
 slug: chihuahua_ley_de_deuda_publica_para_el_estado_de_chihuahua_y_sus_municipios
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2011-12-28'
+last_reform: '2019-03-16'
 articles: 41
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/85.doc
 publisher: H. Congreso del Estado de Chihuahua

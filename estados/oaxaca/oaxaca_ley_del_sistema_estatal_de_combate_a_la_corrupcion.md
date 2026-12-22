@@ -8,8 +8,9 @@ articles: 53
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_del_Sistema_Estatal_de_Combate_a_la_Corrupcion_(Ref_dto_1475_aprob_LXV_Legis_12_julio_2023_PO_30_10a_secc_29_julio_2023).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2023-07-23'
 ---
 
 # Ley del Sistema Estatal de Combate a la Corrupción

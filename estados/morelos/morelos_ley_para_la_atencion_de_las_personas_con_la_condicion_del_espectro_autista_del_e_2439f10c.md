@@ -3,7 +3,6 @@ title: Ley para la Atención de las Personas con la Condición del Espectro Auti
 slug: morelos_ley_para_la_atencion_de_las_personas_con_la_condicion_del_espectro_autista_del_e_2439f10c
 kind: ley
 jurisdiction: Morelos
-last_reform: '2025-06-02'
 articles: 17
 source: https://marcojuridico.morelos.gob.mx/documentos/2860/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

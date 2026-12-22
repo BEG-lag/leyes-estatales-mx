@@ -8,8 +8,9 @@ articles: 212
 source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_I/20260827_LEYOCONG.DOC
 publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-08-27'
 ---
 
 # Ley Orgánica del Poder Legislativo del Estado de Baja California

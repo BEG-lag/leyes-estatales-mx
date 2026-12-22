@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-05-12'
 ---
 
 # Ley de Fomento a la Cultura del Cuidado del Agua para el Estado de Baja California

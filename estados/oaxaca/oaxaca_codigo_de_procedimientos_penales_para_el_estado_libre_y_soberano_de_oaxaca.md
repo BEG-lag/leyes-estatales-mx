@@ -3,12 +3,12 @@ title: Código de Procedimientos Penales para el Estado Libre y Soberano de Oaxa
 slug: oaxaca_codigo_de_procedimientos_penales_para_el_estado_libre_y_soberano_de_oaxaca
 kind: codigo
 jurisdiction: Oaxaca
-last_reform: '2015-12-10'
+last_reform: '2016-01-30'
 articles: 595
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/C%c3%b3digo_de_Procedimientos_Penales_(Dto_ref_1372_aprob_10_dic_2015_PO_No_5_30_ene_2016).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
-audit: atrasado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2016-01-30'
 audit_note: Tiene cambios posteriores a la ley nacional de la materia (Código Nacional de Procedimientos Penales, DOF 2014-03-05), que abrogó las locales. Confirma si rige.

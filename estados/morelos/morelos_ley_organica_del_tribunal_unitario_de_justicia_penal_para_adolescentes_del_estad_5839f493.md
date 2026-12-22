@@ -3,7 +3,7 @@ title: Ley Orgánica del Tribunal Unitario de Justicia Penal para Adolescentes d
 slug: morelos_ley_organica_del_tribunal_unitario_de_justicia_penal_para_adolescentes_del_estad_5839f493
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2021-04-21'
 articles: 28
 source: https://marcojuridico.morelos.gob.mx/documentos/2765/download
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

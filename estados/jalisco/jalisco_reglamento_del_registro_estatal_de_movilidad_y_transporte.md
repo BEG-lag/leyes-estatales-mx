@@ -3,7 +3,7 @@ title: Reglamento del Registro Estatal de Movilidad y Transporte
 slug: jalisco_reglamento_del_registro_estatal_de_movilidad_y_transporte
 kind: reglamento
 jurisdiction: Jalisco
-last_reform: '2020-08-09'
+last_reform: '2017-01-10'
 articles: 63
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20del%20Registro%20Estatal%20de%20%20Movilidad%20y%20Transporte.doc
 publisher: H. Congreso del Estado de Jalisco

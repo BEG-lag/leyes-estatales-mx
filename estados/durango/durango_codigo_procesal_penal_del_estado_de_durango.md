@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-12-31'
 superseded_by: Código Nacional de Procedimientos Penales
 audit_note: Tiene cambios posteriores a la ley nacional de la materia (Código Nacional de Procedimientos Penales, DOF 2014-03-05), que abrogó las locales. Confirma si rige.
 ---

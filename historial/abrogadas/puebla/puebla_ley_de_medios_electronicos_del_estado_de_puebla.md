@@ -3,13 +3,14 @@ title: Ley de Medios Electrónicos del Estado de Puebla
 slug: puebla_ley_de_medios_electronicos_del_estado_de_puebla
 kind: ley
 jurisdiction: Puebla
-last_reform: '2015-02-11'
+last_reform: '2012-05-09'
 articles: 66
 source: https://ojp.puebla.gob.mx/media/k2/attachments/Ley_de_Medios_Electronicos_del_Estado_de_Puebla_9052012_.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2015-02-11'
 audit_note: 'Abrogada por: Ley de Gobierno Digital para el Estado de Puebla y sus Municipios (2015-02-11)'
 ---
 

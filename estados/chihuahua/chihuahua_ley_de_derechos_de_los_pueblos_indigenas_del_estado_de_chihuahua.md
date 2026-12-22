@@ -3,7 +3,7 @@ title: Ley de Derechos de los Pueblos Indígenas del Estado de Chihuahua
 slug: chihuahua_ley_de_derechos_de_los_pueblos_indigenas_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2020-03-04'
+last_reform: '2026-05-09'
 articles: 42
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/889.doc
 publisher: H. Congreso del Estado de Chihuahua

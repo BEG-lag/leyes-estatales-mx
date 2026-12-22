@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2018-08-31'
 ---
 
 # Ley de la Procuraduría de Protección de los Derechos de Niñas, Niños y Adolescentes del Estado de Puebla

@@ -3,7 +3,7 @@ title: Ley de Desarrollo Rural Sustentable del Estado de Morelos
 slug: morelos_ley_de_desarrollo_rural_sustentable_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2026-04-24'
+last_reform: '2025-12-24'
 articles: 142
 source: https://marcojuridico.morelos.gob.mx/documentos/2800/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

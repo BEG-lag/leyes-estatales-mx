@@ -3,7 +3,7 @@ title: Ley de Vialidad para el Estado Libre y Soberano de Puebla
 slug: puebla_ley_de_vialidad_para_el_estado_libre_y_soberano_de_puebla
 kind: ley
 jurisdiction: Puebla
-last_reform: '2023-12-05'
+last_reform: '2022-10-21'
 articles: 62
 source: https://ojp.puebla.gob.mx/media/k2/attachments/Ley_de_Vialidad_para_el_Estado_Libre_y_Soberano_de_Puebla_EV_21102022.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)

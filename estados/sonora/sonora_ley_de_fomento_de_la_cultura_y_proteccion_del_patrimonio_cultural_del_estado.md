@@ -3,13 +3,14 @@ title: Ley de Fomento de la Cultura y Protección del Patrimonio Cultural del Es
 slug: sonora_ley_de_fomento_de_la_cultura_y_proteccion_del_patrimonio_cultural_del_estado
 kind: ley
 jurisdiction: Sonora
-last_reform: '2021-05-28'
+last_reform: '2021-05-04'
 articles: 94
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/9MMxBHUcax4UIIChPt4ISPL9NoQT0KyX.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2021-05-28'
 ---
 
 # Ley de Fomento de la Cultura y Protección del Patrimonio Cultural del Estado

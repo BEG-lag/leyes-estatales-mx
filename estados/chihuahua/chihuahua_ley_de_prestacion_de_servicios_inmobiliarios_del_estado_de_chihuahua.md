@@ -3,6 +3,7 @@ title: Ley de Prestación de Servicios Inmobiliarios del Estado de Chihuahua
 slug: chihuahua_ley_de_prestacion_de_servicios_inmobiliarios_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2018-06-02'
 articles: 34
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1320.doc
 publisher: H. Congreso del Estado de Chihuahua

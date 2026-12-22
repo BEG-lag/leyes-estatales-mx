@@ -3,7 +3,7 @@ title: Ley Orgánica de la Fiscalía General de Justicia del Estado de Sonora
 slug: sonora_ley_organica_de_la_fiscalia_general_de_justicia_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2021-04-19'
+last_reform: '2021-03-01'
 articles: 83
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/UZsoBuNhwk3ChfUsOpfNUmLU5BWiBuH5.doc
 publisher: H. Congreso del Estado de Sonora

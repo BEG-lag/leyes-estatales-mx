@@ -3,7 +3,7 @@ title: Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urban
 slug: chihuahua_ley_de_asentamientos_humanos_ordenamiento_territorial_y_desarrollo_urbano_del_es_0a80e98f
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2022-05-04'
+last_reform: '2026-04-18'
 articles: 382
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1429.doc
 publisher: H. Congreso del Estado de Chihuahua

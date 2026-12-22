@@ -3,7 +3,6 @@ title: Ley que crea la, Comisión de Búsqueda de personas del Estado de Colima,
 slug: colima_comision_de_busqueda_de_personas_del_estado_de_colima_como_organo_administrativo_desconcen
 kind: otro
 jurisdiction: Colima
-last_reform: '2019-03-25'
 articles: 19
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Comision de Busqueda de personas del Estado de Colima.pdf
 publisher: H. Congreso del Estado de Colima

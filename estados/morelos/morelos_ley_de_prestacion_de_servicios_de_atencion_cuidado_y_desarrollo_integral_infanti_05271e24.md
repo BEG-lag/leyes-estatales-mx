@@ -3,7 +3,6 @@ title: Ley de Prestación de Servicios de Atención, Cuidado y Desarrollo Integr
 slug: morelos_ley_de_prestacion_de_servicios_de_atencion_cuidado_y_desarrollo_integral_infanti_05271e24
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
 articles: 92
 source: https://marcojuridico.morelos.gob.mx/documentos/2858/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

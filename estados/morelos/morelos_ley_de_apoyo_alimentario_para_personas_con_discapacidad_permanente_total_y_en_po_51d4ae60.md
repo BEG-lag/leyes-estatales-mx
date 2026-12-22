@@ -3,7 +3,7 @@ title: Ley de Apoyo Alimentario para Personas con Discapacidad Permanente Total 
 slug: morelos_ley_de_apoyo_alimentario_para_personas_con_discapacidad_permanente_total_y_en_po_51d4ae60
 kind: ley
 jurisdiction: Morelos
-last_reform: '2025-09-30'
+last_reform: '2025-09-24'
 articles: 26
 source: https://marcojuridico.morelos.gob.mx/documentos/2816/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

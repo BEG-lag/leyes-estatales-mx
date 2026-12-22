@@ -3,7 +3,7 @@ title: Ley que Establece el Arancel para los Notarios del Estado de Sonora
 slug: sonora_ley_que_establece_el_arancel_para_los_notarios_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2017-09-21'
+last_reform: '2017-08-03'
 articles: 30
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/4amy1t1aiLxg2C6J2i4WiULNzZViyxSG.doc
 publisher: H. Congreso del Estado de Sonora

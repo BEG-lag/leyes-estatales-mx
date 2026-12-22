@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-02-27'
 ---
 
 # Ley para la Prevención Social de la Violencia y la Delincuencia del Estado de Baja California

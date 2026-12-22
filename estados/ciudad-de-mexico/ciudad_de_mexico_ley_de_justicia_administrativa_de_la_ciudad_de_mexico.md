@@ -3,13 +3,14 @@ title: Ley de Justicia Administrativa de la Ciudad de México
 slug: ciudad_de_mexico_ley_de_justicia_administrativa_de_la_ciudad_de_mexico
 kind: ley
 jurisdiction: Ciudad de México
-last_reform: '2020-01-01'
+last_reform: '2019-12-23'
 articles: 171
 source: https://www.congresocdmx.gob.mx/archivo-7eb28720df47c7f8c37ca3ec6a7024ac6807e1d9.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2019-12-23'
 ---
 
 # Ley de Justicia Administrativa de la Ciudad de México

@@ -8,8 +8,9 @@ articles: 438
 source: https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0054.pdf?v=MTU=
 publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2025-05-28'
 ---
 
 # Ley de Salud del Estado de Chiapas

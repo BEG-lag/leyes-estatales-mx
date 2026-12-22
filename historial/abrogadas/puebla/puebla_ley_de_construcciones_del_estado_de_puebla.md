@@ -3,13 +3,14 @@ title: Ley de Construcciones del Estado de Puebla
 slug: puebla_ley_de_construcciones_del_estado_de_puebla
 kind: ley
 jurisdiction: Puebla
-last_reform: '2024-02-21'
+last_reform: '1935-06-18'
 articles: 5
 source: https://ojp.puebla.gob.mx/media/k2/attachments/LEY_de_construcciones_del_estado_de_puebla.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2024-02-21'
 audit_note: 'Abrogada por: Ley de Construcciones para el Estado y Municipios de Puebla (2024-02-21)'
 ---
 

@@ -8,8 +8,9 @@ articles: 183
 source: https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0030.pdf?v=MjE=
 publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-27'
 ---
 
 # Ley de Educación para el Estado Libre y Soberano de Chiapas

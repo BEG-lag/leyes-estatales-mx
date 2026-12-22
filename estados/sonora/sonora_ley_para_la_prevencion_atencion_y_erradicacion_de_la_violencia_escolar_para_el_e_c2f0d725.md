@@ -3,7 +3,7 @@ title: Ley para la Prevención, Atención y Erradicación de la Violencia Escola
 slug: sonora_ley_para_la_prevencion_atencion_y_erradicacion_de_la_violencia_escolar_para_el_e_c2f0d725
 kind: ley
 jurisdiction: Sonora
-last_reform: '2019-03-11'
+last_reform: '2018-11-22'
 articles: 54
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/DguGEEuvc1m0sEGZnh9DBjJ3dhuKqeu0.doc
 publisher: H. Congreso del Estado de Sonora

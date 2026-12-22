@@ -8,8 +8,9 @@ articles: 214
 source: https://congresotabasco.gob.mx/wp-content/uploads/2026/09/Ley-de-Educacion-del-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-08-08'
 ---
 
 # Ley de Educación del Estado de Tabasco

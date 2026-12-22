@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2018-08-20'
 audit_note: Ley de Juntas de Mejoras para el Estado de Veracruz de Ignacio de la Llave, (Abrogada por el Artículo Segundo Transitorio de la Ley de Juntas de Mejoras para el
 ---
 

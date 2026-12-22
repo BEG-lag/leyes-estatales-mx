@@ -3,7 +3,7 @@ title: Ley para la Administración de Bienes Asegurados de la Fiscalía General 
 slug: morelos_ley_para_la_administracion_de_bienes_asegurados_de_la_fiscalia_general_del_estad_9493734d
 kind: ley
 jurisdiction: Morelos
-last_reform: '2025-10-13'
+last_reform: '2025-10-01'
 articles: 30
 source: https://marcojuridico.morelos.gob.mx/documentos/2812/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

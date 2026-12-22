@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-02-24'
 ---
 
 # Ley de Coordinación en Materia de Zonas Económicas Especiales y Áreas de Influencia del Estado de Campeche

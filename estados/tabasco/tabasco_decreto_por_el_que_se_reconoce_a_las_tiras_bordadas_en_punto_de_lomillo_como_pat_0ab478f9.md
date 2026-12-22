@@ -3,7 +3,6 @@ title: Decreto por el que se reconoce a las Tiras Bordadas en Punto de Lomillo, 
 slug: tabasco_decreto_por_el_que_se_reconoce_a_las_tiras_bordadas_en_punto_de_lomillo_como_pat_0ab478f9
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2024-05-11'
 articles: 5
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2024/05/Decreto-por-el-que-se-reconoce-a-las-Tiras-Bordadas-en-Punto-de-Lomillo-como-Patrimonio-Cultural-del-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco

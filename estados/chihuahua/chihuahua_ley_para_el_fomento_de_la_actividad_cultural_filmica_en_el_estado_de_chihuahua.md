@@ -3,6 +3,7 @@ title: Ley para el Fomento de la Actividad Cultural Fílmica en el Estado de Chi
 slug: chihuahua_ley_para_el_fomento_de_la_actividad_cultural_filmica_en_el_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2018-07-21'
 articles: 18
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1324.doc
 publisher: H. Congreso del Estado de Chihuahua

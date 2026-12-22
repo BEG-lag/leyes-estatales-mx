@@ -3,7 +3,7 @@ title: Ley de la Unidad de medida y actualización del Estado de Querétaro
 slug: queretaro_ley_de_la_unidad_de_medida_y_actualizacion_del_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2018-03-31'
+last_reform: '2017-09-01'
 articles: 4
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-037.pdf
 publisher: Legislatura del Estado de Querétaro

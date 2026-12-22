@@ -3,7 +3,7 @@ title: Ley del Instituto de Credito para los Trabajadores al Servicio del Gobier
 slug: morelos_ley_del_instituto_de_credito_para_los_trabajadores_al_servicio_del_gobierno_del__b7680c8b
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
+last_reform: '2023-10-18'
 articles: 66
 source: https://marcojuridico.morelos.gob.mx/documentos/2739/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

@@ -8,8 +8,9 @@ articles: 28
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-que-crea-Universidad-de-la-Chontalpa.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2015-05-07'
 ---
 
 # Ley que Crea la Universidad Estatal en la Región de la Chontalpa

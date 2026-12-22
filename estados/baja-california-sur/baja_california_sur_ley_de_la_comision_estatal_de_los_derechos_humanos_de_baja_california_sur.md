@@ -3,7 +3,7 @@ title: Ley de la Comisión Estatal de los Derechos Humanos de Baja California Su
 slug: baja_california_sur_ley_de_la_comision_estatal_de_los_derechos_humanos_de_baja_california_sur
 kind: ley
 jurisdiction: Baja California Sur
-last_reform: '2026-01-01'
+last_reform: '2025-11-21'
 articles: 106
 source: https://www.cbcs.gob.mx/LEYES-BCS/LComisionDerechosHumanosBCS.doc
 publisher: H. Congreso del Estado de Baja California Sur

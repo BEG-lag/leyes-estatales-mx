@@ -3,7 +3,7 @@ title: Ley Estatal de Educación
 slug: chihuahua_ley_estatal_de_educacion
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2025-07-09'
+last_reform: '2026-11-21'
 articles: 251
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1150.doc
 publisher: H. Congreso del Estado de Chihuahua

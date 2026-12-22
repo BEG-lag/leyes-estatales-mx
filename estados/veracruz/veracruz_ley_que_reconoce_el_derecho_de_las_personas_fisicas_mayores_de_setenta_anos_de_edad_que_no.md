@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2014-05-09'
 ---
 
 # Ley que reconoce el derecho de las personas físicas, mayores de setenta años de edad, que no tengan ingreso alguno y sin la protección de los sistemas de seguridad social del estado o de la federación, a recibir una pensión alimenticia del gobierno del Estado de Veracruz de Ignacio de la Llave

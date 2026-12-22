@@ -3,7 +3,7 @@ title: Ley de Cultura Física y Deporte del Estado de Chihuahua
 slug: chihuahua_ley_de_cultura_fisica_y_deporte_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2024-12-18'
+last_reform: '2026-05-27'
 articles: 156
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/24.doc
 publisher: H. Congreso del Estado de Chihuahua

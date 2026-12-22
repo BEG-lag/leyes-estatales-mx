@@ -3,7 +3,7 @@ title: Ley del Instituto Chihuahuense de Educación para Adultos
 slug: chihuahua_ley_del_instituto_chihuahuense_de_educacion_para_adultos
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2021-09-04'
+last_reform: '2025-10-29'
 articles: 27
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/111.doc
 publisher: H. Congreso del Estado de Chihuahua

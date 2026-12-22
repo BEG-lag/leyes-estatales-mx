@@ -3,13 +3,14 @@ title: Ley que Regula los Establecimientos dedicados a la Compraventa o Adquisic
 slug: guanajuato_ley_que_regula_los_establecimientos_dedicados_a_la_compraventa_o_adquisicion_de__2a9d6a05
 kind: ley
 jurisdiction: Guanajuato
-last_reform: '2020-09-01'
+last_reform: '2019-12-30'
 articles: 40
 source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/1605/LEY_REG_LOS_E_DEDIC_A_LA_CVENTA_V_AUT_D163_30dic19.doc
 publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2019-12-30'
 ---
 
 # Ley que Regula los Establecimientos dedicados a la Compraventa o Adquisición de Vehículos Automotores en Desuso y sus Autopartes, así como en los que se Comercializan, Manejan o Disponen de Metales para Reciclaje, para el Estado de Guanajuato

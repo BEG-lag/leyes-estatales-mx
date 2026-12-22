@@ -3,7 +3,7 @@ title: Ley de Protección de Datos Personales en Posesión de Sujetos Obligados 
 slug: baja_california_sur_ley_de_proteccion_de_datos_personales_en_posesion_de_sujetos_obligados_del_estad_914b990d
 kind: ley
 jurisdiction: Baja California Sur
-last_reform: '2026-01-01'
+last_reform: '2025-12-24'
 articles: 130
 source: https://www.cbcs.gob.mx/LEYES-BCS/LProteccionDatosPersonalesSujetosBCS-.doc
 publisher: H. Congreso del Estado de Baja California Sur

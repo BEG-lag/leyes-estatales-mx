@@ -3,7 +3,6 @@ title: Ley de Mejora Regulatoria para el Estado de Tabasco
 slug: tabasco_ley_de_mejora_regulatoria_para_el_estado_de_tabasco
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2019-05-18'
 articles: 88
 source: https://congresotabasco.gob.mx/wp-content/uploads/2026/07/Ley-de-Mejora-Regulatoria-del-Estado-de-Tabasco-y-sus-Municipios.pdf
 publisher: H. Congreso del Estado de Tabasco

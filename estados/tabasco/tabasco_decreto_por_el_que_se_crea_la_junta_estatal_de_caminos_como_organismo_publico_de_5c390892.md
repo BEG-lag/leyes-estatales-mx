@@ -3,7 +3,6 @@ title: Decreto por el que se crea la Junta Estatal de Caminos como Organismo Pú
 slug: tabasco_decreto_por_el_que_se_crea_la_junta_estatal_de_caminos_como_organismo_publico_de_5c390892
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2026-09-19'
 articles: 14
 source: https://congresotabasco.gob.mx/wp-content/uploads/2026/09/DECRETO-POR-EL-QUE-SE-CREA-LA-JUNTA-ESTATAL-DE-CAMINOS-COMO-ORGANISMO-PUBLICO-DESCENTRALIZADO.pdf
 publisher: H. Congreso del Estado de Tabasco

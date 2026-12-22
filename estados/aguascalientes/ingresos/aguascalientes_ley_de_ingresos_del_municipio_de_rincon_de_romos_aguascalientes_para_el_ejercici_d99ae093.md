@@ -3,13 +3,14 @@ title: Ley de Ingresos del Municipio de Rincón de Romos, Aguascalientes, para e
 slug: aguascalientes_ley_de_ingresos_del_municipio_de_rincon_de_romos_aguascalientes_para_el_ejercici_d99ae093
 kind: ley
 jurisdiction: Aguascalientes
-last_reform: '2026-01-01'
+last_reform: '2025-12-26'
 articles: 227
 source: https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/2536
 publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-26'
 audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 

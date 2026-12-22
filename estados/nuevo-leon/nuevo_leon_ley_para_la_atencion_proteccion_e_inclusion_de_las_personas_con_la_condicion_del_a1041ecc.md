@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-06-30'
 ---
 
 # Ley para la Atención, Protección e Inclusión de las Personas con la Condición del Espectro Autista y Otras Condiciones de la Neurodiversidad para el Estado de Nuevo León

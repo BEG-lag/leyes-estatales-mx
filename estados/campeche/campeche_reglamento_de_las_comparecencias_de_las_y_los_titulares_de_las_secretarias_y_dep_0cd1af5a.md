@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-08-09'
 ---
 
 # Reglamento de las Comparecencias de las y los Titulares de las Secretarías y Dependencias Centralizadas del Poder Ejecutivo del Estado de Campeche

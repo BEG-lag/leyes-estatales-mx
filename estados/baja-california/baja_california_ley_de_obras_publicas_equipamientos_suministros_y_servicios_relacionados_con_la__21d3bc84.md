@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-10-03'
 ---
 
 # Ley de Obras Públicas, Equipamientos, Suministros y Servicios Relacionados con la Misma del Estado de Baja California

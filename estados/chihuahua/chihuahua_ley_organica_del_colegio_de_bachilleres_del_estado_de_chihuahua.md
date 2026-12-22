@@ -3,7 +3,7 @@ title: Ley Orgánica del Colegio de Bachilleres del Estado de Chihuahua
 slug: chihuahua_ley_organica_del_colegio_de_bachilleres_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2012-02-22'
+last_reform: '2025-10-29'
 articles: 65
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/892.doc
 publisher: H. Congreso del Estado de Chihuahua

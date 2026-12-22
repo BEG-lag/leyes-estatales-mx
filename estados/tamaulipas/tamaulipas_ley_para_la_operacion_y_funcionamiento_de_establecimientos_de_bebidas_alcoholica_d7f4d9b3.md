@@ -3,13 +3,14 @@ title: Ley para la Operación y Funcionamiento de Establecimientos de Bebidas Al
 slug: tamaulipas_ley_para_la_operacion_y_funcionamiento_de_establecimientos_de_bebidas_alcoholica_d7f4d9b3
 kind: ley
 jurisdiction: Tamaulipas
-last_reform: '2026-01-01'
+last_reform: '2025-12-16'
 articles: 85
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20para%20la%20Operacion%20y%20Funcionamiento%2016-dic-2025-.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-16'
 ---
 
 # Ley para la Operación y Funcionamiento de Establecimientos de Bebidas Alcohólicas para el Estado de Tamaulipas

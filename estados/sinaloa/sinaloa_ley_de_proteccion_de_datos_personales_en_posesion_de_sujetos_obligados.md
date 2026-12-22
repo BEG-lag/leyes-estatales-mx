@@ -3,13 +3,14 @@ title: Ley de Protección de Datos Personales en Posesión de Sujetos Obligados
 slug: sinaloa_ley_de_proteccion_de_datos_personales_en_posesion_de_sujetos_obligados
 kind: ley
 jurisdiction: Sinaloa
-last_reform: '2019-04-29'
+last_reform: '2017-07-26'
 articles: 199
 source: https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Leyword_73.docx
 publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-07-26'
 ---
 
 # Ley de Protección de Datos Personales en Posesión de Sujetos Obligados

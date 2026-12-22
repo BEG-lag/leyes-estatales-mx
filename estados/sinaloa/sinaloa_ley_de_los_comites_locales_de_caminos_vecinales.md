@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1983-06-27'
 ---
 
 # Ley de los Comités Locales de Caminos Vecinales

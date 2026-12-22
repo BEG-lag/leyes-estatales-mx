@@ -3,7 +3,7 @@ title: Código Administrativo del Estado
 slug: chihuahua_codigo_administrativo_del_estado
 kind: codigo
 jurisdiction: Chihuahua
-last_reform: '2024-12-04'
+last_reform: '2026-08-29'
 articles: 453
 source: https://www.congresochihuahua2.gob.mx/biblioteca/codigos/archivosCodigos/66.docx
 publisher: H. Congreso del Estado de Chihuahua

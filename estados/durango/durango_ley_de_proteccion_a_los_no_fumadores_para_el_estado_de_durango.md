@@ -3,13 +3,14 @@ title: Ley de Protección a los No Fumadores para el Estado de Durango
 slug: durango_ley_de_proteccion_a_los_no_fumadores_para_el_estado_de_durango
 kind: ley
 jurisdiction: Durango
-last_reform: '2023-04-30'
+last_reform: '2026-11-15'
 articles: 33
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20PROTECCION%20A%20LOS%20NO%20FUMADORES.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2023-04-30'
 ---
 
 # Ley de Protección a los No Fumadores para el Estado de Durango

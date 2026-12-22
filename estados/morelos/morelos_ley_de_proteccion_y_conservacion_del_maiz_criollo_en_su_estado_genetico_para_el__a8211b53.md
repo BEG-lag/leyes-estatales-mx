@@ -3,7 +3,7 @@ title: Ley de Protección y Conservación del Maíz Criollo en su Estado Genéti
 slug: morelos_ley_de_proteccion_y_conservacion_del_maiz_criollo_en_su_estado_genetico_para_el__a8211b53
 kind: ley
 jurisdiction: Morelos
-last_reform: '2026-01-26'
+last_reform: '2025-12-24'
 articles: 39
 source: https://marcojuridico.morelos.gob.mx/documentos/2807/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

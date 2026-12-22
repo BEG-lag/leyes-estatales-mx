@@ -3,6 +3,7 @@ title: Ley de Ingresos del Municipio de San José Teacalco, para el ejercicio fi
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_san_jose_teacalco_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Tlaxcala
+last_reform: '2025-11-18'
 articles: 66
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m31.docx
 publisher: H. Congreso del Estado de Tlaxcala

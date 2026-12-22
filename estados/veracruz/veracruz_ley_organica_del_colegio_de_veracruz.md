@@ -8,8 +8,9 @@ articles: 34
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/LOCOLEGIOVER30072020.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2020-07-30'
 ---
 
 # Ley Orgánica del Colegio de Veracruz

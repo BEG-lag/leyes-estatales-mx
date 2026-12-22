@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-07-06'
 ---
 
 # Ley de los Derechos de las Niñas, Niños y Adolescentes para el Estado de Aguascalientes

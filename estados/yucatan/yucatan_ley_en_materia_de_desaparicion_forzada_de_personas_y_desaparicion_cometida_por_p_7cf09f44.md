@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-29'
 ---
 
 # Ley en Materia de Desaparición Forzada de Personas y Desaparición Cometida por Particulares para el Estado de Yucatán

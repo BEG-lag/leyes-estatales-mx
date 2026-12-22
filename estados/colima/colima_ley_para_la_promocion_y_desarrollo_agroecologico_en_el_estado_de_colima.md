@@ -8,8 +8,9 @@ articles: 37
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Ley_Promocion_Desarrollo_Agroecologico_05diciembre2026.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2023-06-24'
 ---
 
 # Ley para la Promoción y Desarrollo Agroecológico en el Estado de Colima

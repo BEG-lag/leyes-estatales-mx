@@ -8,7 +8,7 @@ articles: 17
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20Org%C3%A1nica%20del%20Organismo%20P%C3%BAblico%20Descentralizado%20Denominado%20Agencia%20de%20Coinversi%C3%B3n%20para%20el%20Desarrollo%20Sostenible%20de%20Jalisco%20(Coinvierte)-100323.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2021-12-31'
 ---

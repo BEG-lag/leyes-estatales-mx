@@ -3,7 +3,7 @@ title: Ley de Planeación del Estado de Zacatecas y Sus Municipios
 slug: zacatecas_ley_de_planeacion_del_estado_de_zacatecas_y_sus_municipios
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2018-09-08'
+last_reform: '2017-08-09'
 articles: 88
 source: https://www.congresozac.gob.mx/65/ley&cual=223&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

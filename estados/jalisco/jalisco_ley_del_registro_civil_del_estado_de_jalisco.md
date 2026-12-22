@@ -3,7 +3,7 @@ title: Ley del Registro Civil del Estado de Jalisco
 slug: jalisco_ley_del_registro_civil_del_estado_de_jalisco
 kind: ley
 jurisdiction: Jalisco
-last_reform: '2026-05-08'
+last_reform: '2025-06-14'
 articles: 157
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20del%20Registro%20Civil%20del%20Estado%20de%20Jalisco-190526.doc
 publisher: H. Congreso del Estado de Jalisco

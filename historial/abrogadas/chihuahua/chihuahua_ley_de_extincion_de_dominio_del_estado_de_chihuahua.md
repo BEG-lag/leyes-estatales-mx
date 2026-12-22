@@ -3,7 +3,7 @@ title: Ley de Extinción de Dominio del Estado de Chihuahua
 slug: chihuahua_ley_de_extincion_de_dominio_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2016-06-13'
+last_reform: '2016-06-18'
 articles: 71
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/536.docx
 publisher: H. Congreso del Estado de Chihuahua

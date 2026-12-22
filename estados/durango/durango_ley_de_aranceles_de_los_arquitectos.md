@@ -3,13 +3,14 @@ title: Ley de Aranceles de los Arquitectos
 slug: durango_ley_de_aranceles_de_los_arquitectos
 kind: ley
 jurisdiction: Durango
-last_reform: '2017-03-05'
+last_reform: '2017-03-19'
 articles: 23
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20ARANCELES%20DE%20LOS%20ARQUITECTOS.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2017-03-05'
 audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 

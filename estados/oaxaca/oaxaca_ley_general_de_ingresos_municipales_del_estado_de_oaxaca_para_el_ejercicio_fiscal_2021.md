@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-12-26'
 ---
 
 # Ley General de Ingresos Municipales del Estado de Oaxaca para el Ejercicio Fiscal 2021

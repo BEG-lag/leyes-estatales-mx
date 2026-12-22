@@ -3,7 +3,7 @@ title: Ley de Responsabilidades de los Servidores Públicos en materia de juicio
 slug: durango_ley_de_responsabilidades_de_los_servidores_publicos_en_materia_de_juicio_politic_8ac7bd2e
 kind: ley
 jurisdiction: Durango
-last_reform: '2019-07-11'
+last_reform: '2026-10-29'
 articles: 53
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20RESPONSABILIDADES%20DE%20LOS%20SERVIDORES%20PUBLICOS%20(NUEVA).docx
 publisher: H. Congreso del Estado de Durango

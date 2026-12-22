@@ -3,7 +3,7 @@ title: Ley que erige en municipio libre a la Comisaría de San Ignacio Río Muer
 slug: sonora_ley_que_erige_en_municipio_libre_a_la_comisaria_de_san_ignacio_rio_muerto
 kind: ley
 jurisdiction: Sonora
-last_reform: '2007-03-02'
+last_reform: '1997-03-10'
 articles: 4
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/a_5pnKZobIaxd1wLA9NEr7iGJavSkgyn.doc
 publisher: H. Congreso del Estado de Sonora

@@ -3,7 +3,7 @@ title: Ley para el Fomento, Aprovechamiento y Desarrollo de Eficiencia Energéti
 slug: chihuahua_ley_para_el_fomento_aprovechamiento_y_desarrollo_de_eficiencia_energetica_y_de_e_db30749d
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2017-06-03'
+last_reform: '2018-01-20'
 articles: 26
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/890.doc
 publisher: H. Congreso del Estado de Chihuahua

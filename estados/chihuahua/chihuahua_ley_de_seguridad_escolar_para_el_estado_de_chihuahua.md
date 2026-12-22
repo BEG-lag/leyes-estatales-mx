@@ -3,7 +3,7 @@ title: Ley de Seguridad Escolar para el Estado de Chihuahua
 slug: chihuahua_ley_de_seguridad_escolar_para_el_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2016-10-03'
+last_reform: '2026-05-27'
 articles: 38
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/103.doc
 publisher: H. Congreso del Estado de Chihuahua

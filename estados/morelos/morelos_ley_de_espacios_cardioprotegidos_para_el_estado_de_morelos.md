@@ -3,7 +3,7 @@ title: Ley de Espacios Cardioprotegidos para el Estado de Morelos
 slug: morelos_ley_de_espacios_cardioprotegidos_para_el_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2025-10-13'
+last_reform: '2025-10-01'
 articles: 19
 source: https://marcojuridico.morelos.gob.mx/documentos/2849/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

@@ -3,7 +3,7 @@ title: Ley del Instituto Chihuahuense de Infraestructura Física Educativa
 slug: chihuahua_ley_del_instituto_chihuahuense_de_infraestructura_fisica_educativa
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2024-10-05'
+last_reform: '2026-08-08'
 articles: 32
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/115.doc
 publisher: H. Congreso del Estado de Chihuahua

@@ -10,6 +10,7 @@ publisher: Legislatura del Estado de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-12-20'
 ---
 
 # Ley de Depósito Legal para el Estado de México

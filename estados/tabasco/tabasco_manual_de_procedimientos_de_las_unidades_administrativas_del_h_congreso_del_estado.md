@@ -3,13 +3,14 @@ title: Manual de Procedimientos de las Unidades Administrativas del H. Congreso 
 slug: tabasco_manual_de_procedimientos_de_las_unidades_administrativas_del_h_congreso_del_estado
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2021-12-31'
+last_reform: '2008-12-03'
 articles: 1
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2022/02/6912D_Manual_Procedimientos.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2021-12-31'
 ---
 
 # Manual de Procedimientos de las Unidades Administrativas del H. Congreso del Estado

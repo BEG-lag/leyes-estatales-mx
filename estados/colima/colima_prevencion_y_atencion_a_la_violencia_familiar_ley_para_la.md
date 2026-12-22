@@ -8,8 +8,9 @@ articles: 57
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/prevencion_violencia_familar_16septiembre2023.doc
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '1998-02-14'
 numbering_gaps:
   missing: 1
   duplicated: 0

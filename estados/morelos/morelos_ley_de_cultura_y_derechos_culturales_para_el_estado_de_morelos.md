@@ -3,7 +3,7 @@ title: Ley de Cultura y Derechos Culturales para el Estado de Morelos
 slug: morelos_ley_de_cultura_y_derechos_culturales_para_el_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2009-04-30'
 articles: 71
 source: https://marcojuridico.morelos.gob.mx/documentos/2855/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

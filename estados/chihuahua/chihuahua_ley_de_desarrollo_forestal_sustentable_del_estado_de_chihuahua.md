@@ -3,6 +3,7 @@ title: Ley de Desarrollo Forestal Sustentable del Estado de Chihuahua
 slug: chihuahua_ley_de_desarrollo_forestal_sustentable_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2026-04-15'
 articles: 96
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1330.doc
 publisher: H. Congreso del Estado de Chihuahua

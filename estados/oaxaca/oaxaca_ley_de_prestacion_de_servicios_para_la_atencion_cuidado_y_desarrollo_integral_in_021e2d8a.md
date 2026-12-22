@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-10-17'
 ---
 
 # Ley de Prestación de Servicios para la atención, cuidado y desarrollo integral infantil del Estado de Oaxaca

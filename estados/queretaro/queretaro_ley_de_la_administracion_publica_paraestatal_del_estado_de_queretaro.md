@@ -3,7 +3,7 @@ title: Ley de la Administración Pública Paraestatal del Estado de Querétaro
 slug: queretaro_ley_de_la_administracion_publica_paraestatal_del_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2024-01-01'
+last_reform: '2023-12-27'
 articles: 65
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-034.pdf
 publisher: Legislatura del Estado de Querétaro

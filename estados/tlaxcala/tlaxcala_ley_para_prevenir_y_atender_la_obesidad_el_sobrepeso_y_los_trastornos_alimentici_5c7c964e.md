@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-12-27'
 ---
 
 # Ley para Prevenir y Atender la Obesidad, el Sobrepeso y los Trastornos Alimenticios en el Estado Tlaxcala

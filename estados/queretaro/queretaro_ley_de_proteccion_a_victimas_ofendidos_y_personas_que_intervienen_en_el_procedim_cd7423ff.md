@@ -3,7 +3,7 @@ title: Ley de Protección a Víctimas, Ofendidos y Personas que Intervienen en e
 slug: queretaro_ley_de_proteccion_a_victimas_ofendidos_y_personas_que_intervienen_en_el_procedim_cd7423ff
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2025-01-01'
+last_reform: '2024-09-27'
 articles: 135
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-049.pdf
 publisher: Legislatura del Estado de Querétaro

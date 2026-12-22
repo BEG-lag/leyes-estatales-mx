@@ -8,8 +8,9 @@ articles: 68
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Entidades_Paraestatales_05mar2022.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2021-10-09'
 ---
 
 # Ley de Entidades Paraestatales del Estado de Colima

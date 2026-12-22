@@ -3,7 +3,6 @@ title: Ley de Protección de Datos Personales en Posesión de Sujetos Obligados 
 slug: tabasco_ley_de_proteccion_de_datos_personales_en_posesion_de_sujetos_obligados_del_estad_c05a8d4e
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2025-06-14'
 articles: 142
 source: https://congresotabasco.gob.mx/wp-content/uploads/2025/06/Ley-de-Proteccion-de-Datos-Personales-en-Posesion-de-Sujetos-Obligados-del-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco

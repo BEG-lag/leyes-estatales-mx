@@ -3,13 +3,14 @@ title: Ley para Prevenir y Sancionar la Tortura y otros Tratos Crueles, Inhumano
 slug: colima_prevenir_y_sancionar_la_tortura_y_otros_tratos_crueles_inhumanos_o_degradantes_ley_para_ul
 kind: otro
 jurisdiction: Colima
-last_reform: '2015-09-29'
+last_reform: '2015-04-04'
 articles: 19
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Tortura_ y_otros_Tratos_Crueles_04abril2015.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2014-10-25'
 ---
 
 # Ley para Prevenir y Sancionar la Tortura y otros Tratos Crueles, Inhumanos o Degradantes

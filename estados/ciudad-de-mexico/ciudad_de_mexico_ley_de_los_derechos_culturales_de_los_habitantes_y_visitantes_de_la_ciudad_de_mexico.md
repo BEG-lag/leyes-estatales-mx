@@ -10,6 +10,7 @@ publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-03-27'
 ---
 
 # Ley de los Derechos Culturales de los Habitantes y Visitantes de la Ciudad de México

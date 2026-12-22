@@ -3,13 +3,14 @@ title: Ley Orgánica de la Procuraduría Fiscal
 slug: sinaloa_ley_organica_de_la_procuraduria_fiscal
 kind: ley
 jurisdiction: Sinaloa
-last_reform: '2018-04-01'
+last_reform: '2017-12-22'
 articles: 15
 source: https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Leyword_96.docx
 publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-12-22'
 ---
 
 # Ley Orgánica de la Procuraduría Fiscal

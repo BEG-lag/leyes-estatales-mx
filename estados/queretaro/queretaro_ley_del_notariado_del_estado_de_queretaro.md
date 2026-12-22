@@ -3,7 +3,7 @@ title: Ley del Notariado del Estado de Querétaro
 slug: queretaro_ley_del_notariado_del_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2025-01-01'
+last_reform: '2024-09-20'
 articles: 185
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-070.pdf
 publisher: Legislatura del Estado de Querétaro

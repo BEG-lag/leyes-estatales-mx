@@ -3,7 +3,7 @@ title: Ley para el Control de la Contaminación Derivada del Uso de Productos De
 slug: zacatecas_ley_para_el_control_de_la_contaminacion_derivada_del_uso_de_productos_desechable_36bd14ac
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2022-04-01'
+last_reform: '2021-06-05'
 articles: 30
 source: https://www.congresozac.gob.mx/65/ley&cual=340&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

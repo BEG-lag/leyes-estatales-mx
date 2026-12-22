@@ -3,13 +3,14 @@ title: Ley del Servicio de Administración Fiscal del Estado de Campeche
 slug: campeche_ley_del_servicio_de_administracion_fiscal_del_estado_de_campeche
 kind: ley
 jurisdiction: Campeche
-last_reform: '2024-01-01'
+last_reform: '2023-12-29'
 articles: 24
 source: https://legislacion.congresocam.gob.mx/~documents/leyes/ley-del-servicio-de-administracion-fiscal/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-12-29'
 ---
 
 # Ley del Servicio de Administración Fiscal del Estado de Campeche

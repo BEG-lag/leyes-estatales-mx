@@ -3,7 +3,7 @@ title: Ley de los Derechos y Defensa del Contribuyente del Estado de Zacatecas y
 slug: zacatecas_ley_de_los_derechos_y_defensa_del_contribuyente_del_estado_de_zacatecas_y_sus_municipios
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2020-04-30'
+last_reform: '2019-12-28'
 articles: 50
 source: https://www.congresozac.gob.mx/65/ley&cual=208&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

@@ -3,7 +3,7 @@ title: Ley Orgánica del Tribunal Estatal de Justicia Administrativa
 slug: chihuahua_ley_organica_del_tribunal_estatal_de_justicia_administrativa
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2023-10-24'
+last_reform: '2026-04-15'
 articles: 38
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1405.doc
 publisher: H. Congreso del Estado de Chihuahua

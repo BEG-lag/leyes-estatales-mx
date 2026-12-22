@@ -3,7 +3,7 @@ title: Ley de Ingresos del Municipio de Yauhquemehcan, para el ejercicio fiscal 
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_yauhquemehcan_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Tlaxcala
-last_reform: '2026-02-01'
+last_reform: '2025-11-14'
 articles: 80
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m58.docx
 publisher: H. Congreso del Estado de Tlaxcala

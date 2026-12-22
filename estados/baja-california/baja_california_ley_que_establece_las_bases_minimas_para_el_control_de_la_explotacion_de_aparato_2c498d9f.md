@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2013-01-11'
 ---
 
 # Ley que Establece las Bases Mínimas para el Control de la Explotación de Aparatos Mecánicos, Electrónicos, Electromecánicos y Musicales para el Estado de Baja California

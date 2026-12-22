@@ -3,7 +3,7 @@ title: Ley del Colegio de Educación Profesional Técnica del Estado de Chihuahu
 slug: chihuahua_ley_del_colegio_de_educacion_profesional_tecnica_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2016-10-03'
+last_reform: '2019-03-13'
 articles: 32
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/109.doc
 publisher: H. Congreso del Estado de Chihuahua

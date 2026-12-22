@@ -3,13 +3,14 @@ title: Ley de Justicia Alternativa del Estado de Baja California
 slug: baja_california_ley_de_justicia_alternativa_del_estado_de_baja_california
 kind: ley
 jurisdiction: Baja California
-last_reform: '2026-08-18'
+last_reform: '2026-02-13'
 articles: 147
 source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_V/20260213_LEYJUSTICIAALTERNATIVA-2.DOC
 publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-02-13'
 ---
 
 # Ley de Justicia Alternativa del Estado de Baja California

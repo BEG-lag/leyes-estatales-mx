@@ -3,13 +3,14 @@ title: Código Fiscal Municipal
 slug: sinaloa_codigo_fiscal_municipal
 kind: codigo
 jurisdiction: Sinaloa
-last_reform: '2018-04-01'
+last_reform: '2018-03-16'
 articles: 221
 source: https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Leyword_6.docx
 publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2017-12-22'
 ---
 
 # Código Fiscal Municipal

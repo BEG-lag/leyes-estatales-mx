@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-06-22'
 ---
 
 # Ley que Establece el Deposito Legal para la Preservacion del Patrimonio BIbliografico y Documental del Estado de San Luis Potosi

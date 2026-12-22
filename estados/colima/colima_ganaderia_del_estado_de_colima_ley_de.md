@@ -8,8 +8,9 @@ articles: 151
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/ganaderia_22nov2016.doc
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2011-11-12'
 ---
 
 # Ley de Ganadería del Estado de Colima

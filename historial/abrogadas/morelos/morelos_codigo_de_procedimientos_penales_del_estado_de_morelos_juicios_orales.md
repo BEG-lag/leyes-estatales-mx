@@ -3,13 +3,14 @@ title: Código de Procedimientos Penales del Estado de Morelos (Juicios Orales)
 slug: morelos_codigo_de_procedimientos_penales_del_estado_de_morelos_juicios_orales
 kind: codigo
 jurisdiction: Morelos
-last_reform: '2024-11-05'
+last_reform: '2014-10-08'
 articles: 467
 source: https://marcojuridico.morelos.gob.mx/documentos/1777/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2024-11-05'
 audit_note: Código Nacional de Procedimientos Penales (DOF 2014-03-05) abrogó las leyes locales de esta materia. Puede seguir rigiendo asuntos anteriores.
 superseded_by: Código Nacional de Procedimientos Penales
 ---

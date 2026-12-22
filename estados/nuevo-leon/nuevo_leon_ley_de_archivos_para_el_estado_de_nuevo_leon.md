@@ -3,7 +3,7 @@ title: Ley de Archivos para el Estado de Nuevo León
 slug: nuevo_leon_ley_de_archivos_para_el_estado_de_nuevo_leon
 kind: ley
 jurisdiction: Nuevo León
-last_reform: '2021-12-15'
+last_reform: '2019-11-04'
 articles: 105
 source: https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY%20DE%20ARCHIVOS%20PARA%20EL%20ESTADO%20DE%20NUEVO%20LEON.doc
 publisher: H. Congreso del Estado de Nuevo León

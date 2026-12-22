@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-12-12'
 ---
 
 # Reglamento para la Transparencia y el Acceso a la Información Pública del H. Congreso del Estado de Durango

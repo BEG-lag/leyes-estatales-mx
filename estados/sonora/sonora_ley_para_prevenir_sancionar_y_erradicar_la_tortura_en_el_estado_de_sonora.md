@@ -3,7 +3,7 @@ title: Ley para Prevenir, Sancionar y Erradicar la Tortura en el Estado de Sonor
 slug: sonora_ley_para_prevenir_sancionar_y_erradicar_la_tortura_en_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2017-09-26'
+last_reform: '2017-08-03'
 articles: 14
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/qJm_RL6GTTbFkVbvCDe0kV4kCcmioZEy.doc
 publisher: H. Congreso del Estado de Sonora

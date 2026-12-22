@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2019-06-17'
 ---
 
 # Código de Ética para los Servidores Públicos del Poder Legislativo del Estado de Aguascalientes

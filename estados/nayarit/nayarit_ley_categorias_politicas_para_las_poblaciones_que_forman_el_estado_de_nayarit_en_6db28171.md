@@ -3,6 +3,7 @@ title: Ley Categorías Políticas para las Poblaciones que forman el Estado de N
 slug: nayarit_ley_categorias_politicas_para_las_poblaciones_que_forman_el_estado_de_nayarit_en_6db28171
 kind: ley
 jurisdiction: Nayarit
+last_reform: '1926-01-28'
 articles: 14
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/categorias_politicas_para_las_poblaciones_que_forman_el_estado_de_nayarit_en_relacion_con_su_division_politica_territorial_ley_de.doc
 publisher: H. Congreso del Estado de Nayarit

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1933-12-23'
 ---
 
 # Ley que establece el Archivo General de Notarías y del Registro Público de la Propiedad perteneciente al Estado

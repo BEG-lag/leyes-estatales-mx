@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2021-10-12'
 audit_note: 'Abrogada por: Ley de Salud Mental y Adicciones para el Estado de Puebla (2024-08-15)'
 ---
 

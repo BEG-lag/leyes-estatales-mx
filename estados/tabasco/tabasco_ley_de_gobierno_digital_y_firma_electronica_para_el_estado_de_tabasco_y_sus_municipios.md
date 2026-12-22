@@ -3,13 +3,14 @@ title: Ley de Gobierno Digital y Firma Electrónica para el Estado de Tabasco y 
 slug: tabasco_ley_de_gobierno_digital_y_firma_electronica_para_el_estado_de_tabasco_y_sus_municipios
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2026-01-01'
+last_reform: '2025-12-24'
 articles: 83
 source: https://congresotabasco.gob.mx/wp-content/uploads/2025/12/Ley-de-Gobierno-Digital-y-Firma-Electronica-para-el-Estado-de-Tabasco-y-sus-Municipios.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-24'
 ---
 
 # Ley de Gobierno Digital y Firma Electrónica para el Estado de Tabasco y sus Municipios

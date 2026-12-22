@@ -3,7 +3,7 @@ title: Ley Estatal de Protección Civil de Morelos
 slug: morelos_ley_estatal_de_proteccion_civil_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
+last_reform: '2020-04-24'
 articles: 216
 source: https://marcojuridico.morelos.gob.mx/documentos/2829/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

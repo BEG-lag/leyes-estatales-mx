@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-10-08'
 ---
 
 # Ley para la Protección y Bienestar de los Animales de Compañía del Estado de Colima

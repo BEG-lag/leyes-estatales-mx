@@ -3,7 +3,7 @@ title: Ley del Deporte y Cultura Física del Estado de Morelos
 slug: morelos_ley_del_deporte_y_cultura_fisica_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
+last_reform: '2024-05-15'
 articles: 165
 source: https://marcojuridico.morelos.gob.mx/documentos/2805/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

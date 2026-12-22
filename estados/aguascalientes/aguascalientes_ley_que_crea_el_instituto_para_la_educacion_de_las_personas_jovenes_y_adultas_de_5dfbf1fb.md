@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1999-08-01'
 ---
 
 # Ley que Crea el Instituto para la Educación de las Personas Jóvenes y Adultas de Aguascalientes

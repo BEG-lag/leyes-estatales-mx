@@ -3,7 +3,7 @@ title: Ley para la Estabilización y Balance Financiero de los Municipios del Es
 slug: zacatecas_ley_para_la_estabilizacion_y_balance_financiero_de_los_municipios_del_estado_de_zacatecas
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2025-08-07'
+last_reform: '2025-08-06'
 articles: 57
 source: https://www.congresozac.gob.mx/65/ley&cual=377&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

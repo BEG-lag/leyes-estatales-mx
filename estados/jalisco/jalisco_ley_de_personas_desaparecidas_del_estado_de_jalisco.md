@@ -3,7 +3,7 @@ title: Ley de Personas Desaparecidas del Estado de Jalisco
 slug: jalisco_ley_de_personas_desaparecidas_del_estado_de_jalisco
 kind: ley
 jurisdiction: Jalisco
-last_reform: '2025-07-17'
+last_reform: '2025-09-06'
 articles: 129
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20de%20Personas%20Desaparecidas%20del%20Estado%20de%20Jalisco-110826.doc
 publisher: H. Congreso del Estado de Jalisco

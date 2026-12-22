@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-05-03'
 ---
 
 # Ley de Prevención y Asistencia para la Atención de las Adicciones del Estado de Durango

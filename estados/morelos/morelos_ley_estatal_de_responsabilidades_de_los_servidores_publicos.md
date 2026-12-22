@@ -3,7 +3,7 @@ title: Ley Estatal de Responsabilidades de los Servidores Públicos
 slug: morelos_ley_estatal_de_responsabilidades_de_los_servidores_publicos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
+last_reform: '2017-07-19'
 articles: 82
 source: https://marcojuridico.morelos.gob.mx/documentos/2799/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

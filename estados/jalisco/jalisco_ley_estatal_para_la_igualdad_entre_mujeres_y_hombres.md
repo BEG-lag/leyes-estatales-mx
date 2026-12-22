@@ -8,7 +8,7 @@ articles: 85
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20Estatal%20para%20la%20Igualdad%20entre%20Mujeres%20y%20Hombres-310826.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2022-04-21'
 ---

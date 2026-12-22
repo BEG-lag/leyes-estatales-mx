@@ -10,6 +10,7 @@ publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2019-11-15'
 ---
 
 # Ley Orgánica de la Sala Constitucional del Poder Judicial de la Ciudad de México

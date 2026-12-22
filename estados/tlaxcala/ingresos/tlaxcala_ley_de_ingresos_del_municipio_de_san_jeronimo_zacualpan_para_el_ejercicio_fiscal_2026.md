@@ -3,6 +3,7 @@ title: Ley de Ingresos del Municipio de San Jerónimo Zacualpan, para el ejercic
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_san_jeronimo_zacualpan_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Tlaxcala
+last_reform: '2025-11-14'
 articles: 59
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m30.docx
 publisher: H. Congreso del Estado de Tlaxcala

@@ -3,12 +3,12 @@ title: Ley Orgánica de la Administración Pública para el Estado Libre y Sober
 slug: morelos_ley_organica_de_la_administracion_publica_para_el_estado_libre_y_soberano_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2026-03-26'
+last_reform: '2026-03-25'
 articles: 106
 source: https://marcojuridico.morelos.gob.mx/documentos/2821/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2026-03-26'
 ---

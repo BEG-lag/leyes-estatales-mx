@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-12-22'
 ---
 
 # Ley de Declaración Especial de Ausencia para el Estado de Guanajuato

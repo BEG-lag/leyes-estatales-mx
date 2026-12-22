@@ -3,13 +3,14 @@ title: Ley de Presupuesto y Gasto Público Responsable del Estado de Puebla
 slug: puebla_ley_de_presupuesto_y_gasto_publico_responsable_del_estado_de_puebla
 kind: ley
 jurisdiction: Puebla
-last_reform: '2026-01-01'
+last_reform: '2025-11-20'
 articles: 142
 source: https://ojp.puebla.gob.mx/media/k2/attachments/Ley_de_Presupuesto_y_Gasto_P%C3%BAblico_Responsable_del_Estado_de_Puebla_3EV_20112025.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-11-20'
 ---
 
 # Ley de Presupuesto y Gasto Público Responsable del Estado de Puebla

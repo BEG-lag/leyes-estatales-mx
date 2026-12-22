@@ -10,6 +10,7 @@ publisher: Legislatura del Estado de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-11-09'
 ---
 
 # Ley de Acceso de las Mujeres a una Vida Libre de Violencia del Estado de México

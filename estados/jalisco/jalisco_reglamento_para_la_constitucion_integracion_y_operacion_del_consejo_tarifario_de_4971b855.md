@@ -8,7 +8,7 @@ articles: 36
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20para%20la%20Constituci%C3%B3n,%20Integraci%C3%B3n%20y%20Operaci%C3%B3n%20SIAPA%20Chapala.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2013-08-31'
 ---

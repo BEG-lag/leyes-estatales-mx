@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-06-14'
 ---
 
 # Ley para la Inclusion de las Personas con Discapacidad del Estado de Chiapas

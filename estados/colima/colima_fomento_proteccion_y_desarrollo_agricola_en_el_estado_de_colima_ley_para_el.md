@@ -8,8 +8,9 @@ articles: 46
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/agricola_07may2022.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2006-09-23'
 ---
 
 # Ley para el Fomento, Protección y Desarrollo Agrícola en el Estado de Colima

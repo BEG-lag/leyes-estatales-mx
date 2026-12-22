@@ -8,7 +8,7 @@ articles: 24
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20para%20la%20Contrataci%C3%B3n%20y%20el%20Desempe%C3%B1o%20del%20Personal%20Supernumerario%20del%20Poder%20Legislativo%20del%20Estado%20de%20Jalisco.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2018-10-27'
 ---

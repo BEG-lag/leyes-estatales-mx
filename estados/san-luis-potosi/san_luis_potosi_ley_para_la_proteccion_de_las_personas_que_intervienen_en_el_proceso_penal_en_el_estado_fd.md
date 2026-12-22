@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-05-22'
 ---
 
 # Ley para la Proteccion de las Personas que Intervienen en el Proceso Penal en el Estado fde San Luis Potosi

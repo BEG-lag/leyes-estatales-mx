@@ -3,13 +3,14 @@ title: Ley Orgánica de la Procuraduría de la Defensa del Menor y la Familia de
 slug: sonora_ley_organica_de_la_procuraduria_de_la_defensa_del_menor_y_la_familia_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2008-09-30'
+last_reform: '2008-09-25'
 articles: 32
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/N3ZsQD51Dtg_vMwfo1gw4hgtzLY0Ugyl.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2008-09-30'
 ---
 
 # Ley Orgánica de la Procuraduría de la Defensa del Menor y la Familia del Estado de Sonora

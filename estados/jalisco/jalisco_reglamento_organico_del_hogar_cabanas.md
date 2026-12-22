@@ -8,7 +8,7 @@ articles: 182
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20Org%C3%A1nico%20del%20Hogar%20Caba%C3%B1as.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2012-09-13'
 ---

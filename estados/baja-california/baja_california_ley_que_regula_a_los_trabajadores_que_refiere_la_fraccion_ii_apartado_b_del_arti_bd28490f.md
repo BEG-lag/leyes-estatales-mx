@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-03-11'
 ---
 
 # Ley que Regula a los Trabajadores que Refiere la Fracción II, Apartado B, del Artículo 99 de la Constitución Política del Estado Libre y Soberano de Baja California, en Materia de Seguridad Social

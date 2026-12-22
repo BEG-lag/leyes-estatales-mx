@@ -3,7 +3,6 @@ title: Ley Número 278 para la Prevención Social de la Violencia y la Delincuen
 slug: guerrero_ley_numero_278_para_la_prevencion_social_de_la_violencia_y_la_delincuencia_con_p_5c06b653
 kind: ley
 jurisdiction: Guerrero
-last_reform: '2019-12-05'
 articles: 49
 source: https://congresogro.gob.mx/legislacion/ordinarias/ARCHI/LEY-PARA-LA-PREVENCION-Y-ATENCION-DEL-CANCER-DE-MAMA-DEL-ESTADO-DE-GUERRERO-260-2024-03-12.pdf
 publisher: H. Congreso del Estado de Guerrero

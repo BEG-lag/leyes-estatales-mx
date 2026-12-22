@@ -8,7 +8,7 @@ articles: 117
 source: https://marcojuridico.morelos.gob.mx/documentos/2764/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2026-10-07'
 ---

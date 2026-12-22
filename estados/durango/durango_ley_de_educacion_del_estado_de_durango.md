@@ -3,13 +3,14 @@ title: Ley de Educación del Estado de Durango
 slug: durango_ley_de_educacion_del_estado_de_durango
 kind: ley
 jurisdiction: Durango
-last_reform: '2026-06-07'
+last_reform: '2026-10-29'
 articles: 230
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20EDUCACION.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-07'
 ---
 
 # Ley de Educación del Estado de Durango

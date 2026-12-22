@@ -3,7 +3,7 @@ title: Ley de la Universidad Politécnica de Chihuahua
 slug: chihuahua_ley_de_la_universidad_politecnica_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2016-10-03'
+last_reform: '2025-10-29'
 articles: 49
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/88.doc
 publisher: H. Congreso del Estado de Chihuahua

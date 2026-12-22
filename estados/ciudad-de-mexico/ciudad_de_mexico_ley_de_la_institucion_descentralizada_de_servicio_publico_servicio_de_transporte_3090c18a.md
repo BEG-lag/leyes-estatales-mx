@@ -10,6 +10,7 @@ publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1956-01-04'
 ---
 
 # Ley de la Institución Descentralizada de Servicio Público "Servicio de Transportes Eléctricos del Distrito Federal

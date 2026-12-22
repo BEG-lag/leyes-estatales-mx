@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-05-27'
 ---
 
 # Decreto que aprueba y establece el día 14 de noviembre de cada año, como el “DÍA ESTATAL DE LAS Y LOS PROFESIONALES INMOBILIARIOS”

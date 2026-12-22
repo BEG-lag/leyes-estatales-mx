@@ -8,8 +8,9 @@ articles: 10
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/06%20Ley%20Constitutiva%20de%20la%20Universidad%20Autonoma%20de%20Tamaulipas%2015feb23.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2023-02-15'
 ---
 
 # Ley Constitutiva de la Universidad Autónoma de Tamaulipas

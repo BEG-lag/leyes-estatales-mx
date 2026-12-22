@@ -3,7 +3,7 @@ title: Ley de Ciencia y Tecnología del Estado de Durango
 slug: durango_ley_de_ciencia_y_tecnologia_del_estado_de_durango
 kind: ley
 jurisdiction: Durango
-last_reform: '2025-04-24'
+last_reform: '2026-11-15'
 articles: 69
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20CIENCIA%20Y%20TECNOLOGIA.docx
 publisher: H. Congreso del Estado de Durango

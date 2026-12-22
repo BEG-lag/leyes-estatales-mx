@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1963-12-21'
 ---
 
 # Ley de Campaña para la Erradicación de la Garrapata en la Ganadería del Estado

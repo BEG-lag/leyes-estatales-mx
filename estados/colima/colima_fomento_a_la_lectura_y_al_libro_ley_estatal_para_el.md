@@ -8,8 +8,9 @@ articles: 34
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/fomento_libro_24mar2018.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2006-09-02'
 ---
 
 # Ley Estatal para el Fomento a la Lectura y al Libro

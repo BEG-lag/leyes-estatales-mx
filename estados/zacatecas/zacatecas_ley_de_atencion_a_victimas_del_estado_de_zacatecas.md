@@ -3,7 +3,7 @@ title: Ley de Atención a Víctimas del Estado de Zacatecas
 slug: zacatecas_ley_de_atencion_a_victimas_del_estado_de_zacatecas
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2014-12-14'
+last_reform: '2014-12-13'
 articles: 103
 source: https://www.congresozac.gob.mx/65/ley&cual=196&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

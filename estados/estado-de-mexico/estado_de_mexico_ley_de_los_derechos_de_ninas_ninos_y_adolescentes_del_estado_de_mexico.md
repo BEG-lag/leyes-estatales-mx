@@ -10,6 +10,7 @@ publisher: Legislatura del Estado de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-20'
 ---
 
 # Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de México

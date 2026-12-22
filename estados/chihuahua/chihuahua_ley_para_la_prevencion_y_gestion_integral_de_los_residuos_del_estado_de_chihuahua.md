@@ -3,7 +3,7 @@ title: Ley para la Prevención y Gestión Integral de los Residuos del Estado de
 slug: chihuahua_ley_para_la_prevencion_y_gestion_integral_de_los_residuos_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2019-08-29'
+last_reform: '2018-10-20'
 articles: 77
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/970.doc
 publisher: H. Congreso del Estado de Chihuahua

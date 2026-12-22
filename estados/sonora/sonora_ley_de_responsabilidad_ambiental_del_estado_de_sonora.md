@@ -3,7 +3,7 @@ title: Ley de Responsabilidad Ambiental del Estado de Sonora
 slug: sonora_ley_de_responsabilidad_ambiental_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2021-05-26'
+last_reform: '2021-03-29'
 articles: 52
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/VoBD4PRYnY5tzHRzlXqudxtIYRjJhNY.doc
 publisher: H. Congreso del Estado de Sonora

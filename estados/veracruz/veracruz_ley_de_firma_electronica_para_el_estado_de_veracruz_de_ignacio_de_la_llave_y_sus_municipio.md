@@ -3,7 +3,7 @@ title: Ley de Firma Electrónica para el Estado de Veracruz de Ignacio de la Lla
 slug: veracruz_ley_de_firma_electronica_para_el_estado_de_veracruz_de_ignacio_de_la_llave_y_sus_municipio
 kind: ley
 jurisdiction: Veracruz
-last_reform: '2015-05-25'
+last_reform: '2015-05-26'
 articles: 23
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/FELECTRO250515.pdf
 publisher: H. Congreso del Estado de Veracruz

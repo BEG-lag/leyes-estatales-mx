@@ -3,7 +3,7 @@ title: Ley Orgánica del Instituto de Desarrollo y Fortalecimiento Municipal del
 slug: morelos_ley_organica_del_instituto_de_desarrollo_y_fortalecimiento_municipal_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2025-10-13'
+last_reform: '2025-10-01'
 articles: 23
 source: https://marcojuridico.morelos.gob.mx/documentos/2737/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

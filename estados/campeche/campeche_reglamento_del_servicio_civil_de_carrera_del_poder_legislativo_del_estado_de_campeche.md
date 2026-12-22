@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2000-07-03'
 ---
 
 # Reglamento del Servicio Civil de Carrera del Poder Legislativo del Estado de Campeche

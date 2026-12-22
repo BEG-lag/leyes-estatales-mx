@@ -3,7 +3,7 @@ title: Ley del Servicio Profesional de Carrera en la Administración Pública de
 slug: sonora_ley_del_servicio_profesional_de_carrera_en_la_administracion_publica_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2024-02-26'
+last_reform: '2023-11-22'
 articles: 71
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/jTkEFVcQZVugGdWMteJxuply0aHtcRY.doc
 publisher: H. Congreso del Estado de Sonora

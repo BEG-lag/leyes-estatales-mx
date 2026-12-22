@@ -3,7 +3,7 @@ title: Ley para la Prevención, Protección, Atención y Asistencia a las Vícti
 slug: morelos_ley_para_la_prevencion_proteccion_atencion_y_asistencia_a_las_victimas_de_los_de_e6f26122
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2024-03-06'
 articles: 26
 source: https://marcojuridico.morelos.gob.mx/documentos/2841/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

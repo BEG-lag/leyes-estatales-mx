@@ -3,7 +3,7 @@ title: Ley que erige en Municipio Libre a la Comisaría de Villa Juárez
 slug: sonora_ley_que_erige_en_municipio_libre_a_la_comisaria_de_villa_juarez
 kind: ley
 jurisdiction: Sonora
-last_reform: '2007-03-02'
+last_reform: '1997-03-10'
 articles: 4
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/L7NEojdcnYdg1Dxngq3VCp2WFgYP_EZq.doc
 publisher: H. Congreso del Estado de Sonora

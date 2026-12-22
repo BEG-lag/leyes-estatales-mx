@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1991-10-22'
 ---
 
 # Ley del Seguro de Vida para los Servidores del Gobierno del Estado de Puebla

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2009-05-30'
 ---
 
 # Ley sobre el uso de Medios Electrónicos y Firma Electrónica para el Estado de Colima

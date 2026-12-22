@@ -3,7 +3,7 @@ title: Ley de Pesca y Acuicultura para el Estado de Sonora
 slug: sonora_ley_de_pesca_y_acuicultura_para_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2017-09-19'
+last_reform: '2017-08-03'
 articles: 173
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/uPbiBqYsei50g8FZ8Ul9BMZZJfcYmEy.doc
 publisher: H. Congreso del Estado de Sonora

@@ -3,7 +3,7 @@ title: Código Ambiental del Estado de Querétaro
 slug: queretaro_codigo_ambiental_del_estado_de_queretaro
 kind: codigo
 jurisdiction: Querétaro
-last_reform: '2024-01-01'
+last_reform: '2023-12-27'
 articles: 505
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Codigos/COD-ID-01.pdf
 publisher: Legislatura del Estado de Querétaro

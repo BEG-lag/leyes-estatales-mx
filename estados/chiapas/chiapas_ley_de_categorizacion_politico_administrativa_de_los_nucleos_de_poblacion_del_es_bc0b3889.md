@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2009-10-21'
 ---
 
 # Ley de Categorización Político-administrativa de los Núcleos de Población del Estado de Chiapas

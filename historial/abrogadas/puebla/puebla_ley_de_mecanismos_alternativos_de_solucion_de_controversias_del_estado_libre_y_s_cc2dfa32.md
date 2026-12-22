@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2023-03-23'
 audit_note: 'La sustituyó una ley posterior del mismo nombre: Ley de Mecanismos Alternativos de Solución de Controversias para el Estado de Puebla (2026-08-01)'
 ---
 

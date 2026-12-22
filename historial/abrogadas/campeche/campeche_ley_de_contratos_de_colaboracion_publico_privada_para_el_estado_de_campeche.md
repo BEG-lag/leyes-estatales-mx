@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2011-07-08'
 audit_note: 'Abrogada por: Ley de Asociaciones Público-Privadas del Estado de Campeche (2016-09-22)'
 ---
 

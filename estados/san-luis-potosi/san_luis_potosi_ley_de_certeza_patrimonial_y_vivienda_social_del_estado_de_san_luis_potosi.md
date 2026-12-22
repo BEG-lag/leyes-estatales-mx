@@ -3,13 +3,14 @@ title: Ley de Certeza Patrimonial y Vivienda Social del Estado de San Luis Potos
 slug: san_luis_potosi_ley_de_certeza_patrimonial_y_vivienda_social_del_estado_de_san_luis_potosi
 kind: ley
 jurisdiction: San Luis Potosí
-last_reform: '2023-10-10'
+last_reform: '2023-10-13'
 articles: 66
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2025/08/Ley%20de%20Certeza%20Patrimoninial%20%28al%2013%20Oct%202023%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2023-10-10'
 ---
 
 # Ley de Certeza Patrimonial y Vivienda Social del Estado de San Luis Potosi

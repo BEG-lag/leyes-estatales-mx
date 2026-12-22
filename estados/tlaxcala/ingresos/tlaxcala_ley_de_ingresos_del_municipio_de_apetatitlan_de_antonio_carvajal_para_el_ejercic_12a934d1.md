@@ -3,6 +3,7 @@ title: Ley de Ingresos del Municipio de Apetatitlán de Antonio Carvajal, para e
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_apetatitlan_de_antonio_carvajal_para_el_ejercic_12a934d1
 kind: ley
 jurisdiction: Tlaxcala
+last_reform: '2025-11-14'
 articles: 95
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m04.docx
 publisher: H. Congreso del Estado de Tlaxcala

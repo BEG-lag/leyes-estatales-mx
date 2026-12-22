@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-03-05'
 ---
 
 # Reglamento para los Procedimientos de Adquisiciones, Arrendamientos, Enajenación y Contratación de Bienes y Servicios de la Fiscalía General de Justicia del Estado de Tamaulipas

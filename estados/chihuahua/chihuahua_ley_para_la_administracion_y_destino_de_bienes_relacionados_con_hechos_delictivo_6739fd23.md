@@ -3,7 +3,7 @@ title: Ley para la Administración y Destino de Bienes Relacionados con Hechos D
 slug: chihuahua_ley_para_la_administracion_y_destino_de_bienes_relacionados_con_hechos_delictivo_6739fd23
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2018-10-06'
+last_reform: '2021-09-04'
 articles: 44
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1144.doc
 publisher: H. Congreso del Estado de Chihuahua

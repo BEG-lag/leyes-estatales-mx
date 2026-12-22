@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2005-08-02'
 ---
 
 # Reglamento para el Financiamiento Público por concepto de Actividades Específicas que realicen los Partidos Políticos Registrados ante el Instituto Electoral del Estado, como Entidades de Interés Público y Formas de Organización Política

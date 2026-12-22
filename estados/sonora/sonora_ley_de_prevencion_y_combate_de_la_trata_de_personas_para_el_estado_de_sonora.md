@@ -3,7 +3,7 @@ title: Ley de Prevención y Combate de la Trata de Personas para el Estado de So
 slug: sonora_ley_de_prevencion_y_combate_de_la_trata_de_personas_para_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2017-08-28'
+last_reform: '2011-03-10'
 articles: 34
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/09HMNgcupJwbikafOQUoPIfjvIHXbaex.doc
 publisher: H. Congreso del Estado de Sonora

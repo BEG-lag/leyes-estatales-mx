@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-07-01'
 superseded_by: Ley Nacional de Ejecución Penal
 audit_note: Tiene cambios posteriores a la ley nacional de la materia (Ley Nacional de Ejecución Penal, DOF 2016-06-16), que abrogó las locales. Confirma si rige.
 ---

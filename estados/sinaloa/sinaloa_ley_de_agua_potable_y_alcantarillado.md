@@ -3,13 +3,14 @@ title: Ley de Agua Potable y Alcantarillado
 slug: sinaloa_ley_de_agua_potable_y_alcantarillado
 kind: ley
 jurisdiction: Sinaloa
-last_reform: '2024-07-10'
+last_reform: '2022-02-09'
 articles: 99
 source: https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Leyword_13.docx
 publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-02-09'
 ---
 
 # Ley de Agua Potable y Alcantarillado

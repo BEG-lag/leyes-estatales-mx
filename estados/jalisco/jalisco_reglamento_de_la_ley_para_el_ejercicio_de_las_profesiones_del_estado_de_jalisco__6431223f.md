@@ -3,13 +3,14 @@ title: Reglamento de la Ley para el Ejercicio de las Profesiones del Estado de J
 slug: jalisco_reglamento_de_la_ley_para_el_ejercicio_de_las_profesiones_del_estado_de_jalisco__6431223f
 kind: reglamento
 jurisdiction: Jalisco
-last_reform: '2010-05-25'
+last_reform: '2014-10-18'
 articles: 14
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20de%20la%20Ley%20para%20el%20Ejercicio%20de%20las%20Profesiones%20para%20expedici%C3%B3n%20de%20C%C3%A9dulas%20Profesionales.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2010-05-25'
 ---
 
 # Reglamento de la Ley para el Ejercicio de las Profesiones del Estado de Jalisco en materia de expedición de Cédulas Profesionales

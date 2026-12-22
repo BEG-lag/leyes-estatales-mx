@@ -10,6 +10,7 @@ publisher: Legislatura del Estado de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2006-04-04'
 ---
 
 # Ley que Crea el Organismo Público Descentralizado Denominado Instituto Municipal de Cultura Física y Deporte de Atlacomulco

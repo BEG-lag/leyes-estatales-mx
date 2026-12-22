@@ -3,6 +3,7 @@ title: Ley de Responsabilidad Patrimonial del Estado de Chihuahua
 slug: chihuahua_ley_de_responsabilidad_patrimonial_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2017-02-22'
 articles: 53
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/816.doc
 publisher: H. Congreso del Estado de Chihuahua

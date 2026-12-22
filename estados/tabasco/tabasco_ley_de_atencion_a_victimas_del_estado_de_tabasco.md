@@ -8,8 +8,9 @@ articles: 72
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2022/04/Ley-de-Atencion-A-Victimas-del-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2019-10-15'
 ---
 
 # Ley de Atención a Víctimas del Estado De Tabasco

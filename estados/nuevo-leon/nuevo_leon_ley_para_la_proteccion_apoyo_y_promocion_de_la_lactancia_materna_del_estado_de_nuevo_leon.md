@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-01-20'
 ---
 
 # Ley para la Protección, Apoyo y Promoción de la Lactancia Materna del Estado de Nuevo León

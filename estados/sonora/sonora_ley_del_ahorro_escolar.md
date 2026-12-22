@@ -3,7 +3,7 @@ title: Ley del Ahorro Escolar
 slug: sonora_ley_del_ahorro_escolar
 kind: ley
 jurisdiction: Sonora
-last_reform: '2007-03-02'
+last_reform: '1952-02-09'
 articles: 20
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/CKWrVba5Pim3PIdsUinonkLc2YRd_Cx2.doc
 publisher: H. Congreso del Estado de Sonora

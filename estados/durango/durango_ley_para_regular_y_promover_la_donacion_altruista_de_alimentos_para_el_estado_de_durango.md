@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2015-12-10'
 ---
 
 # Ley para Regular y Promover la Donación Altruista de Alimentos para el Estado de Durango

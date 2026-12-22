@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-12-11'
 ---
 
 # Ley de Atención, Asistencia y Protección a Víctimas de Delitos y Violaciones a Derechos Humanos del Estado de Hidalgo

@@ -3,13 +3,13 @@ title: Reglamento de la Ley Orgánica del Poder Judicial del Estado de Jalisco
 slug: jalisco_reglamento_de_la_ley_organica_del_poder_judicial_del_estado_de_jalisco
 kind: reglamento
 jurisdiction: Jalisco
-last_reform: '1995-02-08'
 articles: 255
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20de%20la%20Ley%20Org%C3%A1nica%20del%20Poder%20Judicial%20del%20Estado%20de%20Jalisco.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '1995-02-08'
 numbering_gaps:
   missing: 1
   duplicated: 0

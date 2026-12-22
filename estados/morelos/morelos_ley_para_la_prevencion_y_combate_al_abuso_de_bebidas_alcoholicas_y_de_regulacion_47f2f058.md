@@ -3,7 +3,7 @@ title: Ley para la Prevención y Combate al Abuso de Bebidas Alcoholicas y de Re
 slug: morelos_ley_para_la_prevencion_y_combate_al_abuso_de_bebidas_alcoholicas_y_de_regulacion_47f2f058
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2018-06-06'
 articles: 111
 source: https://marcojuridico.morelos.gob.mx/documentos/2779/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

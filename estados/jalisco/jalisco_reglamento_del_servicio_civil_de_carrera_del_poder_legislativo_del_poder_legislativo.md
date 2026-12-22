@@ -3,7 +3,6 @@ title: Reglamento del Servicio Civil de Carrera del Poder Legislativo del Poder 
 slug: jalisco_reglamento_del_servicio_civil_de_carrera_del_poder_legislativo_del_poder_legislativo
 kind: reglamento
 jurisdiction: Jalisco
-last_reform: '2001-10-24'
 articles: 38
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20del%20Servicio%20Civil%20de%20Carrera%20del%20Poder%20Legislativo.doc
 publisher: H. Congreso del Estado de Jalisco

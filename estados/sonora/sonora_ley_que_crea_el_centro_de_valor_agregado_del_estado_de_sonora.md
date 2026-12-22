@@ -3,7 +3,7 @@ title: Ley Que Crea el Centro de Valor Agregado del Estado de Sonora
 slug: sonora_ley_que_crea_el_centro_de_valor_agregado_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2021-03-04'
+last_reform: '2020-12-21'
 articles: 27
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/WyvXmpJQqwkSOqOSUOJC1nQfao7QEQT.doc
 publisher: H. Congreso del Estado de Sonora

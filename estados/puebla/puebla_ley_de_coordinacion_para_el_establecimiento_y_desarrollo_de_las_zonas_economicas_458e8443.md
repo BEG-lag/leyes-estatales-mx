@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-11-15'
 ---
 
 # Ley de Coordinación para el Establecimiento y Desarrollo de las Zonas Económicas Especiales del Estado

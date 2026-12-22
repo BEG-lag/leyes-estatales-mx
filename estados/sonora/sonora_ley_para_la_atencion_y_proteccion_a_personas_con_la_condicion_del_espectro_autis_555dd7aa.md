@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-09-04'
 ---
 
 # Ley para la Atención y Protección a Personas con la Condición del Espectro Autista para el Estado de Sonora

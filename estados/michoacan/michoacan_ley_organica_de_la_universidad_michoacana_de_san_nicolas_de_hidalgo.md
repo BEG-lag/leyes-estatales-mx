@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Michoacán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1986-09-18'
 ---
 
 # Ley Orgánica de la Universidad Michoacana de San Nicolás de Hidalgo

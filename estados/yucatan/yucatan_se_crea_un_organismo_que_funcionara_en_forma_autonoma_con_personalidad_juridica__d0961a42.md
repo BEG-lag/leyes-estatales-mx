@@ -3,7 +3,6 @@ title: Se Crea un Organismo que Funcionara en Forma Autónoma, con Personalidad 
 slug: yucatan_se_crea_un_organismo_que_funcionara_en_forma_autonoma_con_personalidad_juridica__d0961a42
 kind: ley
 jurisdiction: Yucatán
-last_reform: '1966-09-21'
 articles: 6
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/ley_306.pdf
 publisher: H. Congreso del Estado de Yucatán

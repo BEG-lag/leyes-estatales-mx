@@ -8,7 +8,7 @@ articles: 43
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20de%20la%20Ley%20de%20Austeridad%20y%20Ahorro%20para%20el%20Poder%20Ejecutivo.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2015-06-27'
 numbering_gaps:

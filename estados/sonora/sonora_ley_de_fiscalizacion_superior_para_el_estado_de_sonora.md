@@ -3,13 +3,14 @@ title: Ley de Fiscalización Superior para el Estado de Sonora
 slug: sonora_ley_de_fiscalizacion_superior_para_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2020-01-20'
+last_reform: '2019-12-27'
 articles: 98
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/MJbo3_pXBvJI0OK2Q2kWCbbJgKe8i3mD.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2020-01-20'
 ---
 
 # Ley de Fiscalización Superior para el Estado de Sonora

@@ -3,13 +3,14 @@ title: Ley de Administracion Financiera para el Estado de Nuevo Leon
 slug: nuevo_leon_ley_de_administracion_financiera_para_el_estado_de_nuevo_leon
 kind: ley
 jurisdiction: Nuevo León
-last_reform: '2019-01-01'
+last_reform: '2018-12-31'
 articles: 174
 source: https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY%20DE%20ADMINISTRACION%20FINANCIERA%20PARA%20EL%20ESTADO%20DE%20NUEVO%20LEON.doc
 publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2018-12-31'
 ---
 
 # Ley de Administracion Financiera para el Estado de Nuevo Leon

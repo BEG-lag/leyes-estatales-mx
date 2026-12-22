@@ -3,7 +3,7 @@ title: Ley de Archivos para el Estado de Chihuahua
 slug: chihuahua_ley_de_archivos_para_el_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2013-06-26'
+last_reform: '2026-01-10'
 articles: 126
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1423.doc
 publisher: H. Congreso del Estado de Chihuahua

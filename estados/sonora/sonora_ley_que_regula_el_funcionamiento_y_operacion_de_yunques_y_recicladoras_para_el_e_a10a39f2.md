@@ -3,13 +3,14 @@ title: Ley que regula el Funcionamiento y Operación de Yunques y Recicladoras p
 slug: sonora_ley_que_regula_el_funcionamiento_y_operacion_de_yunques_y_recicladoras_para_el_e_a10a39f2
 kind: ley
 jurisdiction: Sonora
-last_reform: '2017-08-16'
+last_reform: '2017-07-13'
 articles: 30
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/Mk030UncsDyPGviE2MoCtSgM75tSMDH.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2017-08-16'
 ---
 
 # Ley que regula el Funcionamiento y Operación de Yunques y Recicladoras para el Estado de Sonora

@@ -3,7 +3,7 @@ title: Ley de Coordinación Fiscal del Estado de Michoacán de Ocampo
 slug: michoacan_ley_de_coordinacion_fiscal_del_estado_de_michoacan_de_ocampo
 kind: ley
 jurisdiction: Michoacán
-last_reform: '2024-12-16'
+last_reform: '2022-12-22'
 articles: 59
 source: http://congresomich.gob.mx/file/LEY-DE-COORDINACI%C3%93N-FISCAL-DEL-ESTADO-22-DIC-2022.pdf
 publisher: H. Congreso del Estado de Michoacán

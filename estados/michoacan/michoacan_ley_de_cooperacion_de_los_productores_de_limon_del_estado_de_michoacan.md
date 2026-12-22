@@ -3,13 +3,14 @@ title: Ley de Cooperación de los Productores de Limón del Estado de Michoacán
 slug: michoacan_ley_de_cooperacion_de_los_productores_de_limon_del_estado_de_michoacan
 kind: ley
 jurisdiction: Michoacán
-last_reform: '1974-09-12'
+last_reform: '1974-08-12'
 articles: 8
 source: http://congresomich.gob.mx/file/Ley-de-Cooperaci%C3%B3n-de-los-Productores-de-Lim%C3%B3n-del-Estado-de-Michoac%C3%A1n.pdf
 publisher: H. Congreso del Estado de Michoacán
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '1974-09-12'
 ---
 
 # Ley de Cooperación de los Productores de Limón del Estado de Michoacán

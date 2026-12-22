@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2018-02-16'
 ---
 
 # Ley que Establece el Derecho de Vía de las Carreteras y Caminos Locales

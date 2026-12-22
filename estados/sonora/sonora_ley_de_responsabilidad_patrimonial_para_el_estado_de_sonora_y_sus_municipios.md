@@ -3,13 +3,14 @@ title: Ley de Responsabilidad Patrimonial para el Estado de Sonora y sus Municip
 slug: sonora_ley_de_responsabilidad_patrimonial_para_el_estado_de_sonora_y_sus_municipios
 kind: ley
 jurisdiction: Sonora
-last_reform: '2022-06-21'
+last_reform: '2022-06-02'
 articles: 38
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/JRWP2Z5dIfk5ZmWnXlW7uVFtlM4Zbc3F.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2022-06-21'
 ---
 
 # Ley de Responsabilidad Patrimonial para el Estado de Sonora y sus Municipios

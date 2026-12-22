@@ -3,7 +3,7 @@ title: Ley de Asistencia Social Pública y Privada para el Estado de Chihuahua
 slug: chihuahua_ley_de_asistencia_social_publica_y_privada_para_el_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2021-09-04'
+last_reform: '2026-01-24'
 articles: 108
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/460.doc
 publisher: H. Congreso del Estado de Chihuahua

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-04-04'
 ---
 
 # Reglamento de la Ley de Compras Gubernamentales, Enajenación y Contratación de Servicios del Estado de Jalisco y sus Municipios

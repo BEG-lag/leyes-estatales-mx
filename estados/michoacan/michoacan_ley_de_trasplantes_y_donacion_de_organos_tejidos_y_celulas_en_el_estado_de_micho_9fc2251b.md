@@ -3,7 +3,7 @@ title: Ley de Trasplantes y Donación de Órganos, Tejidos y Células en el Esta
 slug: michoacan_ley_de_trasplantes_y_donacion_de_organos_tejidos_y_celulas_en_el_estado_de_micho_9fc2251b
 kind: ley
 jurisdiction: Michoacán
-last_reform: '2024-07-26'
+last_reform: '2021-06-08'
 articles: 167
 source: http://congresomich.gob.mx/file/LEY-DE-TRASPLANTES-Y-DONACI%C3%93N-DE-%C3%93RGANOS-P.O.-8-DE-JUNIO-DE-2021.pdf
 publisher: H. Congreso del Estado de Michoacán

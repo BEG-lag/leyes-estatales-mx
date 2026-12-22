@@ -3,7 +3,7 @@ title: Ley de Adquisiciones, Enajenaciones, Arrendamientos y Contratación de se
 slug: queretaro_ley_de_adquisiciones_enajenaciones_arrendamientos_y_contratacion_de_servicios_de_5d96824e
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2025-01-01'
+last_reform: '2024-12-23'
 articles: 108
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-002.pdf
 publisher: Legislatura del Estado de Querétaro

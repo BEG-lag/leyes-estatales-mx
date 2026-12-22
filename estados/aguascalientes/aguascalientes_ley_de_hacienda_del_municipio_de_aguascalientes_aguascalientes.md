@@ -3,13 +3,14 @@ title: Ley de Hacienda del Municipio de Aguascalientes, Aguascalientes
 slug: aguascalientes_ley_de_hacienda_del_municipio_de_aguascalientes_aguascalientes
 kind: ley
 jurisdiction: Aguascalientes
-last_reform: '2023-12-31'
+last_reform: '2023-11-27'
 articles: 170
 source: https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/197
 publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-11-27'
 numbering_gaps:
   missing: 1
   duplicated: 0

@@ -3,7 +3,7 @@ title: Ley Estatal de Derechos de Chihuahua
 slug: chihuahua_ley_estatal_de_derechos_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2025-12-24'
+last_reform: '2026-01-07'
 articles: 311
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1431.doc
 publisher: H. Congreso del Estado de Chihuahua

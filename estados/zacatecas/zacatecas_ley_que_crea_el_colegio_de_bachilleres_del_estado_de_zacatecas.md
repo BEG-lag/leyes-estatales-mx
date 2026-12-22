@@ -3,7 +3,7 @@ title: Ley que Crea el Colegio de Bachilleres del Estado de Zacatecas
 slug: zacatecas_ley_que_crea_el_colegio_de_bachilleres_del_estado_de_zacatecas
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '1987-08-13'
+last_reform: '1987-08-12'
 articles: 19
 source: https://www.congresozac.gob.mx/65/ley&cual=27&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

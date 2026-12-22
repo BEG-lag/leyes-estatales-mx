@@ -3,7 +3,7 @@ title: Ley de Ejecución de Sanciones Penales y Medidas de Seguridad del Estado 
 slug: sonora_ley_de_ejecucion_de_sanciones_penales_y_medidas_de_seguridad_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2017-09-26'
+last_reform: '2017-08-03'
 articles: 202
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/JeYNu7XIQicW6vAKaR0kKT0QZfC0rVcy.doc
 publisher: H. Congreso del Estado de Sonora

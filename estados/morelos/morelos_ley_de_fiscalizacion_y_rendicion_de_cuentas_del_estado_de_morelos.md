@@ -3,7 +3,7 @@ title: Ley de Fiscalización y Rendición de Cuentas del Estado de Morelos
 slug: morelos_ley_de_fiscalizacion_y_rendicion_de_cuentas_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2024-09-04'
 articles: 111
 source: https://marcojuridico.morelos.gob.mx/documentos/2844/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

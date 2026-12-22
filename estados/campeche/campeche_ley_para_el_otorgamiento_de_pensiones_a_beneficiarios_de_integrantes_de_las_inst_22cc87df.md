@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2011-07-07'
 ---
 
 # Ley para el Otorgamiento de Pensiones a Beneficiarios de Integrantes de las Instituciones de Seguridad Pública del Estado e Integrantes de las Fuerzas Armadas de México Fallecidos en Cumplimiento de su deber dentro del Territorio del Estado de Campeche

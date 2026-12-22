@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-03-11'
 ---
 
 # Ley de Protección y Fomento Apícola del Estado de Yucatán

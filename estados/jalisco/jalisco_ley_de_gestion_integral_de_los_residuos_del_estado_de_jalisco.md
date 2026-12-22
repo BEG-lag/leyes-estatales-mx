@@ -8,7 +8,7 @@ articles: 99
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20de%20Gesti%C3%B3n%20Integral%20de%20los%20Residuos%20del%20Estado%20de%20Jalisco-030925.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2019-04-27'
 ---

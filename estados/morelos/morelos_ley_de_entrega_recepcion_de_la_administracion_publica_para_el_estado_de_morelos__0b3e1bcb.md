@@ -3,7 +3,7 @@ title: Ley de Entrega Recepción de la Administración Pública para el Estado d
 slug: morelos_ley_de_entrega_recepcion_de_la_administracion_publica_para_el_estado_de_morelos__0b3e1bcb
 kind: ley
 jurisdiction: Morelos
-last_reform: '2026-02-25'
+last_reform: '2026-02-18'
 articles: 41
 source: https://marcojuridico.morelos.gob.mx/documentos/2854/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

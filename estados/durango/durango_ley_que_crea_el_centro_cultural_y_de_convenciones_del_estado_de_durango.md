@@ -8,7 +8,7 @@ articles: 28
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20QUE%20CREA%20EL%20CENTRO%20CULTURAL%20Y%20DE%20CONVENCIONES.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2017-11-16'
 ---

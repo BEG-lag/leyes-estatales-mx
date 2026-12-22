@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-07-08'
 ---
 
 # Ley de los Trabajadores al Servicio de los Gobiernos Estatal y Municipales, Así Como de los Organismos Descentralizados del Estado de Hidalgo

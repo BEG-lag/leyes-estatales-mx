@@ -3,13 +3,14 @@ title: Código Fiscal Municipal del Estado de Campeche
 slug: campeche_codigo_fiscal_municipal_del_estado_de_campeche
 kind: codigo
 jurisdiction: Campeche
-last_reform: '2020-01-01'
+last_reform: '2019-12-26'
 articles: 207
 source: https://legislacion.congresocam.gob.mx/~documents/codigos/codigo-fiscal-municipal/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2019-12-26'
 ---
 
 # Código Fiscal Municipal del Estado de Campeche

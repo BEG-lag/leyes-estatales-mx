@@ -8,7 +8,7 @@ articles: 146
 source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3052/Ley_de_Seguridad_Social.docx
 publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2017-12-20'
 ---

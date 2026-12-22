@@ -3,7 +3,7 @@ title: Ley de Adopciones del Estado de Chihuahua
 slug: chihuahua_ley_de_adopciones_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2020-02-05'
+last_reform: '2020-02-22'
 articles: 127
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1417.doc
 publisher: H. Congreso del Estado de Chihuahua

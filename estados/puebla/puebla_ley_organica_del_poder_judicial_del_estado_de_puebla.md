@@ -3,13 +3,14 @@ title: Ley Orgánica del Poder Judicial del Estado de Puebla
 slug: puebla_ley_organica_del_poder_judicial_del_estado_de_puebla
 kind: ley
 jurisdiction: Puebla
-last_reform: '2026-03-16'
+last_reform: '2026-03-15'
 articles: 175
 source: https://ojp.puebla.gob.mx/media/k2/attachments/Ley_Organica_del_Poder_Judicial_del_Estado_de_Puebla_T5_15032026.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-03-16'
 ---
 
 # Ley Orgánica del Poder Judicial del Estado de Puebla

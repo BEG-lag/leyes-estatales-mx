@@ -8,7 +8,7 @@ articles: 152
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20de%20Protecci%C3%B3n%20de%20Datos%20Personales%20en%20Posesi%C3%B3n%20de%20Sujetos%20Obligados%20del%20Estado%20de%20Jalisco%20y%20sus%20Municipios%20-240223.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2021-05-15'
 ---

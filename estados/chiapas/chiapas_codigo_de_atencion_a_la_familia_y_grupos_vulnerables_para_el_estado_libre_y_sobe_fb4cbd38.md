@@ -8,8 +8,9 @@ articles: 307
 source: https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0004.pdf?v=NA==
 publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2014-11-27'
 ---
 
 # Código de Atención a la Familia y Grupos Vulnerables para el Estado Libre y Soberano de Chiapas

@@ -3,6 +3,7 @@ title: Ley de Límites Intermunicipales del Estado de Chihuahua
 slug: chihuahua_ley_de_limites_intermunicipales_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2013-08-28'
 articles: 42
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/891.doc
 publisher: H. Congreso del Estado de Chihuahua

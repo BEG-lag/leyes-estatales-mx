@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-10-03'
 ---
 
 # Ley para la Declaración Especial de Ausencia por Desaparición de Personas del Estado de Puebla

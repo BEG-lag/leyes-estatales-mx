@@ -3,7 +3,6 @@ title: Reglamento para el funcionamiento del Consejo Consultivo del Sistema Jali
 slug: jalisco_reglamento_para_el_funcionamiento_del_consejo_consultivo_del_sistema_jalisciense_c5a725d6
 kind: reglamento
 jurisdiction: Jalisco
-last_reform: '1993-12-15'
 articles: 29
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20para%20el%20funcionamiento%20del%20Consejo%20Consultivo%20del%20Sistema%20Jalisciense%20de%20Radio%20y%20Televisi%C3%B3n.doc
 publisher: H. Congreso del Estado de Jalisco

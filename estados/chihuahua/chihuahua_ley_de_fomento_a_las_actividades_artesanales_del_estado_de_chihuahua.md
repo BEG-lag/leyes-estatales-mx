@@ -3,7 +3,7 @@ title: Ley de Fomento a las Actividades Artesanales del Estado de Chihuahua
 slug: chihuahua_ley_de_fomento_a_las_actividades_artesanales_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2016-10-03'
+last_reform: '2026-08-08'
 articles: 22
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/73.doc
 publisher: H. Congreso del Estado de Chihuahua

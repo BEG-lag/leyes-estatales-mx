@@ -3,6 +3,7 @@ title: Ley de Salud Mental del Estado de Querétaro
 slug: queretaro_ley_de_salud_mental_del_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
+last_reform: '2017-09-22'
 articles: 50
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-056.pdf
 publisher: Legislatura del Estado de Querétaro

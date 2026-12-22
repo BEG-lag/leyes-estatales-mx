@@ -3,7 +3,7 @@ title: Ley de Prevención de Delitos Cibernéticos para el Estado de Sonora
 slug: sonora_ley_de_prevencion_de_delitos_ciberneticos_para_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2020-02-11'
+last_reform: '2019-12-23'
 articles: 28
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/z23F4shWRpGtWzXZtTWUatbYUtEOHIYO.doc
 publisher: H. Congreso del Estado de Sonora

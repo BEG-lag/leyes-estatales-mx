@@ -8,8 +8,9 @@ articles: 146
 source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3714/LNNAEG_REF_14Mayo2026.doc
 publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-14'
 ---
 
 # Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Guanajuato

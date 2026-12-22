@@ -3,13 +3,14 @@ title: Ley de Salud Mental para el Estado de Campeche
 slug: campeche_ley_de_salud_mental_para_el_estado_de_campeche
 kind: ley
 jurisdiction: Campeche
-last_reform: '2024-04-09'
+last_reform: '2024-06-28'
 articles: 68
 source: https://legislacion.congresocam.gob.mx/~documents/leyes/ley-de-salud-mental-para-el-estado-de-campeche/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2024-04-09'
 ---
 
 # Ley de Salud Mental para el Estado de Campeche

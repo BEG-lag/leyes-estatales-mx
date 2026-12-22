@@ -3,7 +3,7 @@ title: Ley de Reinserción Social y Seguimiento de Medidas Cautelares
 slug: morelos_ley_de_reinsercion_social_y_seguimiento_de_medidas_cautelares
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
+last_reform: '2016-06-01'
 articles: 202
 source: https://marcojuridico.morelos.gob.mx/documentos/2773/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

@@ -3,6 +3,7 @@ title: Ley para la Prevención Social de la Violencia y la Delincuencia, con Par
 slug: chihuahua_ley_para_la_prevencion_social_de_la_violencia_y_la_delincuencia_con_participacio_0aff1c31
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2026-05-13'
 articles: 68
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/790.docx
 publisher: H. Congreso del Estado de Chihuahua

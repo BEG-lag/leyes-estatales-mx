@@ -8,7 +8,7 @@ articles: 16
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20Org%C3%A1nica%20que%20crea%20al%20Organismo%20P%C3%BAblico%20Descentralizado%20denominado%20Plataforma%20Abierta%20de%20Innovaci%C3%B3n%20y%20Desarrollo%20de%20Jalisco-171023.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2023-10-07'
 ---

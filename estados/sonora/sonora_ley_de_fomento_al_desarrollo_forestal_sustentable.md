@@ -3,7 +3,7 @@ title: Ley de Fomento al Desarrollo Forestal Sustentable
 slug: sonora_ley_de_fomento_al_desarrollo_forestal_sustentable
 kind: ley
 jurisdiction: Sonora
-last_reform: '2017-09-26'
+last_reform: '2017-08-03'
 articles: 99
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/L7bbzEoGdcrRMzBd25EIETie9Al8_t58.doc
 publisher: H. Congreso del Estado de Sonora

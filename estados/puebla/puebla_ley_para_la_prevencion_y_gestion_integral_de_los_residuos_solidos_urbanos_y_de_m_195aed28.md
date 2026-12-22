@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-08-05'
 ---
 
 # Ley para la Prevención y Gestión Integral de los Residuos Sólidos Urbanos y de Manejo Especial para el Estado de Puebla

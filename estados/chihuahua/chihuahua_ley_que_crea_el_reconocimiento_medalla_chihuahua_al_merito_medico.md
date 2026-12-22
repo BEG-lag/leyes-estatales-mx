@@ -3,6 +3,7 @@ title: Ley que Crea el Reconocimiento "Medalla Chihuahua al Mérito Médico
 slug: chihuahua_ley_que_crea_el_reconocimiento_medalla_chihuahua_al_merito_medico
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2026-04-15'
 articles: 13
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1458.doc
 publisher: H. Congreso del Estado de Chihuahua

@@ -3,7 +3,7 @@ title: Reglamento de la Ley de Fomento y Desarrollo Pecuario del Estado de Jalis
 slug: jalisco_reglamento_de_la_ley_de_fomento_y_desarrollo_pecuario_del_estado_de_jalisco
 kind: reglamento
 jurisdiction: Jalisco
-last_reform: '2005-12-17'
+last_reform: '2011-08-30'
 articles: 142
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20de%20la%20Ley%20de%20Fomento%20y%20Desarrollo%20Pecuario%20del%20Estado%20de%20Jalisco.doc
 publisher: H. Congreso del Estado de Jalisco

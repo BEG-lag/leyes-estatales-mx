@@ -3,7 +3,6 @@ title: Ley de Prestación de Servicios para la Atención, Cuidado y Desarrollo I
 slug: tabasco_ley_de_prestacion_de_servicios_para_la_atencion_cuidado_y_desarrollo_integral_in_9a23d309
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2017-05-30'
 articles: 54
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-de-Prestacion-de-Servicios-para-la-Atencion-Cuidado-y-Desarrollo-Integral-Infantil-en-el-Est.pdf
 publisher: H. Congreso del Estado de Tabasco

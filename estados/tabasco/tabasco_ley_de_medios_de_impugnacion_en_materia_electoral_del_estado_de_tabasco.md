@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-01-18'
 ---
 
 # Ley de Medios de Impugnación en Materia Electoral del Estado de Tabasco

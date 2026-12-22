@@ -3,13 +3,14 @@ title: Ley de Gestión Ambiental Sustentable para el Estado de Durango
 slug: durango_ley_de_gestion_ambiental_sustentable_para_el_estado_de_durango
 kind: ley
 jurisdiction: Durango
-last_reform: '2026-05-24'
+last_reform: '2026-10-29'
 articles: 190
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20GESTION%20AMBIENTAL.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-24'
 ---
 
 # Ley de Gestión Ambiental Sustentable para el Estado de Durango

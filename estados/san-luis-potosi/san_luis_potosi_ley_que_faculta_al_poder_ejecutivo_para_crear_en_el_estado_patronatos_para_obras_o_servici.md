@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1968-10-20'
 ---
 
 # Ley que Faculta al Poder Ejecutivo para crear en el Estado Patronatos para Obras o Servicios de Interes Social

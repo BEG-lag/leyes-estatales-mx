@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Michoacán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-12-04'
 ---
 
 # Ley para la Prevención, Atención y Tratamiento Integral del Sobrepeso, Obesidad y Trastornos de la Conducta Alimentaria para el Estado de Michoacán de Ocampo

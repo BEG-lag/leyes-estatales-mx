@@ -8,8 +8,9 @@ articles: 42
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_Estatal_para_la_Proteccion_de_Sujetos_que_intervienen_en_el_Procedimiento_Penal_para_el_Estado_de_Oaxaca(Ref_Dto._1634__Aprob_LXIV_2.pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2021-05-22'
 ---
 
 # Ley para la Protección de Sujetos que Intervienen en el Procedimiento Penal del Estado de Oaxaca

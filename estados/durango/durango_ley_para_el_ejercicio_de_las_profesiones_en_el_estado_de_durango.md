@@ -8,7 +8,7 @@ articles: 90
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20PARA%20EL%20EJERCICIO%20DE%20LAS%20PROFESIONES.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2025-12-11'
 ---

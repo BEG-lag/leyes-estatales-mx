@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-02-24'
 ---
 
 # Ley que Regula los Centros de Atención Infantil en el Estado de Jalisco

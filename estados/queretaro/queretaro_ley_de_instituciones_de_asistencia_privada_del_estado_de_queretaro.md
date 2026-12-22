@@ -3,7 +3,7 @@ title: Ley de Instituciones de Asistencia Privada del Estado de Querétaro
 slug: queretaro_ley_de_instituciones_de_asistencia_privada_del_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2025-01-01'
+last_reform: '2024-09-27'
 articles: 82
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-030.pdf
 publisher: Legislatura del Estado de Querétaro

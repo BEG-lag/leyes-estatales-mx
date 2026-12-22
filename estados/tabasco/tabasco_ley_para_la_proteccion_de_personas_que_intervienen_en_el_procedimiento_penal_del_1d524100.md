@@ -3,7 +3,6 @@ title: Ley para la Protección de Personas que Intervienen en el Procedimiento P
 slug: tabasco_ley_para_la_proteccion_de_personas_que_intervienen_en_el_procedimiento_penal_del_1d524100
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2014-12-15'
 articles: 29
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/LEY-PARA-LA-PROTECCI%C3%93N-DE-PERSONAS-QUE-INTERVIENEN-EN-EL-PROCEDIMIENTO-PENAL-DEL-ESTADO-DE-TABAS.pdf
 publisher: H. Congreso del Estado de Tabasco

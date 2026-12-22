@@ -3,6 +3,7 @@ title: Ley que Establece las Bases para el Procedimiento al que Debera Ajustarse
 slug: guerrero_ley_que_establece_las_bases_para_el_procedimiento_al_que_debera_ajustarse_la_ins_cf291586
 kind: ley
 jurisdiction: Guerrero
+last_reform: '2019-12-20'
 articles: 12
 source: https://congresogro.gob.mx/legislacion/ordinarias/ARCHI/LEY-QUE-ESTABLECE-LAS-BASES-PARA-EL-PROCEDIMIENTO-AL-QUE-DEBERA-AJUSTARSE-LA-INSCRIPCION-DE-LOS-PREDIOS-SUB-URBANOS-Y-RUSTICOS-EN-EL-REGISTRO-PUBLICO-DE-LA-PROPIEDAD.pdf
 publisher: H. Congreso del Estado de Guerrero

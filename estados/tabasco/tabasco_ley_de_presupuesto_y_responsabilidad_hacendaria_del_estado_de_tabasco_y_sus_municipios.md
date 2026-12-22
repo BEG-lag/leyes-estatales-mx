@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-09-19'
 ---
 
 # Ley de Presupuesto y Responsabilidad Hacendaria del Estado de Tabasco y sus Municipios

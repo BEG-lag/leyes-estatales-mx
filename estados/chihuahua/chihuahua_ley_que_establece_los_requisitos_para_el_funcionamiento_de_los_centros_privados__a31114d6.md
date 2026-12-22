@@ -3,6 +3,7 @@ title: Ley que Establece los Requisitos para el Funcionamiento de los Centros Pr
 slug: chihuahua_ley_que_establece_los_requisitos_para_el_funcionamiento_de_los_centros_privados__a31114d6
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2019-02-02'
 articles: 59
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1404.doc
 publisher: H. Congreso del Estado de Chihuahua

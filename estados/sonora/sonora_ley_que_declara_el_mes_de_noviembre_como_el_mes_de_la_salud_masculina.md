@@ -3,13 +3,14 @@ title: Ley Que declara el mes de Noviembre como el mes de la Salud Masculina
 slug: sonora_ley_que_declara_el_mes_de_noviembre_como_el_mes_de_la_salud_masculina
 kind: ley
 jurisdiction: Sonora
-last_reform: '2023-11-08'
+last_reform: '2023-10-31'
 articles: 4
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/1WtPOPsFHAaytsgpzkWynIYHgagZ1l46.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2023-11-08'
 ---
 
 # Ley Que declara el mes de Noviembre como el mes de la Salud Masculina

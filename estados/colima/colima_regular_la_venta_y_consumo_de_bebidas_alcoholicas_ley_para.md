@@ -8,8 +8,9 @@ articles: 41
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/bebidas_alcoholicas_17febrero2024.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2003-01-11'
 ---
 
 # Ley para Regular la Venta y Consumo de Bebidas Alcohólicas

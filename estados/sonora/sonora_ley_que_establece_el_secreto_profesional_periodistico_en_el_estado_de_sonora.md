@@ -3,13 +3,14 @@ title: Ley que Establece el Secreto Profesional Periodistico en el Estado de Son
 slug: sonora_ley_que_establece_el_secreto_profesional_periodistico_en_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2011-05-17'
+last_reform: '2011-04-28'
 articles: 12
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/3Octjd_wyDhObuqbDrgGgLiEdAXShr_m.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2011-05-17'
 ---
 
 # Ley que Establece el Secreto Profesional Periodistico en el Estado de Sonora

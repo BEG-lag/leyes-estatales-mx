@@ -3,13 +3,14 @@ title: Ley Orgánica de la Administración Pública del Estado de Campeche
 slug: campeche_ley_organica_de_la_administracion_publica_del_estado_de_campeche
 kind: ley
 jurisdiction: Campeche
-last_reform: '2026-01-01'
+last_reform: '2025-12-29'
 articles: 52
 source: https://legislacion.congresocam.gob.mx/~documents/anticorrupcion/ley-organica-de-la-administracion-publica-del-estado-de-campeche-1/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-29'
 ---
 
 # Ley Orgánica de la Administración Pública del Estado de Campeche

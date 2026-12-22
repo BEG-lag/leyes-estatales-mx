@@ -3,6 +3,7 @@ title: Ley que Regula las Medidas para Prevenir la Transmisión de Enfermedades 
 slug: chihuahua_ley_que_regula_las_medidas_para_prevenir_la_transmision_de_enfermedades_respirat_15c2481c
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2022-10-22'
 articles: 23
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1421.doc
 publisher: H. Congreso del Estado de Chihuahua

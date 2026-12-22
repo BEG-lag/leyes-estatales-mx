@@ -3,7 +3,7 @@ title: Ley que Reglamenta las Funciones y Actividades de la Dirección General d
 slug: sonora_ley_que_reglamenta_las_funciones_y_actividades_de_la_direccion_general_del_traba_903f3ea0
 kind: ley
 jurisdiction: Sonora
-last_reform: '2007-03-07'
+last_reform: '1966-05-04'
 articles: 59
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/0mTd1i6eBC0HykisbU2cX8z8FeqfFOv.doc
 publisher: H. Congreso del Estado de Sonora

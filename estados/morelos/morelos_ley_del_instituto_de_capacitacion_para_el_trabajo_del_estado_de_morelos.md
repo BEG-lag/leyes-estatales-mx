@@ -3,7 +3,7 @@ title: Ley del Instituto de Capacitación para el Trabajo del Estado de Morelos
 slug: morelos_ley_del_instituto_de_capacitacion_para_el_trabajo_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
+last_reform: '2015-04-01'
 articles: 32
 source: https://marcojuridico.morelos.gob.mx/documentos/2747/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

@@ -10,6 +10,7 @@ publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-10-24'
 ---
 
 # Ley de Sociedad de Convivencia para la Ciudad de México

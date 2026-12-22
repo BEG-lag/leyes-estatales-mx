@@ -3,7 +3,7 @@ title: Ley de los Derechos de las Jefas de Familia del Estado de Durango
 slug: durango_ley_de_los_derechos_de_las_jefas_de_familia_del_estado_de_durango
 kind: ley
 jurisdiction: Durango
-last_reform: '2024-04-26'
+last_reform: '2026-04-26'
 articles: 30
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20LOS%20DERECHOS%20DE%20LAS%20JEFAS%20DE%20FAMILIA.docx
 publisher: H. Congreso del Estado de Durango

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1957-11-30'
 ---
 
 # Ley de Sociedades Mutualistas del Estado de Baja California

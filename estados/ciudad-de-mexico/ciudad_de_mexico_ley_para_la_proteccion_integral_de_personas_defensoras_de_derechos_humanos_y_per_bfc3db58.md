@@ -3,13 +3,14 @@ title: Ley para la Protección Integral de Personas Defensoras de Derechos Human
 slug: ciudad_de_mexico_ley_para_la_proteccion_integral_de_personas_defensoras_de_derechos_humanos_y_per_bfc3db58
 kind: ley
 jurisdiction: Ciudad de México
-last_reform: '2015-08-10'
+last_reform: '2015-10-02'
 articles: 81
 source: https://www.congresocdmx.gob.mx/archivo-81a1701f21dbb6cd21ae5e6844db94726d0341c0.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2015-08-10'
 ---
 
 # Ley para la Protección Integral de Personas Defensoras de Derechos Humanos y Periodistas del Distrito Federal

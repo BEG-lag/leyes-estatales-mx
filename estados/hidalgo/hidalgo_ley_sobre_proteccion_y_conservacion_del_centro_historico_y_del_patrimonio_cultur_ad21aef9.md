@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-12-31'
 ---
 
 # Ley sobre Protección y Conservación del Centro Histórico y del Patrimonio Cultural de la Ciudad de Pachuca de Soto, Estado de Hidalgo

@@ -3,7 +3,7 @@ title: Ley de Valuación Inmobiliaria para el Estado de Querétaro
 slug: queretaro_ley_de_valuacion_inmobiliaria_para_el_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2025-01-01'
+last_reform: '2024-09-20'
 articles: 29
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-062.pdf
 publisher: Legislatura del Estado de Querétaro

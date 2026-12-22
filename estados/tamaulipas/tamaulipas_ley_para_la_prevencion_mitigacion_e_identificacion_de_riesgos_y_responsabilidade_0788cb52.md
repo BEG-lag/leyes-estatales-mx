@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-11-07'
 ---
 
 # Ley para la Prevención, Mitigación e Identificación de Riesgos y Responsabilidades referente a Infraestructura Energética existente, para prever la Seguridad y Protección de la Población que habita en el Estado de Tamaulipas

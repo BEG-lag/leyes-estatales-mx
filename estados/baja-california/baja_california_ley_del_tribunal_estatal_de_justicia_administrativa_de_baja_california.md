@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-08-31'
 ---
 
 # Ley del Tribunal Estatal de Justicia Administrativa de Baja California

@@ -8,7 +8,7 @@ articles: 134
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20del%20Centro%20Integral%20de%20Justicia%20Regional%20Sur-Sureste%20del%20Edo.%20de%20Jal..doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2000-11-30'
 ---

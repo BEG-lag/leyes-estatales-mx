@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-04-18'
 ---
 
 # Ley de Humanidades, Ciencias, Tecnologías e Innovación del Estado de Quintana Roo

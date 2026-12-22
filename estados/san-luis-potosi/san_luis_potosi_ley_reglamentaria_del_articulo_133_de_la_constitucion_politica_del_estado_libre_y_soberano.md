@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-03-18'
 ---
 
 # Ley Reglamentaria del Articulo 133 de la Constitucion Politica del Estado Libre y Soberano de San Luis Potosi en Materia de Remuneraciones

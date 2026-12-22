@@ -8,7 +8,7 @@ articles: 38
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20del%20Complejo%20M%C3%A9dico%20Hospital%20Civil.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '1987-05-23'
 ---

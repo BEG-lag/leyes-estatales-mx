@@ -8,8 +8,9 @@ articles: 32
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Fomento_Ciencia_Tecnologia_31oct2020.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2006-09-23'
 ---
 
 # Ley de Fomento y Desarrollo de Ciencia y Tecnología del Estado de Colima

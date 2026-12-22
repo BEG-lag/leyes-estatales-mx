@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-03-04'
 ---
 
 # Ley de Prevención Social de la Violencia y la Delincuencia del Estado de Veracruz de Ignacio de la Llave

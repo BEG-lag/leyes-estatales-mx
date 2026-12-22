@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-05-15'
 ---
 
 # Ley Reglamentaria de la Fracción II del Artículo 88 de la Constitución Política del Estado de Campeche

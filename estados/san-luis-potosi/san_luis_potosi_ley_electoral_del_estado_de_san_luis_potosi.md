@@ -3,13 +3,14 @@ title: Ley Electoral del Estado de San Luis Potosi
 slug: san_luis_potosi_ley_electoral_del_estado_de_san_luis_potosi
 kind: ley
 jurisdiction: San Luis Potosí
-last_reform: '2026-11-20'
+last_reform: '2026-08-12'
 articles: 510
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/11/Ley%20Electoral%20del%20Estado%20%28al%2012%20de%20agosto%20de%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-08-12'
 ---
 
 # Ley Electoral del Estado de San Luis Potosi

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-12-12'
 ---
 
 # Ley para Prevenir y Combatir la Violencia Escolar en el Estado de Tlaxcala

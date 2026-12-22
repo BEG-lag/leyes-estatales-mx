@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2014-05-19'
 ---
 
 # Ley para prevenir, investigar, sancionar, y en su caso, erradicar la tortura en el Estado de Puebla

@@ -3,7 +3,7 @@ title: Ley que Crea la Comisión Estatal del Agua Como Organismo Público Descen
 slug: morelos_ley_que_crea_la_comision_estatal_del_agua_como_organismo_publico_descentralizado_cf52ba21
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2012-12-05'
 articles: 23
 source: https://marcojuridico.morelos.gob.mx/documentos/2753/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

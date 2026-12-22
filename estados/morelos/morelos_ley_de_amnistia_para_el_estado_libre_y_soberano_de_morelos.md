@@ -3,7 +3,7 @@ title: Ley de Amnistía para el Estado Libre y Soberano de Morelos
 slug: morelos_ley_de_amnistia_para_el_estado_libre_y_soberano_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2025-09-30'
+last_reform: '2025-09-25'
 articles: 12
 source: https://marcojuridico.morelos.gob.mx/documentos/2852/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

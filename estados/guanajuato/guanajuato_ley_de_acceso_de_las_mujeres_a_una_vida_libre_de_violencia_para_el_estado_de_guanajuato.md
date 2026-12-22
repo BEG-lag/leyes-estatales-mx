@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-11-03'
 ---
 
 # Ley de Acceso de las Mujeres a una Vida Libre de Violencia Para el Estado de Guanajuato

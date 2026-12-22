@@ -3,7 +3,7 @@ title: Ley Estatal Contra la Delicuencia Organizada para el Estado de Morelos
 slug: morelos_ley_estatal_contra_la_delicuencia_organizada_para_el_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
+last_reform: '2017-03-01'
 articles: 35
 source: https://marcojuridico.morelos.gob.mx/documentos/2775/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

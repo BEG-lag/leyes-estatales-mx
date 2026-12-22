@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-10-28'
 ---
 
 # Ley para la Prestación del Servicio Público de Panteones en el Estado de Tamaulipas

@@ -3,13 +3,14 @@ title: Ley De Gobierno Digital para el Estado de Sonora
 slug: sonora_ley_de_gobierno_digital_para_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2023-07-07'
+last_reform: '2023-06-13'
 articles: 87
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/2POYoBwiys2RQt86pKfaq7qANU0EY6g.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2023-07-07'
 ---
 
 # Ley De Gobierno Digital para el Estado de Sonora

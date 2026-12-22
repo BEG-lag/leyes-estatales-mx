@@ -3,7 +3,7 @@ title: Ley de Guarderías y Establecimientos Infantiles del Estado de Morelos
 slug: morelos_ley_de_guarderias_y_establecimientos_infantiles_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
+last_reform: '2015-08-19'
 articles: 85
 source: https://marcojuridico.morelos.gob.mx/documentos/2742/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

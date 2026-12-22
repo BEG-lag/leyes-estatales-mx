@@ -3,7 +3,7 @@ title: Ley Amnistía del Estado de Tamaulipas
 slug: tamaulipas_ley_amnistia_del_estado_de_tamaulipas
 kind: ley
 jurisdiction: Tamaulipas
-last_reform: '2023-09-25'
+last_reform: '2022-09-29'
 articles: 20
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20amnistia%20accion%20de%20inconstitucionalidad.docx
 publisher: H. Congreso del Estado de Tamaulipas

@@ -3,13 +3,14 @@ title: Ley para la Declaración Especial de Ausencia por Desaparición de Person
 slug: jalisco_ley_para_la_declaracion_especial_de_ausencia_por_desaparicion_de_personas_del_es_53283795
 kind: ley
 jurisdiction: Jalisco
-last_reform: '2023-03-09'
+last_reform: '2024-03-09'
 articles: 33
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20para%20la%20Declaraci%C3%B3n%20Especial%20de%20Ausencia%20por%20Desaparici%C3%B3n%20de%20Personas%20del%20Estado%20de%20Jalisco-100424.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2023-03-09'
 ---
 
 # Ley para la Declaración Especial de Ausencia por Desaparición de Personas del Estado de Jalisco

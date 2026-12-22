@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Michoacán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2011-03-01'
 ---
 
 # Ley de Fomento y Protección del Maíz Criollo Como Patrimonio Alimentario del Estado de Michoacán de Ocampo

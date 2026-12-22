@@ -3,7 +3,7 @@ title: Ley Orgánica del Poder Judicial del Estado de Durango
 slug: durango_ley_organica_del_poder_judicial_del_estado_de_durango
 kind: ley
 jurisdiction: Durango
-last_reform: '2026-05-10'
+last_reform: '2026-11-05'
 articles: 290
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20ORGANICA%20DEL%20PODER%20JUDICIAL%20(NUEVA).docx
 publisher: H. Congreso del Estado de Durango

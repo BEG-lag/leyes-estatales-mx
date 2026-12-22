@@ -8,7 +8,7 @@ articles: 39
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20que%20aprueba%20el%20Plan%20Parcial%20de%20Urbanizaci%C3%B3n%20y%20Control%20de%20la%20Edificaci%C3%B3n%20para%20la%20Protecci%C3%B3n%20Ecol%C3%B3gica%20de%20la%20Zona%20de%20Los%20Colomos-310323.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '1984-08-21'
 ---

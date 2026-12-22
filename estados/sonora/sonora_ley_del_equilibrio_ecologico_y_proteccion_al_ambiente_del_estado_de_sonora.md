@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-07-01'
 ---
 
 # Ley del Equilibrio Ecológico y Protección al Ambiente del Estado de Sonora

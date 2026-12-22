@@ -3,6 +3,7 @@ title: Ley del Registro Estatal de Personas Deudoras Alimentarias Morosas de Chi
 slug: chihuahua_ley_del_registro_estatal_de_personas_deudoras_alimentarias_morosas_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2022-07-09'
 articles: 13
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1427.doc
 publisher: H. Congreso del Estado de Chihuahua

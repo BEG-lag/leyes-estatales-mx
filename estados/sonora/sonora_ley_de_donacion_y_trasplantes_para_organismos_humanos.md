@@ -3,13 +3,14 @@ title: Ley de Donación y Trasplantes para Organismos Humanos
 slug: sonora_ley_de_donacion_y_trasplantes_para_organismos_humanos
 kind: ley
 jurisdiction: Sonora
-last_reform: '2020-08-06'
+last_reform: '2020-07-23'
 articles: 25
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/7z6kEovw7EKWQa5Ro67goRk0Qekchu_.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2020-08-06'
 ---
 
 # Ley de Donación y Trasplantes para Organismos Humanos

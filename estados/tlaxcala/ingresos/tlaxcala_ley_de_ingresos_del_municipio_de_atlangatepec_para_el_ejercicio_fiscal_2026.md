@@ -3,7 +3,7 @@ title: Ley de Ingresos del Municipio de Atlangatepec, para el ejercicio fiscal 2
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_atlangatepec_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Tlaxcala
-last_reform: '2026-02-01'
+last_reform: '2025-11-14'
 articles: 103
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m06.docx
 publisher: H. Congreso del Estado de Tlaxcala

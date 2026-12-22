@@ -3,13 +3,14 @@ title: Ley de la Maternidad para el Estado de Sonora
 slug: sonora_ley_de_la_maternidad_para_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2016-01-19'
+last_reform: '2015-12-21'
 articles: 33
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/a0qadMtRFSYMQjpilkvMQiNyhORdFNE.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2016-01-19'
 ---
 
 # Ley de la Maternidad para el Estado de Sonora

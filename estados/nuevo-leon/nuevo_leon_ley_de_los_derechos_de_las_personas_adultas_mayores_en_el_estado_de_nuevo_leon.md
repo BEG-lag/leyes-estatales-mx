@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-09-29'
 ---
 
 # Ley de los Derechos de las Personas Adultas Mayores en el Estado de Nuevo León

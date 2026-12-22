@@ -8,8 +8,9 @@ articles: 45
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2023/01/Ley-para-el-Desarrollo-Economico-Sostenible-del-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2019-11-12'
 ---
 
 # Ley para el Desarrollo Económico Sostenible del Estado de Tabasco

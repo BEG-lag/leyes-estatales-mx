@@ -3,13 +3,14 @@ title: Ley de Derechos de los Pueblos y Comunidades Indígenas y Afromexicano de
 slug: oaxaca_ley_de_derechos_de_los_pueblos_y_comunidades_indigenas_y_afromexicano_del_estado_de_oaxaca
 kind: ley
 jurisdiction: Oaxaca
-last_reform: '2026-11-25'
+last_reform: '2026-01-03'
 articles: 72
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_de_Derechos_de_los_Pueblos_y_Comunidades_Indigenas_y_Afromexicano_del_Estado_de_Oaxaca_(Dto_ref_857_aprob_LXVI_Legis_25_noviembre_2025_PO_1_3a_secc_3_enero_2026).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-01-03'
 ---
 
 # Ley de Derechos de los Pueblos y Comunidades Indígenas y Afromexicano del Estado de Oaxaca

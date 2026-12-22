@@ -3,13 +3,14 @@ title: Ley de Centros de Atención Infantil del Estado de Tamaulipas
 slug: tamaulipas_ley_de_centros_de_atencion_infantil_del_estado_de_tamaulipas
 kind: ley
 jurisdiction: Tamaulipas
-last_reform: '2021-09-26'
+last_reform: '2021-09-08'
 articles: 87
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20Centros%20de%20Atencion%20Infantil%2008092021.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-09-08'
 ---
 
 # Ley de Centros de Atención Infantil del Estado de Tamaulipas

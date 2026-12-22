@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-12-01'
 ---
 
 # Ley que crea el Consejo de Armonización Contable para el Estado Libre y Soberano de Puebla

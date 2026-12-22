@@ -3,7 +3,7 @@ title: Ley de Fiscalización Superior del Estado de Zacatecas
 slug: zacatecas_ley_de_fiscalizacion_superior_del_estado_de_zacatecas
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2017-07-19'
+last_reform: '2015-02-07'
 articles: 88
 source: https://www.congresozac.gob.mx/65/ley&cual=53&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

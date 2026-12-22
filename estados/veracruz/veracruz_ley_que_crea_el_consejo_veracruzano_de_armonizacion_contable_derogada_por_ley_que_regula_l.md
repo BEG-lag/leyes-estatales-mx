@@ -3,7 +3,7 @@ title: Ley que crea el Consejo Veracruzano de Armonización Contable (DEROGADA p
 slug: veracruz_ley_que_crea_el_consejo_veracruzano_de_armonizacion_contable_derogada_por_ley_que_regula_l
 kind: ley
 jurisdiction: Veracruz
-last_reform: '2011-03-11'
+last_reform: '2011-02-02'
 articles: 4
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/ARMOCONTABLET.O..pdf
 publisher: H. Congreso del Estado de Veracruz

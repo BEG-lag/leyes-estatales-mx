@@ -8,8 +8,9 @@ articles: 109
 source: https://documentos.congresoqroo.gob.mx/leyes/L1420160729437.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2005-12-15'
 ---
 
 # Ley Reglamentaria de los artículos 104 y 105 de la Constitución Política del Estado Libre y Soberano de Quintana Roo

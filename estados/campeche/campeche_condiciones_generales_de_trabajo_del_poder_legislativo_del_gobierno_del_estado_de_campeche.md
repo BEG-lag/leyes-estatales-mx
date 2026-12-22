@@ -3,7 +3,6 @@ title: Condiciones Generales de Trabajo del Poder Legislativo del Gobierno del E
 slug: campeche_condiciones_generales_de_trabajo_del_poder_legislativo_del_gobierno_del_estado_de_campeche
 kind: ley
 jurisdiction: Campeche
-last_reform: '1999-12-02'
 articles: 77
 source: https://legislacion.congresocam.gob.mx/~documents/reglamentos-internos/condiciones-generales-de-trabajo-poder-legislativo-campeche/?layout=file
 publisher: H. Congreso del Estado de Campeche

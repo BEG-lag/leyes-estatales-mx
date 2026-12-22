@@ -3,13 +3,14 @@ title: Ley de Transporte del Estado de Puebla
 slug: puebla_ley_de_transporte_del_estado_de_puebla
 kind: ley
 jurisdiction: Puebla
-last_reform: '2026-07-27'
+last_reform: '2026-04-24'
 articles: 162
 source: https://ojp.puebla.gob.mx/media/k2/attachments/Ley_de_Transporte_del_Estado_de_Puebla_16EV_27072026.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-04-24'
 ---
 
 # Ley de Transporte del Estado de Puebla

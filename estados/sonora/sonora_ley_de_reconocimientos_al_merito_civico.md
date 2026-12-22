@@ -3,7 +3,7 @@ title: Ley de Reconocimientos al Merito Cívico
 slug: sonora_ley_de_reconocimientos_al_merito_civico
 kind: ley
 jurisdiction: Sonora
-last_reform: '2017-09-20'
+last_reform: '2017-08-03'
 articles: 21
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/r6FbiiYDIKHEGg64zfUf3CUsx8NJl45.doc
 publisher: H. Congreso del Estado de Sonora

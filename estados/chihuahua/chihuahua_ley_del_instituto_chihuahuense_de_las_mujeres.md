@@ -3,7 +3,7 @@ title: Ley del Instituto Chihuahuense de las Mujeres
 slug: chihuahua_ley_del_instituto_chihuahuense_de_las_mujeres
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2012-02-22'
+last_reform: '2022-11-26'
 articles: 27
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/114.doc
 publisher: H. Congreso del Estado de Chihuahua

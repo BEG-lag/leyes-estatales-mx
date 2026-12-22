@@ -3,7 +3,7 @@ title: Ley de Predios Baldíos del Estado de Morelos
 slug: morelos_ley_de_predios_baldios_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2025-09-30'
+last_reform: '2025-09-24'
 articles: 15
 source: https://marcojuridico.morelos.gob.mx/documentos/2772/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

@@ -3,7 +3,7 @@ title: Ley de Fomento para la Producción, Industrialización y Comercializació
 slug: sonora_ley_de_fomento_para_la_produccion_industrializacion_y_comercializacion_del_bacan_2968c1f0
 kind: ley
 jurisdiction: Sonora
-last_reform: '2017-10-17'
+last_reform: '2008-12-08'
 articles: 48
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/1nQPqDZTvLNuX6OJYhEE_rYLtnrbBvT.doc
 publisher: H. Congreso del Estado de Sonora

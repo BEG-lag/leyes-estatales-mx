@@ -3,13 +3,14 @@ title: Ley del Consejo Consultivo del Estado
 slug: oaxaca_ley_del_consejo_consultivo_del_estado
 kind: ley
 jurisdiction: Oaxaca
-last_reform: '2012-04-02'
+last_reform: '2012-03-21'
 articles: 11
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_del_Consejo_Consultivo_del_Estado..pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2012-04-02'
 ---
 
 # Ley del Consejo Consultivo del Estado

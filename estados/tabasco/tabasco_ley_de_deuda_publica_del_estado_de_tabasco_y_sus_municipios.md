@@ -8,8 +8,9 @@ articles: 58
 source: https://congresotabasco.gob.mx/wp-content/uploads/2026/01/Ley-de-Deuda-Publica-del-Estado-de-Tabasco-y-sus-Mpios.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-01'
 numbering_gaps:
   missing: 1
   duplicated: 0

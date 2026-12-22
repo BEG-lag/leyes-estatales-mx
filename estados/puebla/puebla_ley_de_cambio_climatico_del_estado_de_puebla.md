@@ -3,7 +3,7 @@ title: Ley de Cambio Climático del Estado de Puebla
 slug: puebla_ley_de_cambio_climatico_del_estado_de_puebla
 kind: ley
 jurisdiction: Puebla
-last_reform: '2023-08-08'
+last_reform: '2021-04-09'
 articles: 85
 source: https://ojp.puebla.gob.mx/media/k2/attachments/Ley_de_Cambio_Climatico_del_Estado_de_Puebla_09abr2021.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)

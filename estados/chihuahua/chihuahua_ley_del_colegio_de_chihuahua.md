@@ -3,7 +3,7 @@ title: Ley del Colegio de Chihuahua
 slug: chihuahua_ley_del_colegio_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2016-10-03'
+last_reform: '2025-10-29'
 articles: 25
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/108.doc
 publisher: H. Congreso del Estado de Chihuahua

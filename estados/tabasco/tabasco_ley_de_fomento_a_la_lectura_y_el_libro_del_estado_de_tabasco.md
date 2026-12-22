@@ -3,7 +3,6 @@ title: Ley de Fomento a la Lectura y el Libro del Estado de Tabasco
 slug: tabasco_ley_de_fomento_a_la_lectura_y_el_libro_del_estado_de_tabasco
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2015-04-30'
 articles: 28
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-de-Fomento-a-la-Lectura-y-el-Libro-del-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco

@@ -3,13 +3,14 @@ title: Ley de Deuda Pública para el Estado de Oaxaca
 slug: oaxaca_ley_de_deuda_publica_para_el_estado_de_oaxaca
 kind: ley
 jurisdiction: Oaxaca
-last_reform: '2024-01-01'
+last_reform: '2023-12-16'
 articles: 49
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_de_deuda_publica_para_el_Estado_de_Oaxaca_(Ref_dto_1610_aprob_LXV_Legis_6_dic_2023_PO_50_6a_secc_16_dic_2023).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-12-16'
 ---
 
 # Ley de Deuda Pública para el Estado de Oaxaca

@@ -3,7 +3,7 @@ title: Ley que establece las bases para la Prevención y la Atención de la Viol
 slug: queretaro_ley_que_establece_las_bases_para_la_prevencion_y_la_atencion_de_la_violencia_fam_cc227ca6
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2025-01-01'
+last_reform: '2024-09-27'
 articles: 20
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-102.pdf
 publisher: Legislatura del Estado de Querétaro

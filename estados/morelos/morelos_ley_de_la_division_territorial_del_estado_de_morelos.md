@@ -3,7 +3,7 @@ title: Ley de la División Territorial del Estado de Morelos
 slug: morelos_ley_de_la_division_territorial_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2026-09-16'
 articles: 45
 source: https://marcojuridico.morelos.gob.mx/documentos/2744/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

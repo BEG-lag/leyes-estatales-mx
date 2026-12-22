@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-10'
 ---
 
 # Ley para la Igualdad entre Mujeres y Hombres del Estado de Quintana Roo

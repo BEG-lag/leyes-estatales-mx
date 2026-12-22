@@ -3,6 +3,7 @@ title: Ley de Ingresos del Municipio de San Damián Texóloc, para el ejercicio 
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_san_damian_texoloc_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Tlaxcala
+last_reform: '2025-11-14'
 articles: 48
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m28.docx
 publisher: H. Congreso del Estado de Tlaxcala

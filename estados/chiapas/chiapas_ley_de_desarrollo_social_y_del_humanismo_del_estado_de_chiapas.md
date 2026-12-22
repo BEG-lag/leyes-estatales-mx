@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-05-21'
 ---
 
 # Ley de Desarrollo Social y del Humanismo del Estado de Chiapas

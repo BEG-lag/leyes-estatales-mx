@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-03-17'
 ---
 
 # Ley de Pensiones y Prestaciones Sociales para los Trabajadores al Servicio del Estado de San Luis Potosi

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-10-28'
 ---
 
 # Ley para la Administración y Destino de Bienes Asegurados, Abandonados o Decomisados y Destino de Bienes Declarados Extintos y de Sanciones Económicas por Hechos de Corrupción para el Estado de Campeche

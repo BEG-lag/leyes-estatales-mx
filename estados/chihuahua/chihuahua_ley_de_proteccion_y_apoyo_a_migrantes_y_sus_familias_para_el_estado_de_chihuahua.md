@@ -3,7 +3,7 @@ title: Ley de Protección y Apoyo a Migrantes y sus Familias para el Estado de C
 slug: chihuahua_ley_de_proteccion_y_apoyo_a_migrantes_y_sus_familias_para_el_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2022-02-02'
+last_reform: '2023-12-13'
 articles: 28
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1145.doc
 publisher: H. Congreso del Estado de Chihuahua

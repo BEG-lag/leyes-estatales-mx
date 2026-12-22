@@ -3,7 +3,7 @@ title: Ley de Fomento al Emprendimiento Juvenil del Estado de Sonora
 slug: sonora_ley_de_fomento_al_emprendimiento_juvenil_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2020-07-03'
+last_reform: '2020-03-05'
 articles: 21
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/HoLAXnwHUY0mGLzrXqj6iO1ZQUmhmlrA.doc
 publisher: H. Congreso del Estado de Sonora

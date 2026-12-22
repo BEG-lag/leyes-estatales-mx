@@ -8,8 +8,9 @@ articles: 54
 source: https://congresodetlaxcala.gob.mx/archivo/leyes2020/doc/6_Ley_de_adopcione.docx
 publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2018-09-04'
 ---
 
 # Ley de Adopciones para el Estado de Tlaxcala

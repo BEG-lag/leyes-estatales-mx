@@ -3,7 +3,7 @@ title: Ley para la Administración de Bienes Asegurados, Decomisados y Abandonad
 slug: zacatecas_ley_para_la_administracion_de_bienes_asegurados_decomisados_y_abandonados_para_e_09d7f26f
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2015-07-02'
+last_reform: '2015-07-01'
 articles: 26
 source: https://www.congresozac.gob.mx/65/ley&cual=203&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

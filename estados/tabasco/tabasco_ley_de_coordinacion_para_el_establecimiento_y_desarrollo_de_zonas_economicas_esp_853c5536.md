@@ -3,7 +3,6 @@ title: Ley de Coordinación para el Establecimiento y Desarrollo de Zonas Econó
 slug: tabasco_ley_de_coordinacion_para_el_establecimiento_y_desarrollo_de_zonas_economicas_esp_853c5536
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2016-12-13'
 articles: 25
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-de-Coordinacion-para-el-Establecimiento-y-Desarrollo-de-Zonas-Economicas-Especiales-del-Estad.pdf
 publisher: H. Congreso del Estado de Tabasco

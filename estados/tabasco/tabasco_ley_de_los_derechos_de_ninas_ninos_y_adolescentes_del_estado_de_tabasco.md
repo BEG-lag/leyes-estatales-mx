@@ -8,8 +8,9 @@ articles: 172
 source: https://congresotabasco.gob.mx/wp-content/uploads/2026/01/Ley-de-los-Derechos-de-Ninas-Ninos-y-Adolescentes-del-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-11'
 ---
 
 # Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Tabasco

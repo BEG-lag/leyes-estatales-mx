@@ -8,7 +8,7 @@ articles: 371
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20General%20de%20Prestaciones,%20Derechos%20y%20Obligaciones%20de%20Afiliados%20y%20Pensionados%20de%20la%20Direcci%C3%B3n%20de%20Pensiones%20del%20Estado.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2006-07-18'
 ---

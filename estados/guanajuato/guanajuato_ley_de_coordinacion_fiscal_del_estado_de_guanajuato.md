@@ -8,8 +8,9 @@ articles: 56
 source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3690/LCFEG_REF_18Dic2025.doc
 publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-18'
 audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 

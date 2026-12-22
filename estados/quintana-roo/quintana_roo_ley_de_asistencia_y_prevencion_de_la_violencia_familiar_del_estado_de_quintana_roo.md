@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-09-07'
 ---
 
 # Ley de Asistencia y Prevención de la Violencia Familiar del Estado de Quintana Roo

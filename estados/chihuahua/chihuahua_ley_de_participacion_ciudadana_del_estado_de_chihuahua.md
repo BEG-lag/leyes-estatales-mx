@@ -3,7 +3,7 @@ title: Ley de Participación Ciudadana del Estado de Chihuahua
 slug: chihuahua_ley_de_participacion_ciudadana_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2018-09-05'
+last_reform: '2024-08-31'
 articles: 87
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1322.doc
 publisher: H. Congreso del Estado de Chihuahua

@@ -3,7 +3,7 @@ title: Ley para la Prevención, Tratamiento y Control de la Prediabetes del Esta
 slug: sonora_ley_para_la_prevencion_tratamiento_y_control_de_la_prediabetes_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2019-01-08'
+last_reform: '2018-11-22'
 articles: 46
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/0idmT3l3XoBjAMXDB1RNwhvz4kiYvVO.doc
 publisher: H. Congreso del Estado de Sonora

@@ -3,13 +3,14 @@ title: Ley Reglamentaria del Artículo 28 de la Constitución Política del Esta
 slug: yucatan_ley_reglamentaria_del_articulo_28_de_la_constitucion_politica_del_estado_de_yuca_f8457128
 kind: ley
 jurisdiction: Yucatán
-last_reform: '2021-01-29'
+last_reform: '2021-07-06'
 articles: 25
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/95fde0_LEY%20REGLAMENTARIA%20DEL%20ART.%2028%20DE%20LA%20CONSTITUCION%20POLITICA.docx
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2021-01-29'
 ---
 
 # Ley Reglamentaria del Artículo 28 de la Constitución Política del Estado de Yucatán que Regula el Desahogo de la Glosa del Informe del Gobierno del Titular del Poder Ejecutivo del Estado

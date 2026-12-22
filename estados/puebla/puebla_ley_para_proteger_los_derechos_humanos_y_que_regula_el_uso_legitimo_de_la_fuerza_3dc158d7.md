@@ -8,8 +8,9 @@ articles: 53
 source: https://ojp.puebla.gob.mx/media/k2/attachments/LEY_para_proteger_los_derechos_humanos_que_regula_el_uso_legitimo_de_la_fuerza_por_parte_de_elementos_de_instituciones_policiales_19052014.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2014-05-14'
 ---
 
 # Ley para proteger los Derechos Humanos y que regula el uso legítimo de la fuerza por parte de los elementos de las Instituciones Policiales del Estado de Puebla

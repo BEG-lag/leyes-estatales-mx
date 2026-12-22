@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Michoacán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-10-05'
 ---
 
 # Ley Estatal de Educación en el Nivel Medio Superior y la Formación para el Trabajo del Estado de Michoacán de Ocampo

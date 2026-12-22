@@ -8,7 +8,7 @@ articles: 35
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20ARANCEL%20DE%20LOS%20NOTARIOS%20PUB..docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '1994-11-06'
 audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'

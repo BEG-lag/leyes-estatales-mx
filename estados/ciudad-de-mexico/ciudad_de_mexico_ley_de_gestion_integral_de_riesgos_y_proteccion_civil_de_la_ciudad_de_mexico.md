@@ -10,6 +10,7 @@ publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-04-28'
 ---
 
 # Ley de Gestión Integral de Riesgos y Protección Civil de la Ciudad de México

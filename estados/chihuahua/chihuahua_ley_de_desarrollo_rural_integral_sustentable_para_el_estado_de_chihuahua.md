@@ -3,7 +3,7 @@ title: Ley de Desarrollo Rural Integral Sustentable para el Estado de Chihuahua
 slug: chihuahua_ley_de_desarrollo_rural_integral_sustentable_para_el_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2023-02-08'
+last_reform: '2026-08-08'
 articles: 127
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/784.doc
 publisher: H. Congreso del Estado de Chihuahua

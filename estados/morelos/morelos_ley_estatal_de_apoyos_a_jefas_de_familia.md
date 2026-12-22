@@ -3,7 +3,7 @@ title: Ley Estatal de Apoyos a Jefas de Familia
 slug: morelos_ley_estatal_de_apoyos_a_jefas_de_familia
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
+last_reform: '2019-04-10'
 articles: 26
 source: https://marcojuridico.morelos.gob.mx/documentos/2776/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

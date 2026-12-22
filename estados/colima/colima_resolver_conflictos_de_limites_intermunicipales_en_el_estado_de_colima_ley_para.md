@@ -8,8 +8,9 @@ articles: 39
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/resolver_conflictos_limites 22NOV2016.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2002-09-23'
 ---
 
 # Ley para Resolver Conflictos de Límites Intermunicipales en el Estado de Colima

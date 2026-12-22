@@ -3,13 +3,14 @@ title: Ley de Protección de Datos Personales en Posesión de Sujetos Obligados 
 slug: puebla_ley_de_proteccion_de_datos_personales_en_posesion_de_sujetos_obligados_del_estad_eeb17b02
 kind: ley
 jurisdiction: Puebla
-last_reform: '2026-07-28'
+last_reform: '2026-06-30'
 articles: 199
 source: https://ojp.puebla.gob.mx/media/k2/attachments/Ley_de_Protecci%C3%B3n_de_Datos_Personales_en_Posesi%C3%B3n_de_Sujetos_Obligados_del_Estado_de_Puebla_28072026.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-30'
 ---
 
 # Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Puebla

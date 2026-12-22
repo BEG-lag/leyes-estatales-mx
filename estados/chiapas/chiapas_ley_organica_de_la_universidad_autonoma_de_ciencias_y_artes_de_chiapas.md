@@ -3,13 +3,14 @@ title: Ley Orgánica de la Universidad Autónoma de Ciencias y Artes de Chiapas
 slug: chiapas_ley_organica_de_la_universidad_autonoma_de_ciencias_y_artes_de_chiapas
 kind: ley
 jurisdiction: Chiapas
-last_reform: '2026-11-26'
+last_reform: '2025-11-26'
 articles: 73
 source: https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0067.pdf?v=NA==
 publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-11-26'
 ---
 
 # Ley Orgánica de la Universidad Autónoma de Ciencias y Artes de Chiapas

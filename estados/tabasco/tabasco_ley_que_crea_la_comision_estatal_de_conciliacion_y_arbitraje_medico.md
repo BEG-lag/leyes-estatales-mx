@@ -8,8 +8,9 @@ articles: 48
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-que-crea-la-Comision-Estatal-de-Arbitraje-Medico-1.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2019-04-26'
 ---
 
 # Ley que Crea la Comisión Estatal de Conciliación y Arbitraje Medico

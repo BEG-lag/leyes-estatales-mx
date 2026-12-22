@@ -3,7 +3,7 @@ title: Ley de Coordinación Fiscal, Estatal Intermunicipal del Estado de Querét
 slug: queretaro_ley_de_coordinacion_fiscal_estatal_intermunicipal_del_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2026-01-01'
+last_reform: '2025-12-23'
 articles: 34
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-007.pdf
 publisher: Legislatura del Estado de Querétaro

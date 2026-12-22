@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2015-05-08'
 ---
 
 # Ley para la Protección de Sujetos en Situación de Riesgo en el Procedimiento Penal del Estado de Campeche

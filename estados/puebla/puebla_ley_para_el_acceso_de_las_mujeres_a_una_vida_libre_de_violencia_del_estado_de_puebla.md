@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-10-01'
 ---
 
 # Ley para el Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Puebla

@@ -8,8 +8,9 @@ articles: 101
 source: https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0120.pdf?v=Ng==
 publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2025-02-13'
 ---
 
 # Ley Orgánica de la Fiscalía General del Estado de Chiapas

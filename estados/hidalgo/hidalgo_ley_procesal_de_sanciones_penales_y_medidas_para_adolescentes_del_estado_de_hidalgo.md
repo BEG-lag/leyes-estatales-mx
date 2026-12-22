@@ -3,13 +3,14 @@ title: Ley Procesal de Sanciones Penales y Medidas para Adolescentes del Estado 
 slug: hidalgo_ley_procesal_de_sanciones_penales_y_medidas_para_adolescentes_del_estado_de_hidalgo
 kind: ley
 jurisdiction: Hidalgo
-last_reform: '2014-11-18'
+last_reform: '2014-11-10'
 articles: 63
 source: https://www.congreso-hidalgo.gob.mx/biblioteca_legislativa/leyes_cintillo/Ley%20Procesal%20de%20Sanciones%20Penales%20y%20Medidas%20para%20Adolescentes%20del%20Estado%20de%20Hidalgo.doc
 publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2014-11-10'
 ---
 
 # Ley Procesal de Sanciones Penales y Medidas para Adolescentes del Estado de Hidalgo

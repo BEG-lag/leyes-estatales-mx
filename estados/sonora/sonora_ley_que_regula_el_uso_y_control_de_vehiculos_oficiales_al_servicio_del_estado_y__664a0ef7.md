@@ -3,7 +3,7 @@ title: Ley que Regula el Uso y Control de Vehículos Oficiales al Servicio del E
 slug: sonora_ley_que_regula_el_uso_y_control_de_vehiculos_oficiales_al_servicio_del_estado_y__664a0ef7
 kind: ley
 jurisdiction: Sonora
-last_reform: '2019-09-30'
+last_reform: '2019-06-19'
 articles: 40
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/o7QbsDe1zCpaoKK4Mv7VZW0c1sSapEu.doc
 publisher: H. Congreso del Estado de Sonora

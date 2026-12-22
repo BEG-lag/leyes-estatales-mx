@@ -3,13 +3,14 @@ title: Ley Estatal de Derechos
 slug: hidalgo_no_402_31_diciembre_2025_alcance_uno_f_de_e_25_febrero_2026_alcance
 kind: ley
 jurisdiction: Hidalgo
-last_reform: '2026-03-01'
+last_reform: '2026-02-25'
 articles: 53
 source: https://www.congreso-hidalgo.gob.mx/biblioteca_legislativa/leyes_cintillo/Ley%20Estatal%20de%20Derechos.doc
 publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-02-25'
 ---
 
 # Ley Estatal de Derechos

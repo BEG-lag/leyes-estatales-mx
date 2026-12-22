@@ -3,7 +3,7 @@ title: Ley de Bienes del Estado de Zacatecas y sus Municipios
 slug: zacatecas_ley_de_bienes_del_estado_de_zacatecas_y_sus_municipios
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2020-01-01'
+last_reform: '2019-12-28'
 articles: 108
 source: https://www.congresozac.gob.mx/65/ley&cual=324&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

@@ -3,7 +3,7 @@ title: Ley para la Prevención y Atención Integral de las Adicciones para el Es
 slug: zacatecas_ley_para_la_prevencion_y_atencion_integral_de_las_adicciones_para_el_estado_zacatecas
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2025-10-05'
+last_reform: '2025-10-04'
 articles: 42
 source: https://www.congresozac.gob.mx/65/ley&cual=379&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

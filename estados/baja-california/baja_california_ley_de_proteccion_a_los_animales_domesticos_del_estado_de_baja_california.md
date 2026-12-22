@@ -8,8 +8,9 @@ articles: 74
 source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_VII/20260605_LEYPROAN-2.DOC
 publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-12'
 ---
 
 # Ley de Protección a los Animales Domésticos del Estado de Baja California

@@ -8,8 +8,9 @@ articles: 178
 source: https://documentos.congresoqroo.gob.mx/leyes/L140-XVIII-20261209-L1820261211276-Ley-de-Hacienda-del-Mpio-de-Playa-del-Carmen.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-09'
 audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 

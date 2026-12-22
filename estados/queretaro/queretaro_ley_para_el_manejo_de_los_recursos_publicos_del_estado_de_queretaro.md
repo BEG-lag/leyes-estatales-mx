@@ -3,7 +3,7 @@ title: Ley para el Manejo de los Recursos Públicos del Estado de Querétaro
 slug: queretaro_ley_para_el_manejo_de_los_recursos_publicos_del_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2026-01-01'
+last_reform: '2025-12-23'
 articles: 135
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-082.pdf
 publisher: Legislatura del Estado de Querétaro

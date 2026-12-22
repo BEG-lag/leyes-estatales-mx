@@ -3,13 +3,14 @@ title: Ley de Filmaciones para el Estado de Morelos
 slug: morelos_ley_de_filmaciones_para_el_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2026-03-26'
+last_reform: '2012-02-01'
 articles: 26
 source: https://marcojuridico.morelos.gob.mx/documentos/2868/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-03-26'
 ---
 
 # Ley de Filmaciones para el Estado de Morelos

@@ -8,8 +8,9 @@ articles: 49
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/fomento_economico_07oct2017.doc
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '1998-08-29'
 audit_note: 'Posiblemente abrogada por: Ley de Desarrollo Económico para el Estado de Colima'
 ---
 

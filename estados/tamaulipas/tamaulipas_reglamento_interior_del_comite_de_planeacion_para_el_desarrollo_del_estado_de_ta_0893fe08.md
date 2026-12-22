@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1981-07-29'
 ---
 
 # Reglamento Interior del Comité de Planeación para el Desarrollo del Estado de Tamaulipas (COPLADET)

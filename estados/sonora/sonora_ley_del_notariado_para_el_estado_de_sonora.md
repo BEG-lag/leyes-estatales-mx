@@ -3,7 +3,7 @@ title: Ley del Notariado para el Estado de Sonora
 slug: sonora_ley_del_notariado_para_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2024-04-19'
+last_reform: '2024-02-06'
 articles: 163
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/1lpKyxNtjMELsHD5KYcXdz34ZFTXBWEh.doc
 publisher: H. Congreso del Estado de Sonora

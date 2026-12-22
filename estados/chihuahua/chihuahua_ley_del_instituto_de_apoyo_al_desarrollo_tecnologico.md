@@ -3,7 +3,7 @@ title: Ley del Instituto de Apoyo al Desarrollo Tecnológico
 slug: chihuahua_ley_del_instituto_de_apoyo_al_desarrollo_tecnologico
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2012-02-22'
+last_reform: '2021-03-27'
 articles: 33
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/118.doc
 publisher: H. Congreso del Estado de Chihuahua

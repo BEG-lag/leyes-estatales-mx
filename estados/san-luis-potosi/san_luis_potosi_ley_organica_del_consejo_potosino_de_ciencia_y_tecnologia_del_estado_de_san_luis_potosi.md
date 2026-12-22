@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-06-05'
 ---
 
 # Ley Organica del Consejo Potosino de Ciencia y Tecnologia del Estado de San Luis Potosi

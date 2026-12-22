@@ -3,7 +3,7 @@ title: Ley de Protección Civil del Estado de Chihuahua
 slug: chihuahua_ley_de_proteccion_civil_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2021-09-04'
+last_reform: '2026-04-18'
 articles: 132
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1062.doc
 publisher: H. Congreso del Estado de Chihuahua

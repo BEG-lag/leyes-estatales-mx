@@ -10,6 +10,7 @@ publisher: Legislatura del Estado de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-09-30'
 ---
 
 # Ley de Gobierno de Coalición, Reglamentaria de los artículos 61 fracción LI y 77 fracción XLVIII de la Constitución Política del Estado Libre y Soberano de México

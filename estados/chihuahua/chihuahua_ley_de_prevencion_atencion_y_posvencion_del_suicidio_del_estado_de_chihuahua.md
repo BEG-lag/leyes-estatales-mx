@@ -3,6 +3,7 @@ title: Ley de Prevención, Atención y Posvención del Suicidio del Estado de Ch
 slug: chihuahua_ley_de_prevencion_atencion_y_posvencion_del_suicidio_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2024-11-16'
 articles: 16
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1453.doc
 publisher: H. Congreso del Estado de Chihuahua

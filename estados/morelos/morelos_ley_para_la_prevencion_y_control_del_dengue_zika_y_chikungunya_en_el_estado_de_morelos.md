@@ -3,7 +3,7 @@ title: Ley para la Prevención y Control del Dengue, Zika y Chikungunya en el Es
 slug: morelos_ley_para_la_prevencion_y_control_del_dengue_zika_y_chikungunya_en_el_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2020-11-26'
 articles: 34
 source: https://marcojuridico.morelos.gob.mx/documentos/2837/download
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

@@ -3,7 +3,7 @@ title: Ley de Obras Por Cooperación
 slug: zacatecas_ley_de_obras_por_cooperacion
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '1989-01-01'
+last_reform: '1988-12-31'
 articles: 14
 source: https://www.congresozac.gob.mx/65/ley&cual=33&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

@@ -10,6 +10,7 @@ publisher: Legislatura del Estado de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-17'
 ---
 
 # Ley de Fomento para la Lectura y el Libro del Estado de México

@@ -3,7 +3,7 @@ title: Ley Número 427 del Sistema de Coordinación Hacendaria del Estado de Gue
 slug: guerrero_ley_numero_427_del_sistema_de_coordinacion_hacendaria_del_estado_de_guerrero
 kind: ley
 jurisdiction: Guerrero
-last_reform: '2026-01-01'
+last_reform: '2025-12-23'
 articles: 77
 source: https://congresogro.gob.mx/legislacion/ordinarias/ARCHI/ley-del-sistema-de-coordinacion-hacendaria-del-estado-de-guerrero-427.pdf
 publisher: H. Congreso del Estado de Guerrero

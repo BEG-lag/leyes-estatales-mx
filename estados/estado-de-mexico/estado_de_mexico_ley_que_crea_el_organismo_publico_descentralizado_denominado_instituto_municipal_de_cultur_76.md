@@ -10,6 +10,7 @@ publisher: Legislatura del Estado de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2011-08-10'
 ---
 
 # Ley que crea el Organismo Público Descentralizado denominado Instituto Municipal de Cultura Física y Deporte de Villa de Allende

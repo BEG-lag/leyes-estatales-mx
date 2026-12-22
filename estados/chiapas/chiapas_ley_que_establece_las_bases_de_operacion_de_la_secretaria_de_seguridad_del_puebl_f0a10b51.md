@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-06-11'
 ---
 
 # Ley que Establece las Bases de Operación de la Secretaria de Seguridad del Pueblo del Estado de Chiapas

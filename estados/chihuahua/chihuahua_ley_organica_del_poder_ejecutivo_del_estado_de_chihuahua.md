@@ -3,7 +3,7 @@ title: Ley Orgánica del Poder Ejecutivo del Estado de Chihuahua
 slug: chihuahua_ley_organica_del_poder_ejecutivo_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2024-09-10'
+last_reform: '2025-05-21'
 articles: 62
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/136.doc
 publisher: H. Congreso del Estado de Chihuahua

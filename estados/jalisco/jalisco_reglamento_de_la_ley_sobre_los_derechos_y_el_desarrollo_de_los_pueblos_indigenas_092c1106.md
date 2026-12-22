@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2014-12-25'
 ---
 
 # Reglamento de la Ley sobre los Derechos y el Desarrollo de los pueblos indígenas del Estado de Jalisco, para la incorporación de Comunidades y Localidades al Padrón de Comunidades y Localidades de Jalisco

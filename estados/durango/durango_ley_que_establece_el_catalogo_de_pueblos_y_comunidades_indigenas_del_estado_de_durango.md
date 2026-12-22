@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-12-28'
 ---
 
 # Ley que Establece el Catalogo de Pueblos y Comunidades Indígenas del Estado de Durango

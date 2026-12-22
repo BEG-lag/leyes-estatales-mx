@@ -3,7 +3,7 @@ title: Ley para el Desarrollo y Fomento de la Agricultura Orgánica para el Esta
 slug: sonora_ley_para_el_desarrollo_y_fomento_de_la_agricultura_organica_para_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2021-01-28'
+last_reform: '2020-11-19'
 articles: 21
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/_v8LqSgZPsulal7eeQRDfZRikFBtpUW7.doc
 publisher: H. Congreso del Estado de Sonora

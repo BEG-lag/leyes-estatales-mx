@@ -3,7 +3,7 @@ title: Ley que Crea el Premio a la Responsabilidad Medioambiental
 slug: chihuahua_ley_que_crea_el_premio_a_la_responsabilidad_medioambiental
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2012-11-14'
+last_reform: '2019-01-30'
 articles: 9
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1233.doc
 publisher: H. Congreso del Estado de Chihuahua

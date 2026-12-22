@@ -3,13 +3,14 @@ title: Ley de Adopciones para el Estado de Durango
 slug: durango_ley_de_adopciones_para_el_estado_de_durango
 kind: ley
 jurisdiction: Durango
-last_reform: '2025-04-06'
+last_reform: '2026-11-19'
 articles: 59
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20ADOPCIONES.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2025-04-06'
 ---
 
 # Ley de Adopciones para el Estado de Durango

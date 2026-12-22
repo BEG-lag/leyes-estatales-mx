@@ -3,7 +3,7 @@ title: Reglamento de la Policía Estatal
 slug: jalisco_reglamento_de_la_policia_estatal
 kind: reglamento
 jurisdiction: Jalisco
-last_reform: '2000-06-24'
+last_reform: '2011-12-06'
 articles: 135
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20de%20la%20Polic%C3%ADa%20Estatal.doc
 publisher: H. Congreso del Estado de Jalisco

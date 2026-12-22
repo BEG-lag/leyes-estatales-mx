@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-06-14'
 ---
 
 # Ley de Asociaciones Publico Privadas en Proyectos para la Prestacion de Servicios del Estado y Municipios de San Luis Potosi

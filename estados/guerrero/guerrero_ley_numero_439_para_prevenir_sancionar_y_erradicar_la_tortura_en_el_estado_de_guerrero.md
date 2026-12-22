@@ -3,7 +3,6 @@ title: Ley Número 439 para Prevenir, Sancionar y Erradicar la Tortura en el Est
 slug: guerrero_ley_numero_439_para_prevenir_sancionar_y_erradicar_la_tortura_en_el_estado_de_guerrero
 kind: ley
 jurisdiction: Guerrero
-last_reform: '2014-01-15'
 articles: 21
 source: https://congresogro.gob.mx/legislacion/ordinarias/ARCHI/LEY-PARA-PREVENIR-SANCIONAR-Y-ERRADICAR-LA-TORTURA-EN-EL-ESTADO-DE-GUERRERO-439-2021-03-10.pdf
 publisher: H. Congreso del Estado de Guerrero

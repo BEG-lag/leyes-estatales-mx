@@ -3,7 +3,7 @@ title: Ley del Instituto de la Defensoría Pública del Estado de Zacatecas
 slug: zacatecas_ley_del_instituto_de_la_defensoria_publica_del_estado_de_zacatecas
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2020-01-01'
+last_reform: '2019-12-28'
 articles: 61
 source: https://www.congresozac.gob.mx/65/ley&cual=205&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

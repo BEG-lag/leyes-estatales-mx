@@ -8,8 +8,9 @@ articles: 68
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-de-la-Juventud-para-el-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2013-09-26'
 ---
 
 # Ley de la Juventud del Estado de Tabasco

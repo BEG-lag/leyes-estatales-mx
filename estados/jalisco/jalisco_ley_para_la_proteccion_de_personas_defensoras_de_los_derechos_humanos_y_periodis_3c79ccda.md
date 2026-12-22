@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-12-17'
 ---
 
 # Ley para la Protección de Personas Defensoras de los Derechos Humanos y Periodistas del Estado de Jalisco

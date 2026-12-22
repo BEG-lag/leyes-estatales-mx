@@ -3,13 +3,14 @@ title: 'Ley del Sistema Estatal de Seguridad Pública para el Estado de Veracruz
 slug: veracruz_ley_del_sistema_estatal_de_seguridad_publica_para_el_estado_de_veracruz_de_ignacio_de_la_l_2
 kind: ley
 jurisdiction: Veracruz
-last_reform: '2022-10-12'
+last_reform: '2022-09-21'
 articles: 398
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/LEYDELSISTEMAESTATALD SEGURIDADPUBLICA12102022.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2022-09-21'
 audit_note: Ley del Sistema Estatal de Seguridad Pública para el Estado de Veracruz de Ignacio de la Llave. (Ley Abrogada por el artículo Segundo Transitorio de la Ley núme
 ---
 

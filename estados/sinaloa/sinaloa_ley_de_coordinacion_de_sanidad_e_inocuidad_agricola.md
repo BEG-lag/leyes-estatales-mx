@@ -8,7 +8,7 @@ articles: 96
 source: https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Leyword_23.docx
 publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2018-01-24'
 ---

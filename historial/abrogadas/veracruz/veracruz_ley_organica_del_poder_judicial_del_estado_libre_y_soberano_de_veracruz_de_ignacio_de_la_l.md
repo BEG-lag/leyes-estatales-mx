@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2017-12-19'
 audit_note: Ley Orgánica del Poder Judicial del Estado Libre y Soberano de Veracruz de Ignacio de la Llave. (ABROGADA)
 ---
 

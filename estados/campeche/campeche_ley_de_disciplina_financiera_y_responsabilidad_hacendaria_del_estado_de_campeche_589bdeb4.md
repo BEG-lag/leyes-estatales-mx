@@ -8,8 +8,9 @@ articles: 97
 source: https://legislacion.congresocam.gob.mx/~documents/leyes/ley-de-disciplina-financiera-y-resp-hacendaria-1/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-29'
 ---
 
 # Ley de Disciplina Financiera y Responsabilidad Hacendaria del Estado de Campeche y sus Municipios

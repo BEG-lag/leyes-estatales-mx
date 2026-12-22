@@ -3,13 +3,14 @@ title: Ley de Prevención, Atención y Combate a los Problemas de Obesidad para 
 slug: sonora_ley_de_prevencion_atencion_y_combate_a_los_problemas_de_obesidad_para_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2017-02-02'
+last_reform: '2016-12-22'
 articles: 16
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/ki3oany7K6uvmVge_nS3uWNSxRoOgw1i.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2017-02-02'
 ---
 
 # Ley de Prevención, Atención y Combate a los Problemas de Obesidad para el Estado de Sonora

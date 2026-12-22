@@ -3,13 +3,14 @@ title: Ley Orgánica del Congreso del Estado de Durango
 slug: durango_ley_organica_del_congreso_del_estado_de_durango
 kind: ley
 jurisdiction: Durango
-last_reform: '2024-12-12'
+last_reform: '2024-12-22'
 articles: 309
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20ORGANICA%20DEL%20CONGRESO%20DEL%20ESTADO.doc
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2024-12-12'
 ---
 
 # Ley Orgánica del Congreso del Estado de Durango

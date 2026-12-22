@@ -3,13 +3,14 @@ title: Ley de Bibliotecas del Estado de Jalisco
 slug: jalisco_ley_de_bibliotecas_del_estado_de_jalisco
 kind: ley
 jurisdiction: Jalisco
-last_reform: '2019-07-27'
+last_reform: '2026-10-29'
 articles: 32
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20de%20Bibliotecas%20del%20Estado%20de%20Jalisco-101226.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2019-07-27'
 ---
 
 # Ley de Bibliotecas del Estado de Jalisco

@@ -3,13 +3,14 @@ title: Ley del Notariado
 slug: colima_ley_del_notariado
 kind: ley
 jurisdiction: Colima
-last_reform: '2026-01-03'
+last_reform: '2024-05-11'
 articles: 177
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/notariado_03_enero_2026.doc
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '1964-01-04'
 ---
 
 # Ley del Notariado

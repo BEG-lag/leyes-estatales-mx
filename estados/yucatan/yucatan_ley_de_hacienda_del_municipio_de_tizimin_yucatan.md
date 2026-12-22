@@ -3,13 +3,14 @@ title: Ley de Hacienda del Municipio de Tizimín, Yucatán
 slug: yucatan_ley_de_hacienda_del_municipio_de_tizimin_yucatan
 kind: ley
 jurisdiction: Yucatán
-last_reform: '2022-01-01'
+last_reform: '2021-12-31'
 articles: 176
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/a9516a_LEY%20DE%20HACIENDA%20TIZIMIN%20(Ultima%20ref-31-dic-21).doc
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-12-31'
 audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 

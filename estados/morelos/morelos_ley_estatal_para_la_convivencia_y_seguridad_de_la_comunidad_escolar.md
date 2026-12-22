@@ -3,7 +3,7 @@ title: Ley Estatal para la Convivencia y Seguridad de la Comunidad Escolar
 slug: morelos_ley_estatal_para_la_convivencia_y_seguridad_de_la_comunidad_escolar
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
+last_reform: '2024-09-04'
 articles: 50
 source: https://marcojuridico.morelos.gob.mx/documentos/2808/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

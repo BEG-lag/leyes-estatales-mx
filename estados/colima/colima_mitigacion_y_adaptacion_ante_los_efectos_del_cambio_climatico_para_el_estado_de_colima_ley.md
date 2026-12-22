@@ -8,8 +8,9 @@ articles: 51
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Cambio_Climatico_10junio2023.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2016-11-22'
 ---
 
 # Ley para la Mitigación y Adaptación ante los Efectos del Cambio Climático para el Estado de Colima

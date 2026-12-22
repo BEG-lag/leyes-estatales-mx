@@ -3,7 +3,7 @@ title: Ley que Crea el Organismo Descentralizado Denominado “Hospital del Niñ
 slug: morelos_ley_que_crea_el_organismo_descentralizado_denominado_hospital_del_nino_morelense
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2022-08-24'
 articles: 25
 source: https://marcojuridico.morelos.gob.mx/documentos/2782/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

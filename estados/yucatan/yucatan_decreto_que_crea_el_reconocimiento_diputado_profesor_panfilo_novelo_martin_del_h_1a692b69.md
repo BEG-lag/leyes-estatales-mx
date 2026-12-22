@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2008-12-08'
 ---
 
 # Decreto que Crea el Reconocimiento "Diputado Profesor Pánfilo Novelo Martín", del H. Congreso del Estado de Yucatán

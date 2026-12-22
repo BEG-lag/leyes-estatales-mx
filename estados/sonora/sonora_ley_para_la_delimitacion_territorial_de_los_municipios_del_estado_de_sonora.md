@@ -3,13 +3,14 @@ title: Ley para la Delimitación Territorial de los Municipios del Estado de Son
 slug: sonora_ley_para_la_delimitacion_territorial_de_los_municipios_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2017-12-13'
+last_reform: '2017-11-27'
 articles: 37
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/Hho2vGFAP4yoUZUG7mOpz2QdhE9cKyv1.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2017-12-13'
 ---
 
 # Ley para la Delimitación Territorial de los Municipios del Estado de Sonora

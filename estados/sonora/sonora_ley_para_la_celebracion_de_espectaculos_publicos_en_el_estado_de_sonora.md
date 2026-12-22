@@ -3,13 +3,14 @@ title: Ley para la Celebración de Espectáculos Públicos en el Estado de Sonor
 slug: sonora_ley_para_la_celebracion_de_espectaculos_publicos_en_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2021-04-21'
+last_reform: '2021-03-11'
 articles: 86
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/DNqxgmDZzV2xvnHF_ZtDtQTKQ6Ej21.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2021-04-21'
 ---
 
 # Ley para la Celebración de Espectáculos Públicos en el Estado de Sonora

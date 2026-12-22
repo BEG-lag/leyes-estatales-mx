@@ -3,13 +3,13 @@ title: Ley de Ingresos del Municipio de Jilotlán de los Dolores, Jalisco para e
 slug: jalisco_ley_de_ingresos_del_municipio_de_jilotlan_de_los_dolores_jalisco_para_el_ejercic_c601c743
 kind: ley
 jurisdiction: Jalisco
-last_reform: '2025-12-25'
 articles: 102
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Ingresos/Ley%20de%20Ingresos%20del%20Municipio%20de%20Jilotl%C3%A1n%20de%20los%20Dolores,%20Jalisco%20para%20el%20ejercicio%20fiscal%202025-220125.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-25'
 audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 numbering_gaps:
   missing: 1

@@ -3,7 +3,7 @@ title: Ley de Coordinación para el Desarrollo Metropolitano del Estado de Morel
 slug: morelos_ley_de_coordinacion_para_el_desarrollo_metropolitano_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2015-07-29'
 articles: 28
 source: https://marcojuridico.morelos.gob.mx/documentos/2758/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

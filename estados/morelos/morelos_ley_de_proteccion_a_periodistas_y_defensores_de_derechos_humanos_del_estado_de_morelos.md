@@ -3,7 +3,6 @@ title: Ley de Protección a Periodistas y Defensores de Derechos Humanos del Est
 slug: morelos_ley_de_proteccion_a_periodistas_y_defensores_de_derechos_humanos_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
 articles: 54
 source: https://marcojuridico.morelos.gob.mx/documentos/2830/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

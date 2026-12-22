@@ -3,7 +3,6 @@ title: Reglamento de la Ley Estatal para Promover la Igualdad, Prevenir y Elimin
 slug: jalisco_reglamento_de_la_ley_estatal_para_promover_la_igualdad_prevenir_y_eliminar_la_di_8dad81e9
 kind: reglamento
 jurisdiction: Jalisco
-last_reform: '2017-12-07'
 articles: 15
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20de%20la%20Ley%20Estatal%20para%20Promover%20la%20Igualdad,%20Prevenir%20y%20Eliminar%20la%20Discriminaci%C3%B3n%20en%20el%20Estado%20de%20Jalisco.doc
 publisher: H. Congreso del Estado de Jalisco

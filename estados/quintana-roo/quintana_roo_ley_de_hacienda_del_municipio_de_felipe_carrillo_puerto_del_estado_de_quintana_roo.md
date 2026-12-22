@@ -3,13 +3,14 @@ title: Ley de Hacienda del Municipio de Felipe Carrillo Puerto, del Estado de Qu
 slug: quintana_roo_ley_de_hacienda_del_municipio_de_felipe_carrillo_puerto_del_estado_de_quintana_roo
 kind: ley
 jurisdiction: Quintana Roo
-last_reform: '2025-10-28'
+last_reform: '2024-12-16'
 articles: 172
 source: https://documentos.congresoqroo.gob.mx/leyes/L291-XVIII-20241216-L1820241216064-Ley-de-Hacienda-del-Mpio-de-FCP.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-12-16'
 audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 

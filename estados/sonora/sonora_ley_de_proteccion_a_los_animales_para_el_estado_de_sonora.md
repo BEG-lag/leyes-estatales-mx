@@ -3,13 +3,14 @@ title: Ley de Protección a los Animales para el Estado de Sonora
 slug: sonora_ley_de_proteccion_a_los_animales_para_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2024-11-05'
+last_reform: '2024-09-12'
 articles: 90
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/11/opDWtLZaN98owy__yEcsh6FPFYRSYt.docx
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2024-11-05'
 ---
 
 # Ley de Protección a los Animales para el Estado de Sonora

@@ -3,13 +3,14 @@ title: Ley de Instituciones de Asistencia Social para el Estado de Tamaulipas
 slug: tamaulipas_ley_de_instituciones_de_asistencia_social_para_el_estado_de_tamaulipas
 kind: ley
 jurisdiction: Tamaulipas
-last_reform: '2026-06-20'
+last_reform: '2026-06-10'
 articles: 81
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20Instituciones%20de%20Asistencia%20Social%2010%20de%20junio%2026.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-10'
 numbering_gaps:
   missing: 1
   duplicated: 0

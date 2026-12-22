@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-06-12'
 ---
 
 # Reglamento para la Administración de Ingresos Adicionales por Proyectos y Servicios de la Universidad Tecnológica del Mar de Tamaulipas Bicentenario

@@ -3,7 +3,7 @@ title: Ley del Registro Público de la Propiedad del Estado de Chihuahua
 slug: chihuahua_ley_del_registro_publico_de_la_propiedad_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2010-07-07'
+last_reform: '2017-02-22'
 articles: 143
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/540.doc
 publisher: H. Congreso del Estado de Chihuahua

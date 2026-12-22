@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Michoacán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2004-03-03'
 ---
 
 # Ley de Archivos Administrativos e Históricos del Estado de Michoacán de Ocampo y sus Municipios

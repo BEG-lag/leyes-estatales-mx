@@ -3,7 +3,7 @@ title: Ley de Adquisiciones, Arrendamientos y Contratación de Servicios del Est
 slug: chihuahua_ley_de_adquisiciones_arrendamientos_y_contratacion_de_servicios_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2023-01-04'
+last_reform: '2026-08-08'
 articles: 142
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1313.doc
 publisher: H. Congreso del Estado de Chihuahua

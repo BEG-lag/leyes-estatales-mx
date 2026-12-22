@@ -3,6 +3,7 @@ title: Código de Ética del Poder Legislativo del Estado de Querétaro
 slug: queretaro_codigo_de_etica_del_poder_legislativo_del_estado_de_queretaro
 kind: codigo
 jurisdiction: Querétaro
+last_reform: '2019-07-26'
 articles: 10
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Codigos/COD-ID-03.pdf
 publisher: Legislatura del Estado de Querétaro

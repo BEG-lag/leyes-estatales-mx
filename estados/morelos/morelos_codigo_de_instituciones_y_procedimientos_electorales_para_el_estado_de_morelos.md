@@ -3,7 +3,7 @@ title: Código de Instituciones y Procedimientos Electorales para el Estado de M
 slug: morelos_codigo_de_instituciones_y_procedimientos_electorales_para_el_estado_de_morelos
 kind: codigo
 jurisdiction: Morelos
-last_reform: '2026-01-26'
+last_reform: '2025-12-24'
 articles: 445
 source: https://marcojuridico.morelos.gob.mx/documentos/1781/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

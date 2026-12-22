@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-03-22'
 ---
 
 # Ley de Tránsito y Transporte para el Estado de Veracruz de Ignacio de la Llave. (Derogada, salvo el Título Tercero, de conformidad con el artículo Segundo Transitorio de la Ley de Tránsito y Seguridad Vial para el Estado de Veracruz de Ignacio de la LLave de fecha 13 de abril de 2015)

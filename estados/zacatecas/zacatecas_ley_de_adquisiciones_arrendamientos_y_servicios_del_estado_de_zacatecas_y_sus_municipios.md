@@ -3,7 +3,7 @@ title: Ley de Adquisiciones, Arrendamientos y Servicios del Estado de Zacatecas 
 slug: zacatecas_ley_de_adquisiciones_arrendamientos_y_servicios_del_estado_de_zacatecas_y_sus_municipios
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2019-07-04'
+last_reform: '2019-07-03'
 articles: 159
 source: https://www.congresozac.gob.mx/65/ley&cual=233&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

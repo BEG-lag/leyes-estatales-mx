@@ -3,7 +3,7 @@ title: Ley de Protección de Datos Personales en Posesión de Sujetos Obligados 
 slug: morelos_ley_de_proteccion_de_datos_personales_en_posesion_de_sujetos_obligados_del_estad_c855984e
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
+last_reform: '2018-03-21'
 articles: 168
 source: https://marcojuridico.morelos.gob.mx/documentos/2827/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

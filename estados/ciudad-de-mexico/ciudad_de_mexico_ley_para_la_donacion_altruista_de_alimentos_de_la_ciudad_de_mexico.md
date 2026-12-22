@@ -10,6 +10,7 @@ publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-09-30'
 ---
 
 # Ley para la Donación Altruista de Alimentos de la Ciudad de México

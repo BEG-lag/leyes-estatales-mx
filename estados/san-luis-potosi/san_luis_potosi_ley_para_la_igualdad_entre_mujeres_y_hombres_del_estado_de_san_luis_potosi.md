@@ -8,8 +8,9 @@ articles: 49
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/11/Ley%20para%20la%20%20Igualdad%20entre%20%20Mujeres%20y%20Hombres%20%28al%2019%20de%20noviembre%20%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-11-19'
 ---
 
 # Ley para la Igualdad entre Mujeres y Hombres del Estado de San Luis Potosi

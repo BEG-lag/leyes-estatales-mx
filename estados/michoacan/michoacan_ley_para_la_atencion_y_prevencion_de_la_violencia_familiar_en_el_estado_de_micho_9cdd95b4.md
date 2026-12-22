@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Michoacán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-04-05'
 ---
 
 # Ley para la Atención y Prevención de la Violencia Familiar en el Estado de Michoacán de Ocampo

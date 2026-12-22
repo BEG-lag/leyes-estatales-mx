@@ -3,7 +3,7 @@ title: Ley que crea el Instituto de Desarrollo Urbano y Rural del Estado de Sono
 slug: sonora_ley_que_crea_el_instituto_de_desarrollo_urbano_y_rural_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2007-03-02'
+last_reform: '1992-12-17'
 articles: 1
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/3HtfdNHwvYyhK54M9cfzQjZn1mATqHx1.doc
 publisher: H. Congreso del Estado de Sonora

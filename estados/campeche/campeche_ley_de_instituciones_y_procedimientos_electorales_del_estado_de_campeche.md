@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-03-28'
 ---
 
 # Ley de Instituciones y Procedimientos Electorales del Estado de Campeche

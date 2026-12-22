@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-10-12'
 ---
 
 # Ley para la Protección, Apoyo y Promoción de la Lactancia Materna para el Estado de Puebla

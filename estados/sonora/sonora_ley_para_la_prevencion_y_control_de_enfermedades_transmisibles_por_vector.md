@@ -3,7 +3,7 @@ title: Ley para la Prevención y Control de Enfermedades Transmisibles por Vecto
 slug: sonora_ley_para_la_prevencion_y_control_de_enfermedades_transmisibles_por_vector
 kind: ley
 jurisdiction: Sonora
-last_reform: '2020-03-02'
+last_reform: '2016-11-03'
 articles: 27
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/CGMVKHwYoiovezC_OEwfT1sx0ao4cXI.doc
 publisher: H. Congreso del Estado de Sonora

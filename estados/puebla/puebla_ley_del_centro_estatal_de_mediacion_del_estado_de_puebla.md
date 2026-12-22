@@ -3,7 +3,7 @@ title: Ley del Centro Estatal de Mediación del Estado de Puebla
 slug: puebla_ley_del_centro_estatal_de_mediacion_del_estado_de_puebla
 kind: ley
 jurisdiction: Puebla
-last_reform: '2023-03-23'
+last_reform: '2021-02-26'
 articles: 35
 source: https://ojp.puebla.gob.mx/media/k2/attachments/Ley_del_Centro_Estatal_de_Mediacion_del_Edo_Pue_26022021.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)

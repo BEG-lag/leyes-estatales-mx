@@ -3,7 +3,7 @@ title: Ley Estatal para la Asunción del Gobierno de la Función de Seguridad P�
 slug: morelos_ley_estatal_para_la_asuncion_del_gobierno_de_la_funcion_de_seguridad_publica_de__9e13dd2a
 kind: ley
 jurisdiction: Morelos
-last_reform: '2025-10-13'
+last_reform: '2025-10-01'
 articles: 18
 source: https://marcojuridico.morelos.gob.mx/documentos/2777/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

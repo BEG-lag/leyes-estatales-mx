@@ -3,7 +3,7 @@ title: Ley de Expropiación del Estado de Querétaro
 slug: queretaro_ley_de_expropiacion_del_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2025-01-01'
+last_reform: '2024-09-20'
 articles: 19
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-018.pdf
 publisher: Legislatura del Estado de Querétaro

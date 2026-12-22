@@ -3,7 +3,6 @@ title: Ley Orgánica de la Universidad Autónoma del Estado de Morelos
 slug: morelos_ley_organica_de_la_universidad_autonoma_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
 articles: 37
 source: https://marcojuridico.morelos.gob.mx/documentos/2778/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

@@ -3,7 +3,7 @@ title: Ley que Regula la Operación de las Cooperativas Escolares en Escuelas de
 slug: morelos_ley_que_regula_la_operacion_de_las_cooperativas_escolares_en_escuelas_de_nivel_b_601e39d9
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2015-02-18'
 articles: 47
 source: https://marcojuridico.morelos.gob.mx/documentos/2784/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

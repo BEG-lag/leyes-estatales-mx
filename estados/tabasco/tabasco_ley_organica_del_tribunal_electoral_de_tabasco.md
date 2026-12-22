@@ -3,13 +3,14 @@ title: Ley Orgánica del Tribunal Electoral de Tabasco
 slug: tabasco_ley_organica_del_tribunal_electoral_de_tabasco
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2021-02-27'
+last_reform: '2017-07-05'
 articles: 66
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-Organica-del-Tribunal-Electoral-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2017-05-11'
 ---
 
 # Ley Orgánica del Tribunal Electoral de Tabasco

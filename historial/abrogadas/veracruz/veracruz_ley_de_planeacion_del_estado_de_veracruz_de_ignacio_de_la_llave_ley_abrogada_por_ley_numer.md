@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2018-12-28'
 audit_note: Ley de Planeación del Estado de Veracruz de Ignacio de la Llave. (Ley abrogada por Ley número 12 de Planeación del Estado de Veracruz publicada en la Gaceta Ofi
 ---
 

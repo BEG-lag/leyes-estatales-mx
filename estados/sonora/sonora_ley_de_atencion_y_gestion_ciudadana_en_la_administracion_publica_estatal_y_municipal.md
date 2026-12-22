@@ -3,13 +3,14 @@ title: Ley de Atención y Gestión Ciudadana en la Administración Pública Esta
 slug: sonora_ley_de_atencion_y_gestion_ciudadana_en_la_administracion_publica_estatal_y_municipal
 kind: ley
 jurisdiction: Sonora
-last_reform: '2023-06-08'
+last_reform: '2023-07-07'
 articles: 21
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/07/TnBYs6TRsj7ghXdeEn6WMpDtVrWSq4zN.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2023-06-08'
 ---
 
 # Ley de Atención y Gestión Ciudadana en la Administración Pública Estatal y Municipal

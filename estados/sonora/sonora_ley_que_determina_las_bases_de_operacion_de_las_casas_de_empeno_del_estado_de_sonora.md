@@ -3,7 +3,7 @@ title: Ley que determina las Bases de Operación de las Casas de Empeño del Est
 slug: sonora_ley_que_determina_las_bases_de_operacion_de_las_casas_de_empeno_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2017-09-21'
+last_reform: '2017-08-03'
 articles: 30
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/5xEkYQJhaCve0B4Yjykzy5vxv3CNkRa.doc
 publisher: H. Congreso del Estado de Sonora

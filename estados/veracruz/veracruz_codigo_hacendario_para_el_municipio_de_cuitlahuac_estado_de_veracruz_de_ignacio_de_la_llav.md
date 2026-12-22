@@ -3,13 +3,14 @@ title: Código Hacendario para el Municipio de Cuitláhuac, Estado de Veracruz d
 slug: veracruz_codigo_hacendario_para_el_municipio_de_cuitlahuac_estado_de_veracruz_de_ignacio_de_la_llav
 kind: codigo
 jurisdiction: Veracruz
-last_reform: '2026-06-01'
+last_reform: '2025-12-24'
 articles: 490
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/CODIGOHACENDARIOCUITLAHUAC01062026AI.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-01'
 numbering_gaps:
   missing: 1
   duplicated: 0

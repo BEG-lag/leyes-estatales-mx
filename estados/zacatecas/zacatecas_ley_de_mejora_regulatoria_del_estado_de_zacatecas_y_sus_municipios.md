@@ -3,7 +3,7 @@ title: Ley de Mejora Regulatoria del Estado de Zacatecas y sus Municipios
 slug: zacatecas_ley_de_mejora_regulatoria_del_estado_de_zacatecas_y_sus_municipios
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2020-08-20'
+last_reform: '2020-08-19'
 articles: 92
 source: https://www.congresozac.gob.mx/65/ley&cual=331&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

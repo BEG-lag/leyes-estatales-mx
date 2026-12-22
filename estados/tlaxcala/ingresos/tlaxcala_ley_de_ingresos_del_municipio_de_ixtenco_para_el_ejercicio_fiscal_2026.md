@@ -3,7 +3,7 @@ title: Ley de Ingresos del Municipio de Ixtenco, para el ejercicio fiscal 2026
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_ixtenco_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Tlaxcala
-last_reform: '2026-03-31'
+last_reform: '2025-11-14'
 articles: 68
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m19.docx
 publisher: H. Congreso del Estado de Tlaxcala

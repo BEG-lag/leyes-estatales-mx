@@ -10,6 +10,7 @@ publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-04-19'
 ---
 
 # Ley que Establece el Derecho a Recibir Información para la Prevención de Enfermedades Bucodentales, Además de un Paquete de Salud Bucodental por Ciclo Escolar para Todos los Alumnos Residentes e Inscritos en Escuelas Públicas de los Niveles Preescolar y Primaria, en la Ciudad de México

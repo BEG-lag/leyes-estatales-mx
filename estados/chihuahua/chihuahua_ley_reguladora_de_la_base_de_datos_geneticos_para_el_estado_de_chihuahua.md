@@ -3,7 +3,7 @@ title: Ley Reguladora de la Base de Datos Genéticos para el Estado de Chihuahua
 slug: chihuahua_ley_reguladora_de_la_base_de_datos_geneticos_para_el_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2010-10-05'
+last_reform: '2014-11-29'
 articles: 23
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/151.doc
 publisher: H. Congreso del Estado de Chihuahua

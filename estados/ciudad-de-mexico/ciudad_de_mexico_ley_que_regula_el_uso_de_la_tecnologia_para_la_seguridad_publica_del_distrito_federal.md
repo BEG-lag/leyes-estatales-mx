@@ -10,6 +10,7 @@ publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-12-16'
 ---
 
 # Ley que Regula el Uso de la Tecnología para la Seguridad Pública del Distrito Federal

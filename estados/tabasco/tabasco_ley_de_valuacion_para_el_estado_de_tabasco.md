@@ -8,8 +8,9 @@ articles: 49
 source: https://congresotabasco.gob.mx/wp-content/uploads/2026/01/Ley-de-Valuacion-para-el-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-01'
 ---
 
 # Ley de Valuación para el Estado de Tabasco

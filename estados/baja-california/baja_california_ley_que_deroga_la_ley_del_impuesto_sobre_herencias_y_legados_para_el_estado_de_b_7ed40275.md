@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1962-06-30'
 ---
 
 # Ley que Deroga la Ley del Impuesto sobre Herencias y Legados para el Estado de Baja California

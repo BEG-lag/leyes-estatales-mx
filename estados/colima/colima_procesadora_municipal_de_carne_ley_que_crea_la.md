@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1984-05-12'
 ---
 
 # Ley que crea la Procesadora Municipal de Carne

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1941-03-13'
 ---
 
 # Ley que Prohíbe Celebren Bailes Escolares o Públicos o Cualquier otro acto de Especulación

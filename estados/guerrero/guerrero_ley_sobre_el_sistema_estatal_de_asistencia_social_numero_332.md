@@ -3,7 +3,7 @@ title: Ley sobre el Sistema Estatal de Asistencia Social Numero 332
 slug: guerrero_ley_sobre_el_sistema_estatal_de_asistencia_social_numero_332
 kind: ley
 jurisdiction: Guerrero
-last_reform: '2015-02-20'
+last_reform: '2024-03-12'
 articles: 47
 source: https://congresogro.gob.mx/legislacion/ordinarias/ARCHI/LEY-SOBRE-EL-SISTEMA-ESTATAL-DE-ASISTENCIA-SOCIAL-332-2024-03-12.pdf
 publisher: H. Congreso del Estado de Guerrero

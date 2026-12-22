@@ -3,7 +3,7 @@ title: Ley para Prevenir y Eliminar la Discriminación en el Estado de Morelos
 slug: morelos_ley_para_prevenir_y_eliminar_la_discriminacion_en_el_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2025-10-17'
+last_reform: '2025-10-15'
 articles: 65
 source: https://marcojuridico.morelos.gob.mx/documentos/2733/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

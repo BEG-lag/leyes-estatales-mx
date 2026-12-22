@@ -8,8 +8,9 @@ articles: 56
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Organica_PoderEjecutivo_Admon_Pub_16abril2026.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2021-10-09'
 ---
 
 # Ley Orgánica del Poder Ejecutivo y de la Administración Pública del Estado

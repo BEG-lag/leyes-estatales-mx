@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2012-09-17'
 ---
 
 # Ley Reglamentaria del Artículo 40 de la Constitución Politica del Estado de Chiapas, que Fija las Bases para la Toma de Protesta del Gobernador Electo

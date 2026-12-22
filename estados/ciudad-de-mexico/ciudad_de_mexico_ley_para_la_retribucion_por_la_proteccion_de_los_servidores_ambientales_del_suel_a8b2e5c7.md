@@ -10,6 +10,7 @@ publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2019-10-22'
 ---
 
 # Ley para la Retribución por la Protección de los Servicios Ambientales del Suelo de Conservación de la Ciudad de México

@@ -3,13 +3,14 @@ title: Ley de Igualdad entre Mujeres y Hombres del Estado de Durango
 slug: durango_ley_de_igualdad_entre_mujeres_y_hombres_del_estado_de_durango
 kind: ley
 jurisdiction: Durango
-last_reform: '2025-11-16'
+last_reform: '2026-11-19'
 articles: 53
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20IGUALDAD%20ENTRE%20MUJERES%20Y%20HOMBRES.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2025-11-16'
 ---
 
 # Ley de Igualdad entre Mujeres y Hombres del Estado de Durango

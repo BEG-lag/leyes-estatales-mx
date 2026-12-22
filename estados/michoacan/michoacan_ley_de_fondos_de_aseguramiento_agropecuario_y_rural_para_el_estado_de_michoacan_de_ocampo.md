@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Michoacán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2015-04-22'
 ---
 
 # Ley de Fondos de Aseguramiento Agropecuario y Rural para el Estado de Michoacán de Ocampo

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2023-02-27'
 audit_note: Ley de Fiscalizacion y Rendicion de Cuentas del Estado de San Luis Potosi (Abrogada)
 ---
 

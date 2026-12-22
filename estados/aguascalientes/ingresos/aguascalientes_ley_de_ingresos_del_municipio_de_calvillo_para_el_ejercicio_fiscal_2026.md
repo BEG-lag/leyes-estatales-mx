@@ -3,13 +3,14 @@ title: Ley de Ingresos del Municipio de Calvillo para el Ejercicio Fiscal 2026
 slug: aguascalientes_ley_de_ingresos_del_municipio_de_calvillo_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Aguascalientes
-last_reform: '2026-03-31'
+last_reform: '2025-12-26'
 articles: 75
 source: https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/2531
 publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-26'
 audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 

@@ -8,8 +8,9 @@ articles: 56
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/LDSH160819.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2019-08-16'
 ---
 
 # Ley de Desarrollo Social y Humano para el Estado de Veracruz de Ignacio de la Llave

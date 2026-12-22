@@ -3,7 +3,7 @@ title: Ley de Fomento a la Competitividad de la Micro, Pequeña y Mediana Empres
 slug: chihuahua_ley_de_fomento_a_la_competitividad_de_la_micro_pequena_y_mediana_empresa_del_est_ed276bb6
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2012-02-22'
+last_reform: '2022-11-26'
 articles: 63
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1146.doc
 publisher: H. Congreso del Estado de Chihuahua

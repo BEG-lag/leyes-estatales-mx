@@ -3,6 +3,7 @@ title: Ley para el Fomento y la Participación de las Organizaciones de la Socie
 slug: chihuahua_ley_para_el_fomento_y_la_participacion_de_las_organizaciones_de_la_sociedad_civi_9a099b0b
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2026-08-08'
 articles: 32
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1426.doc
 publisher: H. Congreso del Estado de Chihuahua

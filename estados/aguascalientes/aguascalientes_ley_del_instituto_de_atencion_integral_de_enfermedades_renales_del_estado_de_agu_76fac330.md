@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-10-27'
 ---
 
 # Ley del Instituto de Atención Integral de Enfermedades Renales del Estado de Aguascalientes

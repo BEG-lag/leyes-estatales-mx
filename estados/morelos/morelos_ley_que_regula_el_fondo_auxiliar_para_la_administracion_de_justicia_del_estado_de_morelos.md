@@ -3,7 +3,7 @@ title: Ley que Regula el Fondo Auxiliar para la Administración de Justicia del 
 slug: morelos_ley_que_regula_el_fondo_auxiliar_para_la_administracion_de_justicia_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2020-12-31'
 articles: 23
 source: https://marcojuridico.morelos.gob.mx/documentos/2783/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

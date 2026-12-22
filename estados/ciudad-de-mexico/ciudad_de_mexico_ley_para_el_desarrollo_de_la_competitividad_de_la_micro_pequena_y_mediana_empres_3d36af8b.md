@@ -3,13 +3,14 @@ title: Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Media
 slug: ciudad_de_mexico_ley_para_el_desarrollo_de_la_competitividad_de_la_micro_pequena_y_mediana_empres_3d36af8b
 kind: ley
 jurisdiction: Ciudad de México
-last_reform: '2021-03-27'
+last_reform: '2021-03-02'
 articles: 29
 source: https://www.congresocdmx.gob.mx/archivo-3e30f80b8de43c3e27eb691eae4798c5e3a12888.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2021-03-27'
 ---
 
 # Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Mediana Empresa del Distrito Federal

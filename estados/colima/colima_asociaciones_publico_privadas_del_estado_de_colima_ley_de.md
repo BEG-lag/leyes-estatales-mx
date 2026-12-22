@@ -8,8 +8,9 @@ articles: 150
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Asociaciones_Publico_Privadas_del_Estado_de_Colima_04marzo2023.doc
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2016-11-22'
 ---
 
 # Ley de Asociaciones Público Privadas del Estado de Colima

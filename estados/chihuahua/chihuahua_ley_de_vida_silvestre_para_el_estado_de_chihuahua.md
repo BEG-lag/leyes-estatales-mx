@@ -3,6 +3,7 @@ title: Ley de Vida Silvestre para el Estado de Chihuahua
 slug: chihuahua_ley_de_vida_silvestre_para_el_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2026-07-01'
 articles: 217
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/971.doc
 publisher: H. Congreso del Estado de Chihuahua

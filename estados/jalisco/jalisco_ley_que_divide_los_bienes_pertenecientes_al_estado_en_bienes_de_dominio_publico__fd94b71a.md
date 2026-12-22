@@ -8,7 +8,7 @@ articles: 29
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20que%20divide%20los%20Bienes%20Pertenecientes%20al%20Estado%20en%20Bienes%20de%20Dominio%20P%C3%BAblico%20y%20Bienes%20de%20Dominio%20Privado-140526.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2026-05-14'
 ---

@@ -3,7 +3,7 @@ title: Reglamento del Decreto 17114 de Regularización de Predios Rústicos
 slug: jalisco_reglamento_del_decreto_17114_de_regularizacion_de_predios_rusticos
 kind: reglamento
 jurisdiction: Jalisco
-last_reform: '2009-07-01'
+last_reform: '1998-07-01'
 articles: 55
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20del%20Decreto%2017114%20de%20Regularizaci%C3%B3n%20de%20Predios%20R%C3%BAsticos%20%20.doc
 publisher: H. Congreso del Estado de Jalisco

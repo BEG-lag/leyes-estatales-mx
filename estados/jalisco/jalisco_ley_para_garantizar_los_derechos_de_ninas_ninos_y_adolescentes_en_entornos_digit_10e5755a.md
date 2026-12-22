@@ -8,7 +8,7 @@ articles: 43
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20para%20Garantizar%20los%20Derechos%20de%20Ni%C3%B1as,%20Ni%C3%B1os%20y%20Adolescentes%20en%20Entornos%20Digitales%20del%20Estado%20de%20Jalisco%20y%20sus%20Municipios-050626.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2026-06-02'
 ---

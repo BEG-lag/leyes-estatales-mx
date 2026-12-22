@@ -3,7 +3,7 @@ title: Ley de Ordenamiento Territorial y Desarrollo Urbano Sustentable del Estad
 slug: morelos_ley_de_ordenamiento_territorial_y_desarrollo_urbano_sustentable_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2026-05-19'
+last_reform: '2026-05-13'
 articles: 229
 source: https://marcojuridico.morelos.gob.mx/documentos/2795/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

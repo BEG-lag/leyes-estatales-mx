@@ -3,7 +3,7 @@ title: Ley de Ingresos del Municipio de Hoctún, Yucatán, para el Ejercicio Fis
 slug: yucatan_ley_de_ingresos_del_municipio_de_hoctun_yucatan_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Yucatán
-last_reform: '2025-12-23'
+last_reform: '2025-12-31'
 articles: 16
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/f6459a_HOCT%C3%9AN.docx
 publisher: H. Congreso del Estado de Yucatán

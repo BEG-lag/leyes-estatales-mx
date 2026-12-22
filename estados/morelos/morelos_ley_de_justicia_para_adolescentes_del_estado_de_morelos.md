@@ -3,7 +3,7 @@ title: Ley de Justicia para Adolescentes del Estado de Morelos
 slug: morelos_ley_de_justicia_para_adolescentes_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
+last_reform: '2017-03-01'
 articles: 134
 source: https://marcojuridico.morelos.gob.mx/documentos/2762/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

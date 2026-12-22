@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-10-30'
 ---
 
 # Ley de Comunicación Social para el Estado de Veracruz de Ignacio de la Llave (Ley Invalidada acorde a lo señalado en el resolutivo segundo de la acción de inconstitucionalidad 69/2026, del Tribunal Pleno notificada al Congreso del Estado de Veracruz de Ignacio de la Llave el 30 de octubre del 2026)

@@ -3,13 +3,14 @@ title: Ley de Pensiones para los Integrantes de las Instituciones Policiales de 
 slug: oaxaca_ley_de_pensiones_para_los_integrantes_de_las_instituciones_policiales_de_la_secr_980afb1a
 kind: ley
 jurisdiction: Oaxaca
-last_reform: '2026-10-04'
+last_reform: '2025-10-04'
 articles: 66
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_de_Pensiones_para_los_Integrantes_de_las_Instituciones_Policiales_de_la_Secretaria_de_Seguridad_y_Proteccion_Ciudadana_del_Estado_de_Oaxaca_(Ref_dto_771_PO_40_7a_secc_4_oct_2025).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-10-04'
 ---
 
 # Ley de Pensiones para los Integrantes de las Instituciones Policiales de la Secretaría de Seguridad y Protección Ciudadana del Estado de Oaxaca

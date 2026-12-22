@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-04-05'
 ---
 
 # Ley que Instituye el Primer Sábado del Mes de Septiembre de Cada Año, Como Día Estatal del Dátil, a Efecto de Establecer la Ruta Turística del Dátil y Reconocer a Esta Especie de la Flora, su Contribución al Desarrollo Socioeconómico y Nutricional

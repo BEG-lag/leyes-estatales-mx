@@ -3,7 +3,7 @@ title: Ley de Beneficios, Estímulos y Recompensas a las Personas Veteranas de l
 slug: morelos_ley_de_beneficios_estimulos_y_recompensas_a_las_personas_veteranas_de_la_revoluc_0d701d4f
 kind: ley
 jurisdiction: Morelos
-last_reform: '2025-10-02'
+last_reform: '2025-09-24'
 articles: 13
 source: https://marcojuridico.morelos.gob.mx/documentos/2743/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

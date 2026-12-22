@@ -3,13 +3,14 @@ title: Ley del Boletín Oficial
 slug: sonora_ley_del_boletin_oficial
 kind: ley
 jurisdiction: Sonora
-last_reform: '2014-01-27'
+last_reform: '2014-01-09'
 articles: 11
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/dQi1n6GqlFT2VmHPs1IyLVyzCKpXJa4.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2014-01-27'
 ---
 
 # Ley del Boletín Oficial

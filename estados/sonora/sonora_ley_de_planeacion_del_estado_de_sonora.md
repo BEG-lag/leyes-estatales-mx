@@ -3,13 +3,14 @@ title: Ley de Planeación del Estado de Sonora
 slug: sonora_ley_de_planeacion_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2018-09-14'
+last_reform: '2018-09-10'
 articles: 72
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/qf3Ks_nJImPJNNJRPLyu40gGDLxu_3A.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2018-09-14'
 ---
 
 # Ley de Planeación del Estado de Sonora

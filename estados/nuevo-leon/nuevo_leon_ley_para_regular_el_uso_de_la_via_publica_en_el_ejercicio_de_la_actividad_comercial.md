@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2010-12-24'
 ---
 
 # Ley para Regular el Uso de la Vía Pública en el Ejercicio de la Actividad Comercial

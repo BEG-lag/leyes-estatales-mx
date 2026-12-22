@@ -3,7 +3,7 @@ title: Ley de Fomento y Desarrollo de los Derechos y Cultura de las Comunidades 
 slug: morelos_ley_de_fomento_y_desarrollo_de_los_derechos_y_cultura_de_las_comunidades_y_puebl_3b491083
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2014-11-12'
 articles: 137
 source: https://marcojuridico.morelos.gob.mx/documentos/2804/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

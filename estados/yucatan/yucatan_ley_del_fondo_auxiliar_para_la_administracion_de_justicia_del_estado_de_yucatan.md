@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1991-07-15'
 ---
 
 # Ley del Fondo Auxiliar para la Administración de Justicia del Estado de Yucatán

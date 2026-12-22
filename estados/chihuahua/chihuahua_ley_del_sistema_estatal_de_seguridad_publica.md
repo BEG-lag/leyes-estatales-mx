@@ -3,7 +3,7 @@ title: Ley del Sistema Estatal de Seguridad Pública
 slug: chihuahua_ley_del_sistema_estatal_de_seguridad_publica
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2025-03-01'
+last_reform: '2026-11-21'
 articles: 323
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/893.doc
 publisher: H. Congreso del Estado de Chihuahua

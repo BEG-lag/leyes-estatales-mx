@@ -10,6 +10,7 @@ publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Mor
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-09-30'
 ---
 
 # Ley de Protección, Apoyo y Promoción de la Lactancia Materna para el Estado de Morelos

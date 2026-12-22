@@ -3,13 +3,13 @@ title: Ley del Fomento al Deporte del Estado de Chiapas
 slug: chiapas_ley_del_fomento_al_deporte_del_estado_de_chiapas
 kind: ley
 jurisdiction: Chiapas
-last_reform: '2004-11-09'
 articles: 63
 source: https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/ley%20del%20fomento%20al%20deporte%20del%20estado%20de%20chiapas.pdf?v=NA==
 publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2004-11-09'
 ---
 
 # Ley del Fomento al Deporte del Estado de Chiapas

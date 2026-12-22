@@ -3,7 +3,7 @@ title: Ley de Deuda Pública para el Estado de Baja California Sur
 slug: baja_california_sur_ley_de_deuda_publica_para_el_estado_de_baja_california_sur
 kind: ley
 jurisdiction: Baja California Sur
-last_reform: '2020-01-01'
+last_reform: '2019-12-20'
 articles: 85
 source: https://www.cbcs.gob.mx/LEYES-BCS/LDeudaPublicaBCS.doc
 publisher: H. Congreso del Estado de Baja California Sur

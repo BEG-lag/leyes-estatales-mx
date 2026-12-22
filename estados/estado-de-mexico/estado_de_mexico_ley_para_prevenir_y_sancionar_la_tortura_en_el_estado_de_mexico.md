@@ -10,6 +10,7 @@ publisher: Legislatura del Estado de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-06-22'
 ---
 
 # Ley para Prevenir y Sancionar la Tortura en el Estado de México

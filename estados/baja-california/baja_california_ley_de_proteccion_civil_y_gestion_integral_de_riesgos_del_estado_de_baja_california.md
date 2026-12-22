@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-22'
 ---
 
 # Ley de Protección Civil y Gestión Integral de Riesgos del Estado de Baja California

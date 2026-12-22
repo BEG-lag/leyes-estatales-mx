@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-10-26'
 ---
 
 # Ley que Crea la Unidad de Integración Educativa de Nuevo León

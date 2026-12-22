@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2014-06-20'
 ---
 
 # Ley Reglamentaria del Artículo 95 de la Constitución Política del Estado de Nuevo León

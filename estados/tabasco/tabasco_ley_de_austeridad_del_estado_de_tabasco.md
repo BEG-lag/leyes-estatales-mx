@@ -8,8 +8,9 @@ articles: 28
 source: https://congresotabasco.gob.mx/wp-content/uploads/2024/12/Ley-de-Austeridad-del-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2024-11-09'
 ---
 
 # Ley de Austeridad del Estado de Tabasco

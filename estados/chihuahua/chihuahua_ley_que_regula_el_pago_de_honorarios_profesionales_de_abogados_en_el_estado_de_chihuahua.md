@@ -3,6 +3,7 @@ title: Ley que Regula el Pago de Honorarios Profesionales de Abogados en el Esta
 slug: chihuahua_ley_que_regula_el_pago_de_honorarios_profesionales_de_abogados_en_el_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2017-02-22'
 articles: 27
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1147.doc
 publisher: H. Congreso del Estado de Chihuahua

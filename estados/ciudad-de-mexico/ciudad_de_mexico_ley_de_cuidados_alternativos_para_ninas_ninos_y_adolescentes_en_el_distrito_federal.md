@@ -10,6 +10,7 @@ publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2015-03-10'
 ---
 
 # Ley de Cuidados Alternativos para Niñas, Niños y Adolescentes en el Distrito Federal

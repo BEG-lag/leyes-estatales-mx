@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2019-07-31'
 ---
 
 # Ley para la Prevención y Control del Virus de Inmunodeficiencia Humana, Sindrome de Inmunodeficiencia Adquirida y Otras Infecciones de Transmisión Sexual del Estado de Yucatán

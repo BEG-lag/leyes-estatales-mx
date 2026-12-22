@@ -8,7 +8,7 @@ articles: 15
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20para%20el%20control%20de%20quienes%20hayan%20obtenido%20el%20beneficio%20de%20la%20Suspensi%C3%B3n%20Condicional%20de%20la%20Pena%20en%20el%20Estado%20de%20Jalisco.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '1993-10-12'
 ---

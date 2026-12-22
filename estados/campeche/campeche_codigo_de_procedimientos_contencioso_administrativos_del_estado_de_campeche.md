@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-08-28'
 ---
 
 # Código de Procedimientos Contencioso Administrativos del Estado de Campeche

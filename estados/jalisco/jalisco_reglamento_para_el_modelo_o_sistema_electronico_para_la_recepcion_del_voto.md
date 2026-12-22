@@ -8,7 +8,7 @@ articles: 55
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20para%20el%20Modelo%20o%20Sistema%20Electr%C3%B3nivo%20para%20la%20Recepci%C3%B3n%20del%20Voto.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2009-06-30'
 ---

@@ -3,7 +3,7 @@ title: Ley Estatal del Derecho de las Mujeres a una Vida Libre de Violencia
 slug: chihuahua_ley_estatal_del_derecho_de_las_mujeres_a_una_vida_libre_de_violencia
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2023-12-20'
+last_reform: '2026-07-01'
 articles: 73
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/129.doc
 publisher: H. Congreso del Estado de Chihuahua

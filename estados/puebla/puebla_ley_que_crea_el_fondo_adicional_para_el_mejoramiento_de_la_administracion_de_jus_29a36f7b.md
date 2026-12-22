@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-01-02'
 ---
 
 # Ley que crea el Fondo Adicional para el Mejoramiento de la Administración de Justicia en el Estado

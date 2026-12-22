@@ -3,7 +3,7 @@ title: Ley de la Contaduría Mayor de Hacienda del Estado de Yucatán (Abrogada 
 slug: yucatan_ley_de_la_contaduria_mayor_de_hacienda_del_estado_de_yucatan_abrogada_parcialmente
 kind: ley
 jurisdiction: Yucatán
-last_reform: '2012-04-19'
+last_reform: '2004-03-31'
 articles: 53
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/ley_27.pdf
 publisher: H. Congreso del Estado de Yucatán

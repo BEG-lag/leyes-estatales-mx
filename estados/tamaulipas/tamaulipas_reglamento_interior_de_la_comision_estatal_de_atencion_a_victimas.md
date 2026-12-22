@@ -3,13 +3,14 @@ title: Reglamento Interior de la Comisión Estatal de Atención a Victimas
 slug: tamaulipas_reglamento_interior_de_la_comision_estatal_de_atencion_a_victimas
 kind: reglamento
 jurisdiction: Tamaulipas
-last_reform: '2025-08-20'
+last_reform: '2025-08-21'
 articles: 33
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Reglamentos/Reglamento%20Interior%20de%20la%20Comision%20Estatal%20de%20Atencion%20a%20Victimas.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2025-08-20'
 ---
 
 # Reglamento Interior de la Comisión Estatal de Atención a Victimas

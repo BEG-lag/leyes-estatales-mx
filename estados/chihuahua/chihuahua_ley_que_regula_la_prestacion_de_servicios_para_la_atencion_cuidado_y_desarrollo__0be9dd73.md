@@ -3,7 +3,7 @@ title: Ley que Regula la Prestación de Servicios para la Atención, Cuidado y D
 slug: chihuahua_ley_que_regula_la_prestacion_de_servicios_para_la_atencion_cuidado_y_desarrollo__0be9dd73
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2022-01-01'
+last_reform: '2026-01-24'
 articles: 89
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1414.doc
 publisher: H. Congreso del Estado de Chihuahua

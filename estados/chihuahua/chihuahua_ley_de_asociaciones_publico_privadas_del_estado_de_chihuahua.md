@@ -3,7 +3,7 @@ title: Ley de Asociaciones Público Privadas del Estado de Chihuahua
 slug: chihuahua_ley_de_asociaciones_publico_privadas_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2011-05-11'
+last_reform: '2020-08-12'
 articles: 121
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1407.doc
 publisher: H. Congreso del Estado de Chihuahua

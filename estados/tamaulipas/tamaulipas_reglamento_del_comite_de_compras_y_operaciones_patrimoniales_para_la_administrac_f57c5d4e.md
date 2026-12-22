@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1993-09-11'
 ---
 
 # Reglamento del Comité de Compras y Operaciones Patrimoniales para la Administración Pública del Estado de Tamaulipas

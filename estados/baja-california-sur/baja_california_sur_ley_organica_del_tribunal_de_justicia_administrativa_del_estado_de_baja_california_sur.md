@@ -3,7 +3,7 @@ title: LEY Orgánica del Tribunal de Justicia Administrativa del Estado de Baja 
 slug: baja_california_sur_ley_organica_del_tribunal_de_justicia_administrativa_del_estado_de_baja_california_sur
 kind: ley
 jurisdiction: Baja California Sur
-last_reform: '2026-01-01'
+last_reform: '2025-11-21'
 articles: 49
 source: https://www.cbcs.gob.mx/LEYES-BCS/LOrgTribunalJusticiaAdminBCS-.doc
 publisher: H. Congreso del Estado de Baja California Sur

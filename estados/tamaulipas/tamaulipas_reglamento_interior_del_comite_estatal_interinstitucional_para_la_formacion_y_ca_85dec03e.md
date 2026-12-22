@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2003-02-19'
 ---
 
 # Reglamento Interior del Comité Estatal Interinstitucional para la formación y Capacitación de Recursos Humanos e Investigación para la Salud

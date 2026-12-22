@@ -3,13 +3,14 @@ title: Ley de Medios de Impugnación en Materia Electoral y de Participación Ci
 slug: durango_ley_de_medios_de_impugnacion_en_materia_electoral_y_de_participacion_ciudadana_p_f02faf67
 kind: ley
 jurisdiction: Durango
-last_reform: '2023-08-01'
+last_reform: '2023-08-13'
 articles: 79
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20MEDIOS%20DE%20IMPUGNACION%20EN%20MATERIA%20ELECTORAL.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2023-08-01'
 ---
 
 # Ley de Medios de Impugnación en Materia Electoral y de Participación Ciudadana para el Estado de Durango

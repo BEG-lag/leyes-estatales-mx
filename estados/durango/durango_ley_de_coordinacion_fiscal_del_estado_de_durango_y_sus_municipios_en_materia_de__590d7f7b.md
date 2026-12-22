@@ -3,13 +3,14 @@ title: Ley de Coordinación Fiscal del Estado de Durango y sus Municipios en mat
 slug: durango_ley_de_coordinacion_fiscal_del_estado_de_durango_y_sus_municipios_en_materia_de__590d7f7b
 kind: ley
 jurisdiction: Durango
-last_reform: '2025-12-14'
+last_reform: '2025-12-26'
 articles: 24
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20COORDINACI%C3%93N%20FISCAL%20DEL%20ESTADO%20DE%20DURANGO%20Y%20SUS%20MPIOS.%20EN%20MATERIA%20DE%20PARTICIPACIONES.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-14'
 ---
 
 # Ley de Coordinación Fiscal del Estado de Durango y sus Municipios en materia de participaciones

@@ -3,6 +3,7 @@ title: Ley de Ingresos del Municipio de San Lucas Tecopilco, para el ejercicio f
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_san_lucas_tecopilco_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Tlaxcala
+last_reform: '2025-11-18'
 articles: 68
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m34.docx
 publisher: H. Congreso del Estado de Tlaxcala

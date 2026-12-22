@@ -3,7 +3,7 @@ title: Ley que Establece el Sistema de Justicia para Adolescentes del Estado de 
 slug: sonora_ley_que_establece_el_sistema_de_justicia_para_adolescentes_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2017-09-21'
+last_reform: '2017-08-03'
 articles: 163
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/BBSALIULOl7Paugb4eyNE9GbZt3JLZcK.doc
 publisher: H. Congreso del Estado de Sonora

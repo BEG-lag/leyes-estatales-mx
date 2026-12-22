@@ -3,6 +3,7 @@ title: Ley de la Operadora Municipal de Estacionamientos de Juárez
 slug: chihuahua_ley_de_la_operadora_municipal_de_estacionamientos_de_juarez
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2005-06-22'
 articles: 11
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/87.doc
 publisher: H. Congreso del Estado de Chihuahua

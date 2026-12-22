@@ -8,8 +8,9 @@ articles: 72
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2021/10/Ley_Reglamentaria_del_Articulo_9_de_la_Constitucion_03_Dic_2020.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2020-03-03'
 ---
 
 # Ley Reglamentaria del Articulo 9 de la Constitucion Politica del Estado Sobre los Derechos y la Cultura Indigena

@@ -3,7 +3,7 @@ title: Ley de Vivienda del Estado de Chihuahua
 slug: chihuahua_ley_de_vivienda_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2016-10-03'
+last_reform: '2026-08-08'
 articles: 113
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/794.doc
 publisher: H. Congreso del Estado de Chihuahua

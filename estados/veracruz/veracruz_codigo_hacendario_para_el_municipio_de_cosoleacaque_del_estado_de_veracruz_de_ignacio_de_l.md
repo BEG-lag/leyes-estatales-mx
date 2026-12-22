@@ -8,8 +8,9 @@ articles: 485
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/CCOSOLEACAQUE10032021.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2021-03-10'
 audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 

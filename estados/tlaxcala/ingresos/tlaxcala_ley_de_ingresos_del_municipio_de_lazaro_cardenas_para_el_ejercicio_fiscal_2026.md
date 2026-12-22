@@ -3,6 +3,7 @@ title: Ley de Ingresos del Municipio de Lázaro Cárdenas, para el ejercicio fis
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_lazaro_cardenas_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Tlaxcala
+last_reform: '2025-11-07'
 articles: 85
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m21.docx
 publisher: H. Congreso del Estado de Tlaxcala

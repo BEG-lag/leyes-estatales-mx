@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-10-11'
 ---
 
 # Ley para Regular la Venta y el Consumo de Bebidas Alcohólicas del Estado de Jalisco

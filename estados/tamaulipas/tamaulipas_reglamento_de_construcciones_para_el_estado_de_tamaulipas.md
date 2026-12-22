@@ -3,13 +3,14 @@ title: Reglamento de Construcciones para el Estado de Tamaulipas
 slug: tamaulipas_reglamento_de_construcciones_para_el_estado_de_tamaulipas
 kind: reglamento
 jurisdiction: Tamaulipas
-last_reform: '2012-07-12'
+last_reform: '2012-09-11'
 articles: 234
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Reglamentos/Reg%20de%20Construcciones%20del%20edo.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2012-07-12'
 ---
 
 # Reglamento de Construcciones para el Estado de Tamaulipas

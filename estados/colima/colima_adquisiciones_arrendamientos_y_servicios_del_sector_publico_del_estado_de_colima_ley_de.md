@@ -8,8 +8,9 @@ articles: 104
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Adquisiciones_Servicios_Arrendamientos_04oct2023.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2016-09-10'
 ---
 
 # Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público del Estado de Colima

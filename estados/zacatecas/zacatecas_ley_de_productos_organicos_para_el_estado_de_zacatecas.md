@@ -3,7 +3,7 @@ title: Ley de Productos Orgánicos para el Estado de Zacatecas
 slug: zacatecas_ley_de_productos_organicos_para_el_estado_de_zacatecas
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2015-11-29'
+last_reform: '2015-11-28'
 articles: 116
 source: https://www.congresozac.gob.mx/65/ley&cual=222&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

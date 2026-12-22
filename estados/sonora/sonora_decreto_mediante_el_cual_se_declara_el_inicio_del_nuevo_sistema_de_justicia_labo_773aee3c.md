@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-09-29'
 ---
 
 # Decreto mediante el cual se declara el Inicio del Nuevo Sistema de Justicia Laboral en Sonora

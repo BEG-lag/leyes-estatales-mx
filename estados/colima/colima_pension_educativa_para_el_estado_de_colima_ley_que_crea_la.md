@@ -3,13 +3,14 @@ title: Ley que Crea la Pensión Educativa para el Estado de Colima
 slug: colima_pension_educativa_para_el_estado_de_colima_ley_que_crea_la
 kind: otro
 jurisdiction: Colima
-last_reform: '2016-07-31'
+last_reform: '2015-05-30'
 articles: 12
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/pension_educativa_30may2015.doc
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2015-05-30'
 ---
 
 # Ley que Crea la Pensión Educativa para el Estado de Colima

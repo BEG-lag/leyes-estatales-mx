@@ -3,13 +3,14 @@ title: Ley de Hacienda del Municipio de Mérida
 slug: yucatan_ley_de_hacienda_del_municipio_de_merida
 kind: ley
 jurisdiction: Yucatán
-last_reform: '2025-01-01'
+last_reform: '2024-12-30'
 articles: 189
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/caf547_LEY%20HACIENDA%20M%C3%89RIDA%20(%C3%BCltima%20reforma%2030-DIC-24).docx
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-12-30'
 audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 

@@ -3,7 +3,7 @@ title: Ley para Fomentar la Creación, Desarrollo, Utilización y Difusión del 
 slug: zacatecas_ley_para_fomentar_la_creacion_desarrollo_utilizacion_y_difusion_del_software_lib_b5a2dec3
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2013-09-15'
+last_reform: '2013-09-14'
 articles: 19
 source: https://www.congresozac.gob.mx/65/ley&cual=181&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

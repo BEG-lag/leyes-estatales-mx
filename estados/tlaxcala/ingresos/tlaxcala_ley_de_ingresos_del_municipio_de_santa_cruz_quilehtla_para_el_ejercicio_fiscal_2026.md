@@ -3,6 +3,7 @@ title: Ley de Ingresos del Municipio de Santa Cruz Quilehtla, para el ejercicio 
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_santa_cruz_quilehtla_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Tlaxcala
+last_reform: '2025-11-07'
 articles: 95
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m40.docx
 publisher: H. Congreso del Estado de Tlaxcala

@@ -3,7 +3,7 @@ title: Ley de Turismo del Estado de Chihuahua
 slug: chihuahua_ley_de_turismo_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2023-12-16'
+last_reform: '2026-11-25'
 articles: 108
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/788.doc
 publisher: H. Congreso del Estado de Chihuahua

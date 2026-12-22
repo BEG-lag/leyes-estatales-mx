@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2014-06-27'
 ---
 
 # Ley de Seguridad Escolar para el Estado de Campeche

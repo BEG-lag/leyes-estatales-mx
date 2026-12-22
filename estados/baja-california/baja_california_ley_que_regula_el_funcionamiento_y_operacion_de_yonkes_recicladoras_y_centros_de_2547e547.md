@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-02-07'
 ---
 
 # Ley que Regula el Funcionamiento y Operación de Yonkes, Recicladoras y Centros de Acopio de Materiales Metálicos para el Estado de Baja California

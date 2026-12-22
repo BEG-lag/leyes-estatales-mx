@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-04-18'
 ---
 
 # Ley Para la Inclusión y Desarrollo de las Personas Con Discapacidad o en Situación de Discapacidad del Estado de Sonora

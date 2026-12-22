@@ -3,6 +3,7 @@ title: Ley de Justicia Administrativa del Estado de Chihuahua
 slug: chihuahua_ley_de_justicia_administrativa_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2019-03-13'
 articles: 83
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1406.doc
 publisher: H. Congreso del Estado de Chihuahua

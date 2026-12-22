@@ -3,7 +3,7 @@ title: Ley del Fondo Morelos
 slug: morelos_ley_del_fondo_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
+last_reform: '2019-09-26'
 articles: 20
 source: https://marcojuridico.morelos.gob.mx/documentos/2794/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

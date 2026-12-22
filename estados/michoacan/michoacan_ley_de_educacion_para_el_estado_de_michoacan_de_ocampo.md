@@ -3,7 +3,7 @@ title: Ley de Educación para el Estado de Michoacán de Ocampo
 slug: michoacan_ley_de_educacion_para_el_estado_de_michoacan_de_ocampo
 kind: ley
 jurisdiction: Michoacán
-last_reform: '2024-09-05'
+last_reform: '2020-05-29'
 articles: 238
 source: http://congresomich.gob.mx/file/NUEVA-LEY-DE-EDUCACION-29-MAYO-2020.pdf
 publisher: H. Congreso del Estado de Michoacán

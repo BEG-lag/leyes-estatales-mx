@@ -3,7 +3,7 @@ title: Ley de Prevención Social de la Violencia y la Delincuencia del Estado de
 slug: zacatecas_ley_de_prevencion_social_de_la_violencia_y_la_delincuencia_del_estado_de_zacatecas
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2025-10-05'
+last_reform: '2025-10-04'
 articles: 54
 source: https://www.congresozac.gob.mx/65/ley&cual=214&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

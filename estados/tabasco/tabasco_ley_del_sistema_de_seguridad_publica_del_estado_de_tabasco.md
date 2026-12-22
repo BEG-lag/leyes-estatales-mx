@@ -3,13 +3,14 @@ title: Ley del Sistema de Seguridad Pública del Estado de Tabasco
 slug: tabasco_ley_del_sistema_de_seguridad_publica_del_estado_de_tabasco
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2026-07-01'
+last_reform: '2026-09-23'
 articles: 213
 source: https://congresotabasco.gob.mx/wp-content/uploads/2026/09/Ley-del-Sistema-de-Seguridad-Publica-del-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-07-01'
 numbering_gaps:
   missing: 6
   duplicated: 0

@@ -8,7 +8,7 @@ articles: 82
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20de%20Responsabilidades%20Pol%C3%ADticas%20y%20Administrativas%20del%20Estado%20de%20Jalisco-170323.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2023-03-14'
 ---

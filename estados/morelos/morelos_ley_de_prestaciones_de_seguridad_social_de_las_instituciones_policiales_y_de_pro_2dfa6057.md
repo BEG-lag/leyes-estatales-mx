@@ -3,7 +3,7 @@ title: Ley de Prestaciones de Seguridad Social de las Instituciones Policiales y
 slug: morelos_ley_de_prestaciones_de_seguridad_social_de_las_instituciones_policiales_y_de_pro_2dfa6057
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
+last_reform: '2015-03-04'
 articles: 36
 source: https://marcojuridico.morelos.gob.mx/documentos/2802/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

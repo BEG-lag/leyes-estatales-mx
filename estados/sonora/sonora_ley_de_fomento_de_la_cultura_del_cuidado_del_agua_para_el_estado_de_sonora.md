@@ -3,13 +3,14 @@ title: Ley de Fomento de la Cultura del Cuidado del Agua para el Estado de Sonor
 slug: sonora_ley_de_fomento_de_la_cultura_del_cuidado_del_agua_para_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2010-04-22'
+last_reform: '2010-04-12'
 articles: 17
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/zouGXjc7FdTNmNdcqNc55HvGm1speQrK.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2010-04-22'
 ---
 
 # Ley de Fomento de la Cultura del Cuidado del Agua para el Estado de Sonora

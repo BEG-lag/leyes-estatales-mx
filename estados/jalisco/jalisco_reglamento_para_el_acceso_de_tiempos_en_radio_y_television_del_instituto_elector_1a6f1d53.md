@@ -8,7 +8,7 @@ articles: 17
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20para%20el%20Acceso%20de%20Tiempos%20en%20Radio%20y%20Televisi%C3%B3n%20del%20IEPC.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2012-05-08'
 ---

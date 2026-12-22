@@ -3,7 +3,7 @@ title: Ley Para la Protección de Personas que Intervienen en el Procedimiento P
 slug: sonora_ley_para_la_proteccion_de_personas_que_intervienen_en_el_procedimiento_penal_par_2e54547a
 kind: ley
 jurisdiction: Sonora
-last_reform: '2017-09-26'
+last_reform: '2017-08-03'
 articles: 29
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/3XSjc1qpDcLrilv6vitSzu6HHFDa5vd.doc
 publisher: H. Congreso del Estado de Sonora

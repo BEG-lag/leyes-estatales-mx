@@ -3,13 +3,14 @@ title: Ley de Protección Civil para el Estado de Sonora
 slug: sonora_ley_de_proteccion_civil_para_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2021-01-22'
+last_reform: '2020-12-24'
 articles: 115
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/q45Gul8qtBvSqplWwwSHMHKUC9bZCW1S.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2021-01-22'
 ---
 
 # Ley de Protección Civil para el Estado de Sonora

@@ -3,7 +3,7 @@ title: Ley de Igualdad de Derechos y Oportunidades entre Mujeres y Hombres para 
 slug: morelos_ley_de_igualdad_de_derechos_y_oportunidades_entre_mujeres_y_hombres_para_el_esta_c36ebbff
 kind: ley
 jurisdiction: Morelos
-last_reform: '2025-10-22'
+last_reform: '2025-10-15'
 articles: 54
 source: https://marcojuridico.morelos.gob.mx/documentos/2769/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

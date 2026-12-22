@@ -3,13 +3,14 @@ title: Ley de Medios Alternativos para la Solución de Conflictos del Estado de 
 slug: veracruz_ley_de_medios_alternativos_para_la_solucion_de_conflictos_del_estado_de_veracruz_de_ignaci
 kind: ley
 jurisdiction: Veracruz
-last_reform: '2022-10-12'
+last_reform: '2022-09-19'
 articles: 46
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/LMASCONFLICTOS12102022FF.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2022-09-19'
 audit_note: Ley de Medios Alternativos para la Solución de Conflictos del Estado de Veracruz de Ignacio de la Llave. (Ley Abrogada por el Artículo Décimo Transitorio, de la
 numbering_gaps:
   missing: 1

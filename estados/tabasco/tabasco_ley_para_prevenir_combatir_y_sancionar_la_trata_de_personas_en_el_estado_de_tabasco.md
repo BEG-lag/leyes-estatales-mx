@@ -3,13 +3,13 @@ title: Ley para Prevenir, Combatir y Sancionar la Trata de Personas en el Estado
 slug: tabasco_ley_para_prevenir_combatir_y_sancionar_la_trata_de_personas_en_el_estado_de_tabasco
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2009-12-02'
 articles: 59
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-para-prevenir-combatir-y-sancionar-la-Trata-de-Personas.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2009-12-02'
 ---
 
 # Ley para Prevenir, Combatir y Sancionar la Trata de Personas en el Estado de Tabasco

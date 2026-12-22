@@ -3,13 +3,14 @@ title: Ley de las Mujeres para una Vida sin Violencia
 slug: durango_ley_de_las_mujeres_para_una_vida_sin_violencia
 kind: ley
 jurisdiction: Durango
-last_reform: '2025-11-16'
+last_reform: '2026-11-22'
 articles: 91
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20LAS%20MUJERES%20PARA%20UNA%20VIDA%20SIN%20VIOLENCIA.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2025-11-16'
 ---
 
 # Ley de las Mujeres para una Vida sin Violencia

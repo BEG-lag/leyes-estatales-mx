@@ -3,7 +3,7 @@ title: Ley del Instituto Municipal de Pensiones
 slug: chihuahua_ley_del_instituto_municipal_de_pensiones
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2017-12-20'
+last_reform: '2023-06-21'
 articles: 105
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1130.doc
 publisher: H. Congreso del Estado de Chihuahua

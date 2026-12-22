@@ -10,6 +10,7 @@ publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-06-10'
 ---
 
 # Ley de Mejora Regulatoria para la Ciudad de México

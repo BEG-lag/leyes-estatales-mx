@@ -3,13 +3,14 @@ title: Ley que Declara el día "19 de Octubre Día Estatal Contra la Discriminac
 slug: sonora_ley_que_declara_el_dia_19_de_octubre_dia_estatal_contra_la_discriminacion
 kind: ley
 jurisdiction: Sonora
-last_reform: '2020-01-16'
+last_reform: '2019-12-02'
 articles: 2
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/HCQjrSz_lePmcsxvLaB6TZijlgFxAz4.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2020-01-16'
 ---
 
 # Ley que Declara el día "19 de Octubre Día Estatal Contra la Discriminación

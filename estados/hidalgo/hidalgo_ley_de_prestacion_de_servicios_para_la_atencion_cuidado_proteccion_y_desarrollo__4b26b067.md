@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-08-28'
 ---
 
 # Ley de Prestación de Servicios para la Atención, Cuidado, Protección y Desarrollo Integral Infantil del Estado de Hidalgo

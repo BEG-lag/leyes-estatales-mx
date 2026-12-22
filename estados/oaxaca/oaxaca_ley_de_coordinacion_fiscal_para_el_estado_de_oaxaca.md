@@ -3,13 +3,14 @@ title: Ley de Coordinación Fiscal para el Estado de Oaxaca
 slug: oaxaca_ley_de_coordinacion_fiscal_para_el_estado_de_oaxaca
 kind: ley
 jurisdiction: Oaxaca
-last_reform: '2026-01-01'
+last_reform: '2025-12-10'
 articles: 52
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_de_Coordinacion_Fiscal_Para_el_Estado_de_Oaxaca_(Ref_Dto_883_aprob_LXVI_Legis_8_dic_2025_PO_Extra_10_dic_2025).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-10'
 ---
 
 # Ley de Coordinación Fiscal para el Estado de Oaxaca

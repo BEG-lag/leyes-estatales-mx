@@ -8,8 +8,9 @@ articles: 466
 source: https://www.congresocdmx.gob.mx/archivo-10e1731cd909366e2cf826df6d55a84828f9fc13.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2023-06-02'
 ---
 
 # Código de Instituciones y Procedimientos Electorales de la Ciudad de México

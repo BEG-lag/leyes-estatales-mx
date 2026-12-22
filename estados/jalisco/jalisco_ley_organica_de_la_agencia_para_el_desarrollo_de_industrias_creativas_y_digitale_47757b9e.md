@@ -8,7 +8,7 @@ articles: 19
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20Org%C3%A1nica%20de%20la%20Agencia%20para%20el%20Desarrollo%20de%20Industrias%20Creativas%20y%20Digitales%20del%20Estado%20de%20Jalisco-170826.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2021-10-30'
 ---

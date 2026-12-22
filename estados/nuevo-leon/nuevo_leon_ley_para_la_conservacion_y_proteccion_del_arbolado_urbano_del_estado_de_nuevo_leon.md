@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-10-31'
 ---
 
 # Ley para la Conservación y Protección del Arbolado Urbano del Estado de Nuevo León

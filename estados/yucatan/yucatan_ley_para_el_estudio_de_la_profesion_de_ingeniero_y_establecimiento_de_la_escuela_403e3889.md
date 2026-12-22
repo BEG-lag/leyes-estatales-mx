@@ -8,7 +8,7 @@ articles: 5
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/2aae14_L-ESC-INGENIERO.DOC
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '1919-04-08'
 ---

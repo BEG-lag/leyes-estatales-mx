@@ -3,7 +3,6 @@ title: Ley para la Prevención y Combate de Incendios Agropecuarios del Estado d
 slug: tabasco_ley_para_la_prevencion_y_combate_de_incendios_agropecuarios_del_estado_de_tabasco
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2001-01-17'
 articles: 61
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-para-la-Prevencion-y-combate-de-incendios-agropecuarios.pdf
 publisher: H. Congreso del Estado de Tabasco

@@ -3,13 +3,14 @@ title: Ley de Remuneraciones de los Servidores Públicos
 slug: sinaloa_ley_de_remuneraciones_de_los_servidores_publicos
 kind: ley
 jurisdiction: Sinaloa
-last_reform: '2025-01-21'
+last_reform: '2019-02-01'
 articles: 23
 source: https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Leyword_75.docx
 publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2019-02-01'
 ---
 
 # Ley de Remuneraciones de los Servidores Públicos

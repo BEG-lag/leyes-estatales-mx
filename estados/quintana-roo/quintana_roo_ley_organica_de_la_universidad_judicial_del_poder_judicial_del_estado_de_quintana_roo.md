@@ -3,13 +3,14 @@ title: Ley Orgánica de la Universidad Judicial del Poder Judicial del Estado de
 slug: quintana_roo_ley_organica_de_la_universidad_judicial_del_poder_judicial_del_estado_de_quintana_roo
 kind: ley
 jurisdiction: Quintana Roo
-last_reform: '2026-01-13'
+last_reform: '2025-08-12'
 articles: 21
 source: https://documentos.congresoqroo.gob.mx/leyes/L332-XVIII-20250812-ley-org%C3%A1nica-universidad-judicial-con-anotacion-acci%C3%B3n-inconstitucionalidad.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-08-12'
 ---
 
 # Ley Orgánica de la Universidad Judicial del Poder Judicial del Estado de Quintana Roo

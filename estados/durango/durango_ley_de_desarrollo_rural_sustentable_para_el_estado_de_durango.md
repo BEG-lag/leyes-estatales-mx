@@ -3,13 +3,14 @@ title: Ley de Desarrollo Rural Sustentable Para el Estado de Durango
 slug: durango_ley_de_desarrollo_rural_sustentable_para_el_estado_de_durango
 kind: ley
 jurisdiction: Durango
-last_reform: '2025-11-23'
+last_reform: '2026-11-15'
 articles: 229
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20DESARROLLO%20RURAL%20SUSTENTABLE.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2025-11-23'
 ---
 
 # Ley de Desarrollo Rural Sustentable Para el Estado de Durango

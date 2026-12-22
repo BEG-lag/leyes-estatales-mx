@@ -3,13 +3,14 @@ title: Ley del Instituto de Estudios Científicos para la Prevención del Delito
 slug: ciudad_de_mexico_ley_del_instituto_de_estudios_cientificos_para_la_prevencion_del_delito_en_la_ci_b748e691
 kind: ley
 jurisdiction: Ciudad de México
-last_reform: '2018-12-05'
+last_reform: '2018-03-15'
 articles: 36
 source: https://www.congresocdmx.gob.mx/archivo-aed03ec7e2f932d08160411852d00a01e752cb3e.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2018-03-15'
 ---
 
 # Ley del Instituto de Estudios Científicos para la Prevención del Delito en la Ciudad de México

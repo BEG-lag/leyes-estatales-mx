@@ -3,7 +3,7 @@ title: Ley Orgánica del Poder Judicial del Estado de Chihuahua
 slug: chihuahua_ley_organica_del_poder_judicial_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2025-12-31'
+last_reform: '2026-05-09'
 articles: 391
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1456.docx
 publisher: H. Congreso del Estado de Chihuahua

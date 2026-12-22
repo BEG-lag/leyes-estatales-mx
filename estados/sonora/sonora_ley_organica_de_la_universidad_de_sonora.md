@@ -3,13 +3,14 @@ title: Ley Orgánica de la Universidad de Sonora
 slug: sonora_ley_organica_de_la_universidad_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2023-03-10'
+last_reform: '2023-03-05'
 articles: 76
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/5gnMnNdBMmoxtIni4rfGdiY9REZZYZQ.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2023-03-10'
 ---
 
 # Ley Orgánica de la Universidad de Sonora

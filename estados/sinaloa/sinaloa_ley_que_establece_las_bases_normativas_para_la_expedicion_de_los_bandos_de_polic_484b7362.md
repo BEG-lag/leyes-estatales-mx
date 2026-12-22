@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-07-31'
 ---
 
 # Ley que establece las Bases Normativas para la Expedición de los Bandos de Policía y Gobierno

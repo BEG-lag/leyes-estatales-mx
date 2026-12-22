@@ -8,8 +8,9 @@ articles: 447
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/49bae0_LEY%20DE%20INSTITUCIONES%20Y%20PROCEDIMIENTOS%20ELECTORALES%20DEL%20ESTADO%20DE%20YUCAT%C3%81N.%20%20(%C3%9Altima%20reforma%2028-julio-2026).doc
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-07-28'
 ---
 
 # Ley de Instituciones y Procedimientos Electorales del Estado de Yucatán

@@ -3,13 +3,14 @@ title: Ley de Fomento y Protección de la Actividad Artesanal para el Estado de 
 slug: sonora_ley_de_fomento_y_proteccion_de_la_actividad_artesanal_para_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2022-03-28'
+last_reform: '2022-03-08'
 articles: 41
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/BootjHDApUbdMI1H02UrvX7adgCpv8H7.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2022-03-28'
 ---
 
 # Ley de Fomento y Protección de la Actividad Artesanal para el Estado de Sonora

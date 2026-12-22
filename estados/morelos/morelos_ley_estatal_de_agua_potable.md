@@ -3,13 +3,14 @@ title: Ley Estatal de Agua Potable
 slug: morelos_ley_estatal_de_agua_potable
 kind: ley
 jurisdiction: Morelos
-last_reform: '2026-01-26'
+last_reform: '2025-12-24'
 articles: 132
 source: https://marcojuridico.morelos.gob.mx/documentos/2740/download
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-01-26'
 ---
 
 # Ley Estatal de Agua Potable

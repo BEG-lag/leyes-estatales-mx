@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-01-22'
 ---
 
 # Ley de las Entidades de la Administración Pública Paraestatal del Estado de Quintana Roo

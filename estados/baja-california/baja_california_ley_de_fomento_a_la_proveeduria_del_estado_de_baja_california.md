@@ -8,8 +8,9 @@ articles: 55
 source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_VII/20260327_LEYPROVEEDURIA.DOC
 publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2018-04-20'
 ---
 
 # Ley de Fomento a la Proveeduría del Estado de Baja California

@@ -3,7 +3,7 @@ title: Ley para el Desarrollo Integral de las Juventudes del Estado de Jalisco
 slug: jalisco_ley_para_el_desarrollo_integral_de_las_juventudes_del_estado_de_jalisco
 kind: ley
 jurisdiction: Jalisco
-last_reform: '2022-07-18'
+last_reform: '2023-07-18'
 articles: 55
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20para%20el%20Desarrollo%20Integral%20de%20las%20Juventudes%20del%20Estado%20de%20Jalisco-200723.doc
 publisher: H. Congreso del Estado de Jalisco

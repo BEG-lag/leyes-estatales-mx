@@ -3,6 +3,7 @@ title: Ley de Ingresos del Municipio de Santa Cruz Tlaxcala, para el ejercicio f
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_santa_cruz_tlaxcala_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Tlaxcala
+last_reform: '2025-11-14'
 articles: 75
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m41.docx
 publisher: H. Congreso del Estado de Tlaxcala

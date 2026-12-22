@@ -3,7 +3,7 @@ title: Ley de Turismo para el Estado de Morelos
 slug: morelos_ley_de_turismo_para_el_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2025-11-28'
+last_reform: '2024-02-28'
 articles: 100
 source: https://marcojuridico.morelos.gob.mx/documentos/2865/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

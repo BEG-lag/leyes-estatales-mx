@@ -3,7 +3,7 @@ title: Ley Número 260 para la Prevención y Atención del Cáncer de Mama del E
 slug: guerrero_ley_numero_260_para_la_prevencion_y_atencion_del_cancer_de_mama_del_estado_de_guerrero
 kind: ley
 jurisdiction: Guerrero
-last_reform: '2024-02-13'
+last_reform: '2023-12-08'
 articles: 77
 source: https://congresogro.gob.mx/legislacion/ordinarias/ARCHI/ley-numero-260-para-la-prevencion-y-atencion-del-cancer-de-mama-del-estado-de-guerrero-13-02-2024.pdf
 publisher: H. Congreso del Estado de Guerrero

@@ -3,13 +3,14 @@ title: Ley de Justicia Indigena y Comunitaria para el Estado de San Luis Potosi
 slug: san_luis_potosi_ley_de_justicia_indigena_y_comunitaria_para_el_estado_de_san_luis_potosi
 kind: ley
 jurisdiction: San Luis Potosí
-last_reform: '2025-10-20'
+last_reform: '2025-10-09'
 articles: 39
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2025/10/Ley%20de%20Justicia%20Indigena%20y%20Comunitaria%20para%20el%20Estado%20%28al%2009%20de%20octubre%202025%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-10-09'
 ---
 
 # Ley de Justicia Indigena y Comunitaria para el Estado de San Luis Potosi

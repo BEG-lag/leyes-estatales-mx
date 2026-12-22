@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-09-14'
 ---
 
 # Ley de Ciencia, Tecnología e Innovación del Estado de Sonora

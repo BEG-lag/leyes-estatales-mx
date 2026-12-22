@@ -8,8 +8,9 @@ articles: 9
 source: https://www.congresocdmx.gob.mx/archivo-9f3e685d7557a9a9013c8d2f4ab9613d8be371ef.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2019-06-07'
 ---
 
 # Ley que Establece el Derecho a la Pensión para el Bienestar de las Personas Mayores Residentes en la Ciudad de México

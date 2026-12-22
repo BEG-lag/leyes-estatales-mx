@@ -8,8 +8,9 @@ articles: 128
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Derechos_Humanos_06junio2026.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2021-09-04'
 ---
 
 # Ley Orgánica de la Comisión Estatal de Derechos Humanos

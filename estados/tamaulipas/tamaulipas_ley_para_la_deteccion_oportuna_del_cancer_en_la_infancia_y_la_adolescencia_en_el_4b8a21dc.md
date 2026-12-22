@@ -3,13 +3,14 @@ title: Ley para la Detección Oportuna del Cáncer en la Infancia y la Adolescen
 slug: tamaulipas_ley_para_la_deteccion_oportuna_del_cancer_en_la_infancia_y_la_adolescencia_en_el_4b8a21dc
 kind: ley
 jurisdiction: Tamaulipas
-last_reform: '2023-06-20'
+last_reform: '2023-06-06'
 articles: 48
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/LEY%20PARA%20LA%20DETECCION%20OPORTUNA%20DEL%20CANCER%20EN%20LA%20INFANCIA%206%20DE%20JUNIO%202023.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-06-06'
 ---
 
 # Ley para la Detección Oportuna del Cáncer en la Infancia y la Adolescencia en el Estado de Tamaulipas

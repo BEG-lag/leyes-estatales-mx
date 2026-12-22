@@ -3,7 +3,6 @@ title: Reglamento de Escalafón y Capacitación del Poder Legislativo del Estado
 slug: jalisco_reglamento_de_escalafon_y_capacitacion_del_poder_legislativo_del_estado_de_jalisco
 kind: reglamento
 jurisdiction: Jalisco
-last_reform: '2001-10-23'
 articles: 51
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20de%20Escalaf%C3%B3n%20y%20Capacitaci%C3%B3n%20del%20Poder%20Legislativo.doc
 publisher: H. Congreso del Estado de Jalisco

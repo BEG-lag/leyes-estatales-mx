@@ -8,7 +8,7 @@ articles: 29
 source: https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY%20PARA%20INCENTIVAR%20LA%20DENUNCIA%20DE%20ACTOS%20DE%20CORRUPCION%20DE%20SERVIDORES%20PUBLICOS.doc
 publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2013-06-29'
 ---

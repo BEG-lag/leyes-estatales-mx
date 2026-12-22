@@ -3,7 +3,6 @@ title: Ley Reglamentaria de la Fracción IV, del Artículo 7, de la Constitució
 slug: tabasco_ley_reglamentaria_de_la_fraccion_iv_del_articulo_7_de_la_constitucion_politica_d_eea063e0
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2018-09-30'
 articles: 26
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-Reglamentaria-de-la-fraccion-IV-del-articulo-7-de-la-Constitucion.pdf
 publisher: H. Congreso del Estado de Tabasco

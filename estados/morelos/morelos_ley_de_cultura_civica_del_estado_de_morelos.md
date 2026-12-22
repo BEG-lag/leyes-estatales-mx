@@ -3,7 +3,7 @@ title: Ley de Cultura Cívica del Estado de Morelos
 slug: morelos_ley_de_cultura_civica_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2024-05-01'
 articles: 85
 source: https://marcojuridico.morelos.gob.mx/documentos/2760/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

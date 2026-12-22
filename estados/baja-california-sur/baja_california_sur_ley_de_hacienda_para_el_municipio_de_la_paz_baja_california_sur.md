@@ -3,7 +3,7 @@ title: Ley de Hacienda para el Municipio de La Paz, Baja California Sur
 slug: baja_california_sur_ley_de_hacienda_para_el_municipio_de_la_paz_baja_california_sur
 kind: ley
 jurisdiction: Baja California Sur
-last_reform: '2026-01-01'
+last_reform: '2025-12-24'
 articles: 210
 source: https://www.cbcs.gob.mx/LEYES-BCS/LHaciendaLaPaz-.doc
 publisher: H. Congreso del Estado de Baja California Sur

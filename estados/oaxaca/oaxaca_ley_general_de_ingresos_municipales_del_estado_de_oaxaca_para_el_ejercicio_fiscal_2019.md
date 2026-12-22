@@ -3,13 +3,14 @@ title: Ley General de Ingresos Municipales del Estado de Oaxaca para el Ejercici
 slug: oaxaca_ley_general_de_ingresos_municipales_del_estado_de_oaxaca_para_el_ejercicio_fiscal_2019
 kind: ley
 jurisdiction: Oaxaca
-last_reform: '2019-01-01'
+last_reform: '2018-12-29'
 articles: 13
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_General_de_Ingresos_Municipales_del_Estado_de_Oaxaca_para_el_Ejercicio_Fiscal_2019_(txt_orig_dto_7_aprob_LXIV_Legis_28_dic_2018_PO_5.pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2018-12-29'
 ---
 
 # Ley General de Ingresos Municipales del Estado de Oaxaca para el Ejercicio Fiscal 2019

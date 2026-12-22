@@ -10,6 +10,7 @@ publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-09-27'
 ---
 
 # Ley de Protección y Bienestar de los Animales de la Ciudad de México

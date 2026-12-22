@@ -3,6 +3,7 @@ title: Ley de Ingresos del Municipio de La Magdalena Tlaltelulco, para el ejerci
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_la_magdalena_tlaltelulco_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Tlaxcala
+last_reform: '2025-11-14'
 articles: 85
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m20.docx
 publisher: H. Congreso del Estado de Tlaxcala

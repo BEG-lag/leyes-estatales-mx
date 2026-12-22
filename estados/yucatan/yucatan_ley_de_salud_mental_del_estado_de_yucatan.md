@@ -8,8 +8,9 @@ articles: 100
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/0f8657_LEY%20DE%20SALUD%20MENTAL%20DEL%20ESTADO%20DE%20YUCAT%C3%81N%20(Ultima%20ref.%2002-07-2024).doc
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2024-07-02'
 ---
 
 # Ley de Salud Mental del Estado de Yucatán

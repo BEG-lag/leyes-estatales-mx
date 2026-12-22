@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-05-27'
 ---
 
 # Ley para el Desarrollo y Fomento de la Apicultura para el Estado de San Luis Potosi

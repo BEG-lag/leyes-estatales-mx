@@ -3,7 +3,7 @@ title: Ley que Establece las Bases para que los Ayuntamientos del Estado Ejerzan
 slug: sonora_ley_que_establece_las_bases_para_que_los_ayuntamientos_del_estado_ejerzan_su_fac_bc596298
 kind: ley
 jurisdiction: Sonora
-last_reform: '2017-09-26'
+last_reform: '2017-08-03'
 articles: 22
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/iqjqiCjqEs7tRR9zfzLi9Pj8Zc214Ef.doc
 publisher: H. Congreso del Estado de Sonora

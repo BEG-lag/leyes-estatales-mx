@@ -3,7 +3,7 @@ title: Ley que Regula la Administración de Documentos Administrativos E Histór
 slug: sonora_ley_que_regula_la_administracion_de_documentos_administrativos_e_historicos
 kind: ley
 jurisdiction: Sonora
-last_reform: '2017-09-21'
+last_reform: '2017-08-03'
 articles: 45
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/EqsMMA13lJe8D6CLvlMdj8ykHK5oKNoY.doc
 publisher: H. Congreso del Estado de Sonora

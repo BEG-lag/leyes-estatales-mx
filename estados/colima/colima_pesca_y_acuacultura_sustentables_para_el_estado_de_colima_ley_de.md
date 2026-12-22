@@ -8,8 +8,9 @@ articles: 73
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/pesca_acuacultura_12oct2013.doc
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2008-11-01'
 ---
 
 # Ley de Pesca y Acuacultura Sustentables para el Estado de Colima

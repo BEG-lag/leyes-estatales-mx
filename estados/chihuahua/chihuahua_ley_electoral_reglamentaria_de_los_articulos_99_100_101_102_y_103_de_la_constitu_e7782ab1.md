@@ -3,7 +3,7 @@ title: Ley Electoral Reglamentaria de los Artículos 99, 100, 101, 102 y 103 de 
 slug: chihuahua_ley_electoral_reglamentaria_de_los_articulos_99_100_101_102_y_103_de_la_constitu_e7782ab1
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2025-09-01'
+last_reform: '2025-01-25'
 articles: 146
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1455.docx
 publisher: H. Congreso del Estado de Chihuahua

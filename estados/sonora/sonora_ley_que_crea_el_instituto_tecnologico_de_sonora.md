@@ -3,7 +3,7 @@ title: Ley que crea el Instituto Tecnológico de Sonora
 slug: sonora_ley_que_crea_el_instituto_tecnologico_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2007-03-02'
+last_reform: '1962-05-23'
 articles: 20
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/ogAYH1P0E_lwn6USShcJzmdgpqSmlkH8.doc
 publisher: H. Congreso del Estado de Sonora

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-04-09'
 ---
 
 # Ley de Procedimiento Administrativo para el Estado de Tamaulipas (vigente a partir del 6 de julio de 2017)

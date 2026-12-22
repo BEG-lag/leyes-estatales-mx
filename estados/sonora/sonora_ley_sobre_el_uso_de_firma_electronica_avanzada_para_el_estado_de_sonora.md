@@ -3,13 +3,14 @@ title: Ley sobre el uso de Firma Electrónica Avanzada para el Estado de Sonora
 slug: sonora_ley_sobre_el_uso_de_firma_electronica_avanzada_para_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2019-01-09'
+last_reform: '2018-11-22'
 articles: 54
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/V0iRKRySatgodWIsjBE6fc7WAWBKzUxi.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2019-01-09'
 ---
 
 # Ley sobre el uso de Firma Electrónica Avanzada para el Estado de Sonora

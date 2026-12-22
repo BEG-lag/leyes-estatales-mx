@@ -3,6 +3,7 @@ title: Ley para la Inscripción de Nombres en el Muro de Honor del Recinto Legis
 slug: nayarit_ley_para_la_inscripcion_de_nombres_en_el_muro_de_honor_del_recinto_legislativo_y_24c3b1d2
 kind: ley
 jurisdiction: Nayarit
+last_reform: '2025-07-15'
 articles: 17
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/marco_juridico_congreso/Inscripcion_de_Nombres_en_el_Muro_de_Honor_del_Recinto_Legislativo_del_Estado_de_Nayarit_ley_para_la.docx
 publisher: H. Congreso del Estado de Nayarit

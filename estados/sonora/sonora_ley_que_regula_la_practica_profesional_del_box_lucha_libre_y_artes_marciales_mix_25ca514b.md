@@ -3,7 +3,7 @@ title: Ley que Regula la Practica Profesional del Box, Lucha Libre y Artes Marci
 slug: sonora_ley_que_regula_la_practica_profesional_del_box_lucha_libre_y_artes_marciales_mix_25ca514b
 kind: ley
 jurisdiction: Sonora
-last_reform: '2017-09-26'
+last_reform: '2017-08-03'
 articles: 60
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/gycC4DFH9SYcOWkQemWNEZxmu3fttVIb.doc
 publisher: H. Congreso del Estado de Sonora

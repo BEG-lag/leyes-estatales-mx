@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-10'
 ---
 
 # Ley para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión del Estado de Quintana Roo

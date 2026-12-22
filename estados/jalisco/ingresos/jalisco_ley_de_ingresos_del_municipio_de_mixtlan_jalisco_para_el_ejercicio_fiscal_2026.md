@@ -3,13 +3,14 @@ title: Ley de Ingresos del Municipio de Mixtlán, Jalisco para el ejercicio fisc
 slug: jalisco_ley_de_ingresos_del_municipio_de_mixtlan_jalisco_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Jalisco
-last_reform: '2025-12-25'
+last_reform: '2026-03-31'
 articles: 89
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Ingresos/Ley%20de%20Ingresos%20del%20Municipio%20de%20Mixtl%C3%A1n,%20Jalisco%20para%20el%20ejercicio%20fiscal%202026-300126.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-25'
 audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 

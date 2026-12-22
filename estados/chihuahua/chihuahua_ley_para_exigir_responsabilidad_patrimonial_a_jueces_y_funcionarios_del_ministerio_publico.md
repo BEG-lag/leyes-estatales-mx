@@ -3,7 +3,7 @@ title: Ley para Exigir Responsabilidad Patrimonial a Jueces y Funcionarios del M
 slug: chihuahua_ley_para_exigir_responsabilidad_patrimonial_a_jueces_y_funcionarios_del_ministerio_publico
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '1995-01-04'
+last_reform: '2017-02-22'
 articles: 13
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/140.doc
 publisher: H. Congreso del Estado de Chihuahua

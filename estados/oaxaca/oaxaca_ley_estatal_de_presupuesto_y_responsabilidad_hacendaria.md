@@ -3,13 +3,14 @@ title: Ley Estatal de Presupuesto y Responsabilidad Hacendaria
 slug: oaxaca_ley_estatal_de_presupuesto_y_responsabilidad_hacendaria
 kind: ley
 jurisdiction: Oaxaca
-last_reform: '2026-01-01'
+last_reform: '2025-12-10'
 articles: 99
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_Estatal_de_Presupuesto_y_Responsabilidad_Hacendaria_(Ref_Dto_886_aprob_LXVI_Legis_8_dic_2025_PO_Extra_10_diciembre_2025).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-10'
 ---
 
 # Ley Estatal de Presupuesto y Responsabilidad Hacendaria

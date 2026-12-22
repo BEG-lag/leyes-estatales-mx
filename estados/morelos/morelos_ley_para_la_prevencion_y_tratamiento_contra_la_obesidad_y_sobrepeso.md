@@ -3,7 +3,7 @@ title: Ley para la Prevención y Tratamiento Contra la Obesidad y Sobrepeso
 slug: morelos_ley_para_la_prevencion_y_tratamiento_contra_la_obesidad_y_sobrepeso
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2015-04-22'
 articles: 26
 source: https://marcojuridico.morelos.gob.mx/documentos/2789/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

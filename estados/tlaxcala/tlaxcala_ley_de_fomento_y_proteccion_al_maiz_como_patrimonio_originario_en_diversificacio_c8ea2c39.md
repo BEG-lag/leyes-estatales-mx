@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-05-23'
 ---
 
 # Ley de Fomento y Protección al Maíz como Patrimonio Originario en Diversificación Constante y Alimentario, para el Estado de Tlaxcala

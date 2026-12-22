@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2014-11-10'
 ---
 
 # Ley para la Protección a las Personas que Intervienen en el Procedimiento Penal del Estado de Hidalgo

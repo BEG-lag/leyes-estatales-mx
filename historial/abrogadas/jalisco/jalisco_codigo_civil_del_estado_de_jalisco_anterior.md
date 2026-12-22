@@ -3,13 +3,14 @@ title: Código Civil del Estado de Jalisco (anterior)
 slug: jalisco_codigo_civil_del_estado_de_jalisco_anterior
 kind: codigo
 jurisdiction: Jalisco
-last_reform: '1995-08-01'
+last_reform: '1993-10-30'
 articles: 2989
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/C%C3%B3digos/C%C3%B3digo%20Civil%20del%20Estado%20de%20Jalisco%20(anterior)%20.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '1995-08-01'
 audit_note: El congreso la lista como «anterior».
 numbering_gaps:
   missing: 9

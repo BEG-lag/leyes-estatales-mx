@@ -8,7 +8,7 @@ articles: 38
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20de%20M%C3%A9todos%20Alternos%20de%20Soluci%C3%B3n%20de%20Conflictos%20y%20Validaci%C3%B3n%20del%20Instituto%20de%20Justicia%20Alternativa.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2012-01-31'
 ---

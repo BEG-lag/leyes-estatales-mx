@@ -3,7 +3,7 @@ title: Ley para la Inclusión y Desarrollo de las Personas con Discapacidad en e
 slug: chihuahua_ley_para_la_inclusion_y_desarrollo_de_las_personas_con_discapacidad_en_el_estado_07cb77fa
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2021-09-04'
+last_reform: '2026-11-21'
 articles: 68
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1310.doc
 publisher: H. Congreso del Estado de Chihuahua

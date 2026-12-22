@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-01-23'
 ---
 
 # Ley que Regula el Procedimiento para la Emision de la Declaratoria de Ausencia de Personas Desaparecidas en el Estado de San Luis Potosi

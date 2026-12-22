@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-11-21'
 ---
 
 # Ley de Fiscalización y Rendición de Cuentas del Estado de Chiapas

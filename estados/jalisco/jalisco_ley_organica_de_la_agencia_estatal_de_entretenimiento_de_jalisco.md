@@ -3,13 +3,14 @@ title: Ley Orgánica de la Agencia Estatal de Entretenimiento de Jalisco
 slug: jalisco_ley_organica_de_la_agencia_estatal_de_entretenimiento_de_jalisco
 kind: ley
 jurisdiction: Jalisco
-last_reform: '2026-10-01'
+last_reform: '2026-03-07'
 articles: 21
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20Org%C3%A1nica%20de%20la%20Agencia%20Estatal%20de%20Entretenimiento%20de%20Jalisco-081026.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-10-01'
 ---
 
 # Ley Orgánica de la Agencia Estatal de Entretenimiento de Jalisco

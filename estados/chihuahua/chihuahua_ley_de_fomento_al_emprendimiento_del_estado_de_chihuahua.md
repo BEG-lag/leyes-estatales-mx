@@ -3,6 +3,7 @@ title: Ley de Fomento al Emprendimiento del Estado de Chihuahua
 slug: chihuahua_ley_de_fomento_al_emprendimiento_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2024-10-16'
 articles: 45
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1438.doc
 publisher: H. Congreso del Estado de Chihuahua

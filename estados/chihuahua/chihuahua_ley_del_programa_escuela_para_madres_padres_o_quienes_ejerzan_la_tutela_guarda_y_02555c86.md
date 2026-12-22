@@ -3,6 +3,7 @@ title: Ley del Programa Escuela para Madres, Padres o Quienes Ejerzan la Tutela,
 slug: chihuahua_ley_del_programa_escuela_para_madres_padres_o_quienes_ejerzan_la_tutela_guarda_y_02555c86
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2024-04-10'
 articles: 38
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1446.doc
 publisher: H. Congreso del Estado de Chihuahua

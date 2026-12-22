@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-10-03'
 ---
 
 # Ley de Sociedades de Convivencia Solidaria para el Estado de Tlaxcala

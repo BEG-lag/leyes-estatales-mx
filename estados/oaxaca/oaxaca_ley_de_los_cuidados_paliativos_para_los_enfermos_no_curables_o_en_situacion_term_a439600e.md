@@ -8,8 +8,9 @@ articles: 24
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_de_los_Cuidados_Paliativos_para_los_enfermos_no_curables_o_en_situacion_terminal_del_Estado_de_Oaxaca_(Ref_Dto_614_aprob_LXV_Legis_13_abr_2022_PO_20_Cuarta_Seccion_14_may_2022).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2022-04-13'
 ---
 
 # Ley de los Cuidados Paliativos para los Enfermos No Curables o en Situación Terminal del Estado Oaxaca

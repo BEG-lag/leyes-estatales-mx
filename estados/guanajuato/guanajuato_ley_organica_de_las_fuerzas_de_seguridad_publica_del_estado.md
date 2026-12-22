@@ -3,13 +3,14 @@ title: Ley Orgánica de las Fuerzas de Seguridad Pública del Estado
 slug: guanajuato_ley_organica_de_las_fuerzas_de_seguridad_publica_del_estado
 kind: ley
 jurisdiction: Guanajuato
-last_reform: '2015-12-29'
+last_reform: '1995-08-15'
 articles: 12
 source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/1477/LFSPEG_REF_15Agosto1995.doc
 publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1995-08-15'
 ---
 
 # Ley Orgánica de las Fuerzas de Seguridad Pública del Estado

@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-07-27'
 ---
 
 # Ley de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil para el Estado de Puebla

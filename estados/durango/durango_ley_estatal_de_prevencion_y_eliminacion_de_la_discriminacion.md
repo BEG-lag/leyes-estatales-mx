@@ -8,7 +8,7 @@ articles: 60
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20ESTATAL%20DE%20PREVENCION%20Y%20ELIMINACION%20DE%20LA%20DISCRIMINACION.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2024-03-24'
 ---

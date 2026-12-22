@@ -8,8 +8,9 @@ articles: 313
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20Organica%20del%20Poder%20Judicial%2003-03-%202026--2.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-03-03'
 ---
 
 # Ley Orgánica del Poder Judicial del Estado de Tamaulipas

@@ -8,8 +8,9 @@ articles: 122
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Desarrollo_Integral_Infantil_28enero2023.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2019-06-23'
 ---
 
 # Ley de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil del Estado de Colima

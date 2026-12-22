@@ -3,7 +3,7 @@ title: Ley de Mejora Regulatoria del Estado de Chihuahua
 slug: chihuahua_ley_de_mejora_regulatoria_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2015-08-08'
+last_reform: '2019-08-10'
 articles: 99
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1411.doc
 publisher: H. Congreso del Estado de Chihuahua

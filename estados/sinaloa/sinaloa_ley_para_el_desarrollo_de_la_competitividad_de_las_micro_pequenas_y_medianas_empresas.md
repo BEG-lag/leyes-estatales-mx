@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-11-14'
 ---
 
 # Ley para el Desarrollo de la Competitividad de las Micro, Pequeñas y Medianas Empresas

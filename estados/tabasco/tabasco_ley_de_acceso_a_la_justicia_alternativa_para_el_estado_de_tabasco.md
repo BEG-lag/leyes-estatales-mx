@@ -8,8 +8,9 @@ articles: 48
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-de-Acceso-a-la-Justicia-Alternativa-para-el-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2013-10-01'
 numbering_gaps:
   missing: 1
   duplicated: 0

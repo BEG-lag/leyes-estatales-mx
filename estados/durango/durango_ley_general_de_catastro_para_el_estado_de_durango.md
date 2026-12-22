@@ -8,7 +8,7 @@ articles: 50
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20GENERAL%20DE%20CATASTRO.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2026-05-10'
 ---

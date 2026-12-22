@@ -3,6 +3,7 @@ title: Ley de Ingresos del Municipio de San Lorenzo Axocomanitla, para el ejerci
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_san_lorenzo_axocomanitla_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Tlaxcala
+last_reform: '2025-11-07'
 articles: 85
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m33.docx
 publisher: H. Congreso del Estado de Tlaxcala

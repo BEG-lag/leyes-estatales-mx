@@ -3,7 +3,7 @@ title: Ley que Deroga la Numero 69, de Fecha 18 de Noviembre de 1944 y que Regla
 slug: sonora_ley_que_deroga_la_numero_69_de_fecha_18_de_noviembre_de_1944_y_que_reglamenta_la_ee862254
 kind: ley
 jurisdiction: Sonora
-last_reform: '2007-03-02'
+last_reform: '1952-12-20'
 articles: 13
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/aJA_p7kxnAhcrcUeYKOj04OhGpsTFCU7.doc
 publisher: H. Congreso del Estado de Sonora

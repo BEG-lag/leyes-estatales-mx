@@ -8,7 +8,7 @@ articles: 79
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20del%20Personal%20Operativo%20de%20la%20Secretar%C3%ADa%20de%20Vialidad.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2001-03-13'
 ---

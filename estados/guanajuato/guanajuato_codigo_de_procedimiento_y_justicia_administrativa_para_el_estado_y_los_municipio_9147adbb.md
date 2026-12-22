@@ -3,13 +3,14 @@ title: Código de Procedimiento y Justicia Administrativa para el Estado y los M
 slug: guanajuato_codigo_de_procedimiento_y_justicia_administrativa_para_el_estado_y_los_municipio_9147adbb
 kind: codigo
 jurisdiction: Guanajuato
-last_reform: '2025-11-05'
+last_reform: '2025-11-03'
 articles: 369
 source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3660/CPJAEG_FDE_05Nov2025.doc
 publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2025-11-05'
 numbering_gaps:
   missing: 0
   duplicated: 1

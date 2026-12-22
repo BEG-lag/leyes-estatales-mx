@@ -3,7 +3,7 @@ title: Ley de la Universidad Tecnológica de Parral
 slug: chihuahua_ley_de_la_universidad_tecnologica_de_parral
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2016-10-03'
+last_reform: '2025-10-29'
 articles: 27
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/710.doc
 publisher: H. Congreso del Estado de Chihuahua

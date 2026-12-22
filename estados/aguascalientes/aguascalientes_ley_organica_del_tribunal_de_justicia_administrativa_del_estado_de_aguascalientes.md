@@ -3,13 +3,14 @@ title: Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Aguas
 slug: aguascalientes_ley_organica_del_tribunal_de_justicia_administrativa_del_estado_de_aguascalientes
 kind: ley
 jurisdiction: Aguascalientes
-last_reform: '2024-01-08'
+last_reform: '2023-12-01'
 articles: 57
 source: https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/2523
 publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-12-01'
 ---
 
 # Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Aguascalientes

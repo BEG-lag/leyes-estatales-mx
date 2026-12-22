@@ -3,13 +3,14 @@ title: Ley que crea la Comisión Estatal de Derechos Humanos
 slug: sonora_ley_que_crea_la_comision_estatal_de_derechos_humanos
 kind: ley
 jurisdiction: Sonora
-last_reform: '2020-01-31'
+last_reform: '2020-01-30'
 articles: 74
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/jTO_Gi4EoYI5KTDvP1VZ6vwVPcLJtjEp.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2020-01-31'
 ---
 
 # Ley que crea la Comisión Estatal de Derechos Humanos

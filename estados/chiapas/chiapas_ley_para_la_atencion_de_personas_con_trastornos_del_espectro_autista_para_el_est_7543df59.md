@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-09-11'
 ---
 
 # Ley para la Atención de Personas con Trastornos del Espectro Autista para el Estado de Chiapas

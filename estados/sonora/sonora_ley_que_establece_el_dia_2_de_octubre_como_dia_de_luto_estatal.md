@@ -3,13 +3,14 @@ title: Ley que Establece el Día 2 de Octubre como Día de Luto Estatal
 slug: sonora_ley_que_establece_el_dia_2_de_octubre_como_dia_de_luto_estatal
 kind: ley
 jurisdiction: Sonora
-last_reform: '2018-11-20'
+last_reform: '2018-11-08'
 articles: 2
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/WNr7KWZBokACsPrx_cWiSPwrCMe09II.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2018-11-20'
 ---
 
 # Ley que Establece el Día 2 de Octubre como Día de Luto Estatal

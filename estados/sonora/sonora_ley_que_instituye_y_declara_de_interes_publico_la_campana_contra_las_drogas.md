@@ -3,7 +3,7 @@ title: Ley que instituye y declara de interés publico la campaña contra las dr
 slug: sonora_ley_que_instituye_y_declara_de_interes_publico_la_campana_contra_las_drogas
 kind: ley
 jurisdiction: Sonora
-last_reform: '2007-03-07'
+last_reform: '1972-04-29'
 articles: 9
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/EbG1hrOc5eRx0ZUQwNXbYTjcJpMfoi7.doc
 publisher: H. Congreso del Estado de Sonora

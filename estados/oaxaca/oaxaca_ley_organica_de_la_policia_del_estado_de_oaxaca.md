@@ -8,8 +8,9 @@ articles: 133
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_Organica_de_la_Policia_del_Estado_de_Oaxaca_(Ref_dto_1323_aprob_29_sept_2015_PO_Extra_22_octubre_2015).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2015-09-29'
 ---
 
 # Ley Orgánica de la Policía del Estado de Oaxaca

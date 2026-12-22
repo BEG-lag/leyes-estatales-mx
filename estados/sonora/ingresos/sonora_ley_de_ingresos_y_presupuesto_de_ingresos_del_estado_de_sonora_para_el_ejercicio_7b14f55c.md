@@ -3,13 +3,14 @@ title: Ley De Ingresos y Presupuesto de Ingresos del Estado de Sonora para el Ej
 slug: sonora_ley_de_ingresos_y_presupuesto_de_ingresos_del_estado_de_sonora_para_el_ejercicio_7b14f55c
 kind: ley
 jurisdiction: Sonora
-last_reform: '2026-01-05'
+last_reform: '2025-12-12'
 articles: 19
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2026/01/TEdCnTi2nx_iwjBzOBBs8_nPv2GyDUoe.docx
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2026-01-05'
 audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 

@@ -3,7 +3,7 @@ title: Ley de Mecenazgo Cultural del Estado de Zacatecas
 slug: zacatecas_ley_de_mecenazgo_cultural_del_estado_de_zacatecas
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2025-10-05'
+last_reform: '2025-10-04'
 articles: 22
 source: https://www.congresozac.gob.mx/65/ley&cual=378&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

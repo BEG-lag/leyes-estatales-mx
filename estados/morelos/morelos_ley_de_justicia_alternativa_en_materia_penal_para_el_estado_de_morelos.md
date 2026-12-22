@@ -3,7 +3,7 @@ title: Ley de Justicia Alternativa en Materia Penal para el Estado de Morelos
 slug: morelos_ley_de_justicia_alternativa_en_materia_penal_para_el_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
+last_reform: '2013-10-09'
 articles: 48
 source: https://marcojuridico.morelos.gob.mx/documentos/2787/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

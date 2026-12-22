@@ -3,7 +3,7 @@ title: Ley Estatal de Mejora Regulatoria
 slug: sonora_ley_estatal_de_mejora_regulatoria
 kind: ley
 jurisdiction: Sonora
-last_reform: '2021-04-19'
+last_reform: '2021-03-01'
 articles: 89
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/7aQLAiQ_6KNaAJBX8BzxbsiJ_GhprgP.doc
 publisher: H. Congreso del Estado de Sonora

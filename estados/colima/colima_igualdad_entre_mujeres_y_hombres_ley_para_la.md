@@ -8,8 +8,9 @@ articles: 53
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/igualdad_mujeres_hombres_26nov22.doc
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2009-05-09'
 ---
 
 # Ley para la Igualdad entre Mujeres y Hombres

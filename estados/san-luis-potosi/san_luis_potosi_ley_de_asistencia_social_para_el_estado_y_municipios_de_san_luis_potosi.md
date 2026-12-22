@@ -3,13 +3,14 @@ title: Ley de Asistencia Social para el Estado y Municipios de San Luis Potosi
 slug: san_luis_potosi_ley_de_asistencia_social_para_el_estado_y_municipios_de_san_luis_potosi
 kind: ley
 jurisdiction: San Luis Potosí
-last_reform: '2025-10-20'
+last_reform: '2025-10-02'
 articles: 86
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2025/10/Ley%20de%20Asistencia%20Social%20para%20el%20Estado%20y%20Municipios%20%28al%2002%20octubre%202025%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-10-02'
 ---
 
 # Ley de Asistencia Social para el Estado y Municipios de San Luis Potosi

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1978-01-27'
 ---
 
 # Ley que crea el Instituto de Seguridad y Servicios Sociales de los Trabajadores de la Educación

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Michoacán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-12-29'
 ---
 
 # Ley del Escudo del Estado Libre y Soberano de Michoacán de Ocampo

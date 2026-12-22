@@ -10,6 +10,7 @@ publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-12-06'
 ---
 
 # Ley de Albergues Públicos y Privados para Niñas y Niños del Distrito Federal

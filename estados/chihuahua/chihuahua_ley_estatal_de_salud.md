@@ -3,7 +3,7 @@ title: Ley Estatal de Salud
 slug: chihuahua_ley_estatal_de_salud
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2025-03-05'
+last_reform: '2026-08-08'
 articles: 429
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/786.docx
 publisher: H. Congreso del Estado de Chihuahua

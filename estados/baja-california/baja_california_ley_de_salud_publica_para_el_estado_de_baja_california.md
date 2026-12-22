@@ -3,13 +3,14 @@ title: Ley de Salud Pública para el Estado de Baja California
 slug: baja_california_ley_de_salud_publica_para_el_estado_de_baja_california
 kind: ley
 jurisdiction: Baja California
-last_reform: '2026-02-06'
+last_reform: '2025-10-10'
 articles: 315
 source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_VI/20251010_LEYSALPU-2.DOC
 publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-10-10'
 ---
 
 # Ley de Salud Pública para el Estado de Baja California

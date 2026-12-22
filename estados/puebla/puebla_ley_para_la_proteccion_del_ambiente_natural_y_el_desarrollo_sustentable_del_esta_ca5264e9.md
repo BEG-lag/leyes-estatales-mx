@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-08-19'
 ---
 
 # Ley para la Protección del Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla

@@ -3,6 +3,7 @@ title: Ley Orgánica del Organismo Público Descentralizado Denominado Instituto
 slug: chihuahua_ley_organica_del_organismo_publico_descentralizado_denominado_instituto_municipa_c44c6c1b
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2023-11-22'
 articles: 68
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1442.docx
 publisher: H. Congreso del Estado de Chihuahua

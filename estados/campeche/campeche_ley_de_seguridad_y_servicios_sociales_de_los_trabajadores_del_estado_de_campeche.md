@@ -8,8 +8,9 @@ articles: 120
 source: https://legislacion.congresocam.gob.mx/~documents/leyes/ley-de-seguridad-y-servicios-sociales-de-los-trabajadores-del-estado-de-campeche/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2019-08-28'
 ---
 
 # Ley de Seguridad y Servicios Sociales de los Trabajadores del Estado de Campeche

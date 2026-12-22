@@ -3,7 +3,7 @@ title: Ley de Protección a la Salud de los No Fumadores para el Estado de Chihu
 slug: chihuahua_ley_de_proteccion_a_la_salud_de_los_no_fumadores_para_el_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2023-02-08'
+last_reform: '2024-02-21'
 articles: 43
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/459.doc
 publisher: H. Congreso del Estado de Chihuahua

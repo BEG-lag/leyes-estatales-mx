@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2019-07-31'
 ---
 
 # Ley del Patronato de las Unidades de Servicios Culturales y Turísticos del Estado de Yucatán

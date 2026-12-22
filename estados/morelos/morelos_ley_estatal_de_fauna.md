@@ -3,7 +3,7 @@ title: Ley Estatal de Fauna
 slug: morelos_ley_estatal_de_fauna
 kind: ley
 jurisdiction: Morelos
-last_reform: '2026-11-18'
+last_reform: '2026-11-28'
 articles: 97
 source: https://marcojuridico.morelos.gob.mx/documentos/2751/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2016-06-16'
 audit_note: Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes (DOF 2016-06-16) abrogó las leyes locales de esta materia. Puede seguir rigiendo asuntos anteriores.
 numbering_gaps:
   missing: 1

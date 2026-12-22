@@ -8,8 +8,9 @@ articles: 82
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_de_Vivienda_para_el_Estado_de_Oaxaca_(Dto_ref_2410_aprob_LXV_legis_4_sep_2024_PO_38_10a_secc_21_sep_2024).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2024-09-21'
 ---
 
 # Ley de Vivienda para el Estado de Oaxaca

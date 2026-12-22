@@ -3,13 +3,14 @@ title: Ley que Crea la Procuraduria Ambiental del Estado de Sonora
 slug: sonora_ley_que_crea_la_procuraduria_ambiental_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2016-08-16'
+last_reform: '2016-08-08'
 articles: 22
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/60ICmTWwS6Al8kuqsEeWFLXlBUHudj_d.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2016-08-16'
 ---
 
 # Ley que Crea la Procuraduria Ambiental del Estado de Sonora

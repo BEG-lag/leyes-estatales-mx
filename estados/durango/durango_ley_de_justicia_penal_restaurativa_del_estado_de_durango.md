@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2014-05-06'
 ---
 
 # Ley de Justicia Penal Restaurativa del Estado de Durango

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-07-02'
 ---
 
 # Ley para la Atención, Protección, Visibilización e Inclusión de las Personas con Condición del Espectro Autista para el Estado de Hidalgo

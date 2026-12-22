@@ -8,8 +8,9 @@ articles: 270
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/ambiental_23mayo26.doc
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2002-06-15'
 ---
 
 # Ley Ambiental para el Desarrollo Sustentable del Estado de Colima

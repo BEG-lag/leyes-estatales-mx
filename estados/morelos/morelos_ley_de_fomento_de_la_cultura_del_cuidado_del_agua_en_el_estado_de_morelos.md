@@ -3,7 +3,7 @@ title: Ley de Fomento de la Cultura del Cuidado del Agua en el Estado de Morelos
 slug: morelos_ley_de_fomento_de_la_cultura_del_cuidado_del_agua_en_el_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2025-10-02'
+last_reform: '2025-09-24'
 articles: 19
 source: https://marcojuridico.morelos.gob.mx/documentos/2746/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

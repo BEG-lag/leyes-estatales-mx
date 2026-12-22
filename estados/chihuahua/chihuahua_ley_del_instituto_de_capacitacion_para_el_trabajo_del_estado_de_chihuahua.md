@@ -3,7 +3,7 @@ title: Ley del Instituto de Capacitación para el Trabajo del Estado de Chihuahu
 slug: chihuahua_ley_del_instituto_de_capacitacion_para_el_trabajo_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2016-10-03'
+last_reform: '2025-10-29'
 articles: 26
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/117.doc
 publisher: H. Congreso del Estado de Chihuahua

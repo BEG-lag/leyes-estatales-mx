@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1980-02-04'
 ---
 
 # Ley del Mérito Social del Estado de Sinaloa

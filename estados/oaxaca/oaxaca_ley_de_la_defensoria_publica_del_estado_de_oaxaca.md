@@ -3,7 +3,7 @@ title: Ley de la Defensoría Pública del Estado de Oaxaca
 slug: oaxaca_ley_de_la_defensoria_publica_del_estado_de_oaxaca
 kind: ley
 jurisdiction: Oaxaca
-last_reform: '2024-12-14'
+last_reform: '2024-09-14'
 articles: 36
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_de_la_Defensoria_Publica_del_Estado_de_Oaxaca_(Ref_dto_2387_aprob_LXV_Legis_28_ago_2024_PO_37_11a_secc_14_sep_2024).pdf
 publisher: H. Congreso del Estado de Oaxaca

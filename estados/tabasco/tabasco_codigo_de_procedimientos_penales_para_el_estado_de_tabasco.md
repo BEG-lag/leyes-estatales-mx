@@ -8,8 +8,9 @@ articles: 273
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Codigo-de-Procedimientos-Penales-para-el-Estado-de-Tab..pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2014-03-05'
 superseded_by: Código Nacional de Procedimientos Penales
 audit_note: Tiene cambios posteriores a la ley nacional de la materia (Código Nacional de Procedimientos Penales, DOF 2014-03-05), que abrogó las locales. Confirma si rige.
 ---

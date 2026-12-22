@@ -3,7 +3,7 @@ title: Código Procesal Familiar para el Estado Libre y Soberano de Morelos
 slug: morelos_codigo_procesal_familiar_para_el_estado_libre_y_soberano_de_morelos
 kind: codigo
 jurisdiction: Morelos
-last_reform: '2024-11-05'
+last_reform: '2019-08-28'
 articles: 788
 source: https://marcojuridico.morelos.gob.mx/documentos/1774/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

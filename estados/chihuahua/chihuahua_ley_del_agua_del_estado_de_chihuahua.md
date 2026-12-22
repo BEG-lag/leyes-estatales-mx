@@ -3,7 +3,7 @@ title: Ley del Agua del Estado de Chihuahua
 slug: chihuahua_ley_del_agua_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2017-12-30'
+last_reform: '2026-04-18'
 articles: 141
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/787.doc
 publisher: H. Congreso del Estado de Chihuahua

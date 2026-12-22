@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1996-12-18'
 ---
 
 # Ley que Crea el Organismo Público Descentralizado Servicios de Salud de Nuevo León

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-11-20'
 ---
 
 # Ley para el Reconocimiento y Atención de las personas LGBTTTI+ para el Estado de Tamaulipas

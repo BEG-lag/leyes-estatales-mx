@@ -8,7 +8,7 @@ articles: 20
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/LAUTISTA200818.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2018-08-20'
 ---

@@ -3,7 +3,7 @@ title: Ley Orgánica de la Administración Pública para el Estado de Nuevo Leó
 slug: nuevo_leon_ley_organica_de_la_administracion_publica_para_el_estado_de_nuevo_leon
 kind: ley
 jurisdiction: Nuevo León
-last_reform: '2021-10-04'
+last_reform: '2021-10-02'
 articles: 55
 source: https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY%20ORGANICA%20DE%20LA%20ADMINISTRACION%20PUBLICA%20PARA%20EL%20ESTADO%20DE%20NUEVO%20LEON.doc
 publisher: H. Congreso del Estado de Nuevo León

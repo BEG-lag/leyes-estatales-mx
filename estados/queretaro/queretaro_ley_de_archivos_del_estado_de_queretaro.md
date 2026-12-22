@@ -3,7 +3,7 @@ title: Ley de Archivos del Estado de Querétaro
 slug: queretaro_ley_de_archivos_del_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2021-03-31'
+last_reform: '2019-12-22'
 articles: 54
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-003.pdf
 publisher: Legislatura del Estado de Querétaro

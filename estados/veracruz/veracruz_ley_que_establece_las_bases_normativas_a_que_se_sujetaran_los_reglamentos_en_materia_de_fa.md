@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2005-08-05'
 ---
 
 # Ley que Establece las Bases Normativas a que se Sujetarán los Reglamentos en Materia de Faltas de Policía que Expidan los Ayuntamientos del Estado de Veracruz - Llave

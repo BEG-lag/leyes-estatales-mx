@@ -3,6 +3,7 @@ title: Ley del Organismo Público Descentralizado Denominado Parque Central de C
 slug: chihuahua_ley_del_organismo_publico_descentralizado_denominado_parque_central_de_ciudad_juarez
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2022-12-07'
 articles: 30
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1436.doc
 publisher: H. Congreso del Estado de Chihuahua

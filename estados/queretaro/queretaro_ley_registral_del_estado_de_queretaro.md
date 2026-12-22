@@ -3,7 +3,7 @@ title: Ley Registral del Estado de Querétaro
 slug: queretaro_ley_registral_del_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2025-01-01'
+last_reform: '2024-09-20'
 articles: 131
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-109.pdf
 publisher: Legislatura del Estado de Querétaro

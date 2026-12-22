@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1984-09-10'
 ---
 
 # Ley que Crea el Organismo Denominado Comité de Acción Cívica en cada uno de los Municipios del Estado

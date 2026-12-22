@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-06-23'
 ---
 
 # Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado de Nuevo León

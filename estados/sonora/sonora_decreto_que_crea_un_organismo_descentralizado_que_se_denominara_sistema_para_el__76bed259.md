@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1978-03-29'
 ---
 
 # Decreto que crea un Organismo Descentralizado que se denominará Sistema para el Desarrollo Integral de la Familia en el Estado de Sonora

@@ -3,13 +3,14 @@ title: Ley de Prevención y Atención de la Violencia Familiar para el Estado de
 slug: sonora_ley_de_prevencion_y_atencion_de_la_violencia_familiar_para_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2021-06-15'
+last_reform: '2021-05-14'
 articles: 58
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/K9Y9mfTlZRmfg35Y4HZLRDFICXAi_YhR.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2021-06-15'
 ---
 
 # Ley de Prevención y Atención de la Violencia Familiar para el Estado de Sonora

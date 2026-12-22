@@ -3,6 +3,7 @@ title: Ley de Fomento para el Desarrollo Económico de Madres Jefas de Familia d
 slug: chihuahua_ley_de_fomento_para_el_desarrollo_economico_de_madres_jefas_de_familia_del_estad_54ea0c11
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2026-08-29'
 articles: 15
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1459.docx
 publisher: H. Congreso del Estado de Chihuahua

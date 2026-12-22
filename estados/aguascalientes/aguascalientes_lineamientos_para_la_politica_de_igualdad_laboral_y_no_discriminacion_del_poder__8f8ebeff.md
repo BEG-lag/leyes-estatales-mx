@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2018-12-31'
 ---
 
 # Lineamientos para la Política de Igualdad Laboral y No Discriminación del Poder Legislativo del Estado de Aguascalientes

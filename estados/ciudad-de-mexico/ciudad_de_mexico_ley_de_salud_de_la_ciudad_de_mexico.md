@@ -3,13 +3,14 @@ title: Ley de Salud de la Ciudad de México
 slug: ciudad_de_mexico_ley_de_salud_de_la_ciudad_de_mexico
 kind: ley
 jurisdiction: Ciudad de México
-last_reform: '2024-07-01'
+last_reform: '2023-10-10'
 articles: 188
 source: https://www.congresocdmx.gob.mx/archivo-a4e6ec3a20c2a98d255a2cd4b621fcf7984e2904.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-10-10'
 ---
 
 # Ley de Salud de la Ciudad de México

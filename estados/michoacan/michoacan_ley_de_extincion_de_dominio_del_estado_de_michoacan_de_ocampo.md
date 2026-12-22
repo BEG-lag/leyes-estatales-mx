@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Michoacán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2019-08-28'
 superseded_by: Ley Nacional de Extinción de Dominio
 audit_note: Tiene cambios posteriores a la ley nacional de la materia (Ley Nacional de Extinción de Dominio, DOF 2019-08-09), que abrogó las locales. Confirma si rige.
 ---

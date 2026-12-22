@@ -3,7 +3,7 @@ title: Ley de Planeación Hacendaria, Presupuesto, Gasto Público y Contabilidad
 slug: michoacan_ley_de_planeacion_hacendaria_presupuesto_gasto_publico_y_contabilidad_gubernamen_9d2e9311
 kind: ley
 jurisdiction: Michoacán
-last_reform: '2023-12-20'
+last_reform: '2022-12-22'
 articles: 115
 source: http://congresomich.gob.mx/file/LEY-DE-PLANEACI%C3%93N-HACENDARIA-PRESUPUESTO-GASTO-P%C3%9ABLICO-Y-CONTABILIDAD-GUBERNAMENTAL-REF-23-DIC-2022.pdf
 publisher: H. Congreso del Estado de Michoacán

@@ -3,7 +3,6 @@ title: Ley que crea el Instituto de Educación para Adultos de Tabasco
 slug: tabasco_ley_que_crea_el_instituto_de_educacion_para_adultos_de_tabasco
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2026-10-22'
 articles: 16
 source: https://congresotabasco.gob.mx/wp-content/uploads/2026/10/Ley-que-crea-el-Instituto-de-Educacion-para-Adultos-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco

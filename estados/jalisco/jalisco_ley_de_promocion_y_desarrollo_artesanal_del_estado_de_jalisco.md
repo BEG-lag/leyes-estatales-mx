@@ -3,7 +3,7 @@ title: Ley de Promoción y Desarrollo Artesanal del Estado de Jalisco
 slug: jalisco_ley_de_promocion_y_desarrollo_artesanal_del_estado_de_jalisco
 kind: ley
 jurisdiction: Jalisco
-last_reform: '2020-11-21'
+last_reform: '2018-12-05'
 articles: 63
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20de%20Promoci%C3%B3n%20y%20Desarrollo%20Artesanal%20del%20Estado%20de%20Jalisco-240223.doc
 publisher: H. Congreso del Estado de Jalisco

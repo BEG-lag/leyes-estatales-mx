@@ -3,7 +3,6 @@ title: Ley que Crea el Organismo Público Descentralizado Denominado Sistema de 
 slug: yucatan_ley_que_crea_el_organismo_publico_descentralizado_denominado_sistema_de_agua_pot_089a45b7
 kind: ley
 jurisdiction: Yucatán
-last_reform: '1999-12-30'
 articles: 14
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/ley_97.pdf
 publisher: H. Congreso del Estado de Yucatán

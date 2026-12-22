@@ -3,7 +3,6 @@ title: Ley del Servicio de Defensoría Pública del Estado de Tabasco
 slug: tabasco_ley_del_servicio_de_defensoria_publica_del_estado_de_tabasco
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2015-02-18'
 articles: 52
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-del-Servicio-de-Defensor%C3%ADa-P%C3%BAblica-del-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco

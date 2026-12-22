@@ -3,7 +3,6 @@ title: Ley de Asociaciones Público Privadas para del Estado de Morelos y sus Mu
 slug: morelos_ley_de_asociaciones_publico_privadas_para_del_estado_de_morelos_y_sus_municipios
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
 articles: 126
 source: https://marcojuridico.morelos.gob.mx/documentos/2839/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

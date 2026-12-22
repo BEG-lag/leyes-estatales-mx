@@ -3,7 +3,7 @@ title: Ley de Justicia Alternativa del Estado de Chihuahua
 slug: chihuahua_ley_de_justicia_alternativa_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2018-09-05'
+last_reform: '2018-09-12'
 articles: 65
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1051.doc
 publisher: H. Congreso del Estado de Chihuahua

@@ -3,13 +3,13 @@ title: Ley de Responsabilidad Patrimonial del Estado de Tabasco y sus Municipios
 slug: tabasco_ley_de_responsabilidad_patrimonial_del_estado_de_tabasco_y_sus_municipios_vigent_de0a24db
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2025-01-01'
 articles: 57
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2023/05/Ley-de-Responsabilidad-Patrimonial-del-Estado-de-Tabasco-y-sus-Municipios.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2025-01-01'
 ---
 
 # Ley de Responsabilidad Patrimonial del Estado de Tabasco y sus Municipios (Vigente a partir del 01 de enero de 2025)

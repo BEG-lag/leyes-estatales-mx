@@ -8,8 +8,9 @@ articles: 89
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Proteccion_Conservacion_Patrimonio_Cultural_25mar2023.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2020-12-26'
 ---
 
 # Ley de Protección y Conservación del Patrimonio Cultural del Estado de Colima y sus municipios

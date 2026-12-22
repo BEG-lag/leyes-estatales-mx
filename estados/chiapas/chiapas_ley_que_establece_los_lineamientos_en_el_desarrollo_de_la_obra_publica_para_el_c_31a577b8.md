@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2009-12-31'
 ---
 
 # Ley que Establece los Lineamientos en el Desarrollo de la Obra Publica para el Cumplimiento de los Objetivos de Desarrollo de Milenio para el Estado y Municipios de Chiapas

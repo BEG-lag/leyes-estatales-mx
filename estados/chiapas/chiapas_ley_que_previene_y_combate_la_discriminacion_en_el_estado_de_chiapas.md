@@ -3,13 +3,14 @@ title: Ley que Previene y Combate la Discriminación en el Estado de Chiapas
 slug: chiapas_ley_que_previene_y_combate_la_discriminacion_en_el_estado_de_chiapas
 kind: ley
 jurisdiction: Chiapas
-last_reform: '2018-01-24'
+last_reform: '2020-01-24'
 articles: 76
 source: https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0085.pdf?v=NA==
 publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2018-01-24'
 ---
 
 # Ley que Previene y Combate la Discriminación en el Estado de Chiapas

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-07-21'
 ---
 
 # Ley de Capacitación en Materia de Género, de Prevención y Erradicación de la Violencia Hacia las Mujeres para el Estado de Baja California

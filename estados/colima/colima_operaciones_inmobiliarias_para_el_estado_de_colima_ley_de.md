@@ -8,8 +8,9 @@ articles: 24
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Operaciones_Inmobiliarias_22NOV2016.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2012-08-18'
 ---
 
 # Ley de Operaciones Inmobiliarias para el Estado de Colima

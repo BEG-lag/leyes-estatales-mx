@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-12'
 ---
 
 # Ley para la Atención Integral de la Salud Mental y el Bienestar Psicosocial del Estado de Tamaulipas

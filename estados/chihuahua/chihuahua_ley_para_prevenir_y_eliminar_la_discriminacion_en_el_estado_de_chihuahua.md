@@ -3,7 +3,7 @@ title: Ley para Prevenir y Eliminar la Discriminación en el Estado de Chihuahua
 slug: chihuahua_ley_para_prevenir_y_eliminar_la_discriminacion_en_el_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2021-09-04'
+last_reform: '2026-11-21'
 articles: 36
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/141.doc
 publisher: H. Congreso del Estado de Chihuahua

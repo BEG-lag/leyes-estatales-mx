@@ -3,7 +3,7 @@ title: Ley de Igualdad entre Mujeres y Hombres del Estado de Chihuahua
 slug: chihuahua_ley_de_igualdad_entre_mujeres_y_hombres_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2024-11-23'
+last_reform: '2026-08-08'
 articles: 50
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/538.doc
 publisher: H. Congreso del Estado de Chihuahua

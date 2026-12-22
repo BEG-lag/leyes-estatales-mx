@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-02-20'
 ---
 
 # Ley de Disciplina de Seguridad Ciudadana del Estado de Tlaxcala y sus Municipios

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1970-09-19'
 ---
 
 # Ley que Crea la Escuela Secundaria Diurna "Ricardo Monges López" de la Villa de Tenabo, Campeche

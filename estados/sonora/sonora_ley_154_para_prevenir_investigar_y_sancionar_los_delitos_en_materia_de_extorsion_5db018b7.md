@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-04-20'
 ---
 
 # Ley 154, Para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión y Delitos Vinculados del Estado de Sonora

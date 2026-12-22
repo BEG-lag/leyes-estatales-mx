@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-10-16'
 ---
 
 # Ley Reglamentaria del Apartado B del Artículo 106 de la Constitución Política del Estado Libre y Soberano de Oaxaca

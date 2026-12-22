@@ -3,7 +3,7 @@ title: Ley de Profesiones del Estado de Sonora
 slug: sonora_ley_de_profesiones_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2021-03-05'
+last_reform: '2020-12-21'
 articles: 46
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/zvUkUzvRqROI16w7FnO1licVWW2U1DZG.doc
 publisher: H. Congreso del Estado de Sonora

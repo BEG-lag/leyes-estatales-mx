@@ -8,7 +8,7 @@ articles: 128
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20PROTECCION%20Y%20BIENESTAR%20ANIMAL.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2025-10-30'
 ---

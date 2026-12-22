@@ -3,7 +3,7 @@ title: Ley de Expropiación por Causas de Utilidad Pública
 slug: morelos_ley_de_expropiacion_por_causas_de_utilidad_publica
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2015-04-01'
 articles: 15
 source: https://marcojuridico.morelos.gob.mx/documentos/2767/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

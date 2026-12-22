@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-02-27'
 ---
 
 # Ley para la Atención,Protección e Inclusión de las Personas con la Condición del Espectro Autista y Trastornos del Neurodesarrollo para el Estado de Tamaulipas

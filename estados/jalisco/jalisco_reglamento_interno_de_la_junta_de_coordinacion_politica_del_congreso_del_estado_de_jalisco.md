@@ -3,7 +3,6 @@ title: Reglamento Interno de la Junta de Coordinación Política del Congreso de
 slug: jalisco_reglamento_interno_de_la_junta_de_coordinacion_politica_del_congreso_del_estado_de_jalisco
 kind: reglamento
 jurisdiction: Jalisco
-last_reform: '2025-11-11'
 articles: 17
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20Interno%20de%20la%20Junta%20de%20Coordinaci%C3%B3n%20Pol%C3%ADtica%20del%20Congreso%20del%20Estado%20de%20Jalisco-261125.docx
 publisher: H. Congreso del Estado de Jalisco

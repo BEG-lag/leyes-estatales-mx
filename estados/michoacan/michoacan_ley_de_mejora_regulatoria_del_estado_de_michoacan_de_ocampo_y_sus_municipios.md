@@ -3,7 +3,7 @@ title: Ley de Mejora Regulatoria del Estado de Michoacán de Ocampo y sus Munici
 slug: michoacan_ley_de_mejora_regulatoria_del_estado_de_michoacan_de_ocampo_y_sus_municipios
 kind: ley
 jurisdiction: Michoacán
-last_reform: '2023-09-06'
+last_reform: '2018-02-19'
 articles: 86
 source: http://congresomich.gob.mx/file/LEY-DE-MEJORA-REGULATORIA-DEL-ESTADO-DE-MICHOAC%C3%81N-DE-OCAMPO-Y-SUS-MUNICIPIOS-19-FEB-2018-1.pdf
 publisher: H. Congreso del Estado de Michoacán

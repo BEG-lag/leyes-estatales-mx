@@ -8,8 +8,9 @@ articles: 81
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-de-Derechos-Humanos-del-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2018-04-19'
 ---
 
 # Ley de Derechos Humanos del Estado de Tabasco

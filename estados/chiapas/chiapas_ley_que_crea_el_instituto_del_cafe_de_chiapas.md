@@ -8,8 +8,9 @@ articles: 24
 source: https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0082.pdf?v=OA==
 publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2025-01-10'
 ---
 
 # Ley que Crea el Instituto del Café de Chiapas

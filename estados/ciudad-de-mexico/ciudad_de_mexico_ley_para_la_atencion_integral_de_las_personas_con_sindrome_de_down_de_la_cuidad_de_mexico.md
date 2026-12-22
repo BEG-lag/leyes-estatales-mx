@@ -10,6 +10,7 @@ publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2019-03-05'
 ---
 
 # Ley para la Atención Integral de las Personas con Síndrome de Down de la Ciudad de México

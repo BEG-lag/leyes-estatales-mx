@@ -8,8 +8,9 @@ articles: 31
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2025/03/Ley%20de%20Consulta%20Indigena%20para%20el%20Estado%20y%20Municipios%20%28al%2021%20de%20marzo%202025%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2023-03-21'
 ---
 
 # Ley de Consulta Indigena para el Estado y Municipios de San Luis Potosi

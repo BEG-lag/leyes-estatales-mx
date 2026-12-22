@@ -3,7 +3,7 @@ title: Ley de los Cuerpos de Bomberos para el Estado de Chihuahua
 slug: chihuahua_ley_de_los_cuerpos_de_bomberos_para_el_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2022-07-03'
+last_reform: '2021-07-03'
 articles: 40
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1425.doc
 publisher: H. Congreso del Estado de Chihuahua

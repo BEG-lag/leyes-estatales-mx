@@ -3,6 +3,7 @@ title: Ley de Ingresos del Municipio de Ziltlaltépec de Trinidad Sánchez Santo
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_ziltlaltepec_de_trinidad_sanchez_santos_para_el_cfedf077
 kind: ley
 jurisdiction: Tlaxcala
+last_reform: '2025-11-14'
 articles: 69
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m60.docx
 publisher: H. Congreso del Estado de Tlaxcala

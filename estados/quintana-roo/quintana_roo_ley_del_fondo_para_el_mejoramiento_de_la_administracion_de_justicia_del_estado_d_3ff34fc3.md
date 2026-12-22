@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-22'
 ---
 
 # Ley del Fondo para el Mejoramiento de la Administración de Justicia del Estado de Quintana Roo

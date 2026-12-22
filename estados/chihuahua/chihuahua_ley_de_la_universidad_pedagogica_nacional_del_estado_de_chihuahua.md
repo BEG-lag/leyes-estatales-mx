@@ -3,7 +3,7 @@ title: Ley de la Universidad Pedagógica Nacional del Estado de Chihuahua
 slug: chihuahua_ley_de_la_universidad_pedagogica_nacional_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2016-10-03'
+last_reform: '2025-10-29'
 articles: 50
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/689.doc
 publisher: H. Congreso del Estado de Chihuahua

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2012-11-15'
 ---
 
 # Ley Constitutiva de la Universidad Autónoma del Carmen

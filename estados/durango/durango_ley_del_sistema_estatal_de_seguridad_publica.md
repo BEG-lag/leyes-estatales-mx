@@ -3,13 +3,14 @@ title: Ley Del Sistema Estatal De Seguridad Pública
 slug: durango_ley_del_sistema_estatal_de_seguridad_publica
 kind: ley
 jurisdiction: Durango
-last_reform: '2026-06-07'
+last_reform: '2026-10-29'
 articles: 184
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DEL%20SISTEMA%20ESTATAL%20DE%20SEGURIDAD%20P%C3%9ABLICA%20(NUEVA).docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-07'
 ---
 
 # Ley Del Sistema Estatal De Seguridad Pública

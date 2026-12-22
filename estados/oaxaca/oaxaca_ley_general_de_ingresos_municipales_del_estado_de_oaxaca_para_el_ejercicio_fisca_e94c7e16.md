@@ -8,8 +8,9 @@ articles: 8
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_General_de_Ingresos_Municipales_del_Estado_de_Oaxaca_para_el_ejercicio_fiscal_2026_(txt_orig_dto_881_aprob_LXVI_Legis_8_dic_2025_PO_Extra_10_dic_2025).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-08'
 ---
 
 # Ley General de Ingresos Municipales del Estado de Oaxaca para el Ejercicio Fiscal 2026

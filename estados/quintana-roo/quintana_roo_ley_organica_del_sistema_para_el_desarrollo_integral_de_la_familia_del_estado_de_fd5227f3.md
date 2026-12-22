@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-06-07'
 ---
 
 # Ley Orgánica del Sistema para el Desarrollo Integral de la Familia del Estado de Quintana Roo

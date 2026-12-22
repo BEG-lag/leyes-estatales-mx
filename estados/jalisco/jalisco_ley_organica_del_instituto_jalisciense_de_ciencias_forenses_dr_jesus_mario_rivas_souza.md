@@ -8,7 +8,7 @@ articles: 26
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20Org%C3%A1nica%20del%20Instituto%20Jalisciense%20de%20Ciencias%20Forenses%20Dr.%20Jes%C3%BAs%20Mario%20Rivas%20Souza-181024.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2024-10-12'
 ---

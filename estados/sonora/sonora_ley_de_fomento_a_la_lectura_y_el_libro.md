@@ -3,13 +3,14 @@ title: Ley de Fomento a la Lectura y el Libro
 slug: sonora_ley_de_fomento_a_la_lectura_y_el_libro
 kind: ley
 jurisdiction: Sonora
-last_reform: '2014-01-23'
+last_reform: '2014-01-09'
 articles: 21
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/wg_SYI3E30h32N6mS5O1A9EwjEEbtb9.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2014-01-23'
 ---
 
 # Ley de Fomento a la Lectura y el Libro

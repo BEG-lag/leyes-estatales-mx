@@ -3,13 +3,14 @@ title: Ley que Regula las Bases del Permiso para el Establecimiento de las Casas
 slug: guanajuato_ley_que_regula_las_bases_del_permiso_para_el_establecimiento_de_las_casas_de_emp_88c7ace4
 kind: ley
 jurisdiction: Guanajuato
-last_reform: '2020-09-01'
+last_reform: '2019-12-30'
 articles: 41
 source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3094/LQRPECEGTO_30Dic2019.doc
 publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2019-12-30'
 ---
 
 # Ley que Regula las Bases del Permiso para el Establecimiento de las Casas de Empeño en el Estado de Guanajuato y sus Municipios

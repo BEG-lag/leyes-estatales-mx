@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-04-07'
 ---
 
 # Ley de Protección a Personas Defensoras de Derechos Humanos y de Salvaguarda de los Derechos para el Ejercicio del Periodismo

@@ -3,13 +3,14 @@ title: Ley de Salud del Estado de Durango
 slug: durango_ley_de_salud_del_estado_de_durango
 kind: ley
 jurisdiction: Durango
-last_reform: '2026-06-07'
+last_reform: '2026-11-15'
 articles: 384
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20SALUD.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-07'
 ---
 
 # Ley de Salud del Estado de Durango

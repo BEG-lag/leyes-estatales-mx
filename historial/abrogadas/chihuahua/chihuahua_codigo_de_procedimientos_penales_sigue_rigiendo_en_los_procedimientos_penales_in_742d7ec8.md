@@ -3,7 +3,7 @@ title: CÓDIGO DE PROCEDIMIENTOS PENALES [Sigue rigiendo en los Procedimientos P
 slug: chihuahua_codigo_de_procedimientos_penales_sigue_rigiendo_en_los_procedimientos_penales_in_742d7ec8
 kind: codigo
 jurisdiction: Chihuahua
-last_reform: '2013-12-18'
+last_reform: '2014-11-19'
 articles: 458
 source: https://www.congresochihuahua2.gob.mx/biblioteca/codigos/archivosCodigos/69.doc
 publisher: H. Congreso del Estado de Chihuahua

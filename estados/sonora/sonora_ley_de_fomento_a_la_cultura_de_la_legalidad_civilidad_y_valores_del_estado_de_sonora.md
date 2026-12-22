@@ -3,13 +3,14 @@ title: Ley de Fomento a la Cultura de la Legalidad, Civilidad y Valores del Esta
 slug: sonora_ley_de_fomento_a_la_cultura_de_la_legalidad_civilidad_y_valores_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2013-07-11'
+last_reform: '2013-06-13'
 articles: 23
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/4khiB6AMGW1zQo0DtgcoY7zNcuuW2fBz.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2013-07-11'
 ---
 
 # Ley de Fomento a la Cultura de la Legalidad, Civilidad y Valores del Estado de Sonora

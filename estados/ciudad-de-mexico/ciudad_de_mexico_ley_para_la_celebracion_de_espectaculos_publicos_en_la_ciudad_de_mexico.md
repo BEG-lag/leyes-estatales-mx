@@ -10,6 +10,7 @@ publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-03-02'
 ---
 
 # Ley para la Celebración de Espectáculos Públicos en la Ciudad de México

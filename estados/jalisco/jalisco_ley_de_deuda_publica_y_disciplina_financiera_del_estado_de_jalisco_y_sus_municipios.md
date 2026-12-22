@@ -8,7 +8,7 @@ articles: 61
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20de%20Deuda%20P%C3%BAblica%20y%20Disciplina%20Financiera%20del%20Estado%20de%20Jalisco%20y%20sus%20Municipios-290525.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2021-07-06'
 ---

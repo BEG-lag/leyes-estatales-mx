@@ -8,8 +8,9 @@ articles: 108
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_de_Educacion_para_el_Estado_Libre_y_Soberano_de_Oaxaca_(Dto_ref_454_aprob_LXV_16_feb_2022_PO_14_8a_secc_del_2_abr_2022).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2022-02-23'
 ---
 
 # Ley de Educación para el Estado Libre y Soberano de Oaxaca

@@ -3,13 +3,14 @@ title: Ley del Monte de Piedad del Estado de Oaxaca
 slug: oaxaca_ley_del_monte_de_piedad_del_estado_de_oaxaca_texto_original_mediante_decreto_num_2042ca6d
 kind: ley
 jurisdiction: Oaxaca
-last_reform: '2018-04-15'
+last_reform: '2018-04-19'
 articles: 23
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_del_Monte_de_Piedad_del_Estado_de_Oaxaca_(txt%2borig%2bdto%2b1460%2bLXIII%2bLegis%2baprob%2b15%2babri%2b2018%2bPO%2bExtra%2b19%2babr%2b2018).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2018-04-15'
 ---
 
 # Ley del Monte de Piedad del Estado de Oaxaca

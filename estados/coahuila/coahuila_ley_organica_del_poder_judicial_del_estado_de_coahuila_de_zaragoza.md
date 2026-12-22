@@ -3,7 +3,7 @@ title: Ley Orgánica del Poder Judicial del Estado de Coahuila de Zaragoza
 slug: coahuila_ley_organica_del_poder_judicial_del_estado_de_coahuila_de_zaragoza
 kind: ley
 jurisdiction: Coahuila
-last_reform: '2026-04-28'
+last_reform: '2025-07-18'
 articles: 143
 source: https://congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa61.docx
 publisher: H. Congreso del Estado de Coahuila de Zaragoza

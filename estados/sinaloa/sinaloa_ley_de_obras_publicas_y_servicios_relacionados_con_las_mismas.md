@@ -3,13 +3,14 @@ title: Ley de Obras Públicas y Servicios Relacionados con las Mismas
 slug: sinaloa_ley_de_obras_publicas_y_servicios_relacionados_con_las_mismas
 kind: ley
 jurisdiction: Sinaloa
-last_reform: '2021-01-01'
+last_reform: '2020-10-23'
 articles: 139
 source: https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Leyword_60.doc
 publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-10-23'
 ---
 
 # Ley de Obras Públicas y Servicios Relacionados con las Mismas

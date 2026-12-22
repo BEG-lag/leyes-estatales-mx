@@ -3,13 +3,14 @@ title: Ley Reglamentaria de los Medios de Defensa de la Constitución Política 
 slug: puebla_ley_reglamentaria_de_los_medios_de_defensa_de_la_constitucion_politica_del_estad_9fe9fead
 kind: ley
 jurisdiction: Puebla
-last_reform: '2024-03-25'
+last_reform: '2024-02-23'
 articles: 136
 source: https://ojp.puebla.gob.mx/media/k2/attachments/Ley_Reglamentaria_de_los_Medios_de_Defensa_de_la_Constitucion_Politica_2EV_23022024.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-02-23'
 ---
 
 # Ley Reglamentaria de los Medios de Defensa de la Constitución Política del Estado Libre y Soberano de Puebla

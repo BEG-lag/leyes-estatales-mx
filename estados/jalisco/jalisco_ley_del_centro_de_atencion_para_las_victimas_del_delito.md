@@ -3,7 +3,7 @@ title: Ley del Centro de Atención para las Víctimas del Delito
 slug: jalisco_ley_del_centro_de_atencion_para_las_victimas_del_delito
 kind: ley
 jurisdiction: Jalisco
-last_reform: '2020-10-03'
+last_reform: '2019-08-29'
 articles: 40
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20del%20Centro%20de%20Atenci%C3%B3n%20para%20las%20V%C3%ADctimas%20del%20Delito-210826.doc
 publisher: H. Congreso del Estado de Jalisco

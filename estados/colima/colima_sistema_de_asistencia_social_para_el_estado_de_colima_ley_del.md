@@ -8,8 +8,9 @@ articles: 131
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/sistema_asistencia_social_31AGOS2019.doc
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2012-09-01'
 ---
 
 # Ley del Sistema de Asistencia Social para el Estado de Colima

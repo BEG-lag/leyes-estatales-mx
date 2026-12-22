@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-08'
 ---
 
 # Ley sobre el Uso de Medios y Actos Digitales y Electronicos para el Estado de Aguascalientes

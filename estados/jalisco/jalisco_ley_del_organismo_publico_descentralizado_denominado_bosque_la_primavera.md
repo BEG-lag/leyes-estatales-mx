@@ -8,7 +8,7 @@ articles: 33
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20del%20Organismo%20P%C3%BAblico%20Descentralizado%20denominado%20Bosque%20la%20Primavera-280223.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2021-10-30'
 ---

@@ -3,7 +3,7 @@ title: Ley de Planeación del Estado de Chihuahua
 slug: chihuahua_ley_de_planeacion_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2023-12-06'
+last_reform: '2024-09-04'
 articles: 43
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/96.doc
 publisher: H. Congreso del Estado de Chihuahua

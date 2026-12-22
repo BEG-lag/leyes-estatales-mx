@@ -3,7 +3,6 @@ title: Ley de Fomento y Protección a las Actividades Artesanales del Estado de 
 slug: tabasco_ley_de_fomento_y_proteccion_a_las_actividades_artesanales_del_estado_de_tabasco__18c0fc35
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2024-04-25'
 articles: 45
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2023/10/Ley-de-Fomento-y-Proteccion-a-las-Actividades-Artesanales-del-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco

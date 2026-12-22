@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-12-01'
 ---
 
 # Ley para la Localización, Recuperación e Identificación Forense de Personas del Estado de Oaxaca

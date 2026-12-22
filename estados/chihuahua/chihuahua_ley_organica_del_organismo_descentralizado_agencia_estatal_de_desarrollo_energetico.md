@@ -3,6 +3,7 @@ title: Ley Orgánica del Organismo Descentralizado Agencia Estatal de Desarrollo
 slug: chihuahua_ley_organica_del_organismo_descentralizado_agencia_estatal_de_desarrollo_energetico
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2022-06-08'
 articles: 23
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1432.docx
 publisher: H. Congreso del Estado de Chihuahua

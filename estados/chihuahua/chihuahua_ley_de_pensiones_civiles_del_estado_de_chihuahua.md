@@ -3,7 +3,7 @@ title: Ley de Pensiones Civiles del Estado de Chihuahua
 slug: chihuahua_ley_de_pensiones_civiles_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2016-10-03'
+last_reform: '2019-07-13'
 articles: 92
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/896.doc
 publisher: H. Congreso del Estado de Chihuahua

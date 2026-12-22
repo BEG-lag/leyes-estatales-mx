@@ -8,7 +8,7 @@ articles: 92
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20de%20Obra%20P%C3%BAblica%20y%20Servicios%20Relacionados%20con%20la%20misma%20del%20SIAPA.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2009-08-08'
 numbering_gaps:

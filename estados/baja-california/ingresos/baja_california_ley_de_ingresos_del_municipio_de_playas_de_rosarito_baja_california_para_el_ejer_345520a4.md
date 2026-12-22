@@ -3,13 +3,13 @@ title: Ley de Ingresos del Municipio de Playas de Rosarito, Baja California para
 slug: baja_california_ley_de_ingresos_del_municipio_de_playas_de_rosarito_baja_california_para_el_ejer_345520a4
 kind: ley
 jurisdiction: Baja California
-last_reform: '2025-12-30'
 articles: 87
 source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_II/20251230_LEYINGRESOROSARITO2026.PDF
 publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-30'
 audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 

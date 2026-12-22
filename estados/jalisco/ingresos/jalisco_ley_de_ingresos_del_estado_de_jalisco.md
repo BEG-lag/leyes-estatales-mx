@@ -3,13 +3,14 @@ title: Ley de Ingresos del Estado de Jalisco
 slug: jalisco_ley_de_ingresos_del_estado_de_jalisco
 kind: ley
 jurisdiction: Jalisco
-last_reform: '2026-09-09'
+last_reform: '2025-12-23'
 articles: 52
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Ingresos/Ley%20de%20Ingresos%20del%20Estado%20de%20Jalisco-240926.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2026-09-09'
 audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 

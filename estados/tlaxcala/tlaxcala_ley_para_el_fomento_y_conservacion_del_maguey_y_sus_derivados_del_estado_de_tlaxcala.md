@@ -3,7 +3,6 @@ title: Ley para el Fomento y Conservación del Maguey y sus Derivados del Estado
 slug: tlaxcala_ley_para_el_fomento_y_conservacion_del_maguey_y_sus_derivados_del_estado_de_tlaxcala
 kind: ley
 jurisdiction: Tlaxcala
-last_reform: '2016-12-27'
 articles: 67
 source: https://congresodetlaxcala.gob.mx/archivo/leyes2020/doc/112_Ley_para_el_fom.docx
 publisher: H. Congreso del Estado de Tlaxcala

@@ -3,7 +3,6 @@ title: Reglamento Interior del Congreso del Estado de Tabasco
 slug: tabasco_reglamento_interior_del_congreso_del_estado_de_tabasco
 kind: reglamento
 jurisdiction: Tabasco
-last_reform: '2025-08-30'
 articles: 148
 source: https://congresotabasco.gob.mx/wp-content/uploads/2025/09/Reglamento-Interior-del-Congreso-del-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco

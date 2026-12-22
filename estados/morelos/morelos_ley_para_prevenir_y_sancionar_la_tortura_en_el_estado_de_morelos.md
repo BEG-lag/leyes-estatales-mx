@@ -3,7 +3,7 @@ title: Ley para Prevenir y Sancionar la Tortura en el Estado de Morelos
 slug: morelos_ley_para_prevenir_y_sancionar_la_tortura_en_el_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2017-03-01'
 articles: 13
 source: https://marcojuridico.morelos.gob.mx/documentos/2780/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

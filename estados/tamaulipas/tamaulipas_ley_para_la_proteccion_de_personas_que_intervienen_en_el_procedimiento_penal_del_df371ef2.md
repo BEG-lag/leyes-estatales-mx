@@ -3,13 +3,14 @@ title: Ley para la Protección de Personas que Intervienen en el Procedimiento P
 slug: tamaulipas_ley_para_la_proteccion_de_personas_que_intervienen_en_el_procedimiento_penal_del_df371ef2
 kind: ley
 jurisdiction: Tamaulipas
-last_reform: '2023-06-20'
+last_reform: '2023-06-06'
 articles: 29
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20para%20la%20Proteccion%20Personas%20que%20intervienen%20Procedimiento%20Penal%20Edo%206%20DE%20JUNIO%202023.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-06-06'
 ---
 
 # Ley para la Protección de Personas que Intervienen en el Procedimiento Penal del Estado de Tamaulipas

@@ -3,13 +3,14 @@ title: Ley de Justicia Cívica del Estado y Municipios de San Luis Potosí (Ley 
 slug: san_luis_potosi_ley_de_justicia_civica_del_estado_y_municipios_de_san_luis_potosi_ley_nueva
 kind: ley
 jurisdiction: San Luis Potosí
-last_reform: '2002-06-12'
+last_reform: '2026-06-12'
 articles: 97
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/06/Ley%20de%20Justicia%20C%C3%ADvica%20del%20Estado%20y%20Municipios%20de%20San%20Luis%20Potos%C3%AD%20%28Ley%20Nueva%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2002-06-12'
 ---
 
 # Ley de Justicia Cívica del Estado y Municipios de San Luis Potosí (Ley Nueva)

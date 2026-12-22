@@ -3,13 +3,14 @@ title: LEY DE JUSTICIA PARA ADOLESCENTES DEL ESTADO DE HIDALGO. *Vigencia , leer
 slug: hidalgo_ley_de_justicia_para_adolescentes_del_estado_de_hidalgo_vigencia_leer_articulos__c204be61
 kind: ley
 jurisdiction: Hidalgo
-last_reform: '2016-06-18'
+last_reform: '2015-05-18'
 articles: 243
 source: https://www.congreso-hidalgo.gob.mx/biblioteca_legislativa/leyes_cintillo/Ley%20de%20Justicia%20para%20Adolecentes%20del%20Estado%20de%20Hidalgo.doc
 publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2015-05-18'
 superseded_by: Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes
 audit_note: Tiene cambios posteriores a la ley nacional de la materia (Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes, DOF 2016-06-16), que abrogó las locales. Confirma si rige.
 ---

@@ -8,8 +8,9 @@ articles: 19
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Cubrebocas_18mayo2022.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2020-08-22'
 ---
 
 # Ley que Regula el Uso de Cubrebocas y demás Medidas para Prevenir la Transmisión de la Enfermedad Provocada por el Virus Sars-Cov-2 (COVID-19) en el Estado de Colima

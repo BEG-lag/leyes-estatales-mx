@@ -8,8 +8,9 @@ articles: 116
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_de_Obras_Publicas_y_Servicios_Relacionados_del_Estado_del_Estado_de_Oaxaca_(Dto_Ref_873_aprob_por_LXVI_Legis_26_nov_2025_PO_Extra_8_dic_2025).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-08'
 ---
 
 # Ley de Obras Públicas y Servicios Relacionados del Estado de Oaxaca

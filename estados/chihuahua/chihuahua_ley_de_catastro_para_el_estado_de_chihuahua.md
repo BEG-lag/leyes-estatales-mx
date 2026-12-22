@@ -3,7 +3,7 @@ title: Ley de Catastro para el Estado de Chihuahua
 slug: chihuahua_ley_de_catastro_para_el_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2008-12-20'
+last_reform: '2017-02-22'
 articles: 32
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/67.doc
 publisher: H. Congreso del Estado de Chihuahua

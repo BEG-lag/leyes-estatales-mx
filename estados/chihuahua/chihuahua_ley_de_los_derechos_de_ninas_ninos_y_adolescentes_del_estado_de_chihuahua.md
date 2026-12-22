@@ -3,7 +3,7 @@ title: Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Chihua
 slug: chihuahua_ley_de_los_derechos_de_ninas_ninos_y_adolescentes_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2025-04-09'
+last_reform: '2026-11-21'
 articles: 216
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1058.doc
 publisher: H. Congreso del Estado de Chihuahua

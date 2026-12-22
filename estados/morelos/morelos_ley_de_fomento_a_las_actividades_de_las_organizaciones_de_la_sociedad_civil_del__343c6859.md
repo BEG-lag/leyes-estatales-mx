@@ -3,7 +3,7 @@ title: Ley de Fomento a las Actividades de las Organizaciones de la Sociedad Civ
 slug: morelos_ley_de_fomento_a_las_actividades_de_las_organizaciones_de_la_sociedad_civil_del__343c6859
 kind: ley
 jurisdiction: Morelos
-last_reform: '2025-10-02'
+last_reform: '2025-09-24'
 articles: 27
 source: https://marcojuridico.morelos.gob.mx/documentos/2763/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

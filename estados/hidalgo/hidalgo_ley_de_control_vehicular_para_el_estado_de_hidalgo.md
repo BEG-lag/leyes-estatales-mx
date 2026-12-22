@@ -3,13 +3,14 @@ title: Ley de Control Vehicular para el Estado de Hidalgo
 slug: hidalgo_ley_de_control_vehicular_para_el_estado_de_hidalgo
 kind: ley
 jurisdiction: Hidalgo
-last_reform: '2025-01-01'
+last_reform: '2024-12-31'
 articles: 43
 source: https://www.congreso-hidalgo.gob.mx/biblioteca_legislativa/leyes_cintillo/Ley%20de%20Control%20Vehicular%20para%20el%20Estado%20de%20Hidalgo.doc
 publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-12-31'
 ---
 
 # Ley de Control Vehicular para el Estado de Hidalgo

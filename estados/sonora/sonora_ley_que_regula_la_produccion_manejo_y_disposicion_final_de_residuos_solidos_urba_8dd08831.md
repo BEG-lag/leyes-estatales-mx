@@ -3,7 +3,7 @@ title: Ley que Regula la Producción, Manejo y Disposición Final de Residuos So
 slug: sonora_ley_que_regula_la_produccion_manejo_y_disposicion_final_de_residuos_solidos_urba_8dd08831
 kind: ley
 jurisdiction: Sonora
-last_reform: '2021-05-26'
+last_reform: '2021-04-26'
 articles: 80
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/BV33M8HawIrpFmMsjVM1nQgqy2qPclS.doc
 publisher: H. Congreso del Estado de Sonora

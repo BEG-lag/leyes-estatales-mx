@@ -10,6 +10,7 @@ publisher: Legislatura del Estado de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-11-26'
 ---
 
 # Ley para la Declaración Especial de Ausencia por Desaparición de Personas del Estado de México

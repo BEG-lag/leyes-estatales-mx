@@ -3,7 +3,7 @@ title: Ley de Residuos Sólidos y de Economía Circular para el Estado de Morelo
 slug: morelos_ley_de_residuos_solidos_y_de_economia_circular_para_el_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2026-06-02'
+last_reform: '2026-05-27'
 articles: 129
 source: https://marcojuridico.morelos.gob.mx/documentos/2759/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-08-14'
 ---
 
 # Ley para la Dotación Gratuita de Uniformes, Calzado Deportivo y Útiles Escolares

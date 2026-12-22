@@ -3,7 +3,7 @@ title: Ley de Seguridad Privada para el Estado de Chihuahua
 slug: chihuahua_ley_de_seguridad_privada_para_el_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2015-01-01'
+last_reform: '2018-07-21'
 articles: 121
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/814.doc
 publisher: H. Congreso del Estado de Chihuahua

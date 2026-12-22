@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2012-02-22'
 ---
 
 # Ley para la Prevención y Atención del Desplazamiento Interno en el Estado de Chiapas

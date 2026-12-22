@@ -8,8 +8,9 @@ articles: 135
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Ley_Organica_Poder_Legislativo_19septiembre2025.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2021-10-09'
 ---
 
 # Ley Orgánica del Poder Legislativo del Estado de Colima

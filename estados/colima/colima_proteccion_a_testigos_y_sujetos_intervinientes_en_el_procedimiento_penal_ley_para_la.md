@@ -3,13 +3,14 @@ title: Ley para la Protección a Testigos y Sujetos Intervinientes en el Procedi
 slug: colima_proteccion_a_testigos_y_sujetos_intervinientes_en_el_procedimiento_penal_ley_para_la
 kind: otro
 jurisdiction: Colima
-last_reform: '2016-05-20'
+last_reform: '2016-02-29'
 articles: 67
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/LEY PARA LA PROTECC_29_02_2016.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2014-10-15'
 ---
 
 # Ley para la Protección a Testigos y Sujetos Intervinientes en el Procedimiento Penal

@@ -3,7 +3,7 @@ title: Ley de Desarrollo Social para el Estado de Morelos
 slug: morelos_ley_de_desarrollo_social_para_el_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2023-12-20'
 articles: 86
 source: https://marcojuridico.morelos.gob.mx/documentos/2796/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

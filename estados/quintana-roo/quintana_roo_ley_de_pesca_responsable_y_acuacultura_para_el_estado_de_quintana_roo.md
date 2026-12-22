@@ -3,13 +3,14 @@ title: Ley de Pesca Responsable y Acuacultura para el Estado de Quintana Roo
 slug: quintana_roo_ley_de_pesca_responsable_y_acuacultura_para_el_estado_de_quintana_roo
 kind: ley
 jurisdiction: Quintana Roo
-last_reform: '2023-01-01'
+last_reform: '2022-04-20'
 articles: 63
 source: https://documentos.congresoqroo.gob.mx/leyes/L64-XVIII-20220420-L1620220420220.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-04-20'
 ---
 
 # Ley de Pesca Responsable y Acuacultura para el Estado de Quintana Roo

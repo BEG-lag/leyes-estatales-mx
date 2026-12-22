@@ -3,13 +3,14 @@ title: Ley de Extinción de Dominio para el Estado de Sonora
 slug: sonora_ley_de_extincion_de_dominio_para_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2017-09-26'
+last_reform: '2017-08-03'
 articles: 77
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/lmSbFxGb5X6gkPud683B4kWycCoTmZt.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2017-09-26'
 superseded_by: Ley Nacional de Extinción de Dominio
 audit_note: Ley Nacional de Extinción de Dominio (DOF 2019-08-09) abrogó las leyes locales de esta materia. Puede seguir rigiendo asuntos anteriores.
 ---

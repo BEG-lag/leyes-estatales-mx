@@ -3,6 +3,7 @@ title: Ley que Crea el Premio de Prevención a las Adicciones del Estado de Chih
 slug: chihuahua_ley_que_crea_el_premio_de_prevencion_a_las_adicciones_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2017-02-22'
 articles: 9
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/149.doc
 publisher: H. Congreso del Estado de Chihuahua

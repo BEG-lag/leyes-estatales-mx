@@ -3,7 +3,7 @@ title: Ley que Crea la Escuela Normal Superior del Estado de Nayarit
 slug: nayarit_ley_que_crea_la_escuela_normal_superior_del_estado_de_nayarit
 kind: ley
 jurisdiction: Nayarit
-last_reform: '1967-12-31'
+last_reform: '1967-01-28'
 articles: 17
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/crea_la_escuela_normal_superior_del_estado_de_nayarit_ley_que.doc
 publisher: H. Congreso del Estado de Nayarit

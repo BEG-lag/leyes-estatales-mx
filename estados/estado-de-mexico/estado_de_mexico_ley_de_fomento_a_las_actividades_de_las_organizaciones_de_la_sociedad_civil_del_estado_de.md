@@ -10,6 +10,7 @@ publisher: Legislatura del Estado de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-05-24'
 ---
 
 # Ley de Fomento a las Actividades de las Organizaciones de la Sociedad Civil del Estado de México

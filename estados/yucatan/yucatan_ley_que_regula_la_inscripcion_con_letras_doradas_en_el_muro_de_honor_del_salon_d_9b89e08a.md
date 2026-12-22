@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-10-26'
 ---
 
 # Ley que Regula la Inscripción con Letras Doradas en el Muro de Honor del Salón de Sesiones Plenarias del Congreso del Estado de Yucatán y para Declarar Beneméritos del Estado

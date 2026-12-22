@@ -3,13 +3,14 @@ title: Ley Que Declara el "Día Estatal de la Lucha Contra la Homofobia, Lesbofo
 slug: sonora_ley_que_declara_el_dia_estatal_de_la_lucha_contra_la_homofobia_lesbofobia_transf_db98453f
 kind: ley
 jurisdiction: Sonora
-last_reform: '2021-04-16'
+last_reform: '2021-03-11'
 articles: 2
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/EJaCyQDngVoYTlarbUXaEv6oMQZRTFgk.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2021-04-16'
 ---
 
 # Ley Que Declara el "Día Estatal de la Lucha Contra la Homofobia, Lesbofobia, Transfobia y Bifobia el 17 de mayo

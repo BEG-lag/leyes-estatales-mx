@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-11-16'
 ---
 
 # Ley para el Reconocimiento, Protección y Atención de las Personas LGBTTTIQ+, de la Diversidad Sexual y de Género del Estado de Sinaloa

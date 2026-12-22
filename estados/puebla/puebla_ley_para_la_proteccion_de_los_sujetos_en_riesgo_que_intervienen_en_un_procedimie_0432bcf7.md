@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-12-29'
 ---
 
 # Ley para la Protección de los Sujetos en Riesgo que Intervienen en un Procedimiento Penal para el Estado Libre y Soberano de Puebla

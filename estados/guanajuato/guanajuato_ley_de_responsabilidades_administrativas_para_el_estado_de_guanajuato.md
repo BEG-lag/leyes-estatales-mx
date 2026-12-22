@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-29'
 ---
 
 # Ley de Responsabilidades Administrativas para el Estado de Guanajuato

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2004-03-17'
 ---
 
 # Reglamento para el Financiamiento a Partidos Políticos por Actividades Específicas como Entidades de Interés Público en el Estado de Tamaulipas

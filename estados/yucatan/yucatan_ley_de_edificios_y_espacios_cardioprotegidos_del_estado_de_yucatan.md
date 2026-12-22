@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-05-22'
 ---
 
 # Ley de Edificios y Espacios Cardioprotegidos del Estado de Yucatán

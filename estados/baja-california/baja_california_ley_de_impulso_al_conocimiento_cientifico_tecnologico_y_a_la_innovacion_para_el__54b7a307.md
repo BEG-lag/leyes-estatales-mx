@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-06-28'
 ---
 
 # Ley de Impulso al Conocimiento Científico, Tecnológico y a la Innovación para el Desarrollo del Estado de Baja California

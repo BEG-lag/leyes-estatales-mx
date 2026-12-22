@@ -8,7 +8,7 @@ articles: 65
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20de%20Ciencia,%20Desarrollo%20Tecnol%C3%B3gico%20e%20Innovaci%C3%B3n%20del%20Estado%20de%20Jalisco-250424.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2023-10-07'
 ---

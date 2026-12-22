@@ -3,7 +3,7 @@ title: Ley Estatal de Bibliotecas
 slug: chihuahua_ley_estatal_de_bibliotecas
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2016-10-03'
+last_reform: '2018-09-26'
 articles: 18
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/126.doc
 publisher: H. Congreso del Estado de Chihuahua

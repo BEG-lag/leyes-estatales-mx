@@ -3,13 +3,14 @@ title: Ley de Alianzas Público Privadas de Servicios del Estado de Sonora
 slug: sonora_ley_de_alianzas_publico_privadas_de_servicios_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2017-08-19'
+last_reform: '2017-08-03'
 articles: 116
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/07/8d5m3cxYr0ldYWs3qKZAJFasah3znc0G.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2017-08-19'
 ---
 
 # Ley de Alianzas Público Privadas de Servicios del Estado de Sonora

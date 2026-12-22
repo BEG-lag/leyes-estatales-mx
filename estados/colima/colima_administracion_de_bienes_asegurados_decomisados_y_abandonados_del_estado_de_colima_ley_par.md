@@ -8,8 +8,9 @@ articles: 107
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/administracion_bienes_asegurados_22NOV2016.doc
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2014-12-13'
 ---
 
 # Ley para la Administración de Bienes Asegurados, Decomisados y Abandonados del Estado de Colima

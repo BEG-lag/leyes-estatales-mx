@@ -3,7 +3,7 @@ title: Ley de la Universidad Tecnologica de la Tarahumara
 slug: chihuahua_ley_de_la_universidad_tecnologica_de_la_tarahumara
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2016-10-03'
+last_reform: '2025-10-29'
 articles: 23
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/461.doc
 publisher: H. Congreso del Estado de Chihuahua

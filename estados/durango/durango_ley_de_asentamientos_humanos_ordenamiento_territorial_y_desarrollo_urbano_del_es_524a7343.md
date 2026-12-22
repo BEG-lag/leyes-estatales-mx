@@ -8,7 +8,7 @@ articles: 360
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20ASENTAMIENTOS%20HUMANOS,%20ORDENAMIENTO%20TERRITORIAL.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2023-12-10'
 ---

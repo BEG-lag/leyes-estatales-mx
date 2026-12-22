@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2013-04-09'
 ---
 
 # Ley Orgánica de Justicia en Materia de Faltas de Policía y Buen Gobierno del Estado de Quintana Roo

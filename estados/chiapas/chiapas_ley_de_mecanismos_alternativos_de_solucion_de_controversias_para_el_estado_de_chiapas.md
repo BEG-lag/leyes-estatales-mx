@@ -8,8 +8,9 @@ articles: 154
 source: https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0043.pdf?v=Nw==
 publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2025-05-06'
 ---
 
 # Ley de Mecanismos Alternativos de Solución de Controversias para el Estado de Chiapas

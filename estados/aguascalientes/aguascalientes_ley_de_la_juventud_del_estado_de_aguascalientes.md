@@ -8,8 +8,9 @@ articles: 26
 source: https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/228
 publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2016-04-04'
 ---
 
 # Ley de la Juventud del Estado de Aguascalientes

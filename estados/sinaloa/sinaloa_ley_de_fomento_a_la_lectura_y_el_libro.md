@@ -8,7 +8,7 @@ articles: 19
 source: https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Leyword_37.docx
 publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2016-05-04'
 ---

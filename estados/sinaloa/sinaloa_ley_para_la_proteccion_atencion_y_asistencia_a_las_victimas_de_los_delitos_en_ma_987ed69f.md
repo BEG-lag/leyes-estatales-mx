@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-01-20'
 ---
 
 # Ley para la Protección, Atención y Asistencia a las Víctimas de los Delitos en Materia de Trata de Personas

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-02-21'
 ---
 
 # Ley de Instituciones Asistenciales que Tienen Bajo su Guarda, Custodia o Ambas a Niñas, Niños y Adolescentes en el Estado de Nuevo León

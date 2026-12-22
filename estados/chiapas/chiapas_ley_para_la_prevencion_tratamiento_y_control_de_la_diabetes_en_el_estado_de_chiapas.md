@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2018-05-23'
 ---
 
 # Ley para la Prevención, Tratamiento y Control de la Diabetes en el Estado de Chiapas

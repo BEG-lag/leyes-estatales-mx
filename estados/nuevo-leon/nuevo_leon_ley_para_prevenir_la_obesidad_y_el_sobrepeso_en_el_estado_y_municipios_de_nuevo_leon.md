@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-10-26'
 ---
 
 # Ley para Prevenir la Obesidad y el Sobrepeso en el Estado y Municipios de Nuevo León

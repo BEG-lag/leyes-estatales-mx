@@ -3,7 +3,6 @@ title: Ley Integral de Cuidados para el Estado de Morelos
 slug: morelos_ley_integral_de_cuidados_para_el_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2026-10-07'
 articles: 39
 source: https://marcojuridico.morelos.gob.mx/documentos/5647/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

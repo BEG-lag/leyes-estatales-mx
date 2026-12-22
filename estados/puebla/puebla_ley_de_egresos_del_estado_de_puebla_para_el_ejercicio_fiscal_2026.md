@@ -3,13 +3,14 @@ title: Ley de Egresos del Estado de Puebla, para el Ejercicio Fiscal 2026
 slug: puebla_ley_de_egresos_del_estado_de_puebla_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Puebla
-last_reform: '2026-12-01'
+last_reform: '2025-12-04'
 articles: 127
 source: https://ojp.puebla.gob.mx/media/k2/attachments/Ley_de_Egresos_del_Estado_de_Puebla,_para_el_Ejercicio_Fiscal_2026_15EV_04122025.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-04'
 audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 

@@ -8,7 +8,7 @@ articles: 131
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20para%20el%20Gobierno%20y%20Funcionamiento%20de%20las%20Escuelas%20de%20Educaci%C3%B3n%20B%C3%A1sica.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2010-08-21'
 ---

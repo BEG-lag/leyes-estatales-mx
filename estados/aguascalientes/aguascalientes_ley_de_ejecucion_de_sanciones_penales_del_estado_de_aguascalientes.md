@@ -3,13 +3,14 @@ title: Ley de Ejecución de Sanciones Penales del Estado de Aguascalientes
 slug: aguascalientes_ley_de_ejecucion_de_sanciones_penales_del_estado_de_aguascalientes
 kind: ley
 jurisdiction: Aguascalientes
-last_reform: '2016-06-18'
+last_reform: '2015-02-02'
 articles: 196
 source: https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/187
 publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2015-02-02'
 superseded_by: Ley Nacional de Ejecución Penal
 audit_note: Tiene cambios posteriores a la ley nacional de la materia (Ley Nacional de Ejecución Penal, DOF 2016-06-16), que abrogó las locales. Confirma si rige.
 ---

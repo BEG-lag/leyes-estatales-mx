@@ -3,7 +3,7 @@ title: Ley de la Comisión Estatal de los Derechos Humanos
 slug: chihuahua_ley_de_la_comision_estatal_de_los_derechos_humanos
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2011-04-02'
+last_reform: '2024-08-31'
 articles: 70
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/82.doc
 publisher: H. Congreso del Estado de Chihuahua

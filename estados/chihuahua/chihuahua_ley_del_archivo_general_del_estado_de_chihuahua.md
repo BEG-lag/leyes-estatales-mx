@@ -3,6 +3,7 @@ title: Ley del Archivo General del Estado de Chihuahua
 slug: chihuahua_ley_del_archivo_general_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2026-01-10'
 articles: 22
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1435.doc
 publisher: H. Congreso del Estado de Chihuahua

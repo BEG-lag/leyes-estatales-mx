@@ -3,7 +3,7 @@ title: Ley de Víctimas para el Estado de Chihuahua
 slug: chihuahua_ley_de_victimas_para_el_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2016-11-12'
+last_reform: '2026-08-29'
 articles: 69
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1136.doc
 publisher: H. Congreso del Estado de Chihuahua

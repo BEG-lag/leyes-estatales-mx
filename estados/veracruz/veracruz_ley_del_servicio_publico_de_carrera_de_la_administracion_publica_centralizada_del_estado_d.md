@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-12-30'
 ---
 
 # Ley del Servicio Público de Carrera de la Administración Pública Centralizada del Estado de Veracruz de Ignacio de la Llave

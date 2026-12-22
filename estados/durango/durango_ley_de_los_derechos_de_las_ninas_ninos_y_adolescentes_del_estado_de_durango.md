@@ -3,13 +3,14 @@ title: Ley de los Derechos de las Niñas, Niños y Adolescentes del Estado de Du
 slug: durango_ley_de_los_derechos_de_las_ninas_ninos_y_adolescentes_del_estado_de_durango
 kind: ley
 jurisdiction: Durango
-last_reform: '2026-06-07'
+last_reform: '2026-11-19'
 articles: 119
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20LOS%20DERECHOS%20DE%20NINAS,%20NINOS%20Y%20ADOLESCENTES.doc
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-07'
 ---
 
 # Ley de los Derechos de las Niñas, Niños y Adolescentes del Estado de Durango

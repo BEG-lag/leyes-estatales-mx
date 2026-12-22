@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1977-04-15'
 ---
 
 # Ley de Educación Media y Superior del Estado Libre y Soberano de Puebla

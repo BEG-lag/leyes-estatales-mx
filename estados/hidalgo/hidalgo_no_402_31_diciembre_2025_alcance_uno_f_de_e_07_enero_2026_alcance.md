@@ -3,13 +3,14 @@ title: Ley de Coordinacion Fiscal para el Estado de Hidalgo
 slug: hidalgo_no_402_31_diciembre_2025_alcance_uno_f_de_e_07_enero_2026_alcance
 kind: ley
 jurisdiction: Hidalgo
-last_reform: '2026-03-01'
+last_reform: '2026-01-07'
 articles: 35
 source: https://www.congreso-hidalgo.gob.mx/biblioteca_legislativa/leyes_cintillo/Ley%20de%20Coordinacion%20Fiscal%20para%20el%20Estado%20de%20Hidalgo.doc
 publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-01-07'
 ---
 
 # Ley de Coordinacion Fiscal para el Estado de Hidalgo

@@ -8,8 +8,9 @@ articles: 217
 source: https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0029.pdf?v=MTA=
 publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2017-12-27'
 ---
 
 # Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado de Chiapas

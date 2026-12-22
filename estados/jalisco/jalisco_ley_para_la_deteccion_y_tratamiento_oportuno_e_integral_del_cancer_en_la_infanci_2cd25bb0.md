@@ -8,7 +8,7 @@ articles: 48
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20para%20la%20Detecci%C3%B3n%20y%20Tratamiento%20Oportuno%20e%20Integral%20del%20C%C3%A1ncer%20en%20la%20Infancia%20y%20en%20la%20Adolescencia%20del%20Estado%20de%20Jalisco-141122.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2022-11-12'
 ---

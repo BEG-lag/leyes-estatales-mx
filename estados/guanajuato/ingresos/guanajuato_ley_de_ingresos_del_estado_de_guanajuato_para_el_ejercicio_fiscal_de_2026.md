@@ -3,13 +3,14 @@ title: Ley de Ingresos del Estado de Guanajuato para el Ejercicio Fiscal de 2026
 slug: guanajuato_ley_de_ingresos_del_estado_de_guanajuato_para_el_ejercicio_fiscal_de_2026
 kind: ley
 jurisdiction: Guanajuato
-last_reform: '2026-06-30'
+last_reform: '2025-12-30'
 articles: 53
 source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3687/LIEG_2026.doc
 publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-30'
 audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 

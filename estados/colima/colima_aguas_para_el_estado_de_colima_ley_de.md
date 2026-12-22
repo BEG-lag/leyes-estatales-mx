@@ -8,8 +8,9 @@ articles: 115
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/aguas_29sept2018.doc
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '1995-07-22'
 ---
 
 # Ley de Aguas para el Estado de Colima

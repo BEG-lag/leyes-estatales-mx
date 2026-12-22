@@ -8,8 +8,9 @@ articles: 66
 source: https://ojp.puebla.gob.mx/media/k2/attachments/Ley_de_Desarrollo_Social_para_el_Estado_de_Puebla_T33_23122022.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2022-12-23'
 ---
 
 # Ley de Desarrollo Social para el Estado de Puebla

@@ -3,7 +3,7 @@ title: Ley de Expropiación Para el Estado de Sonora
 slug: sonora_ley_de_expropiacion_para_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2011-12-06'
+last_reform: '2009-09-17'
 articles: 34
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/RSDMB0hJgdK4TYMp1Azy0Ir7KEnTMSzT.doc
 publisher: H. Congreso del Estado de Sonora

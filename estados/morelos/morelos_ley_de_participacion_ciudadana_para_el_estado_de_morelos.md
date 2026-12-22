@@ -3,13 +3,13 @@ title: Ley de Participación Ciudadana para el Estado de Morelos
 slug: morelos_ley_de_participacion_ciudadana_para_el_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2025-11-27'
 articles: 145
 source: https://marcojuridico.morelos.gob.mx/documentos/2863/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2025-11-27'
 ---
 
 # Ley de Participación Ciudadana para el Estado de Morelos

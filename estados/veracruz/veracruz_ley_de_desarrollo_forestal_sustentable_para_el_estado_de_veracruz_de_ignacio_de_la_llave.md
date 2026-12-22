@@ -3,13 +3,14 @@ title: Ley de Desarrollo Forestal Sustentable para el Estado de Veracruz de Igna
 slug: veracruz_ley_de_desarrollo_forestal_sustentable_para_el_estado_de_veracruz_de_ignacio_de_la_llave
 kind: ley
 jurisdiction: Veracruz
-last_reform: '2020-02-04'
+last_reform: '2020-11-11'
 articles: 94
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/LDFS04022020.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2020-02-04'
 ---
 
 # Ley de Desarrollo Forestal Sustentable para el Estado de Veracruz de Ignacio de la Llave

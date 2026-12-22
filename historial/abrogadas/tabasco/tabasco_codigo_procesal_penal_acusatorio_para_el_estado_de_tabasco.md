@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2013-05-14'
 superseded_by: Código Nacional de Procedimientos Penales
 audit_note: Código Nacional de Procedimientos Penales (DOF 2014-03-05) abrogó las leyes locales de esta materia. Puede seguir rigiendo asuntos anteriores.
 ---

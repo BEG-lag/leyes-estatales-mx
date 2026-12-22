@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2023-07-04'
 audit_note: 'Abrogada por: Ley para el Desarrollo y Competitividad Económica del Estado de Guanajuato y sus Municipios (2025-07-16)'
 ---
 

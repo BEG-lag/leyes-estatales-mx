@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-27'
 ---
 
 # Ley para el Ejercicio y Control de los Recursos Públicos para el Estado y los municipios de Guanajuato

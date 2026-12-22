@@ -3,13 +3,14 @@ title: Ley de Planeación para el Desarrollo del Estado de Puebla
 slug: puebla_ley_de_planeacion_para_el_desarrollo_del_estado_de_puebla
 kind: ley
 jurisdiction: Puebla
-last_reform: '2024-12-14'
+last_reform: '2023-08-25'
 articles: 85
 source: https://ojp.puebla.gob.mx/media/k2/attachments/Ley_de_Planeacion_para_el_Desarrollo_del_Estado_de_Puebla_2EV_25082023.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-08-25'
 ---
 
 # Ley de Planeación para el Desarrollo del Estado de Puebla

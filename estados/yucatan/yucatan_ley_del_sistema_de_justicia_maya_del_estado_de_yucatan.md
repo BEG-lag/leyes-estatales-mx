@@ -3,13 +3,14 @@ title: Ley del Sistema de Justicia Maya del Estado de Yucatán
 slug: yucatan_ley_del_sistema_de_justicia_maya_del_estado_de_yucatan
 kind: ley
 jurisdiction: Yucatán
-last_reform: '2018-06-28'
+last_reform: '2017-10-31'
 articles: 22
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/751b73_LEY%20SISTEMA%20JUSTICIA%20MAYA%20DEL%20EDO%20(%C3%9Altima%20ref.%2031-10-17).doc
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-10-31'
 ---
 
 # Ley del Sistema de Justicia Maya del Estado de Yucatán

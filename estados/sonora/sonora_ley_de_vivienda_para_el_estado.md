@@ -3,13 +3,14 @@ title: Ley de Vivienda para el Estado
 slug: sonora_ley_de_vivienda_para_el_estado
 kind: ley
 jurisdiction: Sonora
-last_reform: '2018-05-02'
+last_reform: '2018-04-26'
 articles: 106
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/akzAGOHgHHvEWuqE9agTxsaTcIxfaNoU.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2018-05-02'
 ---
 
 # Ley de Vivienda para el Estado

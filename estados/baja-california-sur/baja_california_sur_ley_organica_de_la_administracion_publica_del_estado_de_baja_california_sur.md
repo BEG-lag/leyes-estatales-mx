@@ -3,7 +3,7 @@ title: LEY Orgánica de la Administración Pública del Estado de Baja Californi
 slug: baja_california_sur_ley_organica_de_la_administracion_publica_del_estado_de_baja_california_sur
 kind: ley
 jurisdiction: Baja California Sur
-last_reform: '2026-01-01'
+last_reform: '2025-11-21'
 articles: 67
 source: https://www.cbcs.gob.mx/LEYES-BCS/LOrgAdministracionPublicaBCS.doc
 publisher: H. Congreso del Estado de Baja California Sur

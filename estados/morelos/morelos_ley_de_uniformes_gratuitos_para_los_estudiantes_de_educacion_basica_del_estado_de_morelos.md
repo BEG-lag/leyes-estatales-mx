@@ -3,7 +3,7 @@ title: Ley de Uniformes Gratuitos para los Estudiantes de Educación Básica del
 slug: morelos_ley_de_uniformes_gratuitos_para_los_estudiantes_de_educacion_basica_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
+last_reform: '2017-07-16'
 articles: 28
 source: https://marcojuridico.morelos.gob.mx/documentos/2820/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

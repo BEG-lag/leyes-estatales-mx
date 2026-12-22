@@ -3,6 +3,7 @@ title: Ley para la Atención y Protección a Personas con la Condición del Espe
 slug: chihuahua_ley_para_la_atencion_y_proteccion_a_personas_con_la_condicion_del_espectro_autis_0eadcb5b
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2026-07-01'
 articles: 40
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1319.doc
 publisher: H. Congreso del Estado de Chihuahua

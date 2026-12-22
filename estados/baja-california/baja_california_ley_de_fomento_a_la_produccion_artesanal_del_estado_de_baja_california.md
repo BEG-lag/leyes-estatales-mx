@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-03-28'
 ---
 
 # Ley de Fomento a la Producción Artesanal del Estado de Baja California

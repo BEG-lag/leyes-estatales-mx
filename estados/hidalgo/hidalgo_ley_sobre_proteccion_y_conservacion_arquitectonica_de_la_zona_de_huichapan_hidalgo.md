@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1983-11-08'
 ---
 
 # Ley sobre Protección y Conservación Arquitectónica de la Zona de Huichapan Hidalgo

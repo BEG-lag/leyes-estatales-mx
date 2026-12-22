@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-09-30'
 ---
 
 # Ley para la Igualdad Sustantiva entre Mujeres y Hombres para el Estado de Veracruz de Ignacio de la Llave

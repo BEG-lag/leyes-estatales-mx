@@ -3,6 +3,7 @@ title: Ley de Ingresos del Municipio de Benito Juárez, para el ejercicio fiscal
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_benito_juarez_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Tlaxcala
+last_reform: '2025-11-07'
 articles: 100
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m07.docx
 publisher: H. Congreso del Estado de Tlaxcala

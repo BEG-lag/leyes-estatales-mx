@@ -8,7 +8,7 @@ articles: 36
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20Org%C3%A1nica%20del%20Organismo%20P%C3%BAblico%20Descentralizado%20denominado%20Centro%20de%20Coordinaci%C3%B3n,%20Comando,%20Control,%20Comunicaciones%20y%20C%C3%B3mputo%20del%20Estado%20de%20Jalisco-150125.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2024-10-31'
 ---

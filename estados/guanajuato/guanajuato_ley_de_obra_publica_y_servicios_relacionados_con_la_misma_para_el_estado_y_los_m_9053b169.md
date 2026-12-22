@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-10-28'
 ---
 
 # Ley de Obra Pública y Servicios relacionados con la misma para el Estado y los Municipios de Guanajuato

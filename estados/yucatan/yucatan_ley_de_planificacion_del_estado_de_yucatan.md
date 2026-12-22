@@ -8,7 +8,7 @@ articles: 37
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/9b59b1_L-PLANIFICACION%20(%C3%9Altima%20ref%2028-08-1969).DOC
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '1969-08-28'
 ---

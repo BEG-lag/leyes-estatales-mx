@@ -3,13 +3,14 @@ title: Ley de Responsabilidades de los Servidores Públicos para el Estado Libre
 slug: veracruz_ley_de_responsabilidades_de_los_servidores_publicos_para_el_estado_libre_y_soberano_de_ver
 kind: ley
 jurisdiction: Veracruz
-last_reform: '2017-12-19'
+last_reform: '2015-08-07'
 articles: 89
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/RESPSERPUB070815.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2017-12-19'
 audit_note: Ley de Responsabilidades de los Servidores Públicos para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave.(Abrogada por el artículo Segundo transit
 ---
 

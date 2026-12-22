@@ -3,13 +3,14 @@ title: Ley de Ingresos del Municipio de Cozumel, del Estado de Quintana Roo, par
 slug: quintana_roo_ley_de_ingresos_del_municipio_de_cozumel_del_estado_de_quintana_roo_para_el_ejer_adfb2fc7
 kind: ley
 jurisdiction: Quintana Roo
-last_reform: '2025-12-10'
+last_reform: '2025-12-11'
 articles: 7
 source: https://documentos.congresoqroo.gob.mx/leyes/L351-XVIII-20251210-L1820251211180-Ley-de-Ingresos-de-Cozumel-2026.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-10'
 ---
 
 # Ley de Ingresos del Municipio de Cozumel, del Estado de Quintana Roo, para el Ejercicio Fiscal 2026

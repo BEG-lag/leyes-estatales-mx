@@ -8,7 +8,7 @@ articles: 6
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20de%20Amnist%C3%ADa%20para%20las%20Mujeres%20V%C3%ADctimas%20de%20Violencia%20de%20G%C3%A9nero.-091023.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2019-11-26'
 ---

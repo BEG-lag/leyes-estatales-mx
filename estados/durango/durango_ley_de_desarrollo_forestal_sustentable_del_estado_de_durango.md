@@ -8,7 +8,7 @@ articles: 101
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20DESARROLLO%20FORESTAL%20SUSTENTABLE.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2019-07-11'
 ---

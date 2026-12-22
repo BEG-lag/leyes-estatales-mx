@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-11-12'
 ---
 
 # Ley de los Derechos de las Personas Jóvenes del Estado de Tamaulipas

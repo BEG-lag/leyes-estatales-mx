@@ -3,6 +3,7 @@ title: Ley de Transporte del Estado de Chihuahua
 slug: chihuahua_ley_de_transporte_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2026-11-21'
 articles: 189
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1419.docx
 publisher: H. Congreso del Estado de Chihuahua

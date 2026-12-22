@@ -3,7 +3,7 @@ title: Ley para la Prevención y Atención del Cáncer de Mama del Estado de Ver
 slug: veracruz_ley_para_la_prevencion_y_atencion_del_cancer_de_mama_del_estado_de_veracruz_de_ignacio_de
 kind: ley
 jurisdiction: Veracruz
-last_reform: '2016-01-19'
+last_reform: '2016-01-10'
 articles: 53
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/CANMAMA190116.pdf
 publisher: H. Congreso del Estado de Veracruz

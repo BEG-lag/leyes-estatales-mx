@@ -3,7 +3,7 @@ title: Ley de Bioaditivo y Fomento para el Reciclaje de Aceites Vegetales y Gras
 slug: morelos_ley_de_bioaditivo_y_fomento_para_el_reciclaje_de_aceites_vegetales_y_grasas_anim_9f1dee36
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2014-03-05'
 articles: 8
 source: https://marcojuridico.morelos.gob.mx/documentos/2790/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

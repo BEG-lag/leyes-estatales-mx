@@ -10,6 +10,7 @@ publisher: Legislatura del Estado de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-10-07'
 ---
 
 # Ley que crea los Organismos Públicos Descentralizados de Asistencia Social de Carácter Municipal denominados "Sistemas Municipales para el Desarrollo Integral de la Familia

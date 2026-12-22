@@ -3,13 +3,14 @@ title: Ley Orgánica del Centro de Conciliación Laboral del Estado de Michoacá
 slug: michoacan_ley_organica_del_centro_de_conciliacion_laboral_del_estado_de_michoacan_de_ocampo
 kind: ley
 jurisdiction: Michoacán
-last_reform: '2022-10-03'
+last_reform: '2022-07-08'
 articles: 31
 source: http://congresomich.gob.mx/file/LEY-ORG%C3%81NICA-DEL-CENTRO-DE-CONCILIACI%C3%93N-LABORAL-DEL-ESTADO-REF-8-DE-JULIO-2022-1.pdf
 publisher: H. Congreso del Estado de Michoacán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-07-08'
 ---
 
 # Ley Orgánica del Centro de Conciliación Laboral del Estado de Michoacán de Ocampo

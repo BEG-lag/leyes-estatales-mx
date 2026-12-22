@@ -3,7 +3,7 @@ title: Ley para la Implementación de los Sistemas de Pensiones de los Municipio
 slug: coahuila_ley_para_la_implementacion_de_los_sistemas_de_pensiones_de_los_municipios_del_estado_de_co
 kind: ley
 jurisdiction: Coahuila
-last_reform: '2017-12-31'
+last_reform: '2015-10-02'
 articles: 40
 source: https://congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa214.docx
 publisher: H. Congreso del Estado de Coahuila de Zaragoza

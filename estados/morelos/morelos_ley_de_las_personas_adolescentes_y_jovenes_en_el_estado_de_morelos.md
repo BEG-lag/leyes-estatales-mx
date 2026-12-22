@@ -3,7 +3,7 @@ title: Ley de las Personas Adolescentes y Jóvenes en el Estado de Morelos
 slug: morelos_ley_de_las_personas_adolescentes_y_jovenes_en_el_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-22'
+last_reform: '2024-09-30'
 articles: 97
 source: https://marcojuridico.morelos.gob.mx/documentos/2813/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

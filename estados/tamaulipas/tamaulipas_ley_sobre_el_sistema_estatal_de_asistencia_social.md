@@ -8,8 +8,9 @@ articles: 53
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20sobre%20el%20Sistema%20Estatal%20de%20Asistencia%20Soc%2012-feb-2026.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-02-12'
 ---
 
 # Ley Sobre el Sistema Estatal de Asistencia Social

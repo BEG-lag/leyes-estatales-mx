@@ -3,13 +3,14 @@ title: Ley para las Personas con Discapacidad del Estado de Puebla
 slug: puebla_ley_para_las_personas_con_discapacidad_del_estado_de_puebla
 kind: ley
 jurisdiction: Puebla
-last_reform: '2024-09-19'
+last_reform: '2024-09-10'
 articles: 81
 source: https://ojp.puebla.gob.mx/media/k2/attachments/Ley_para_las_Personas_Discapacidad_Estado_Puebla_2EV_10092024.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-09-10'
 ---
 
 # Ley para las Personas con Discapacidad del Estado de Puebla

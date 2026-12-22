@@ -3,7 +3,7 @@ title: Ley de Desarrollo Cultural para el Estado de Chihuahua
 slug: chihuahua_ley_de_desarrollo_cultural_para_el_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2021-09-04'
+last_reform: '2026-05-13'
 articles: 56
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1311.doc
 publisher: H. Congreso del Estado de Chihuahua

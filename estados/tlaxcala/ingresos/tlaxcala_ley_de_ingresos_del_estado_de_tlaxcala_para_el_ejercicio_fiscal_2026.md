@@ -3,7 +3,7 @@ title: Ley de Ingresos del Estado de Tlaxcala, para el ejercicio fiscal 2026
 slug: tlaxcala_ley_de_ingresos_del_estado_de_tlaxcala_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Tlaxcala
-last_reform: '2026-04-30'
+last_reform: '2025-11-28'
 articles: 44
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/ie.docx
 publisher: H. Congreso del Estado de Tlaxcala

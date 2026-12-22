@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-24'
 ---
 
 # Ley para la Gestión Integral del Riesgo de Desastres y Protección Civil del Estado de Chiapas

@@ -3,6 +3,7 @@ title: Ley de Fomento para la Lectura y el Libro del Estado de Chihuahua
 slug: chihuahua_ley_de_fomento_para_la_lectura_y_el_libro_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2018-11-10'
 articles: 27
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1333.doc
 publisher: H. Congreso del Estado de Chihuahua

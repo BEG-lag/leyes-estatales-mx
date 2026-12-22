@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-06-29'
 ---
 
 # Ley que Regula los Honorarios de los Abogados y Auxiliares de la Administracion de Justicia del Estado de Aguascalientes

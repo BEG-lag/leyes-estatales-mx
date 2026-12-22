@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-08-24'
 ---
 
 # Ley de Consulta a los Pueblos y Comunidades Indígenas y Afromexicanas del Estado de Quintana Roo

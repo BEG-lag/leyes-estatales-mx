@@ -8,7 +8,7 @@ articles: 45
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20para%20la%20Regularizaci%C3%B3n%20y%20Titulaci%C3%B3n%20de%20Predios%20Urbanos%20en%20el%20Estado%20de%20Jalisco-290323.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2014-10-09'
 ---

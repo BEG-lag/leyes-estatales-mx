@@ -3,7 +3,7 @@ title: Ley de la Universidad Tecnológica de Chihuahua Sur
 slug: chihuahua_ley_de_la_universidad_tecnologica_de_chihuahua_sur
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2016-10-03'
+last_reform: '2025-10-29'
 articles: 27
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/801.doc
 publisher: H. Congreso del Estado de Chihuahua

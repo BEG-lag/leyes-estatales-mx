@@ -3,7 +3,6 @@ title: Reglamento del Programa de Ordenamiento Ecológico Territorial del Munici
 slug: jalisco_reglamento_del_programa_de_ordenamiento_ecologico_territorial_del_municipio_de_z_804b60f8
 kind: reglamento
 jurisdiction: Jalisco
-last_reform: '2011-10-25'
 articles: 70
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20del%20Programa%20de%20Ordenamiento%20Ecol%C3%B3gico%20Territorial%20del%20Municipio%20de%20Zapopan,%20Jalisco.doc
 publisher: H. Congreso del Estado de Jalisco

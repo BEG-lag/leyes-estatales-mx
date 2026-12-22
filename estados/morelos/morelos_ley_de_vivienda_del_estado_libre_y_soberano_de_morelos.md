@@ -3,7 +3,7 @@ title: Ley de Vivienda del Estado Libre y Soberano de Morelos
 slug: morelos_ley_de_vivienda_del_estado_libre_y_soberano_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
+last_reform: '2015-07-29'
 articles: 54
 source: https://marcojuridico.morelos.gob.mx/documentos/2786/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

@@ -3,7 +3,7 @@ title: Ley del Servicio de la Defensoría Pública del Estado de Puebla
 slug: puebla_ley_del_servicio_de_la_defensoria_publica_del_estado_de_puebla
 kind: ley
 jurisdiction: Puebla
-last_reform: '2023-03-23'
+last_reform: '2022-04-08'
 articles: 46
 source: https://ojp.puebla.gob.mx/media/k2/attachments/Ley_del_Servicio_de_la_Defensoria_Publica_del_Estado_de_Puebla_3EV_8042022.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)

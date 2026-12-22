@@ -3,7 +3,7 @@ title: Ley Estatal de Protección a Testigos
 slug: chihuahua_ley_estatal_de_proteccion_a_testigos
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2011-11-12'
+last_reform: '2014-11-29'
 articles: 42
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/454.doc
 publisher: H. Congreso del Estado de Chihuahua

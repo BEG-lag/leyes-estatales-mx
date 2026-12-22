@@ -3,13 +3,13 @@ title: Ley de Ingresos del Municipio de El Limón, Jalisco para el ejercicio fis
 slug: jalisco_ley_de_ingresos_del_municipio_de_el_limon_jalisco_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Jalisco
-last_reform: '2025-12-23'
 articles: 106
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Ingresos/Ley%20de%20Ingresos%20del%20Municipio%20de%20El%20Lim%C3%B3n,%20Jalisco%20para%20el%20ejercicio%20fiscal%202026-300126.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-23'
 audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 

@@ -8,7 +8,7 @@ articles: 21
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20del%20Art%C3%ADculo%20D%C3%A9cimo%20Primero%20Transitorio%20de%20la%20Ley%20de%20los%20Servicios%20de%20Vialidad,%20Tr%C3%A1nsito%20y%20Transporte%20del%20Estado%20de%20Jalisco.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '1999-09-16'
 ---

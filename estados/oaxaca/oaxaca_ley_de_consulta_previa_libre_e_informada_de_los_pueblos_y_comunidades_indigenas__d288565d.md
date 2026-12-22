@@ -3,13 +3,14 @@ title: Ley de Consulta Previa, Libre e Informada de los Pueblos y Comunidades In
 slug: oaxaca_ley_de_consulta_previa_libre_e_informada_de_los_pueblos_y_comunidades_indigenas__d288565d
 kind: ley
 jurisdiction: Oaxaca
-last_reform: '2024-08-05'
+last_reform: '2020-02-22'
 articles: 81
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_Consulta_previa_libre_informada_pueblos_y_comunidades_indigenas_y_afromexicanas_para_el_edo_Oax_(Anotaciones_sentencia_resolutiva_SCJN_Accion_Inconstitucionalidad_200_2020_5_ago_2024).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2024-08-05'
 ---
 
 # Ley de Consulta Previa, Libre e Informada de los Pueblos y Comunidades Indígenas y Afromexicano para el Estado de Oaxaca

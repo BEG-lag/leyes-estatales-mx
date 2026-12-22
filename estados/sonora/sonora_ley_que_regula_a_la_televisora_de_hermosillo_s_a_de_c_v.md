@@ -3,7 +3,7 @@ title: Ley que Regula a la Televisora de Hermosillo S.A de C.V
 slug: sonora_ley_que_regula_a_la_televisora_de_hermosillo_s_a_de_c_v
 kind: ley
 jurisdiction: Sonora
-last_reform: '2015-05-25'
+last_reform: '2014-12-22'
 articles: 36
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/vt_rM7Im1PnO_NvtJkS6A2KpHTBscQLE.doc
 publisher: H. Congreso del Estado de Sonora

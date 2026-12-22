@@ -3,7 +3,6 @@ title: Ley de Desarrollo Turístico del Estado de Tabasco
 slug: tabasco_ley_de_desarrollo_turistico_del_estado_de_tabasco
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2006-12-14'
 articles: 73
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-de-Desarrollo-Tur%C3%ADstico-del-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco

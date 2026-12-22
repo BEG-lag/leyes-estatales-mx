@@ -3,7 +3,6 @@ title: Ley que Regula la Integración y el Funcionamiento del Consejo Veracruzan
 slug: veracruz_ley_que_regula_la_integracion_y_el_funcionamiento_del_consejo_veracruzano_de_armonizacion
 kind: ley
 jurisdiction: Veracruz
-last_reform: '2018-05-28'
 articles: 23
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/LARMOCONTA280518.pdf
 publisher: H. Congreso del Estado de Veracruz

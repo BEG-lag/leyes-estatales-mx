@@ -8,8 +8,9 @@ articles: 164
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/servicio_profesional_carrera_02may2015.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2014-10-18'
 ---
 
 # Ley de Servicio Profesional de Carrera en Procuración de Justicia del Estado de Colima

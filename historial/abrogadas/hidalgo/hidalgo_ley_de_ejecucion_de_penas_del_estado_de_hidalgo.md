@@ -3,13 +3,14 @@ title: Ley de Ejecución de Penas del Estado de Hidalgo
 slug: hidalgo_ley_de_ejecucion_de_penas_del_estado_de_hidalgo
 kind: ley
 jurisdiction: Hidalgo
-last_reform: '2010-08-20'
+last_reform: '2010-08-09'
 articles: 72
 source: https://www.congreso-hidalgo.gob.mx/biblioteca_legislativa/leyes_cintillo/Ley%20de%20Ejecucion%20de%20Penas.doc
 publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2010-08-09'
 superseded_by: Ley Nacional de Ejecución Penal
 audit_note: Ley Nacional de Ejecución Penal (DOF 2016-06-16) abrogó las leyes locales de esta materia. Puede seguir rigiendo asuntos anteriores.
 ---

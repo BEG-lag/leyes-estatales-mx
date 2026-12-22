@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-12-30'
 audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial. El congreso publica otra Ley de Hacienda del Municipio de Uayma, del 31-12-2025: confirma cuál rige.'
 ---
 

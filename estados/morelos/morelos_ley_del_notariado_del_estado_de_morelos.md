@@ -3,7 +3,7 @@ title: Ley del Notariado del Estado de Morelos
 slug: morelos_ley_del_notariado_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
+last_reform: '2024-09-04'
 articles: 220
 source: https://marcojuridico.morelos.gob.mx/documentos/2819/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

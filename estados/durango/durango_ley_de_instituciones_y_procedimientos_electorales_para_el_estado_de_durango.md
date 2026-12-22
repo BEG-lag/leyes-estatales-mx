@@ -3,7 +3,7 @@ title: Ley de Instituciones y Procedimientos Electorales para el Estado de Duran
 slug: durango_ley_de_instituciones_y_procedimientos_electorales_para_el_estado_de_durango
 kind: ley
 jurisdiction: Durango
-last_reform: '2026-04-26'
+last_reform: '2026-06-02'
 articles: 421
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20INSTITUCIONES%20Y%20PROCEDIMIENTOS%20ELECTORALES.docx
 publisher: H. Congreso del Estado de Durango

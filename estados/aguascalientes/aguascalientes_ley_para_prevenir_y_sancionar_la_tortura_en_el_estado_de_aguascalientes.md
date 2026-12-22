@@ -3,13 +3,14 @@ title: Ley para Prevenir y Sancionar la Tortura en el Estado de Aguascalientes
 slug: aguascalientes_ley_para_prevenir_y_sancionar_la_tortura_en_el_estado_de_aguascalientes
 kind: ley
 jurisdiction: Aguascalientes
-last_reform: '2016-06-18'
+last_reform: '2016-06-06'
 articles: 12
 source: https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/300
 publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-06-06'
 ---
 
 # Ley para Prevenir y Sancionar la Tortura en el Estado de Aguascalientes

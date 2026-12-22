@@ -3,13 +3,14 @@ title: Ley de Responsabilidad Patrimonial de la Administración Pública Estatal
 slug: veracruz_ley_de_responsabilidad_patrimonial_de_la_administracion_publica_estatal_y_municipal_del_es
 kind: ley
 jurisdiction: Veracruz
-last_reform: '2023-01-03'
+last_reform: '2022-12-20'
 articles: 27
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/RESPONSABILIDADPATRIMONIAL20122022.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-12-20'
 ---
 
 # Ley de Responsabilidad Patrimonial de la Administración Pública Estatal y Municipal del Estado de Veracruz de Ignacio de la Llave

@@ -3,7 +3,7 @@ title: Ley Estatal de Atención a las Adicciones
 slug: chihuahua_ley_estatal_de_atencion_a_las_adicciones
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2021-09-04'
+last_reform: '2024-12-07'
 articles: 45
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/692.doc
 publisher: H. Congreso del Estado de Chihuahua

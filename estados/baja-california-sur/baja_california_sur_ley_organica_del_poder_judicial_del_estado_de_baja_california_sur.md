@@ -3,7 +3,7 @@ title: LEY Orgánica del Poder Judicial del Estado de Baja California Sur
 slug: baja_california_sur_ley_organica_del_poder_judicial_del_estado_de_baja_california_sur
 kind: ley
 jurisdiction: Baja California Sur
-last_reform: '2026-01-01'
+last_reform: '2025-11-21'
 articles: 318
 source: https://www.cbcs.gob.mx/LEYES-BCS/LOrgPoderJudicialBCS-.doc
 publisher: H. Congreso del Estado de Baja California Sur

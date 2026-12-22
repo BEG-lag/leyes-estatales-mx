@@ -3,7 +3,7 @@ title: Ley que Regula el Uso de Cubrebocas y Demás Medidas para Prevenir la Tra
 slug: morelos_ley_que_regula_el_uso_de_cubrebocas_y_demas_medidas_para_prevenir_la_transmision_27627d50
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2022-11-30'
 articles: 19
 source: https://marcojuridico.morelos.gob.mx/documentos/2838/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

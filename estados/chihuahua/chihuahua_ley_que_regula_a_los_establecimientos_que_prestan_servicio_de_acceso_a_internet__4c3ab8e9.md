@@ -3,6 +3,7 @@ title: Ley que Regula a los Establecimientos que Prestan Servicio de Acceso a In
 slug: chihuahua_ley_que_regula_a_los_establecimientos_que_prestan_servicio_de_acceso_a_internet__4c3ab8e9
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2017-02-22'
 articles: 15
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/690.doc
 publisher: H. Congreso del Estado de Chihuahua

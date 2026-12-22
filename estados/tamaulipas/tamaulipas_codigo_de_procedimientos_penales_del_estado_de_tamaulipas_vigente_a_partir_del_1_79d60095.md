@@ -3,13 +3,14 @@ title: Código de Procedimientos Penales del Estado de Tamaulipas. (vigente a pa
 slug: tamaulipas_codigo_de_procedimientos_penales_del_estado_de_tamaulipas_vigente_a_partir_del_1_79d60095
 kind: codigo
 jurisdiction: Tamaulipas
-last_reform: '2013-07-01'
+last_reform: '2016-06-17'
 articles: 446
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Codigos/Cod%20de%20Proc%20Penales%20del%20Estado%20oct.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2013-07-01'
 superseded_by: Código Nacional de Procedimientos Penales
 audit_note: Tiene cambios posteriores a la ley nacional de la materia (Código Nacional de Procedimientos Penales, DOF 2014-03-05), que abrogó las locales. Confirma si rige.
 ---

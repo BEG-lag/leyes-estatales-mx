@@ -3,13 +3,14 @@ title: Reglamento de la Ley del Registro Público de la Propiedad del Estado de 
 slug: jalisco_reglamento_de_la_ley_del_registro_publico_de_la_propiedad_del_estado_de_jalisco
 kind: reglamento
 jurisdiction: Jalisco
-last_reform: '2023-01-17'
+last_reform: '2009-12-02'
 articles: 91
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20de%20la%20Ley%20del%20Registro%20P%C3%BAblico%20de%20la%20Propiedad%20del%20Estado%20de%20Jalisco-300926.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2023-01-17'
 ---
 
 # Reglamento de la Ley del Registro Público de la Propiedad del Estado de Jalisco

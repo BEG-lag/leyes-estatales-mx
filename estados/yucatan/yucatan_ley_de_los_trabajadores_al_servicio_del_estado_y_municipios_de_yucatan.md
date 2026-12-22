@@ -3,13 +3,14 @@ title: Ley de los Trabajadores al Servicio del Estado y Municipios de Yucatán
 slug: yucatan_ley_de_los_trabajadores_al_servicio_del_estado_y_municipios_de_yucatan
 kind: ley
 jurisdiction: Yucatán
-last_reform: '2024-06-30'
+last_reform: '2024-01-12'
 articles: 192
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/347fa0_L-TSESMU%20(%C3%9Altima%20ref-%2012-01-2024).doc
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-01-12'
 ---
 
 # Ley de los Trabajadores al Servicio del Estado y Municipios de Yucatán

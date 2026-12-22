@@ -3,13 +3,14 @@ title: Ley de Ingresos del Estado de Quintana Roo, para el Ejercicio Fiscal 2026
 slug: quintana_roo_ley_de_ingresos_del_estado_de_quintana_roo_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Quintana Roo
-last_reform: '2025-12-16'
+last_reform: '2025-12-18'
 articles: 14
 source: https://documentos.congresoqroo.gob.mx/leyes/L355-XVIII-20251216-L1820251218197-Ley-de-Ingresos-del-Estado.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-16'
 ---
 
 # Ley de Ingresos del Estado de Quintana Roo, para el Ejercicio Fiscal 2026

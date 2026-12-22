@@ -8,7 +8,7 @@ articles: 57
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglalmento%20del%20art.%206%C2%BA-Ter%20de%20la%20Ley%20para%20el%20Desarrollo%20Intregral%20del%20Adulto%20Mayor%20del%20Estado%20de%20Jalisco.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2013-08-23'
 ---

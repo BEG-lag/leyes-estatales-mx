@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-10-15'
 ---
 
 # Ley para el Desarrollo y Competitividad Económica del Estado de Guanajuato y sus Municipios

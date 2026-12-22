@@ -3,7 +3,7 @@ title: Ley sobre Adquisiciones, Enajenaciones, Arrendamientos y Prestación de S
 slug: morelos_ley_sobre_adquisiciones_enajenaciones_arrendamientos_y_prestacion_de_servicios_d_144fbb21
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2017-07-16'
 articles: 112
 source: https://marcojuridico.morelos.gob.mx/documentos/2826/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

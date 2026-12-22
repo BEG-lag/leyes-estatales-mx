@@ -3,6 +3,7 @@ title: Ley para la Declaración Especial de Ausencia por Desaparición en el Est
 slug: chihuahua_ley_para_la_declaracion_especial_de_ausencia_por_desaparicion_en_el_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2018-07-21'
 articles: 22
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1143.doc
 publisher: H. Congreso del Estado de Chihuahua

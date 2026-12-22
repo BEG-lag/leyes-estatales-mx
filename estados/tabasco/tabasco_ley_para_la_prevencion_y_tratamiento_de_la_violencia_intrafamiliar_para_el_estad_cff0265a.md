@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-10-11'
 ---
 
 # Ley para la Prevención y Tratamiento de la Violencia Intrafamiliar para el Estado de Tabasco

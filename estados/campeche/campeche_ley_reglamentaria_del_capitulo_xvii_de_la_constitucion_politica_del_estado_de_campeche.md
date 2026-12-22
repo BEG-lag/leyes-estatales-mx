@@ -8,8 +8,9 @@ articles: 106
 source: https://legislacion.congresocam.gob.mx/~documents/leyes/ley-reglamentaria-del-capitulo-xvii-de-la-constitucion/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2017-06-27'
 ---
 
 # Ley Reglamentaria del Capítulo XVII de la Constitución Política del Estado de Campeche

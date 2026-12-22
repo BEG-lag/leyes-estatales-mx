@@ -3,13 +3,14 @@ title: Ley para el Fomento y la Participación de las Organizaciones de la Socie
 slug: sonora_ley_para_el_fomento_y_la_participacion_de_las_organizaciones_de_la_sociedad_civi_a464b326
 kind: ley
 jurisdiction: Sonora
-last_reform: '2018-09-13'
+last_reform: '2018-07-31'
 articles: 30
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/43XYLrNBIO50jvENgNFsvU2i1fhkvuPH.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2018-09-13'
 ---
 
 # Ley para el Fomento y la Participación de las Organizaciones de la Sociedad Civil para el Estado de Sonora

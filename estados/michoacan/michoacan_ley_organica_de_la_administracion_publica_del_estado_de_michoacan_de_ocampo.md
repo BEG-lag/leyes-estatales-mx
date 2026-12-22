@@ -3,7 +3,7 @@ title: Ley Orgánica de la Administración Pública del Estado de Michoacán de 
 slug: michoacan_ley_organica_de_la_administracion_publica_del_estado_de_michoacan_de_ocampo
 kind: ley
 jurisdiction: Michoacán
-last_reform: '2024-09-05'
+last_reform: '2022-12-22'
 articles: 38
 source: http://congresomich.gob.mx/file/LEY-ORG%C3%81NICA-DE-LA-ADMINISTRACI%C3%93N-P%C3%9ABLICA-REF-22-DIC-2022.pdf
 publisher: H. Congreso del Estado de Michoacán

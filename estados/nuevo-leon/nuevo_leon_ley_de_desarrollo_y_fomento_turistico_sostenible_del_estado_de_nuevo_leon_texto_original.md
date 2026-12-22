@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-20'
 ---
 
 # Ley de Desarrollo y Fomento Turístico Sostenible del Estado de Nuevo León Texto Original

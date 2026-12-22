@@ -3,7 +3,7 @@ title: Código de Procedimientos Penales para el Estado de Morelos
 slug: morelos_codigo_de_procedimientos_penales_para_el_estado_de_morelos
 kind: codigo
 jurisdiction: Morelos
-last_reform: '2024-11-05'
+last_reform: '2014-11-19'
 articles: 275
 source: https://marcojuridico.morelos.gob.mx/documentos/1775/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

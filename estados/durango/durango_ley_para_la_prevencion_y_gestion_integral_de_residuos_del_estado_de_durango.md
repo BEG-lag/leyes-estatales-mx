@@ -3,13 +3,14 @@ title: Ley para la Prevención y Gestión Integral de Residuos del Estado de Dur
 slug: durango_ley_para_la_prevencion_y_gestion_integral_de_residuos_del_estado_de_durango
 kind: ley
 jurisdiction: Durango
-last_reform: '2021-12-26'
+last_reform: '2026-10-29'
 articles: 148
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20PARA%20LA%20PREVENCION%20Y%20GESTION%20DE%20RESIDUOS.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2021-12-26'
 ---
 
 # Ley para la Prevención y Gestión Integral de Residuos del Estado de Durango

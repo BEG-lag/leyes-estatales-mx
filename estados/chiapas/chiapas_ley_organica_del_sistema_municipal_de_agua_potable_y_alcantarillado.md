@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1986-06-04'
 ---
 
 # Ley Orgánica del Sistema Municipal de Agua Potable y Alcantarillado

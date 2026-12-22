@@ -8,7 +8,7 @@ articles: 79
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20Org%C3%A1nico%20y%20Manual%20de%20Adquisiciones%20y%20Enajenaciones%20del%20SIAPA.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2012-09-01'
 ---

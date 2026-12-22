@@ -3,7 +3,7 @@ title: Ley para la Atención de las Migraciones en el Estado de Querétaro
 slug: queretaro_ley_para_la_atencion_de_las_migraciones_en_el_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2025-01-01'
+last_reform: '2024-09-27'
 articles: 14
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-083.pdf
 publisher: Legislatura del Estado de Querétaro

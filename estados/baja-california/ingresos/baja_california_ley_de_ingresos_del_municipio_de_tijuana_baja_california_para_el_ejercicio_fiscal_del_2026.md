@@ -3,13 +3,13 @@ title: Ley de Ingresos del Municipio de Tijuana, Baja California, para el Ejerci
 slug: baja_california_ley_de_ingresos_del_municipio_de_tijuana_baja_california_para_el_ejercicio_fiscal_del_2026
 kind: ley
 jurisdiction: Baja California
-last_reform: '2026-09-08'
 articles: 83
 source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_II/20251230_LEYINGRESOTIJUANA2026-3.PDF
 publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-30'
 audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 

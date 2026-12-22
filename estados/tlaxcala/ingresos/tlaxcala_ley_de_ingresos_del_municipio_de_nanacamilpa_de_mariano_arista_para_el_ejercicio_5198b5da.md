@@ -3,6 +3,7 @@ title: Ley de Ingresos del Municipio de Nanacamilpa de Mariano Arista, para el e
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_nanacamilpa_de_mariano_arista_para_el_ejercicio_5198b5da
 kind: ley
 jurisdiction: Tlaxcala
+last_reform: '2025-11-18'
 articles: 90
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m24.docx
 publisher: H. Congreso del Estado de Tlaxcala

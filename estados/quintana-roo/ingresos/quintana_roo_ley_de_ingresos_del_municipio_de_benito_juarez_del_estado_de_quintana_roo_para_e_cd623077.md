@@ -3,13 +3,14 @@ title: Ley de Ingresos del Municipio de Benito Juárez, del Estado de Quintana R
 slug: quintana_roo_ley_de_ingresos_del_municipio_de_benito_juarez_del_estado_de_quintana_roo_para_e_cd623077
 kind: ley
 jurisdiction: Quintana Roo
-last_reform: '2025-12-10'
+last_reform: '2025-10-10'
 articles: 7
 source: https://documentos.congresoqroo.gob.mx/leyes/L347-XVIII-20251210-L1820251210171-Ley-de-Ingresos-de-Benito-Juarez-2026.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-10'
 ---
 
 # Ley de Ingresos del Municipio de Benito Juárez, del Estado de Quintana Roo, para el Ejercicio Fiscal 2026

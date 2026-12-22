@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-10-26'
 ---
 
 # Reglamento para el Acceso a los Servicios del Tribunal Electrónico del Poder Judicial del Estado

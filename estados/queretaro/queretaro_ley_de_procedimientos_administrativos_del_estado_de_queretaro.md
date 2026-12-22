@@ -3,7 +3,7 @@ title: Ley de Procedimientos Administrativos del Estado de Querétaro
 slug: queretaro_ley_de_procedimientos_administrativos_del_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2024-01-01'
+last_reform: '2023-12-27'
 articles: 123
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-047.pdf
 publisher: Legislatura del Estado de Querétaro

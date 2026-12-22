@@ -3,7 +3,7 @@ title: Ley Orgánica de la Fiscalía General de Estado
 slug: chihuahua_ley_organica_de_la_fiscalia_general_de_estado
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2023-01-30'
+last_reform: '2025-05-21'
 articles: 65
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1152.doc
 publisher: H. Congreso del Estado de Chihuahua

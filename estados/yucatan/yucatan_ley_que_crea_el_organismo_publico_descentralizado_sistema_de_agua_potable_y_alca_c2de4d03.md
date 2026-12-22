@@ -3,7 +3,6 @@ title: Ley que Crea el Organismo Público Descentralizado Sistema de Agua Potabl
 slug: yucatan_ley_que_crea_el_organismo_publico_descentralizado_sistema_de_agua_potable_y_alca_c2de4d03
 kind: ley
 jurisdiction: Yucatán
-last_reform: '1999-09-02'
 articles: 17
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/ley_98.pdf
 publisher: H. Congreso del Estado de Yucatán

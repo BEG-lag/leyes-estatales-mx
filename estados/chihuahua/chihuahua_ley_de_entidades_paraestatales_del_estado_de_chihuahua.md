@@ -3,7 +3,7 @@ title: Ley de Entidades Paraestatales del Estado de Chihuahua
 slug: chihuahua_ley_de_entidades_paraestatales_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2016-10-03'
+last_reform: '2025-10-29'
 articles: 72
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/71.doc
 publisher: H. Congreso del Estado de Chihuahua

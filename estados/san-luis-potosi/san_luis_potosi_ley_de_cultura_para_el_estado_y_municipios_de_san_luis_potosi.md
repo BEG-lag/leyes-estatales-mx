@@ -3,13 +3,14 @@ title: Ley de Cultura para el Estado y Municipios de san Luis Potosi
 slug: san_luis_potosi_ley_de_cultura_para_el_estado_y_municipios_de_san_luis_potosi
 kind: ley
 jurisdiction: San Luis Potosí
-last_reform: '2026-02-20'
+last_reform: '2026-02-10'
 articles: 59
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/02/Ley%20de%20Cultura%20para%20el%20Estado%20y%20Municipios%20%28al%2010%20de%20febrero%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-02-10'
 ---
 
 # Ley de Cultura para el Estado y Municipios de san Luis Potosi

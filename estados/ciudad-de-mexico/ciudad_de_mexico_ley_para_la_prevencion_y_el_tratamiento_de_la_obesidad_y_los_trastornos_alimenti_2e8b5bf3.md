@@ -10,6 +10,7 @@ publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-06-22'
 ---
 
 # Ley para la Prevención y el Tratamiento de la Obesidad y los Trastornos Alimenticios del Distrito Federal

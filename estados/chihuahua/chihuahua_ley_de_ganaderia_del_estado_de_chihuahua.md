@@ -3,7 +3,7 @@ title: Ley de Ganadería del Estado de Chihuahua
 slug: chihuahua_ley_de_ganaderia_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2010-02-27'
+last_reform: '2026-04-18'
 articles: 237
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1065.docx
 publisher: H. Congreso del Estado de Chihuahua

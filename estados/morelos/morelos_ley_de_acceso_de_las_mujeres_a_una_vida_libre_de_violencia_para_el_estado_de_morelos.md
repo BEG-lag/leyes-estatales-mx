@@ -3,7 +3,7 @@ title: Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado
 slug: morelos_ley_de_acceso_de_las_mujeres_a_una_vida_libre_de_violencia_para_el_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2026-05-19'
+last_reform: '2026-05-13'
 articles: 98
 source: https://marcojuridico.morelos.gob.mx/documentos/2831/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
