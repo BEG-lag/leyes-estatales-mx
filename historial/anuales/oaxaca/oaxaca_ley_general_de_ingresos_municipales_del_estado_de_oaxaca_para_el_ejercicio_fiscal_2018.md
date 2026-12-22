@@ -8,9 +8,10 @@ articles: 13
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/247.pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
-audit: coincide
+audit: anual
 audit_date: '2026-12-19'
 congress_last_reform: '2017-12-20'
+audit_note: Ley anual del ejercicio fiscal 2018, ya concluido. No rige; puede servir para asuntos de ese año.
 ---
 
 # Ley General de Ingresos Municipales del Estado de Oaxaca para el Ejercicio Fiscal 2018

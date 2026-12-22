@@ -8,10 +8,10 @@ articles: 13
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Ingresos _Edo_2024.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: anual
 audit_date: '2026-12-19'
 congress_last_reform: '2023-12-16'
-audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
+audit_note: 'Ley anual del ejercicio fiscal 2024, ya concluido. No rige; puede servir para asuntos de ese año. Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Estado de Colima, para el Ejercicio Fiscal 2024

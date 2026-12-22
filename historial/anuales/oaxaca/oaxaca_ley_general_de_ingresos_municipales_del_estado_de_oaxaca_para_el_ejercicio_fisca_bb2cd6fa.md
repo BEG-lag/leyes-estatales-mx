@@ -8,9 +8,10 @@ articles: 8
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_General_de_Ingresos_Municipales_del_Estado_de_Oaxaca_para_el_ejercicio_fiscal_2025_(txt_orig_dto_15_aprob_LXVI_Legis_10_dic_2024_PO_51_5a_secc_21_dic_2024).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
-audit: coincide
+audit: anual
 audit_date: '2026-12-19'
 congress_last_reform: '2024-12-21'
+audit_note: Ley anual del ejercicio fiscal 2025, ya concluido. No rige; puede servir para asuntos de ese año.
 ---
 
 # Ley General de Ingresos Municipales del Estado de Oaxaca para el Ejercicio Fiscal 2025

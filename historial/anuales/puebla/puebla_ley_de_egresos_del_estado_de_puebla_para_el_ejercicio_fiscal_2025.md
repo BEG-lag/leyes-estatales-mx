@@ -8,10 +8,10 @@ articles: 124
 source: https://ojp.puebla.gob.mx/media/k2/attachments/Ley_de_Egresos_del_Estado_de_Puebla,_para_el_Ejercicio_Fiscal_2025_T2_18122024.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
-audit: coincide
+audit: anual
 audit_date: '2026-12-19'
 congress_last_reform: '2024-12-18'
-audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
+audit_note: 'Ley anual del ejercicio fiscal 2025, ya concluido. No rige; puede servir para asuntos de ese año. Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Egresos del Estado de Puebla, para el Ejercicio Fiscal 2025
